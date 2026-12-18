@@ -1366,6 +1366,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "뒤에 형용사·명사·장소가 오면 was/were, 동작을 나타내는 동사가 오면 did를 씁니다. 둘을 한 문장에서 섞지 않습니다.",
     },
   },
+  {
+    id: "past-simple-regular",
+    level: "A1",
+    title: "Past simple: regular verbs, did and didn't",
+    titleKo: "규칙동사 과거형과 did",
+    concept:
+      "이미 끝난 과거의 동작을 말할 때는 과거시제를 씁니다. 대부분의 동사는 끝에 -ed를 붙여 과거형을 만듭니다: play → played, watch → watched, visit → visited. 과거형은 주어가 누구든 같은 모양입니다(I/She/They played). 부정문과 의문문에서는 did가 과거를 대신 표시하므로 본동사는 원형으로 돌아갑니다: I didn't play. / Did you play? 이 '긍정은 -ed, 부정·의문은 did + 원형' 규칙이 과거시제의 핵심입니다.",
+    structure: {
+      formulas: [
+        "주어 + 동사-ed (We watched a film.)",
+        "주어 + didn't + 동사원형 (She didn't call me.)",
+        "Did + 주어 + 동사원형? (Did you enjoy it?)",
+        "Yes, 주어 + did. / No, 주어 + didn't.",
+        "의문사 + did + 주어 + 동사원형? (What did you cook?)",
+      ],
+      parts: [
+        { label: "-ed", ko: "규칙동사 과거형, 모든 주어에 같은 모양" },
+        { label: "Spelling", ko: "e로 끝나면 -d / 자음+y → -ied / 단모음+자음 → 자음 겹침" },
+        { label: "did / didn't", ko: "부정·의문에서 과거를 표시, 뒤에는 동사원형" },
+        { label: "Time words", ko: "yesterday, last …, … ago, in 2020" },
+      ],
+      wordOrder: "과거 시간 표현은 문장 끝이나 맨 앞에 둡니다: I visited my aunt last Sunday. / Last Sunday, I visited my aunt.",
+    },
+    explanation: [
+      {
+        heading: "-ed 철자 규칙",
+        body:
+          "대부분은 그냥 -ed를 붙이면 됩니다: walk → walked, clean → cleaned. e로 끝나는 동사는 -d만: live → lived, dance → danced. '자음 + y'로 끝나면 y를 i로 바꾸고 -ed: study → studied, try → tried. 그러나 '모음 + y'는 그대로: play → played, enjoy → enjoyed. 강세가 있는 '짧은 모음 + 자음 하나'로 끝나면 자음을 겹칩니다: stop → stopped, plan → planned, chat → chatted. 진행형 -ing 철자 규칙과 비슷하니 함께 정리해 두면 좋습니다.",
+      },
+      {
+        heading: "부정문: didn't + 동사원형",
+        body:
+          "과거 부정문은 did not(줄여서 didn't)을 동사 앞에 넣고, 본동사는 원형으로 돌려놓습니다. 'I didn't watched'처럼 과거를 두 번 표시하면 틀립니다. did가 이미 과거를 나타내기 때문입니다: I didn't watch TV last night. / He didn't like the food. 주어가 3인칭 단수여도 doesn't가 아니라 didn't입니다. 과거에는 does/do 구분이 사라지고 모든 주어에 did 하나만 쓰므로 현재시제보다 오히려 간단합니다.",
+      },
+      {
+        heading: "의문문과 짧은 대답",
+        body:
+          "Yes/No 의문문은 Did를 문장 맨 앞에 두고 동사원형을 씁니다: Did you call her? / Did it rain? 대답은 Yes, I did. / No, I didn't.처럼 did로 받습니다. 의문사 질문은 의문사 + did + 주어 + 동사원형: Where did you stay? / What did she cook? / When did they arrive? 단, 앞 단원에서 배운 것처럼 의문사가 주어일 때는 did 없이 과거형을 씁니다: Who cooked dinner? 또 be동사(was/were)는 did와 함께 쓰지 않습니다: Were you tired?(Did you tired ✗)",
+      },
+      {
+        heading: "이야기를 과거로 이어 가기",
+        body:
+          "주말이나 여행 이야기를 할 때는 모든 동작 동사를 과거로 맞춰야 합니다. 한국어로는 '토요일에 친구를 만나서 영화를 보고 저녁을 먹었다'처럼 마지막 동사만 과거로 해도 되지만, 영어는 각 동사가 모두 과거형입니다: On Saturday I met a friend, watched a film and had dinner. 순서를 나타내는 First, Then, After that, Finally를 쓰면 이야기가 자연스럽게 이어집니다. 규칙동사와 함께 자주 쓰는 불규칙동사(went, had, saw, ate, got, came)도 함께 익혀 두세요.",
+      },
+    ],
+    examples: [
+      { en: "We played badminton in the park.", ko: "우리는 공원에서 배드민턴을 쳤다.", note: "play → played (모음 + y)." },
+      { en: "She studied all weekend.", ko: "그녀는 주말 내내 공부했다.", note: "study → studied (자음 + y)." },
+      { en: "I didn't watch the match.", ko: "나는 그 경기를 보지 않았다.", note: "didn't + 원형." },
+      { en: "Did you enjoy the concert? — Yes, I did.", ko: "콘서트 재밌었어? — 응.", note: "Did + 주어 + 원형?" },
+      { en: "What did you cook for dinner?", ko: "저녁으로 뭘 요리했어?", note: "의문사 + did." },
+      { en: "They stopped at a café and chatted for hours.", ko: "그들은 카페에 들러 몇 시간 동안 수다를 떨었다.", note: "자음 겹침: stopped, chatted." },
+    ],
+    mistakes: [
+      { wrong: "I didn't visited my aunt.", right: "I didn't visit my aunt.", why: "didn't 뒤에는 원형." },
+      { wrong: "Did she called you?", right: "Did she call you?", why: "Did 뒤에는 원형." },
+      { wrong: "He studyed English.", right: "He studied English.", why: "자음 + y → -ied." },
+      { wrong: "We planed a trip.", right: "We planned a trip.", why: "단모음 + 자음 → 자음 겹침." },
+    ],
+    comparison: {
+      title: "현재 vs 과거",
+      headers: ["현재 (do/does)", "과거 (did)"],
+      rows: [
+        { a: "She works. / She doesn't work.", b: "She worked. / She didn't work." },
+        { a: "Does he cook?", b: "Did he cook?" },
+        { a: "주어에 따라 do/does", b: "모든 주어에 did" },
+      ],
+      summary: "긍정은 -ed 하나로, 부정·의문은 did + 동사원형으로. 과거 표시는 한 번만 합니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

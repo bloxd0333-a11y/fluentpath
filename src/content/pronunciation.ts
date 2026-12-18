@@ -522,6 +522,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "How was your day?", ipa: "/haʊ wəz jər ˈdeɪ/", ko: "오늘 하루 어땠어?" },
     ],
   },
+  {
+    id: "ed-endings",
+    level: "A1",
+    title: "-ed endings: /t/, /d/, /ɪd/",
+    titleKo: "-ed의 세 가지 발음",
+    sounds: [
+      { symbol: "/t/", label: "무성음 뒤: walked, watched, stopped, laughed" },
+      { symbol: "/d/", label: "유성음 뒤: played, cleaned, lived, called" },
+      { symbol: "/ɪd/", label: "t, d 뒤: visited, wanted, needed, decided" },
+    ],
+    mouth:
+      "/t/와 /d/는 혀끝을 윗니 뒤 잇몸에 붙였다 떼는 같은 위치의 소리입니다. -ed의 /t/, /d/는 앞 자음에 바로 붙여 한 음절로 끝내야 합니다(walked = [웍트], 1음절). /ɪd/는 혀끝을 잇몸에 대고 짧은 '이' 뒤에 /d/를 붙여 한 음절이 더 생깁니다(visited = [비지티드], 3음절).",
+    voicing:
+      "규칙은 '바로 앞 소리'의 울림입니다. 앞 소리가 무성음(/p/, /k/, /f/, /s/, /ʃ/, /tʃ/)이면 -ed도 무성음 /t/, 유성음(모음, /b/, /g/, /v/, /z/, /m/, /n/, /l/, /r/ 등)이면 유성음 /d/가 됩니다. 앞이 이미 /t/나 /d/면 같은 소리 두 개를 붙일 수 없어 /ɪd/로 모음을 넣습니다.",
+    koreanDifficulty:
+      "한국어 화자는 -ed를 철자대로 [에드]로 읽어 walked를 [워크드]나 [웍에드]처럼 2~3음절로 늘리기 쉽습니다. 그러면 원어민에게는 이상한 단어로 들리거나, 반대로 -ed 소리를 완전히 빼서 현재형처럼 들리게 됩니다. 핵심은 /t/와 /d/일 때는 절대 모음을 넣지 않는 것, 그리고 /ɪd/는 t나 d 뒤에서만 쓰는 것입니다.",
+    stress: "-ed는 강세를 받지 않습니다. 강세는 원래 동사의 위치 그대로입니다: VIS-it-ed, de-CID-ed, en-JOYED. /ɪd/로 음절이 늘어나도 마지막 음절은 약하게 말합니다.",
+    linking: "walked to → [웍투]: /t/ 뒤에 같은 /t/가 오면 하나처럼 이어집니다. played a game → [플레이더게임]: /d/가 다음 모음과 연결됩니다.",
+    intonation: "과거 이야기를 할 때 동사의 -ed가 시제 정보를 전달하므로, 문장이 빨라도 끝소리 /t/, /d/를 살짝이라도 남겨야 합니다: I watched it YES-ter-day.",
+    examples: [
+      { word: "walked", ipa: "/wɔːkt/", ko: "걸었다 (/t/, 1음절)" },
+      { word: "watched", ipa: "/wɑːtʃt/", ko: "봤다 (/t/)" },
+      { word: "stopped", ipa: "/stɑːpt/", ko: "멈췄다 (/t/)" },
+      { word: "laughed", ipa: "/læft/", ko: "웃었다 (gh = /f/ → /t/)" },
+      { word: "played", ipa: "/pleɪd/", ko: "놀았다 (/d/)" },
+      { word: "cleaned", ipa: "/kliːnd/", ko: "청소했다 (/d/)" },
+      { word: "lived", ipa: "/lɪvd/", ko: "살았다 (/d/)" },
+      { word: "called", ipa: "/kɔːld/", ko: "전화했다 (/d/)" },
+      { word: "visited", ipa: "/ˈvɪzɪtɪd/", ko: "방문했다 (/ɪd/, 3음절)" },
+      { word: "wanted", ipa: "/ˈwɑːntɪd/", ko: "원했다 (/ɪd/)" },
+      { word: "needed", ipa: "/ˈniːdɪd/", ko: "필요했다 (/ɪd/)" },
+      { word: "decided", ipa: "/dɪˈsaɪdɪd/", ko: "결정했다 (/ɪd/)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

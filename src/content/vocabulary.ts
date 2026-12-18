@@ -1896,5 +1896,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'걱정하다'는 be worried about 또는 동사 worry about: I worry about my exams.",
     usage: "Don't worry. = 걱정 마.",
   },
+  {
+    id: "relax", word: "relax", ko: "쉬다, 긴장을 풀다", ipa: "/rɪˈlæks/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I relaxed at home on Sunday.", ko: "일요일에 집에서 쉬었다." },
+      { en: "Relax! The test isn't difficult.", ko: "긴장 풀어! 시험 어렵지 않아." },
+    ],
+    synonyms: ["rest", "chill out (구어)"], antonyms: ["work hard"], collocations: ["relax at home", "relax and enjoy", "feel relaxed"],
+    mistake: "과거형은 relaxed /rɪˈlækst/(/t/ 발음). 강세는 re-LAX.",
+    usage: "relaxing(편안하게 해 주는) / relaxed(편안한): a relaxing bath / I feel relaxed.",
+  },
+  {
+    id: "invite", word: "invite", ko: "초대하다", ipa: "/ɪnˈvaɪt/", pos: "verb", level: "A1",
+    examples: [
+      { en: "She invited me to her birthday party.", ko: "그녀가 나를 생일 파티에 초대했다." },
+      { en: "Thanks for inviting us!", ko: "초대해 줘서 고마워!" },
+    ],
+    synonyms: ["ask"], antonyms: [], collocations: ["invite someone to", "invite someone for dinner", "be invited"],
+    mistake: "invited는 t로 끝나므로 /ɪd/: [인바이티드].",
+    usage: "명사는 invitation(초대, 초대장).",
+  },
+  {
+    id: "chat", word: "chat", ko: "수다 떨다, 이야기하다", ipa: "/tʃæt/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "We chatted for hours at the café.", ko: "우리는 카페에서 몇 시간 동안 수다를 떨었다." },
+      { en: "Let's have a chat after class.", ko: "수업 끝나고 얘기 좀 하자." },
+    ],
+    synonyms: ["talk"], antonyms: [], collocations: ["chat with someone", "have a chat", "group chat"],
+    mistake: "과거형은 t를 겹쳐 chatted /ɪd/.",
+    usage: "온라인 메시지 대화도 chat: a group chat.",
+  },
+  {
+    id: "walk", word: "walk", ko: "걷다; 산책", ipa: "/wɔːk/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "We walked along the river after dinner.", ko: "저녁을 먹고 강을 따라 걸었다." },
+      { en: "Let's go for a walk.", ko: "산책하러 가자." },
+    ],
+    synonyms: ["stroll"], antonyms: ["run"], collocations: ["go for a walk", "walk the dog", "a ten-minute walk"],
+    mistake: "l은 소리 나지 않습니다: [워크]. walked는 /wɔːkt/ 1음절.",
+    usage: "work /wɜːrk/(일하다)와 모음이 다릅니다.",
+  },
+  {
+    id: "picnic", word: "picnic", ko: "소풍", ipa: "/ˈpɪknɪk/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "We had a picnic by the Han River.", ko: "우리는 한강에서 소풍을 즐겼다." },
+      { en: "Let's take a picnic to the park.", ko: "공원에 도시락 싸 가자." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have a picnic", "picnic basket", "go on a picnic"],
+    mistake: "동사로 쓸 때 과거형은 k를 넣어 picnicked.",
+    usage: "'소풍 가다'는 go on a picnic / have a picnic.",
+  },
+  {
+    id: "museum", word: "museum", ko: "박물관, 미술관", ipa: "/mjuˈziːəm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "We visited the National Museum on Saturday.", ko: "토요일에 국립박물관에 갔다." },
+      { en: "The museum is free on Wednesdays.", ko: "그 박물관은 수요일에 무료다." },
+    ],
+    synonyms: ["gallery (미술관)"], antonyms: [], collocations: ["art museum", "science museum", "visit a museum"],
+    mistake: "강세는 mu-SE-um(가운데). [뮤지엄]이 아니라 [뮤-지-엄].",
+    usage: "미술관은 art museum 또는 gallery.",
+  },
+  {
+    id: "went", word: "go → went", ko: "가다 → 갔다", ipa: "/went/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "We went to Busan last summer.", ko: "우리는 지난여름 부산에 갔다." },
+      { en: "Where did you go? — I went home.", ko: "어디 갔었어? — 집에 갔어." },
+    ],
+    synonyms: [], antonyms: ["came"], collocations: ["went home", "went shopping", "went to bed"],
+    mistake: "goed ✗. 부정·의문에서는 go로 돌아갑니다: I didn't go.",
+    usage: "go – went – gone.",
+  },
+  {
+    id: "saw", word: "see → saw", ko: "보다 → 봤다", ipa: "/sɔː/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "I saw a great film last night.", ko: "어젯밤 멋진 영화를 봤다." },
+      { en: "Did you see Minho at school?", ko: "학교에서 민호 봤어?" },
+    ],
+    synonyms: ["watched (영상)"], antonyms: [], collocations: ["saw a film", "saw a friend", "saw it on TV"],
+    mistake: "seed ✗. see – saw – seen.",
+    usage: "'영화를 봤다'는 saw a film / watched a film 모두 가능.",
+  },
+  {
+    id: "had", word: "have → had", ko: "가지다, 먹다 → 가졌다, 먹었다", ipa: "/hæd/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "We had pizza for dinner.", ko: "저녁으로 피자를 먹었다." },
+      { en: "I had a great time at the party.", ko: "파티에서 정말 즐거웠다." },
+    ],
+    synonyms: ["ate (음식)"], antonyms: [], collocations: ["had a good time", "had lunch", "had a cold"],
+    mistake: "haved ✗. have/has 모두 과거는 had.",
+    usage: "had a good time = 즐거운 시간을 보냈다.",
+  },
+  {
+    id: "ate", word: "eat → ate", ko: "먹다 → 먹었다", ipa: "/eɪt/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "I ate too much at the buffet.", ko: "뷔페에서 너무 많이 먹었다." },
+      { en: "What did you eat for lunch?", ko: "점심에 뭐 먹었어?" },
+    ],
+    synonyms: ["had"], antonyms: [], collocations: ["ate out", "ate breakfast", "ate together"],
+    mistake: "eated ✗. 발음은 eight(8)과 같습니다 [에잇].",
+    usage: "eat out = 외식하다: We ate out on Friday.",
+  },
+  {
+    id: "got", word: "get → got", ko: "얻다, 도착하다 → 얻었다, 도착했다", ipa: "/ɡɑːt/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "I got up late on Saturday.", ko: "토요일에 늦게 일어났다." },
+      { en: "We got home at midnight.", ko: "우리는 자정에 집에 도착했다." },
+    ],
+    synonyms: ["received", "arrived"], antonyms: [], collocations: ["got up", "got home", "got a present"],
+    mistake: "geted ✗. get home/get there에는 to가 없습니다.",
+    usage: "get은 뜻이 많은 동사: 받다, 사다, 도착하다, ~해지다(got tired).",
+  },
+  {
+    id: "came", word: "come → came", ko: "오다 → 왔다", ipa: "/keɪm/", pos: "verb (irregular past)", level: "A1",
+    examples: [
+      { en: "My cousins came to our house on Sunday.", ko: "일요일에 사촌들이 우리 집에 왔다." },
+      { en: "She came back from London yesterday.", ko: "그녀는 어제 런던에서 돌아왔다." },
+    ],
+    synonyms: ["arrived"], antonyms: ["went"], collocations: ["came home", "came back", "came over"],
+    mistake: "comed ✗. come – came – come.",
+    usage: "came over = (집에) 놀러 왔다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
