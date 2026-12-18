@@ -621,6 +621,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I'm going to study.", ipa: "/aɪm ˈɡoʊɪŋ tə ˈstʌdi/", ko: "공부할 거야 (격식체)" },
     ],
   },
+  {
+    id: "weak-than",
+    level: "A2",
+    title: "Weak 'than' /ðən/",
+    titleKo: "약하게 말하는 than /ðən/",
+    sounds: [
+      { symbol: "/ðən/", label: "약형 than (bigger than [비거던])" },
+      { symbol: "/ðæn/", label: "강형 than (단독으로 말할 때만)" },
+      { symbol: "/ər/", label: "비교급 -er (bigger [비거r])" },
+    ],
+    mouth:
+      "than의 첫소리 /ð/는 혀끝을 윗니와 아랫니 사이에 가볍게 내밀고 목을 울리며 냅니다. 약형 /ðən/에서는 모음이 힘 뺀 /ə/로 줄어들어, 혀끝이 이 사이에서 바로 잇몸 쪽 /n/으로 이동합니다. 비교급 -er은 혀끝을 어디에도 닿지 않게 살짝 말아 올리는 /ər/이며, 입을 크게 벌리지 않습니다.",
+    voicing: "/ð/와 /n/은 모두 유성음이라 than은 목이 계속 울리는 부드러운 소리입니다. 무성음 /θ/(think)처럼 바람만 내보내면 다른 소리가 됩니다. 비교급 뒤 than은 앞 단어와 이어져 하나의 덩어리처럼 들립니다.",
+    koreanDifficulty:
+      "한국어 화자는 than을 철자대로 [댄]으로 또렷하게 말하는 경향이 있어 문장 리듬이 딱딱해집니다. 원어민은 bigger than을 [비거던]처럼 than을 아주 약하게 말하기 때문에, 듣기에서 than을 놓치고 비교 문장인지 모르는 경우도 많습니다. 또 /ð/를 [ㄷ]으로 바꾸면 than이 'Dan'처럼 들립니다. 비교급 -er도 [어]로만 끝내지 말고 혀를 살짝 말아 /ər/로 끝내면 훨씬 자연스럽습니다.",
+    stress: "비교 문장에서 강세는 형용사와 비교 대상에 옵니다: Seoul is BIGger than BUsan. than과 as는 약하게 말합니다. more … than 구조에서도 more보다 형용사에 강세를 둡니다: more exPENsive than.",
+    linking: "bigger than → [비거던], better than → [베러던], more expensive than → [모어익스펜시브던], than I am → [더나이앰], than it was → [더닛워즈].",
+    intonation: "비교 문장은 평서문이라 끝을 내립니다 ↘. 'Which is cheaper, the bus ↗ or the train ↘?'처럼 선택 의문문은 첫 선택지에서 올리고 마지막에서 내립니다.",
+    examples: [
+      { word: "bigger than", ipa: "/ˈbɪɡər ðən/", ko: "~보다 큰" },
+      { word: "better than", ipa: "/ˈbetər ðən/", ko: "~보다 나은" },
+      { word: "older than me", ipa: "/ˈoʊldər ðən mi/", ko: "나보다 나이 많은" },
+      { word: "cheaper than the bus", ipa: "/ˈtʃiːpər ðən ðə ˈbʌs/", ko: "버스보다 싼" },
+      { word: "more expensive than", ipa: "/mɔːr ɪkˈspensɪv ðən/", ko: "~보다 비싼" },
+      { word: "faster than I thought", ipa: "/ˈfæstər ðən aɪ ˈθɔːt/", ko: "생각보다 빠른" },
+      { word: "rather than", ipa: "/ˈræðər ðən/", ko: "~보다는" },
+      { word: "less than", ipa: "/ˈles ðən/", ko: "~보다 적은" },
+      { word: "more than ten", ipa: "/ˈmɔːr ðən ˈten/", ko: "10개 넘게" },
+      { word: "worse than before", ipa: "/ˈwɜːrs ðən bɪˈfɔːr/", ko: "전보다 나쁜" },
+      { word: "as big as", ipa: "/əz ˈbɪɡ əz/", ko: "~만큼 큰 (as도 약형)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

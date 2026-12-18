@@ -2256,5 +2256,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "명사는 prediction. 과거형 predicted는 /ɪd/로 3음절.",
     usage: "날씨 예보는 forecast를 주로 씁니다.",
   },
+  {
+    id: "modern", word: "modern", ko: "현대적인, 최신의", ipa: "/ˈmɑːdərn/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Songdo is a very modern city.", ko: "송도는 아주 현대적인 도시다." },
+      { en: "The new library is more modern than the old one.", ko: "새 도서관은 옛 도서관보다 현대적이다." },
+    ],
+    synonyms: ["new", "up-to-date"], antonyms: ["old-fashioned", "traditional"], collocations: ["modern building", "modern art", "modern life"],
+    mistake: "2음절이라 비교급은 more modern입니다 (moderner ✗).",
+    usage: "강세는 앞: MO-dern [마던]. [모던]처럼 o를 길게 발음하지 않습니다.",
+  },
+  {
+    id: "crowded", word: "crowded", ko: "붐비는, 사람이 많은", ipa: "/ˈkraʊdɪd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "The subway is always crowded at 8 a.m.", ko: "지하철은 오전 8시에 늘 붐빈다." },
+      { en: "The beach was less crowded than last year.", ko: "해변이 작년보다 덜 붐볐다." },
+    ],
+    synonyms: ["busy", "packed"], antonyms: ["empty", "quiet"], collocations: ["crowded train", "crowded with people", "get crowded"],
+    mistake: "'사람이 많다'를 many people로만 말하지 말고 It's crowded.로 말해 보세요. 비교급은 more crowded.",
+    usage: "crowd(군중) + -ed. 장소를 묘사하는 형용사입니다.",
+  },
+  {
+    id: "noisy", word: "noisy", ko: "시끄러운", ipa: "/ˈnɔɪzi/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "My street is noisy at night.", ko: "우리 동네 길은 밤에 시끄럽다." },
+      { en: "The city is noisier than the countryside.", ko: "도시는 시골보다 시끄럽다." },
+    ],
+    synonyms: ["loud"], antonyms: ["quiet", "peaceful"], collocations: ["noisy neighbors", "noisy street", "a noisy room"],
+    mistake: "비교급은 y를 i로 바꿔 noisier (more noisy보다 자연스러움).",
+    usage: "noise(소음)의 형용사형. loud는 소리 자체, noisy는 장소나 사람이 시끄러운 것에 주로 씁니다.",
+  },
+  {
+    id: "convenient", word: "convenient", ko: "편리한", ipa: "/kənˈviːniənt/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Living near the station is very convenient.", ko: "역 근처에 살면 아주 편리하다." },
+      { en: "Is Friday convenient for you?", ko: "금요일 괜찮으세요?" },
+    ],
+    synonyms: ["handy", "useful"], antonyms: ["inconvenient"], collocations: ["convenient location", "convenient for …", "more convenient"],
+    mistake: "'나는 편하다'를 I'm convenient ✗라고 하지 않습니다. 편리한 것은 사람이 아니라 장소·시간·방법입니다: It's convenient for me.",
+    usage: "강세는 가운데: con-VE-nient [컨비니언트]. 편의점은 convenience store.",
+  },
+  {
+    id: "safe", word: "safe", ko: "안전한", ipa: "/seɪf/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Korea is a safe country at night.", ko: "한국은 밤에도 안전한 나라다." },
+      { en: "This area is safer than it was ten years ago.", ko: "이 지역은 10년 전보다 안전하다." },
+    ],
+    synonyms: ["secure"], antonyms: ["dangerous", "unsafe"], collocations: ["safe place", "feel safe", "stay safe"],
+    mistake: "-e로 끝나서 비교급은 -r만: safer (safeer ✗).",
+    usage: "명사는 safety [세이프티]. 금고도 a safe라고 합니다.",
+  },
+  {
+    id: "dangerous", word: "dangerous", ko: "위험한", ipa: "/ˈdeɪndʒərəs/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "It's dangerous to ride a bike without a helmet.", ko: "헬멧 없이 자전거를 타는 것은 위험하다." },
+      { en: "Motorbikes are more dangerous than cars.", ko: "오토바이는 자동차보다 위험하다." },
+    ],
+    synonyms: ["risky", "unsafe"], antonyms: ["safe"], collocations: ["dangerous road", "it's dangerous to …", "more dangerous"],
+    mistake: "3음절이라 more dangerous (dangerouser ✗).",
+    usage: "강세는 앞: DAN-ger-ous [데인저러스]. danger(위험) + -ous.",
+  },
+  {
+    id: "countryside", word: "countryside", ko: "시골, 전원", ipa: "/ˈkʌntrisaɪd/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My grandparents live in the countryside.", ko: "조부모님은 시골에 사신다." },
+      { en: "We drove through beautiful countryside.", ko: "우리는 아름다운 시골길을 달렸다." },
+    ],
+    synonyms: ["the country", "rural area"], antonyms: ["the city"], collocations: ["in the countryside", "beautiful countryside", "move to the countryside"],
+    mistake: "'시골에'는 in the countryside (at countryside ✗). country 단독은 '나라'라는 뜻이 기본입니다.",
+    usage: "셀 수 없는 명사라 a countryside ✗, countrysides ✗.",
+  },
+  {
+    id: "traffic", word: "traffic", ko: "교통(량), 차량", ipa: "/ˈtræfɪk/", pos: "noun", level: "A2",
+    examples: [
+      { en: "There's a lot of traffic in the morning.", ko: "아침에는 차가 많다." },
+      { en: "I was stuck in traffic for an hour.", ko: "한 시간 동안 차가 막혀 꼼짝 못 했다." },
+    ],
+    synonyms: ["cars"], antonyms: [], collocations: ["heavy traffic", "stuck in traffic", "traffic jam", "traffic light"],
+    mistake: "셀 수 없는 명사: a lot of traffic (many traffics ✗). '차가 막힌다'는 The traffic is bad / heavy.",
+    usage: "신호등은 traffic light, 교통 체증은 traffic jam.",
+  },
+  {
+    id: "neighbor", word: "neighbor", ko: "이웃", ipa: "/ˈneɪbər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Our neighbors are very friendly.", ko: "우리 이웃은 아주 친절하다." },
+      { en: "In the countryside, you know all your neighbors.", ko: "시골에서는 이웃을 다 안다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["next-door neighbor", "noisy neighbors", "friendly neighbors"],
+    mistake: "gh는 소리가 나지 않습니다: [네이버r]. 영국식 철자는 neighbour.",
+    usage: "동네는 neighborhood [네이버후드].",
+  },
+  {
+    id: "peaceful", word: "peaceful", ko: "평화로운, 조용한", ipa: "/ˈpiːsfəl/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "The village is quiet and peaceful.", ko: "그 마을은 조용하고 평화롭다." },
+      { en: "Mornings are more peaceful than evenings here.", ko: "여기는 아침이 저녁보다 평화롭다." },
+    ],
+    synonyms: ["calm", "quiet"], antonyms: ["noisy", "busy"], collocations: ["peaceful place", "peaceful life", "feel peaceful"],
+    mistake: "-ful로 끝나는 형용사는 more peaceful (peacefuller ✗).",
+    usage: "peace(평화) + -ful(가득한). 장소나 분위기를 묘사할 때 quiet보다 긍정적인 느낌입니다.",
+  },
+  {
+    id: "nature", word: "nature", ko: "자연", ipa: "/ˈneɪtʃər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I want to live closer to nature.", ko: "자연과 더 가까이 살고 싶다." },
+      { en: "We went for a walk in nature.", ko: "우리는 자연 속을 산책했다." },
+    ],
+    synonyms: ["the natural world"], antonyms: [], collocations: ["close to nature", "nature lover", "in nature"],
+    mistake: "자연 전체를 뜻할 때 the를 붙이지 않습니다: love nature (love the nature ✗).",
+    usage: "발음은 [네이처r]. '성격, 본성'이라는 뜻도 있습니다: It's human nature.",
+  },
+  {
+    id: "pollution", word: "pollution", ko: "오염", ipa: "/pəˈluːʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Air pollution is a big problem in cities.", ko: "대기 오염은 도시의 큰 문제다." },
+      { en: "There's less pollution in the countryside.", ko: "시골에는 오염이 덜하다." },
+    ],
+    synonyms: ["contamination"], antonyms: [], collocations: ["air pollution", "noise pollution", "reduce pollution"],
+    mistake: "셀 수 없는 명사: less pollution (fewer pollutions ✗).",
+    usage: "동사는 pollute(오염시키다). 미세먼지는 fine dust라고 합니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

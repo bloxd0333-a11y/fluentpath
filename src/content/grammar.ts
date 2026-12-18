@@ -1715,6 +1715,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "결정을 '지금' 했으면 will, '전에' 했으면 going to. 예측의 근거가 '생각'이면 will, '눈앞의 증거'면 going to입니다.",
     },
   },
+  {
+    id: "comparatives",
+    level: "A2",
+    title: "Comparatives",
+    titleKo: "비교급 (-er than / more … than)",
+    concept:
+      "비교급은 두 대상을 비교해 '더 ~하다'라고 말하는 형태입니다. 짧은 형용사(1음절, -y로 끝나는 2음절)는 끝에 -er을 붙이고, 긴 형용사(2음절 이상)는 앞에 more를 둡니다. 비교 대상은 than 뒤에 씁니다: Seoul is bigger than Busan. / The subway is more convenient than the bus. good → better, bad → worse, far → farther/further처럼 형태가 완전히 바뀌는 불규칙 비교급도 꼭 외워야 합니다. '훨씬 더'는 much, a lot, far로, '조금 더'는 a bit, a little로 강조합니다.",
+    structure: {
+      formulas: [
+        "A + be + 형용사-er + than + B (My room is smaller than yours.)",
+        "A + be + more + 긴 형용사 + than + B (This phone is more expensive than that one.)",
+        "A + be + much / a lot / a bit + 비교급 + than + B (The train is much faster than the bus.)",
+        "A + be + less + 형용사 + than + B (The countryside is less crowded than the city.)",
+      ],
+      parts: [
+        { label: "-er", ko: "1음절 형용사: cheap → cheaper, old → older" },
+        { label: "-ier", ko: "자음 + y로 끝나는 형용사: busy → busier, easy → easier" },
+        { label: "more", ko: "2음절 이상: modern → more modern, expensive → more expensive" },
+        { label: "than", ko: "비교 대상 앞에 붙는 말 (약하게 /ðən/)" },
+      ],
+      wordOrder: "비교급 + than + 비교 대상의 순서입니다. than 뒤에 대명사가 오면 구어에서는 목적격(than me), 격식체에서는 주격 + 동사(than I am)를 씁니다. 강조어 much / a lot / a bit은 비교급 바로 앞에 둡니다.",
+    },
+    explanation: [
+      {
+        heading: "-er과 more: 음절 수로 결정",
+        body:
+          "형용사의 길이가 비교급 형태를 정합니다. 1음절 형용사는 -er을 붙입니다: cheap → cheaper, fast → faster, old → older. 철자 규칙도 있습니다. -e로 끝나면 -r만 붙이고(safe → safer, large → larger), '단모음 + 단자음'으로 끝나면 자음을 한 번 더 씁니다(big → bigger, hot → hotter, thin → thinner). 자음 + y로 끝나는 2음절 형용사는 y를 i로 바꾸고 -er을 붙입니다: busy → busier, noisy → noisier, easy → easier. 그 밖의 2음절 이상 형용사는 앞에 more를 둡니다: modern → more modern, crowded → more crowded, expensive → more expensive, dangerous → more dangerous. 한 단어에 -er과 more를 동시에 쓰는 more bigger는 틀린 형태입니다.",
+      },
+      {
+        heading: "불규칙 비교급",
+        body:
+          "아주 자주 쓰는 몇몇 형용사는 규칙을 따르지 않습니다. good → better(더 좋은), bad → worse(더 나쁜), far → farther / further(더 먼)입니다. 부사 well도 better, badly도 worse가 됩니다. 'gooder'나 'badder'는 쓰지 않습니다. 양을 나타내는 many/much → more, little → less도 함께 기억하세요. 예를 들어 'Living in the city is better for my career, but the air is worse.'처럼 장단점을 비교할 때 better와 worse를 한 문장 안에서 짝지어 쓰면 자연스럽고 정확한 문장이 됩니다.",
+      },
+      {
+        heading: "than 뒤에 오는 말",
+        body:
+          "than 뒤에는 비교하는 대상이 옵니다. 명사(than Busan), 대명사(than me / than I am), 또는 문장(than I expected, than it was last year)이 모두 가능합니다. 비교 대상이 문맥에서 분명하면 than 이하를 생략합니다: 'Which is cheaper, the bus or the train?' — 'The bus is cheaper.' 한국어는 '부산보다 서울이 더 크다'처럼 비교 대상이 앞에 오지만, 영어는 비교급 뒤에 than + 대상이 옵니다. 또한 than을 that으로 잘못 쓰는 실수가 많으니 철자에 주의하세요.",
+      },
+      {
+        heading: "차이의 크기와 반대 방향 비교",
+        body:
+          "비교급 앞에 강조어를 두면 차이의 크기를 표현할 수 있습니다. 차이가 클 때는 much, a lot, far: 'Seoul is much bigger than Daejeon.' 차이가 작을 때는 a bit, a little, slightly: 'This flat is a bit cheaper.' very는 비교급 앞에 쓸 수 없습니다(very bigger ✗). 반대 방향의 비교는 less + 원급 + than입니다: 'The countryside is less crowded than the city.'(덜 붐빈다) 다만 일상 대화에서는 less보다 반대말 형용사의 비교급(quieter)이나 not as … as(다음 레슨)를 더 자주 씁니다.",
+      },
+    ],
+    examples: [
+      { en: "Busan is warmer than Seoul in winter.", ko: "겨울에는 부산이 서울보다 따뜻하다.", note: "1음절 + -er." },
+      { en: "The city is noisier than the countryside.", ko: "도시는 시골보다 시끄럽다.", note: "-y → -ier." },
+      { en: "Taxis are more expensive than buses.", ko: "택시는 버스보다 비싸다.", note: "긴 형용사 + more." },
+      { en: "My new job is much better than my old one.", ko: "새 직장이 예전 직장보다 훨씬 낫다.", note: "불규칙 + much." },
+      { en: "The traffic is worse than it was last year.", ko: "교통이 작년보다 나빠졌다.", note: "than + 문장." },
+      { en: "This neighborhood is a bit safer than ours.", ko: "이 동네가 우리 동네보다 조금 더 안전하다.", note: "safe → safer, a bit." },
+    ],
+    mistakes: [
+      { wrong: "Seoul is more bigger than Busan.", right: "Seoul is bigger than Busan.", why: "-er과 more를 함께 쓰지 않습니다." },
+      { wrong: "This bag is expensiver than that one.", right: "This bag is more expensive than that one.", why: "긴 형용사는 more." },
+      { wrong: "My English is gooder than before.", right: "My English is better than before.", why: "good → better (불규칙)." },
+      { wrong: "The subway is very faster than the bus.", right: "The subway is much faster than the bus.", why: "비교급 강조는 much / a lot." },
+    ],
+    comparison: {
+      title: "-er vs more",
+      headers: ["-er (짧은 형용사)", "more (긴 형용사)"],
+      rows: [
+        { a: "cheap → cheaper, old → older", b: "modern → more modern" },
+        { a: "big → bigger, hot → hotter (자음 겹침)", b: "crowded → more crowded" },
+        { a: "busy → busier, noisy → noisier (-y → -ier)", b: "convenient → more convenient" },
+      ],
+      summary: "1음절과 -y로 끝나는 2음절은 -er, 나머지 2음절 이상은 more. 둘을 함께 쓰지 않고, good/bad/far는 따로 외웁니다.",
+    },
+  },
+  {
+    id: "as-as",
+    level: "A2",
+    title: "as … as",
+    titleKo: "as … as (동등 비교)",
+    concept:
+      "as + 형용사(원급) + as는 두 대상이 '같은 정도로 ~하다'라는 동등 비교입니다: My brother is as tall as my father. 부정형 not as … as는 '~만큼 ~하지 않다'라는 뜻으로, 비교급보다 부드럽게 차이를 말할 수 있어 일상 대화에서 아주 자주 씁니다: The bus isn't as fast as the subway. 이 구조에서는 형용사를 비교급(-er)으로 바꾸지 않고 원래 형태 그대로 씁니다. just as(똑같이), nearly / almost as(거의 ~만큼), not nearly as(~에 훨씬 못 미치는)로 정도를 조절할 수 있습니다.",
+    structure: {
+      formulas: [
+        "A + be + as + 형용사 + as + B (This flat is as big as that one.)",
+        "A + be + not as + 형용사 + as + B (Daegu isn't as big as Seoul.)",
+        "A + be + just / almost / nearly + as + 형용사 + as + B (She's almost as tall as her mum.)",
+        "the same + 명사 + as B / the same as B (My phone is the same as yours.)",
+      ],
+      parts: [
+        { label: "as … as", ko: "같은 정도 (=)" },
+        { label: "not as … as", ko: "~만큼 ~하지 않다 (<)" },
+        { label: "원급 형용사", ko: "-er / more를 붙이지 않음" },
+        { label: "the same as", ko: "완전히 같다 (명사·전체 비교)" },
+      ],
+      wordOrder: "두 번째 as 뒤에 비교 대상을 씁니다. 대명사가 오면 구어체는 목적격(as tall as me), 격식체는 주격 + 동사(as tall as I am)입니다. 강조어 just, almost, nearly는 첫 번째 as 앞에 둡니다.",
+    },
+    explanation: [
+      {
+        heading: "as … as: 같은 정도",
+        body:
+          "두 대상이 어떤 성질에서 같은 정도일 때 as + 원급 + as를 씁니다. 'Gwangju is as hot as Daegu in summer.'는 두 도시가 여름에 비슷하게 덥다는 뜻입니다. 이때 형용사는 비교급이 아닌 원래 형태(hot)를 씁니다. as hotter as처럼 비교급을 넣는 실수가 많으니 주의하세요. 완전히 똑같다는 것을 강조하려면 just as: 'The new model is just as expensive as the old one.' 거의 같으면 almost / nearly as: 'My Korean is almost as good as my English.' 부사도 같은 구조로 쓸 수 있습니다: She runs as fast as her brother.",
+      },
+      {
+        heading: "not as … as: 부드럽게 차이 말하기",
+        body:
+          "not as … as는 'A는 B만큼 ~하지 않다', 즉 A가 덜하다는 뜻입니다. 'The countryside isn't as convenient as the city.'는 '시골은 도시만큼 편리하지 않다'입니다. 같은 내용을 비교급으로 말하면 'The city is more convenient than the countryside.'인데, not as … as가 상대를 덜 직접적으로 평가해서 공손하게 들립니다. 예를 들어 친구의 집을 말할 때 'Your flat is smaller than mine.'보다 'My flat isn't as big as yours.'가 더 배려 있게 들립니다. 차이가 아주 클 때는 not nearly as: 'Busan isn't nearly as crowded as Seoul.'",
+      },
+      {
+        heading: "the same as와 different from",
+        body:
+          "두 대상이 형용사 하나가 아니라 전체적으로 같을 때는 the same as를 씁니다: 'Your phone is the same as mine.' 특정한 면을 말하려면 the same + 명사 + as: 'She's the same age as me.', 'This bag is the same color as that one.' 반대로 다르다고 할 때는 different from: 'Life in the country is very different from life in the city.' the same 앞의 the를 빼거나(same as ✗), the same than이라고 쓰는 것은 흔한 실수입니다. similar to(~와 비슷한)도 함께 익혀 두면 비교 표현이 풍부해집니다.",
+      },
+      {
+        heading: "한국어 화자가 헷갈리는 점",
+        body:
+          "한국어 '~만큼'은 한 번만 말하지만 영어는 as를 두 번 씁니다. 첫 번째 as는 정도(그만큼), 두 번째 as는 비교 대상 앞(~만큼)입니다. 그래서 'He is tall as me'처럼 첫 as를 빼면 틀립니다. 또 not as … as에서 than을 섞어 'not as big than'으로 쓰는 실수도 자주 나옵니다. as … as와 than은 서로 짝이 다릅니다: as와 as, 비교급과 than. 마지막으로, 발음에서 as는 보통 약하게 /əz/[어즈]로 말하고 형용사에 강세를 둡니다: as BIG as.",
+      },
+    ],
+    examples: [
+      { en: "My son is as tall as me now.", ko: "아들이 이제 나만큼 키가 크다.", note: "동등 비교." },
+      { en: "The bus isn't as fast as the subway.", ko: "버스는 지하철만큼 빠르지 않다.", note: "not as … as." },
+      { en: "This café is just as good as the famous one.", ko: "이 카페도 그 유명한 곳만큼 좋다.", note: "just as 강조." },
+      { en: "Rent here is almost as high as in Seoul.", ko: "여기 월세는 거의 서울만큼 비싸다.", note: "almost as." },
+      { en: "She's the same age as my sister.", ko: "그녀는 내 여동생과 나이가 같다.", note: "the same + 명사 + as." },
+      { en: "City life is very different from country life.", ko: "도시 생활은 시골 생활과 매우 다르다.", note: "different from." },
+    ],
+    mistakes: [
+      { wrong: "My room is as bigger as yours.", right: "My room is as big as yours.", why: "as … as 사이에는 원급." },
+      { wrong: "The bus isn't as fast than the train.", right: "The bus isn't as fast as the train.", why: "as와 짝은 as." },
+      { wrong: "He is tall as his father.", right: "He is as tall as his father.", why: "첫 번째 as가 필요합니다." },
+      { wrong: "My bag is same as yours.", right: "My bag is the same as yours.", why: "the same as (the 필수)." },
+    ],
+    comparison: {
+      title: "비교급 vs not as … as",
+      headers: ["비교급 + than", "not as … as"],
+      rows: [
+        { a: "Seoul is bigger than Busan.", b: "Busan isn't as big as Seoul." },
+        { a: "Taxis are more expensive than buses.", b: "Buses aren't as expensive as taxis." },
+        { a: "직접적이고 분명한 비교", b: "부드럽고 공손한 비교" },
+      ],
+      summary: "같은 사실을 두 가지로 말할 수 있습니다. 상대방의 물건이나 상황을 낮춰 말할 때는 not as … as가 더 배려 있게 들립니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

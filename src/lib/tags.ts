@@ -32,6 +32,7 @@ const LABELS: Record<string, string> = {
   "pron:ed-endings": "-ed 발음",
   "pron:linking": "연음",
   "pron:gonna-wanna": "gonna·wanna",
+  "pron:weak-than": "약형 than",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
