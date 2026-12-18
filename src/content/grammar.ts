@@ -1991,6 +1991,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "두 문장은 거의 같은 뜻입니다. ever는 최상급과 함께, never는 '한 번도 ~해 본 적 없다'는 부정문에 씁니다.",
     },
   },
+  {
+    id: "should",
+    level: "A2",
+    title: "should and shouldn't",
+    titleKo: "should / shouldn't (조언)",
+    concept:
+      "should는 '~하는 게 좋겠다, ~해야 한다'라는 뜻으로 상대에게 조언하거나 내 생각에 옳은 일을 말할 때 씁니다. must나 have to처럼 강한 의무가 아니라, 말하는 사람의 의견에 가까운 부드러운 표현입니다. should는 조동사라서 주어가 무엇이든 모양이 바뀌지 않고, 뒤에는 항상 동사원형이 옵니다: You should see a doctor. / She should rest. 부정형 shouldn't는 '~하지 않는 게 좋겠다'입니다: You shouldn't eat so late. 질문은 should를 주어 앞으로 보냅니다: Should I take this medicine?",
+    structure: {
+      formulas: [
+        "주어 + should + 동사원형 (You should drink more water.)",
+        "주어 + shouldn't (should not) + 동사원형 (You shouldn't go to work today.)",
+        "Should + 주어 + 동사원형? (Should I call a doctor?)",
+        "의문사 + should + 주어 + 동사원형? (What should I do?)",
+      ],
+      parts: [
+        { label: "should", ko: "모든 주어에 같은 모양 (shoulds ✗)" },
+        { label: "동사원형", ko: "to 없이 바로 원형 (should to ✗)" },
+        { label: "shouldn't", ko: "should not의 축약, 발음 [슈든트]" },
+        { label: "I think / I don't think", ko: "조언을 부드럽게: I think you should …" },
+      ],
+      wordOrder: "부드럽게 말하려면 I think you should …를 쓰고, 부정 조언은 I think you shouldn't …보다 I don't think you should …가 더 자연스럽습니다. really를 넣어 강조할 수 있습니다: You really should try it.",
+    },
+    explanation: [
+      {
+        heading: "조언과 의견을 말하는 should",
+        body:
+          "should는 상대에게 무엇이 좋을지 조언할 때 가장 많이 쓰는 표현입니다. 친구가 머리가 아프다고 하면 'You should take a break.', 잠을 못 잔다고 하면 'You shouldn't drink coffee after 3 p.m.'이라고 말할 수 있습니다. 또한 일반적으로 옳다고 생각하는 일을 말할 때도 씁니다: 'People should wash their hands before meals.' 한국어 '~해야 한다'로 번역되지만 must보다 훨씬 약하며, 듣는 사람이 따르지 않아도 되는 제안에 가깝습니다. 그래서 병원에서 의사가 하는 조언, 친구 사이의 충고, 여행 팁 등에 두루 쓰입니다.",
+      },
+      {
+        heading: "형태: to를 넣지 마세요",
+        body:
+          "should는 can, will과 같은 조동사입니다. 그래서 세 가지 규칙을 지켜야 합니다. 첫째, 주어가 3인칭 단수여도 -s를 붙이지 않습니다: He should rest (He shoulds ✗). 둘째, 뒤에 to 없이 동사원형이 옵니다: You should see a doctor (should to see ✗). 셋째, 부정문과 의문문에 do/does를 쓰지 않습니다: You shouldn't worry (You don't should ✗), Should I go? (Do I should ✗). 한국어 화자는 have to, want to에 익숙해서 should to라고 말하는 실수가 특히 많으니 주의하세요.",
+      },
+      {
+        heading: "조언을 구하는 질문",
+        body:
+          "도움이 필요할 때는 should로 질문합니다. 'What should I do?'(어떻게 해야 할까?)는 아주 자주 쓰는 표현입니다. 'Should I take this medicine before or after meals?'처럼 선택지를 묻거나, 'Where should we meet?', 'How often should I take it?'처럼 의문사와 함께 쓸 수도 있습니다. 대답은 'Yes, you should. / No, you shouldn't.'로 짧게 하거나, 'I think you should …'로 구체적인 조언을 줍니다. 약국이나 병원에서 복용법을 물을 때 꼭 필요한 표현이므로 덩어리로 익혀 두세요.",
+      },
+      {
+        heading: "부드럽게, 또는 강하게",
+        body:
+          "조언은 상대의 기분을 상하게 할 수 있어서, 원어민은 should 앞에 I think나 maybe를 붙여 부드럽게 말합니다: 'Maybe you should talk to your boss.' 'I think you should get some rest.' 부정 조언은 'I think you shouldn't …'보다 'I don't think you should …'가 자연스럽습니다: 'I don't think you should drive today.' 반대로 꼭 해야 한다고 강조하고 싶을 때는 really를 넣습니다: 'You really should see a doctor.' 그보다 더 강한 경고는 다음 단원의 must나 had better로 표현합니다.",
+      },
+    ],
+    examples: [
+      { en: "You should drink more water.", ko: "물을 더 마시는 게 좋겠어.", note: "기본 조언." },
+      { en: "You shouldn't go to work with a fever.", ko: "열이 있으면 출근하지 않는 게 좋아.", note: "부정 조언." },
+      { en: "Should I take this medicine after meals?", ko: "이 약은 식후에 먹어야 하나요?", note: "의문문." },
+      { en: "What should I do about my back pain?", ko: "허리 통증은 어떻게 해야 할까요?", note: "의문사 + should." },
+      { en: "I think you should take a day off.", ko: "하루 쉬는 게 좋을 것 같아.", note: "I think로 부드럽게." },
+      { en: "I don't think you should lift that box.", ko: "그 상자는 안 드는 게 좋겠어.", note: "자연스러운 부정 조언." },
+    ],
+    mistakes: [
+      { wrong: "You should to see a doctor.", right: "You should see a doctor.", why: "should 뒤에 to를 쓰지 않습니다." },
+      { wrong: "She shoulds rest.", right: "She should rest.", why: "조동사에는 -s가 붙지 않습니다." },
+      { wrong: "Do I should take it?", right: "Should I take it?", why: "의문문은 should를 앞으로." },
+      { wrong: "You should drinking water.", right: "You should drink water.", why: "should 뒤에는 동사원형." },
+    ],
+    comparison: {
+      title: "should vs must",
+      headers: ["should (조언·의견)", "must (강한 의무·필요)"],
+      rows: [
+        { a: "You should rest. (쉬는 게 좋겠어)", b: "You must rest. (반드시 쉬어야 해)" },
+        { a: "따르지 않아도 되는 제안", b: "말하는 사람이 강하게 요구" },
+        { a: "친구·동료 사이 조언에 적당", b: "규칙, 의사의 강한 지시, 경고" },
+      ],
+      summary: "일상적인 조언은 should, 꼭 지켜야 하는 일은 must입니다. 친구에게 must를 쓰면 명령처럼 들릴 수 있습니다.",
+    },
+  },
+  {
+    id: "giving-advice",
+    level: "A2",
+    title: "Giving advice",
+    titleKo: "다양한 조언 표현",
+    concept:
+      "should 외에도 영어에는 조언하는 표현이 여러 가지 있습니다. 'Why don't you + 동사원형?'은 '~하는 게 어때?'라는 친근한 제안, 'If I were you, I'd + 동사원형'은 '내가 너라면 ~할 거야'라는 공감 섞인 조언, 'You'd better + 동사원형'은 '~하는 게 좋을 거야(안 그러면 문제가 생겨)'라는 강한 경고입니다. 'Try + -ing'는 '~해 봐'라는 시도 제안입니다. 상황과 관계에 맞는 표현을 고르면 같은 조언도 훨씬 자연스럽고 공손하게 들립니다.",
+    structure: {
+      formulas: [
+        "Why don't you + 동사원형? (Why don't you lie down?)",
+        "If I were you, I'd + 동사원형 (If I were you, I'd see a dentist.)",
+        "You'd better (not) + 동사원형 (You'd better not miss the bus.)",
+        "Try + -ing / Have you tried + -ing? (Try drinking warm tea.)",
+      ],
+      parts: [
+        { label: "Why don't you …?", ko: "친근한 제안 (질문 형태지만 이유를 묻는 게 아님)" },
+        { label: "If I were you", ko: "공감하며 하는 조언, I'd = I would" },
+        { label: "You'd better", ko: "You had better, 강한 경고" },
+        { label: "Try + -ing", ko: "해결 방법을 시도해 보라는 제안" },
+      ],
+      wordOrder: "You'd better의 부정은 You'd better not + 동사원형입니다(You'd not better ✗). If I were you는 주어가 I여도 were를 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "Why don't you …? — 친근한 제안",
+        body:
+          "'Why don't you take a nap?'은 문자 그대로 '왜 낮잠을 안 자니?'라고 이유를 묻는 것이 아니라 '낮잠 좀 자는 게 어때?'라는 제안입니다. should보다 덜 직접적이고 친근하게 들려서 친구나 가족 사이에서 아주 많이 씁니다. 대답은 'That's a good idea.'나 'Maybe I will.'처럼 합니다. 자기 자신을 포함하면 'Why don't we …?'(우리 ~하는 게 어때?)가 됩니다. 이 표현을 '왜 ~안 해?'라는 비난으로 오해하지 않도록 억양을 부드럽게, 끝을 내려서 말하세요.",
+      },
+      {
+        heading: "If I were you — 내가 너라면",
+        body:
+          "'If I were you, I'd go to bed early.'는 상대의 입장이 되어 보는 조언이라 공감하는 느낌을 줍니다. 여기서 주어가 I인데도 was가 아니라 were를 쓰는 것은 '실제로는 내가 네가 아니지만'이라는 가정이기 때문입니다(일상 대화에서 If I was you도 들리지만 were가 표준입니다). 뒤에는 I'd(= I would) + 동사원형이 옵니다. 순서를 바꿔 'I'd see a doctor if I were you.'라고 해도 됩니다. 이 구조는 B1에서 배울 2차 조건문의 대표 표현이므로 지금은 통째로 외워 두면 됩니다.",
+      },
+      {
+        heading: "You'd better — 강한 경고",
+        body:
+          "'You'd better take an umbrella.'는 '우산 가져가는 게 좋을 거야(안 그러면 비 맞아)'처럼 따르지 않으면 나쁜 결과가 생긴다는 경고가 담겨 있습니다. 그래서 should보다 강하고, 윗사람에게 쓰면 무례할 수 있습니다. You'd는 You had의 축약인데, 과거의 뜻은 전혀 없고 지금이나 가까운 미래의 일에 씁니다. 부정은 not을 better 뒤에 둡니다: 'You'd better not be late again.' 말할 때는 'd가 거의 들리지 않아 'You better …'처럼 들리기도 하지만, 글에서는 You'd better로 씁니다.",
+      },
+      {
+        heading: "상황에 맞는 표현 고르기",
+        body:
+          "같은 조언도 표현에 따라 느낌이 다릅니다. 두통이 있는 친구에게 'Why don't you lie down for a bit?'은 다정하고, 'You should take some medicine.'은 평범한 조언, 'You'd better see a doctor.'는 걱정 섞인 강한 경고입니다. 해결책을 하나 제안할 때는 'Try putting some ice on it.', 이미 시도했는지 물을 때는 'Have you tried drinking ginger tea?'라고 합니다. 직장 상사나 처음 보는 사람에게는 'Maybe you could …'처럼 더 조심스러운 표현이 안전합니다. 여러 표현을 섞어 쓰면 대화가 단조롭지 않습니다.",
+      },
+    ],
+    examples: [
+      { en: "Why don't you lie down for a while?", ko: "잠깐 누워 있는 게 어때?", note: "친근한 제안." },
+      { en: "If I were you, I'd see a dentist.", ko: "내가 너라면 치과에 가겠어.", note: "공감하는 조언." },
+      { en: "You'd better take an umbrella.", ko: "우산 가져가는 게 좋을 거야.", note: "경고." },
+      { en: "You'd better not eat that. It smells bad.", ko: "그거 안 먹는 게 좋겠어. 냄새가 이상해.", note: "부정 경고." },
+      { en: "Try drinking warm water with honey.", ko: "꿀 탄 따뜻한 물을 마셔 봐.", note: "Try + -ing." },
+      { en: "Have you tried going to bed earlier?", ko: "더 일찍 자 봤어?", note: "시도했는지 묻기." },
+    ],
+    mistakes: [
+      { wrong: "Why don't you to rest?", right: "Why don't you rest?", why: "Why don't you 뒤에는 동사원형." },
+      { wrong: "If I am you, I'd stay home.", right: "If I were you, I'd stay home.", why: "가정이므로 were." },
+      { wrong: "You'd not better go out.", right: "You'd better not go out.", why: "not은 better 뒤." },
+      { wrong: "You'd better to hurry.", right: "You'd better hurry.", why: "had better 뒤에 to를 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "조언의 세기",
+      headers: ["부드러움", "강함"],
+      rows: [
+        { a: "Maybe you could … / Why don't you …?", b: "You should …" },
+        { a: "If I were you, I'd …", b: "You'd better …" },
+        { a: "Try + -ing", b: "You must …" },
+      ],
+      summary: "친구에게는 Why don't you나 should, 걱정되는 상황에서는 You'd better를 씁니다. 공손함이 필요할수록 부드러운 쪽을 고르세요.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

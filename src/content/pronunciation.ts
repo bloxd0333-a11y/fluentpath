@@ -685,6 +685,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "the longest river", ipa: "/ðə ˈlɔːŋɡɪst ˈrɪvər/", ko: "가장 긴 강 (ng 뒤 /g/)" },
     ],
   },
+  {
+    id: "silent-letters",
+    level: "A2",
+    title: "Silent letters",
+    titleKo: "소리 나지 않는 글자 (묵음)",
+    sounds: [
+      { symbol: "silent l", label: "should, could, would, walk, talk, half" },
+      { symbol: "silent k / w / b", label: "knee, know, write, wrist, thumb, climb" },
+      { symbol: "silent gh / t", label: "high, eight, cough(/f/), listen, often" },
+    ],
+    mouth:
+      "묵음은 입 모양을 따로 만들지 않고 건너뛰는 글자입니다. should /ʃʊd/는 /ʃ/에서 입술을 둥글게 내밀고 짧은 /ʊ/ 뒤 혀끝을 윗잇몸에 대는 /d/로 바로 넘어갑니다. l 소리를 넣으려고 혀를 올리지 마세요. knee /niː/는 /k/ 없이 혀끝을 잇몸에 대고 /n/으로 시작하며 입꼬리를 옆으로 당겨 긴 /iː/를 냅니다. thumb /θʌm/은 입술을 닫아 /m/으로 끝내고 /b/를 터뜨리지 않습니다.",
+    voicing: "묵음 글자는 소리가 없으므로 유성·무성을 따질 필요가 없지만, 남는 소리의 성질은 그대로입니다: knee의 /n/은 유성음, write의 /r/도 유성음입니다. cough의 gh는 무성음 /f/로 소리 나는 예외이니 따로 기억하세요.",
+    koreanDifficulty:
+      "한국어는 대부분 글자대로 읽기 때문에, 한국어 화자는 영어 철자의 모든 글자를 발음하려는 경향이 있습니다. should를 [슈울드], knee를 [크니], listen을 [리슨트], stomach을 [스토마치]처럼 읽으면 원어민이 알아듣기 어렵습니다. 특히 신체 부위(knee, wrist, thumb, stomach)와 조동사(should, could, would)는 일상에서 자주 쓰므로, 철자와 소리를 따로 외우는 습관이 필요합니다.",
+    stress: "묵음은 강세 위치에 영향을 주지 않습니다: STOM-ach, LIS-ten, OF-ten. should, could는 문장 속에서 보통 약하게 /ʃəd/로 말하고, 강조할 때만 /ʃʊd/로 분명히 말합니다.",
+    linking: "should I → [슈다이], could you → [쿠쥬], walk away → [워커웨이], half an hour → [해퍼나워].",
+    intonation: "조언 문장 'You should see a doctor.'는 끝을 내리고 ↘, 'Should I take it?'은 Yes/No 질문이라 끝을 올립니다 ↗.",
+    examples: [
+      { word: "should", ipa: "/ʃʊd/", ko: "~하는 게 좋다 (l 묵음)" },
+      { word: "could", ipa: "/kʊd/", ko: "~할 수 있었다 (l 묵음)" },
+      { word: "knee", ipa: "/niː/", ko: "무릎 (k 묵음)" },
+      { word: "wrist", ipa: "/rɪst/", ko: "손목 (w 묵음)" },
+      { word: "thumb", ipa: "/θʌm/", ko: "엄지 (b 묵음)" },
+      { word: "stomach", ipa: "/ˈstʌmək/", ko: "배, 위 (ch = /k/)" },
+      { word: "listen", ipa: "/ˈlɪsən/", ko: "듣다 (t 묵음)" },
+      { word: "half", ipa: "/hæf/", ko: "절반 (l 묵음)" },
+      { word: "cough", ipa: "/kɔːf/", ko: "기침 (gh = /f/)" },
+      { word: "muscle", ipa: "/ˈmʌsəl/", ko: "근육 (c 묵음)" },
+      { word: "know", ipa: "/noʊ/", ko: "알다 (k 묵음)" },
+      { word: "hour", ipa: "/aʊər/", ko: "시간 (h 묵음)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

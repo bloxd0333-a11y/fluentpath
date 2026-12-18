@@ -2496,5 +2496,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "인구가 '많다'는 many가 아니라 large: a large population (many population ✗).",
     usage: "강세는 -LA-: po-pu-LA-tion [파퓰레이션].",
   },
+  {
+    id: "head", word: "head", ko: "머리", ipa: "/hed/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I hit my head on the door.", ko: "문에 머리를 부딪쳤다." },
+      { en: "My head hurts.", ko: "머리가 아파." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["shake your head", "nod your head", "hit your head"],
+    mistake: "머리카락은 hair입니다. '머리를 자르다'는 get a haircut (cut my head ✗).",
+    usage: "'우두머리, 책임자'라는 뜻도 있습니다: the head of the team.",
+  },
+  {
+    id: "back", word: "back", ko: "등, 허리", ipa: "/bæk/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I have a pain in my lower back.", ko: "허리 아래쪽이 아프다." },
+      { en: "Sitting all day is bad for your back.", ko: "하루 종일 앉아 있는 건 허리에 나쁘다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["back pain", "lower back", "hurt my back"],
+    mistake: "한국어 '허리 아파'는 대부분 My back hurts입니다. waist는 옷 치수의 허리둘레입니다.",
+    usage: "부사로는 '뒤로, 돌아와': come back.",
+  },
+  {
+    id: "stomach", word: "stomach", ko: "배, 위", ipa: "/ˈstʌmək/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I have a stomach ache.", ko: "배가 아파." },
+      { en: "Don't take this on an empty stomach.", ko: "빈속에 먹지 마세요." },
+    ],
+    synonyms: ["tummy (informal)"], antonyms: [], collocations: ["stomach ache", "empty stomach", "upset stomach"],
+    mistake: "발음은 [스터먹] (스토마치 ✗). ch가 /k/ 소리입니다.",
+    usage: "아이들에게는 tummy라고도 합니다.",
+  },
+  {
+    id: "throat", word: "throat", ko: "목구멍, 목", ipa: "/θroʊt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I have a sore throat.", ko: "목이 아파." },
+      { en: "Drink warm water for your throat.", ko: "목에 좋게 따뜻한 물을 마셔." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["sore throat", "clear your throat", "dry throat"],
+    mistake: "목 바깥쪽(목덜미)은 neck, 목 안쪽(목구멍)은 throat입니다.",
+    usage: "th는 혀를 이 사이에 두는 /θ/입니다: [θ로우트].",
+  },
+  {
+    id: "shoulder", word: "shoulder", ko: "어깨", ipa: "/ˈʃoʊldər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My shoulders are stiff from the computer.", ko: "컴퓨터 때문에 어깨가 뻐근하다." },
+      { en: "She put her bag on her shoulder.", ko: "그녀는 가방을 어깨에 멨다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["stiff shoulders", "shoulder bag", "shrug your shoulders"],
+    mistake: "'어깨가 뭉쳤다'는 My shoulders are stiff / tight.",
+    usage: "should와 철자가 비슷하지만 l이 소리 납니다: [쇼울더r].",
+  },
+  {
+    id: "knee", word: "knee", ko: "무릎", ipa: "/niː/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I hurt my knee playing soccer.", ko: "축구하다가 무릎을 다쳤다." },
+      { en: "Bend your knees when you lift something heavy.", ko: "무거운 걸 들 때는 무릎을 굽히세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["bend your knees", "knee injury", "on your knees"],
+    mistake: "k는 소리 나지 않습니다: [니] (크니 ✗).",
+    usage: "복수는 knees [니즈].",
+  },
+  {
+    id: "headache", word: "headache", ko: "두통", ipa: "/ˈhedeɪk/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I have a terrible headache.", ko: "머리가 너무 아파." },
+      { en: "Screens give me headaches.", ko: "화면을 보면 두통이 생긴다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have a headache", "a bad headache", "get headaches"],
+    mistake: "'두통이 있다'는 have a headache (a를 빼지 마세요).",
+    usage: "-ache는 [에이크]: stomach ache, toothache, backache.",
+  },
+  {
+    id: "fever", word: "fever", ko: "열", ipa: "/ˈfiːvər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "She has a high fever.", ko: "그녀는 열이 높다." },
+      { en: "My fever went down this morning.", ko: "오늘 아침에 열이 내렸다." },
+    ],
+    synonyms: ["temperature"], antonyms: [], collocations: ["have a fever", "high fever", "the fever goes down"],
+    mistake: "'열이 있다'는 have a fever 또는 have a temperature (I'm fever ✗).",
+    usage: "f는 윗니를 아랫입술에 대고: [피버r] (휘버 ✗).",
+  },
+  {
+    id: "cough", word: "cough", ko: "기침; 기침하다", ipa: "/kɔːf/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "I've had a cough for a week.", ko: "일주일째 기침이 나." },
+      { en: "He coughed all night.", ko: "그는 밤새 기침했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have a cough", "a dry cough", "cough medicine"],
+    mistake: "gh가 /f/ 소리입니다: [코프].",
+    usage: "콧물은 a runny nose, 재채기는 sneeze.",
+  },
+  {
+    id: "sore", word: "sore", ko: "아픈, 쑤시는", ipa: "/sɔːr/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "My legs are sore after the hike.", ko: "등산 후에 다리가 쑤신다." },
+      { en: "I have a sore throat.", ko: "목이 아파." },
+    ],
+    synonyms: ["painful", "aching"], antonyms: [], collocations: ["sore throat", "sore eyes", "sore muscles"],
+    mistake: "sore는 형용사입니다: My throat is sore. (My throat sores ✗)",
+    usage: "근육통처럼 욱신거리는 아픔에 씁니다.",
+  },
+  {
+    id: "medicine", word: "medicine", ko: "약", ipa: "/ˈmedəsən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Take this medicine three times a day.", ko: "이 약을 하루 세 번 드세요." },
+      { en: "Did you take your medicine?", ko: "약 먹었어?" },
+    ],
+    synonyms: ["medication", "pills"], antonyms: [], collocations: ["take medicine", "cold medicine", "medicine for …"],
+    mistake: "약은 '먹다(eat)'가 아니라 take: take medicine (eat medicine ✗).",
+    usage: "알약 하나는 a pill / a tablet.",
+  },
+  {
+    id: "hurt", word: "hurt", ko: "아프다; 다치게 하다", ipa: "/hɜːrt/", pos: "verb", level: "A2",
+    examples: [
+      { en: "My knee hurts.", ko: "무릎이 아파." },
+      { en: "I hurt my back yesterday.", ko: "어제 허리를 다쳤다." },
+    ],
+    synonyms: ["ache", "injure"], antonyms: [], collocations: ["it hurts", "hurt my …", "get hurt"],
+    mistake: "과거형도 hurt입니다 (hurted ✗). 아픈 부위가 주어면 3인칭 -s: My head hurts.",
+    usage: "'Where does it hurt?'는 병원에서 가장 먼저 듣는 질문입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
