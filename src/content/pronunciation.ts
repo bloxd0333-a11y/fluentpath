@@ -882,6 +882,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Add ten eggs.", ipa: "/æd ten eɡz/", ko: "계란 열 개를 넣으세요 (/æ/ + /e/ + /e/)" },
     ],
   },
+  {
+    id: "polite-intonation",
+    level: "A2",
+    title: "Polite intonation",
+    titleKo: "공손하게 들리는 억양",
+    sounds: [
+      { symbol: "↗↘ (wide)", label: "넓은 음폭: 친절하고 따뜻하게 들림 (I'd LOVE to!)" },
+      { symbol: "→ (flat)", label: "평평한 억양: 무관심하거나 화난 것처럼 들림" },
+      { symbol: "↗ (fall-rise)", label: "거절 앞의 망설임: I'd love to ↘↗ … but …" },
+      { symbol: "Would_you", label: "[우쥬]: d + y가 /dʒ/로 이어짐" },
+    ],
+    mouth:
+      "공손한 억양은 목소리의 높낮이 폭을 넓게 쓰는 것에서 시작합니다. 강세 음절에서 목소리를 평소보다 한두 음 높이 올렸다가 부드럽게 내리세요. 입꼬리를 살짝 올리고 미소를 지으며 말하면 실제로 목소리가 밝아집니다. Would you의 d와 y는 혀끝을 윗잇몸에 댔다가 떼면서 /dʒ/(쥬)로 이어 말합니다: /wʊdʒu/. like to의 k와 t는 연달아 나오므로 k를 터뜨리지 않고 바로 t로 넘어갑니다.",
+    voicing: "Would you의 /dʒ/는 유성음, I'd의 /d/도 유성음입니다. 문장 끝 please는 /z/로 부드럽게 끝내야 정중하게 들립니다. /s/로 짧게 끊으면 딱딱합니다.",
+    koreanDifficulty:
+      "한국어는 높임말 어미(-요, -습니다)로 공손함을 표현하기 때문에, 한국어 화자는 영어를 말할 때 억양을 평평하게 유지하는 경향이 있습니다. 하지만 영어에서는 단어보다 억양이 공손함을 더 많이 전달합니다. 'Would you like to come?'을 평평하게 말하면 의무적이거나 귀찮은 듯 들리고, 'Sorry, I can't.'를 평평하게 말하면 화난 것처럼 들릴 수 있습니다. 목소리의 오르내림을 과장한다는 느낌으로 연습하면 원어민에게는 자연스럽게 들립니다.",
+    stress: "초대 문장의 핵심 동사와 장소에 강세: Would you like to COME to my PARty? 수락할 때는 LOVE를 아주 강하게: I'd LOVE to! 거절할 때는 아쉬움을 담아 LOVE를 강하게 말한 뒤 but을 약하게: I'd LOVE to, but I CAN'T.",
+    linking: "Would_you → [우쥬], like_to → [라익투], I'd_love_to → [아이들러브투], Thanks_a_lot → [땡써랏], Not_at_all → [나래롤], What_are_you → [와러유].",
+    intonation: "Yes/No 의문문 초대는 끝을 올립니다: Would you like to come? ↗ 수락은 높은 곳에서 크게 내립니다: I'd love to! ↘ 거절 앞에서는 내렸다가 살짝 올려 '하지만'을 예고합니다: I'd love to ↘↗, but I'm busy ↘. 평평한 → 억양은 피하세요.",
+    examples: [
+      { word: "Would you like to come?", ipa: "/wʊdʒu ˈlaɪk tə ˈkʌm/ ↗", ko: "올래요? (끝을 올림)" },
+      { word: "I'd LOVE to!", ipa: "/aɪd ˈlʌv tuː/ ↘", ko: "좋아요! (넓게 내림)" },
+      { word: "That sounds GREAT!", ipa: "/ðæt saʊndz ˈɡreɪt/ ↘", ko: "좋네요!" },
+      { word: "I'd love to, but …", ipa: "/aɪd ˈlʌv tuː ↘↗ bət/", ko: "가고 싶은데… (망설임)" },
+      { word: "I'm AFRAID I can't.", ipa: "/aɪm əˈfreɪd aɪ ˈkænt/ ↘", ko: "유감이지만 못 가요" },
+      { word: "Thanks for ASKing.", ipa: "/θæŋks fər ˈæskɪŋ/ ↘", ko: "물어봐 줘서 고마워요" },
+      { word: "Maybe another TIME?", ipa: "/ˈmeɪbi əˈnʌðər ˈtaɪm/ ↗", ko: "다음에 할까요?" },
+      { word: "Would you like a DRINK?", ipa: "/wʊdʒu laɪk ə ˈdrɪŋk/ ↗", ko: "음료 드릴까요?" },
+      { word: "Yes, PLEASE.", ipa: "/jes ˈpliːz/ ↘", ko: "네, 주세요" },
+      { word: "No, THANK you.", ipa: "/noʊ ˈθæŋk juː/ ↘", ko: "아니요, 괜찮아요" },
+      { word: "What are you DOing on Saturday?", ipa: "/ˈwʌt ər jə ˈduːɪŋ ɑːn ˈsætərdeɪ/ ↘", ko: "토요일에 뭐 해?" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

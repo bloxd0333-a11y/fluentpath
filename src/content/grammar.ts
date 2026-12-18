@@ -2817,6 +2817,143 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "a가 있으면 '조금 있다', a가 없으면 '거의 없다'입니다. 셀 수 있으면 few, 셀 수 없으면 little.",
     },
   },
+  {
+    id: "would-you-like-to",
+    level: "A2",
+    title: "Would you like to …? (invitations)",
+    titleKo: "Would you like to …? (초대하고 답하기)",
+    concept:
+      "누군가를 정중하게 초대할 때 가장 기본이 되는 표현은 Would you like to + 동사원형?입니다: Would you like to come to my birthday party?(내 생일 파티에 올래요?) Do you want to …?보다 공손하고, 처음 만난 사람이나 직장 동료에게도 쓸 수 있습니다. 친한 친구에게는 Do you want to …?, How about …ing?, Why don't we …?처럼 더 가벼운 표현을 씁니다. 대답할 때는 수락(I'd love to!, That sounds great.)과 거절(I'd love to, but …, I'm afraid I can't.)을 구별해서 상대 기분을 배려하는 것이 중요합니다.",
+    structure: {
+      formulas: [
+        "Would you like to + 동사원형? (Would you like to join us for dinner?)",
+        "Would you like + 명사? (Would you like a drink?)",
+        "수락: I'd love to. / That sounds great. / Sure, why not?",
+        "거절: I'd love to, but I can't. / I'm afraid I'm busy. / Sorry, I have other plans.",
+      ],
+      parts: [
+        { label: "Would you like to", ko: "~할래요? (정중한 초대)" },
+        { label: "I'd love to", ko: "좋아요, 꼭 갈게요" },
+        { label: "I'm afraid …", ko: "유감이지만 … (부드러운 거절)" },
+        { label: "Maybe another time", ko: "다음에 꼭 (관계 유지)" },
+      ],
+      wordOrder: "Would + 주어 + like to + 동사원형? 대답의 I'd love to 뒤에는 동사를 반복하지 않습니다: I'd love to (come). 거절할 때는 감사 → 거절 → 이유 순서가 자연스럽습니다: Thanks for asking, but I can't. I'm working that day.",
+    },
+    explanation: [
+      {
+        heading: "Would you like to vs Do you like to",
+        body:
+          "Would you like to …?는 '~하고 싶어요? ~할래요?'라는 초대나 제안이고, Do you like to …?는 '평소에 ~하는 걸 좋아해요?'라는 취향 질문입니다. 'Would you like to go hiking on Saturday?'는 토요일에 같이 가자는 초대, 'Do you like to go hiking?'은 등산을 좋아하는지 묻는 질문입니다. 한국어 화자는 would를 빼고 'Do you like to come to my party?'라고 말하는 실수를 자주 하는데, 그러면 초대가 아니라 이상한 질문이 됩니다. 초대할 때는 반드시 Would를 쓰세요.",
+      },
+      {
+        heading: "수락하는 말",
+        body:
+          "초대를 받아들일 때는 'I'd love to!'가 가장 따뜻하고 자연스럽습니다. I'd love to 뒤에 동사를 다시 쓰지 않고 to에서 끝납니다. 'That sounds great!', 'That sounds like fun!', 'Sure, I'd be happy to.'도 좋습니다. 짧게 'Yes, I would.'라고만 하면 조금 딱딱하게 들립니다. 수락한 뒤에는 시간과 장소를 확인하는 질문을 덧붙이면 대화가 자연스럽게 이어집니다: 'I'd love to. What time does it start?', 'Great! Should I bring anything?'",
+      },
+      {
+        heading: "부드럽게 거절하는 말",
+        body:
+          "영어에서도 'No, I can't.'처럼 짧게만 거절하면 차갑게 들립니다. 부드러운 거절은 보통 세 부분으로 이루어집니다. 먼저 고마움이나 아쉬움을 표현하고(Thanks for inviting me. / I'd love to, but …), 다음에 거절하고(I'm afraid I can't make it.), 마지막으로 이유를 말합니다(I'm visiting my parents that weekend.). 끝에 'Maybe another time?'이나 'Have a great time!'을 덧붙이면 관계를 지킬 수 있습니다. I'm afraid는 '무섭다'가 아니라 '유감이지만'이라는 정중한 표현입니다.",
+      },
+      {
+        heading: "친구 사이의 가벼운 초대",
+        body:
+          "가까운 친구에게는 더 편한 표현을 씁니다. 'Do you want to grab a coffee?', 'How about going to the movies tonight?', 'Why don't we have a picnic?', 'Let's go for a walk!' How about 뒤에는 -ing나 명사가 오고, Why don't we 뒤에는 동사원형이 옵니다. 대답도 가볍게 'Sure!', 'Sounds good!', 'Sorry, I can't tonight.'처럼 합니다. 상대와의 거리에 따라 Would you like to(정중)와 Do you want to(친근)를 골라 쓰면 영어가 훨씬 자연스러워집니다.",
+      },
+    ],
+    examples: [
+      { en: "Would you like to come to my housewarming party?", ko: "우리 집들이에 올래요?", note: "정중한 초대." },
+      { en: "I'd love to! What time should I come?", ko: "좋아요! 몇 시에 가면 돼요?", note: "수락 + 확인 질문." },
+      { en: "I'd love to, but I'm afraid I'm busy that day.", ko: "가고 싶은데 아쉽게도 그날 바빠요.", note: "부드러운 거절." },
+      { en: "Would you like a cup of tea?", ko: "차 한 잔 드릴까요?", note: "Would you like + 명사." },
+      { en: "Do you want to grab lunch?", ko: "점심 먹을래?", note: "친근한 초대." },
+      { en: "Thanks for asking. Maybe another time?", ko: "물어봐 줘서 고마워. 다음에 할까?", note: "관계를 지키는 마무리." },
+    ],
+    mistakes: [
+      { wrong: "Do you like to come to my party?", right: "Would you like to come to my party?", why: "초대는 Would you like to입니다. Do you like to는 취향 질문." },
+      { wrong: "Would you like to coming?", right: "Would you like to come?", why: "to 뒤에는 동사원형이 옵니다." },
+      { wrong: "Yes, I'd love to come to come.", right: "Yes, I'd love to.", why: "I'd love to 뒤에 동사를 반복하지 않습니다." },
+      { wrong: "No. I can't.", right: "I'd love to, but I can't. I'm working that day.", why: "짧은 거절은 차갑게 들리니 아쉬움과 이유를 덧붙입니다." },
+    ],
+    comparison: {
+      title: "Would you like to vs Do you like to",
+      headers: ["Would you like to …? (초대)", "Do you like to …? (취향)"],
+      rows: [
+        { a: "Would you like to dance? (춤출래요?)", b: "Do you like to dance? (춤추는 거 좋아해요?)" },
+        { a: "대답: I'd love to. / Sorry, I can't.", b: "대답: Yes, I do. / Not really." },
+        { a: "지금·특정한 때의 제안", b: "평소의 습관·취향" },
+      ],
+      summary: "초대와 제안은 Would you like to, 평소 좋아하는지 물을 때는 Do you like to입니다.",
+    },
+  },
+  {
+    id: "present-continuous-future",
+    level: "A2",
+    title: "Present continuous for future arrangements",
+    titleKo: "미래 약속을 말하는 현재진행형",
+    concept:
+      "현재진행형(am / is / are + -ing)은 '지금 하고 있는 일'뿐 아니라 이미 정해 둔 가까운 미래의 약속과 일정도 나타냅니다: I'm meeting Jisu on Saturday.(토요일에 지수 만나기로 했어) 날짜, 시간, 상대가 정해져 있고 달력에 적어 둘 수 있는 일이라면 현재진행형이 가장 자연스럽습니다. 그래서 초대를 거절할 때 이유를 말하는 데 아주 유용합니다: Sorry, I can't. I'm having dinner with my parents on Friday. 미래를 말하지만 형태는 현재진행형이라는 점이 핵심입니다.",
+    structure: {
+      formulas: [
+        "주어 + am / is / are + 동사-ing + 미래 시간 (We're flying to Jeju next Friday.)",
+        "What are you doing + 미래 시간? (What are you doing this weekend?)",
+        "Are you doing anything + 미래 시간? (Are you doing anything tonight?)",
+        "부정: I'm not working tomorrow.",
+      ],
+      parts: [
+        { label: "am / is / are + -ing", ko: "현재진행형 형태" },
+        { label: "미래 시간 표현", ko: "tonight, tomorrow, on Saturday, next week" },
+        { label: "정해진 약속", ko: "상대·시간·장소가 정해진 일" },
+        { label: "be going to", ko: "계획·의도 (아직 예약 전)" },
+      ],
+      wordOrder: "미래 시간 표현을 꼭 함께 쓰거나 문맥으로 미래임을 알 수 있어야 합니다. 시간 표현이 없으면 '지금 하고 있다'로 들립니다: I'm meeting Tom.(지금 만나는 중?) → I'm meeting Tom tomorrow.(내일 만나기로 했어)",
+    },
+    explanation: [
+      {
+        heading: "달력에 적힌 약속",
+        body:
+          "현재진행형으로 미래를 말할 때는 '이미 준비가 끝난 약속'이라는 느낌이 있습니다. 'I'm seeing the dentist at 3 tomorrow.'는 치과 예약이 이미 되어 있다는 뜻이고, 'We're having a party on Saturday.'는 파티 날짜가 정해졌고 사람들도 초대했다는 뜻입니다. 이런 약속은 다이어리나 휴대폰 달력에 적어 둘 수 있는 일들입니다. 반대로 '언젠가 하고 싶은 일'이나 '아직 정하지 않은 계획'에는 쓰지 않습니다. 'I'm visiting Paris one day.'보다 'I want to visit Paris one day.'가 자연스럽습니다.",
+      },
+      {
+        heading: "주말 계획 묻고 답하기",
+        body:
+          "친구의 주말 계획을 물을 때는 'What are you doing this weekend?'가 가장 자연스러운 질문입니다. 'What do you do this weekend?'는 틀린 질문이 되고, 'What will you do this weekend?'는 조금 어색하게 들립니다. 대답도 현재진행형으로 합니다: 'I'm going to a concert on Saturday, and I'm visiting my grandma on Sunday.' 상대를 초대하기 전에 'Are you doing anything on Friday night?'(금요일 밤에 뭐 해?)라고 먼저 물어보면 상대가 편하게 대답할 수 있어서 좋은 대화 순서가 됩니다.",
+      },
+      {
+        heading: "be going to와의 차이",
+        body:
+          "be going to도 미래 계획을 말하지만 '마음먹은 의도'에 초점이 있습니다: 'I'm going to buy a new phone.'(새 폰을 살 생각이야) 현재진행형은 '다른 사람과 정해 둔 약속·일정'에 초점이 있습니다: 'I'm meeting Mina at 6.'(6시에 미나랑 만나기로 했어) 많은 경우 둘 다 가능하고 뜻도 비슷하지만, 시간과 상대가 확정된 약속이라면 현재진행형이 더 자연스럽습니다. will은 말하는 순간 정한 일에 씁니다: 'OK, I'll come!'(좋아, 갈게!)",
+      },
+      {
+        heading: "거절할 때의 이유로 쓰기",
+        body:
+          "초대를 거절할 때 현재진행형으로 이유를 말하면 '이미 다른 약속이 잡혀 있어서 어쩔 수 없다'는 느낌이 전해져 상대가 덜 서운합니다. 'I'd love to, but I'm working late on Thursday.', 'Sorry, I can't. We're visiting my in-laws that weekend.', 'I'm afraid I'm flying to Busan on Friday morning.' 'I don't want to'처럼 의지를 말하는 것보다 훨씬 부드럽습니다. 거절 이유를 말한 뒤 'How about next week?'처럼 다른 날을 제안하면 더욱 좋습니다.",
+      },
+    ],
+    examples: [
+      { en: "I'm meeting my friends at 7 tonight.", ko: "오늘 밤 7시에 친구들 만나기로 했어.", note: "정해진 약속." },
+      { en: "What are you doing this weekend?", ko: "이번 주말에 뭐 해?", note: "주말 계획 질문." },
+      { en: "We're having a barbecue on Sunday.", ko: "일요일에 바비큐 파티를 해.", note: "준비된 행사." },
+      { en: "Are you doing anything on Friday night?", ko: "금요일 밤에 뭐 할 거 있어?", note: "초대 전 확인." },
+      { en: "Sorry, I can't. I'm working late on Thursday.", ko: "미안, 안 돼. 목요일에 야근해.", note: "거절 이유." },
+      { en: "She isn't coming to the wedding.", ko: "그녀는 결혼식에 안 온대.", note: "부정." },
+    ],
+    mistakes: [
+      { wrong: "What do you do this weekend?", right: "What are you doing this weekend?", why: "주말 계획은 현재진행형으로 묻습니다." },
+      { wrong: "I meet my friends tomorrow.", right: "I'm meeting my friends tomorrow.", why: "정해진 미래 약속은 현재진행형이 자연스럽습니다." },
+      { wrong: "I'm meeting him.", right: "I'm meeting him on Saturday.", why: "미래 시간 표현이 없으면 '지금'으로 들립니다." },
+    ],
+    comparison: {
+      title: "현재진행형 (약속) vs be going to (의도)",
+      headers: ["현재진행형 (정해진 약속)", "be going to (마음먹은 계획)"],
+      rows: [
+        { a: "I'm meeting Jisu at 6.", b: "I'm going to call Jisu later." },
+        { a: "We're flying to Jeju on Friday. (표 예약함)", b: "We're going to visit Jeju this summer. (계획 중)" },
+        { a: "상대·시간·장소가 확정", b: "의도·결심이 중심" },
+      ],
+      summary: "달력에 적힌 약속은 현재진행형, 하려고 마음먹은 계획은 be going to가 자연스럽습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

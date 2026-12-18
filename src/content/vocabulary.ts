@@ -3216,5 +3216,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "발음은 세 음절 [레서피]: RE-ci-pe (끝 e도 소리 남).",
     usage: "a recipe for kimchi stew = 김치찌개 요리법.",
   },
+  {
+    id: "wedding", word: "wedding", ko: "결혼식", ipa: "/ˈwedɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My cousin's wedding is next Saturday.", ko: "사촌의 결혼식이 다음 주 토요일이다." },
+      { en: "They had a small wedding by the sea.", ko: "그들은 바닷가에서 작은 결혼식을 올렸다." },
+    ],
+    synonyms: ["marriage ceremony"], antonyms: [], collocations: ["go to a wedding", "wedding invitation", "wedding dress", "wedding ring"],
+    mistake: "결혼식은 wedding, 결혼 생활·제도는 marriage입니다.",
+    usage: "'결혼식에 가다'는 go to a wedding / attend a wedding.",
+  },
+  {
+    id: "celebrate", word: "celebrate", ko: "축하하다, 기념하다", ipa: "/ˈselɪbreɪt/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Let's celebrate your new job!", ko: "새 직장 축하하자!" },
+      { en: "We celebrated Chuseok with my grandparents.", ko: "조부모님과 추석을 보냈다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["celebrate a birthday", "celebrate with …", "a celebration"],
+    mistake: "'생일을 축하해'라고 사람에게 말할 때는 Happy birthday! / Congratulations!를 씁니다. celebrate는 행사를 '기념하다'.",
+    usage: "명사 celebration = 축하 행사.",
+  },
+  {
+    id: "anniversary", word: "anniversary", ko: "기념일", ipa: "/ˌænɪˈvɜːrsəri/", pos: "noun", level: "A2",
+    examples: [
+      { en: "It's our tenth wedding anniversary.", ko: "우리 결혼 10주년이야." },
+      { en: "The company is celebrating its 50th anniversary.", ko: "회사가 창립 50주년을 기념한다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["wedding anniversary", "first anniversary", "anniversary party"],
+    mistake: "강세는 셋째 음절: an-ni-VER-sa-ry.",
+    usage: "연인의 100일은 영어권 문화에 없어서 our 100th day (together)처럼 설명합니다.",
+  },
+  {
+    id: "graduation", word: "graduation", ko: "졸업, 졸업식", ipa: "/ˌɡrædʒuˈeɪʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My graduation is in February.", ko: "내 졸업식은 2월이야." },
+      { en: "Her parents came to her graduation.", ko: "그녀의 부모님이 졸업식에 오셨다." },
+    ],
+    synonyms: ["commencement (미국 대학)"], antonyms: ["entrance ceremony"], collocations: ["graduation ceremony", "graduation party", "after graduation"],
+    mistake: "강세는 -tion 바로 앞: gra-du-A-tion.",
+    usage: "동사는 graduate (from): She graduated from Yonsei.",
+  },
+  {
+    id: "guest", word: "guest", ko: "손님, 하객", ipa: "/ɡest/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We invited fifty guests to the party.", ko: "파티에 손님 50명을 초대했다." },
+      { en: "Be my guest!", ko: "편하게 하세요! (마음껏 쓰세요)" },
+    ],
+    synonyms: ["visitor"], antonyms: ["host"], collocations: ["invite guests", "wedding guests", "guest room", "guest list"],
+    mistake: "u는 소리 나지 않습니다: [게스트]. 가게 손님은 customer.",
+    usage: "초대한 사람은 host, 초대받은 사람은 guest입니다.",
+  },
+  {
+    id: "housewarming", word: "housewarming (party)", ko: "집들이", ipa: "/ˈhaʊswɔːrmɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We're having a housewarming party on Saturday.", ko: "토요일에 집들이를 해요." },
+      { en: "What should I bring to a housewarming?", ko: "집들이에 뭘 가져가야 할까?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["housewarming party", "housewarming gift"],
+    mistake: "'집들이를 하다'는 have / throw a housewarming (party).",
+    usage: "영어권에서도 집들이에 작은 선물(housewarming gift)을 가져갑니다.",
+  },
+  {
+    id: "accept", word: "accept", ko: "받아들이다, 수락하다", ipa: "/əkˈsept/", pos: "verb", level: "A2",
+    examples: [
+      { en: "She accepted the invitation.", ko: "그녀는 초대를 수락했다." },
+      { en: "We accept credit cards.", ko: "신용카드 받습니다." },
+    ],
+    synonyms: ["say yes to", "agree to"], antonyms: ["decline", "refuse", "turn down"], collocations: ["accept an invitation", "accept an offer", "accept a gift"],
+    mistake: "except(~을 제외하고)와 다릅니다: ac-CEPT /æk/ vs ex-CEPT /ɪk/.",
+    usage: "말로는 I'd love to.처럼 수락하고, accept는 주로 글이나 설명에서 씁니다.",
+  },
+  {
+    id: "decline", word: "decline", ko: "(정중히) 거절하다", ipa: "/dɪˈklaɪn/", pos: "verb", level: "A2",
+    examples: [
+      { en: "I'm sorry, but I have to decline.", ko: "죄송하지만 거절해야겠어요." },
+      { en: "He politely declined the offer.", ko: "그는 제안을 정중히 거절했다." },
+    ],
+    synonyms: ["turn down", "say no to"], antonyms: ["accept"], collocations: ["decline an invitation", "politely decline"],
+    mistake: "refuse보다 정중하고 부드러운 거절입니다.",
+    usage: "이메일·초대장 회신에서 자주 씁니다: Regretfully, I must decline.",
+  },
+  {
+    id: "available", word: "available", ko: "시간이 되는; 이용 가능한", ipa: "/əˈveɪləbəl/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Are you available on Friday evening?", ko: "금요일 저녁에 시간 돼요?" },
+      { en: "Sorry, that size isn't available.", ko: "죄송하지만 그 사이즈는 없어요." },
+    ],
+    synonyms: ["free"], antonyms: ["busy", "unavailable"], collocations: ["be available on / at …", "available for a meeting"],
+    mistake: "강세는 둘째 음절: a-VAIL-a-ble.",
+    usage: "Are you free?보다 조금 격식 있는 표현으로 직장에서 많이 씁니다.",
+  },
+  {
+    id: "unfortunately", word: "unfortunately", ko: "안타깝게도, 유감스럽게도", ipa: "/ʌnˈfɔːrtʃənətli/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "Unfortunately, I can't come to your party.", ko: "안타깝게도 네 파티에 못 가." },
+      { en: "Unfortunately, the concert was cancelled.", ko: "아쉽게도 콘서트가 취소됐다." },
+    ],
+    synonyms: ["sadly", "I'm afraid"], antonyms: ["fortunately", "luckily"], collocations: ["Unfortunately, …"],
+    mistake: "철자: un + fortunate + ly. 강세는 FOR.",
+    usage: "나쁜 소식이나 거절 앞에 붙이면 부드러워집니다.",
+  },
+  {
+    id: "invitation", word: "invitation", ko: "초대, 초대장", ipa: "/ˌɪnvɪˈteɪʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Thanks for the invitation!", ko: "초대해 줘서 고마워!" },
+      { en: "We sent the wedding invitations last week.", ko: "지난주에 청첩장을 보냈다." },
+    ],
+    synonyms: ["invite (구어)"], antonyms: [], collocations: ["accept / decline an invitation", "wedding invitation", "send an invitation"],
+    mistake: "동사는 invite, 명사는 invitation. 강세는 in-vi-TA-tion.",
+    usage: "구어에서는 invite를 명사로 쓰기도 합니다: Thanks for the invite!",
+  },
+  {
+    id: "bring", word: "bring", ko: "가져오다, 데려오다", ipa: "/brɪŋ/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Should I bring anything?", ko: "뭐 가져갈까요?" },
+      { en: "You can bring a friend.", ko: "친구 데려와도 돼." },
+    ],
+    synonyms: [], antonyms: ["take (가져가다)"], collocations: ["bring a gift", "bring a friend", "bring something to …"],
+    mistake: "과거형은 brought /brɔːt/ (bringed ✗).",
+    usage: "초대받았을 때 Should I bring anything?(뭐 가져갈까요?)은 꼭 알아 둘 표현입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
