@@ -3090,6 +3090,211 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "두 사건이 차례로 일어나면 둘 다 과거형, 진행 중인 일 도중에 끼어들면 과거진행형 + when입니다.",
     },
   },
+  {
+    id: "pp-ever-never",
+    level: "A2",
+    title: "Present perfect: ever and never",
+    titleKo: "현재완료로 경험 말하기 (ever / never)",
+    concept:
+      "'~해 본 적 있어?'처럼 살면서 한 번이라도 경험했는지를 물을 때 영어는 현재완료(have / has + 과거분사)를 씁니다: Have you ever eaten sannakji?(산낙지 먹어 본 적 있어?) 여기서 ever는 '지금까지 살면서 한 번이라도'라는 뜻입니다. 대답은 Yes, I have. / No, I haven't.이고, '한 번도 ~한 적 없다'는 never를 씁니다: I've never been to Japan. 언제 했는지는 중요하지 않고, 지금까지의 인생 전체에서 그런 경험이 있는지가 핵심입니다.",
+    structure: {
+      formulas: [
+        "Have / Has + 주어 + ever + 과거분사? (Have you ever tried surfing?)",
+        "Yes, I have. / No, I haven't. (짧은 대답)",
+        "주어 + have / has + never + 과거분사 (I've never seen snow.)",
+        "주어 + have / has + 과거분사 + 횟수 (She's been to Jeju three times.)",
+      ],
+      parts: [
+        { label: "have / has", ko: "I/you/we/they는 have, he/she/it은 has" },
+        { label: "ever", ko: "의문문: 지금까지 한 번이라도" },
+        { label: "never", ko: "평서문: 한 번도 ~ 않다 (not과 함께 쓰지 않음)" },
+        { label: "과거분사", ko: "eaten, seen, been, done, tried …" },
+      ],
+      wordOrder: "ever와 never는 have / has와 과거분사 사이에 둡니다: Have you ever been …? / I have never been … 축약형: I've, you've, she's, he's, we've, they've, haven't, hasn't.",
+    },
+    explanation: [
+      {
+        heading: "인생 경험은 현재완료",
+        body:
+          "'유럽에 가 본 적 있어요?'를 영어로 'Did you go to Europe?'라고 하면 '(특정한 그때) 유럽에 갔어요?'라는 뜻이 되어 상대가 '언제 말이에요?'라고 되물을 수 있습니다. 인생 전체에서의 경험을 물을 때는 현재완료를 써서 'Have you ever been to Europe?'이라고 합니다. 현재완료는 '과거의 일이 지금의 나에게 경험으로 남아 있다'는 관점입니다. 그래서 자기소개나 취미 대화에서 'I've been to ten countries.', 'I've tried bungee jumping once.'처럼 아주 자주 씁니다.",
+      },
+      {
+        heading: "ever와 never",
+        body:
+          "ever는 주로 의문문에서 '한 번이라도'라는 뜻으로 씁니다: 'Have you ever met a famous person?' 평서문에서 '한 번도 없다'라고 할 때는 never를 씁니다: 'I've never met a famous person.' never 자체가 부정이므로 not과 함께 쓰지 않습니다(I haven't never ✗). 반대로 'I haven't ever …'는 가능하지만 never가 더 자연스럽습니다. 짧은 대답에서는 과거분사를 반복하지 않고 'Yes, I have.', 'No, I haven't.', 'No, never.'라고 합니다. 'Yes, I have ever.'처럼 ever를 붙이지 않습니다.",
+      },
+      {
+        heading: "have와 has, 그리고 축약",
+        body:
+          "주어가 he, she, it, 또는 단수 명사이면 has를 씁니다: 'Has your brother ever lived abroad?', 'My mom has never driven a car.' 말할 때는 거의 항상 축약형을 씁니다: I've, you've, we've, they've, she's, he's. 주의할 점은 she's가 she is의 축약일 수도, she has의 축약일 수도 있다는 것입니다. 뒤에 과거분사(been, seen)가 오면 has, -ing나 형용사가 오면 is입니다: 'She's been to London.'(has) / 'She's going to London.'(is)",
+      },
+      {
+        heading: "횟수 말하기",
+        body:
+          "경험한 횟수는 once(한 번), twice(두 번), three times(세 번), many times(여러 번)로 말하고 문장 끝에 둡니다: 'I've been to Busan twice.', 'He's seen that movie five times!' 질문은 'How many times have you been to Jeju?'입니다. 횟수 표현은 현재완료와 아주 잘 어울리지만, 특정 과거 시점(last year, in 2019)은 현재완료와 함께 쓸 수 없다는 점을 꼭 기억하세요. 'I've been to Jeju last year.'는 틀린 문장입니다. 그 규칙은 다음 레슨에서 자세히 다룹니다.",
+      },
+    ],
+    examples: [
+      { en: "Have you ever been to Japan?", ko: "일본에 가 본 적 있어?", note: "경험 질문." },
+      { en: "Yes, I have. I've been there twice.", ko: "응, 있어. 두 번 가 봤어.", note: "짧은 대답 + 횟수." },
+      { en: "I've never eaten durian.", ko: "두리안을 한 번도 안 먹어 봤어.", note: "never." },
+      { en: "Has your sister ever lived alone?", ko: "언니는 혼자 살아 본 적 있어?", note: "3인칭 has." },
+      { en: "She's never seen the sea.", ko: "그녀는 바다를 본 적이 없다.", note: "she's = she has." },
+      { en: "We've tried Indian food many times.", ko: "우리는 인도 음식을 여러 번 먹어 봤다.", note: "many times." },
+    ],
+    mistakes: [
+      { wrong: "Did you ever go to Europe?", right: "Have you ever been to Europe?", why: "인생 경험은 현재완료로 묻습니다." },
+      { wrong: "I haven't never tried it.", right: "I've never tried it.", why: "never는 이미 부정이라 not과 함께 쓰지 않습니다." },
+      { wrong: "Have you ever eat sushi?", right: "Have you ever eaten sushi?", why: "have 뒤에는 과거분사(eaten)가 옵니다." },
+      { wrong: "She have been to Paris.", right: "She has been to Paris.", why: "3인칭 단수에는 has입니다." },
+    ],
+    comparison: {
+      title: "Have you ever …? vs Did you …?",
+      headers: ["Have you ever …? (인생 경험)", "Did you …? (특정 과거)"],
+      rows: [
+        { a: "Have you ever been to Jeju?", b: "Did you go to Jeju last summer?" },
+        { a: "Yes, I have. / No, I haven't.", b: "Yes, I did. / No, I didn't." },
+        { a: "언제인지 중요하지 않음", b: "특정한 때를 묻거나 말함" },
+      ],
+      summary: "살면서 한 번이라도 해 봤는지는 현재완료, 특정한 과거 시점의 일은 과거시제입니다.",
+    },
+  },
+  {
+    id: "experience-vs-past",
+    level: "A2",
+    title: "Present perfect vs past simple (experiences)",
+    titleKo: "경험의 현재완료 vs 구체적인 과거시제",
+    concept:
+      "경험에 대한 대화는 보통 두 단계로 진행됩니다. 먼저 현재완료로 '해 본 적이 있는지'를 묻고 답한 뒤, 이야기가 구체적인 과거로 넘어가면 과거시제로 바꿉니다. A: Have you ever been to Japan? B: Yes, I have. A: When did you go? B: I went there in 2022. It was amazing. 첫 대답까지는 '경험 유무'라서 현재완료, When / Where / Who with / How was it처럼 구체적인 내용을 묻는 순간부터는 특정 과거의 일이라서 과거시제입니다. 이 전환이 자연스러운 영어 대화의 핵심입니다.",
+    structure: {
+      formulas: [
+        "경험 유무: Have you ever + 과거분사? → Yes, I have.",
+        "구체적 내용: When / Where / How did you …? → I + 과거형 …",
+        "특정 시간 표현(yesterday, last year, in 2020, ago) → 과거시제만",
+        "횟수·경험(ever, never, once, twice) → 현재완료",
+      ],
+      parts: [
+        { label: "현재완료", ko: "언제인지 말하지 않는 경험" },
+        { label: "과거시제", ko: "언제·어디서·어땠는지 구체적인 사건" },
+        { label: "시간 표현", ko: "시제를 고르는 결정적 힌트" },
+        { label: "It was …", ko: "경험의 감상은 과거시제" },
+      ],
+      wordOrder: "특정 과거 시간 표현은 현재완료와 함께 쓸 수 없습니다: I've been there last year ✗ → I went there last year ✓. 반대로 ever / never는 과거시제보다 현재완료와 어울립니다.",
+    },
+    explanation: [
+      {
+        heading: "대화의 흐름: 현재완료 → 과거시제",
+        body:
+          "영어 원어민의 경험 대화를 들어 보면 거의 항상 같은 흐름이 나옵니다. 'Have you ever tried skydiving?' 'Yes, I have!' 'Really? When did you do it?' 'I did it in Australia two years ago. I was so scared, but it was amazing.' 첫 질문과 대답은 인생 경험이라서 현재완료, 그 뒤의 When did you …?부터는 '호주에서, 2년 전에'라는 특정한 사건이 되므로 과거시제입니다. 한 번 과거시제로 넘어가면 그 경험에 관한 이야기는 계속 과거시제로 이어집니다.",
+      },
+      {
+        heading: "시간 표현이 시제를 정한다",
+        body:
+          "yesterday, last week, in 2019, two years ago, when I was a child처럼 '언제'인지 분명한 시간 표현은 과거시제와만 쓸 수 있습니다. 'I have visited Gyeongju last year.'는 틀린 문장이고 'I visited Gyeongju last year.'가 맞습니다. 한국어 화자는 '가 봤다'라는 한국어 때문에 현재완료를 쓰고 싶어지지만, 영어에서는 시간 표현이 붙는 순간 과거시제가 됩니다. 반대로 시간 표현 없이 '경험이 있다'는 사실만 말할 때는 현재완료를 씁니다: 'I've visited Gyeongju.'",
+      },
+      {
+        heading: "감상과 세부 내용도 과거시제",
+        body:
+          "경험이 어땠는지 말할 때도 그 경험은 과거의 특정 사건이므로 과거시제를 씁니다: 'It was delicious.', 'The people were very kind.', 'I didn't like the food.' 'How was it?'(어땠어?)라는 질문 자체가 과거시제입니다. 그래서 경험 대화에서 현재완료는 보통 첫 한두 문장에만 나오고, 나머지는 과거시제로 채워집니다. 글로 쓸 때도 'I've been to Vietnam. I went there with my family in 2023. We ate pho every day.'처럼 흐름을 만들면 자연스럽습니다.",
+      },
+      {
+        heading: "자주 하는 실수 바로잡기",
+        body:
+          "첫째, 경험 질문에 과거시제로 대답하는 실수: 'Have you ever been to China?' 'Yes, I went.'보다 'Yes, I have. I went there in 2018.'이 자연스럽습니다. 둘째, ago와 현재완료를 함께 쓰는 실수: 'I've seen him two days ago ✗' → 'I saw him two days ago.' 셋째, When으로 시작하는 질문에 현재완료를 쓰는 실수: 'When have you been there? ✗' → 'When did you go there?' When은 특정 시점을 묻기 때문에 항상 과거시제와 함께 씁니다.",
+      },
+    ],
+    examples: [
+      { en: "Have you ever been to Vietnam? Yes, I went there last spring.", ko: "베트남 가 봤어? 응, 작년 봄에 갔어.", note: "현재완료 → 과거." },
+      { en: "When did you go?", ko: "언제 갔어?", note: "When은 과거시제." },
+      { en: "I've tried surfing. I tried it in Yangyang in 2022.", ko: "서핑 해 봤어. 2022년에 양양에서 했어.", note: "경험 → 구체적 사건." },
+      { en: "How was it? It was hard, but fun.", ko: "어땠어? 어려웠지만 재밌었어.", note: "감상은 과거." },
+      { en: "I saw that movie two weeks ago.", ko: "그 영화 2주 전에 봤어.", note: "ago = 과거시제." },
+      { en: "She's never been on a plane.", ko: "그녀는 비행기를 타 본 적이 없다.", note: "never = 현재완료." },
+    ],
+    mistakes: [
+      { wrong: "I have been to Jeju last year.", right: "I went to Jeju last year.", why: "last year 같은 특정 시간은 과거시제입니다." },
+      { wrong: "When have you visited London?", right: "When did you visit London?", why: "When 질문은 과거시제입니다." },
+      { wrong: "I've met her three days ago.", right: "I met her three days ago.", why: "ago는 현재완료와 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "현재완료 vs 과거시제",
+      headers: ["현재완료 (경험 유무)", "과거시제 (구체적 사건)"],
+      rows: [
+        { a: "I've been to Paris.", b: "I went to Paris in 2021." },
+        { a: "Have you ever …?", b: "When / Where / How did you …?" },
+        { a: "ever, never, once, twice", b: "yesterday, last …, ago, in 2020" },
+      ],
+      summary: "경험이 있는지는 현재완료로 말하고, 언제·어디서·어땠는지 구체적으로 말할 때는 과거시제로 바꿉니다.",
+    },
+  },
+  {
+    id: "been-gone",
+    level: "A2",
+    title: "been vs gone",
+    titleKo: "been과 gone의 차이",
+    concept:
+      "go의 과거분사는 gone이지만, 경험을 말할 때는 been을 씁니다. He has been to Paris.는 '파리에 가 본 적이 있다(그리고 지금은 돌아왔다)'는 뜻이고, He has gone to Paris.는 '파리에 갔다(그래서 지금 여기 없다)'는 뜻입니다. been은 '갔다가 돌아온 왕복', gone은 '가서 아직 거기 있는 편도'라고 생각하면 쉽습니다. 친구를 찾는 사람에게 'She's gone to the bank.'라고 하면 '은행 가서 지금 없어'라는 뜻이 됩니다.",
+    structure: {
+      formulas: [
+        "have / has been to + 장소 (가 본 적 있다, 다녀왔다)",
+        "have / has gone to + 장소 (가 버렸다, 지금 거기 있다)",
+        "Where have you been? (어디 갔다 왔어?)",
+        "Where has he gone? (그는 어디 갔어? 지금 없음)",
+      ],
+      parts: [
+        { label: "been to", ko: "왕복: 갔다가 돌아옴 / 경험" },
+        { label: "gone to", ko: "편도: 가서 지금 없음" },
+        { label: "I've gone ✗", ko: "말하는 나는 여기 있으므로 보통 쓰지 않음" },
+        { label: "been + to", ko: "장소 앞에 to (been in은 머무름)" },
+      ],
+      wordOrder: "been / gone 뒤에는 to + 장소가 옵니다: She's been to Japan. home, there, here 앞에는 to를 쓰지 않습니다: He's gone home. / I've been there.",
+    },
+    explanation: [
+      {
+        heading: "왕복 been, 편도 gone",
+        body:
+          "'I've been to Japan three times.'는 일본에 세 번 다녀왔다는 경험입니다. 지금 나는 한국에 있습니다. 반면 'Minho has gone to Japan.'은 민호가 일본으로 떠났고 지금 일본에 있다는 뜻입니다. 그래서 민호를 찾는 사람에게 'He's gone to Japan. He's coming back next month.'라고 말할 수 있습니다. 같은 '갔다'라도 지금 돌아와 있으면 been, 아직 거기 있으면 gone입니다. 경험(ever, never, 횟수)과 함께 쓸 때는 거의 항상 been입니다.",
+      },
+      {
+        heading: "왜 I've gone은 어색한가",
+        body:
+          "'I've gone to the store.'는 '나는 가게에 가서 지금 여기 없다'는 뜻인데, 말하고 있는 나는 여기 있으므로 논리적으로 어색합니다. 그래서 일상 대화에서 I've gone은 거의 쓰지 않습니다. 대신 메모나 문자에서는 가능합니다: 'Mom, I've gone to the gym. Back at 8.'(엄마, 헬스장 갔어요. 8시에 와요) 이때는 메모를 읽는 순간 내가 그곳에 없기 때문입니다. 대화에서는 'I'm going to the store.'(가는 중이야/갈 거야)나 'I went to the store.'를 씁니다.",
+      },
+      {
+        heading: "Where have you been?",
+        body:
+          "오랜만에 만난 친구나 늦게 들어온 사람에게 'Where have you been?'이라고 하면 '어디 갔다 왔어? 어디 있었어?'라는 뜻입니다. 상대가 이미 돌아와 내 앞에 있으니 been입니다. 반대로 누군가가 사라져서 찾을 때는 'Where has she gone?'(그녀 어디 갔어?)이라고 합니다. 'I've been to the bank.'(은행 다녀왔어)는 방금 돌아왔다는 뜻으로도 쓰입니다. 일상에서 아주 자주 듣는 표현이니 상황과 함께 익혀 두세요.",
+      },
+      {
+        heading: "to, in, home",
+        body:
+          "been과 gone 뒤의 장소 앞에는 보통 to를 씁니다: been to Busan, gone to work. 하지만 home, there, here, abroad 앞에는 to를 쓰지 않습니다: 'He's gone home.', 'Have you been there?', 'She's never been abroad.' 또 been in은 '~에 (계속) 있었다, 머물렀다'는 다른 뜻입니다: 'I've been in Seoul for five years.'(서울에서 5년째 살고 있다) 경험을 말할 때는 been to, 머문 기간을 말할 때는 been in이라고 구별하세요.",
+      },
+    ],
+    examples: [
+      { en: "I've been to Jeju twice.", ko: "제주에 두 번 가 봤어.", note: "경험 (왕복)." },
+      { en: "Jisu isn't here. She's gone to the post office.", ko: "지수 여기 없어. 우체국 갔어.", note: "지금 없음 (편도)." },
+      { en: "Where have you been? I called you three times!", ko: "어디 갔다 왔어? 세 번이나 전화했잖아!", note: "돌아온 사람에게." },
+      { en: "Has he gone home already?", ko: "그 사람 벌써 집에 갔어?", note: "home 앞에 to 없음." },
+      { en: "We've never been abroad.", ko: "우리는 해외에 가 본 적이 없다.", note: "abroad 앞에 to 없음." },
+      { en: "Mom, I've gone to the library. Back at 6.", ko: "엄마, 도서관 갔어요. 6시에 와요.", note: "메모의 I've gone." },
+    ],
+    mistakes: [
+      { wrong: "I've gone to London three times.", right: "I've been to London three times.", why: "경험(횟수)은 been입니다." },
+      { wrong: "He's been to the bank. He'll be back soon.", right: "He's gone to the bank. He'll be back soon.", why: "아직 돌아오지 않았으면 gone입니다." },
+      { wrong: "She's gone to home.", right: "She's gone home.", why: "home 앞에는 to를 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "been vs gone",
+      headers: ["been (갔다 왔음)", "gone (가서 없음)"],
+      rows: [
+        { a: "She's been to the gym. (지금 돌아옴)", b: "She's gone to the gym. (지금 헬스장에 있음)" },
+        { a: "Where have you been?", b: "Where has he gone?" },
+        { a: "경험: I've been to Japan.", b: "부재: He's gone to Japan." },
+      ],
+      summary: "돌아왔거나 경험을 말하면 been, 떠나서 아직 거기 있으면 gone입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

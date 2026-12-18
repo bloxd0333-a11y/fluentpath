@@ -3456,5 +3456,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "철자: dis + appoint (s 하나, p 두 개). 사람은 disappointed, 일은 disappointing.",
     usage: "I'm disappointed in you.(너에게 실망했어)는 꽤 강한 말입니다.",
   },
+  {
+    id: "skydiving", word: "skydiving", ko: "스카이다이빙", ipa: "/ˈskaɪdaɪvɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Have you ever been skydiving?", ko: "스카이다이빙 해 본 적 있어?" },
+      { en: "Skydiving is on my bucket list.", ko: "스카이다이빙은 내 버킷리스트에 있어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["go skydiving", "try skydiving", "bungee jumping", "scuba diving"],
+    mistake: "'스카이다이빙을 하다'는 go skydiving (do skydiving보다 자연스러움).",
+    usage: "go + -ing 활동: go skiing, go surfing, go camping.",
+  },
+  {
+    id: "taste", word: "taste", ko: "맛보다; 맛이 나다; 맛", ipa: "/teɪst/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "Have you ever tasted durian?", ko: "두리안 맛본 적 있어?" },
+      { en: "This soup tastes amazing.", ko: "이 수프 맛이 끝내줘." },
+    ],
+    synonyms: ["try (음식을 먹어 보다)"], antonyms: [], collocations: ["taste good / bad", "taste like …", "a strange taste"],
+    mistake: "'맛이 ~하다'는 taste + 형용사: It tastes good (It tastes well ✗).",
+    usage: "음식을 처음 먹어 볼 때는 try가 더 일상적입니다: Try this!",
+  },
+  {
+    id: "once", word: "once", ko: "한 번; 예전에 한때", ipa: "/wʌns/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "I've been to Japan once.", ko: "일본에 한 번 가 봤어." },
+      { en: "I go swimming once a week.", ko: "일주일에 한 번 수영하러 가." },
+    ],
+    synonyms: ["one time"], antonyms: [], collocations: ["once a week", "at once (즉시)", "once upon a time"],
+    mistake: "발음은 [원스] /wʌns/: o로 시작하지만 /w/ 소리입니다.",
+    usage: "한 번 once, 두 번 twice, 세 번부터 three times.",
+  },
+  {
+    id: "twice", word: "twice", ko: "두 번", ipa: "/twaɪs/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "She's seen that movie twice.", ko: "그녀는 그 영화를 두 번 봤다." },
+      { en: "I check my email twice a day.", ko: "나는 하루에 두 번 이메일을 확인한다." },
+    ],
+    synonyms: ["two times"], antonyms: [], collocations: ["twice a day / week", "think twice"],
+    mistake: "two times도 틀리지 않지만 twice가 훨씬 자연스럽습니다.",
+    usage: "think twice = 다시 한번 생각하다, 신중하다.",
+  },
+  {
+    id: "ever", word: "ever", ko: "(지금까지) 한 번이라도", ipa: "/ˈevər/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "Have you ever met a celebrity?", ko: "연예인 만나 본 적 있어?" },
+      { en: "It's the best pizza I've ever eaten.", ko: "내가 먹어 본 피자 중 최고야." },
+    ],
+    synonyms: [], antonyms: ["never"], collocations: ["Have you ever …?", "the best … I've ever …", "ever since"],
+    mistake: "대답에 ever를 붙이지 않습니다: Yes, I have (Yes, I have ever ✗).",
+    usage: "최상급과 함께: the most beautiful place I've ever seen.",
+  },
+  {
+    id: "bucket-list", word: "bucket list", ko: "버킷리스트 (죽기 전에 해 보고 싶은 일 목록)", ipa: "/ˈbʌkɪt lɪst/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Seeing the northern lights is on my bucket list.", ko: "오로라 보기가 내 버킷리스트에 있어." },
+      { en: "What's on your bucket list?", ko: "네 버킷리스트에는 뭐가 있어?" },
+    ],
+    synonyms: ["wish list"], antonyms: [], collocations: ["on my bucket list", "tick off / cross off (목록에서 지우다)"],
+    mistake: "'버킷리스트에 있다'는 be on my bucket list (in ✗).",
+    usage: "목록에서 하나를 이루면 tick it off my bucket list라고 합니다.",
+  },
+  {
+    id: "been", word: "been", ko: "be의 과거분사 (가 본 적 있다)", ipa: "/bɪn/, /biːn/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "I've been to Busan many times.", ko: "부산에 여러 번 가 봤어." },
+      { en: "Where have you been?", ko: "어디 갔다 왔어?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have been to …", "have never been", "Where have you been?"],
+    mistake: "경험의 '가 봤다'는 gone이 아니라 been: I've been to Paris.",
+    usage: "be – was/were – been. 문장 속에서는 약하게 [빈].",
+  },
+  {
+    id: "done", word: "done", ko: "do의 과거분사 (해 봤다)", ipa: "/dʌn/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "Have you ever done yoga?", ko: "요가 해 본 적 있어?" },
+      { en: "I've done my homework.", ko: "숙제 다 했어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have done …", "Well done!", "be done (끝나다)"],
+    mistake: "do – did – done: I've did ✗ → I've done.",
+    usage: "Well done! = 잘했어! / I'm done. = 다 끝났어.",
+  },
+  {
+    id: "seen", word: "seen", ko: "see의 과거분사 (본 적 있다)", ipa: "/siːn/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "Have you seen this movie?", ko: "이 영화 봤어?" },
+      { en: "I've never seen a real tiger.", ko: "진짜 호랑이를 본 적이 없어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have seen …", "have never seen", "Have you seen my keys?"],
+    mistake: "see – saw – seen: I've saw ✗ → I've seen.",
+    usage: "Have you seen my phone?(내 폰 봤어?)은 물건을 찾을 때 자주 씁니다.",
+  },
+  {
+    id: "eaten", word: "eaten", ko: "eat의 과거분사 (먹어 본 적 있다)", ipa: "/ˈiːtən/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "Have you ever eaten raw fish?", ko: "회 먹어 본 적 있어?" },
+      { en: "I've already eaten, thanks.", ko: "이미 먹었어, 고마워." },
+    ],
+    synonyms: ["tried"], antonyms: [], collocations: ["have eaten …", "have never eaten", "have already eaten"],
+    mistake: "eat – ate – eaten: I've ate ✗ → I've eaten.",
+    usage: "발음은 [이튼]: t 뒤 모음이 약해져 /ˈiːtən/.",
+  },
+  {
+    id: "written", word: "written", ko: "write의 과거분사 (써 본 적 있다)", ipa: "/ˈrɪtən/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "Have you ever written a poem?", ko: "시를 써 본 적 있어?" },
+      { en: "She's written three books.", ko: "그녀는 책을 세 권 썼다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have written …", "a written test"],
+    mistake: "t를 두 번 씁니다: written (writen ✗). w는 묵음 [리튼].",
+    usage: "write – wrote – written.",
+  },
+  {
+    id: "flown", word: "flown", ko: "fly의 과거분사 (비행기를 타 본 적 있다)", ipa: "/floʊn/", pos: "past participle", level: "A2",
+    examples: [
+      { en: "Have you ever flown in business class?", ko: "비즈니스석 타 본 적 있어?" },
+      { en: "I've never flown a drone.", ko: "드론을 날려 본 적이 없어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have flown to …", "have never flown"],
+    mistake: "fly – flew – flown: I've flew ✗ → I've flown.",
+    usage: "'비행기를 타 봤다'는 have flown 또는 have been on a plane.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -948,6 +948,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Then / I REALized //", ipa: "/ðen ↗ | aɪ ˈriːəlaɪzd ↘/", ko: "그때 / 깨달았다" },
     ],
   },
+  {
+    id: "pp-contractions",
+    level: "A2",
+    title: "Contractions: I've, she's, haven't",
+    titleKo: "축약형 발음: I've, she's, haven't",
+    sounds: [
+      { symbol: "/aɪv/", label: "I've: 끝의 /v/를 살짝 남김 (I've been)" },
+      { symbol: "/ʃiːz/", label: "she's: has의 축약, 끝 /z/ 유성음" },
+      { symbol: "/ˈhævənt/", label: "haven't: 강하게, t는 거의 안 들림" },
+      { symbol: "/bɪn/", label: "been의 약형: [빈] (강형 /biːn/)" },
+    ],
+    mouth:
+      "I've의 /v/는 윗니를 아랫입술 안쪽에 가볍게 대고 목을 울리며 짧게 냅니다. 한국어에는 /v/가 없어서 생략하기 쉬운데, 그러면 I've been이 I been처럼 들려 문법이 틀린 것처럼 들립니다. she's, he's의 /z/는 혀끝을 윗잇몸 가까이 두고 벌처럼 '즈' 소리를 냅니다. haven't는 HAV에 강세를 두고, -n't는 혀끝을 윗잇몸에 붙인 채 /n/을 내고 t는 터뜨리지 않고 멈춥니다.",
+    voicing: "I've의 /v/, she's의 /z/, been의 /b/와 /n/은 모두 유성음입니다. 축약형의 끝소리가 다음 단어와 이어질 때도 목의 울림을 유지하세요: I've_eaten → [아이비튼]. haven't의 /t/는 무성음이지만 거의 들리지 않습니다.",
+    koreanDifficulty:
+      "한국어 화자는 축약형을 쓰지 않고 I have, she has를 또박또박 말하거나, 축약형을 쓰더라도 끝의 /v/, /z/를 빼서 I been, she been처럼 말하는 경우가 많습니다. 원어민은 일상 대화에서 거의 항상 축약형을 쓰기 때문에, 축약하지 않으면 강조하는 것처럼 들립니다(I HAVE been there! = 진짜 가 봤다니까!). 또 듣기에서 I've와 I, she's와 she를 구별하지 못하면 현재완료 문장을 놓치게 됩니다.",
+    stress: "축약형(I've, she's)은 약하게, 뒤의 과거분사와 내용어에 강세를 둡니다: I've BEEN to JAPan. 부정 축약 haven't, hasn't, never는 강하게: I've NEVer TRIED it. / I HAVen't SEEN it. 짧은 대답의 have는 강형: Yes, I HAVE.",
+    linking: "I've_eaten → [아이비튼], she's_already → [쉬졸레디], we've_ever → [위비버], haven't_ever → [해븐테버], been_to → [빈투].",
+    intonation: "Have you ever …? 질문은 끝을 올립니다 ↗: Have you ever been to Jeju? ↗ 대답 Yes, I have. / No, I haven't.는 내립니다 ↘. 놀람을 나타낼 때는 크게 올립니다: You've NEVer seen snow?! ↗↗",
+    examples: [
+      { word: "I've been there.", ipa: "/aɪv bɪn ðer/", ko: "거기 가 봤어" },
+      { word: "She's never tried it.", ipa: "/ʃiz ˈnevər ˈtraɪd ɪt/", ko: "그녀는 그걸 해 본 적 없어" },
+      { word: "He's seen it twice.", ipa: "/hiz ˈsiːn ɪt ˈtwaɪs/", ko: "그는 그걸 두 번 봤어" },
+      { word: "We've eaten here before.", ipa: "/wiv ˈiːtən hɪr bɪˈfɔːr/", ko: "우리 여기서 먹어 본 적 있어" },
+      { word: "They've gone home.", ipa: "/ðeɪv ɡɔːn ˈhoʊm/", ko: "그들은 집에 갔어" },
+      { word: "I haven't.", ipa: "/aɪ ˈhævənt/", ko: "안 해 봤어" },
+      { word: "She hasn't.", ipa: "/ʃi ˈhæzənt/", ko: "그녀는 안 해 봤어" },
+      { word: "Yes, I have.", ipa: "/jes aɪ ˈhæv/", ko: "응, 해 봤어 (강형)" },
+      { word: "Have you ever been …?", ipa: "/həv jə ˈevər bɪn/ ↗", ko: "~에 가 본 적 있어?" },
+      { word: "You've never seen snow?", ipa: "/juv ˈnevər siːn ˈsnoʊ/ ↗↗", ko: "눈을 한 번도 못 봤다고?" },
+      { word: "I've done it once.", ipa: "/aɪv ˈdʌn ɪt ˈwʌns/", ko: "한 번 해 봤어" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
