@@ -915,6 +915,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "What are you DOing on Saturday?", ipa: "/ˈwʌt ər jə ˈduːɪŋ ɑːn ˈsætərdeɪ/ ↘", ko: "토요일에 뭐 해?" },
     ],
   },
+  {
+    id: "storytelling-rhythm",
+    level: "A2",
+    title: "Storytelling rhythm: thought groups and pauses",
+    titleKo: "이야기의 리듬: 의미 단위와 쉼",
+    sounds: [
+      { symbol: "/", label: "짧은 쉼: 의미 단위(thought group) 사이" },
+      { symbol: "//", label: "긴 쉼: 문장 사이, 긴장감을 만들 때" },
+      { symbol: "↗", label: "이야기가 이어짐: 단위 끝을 살짝 올림" },
+      { symbol: "↘", label: "끝남: 문장·이야기 끝에서 내림" },
+    ],
+    mouth:
+      "이야기를 할 때는 한 번의 숨에 한 의미 단위(보통 2~5단어)를 말합니다: One day / I was walking home //. 각 단위 안에서는 단어를 끊지 않고 이어 말하고, 단위 사이에서 아주 짧게 쉽니다. 쉼에서는 입을 닫고 코로 짧게 숨을 들이쉬면 다음 단위를 힘 있게 시작할 수 있습니다. 각 단위에는 가장 중요한 단어 하나에 핵심 강세(focus)가 있고, 그 단어에서 입을 크게 벌리고 음을 높입니다.",
+    voicing: "쉼 바로 앞 단어의 끝소리는 조금 길어집니다: One DAY_ / I was WALKing HOME_. 끝 자음이 유성음(/d/, /m/, /n/)이면 목의 울림을 조금 더 유지하세요. 이것이 '다음 말이 이어진다'는 신호가 됩니다.",
+    koreanDifficulty:
+      "한국어 화자는 영어를 말할 때 단어마다 끊어 읽거나(One / day / I / was …), 반대로 숨이 찰 때까지 쉬지 않고 이어 말하는 경향이 있습니다. 둘 다 듣는 사람이 이야기의 구조를 따라가기 어렵게 만듭니다. 또 문장마다 끝을 똑같이 내리면 이야기가 계속 끝나는 것처럼 들립니다. 의미 단위로 묶어 말하고, 이야기가 이어질 때는 살짝 올리며, Suddenly 같은 중요한 순간 앞에서 일부러 한 박자 쉬는 연습을 하면 훨씬 생생한 이야기가 됩니다.",
+    stress: "각 의미 단위의 마지막 내용어에 핵심 강세가 오는 경우가 많습니다: One DAY / I was walking HOME / when I saw a DOG //. 감정을 나타내는 단어(SCARED, AMAZING)와 반전 표현(SUDDENLY, In the END)에는 특히 강한 강세를 둡니다.",
+    linking: "One_day → [워네이], walked_into → [웍틴투], picked_it_up → [픽티럽], ran_away → [래너웨이], in_the_end → [이너디엔드], after_that → [애프터댓].",
+    intonation: "이야기가 계속될 때는 의미 단위 끝을 살짝 올립니다 ↗: When I got home ↗ / the door was open ↗ //. 문장이 끝날 때는 내리고 ↘, 마지막 결말 문장은 더 낮게 천천히 내려 이야기가 끝났음을 알립니다: In the end ↗ / we all laughed ↘↘.",
+    examples: [
+      { word: "One DAY / I was walking HOME //", ipa: "/wʌn ˈdeɪ ↗ | aɪ wəz ˈwɔːkɪŋ ˈhoʊm ↘/", ko: "어느 날 / 집에 걸어가고 있었다" },
+      { word: "SUDdenly // a dog ran OUT", ipa: "/ˈsʌdənli ‖ ə dɔːɡ ræn ˈaʊt/", ko: "갑자기 // 개 한 마리가 뛰어나왔다 (쉼으로 긴장감)" },
+      { word: "After THAT / we went HOME", ipa: "/ˈæftər ˈðæt ↗ | wi went ˈhoʊm ↘/", ko: "그 후에 / 우리는 집에 갔다" },
+      { word: "In the END / everyone LAUGHED", ipa: "/ɪn ði ˈend ↗ | ˈevriwʌn ˈlæft ↘/", ko: "결국 / 모두 웃었다" },
+      { word: "I was so SCARED", ipa: "/aɪ wəz soʊ ˈskerd/", ko: "너무 무서웠다 (감정 강조)" },
+      { word: "When I opened the DOOR /", ipa: "/wen aɪ ˈoʊpənd ðə ˈdɔːr ↗/", ko: "문을 열었을 때 / (이어짐)" },
+      { word: "Two hours LATer /", ipa: "/tuː ˈaʊərz ˈleɪtər ↗/", ko: "두 시간 후 /" },
+      { word: "Once upon a TIME /", ipa: "/wʌns əˈpɑːn ə ˈtaɪm ↗/", ko: "옛날 옛적에 /" },
+      { word: "and they lived HAPpily ever AFter", ipa: "/ənd ðeɪ lɪvd ˈhæpɪli ˈevər ˈæftər ↘↘/", ko: "그리고 오래오래 행복하게 살았답니다" },
+      { word: "I couldn't beLIEVE it!", ipa: "/aɪ ˈkʊdənt bɪˈliːv ɪt ↘/", ko: "믿을 수가 없었다!" },
+      { word: "Then / I REALized //", ipa: "/ðen ↗ | aɪ ˈriːəlaɪzd ↘/", ko: "그때 / 깨달았다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

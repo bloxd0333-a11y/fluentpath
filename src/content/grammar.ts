@@ -2954,6 +2954,142 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "달력에 적힌 약속은 현재진행형, 하려고 마음먹은 계획은 be going to가 자연스럽습니다.",
     },
   },
+  {
+    id: "story-sequencers",
+    level: "A2",
+    title: "Sequencers in stories",
+    titleKo: "이야기의 순서 표현 (first, then, after that, in the end)",
+    concept:
+      "과거의 이야기를 들려줄 때는 사건이 일어난 순서를 분명히 보여 주는 표현이 필요합니다. 이야기의 시작은 First, / At first, / One day,로, 중간은 Then / Next / After that / Later로, 끝은 Finally, / In the end, / Eventually,로 이어 갑니다: One day, I lost my wallet. Then I went to the police station. In the end, a kind woman found it. 이런 표현은 길 안내의 First, Then과 비슷하지만, 이야기에서는 모두 과거시제와 함께 쓰이고, 결말을 말하는 In the end와 Eventually처럼 이야기에만 어울리는 표현이 있습니다.",
+    structure: {
+      formulas: [
+        "시작: One day, / Last summer, / First, + 과거시제",
+        "중간: Then / Next / After that, / Later, / Suddenly,",
+        "끝: Finally, / In the end, / Eventually, + 과거시제",
+        "After + 명사/시간: After lunch, … / Two hours later, …",
+      ],
+      parts: [
+        { label: "One day / Once", ko: "이야기의 시작" },
+        { label: "Then / After that", ko: "다음 사건" },
+        { label: "Suddenly", ko: "예상 밖의 사건" },
+        { label: "In the end / Eventually", ko: "결국, 마침내 (결말)" },
+      ],
+      wordOrder: "순서 표현은 보통 문장 맨 앞에 두고, Then을 제외한 대부분은 뒤에 쉼표를 찍습니다: After that, we went home. / Then we went home. Later와 Eventually는 문장 끝에도 올 수 있습니다: I understood later.",
+    },
+    explanation: [
+      {
+        heading: "이야기를 시작하는 표현",
+        body:
+          "영어 이야기는 흔히 시간 배경으로 시작합니다. 'One day, …'(어느 날), 'Last summer, …'(지난여름), 'When I was ten, …'(열 살 때), 'A few years ago, …'(몇 년 전에)처럼 시작하면 듣는 사람이 곧바로 이야기의 시간 속으로 들어갑니다. 동화에서는 'Once upon a time, …'(옛날 옛적에)을 씁니다. 그다음 문장에서 과거진행형으로 배경을 깔면 더 생생합니다: 'One day, I was walking home from school. It was raining.' 'First,'는 단계가 여러 개인 이야기의 첫 행동에 씁니다.",
+      },
+      {
+        heading: "Then, After that, Later: 사건 잇기",
+        body:
+          "Then과 After that은 '그다음에'라는 뜻으로 사건을 차례대로 이어 줍니다. 같은 표현만 반복하면 단조로우니 섞어서 쓰세요: 'Then we took a taxi. After that, we had dinner. Later, we watched a movie.' Later는 '나중에, 시간이 좀 지나서', Two hours later는 '두 시간 후에'입니다. 놀라운 사건 앞에는 Suddenly를 씁니다. 한국어 화자는 '그리고'를 and then으로 매번 옮기는 경향이 있는데, 문장마다 and then을 붙이기보다 문장을 끊고 다양한 순서 표현을 쓰는 편이 읽기 좋습니다.",
+      },
+      {
+        heading: "In the end, Finally, Eventually: 결말",
+        body:
+          "세 표현 모두 '마지막에'로 번역되지만 느낌이 조금씩 다릅니다. Finally는 목록의 마지막 단계나 '드디어'(기다리던 일이 일어남)를 뜻합니다: 'Finally, the bus came!' In the end는 여러 일이 있은 뒤의 '결국'이라는 결과를 말합니다: 'In the end, we stayed at home.' Eventually는 '오랜 시간이나 어려움 끝에 마침내'라는 뜻입니다: 'Eventually, she found a job.' 이야기의 마지막 문장에 In the end를 쓰면 '그래서 결국 어떻게 됐는지'를 깔끔하게 정리할 수 있습니다.",
+      },
+      {
+        heading: "at the end와 in the end 구별",
+        body:
+          "in the end는 '결국'이라는 뜻의 결말 표현이고, at the end of …는 '~의 끝에(시간·장소)'라는 뜻입니다. 'At the end of the movie, everyone cried.'(영화가 끝날 때 모두 울었다)는 시점, 'In the end, we didn't go.'(결국 우리는 가지 않았다)는 결과입니다. at the end는 거의 항상 뒤에 of + 명사가 옵니다: at the end of the day, at the end of the street. 이 둘을 바꿔 쓰는 실수가 아주 흔하니, 이야기의 결론에는 In the end를 쓰세요.",
+      },
+    ],
+    examples: [
+      { en: "One day, I found a small cat in the park.", ko: "어느 날, 공원에서 작은 고양이를 발견했다.", note: "시작." },
+      { en: "Then I took it to the vet.", ko: "그다음 동물병원에 데려갔다.", note: "다음 사건 (쉼표 없음)." },
+      { en: "After that, I put up posters in my neighborhood.", ko: "그 후에 동네에 전단을 붙였다.", note: "After that + 쉼표." },
+      { en: "Two days later, a girl called me.", ko: "이틀 후에 한 여자아이가 전화했다.", note: "시간 + later." },
+      { en: "In the end, the cat went home to its family.", ko: "결국 고양이는 가족에게 돌아갔다.", note: "결말." },
+      { en: "We waited for hours. Eventually, the rain stopped.", ko: "몇 시간을 기다렸다. 마침내 비가 그쳤다.", note: "긴 기다림 끝에." },
+    ],
+    mistakes: [
+      { wrong: "At the end, we went home.", right: "In the end, we went home.", why: "'결국'은 in the end, at the end는 뒤에 of + 명사." },
+      { wrong: "After, we had dinner.", right: "After that, we had dinner.", why: "after 혼자로는 '그 후에'가 되지 않습니다. After that / Afterwards." },
+      { wrong: "Then, then, then …", right: "Then … After that, … Later, …", why: "같은 표현을 반복하지 말고 섞어 씁니다." },
+    ],
+    comparison: {
+      title: "Finally vs In the end vs Eventually",
+      headers: ["표현", "느낌"],
+      rows: [
+        { a: "Finally, the bus came!", b: "드디어 (기다리던 일)" },
+        { a: "In the end, we took a taxi.", b: "결국 (여러 일 끝의 결과)" },
+        { a: "Eventually, he passed the test.", b: "마침내 (오랜 시간·노력 끝에)" },
+      ],
+      summary: "이야기의 결론에는 In the end, 기다리던 순간에는 Finally, 오랜 노력 끝에는 Eventually가 잘 어울립니다.",
+    },
+  },
+  {
+    id: "time-clauses-past",
+    level: "A2",
+    title: "before, after, when + clause",
+    titleKo: "before / after / when + 절 (과거 이야기)",
+    concept:
+      "before, after, when 뒤에 '주어 + 동사'로 된 절을 붙이면 두 사건의 시간 관계를 한 문장으로 말할 수 있습니다. After I finished work, I went to the gym.(일을 끝낸 후에 헬스장에 갔다) Before she left, she turned off the lights.(떠나기 전에 그녀는 불을 껐다) When I opened the door, the dog ran out.(내가 문을 열자 개가 뛰어나갔다) 이야기를 짧은 문장으로만 나열하는 것보다 이렇게 연결하면 훨씬 자연스럽고 수준 높은 영어가 됩니다.",
+    structure: {
+      formulas: [
+        "After + 주어 + 과거형, 주어 + 과거형 (After we ate, we went for a walk.)",
+        "Before + 주어 + 과거형, 주어 + 과거형 (Before I went to bed, I brushed my teeth.)",
+        "When + 주어 + 과거형, 주어 + 과거형 (When the movie ended, we left.)",
+        "before / after + -ing (Before leaving, she said goodbye.)",
+      ],
+      parts: [
+        { label: "before", ko: "~하기 전에 (뒤의 일이 먼저)" },
+        { label: "after", ko: "~한 후에 (뒤의 일이 나중)" },
+        { label: "when", ko: "~했을 때 / ~하자 (거의 동시 또는 바로 다음)" },
+        { label: "쉼표", ko: "시간 절이 앞에 오면 쉼표" },
+      ],
+      wordOrder: "시간 절은 문장 앞이나 뒤 어디에나 올 수 있습니다. 앞에 오면 쉼표를 찍습니다: After I graduated, I moved to Seoul. / I moved to Seoul after I graduated. 뜻은 같습니다.",
+    },
+    explanation: [
+      {
+        heading: "어느 사건이 먼저인지",
+        body:
+          "before와 after는 어느 쪽이 먼저 일어났는지 정확히 알려 줍니다. 'After I had breakfast, I left home.'에서는 아침 식사가 먼저, 집을 나선 것이 나중입니다. 'Before I left home, I had breakfast.'도 같은 순서를 반대 방향에서 말한 것입니다. 즉 after 뒤의 사건이 먼저, before 뒤의 사건이 나중입니다. 한국어 '~한 후에', '~하기 전에'와 같은 논리라서 이해는 쉽지만, 영어에서는 접속사가 절의 맨 앞에 온다는 점(After I ate ✓ / I ate after ✗)에 주의하세요.",
+      },
+      {
+        heading: "when + 과거형: '~하자, ~했을 때'",
+        body:
+          "when + 과거형, 과거형은 두 사건이 거의 동시에 또는 바로 이어서 일어났음을 말합니다. 'When I saw the price, I was shocked.'(가격을 보자 깜짝 놀랐다), 'When the teacher came in, everyone stopped talking.'(선생님이 들어오자 모두 말을 멈췄다). 앞에서 배운 '과거진행형 + when + 과거형'(I was cooking when the phone rang)과 구별하세요. 그 구조는 긴 배경 속에 사건이 끼어든 것이고, 여기서는 사건 두 개가 차례로 일어난 것입니다.",
+      },
+      {
+        heading: "시간 절에는 will을 쓰지 않는다",
+        body:
+          "과거 이야기에서는 두 절 모두 과거형을 쓰면 되어서 어렵지 않습니다. 다만 같은 접속사를 미래에 쓸 때는 시간 절 안에 will을 쓰지 않고 현재형을 씁니다: 'After I finish this, I'll call you.'(After I will finish ✗) 'Before you go, close the window.' 이 규칙은 길 안내 단원에서 배운 when, until과 같습니다. 이야기와 계획 모두에서 이 패턴을 쓰게 되니, '시간 접속사 뒤에는 will 금지'를 꼭 기억해 두세요.",
+      },
+      {
+        heading: "before / after + -ing로 짧게",
+        body:
+          "두 절의 주어가 같으면 before나 after 뒤에 -ing를 써서 문장을 짧게 만들 수 있습니다. 'Before I went to bed, I set an alarm.' → 'Before going to bed, I set an alarm.' 'After she finished university, she traveled for a year.' → 'After finishing university, she traveled for a year.' 이 형태는 글에서 특히 자주 쓰여 문장을 세련되게 만듭니다. 주어가 다르면 줄일 수 없으니 주의하세요: 'After my mom left, I cleaned the kitchen.'(After leaving ✗ — 떠난 사람과 청소한 사람이 다름)",
+      },
+    ],
+    examples: [
+      { en: "After I finished my homework, I played games.", ko: "숙제를 끝낸 후에 게임을 했다.", note: "after + 절." },
+      { en: "Before the class started, I bought a coffee.", ko: "수업이 시작하기 전에 커피를 샀다.", note: "before + 절." },
+      { en: "When I heard the news, I called my mom.", ko: "그 소식을 듣자 엄마에게 전화했다.", note: "when + 과거형." },
+      { en: "We went home after the concert ended.", ko: "콘서트가 끝난 후 우리는 집에 갔다.", note: "절이 뒤에 오면 쉼표 없음." },
+      { en: "Before leaving, he locked the door.", ko: "떠나기 전에 그는 문을 잠갔다.", note: "before + -ing." },
+      { en: "After I finish this report, I'll take a break.", ko: "이 보고서를 끝내면 쉴 거야.", note: "미래에도 시간 절은 현재형." },
+    ],
+    mistakes: [
+      { wrong: "After I will finish, I'll call you.", right: "After I finish, I'll call you.", why: "시간 절 안에는 will을 쓰지 않습니다." },
+      { wrong: "Before go to bed, I read a book.", right: "Before going to bed, I read a book.", why: "before 뒤에는 절이나 -ing가 옵니다." },
+      { wrong: "After my sister left, cleaned the room.", right: "After my sister left, I cleaned the room.", why: "주절에도 주어가 필요합니다." },
+    ],
+    comparison: {
+      title: "when + 과거형 vs 과거진행형 + when",
+      headers: ["When + 과거형, 과거형", "과거진행형 + when + 과거형"],
+      rows: [
+        { a: "When I opened the door, the cat ran out.", b: "I was opening the door when the phone rang." },
+        { a: "사건 → 바로 다음 사건", b: "긴 배경 속에 사건이 끼어듦" },
+        { a: "~하자 (차례로)", b: "~하고 있는데 (도중에)" },
+      ],
+      summary: "두 사건이 차례로 일어나면 둘 다 과거형, 진행 중인 일 도중에 끼어들면 과거진행형 + when입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

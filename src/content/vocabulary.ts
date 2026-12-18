@@ -3336,5 +3336,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "과거형은 brought /brɔːt/ (bringed ✗).",
     usage: "초대받았을 때 Should I bring anything?(뭐 가져갈까요?)은 꼭 알아 둘 표현입니다.",
   },
+  {
+    id: "character", word: "character", ko: "등장인물; 성격", ipa: "/ˈkærəktər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The main character is a young farmer.", ko: "주인공은 젊은 농부다." },
+      { en: "My favourite character in the drama is the doctor.", ko: "그 드라마에서 가장 좋아하는 인물은 의사다." },
+    ],
+    synonyms: ["role (배역)"], antonyms: [], collocations: ["main character", "cartoon character", "a strong character"],
+    mistake: "ch를 /k/로 발음합니다: [캐릭터]. 강세는 첫 음절 CHAR.",
+    usage: "주인공 = the main character. 사람의 '성격'이라는 뜻도 있습니다.",
+  },
+  {
+    id: "happen", word: "happen", ko: "(일이) 일어나다, 생기다", ipa: "/ˈhæpən/", pos: "verb", level: "A2",
+    examples: [
+      { en: "What happened next?", ko: "그다음에 무슨 일이 있었어?" },
+      { en: "The accident happened at night.", ko: "사고는 밤에 일어났다." },
+    ],
+    synonyms: ["occur", "take place"], antonyms: [], collocations: ["What happened?", "happen to someone", "happen next"],
+    mistake: "happen은 수동태로 쓰지 않습니다: It was happened ✗ → It happened.",
+    usage: "What happened to you?(너 무슨 일 있었어?)는 걱정할 때 씁니다.",
+  },
+  {
+    id: "decide", word: "decide", ko: "결정하다, 결심하다", ipa: "/dɪˈsaɪd/", pos: "verb", level: "A2",
+    examples: [
+      { en: "She decided to call the police.", ko: "그녀는 경찰을 부르기로 했다." },
+      { en: "We couldn't decide where to eat.", ko: "어디서 먹을지 정하지 못했다." },
+    ],
+    synonyms: ["choose", "make up one's mind"], antonyms: [], collocations: ["decide to + 동사", "decide on …", "a decision"],
+    mistake: "decide 뒤에는 to + 동사원형: decided to go (decided going ✗).",
+    usage: "명사는 decision: make a decision.",
+  },
+  {
+    id: "realize", word: "realize", ko: "깨닫다, 알아차리다", ipa: "/ˈriːəlaɪz/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Then I realized my phone was missing.", ko: "그때 휴대폰이 없어진 걸 깨달았다." },
+      { en: "I didn't realize it was so late.", ko: "그렇게 늦은 줄 몰랐어." },
+    ],
+    synonyms: ["notice", "understand"], antonyms: [], collocations: ["realize (that) …", "suddenly realize", "didn't realize"],
+    mistake: "영국 철자는 realise. 깨닫는 순간의 일이라 진행형으로 잘 쓰지 않습니다.",
+    usage: "이야기의 반전 순간에 자주 씁니다: Then I realized …",
+  },
+  {
+    id: "eventually", word: "eventually", ko: "결국, 마침내", ipa: "/ɪˈventʃuəli/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "We waited for an hour, and eventually the bus came.", ko: "한 시간을 기다렸고 마침내 버스가 왔다." },
+      { en: "Eventually, he found a job he loved.", ko: "결국 그는 사랑하는 일을 찾았다." },
+    ],
+    synonyms: ["finally", "in the end"], antonyms: ["immediately"], collocations: ["eventually find / agree / arrive"],
+    mistake: "'아마도, 혹시'가 아닙니다(유럽 언어의 eventual과 다름). '오랜 시간 끝에 결국'.",
+    usage: "긴 기다림이나 어려움 끝의 결과에 씁니다.",
+  },
+  {
+    id: "in-the-end", word: "in the end", ko: "결국, 마지막에는", ipa: "/ɪn ði ˈend/", pos: "phrase", level: "A2",
+    examples: [
+      { en: "In the end, we decided to stay home.", ko: "결국 우리는 집에 있기로 했다." },
+      { en: "It was difficult, but in the end it was worth it.", ko: "어려웠지만 결국 그럴 가치가 있었다." },
+    ],
+    synonyms: ["finally", "eventually"], antonyms: ["at first"], collocations: ["In the end, …"],
+    mistake: "at the end는 뒤에 of + 명사가 옵니다: at the end of the film. '결국'은 in the end.",
+    usage: "이야기의 마지막 결과를 말할 때 가장 자연스럽습니다.",
+  },
+  {
+    id: "scared", word: "scared", ko: "무서워하는, 겁먹은", ipa: "/skerd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I was so scared that I couldn't move.", ko: "너무 무서워서 움직일 수가 없었다." },
+      { en: "She's scared of spiders.", ko: "그녀는 거미를 무서워한다." },
+    ],
+    synonyms: ["afraid", "frightened"], antonyms: ["brave", "calm"], collocations: ["be scared of …", "scared to death"],
+    mistake: "사람이 느끼는 감정은 scared, 무서운 대상은 scary: a scary movie / I was scared.",
+    usage: "be scared of + 명사 / be scared to + 동사.",
+  },
+  {
+    id: "surprised", word: "surprised", ko: "놀란", ipa: "/sərˈpraɪzd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I was surprised to see him there.", ko: "거기서 그를 보고 놀랐다." },
+      { en: "We were surprised by the news.", ko: "우리는 그 소식에 놀랐다." },
+    ],
+    synonyms: ["amazed", "shocked (나쁜 일)"], antonyms: [], collocations: ["be surprised to + 동사", "be surprised at / by …"],
+    mistake: "사람은 surprised, 놀라운 일은 surprising: The result was surprising.",
+    usage: "surprise party = 깜짝 파티.",
+  },
+  {
+    id: "embarrassed", word: "embarrassed", ko: "창피한, 당황한", ipa: "/ɪmˈbærəst/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I was so embarrassed when I fell on stage.", ko: "무대에서 넘어졌을 때 너무 창피했다." },
+      { en: "Don't be embarrassed. Everyone makes mistakes.", ko: "창피해하지 마. 누구나 실수해." },
+    ],
+    synonyms: ["ashamed (더 강함)"], antonyms: ["proud", "confident"], collocations: ["feel embarrassed", "embarrassed about …"],
+    mistake: "철자: r과 s가 두 번씩 (embarrassed). 사람은 embarrassed, 상황은 embarrassing.",
+    usage: "ashamed는 도덕적으로 부끄러운 것, embarrassed는 남 앞에서 창피한 것입니다.",
+  },
+  {
+    id: "proud", word: "proud", ko: "자랑스러운", ipa: "/praʊd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I'm so proud of you!", ko: "네가 정말 자랑스러워!" },
+      { en: "She felt proud when she finished the marathon.", ko: "마라톤을 완주했을 때 그녀는 뿌듯했다." },
+    ],
+    synonyms: ["pleased"], antonyms: ["ashamed", "embarrassed"], collocations: ["be proud of …", "feel proud", "proud parents"],
+    mistake: "전치사는 of: proud of you (proud for you ✗).",
+    usage: "명사는 pride.",
+  },
+  {
+    id: "relieved", word: "relieved", ko: "안도한, 안심한", ipa: "/rɪˈliːvd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I was relieved when I found my passport.", ko: "여권을 찾았을 때 안심했다." },
+      { en: "We were relieved to hear that everyone was safe.", ko: "모두 무사하다는 소식에 안도했다." },
+    ],
+    synonyms: ["glad", "thankful"], antonyms: ["worried", "anxious"], collocations: ["feel relieved", "relieved to hear / see …"],
+    mistake: "relaxed(편안한)와 다릅니다. relieved는 걱정이 사라진 순간의 감정입니다.",
+    usage: "What a relief! = 휴, 다행이다!",
+  },
+  {
+    id: "disappointed", word: "disappointed", ko: "실망한", ipa: "/ˌdɪsəˈpɔɪntɪd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I was disappointed with the ending of the movie.", ko: "영화 결말에 실망했다." },
+      { en: "The kids were disappointed because it rained.", ko: "비가 와서 아이들이 실망했다." },
+    ],
+    synonyms: ["let down", "unhappy"], antonyms: ["pleased", "satisfied"], collocations: ["disappointed with / in / about …", "deeply disappointed"],
+    mistake: "철자: dis + appoint (s 하나, p 두 개). 사람은 disappointed, 일은 disappointing.",
+    usage: "I'm disappointed in you.(너에게 실망했어)는 꽤 강한 말입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

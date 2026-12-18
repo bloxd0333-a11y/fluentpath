@@ -41,6 +41,7 @@ const LABELS: Record<string, string> = {
   "pron:job-word-stress": "직업 이름 강세",
   "pron:ae-vs-e": "/æ/와 /e/",
   "pron:polite-intonation": "공손한 억양",
+  "pron:storytelling-rhythm": "이야기의 리듬",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
