@@ -27,6 +27,7 @@ const LABELS: Record<string, string> = {
   "pron:ordinal-th": "서수와 /θ/",
   "pron:schwa": "약모음 /ə/",
   "pron:w-sound": "/w/ 발음",
+  "pron:question-intonation": "의문문 억양",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

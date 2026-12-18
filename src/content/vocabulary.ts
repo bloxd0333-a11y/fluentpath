@@ -1656,5 +1656,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'추워요'는 I'm cold(내가 춥다) 또는 It's cold(날씨가 춥다). I have cold ✗ → I have a cold(감기).",
     usage: "아주 추우면 freezing: It's freezing!",
   },
+  {
+    id: "which", word: "which", ko: "어느, 어느 것", ipa: "/wɪtʃ/", pos: "question word", level: "A1",
+    examples: [
+      { en: "Which bus goes to the airport?", ko: "어느 버스가 공항에 가요?" },
+      { en: "Which do you prefer, tea or coffee?", ko: "차랑 커피 중 어느 걸 좋아해?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["which one", "which way", "which of"],
+    mistake: "선택지가 정해져 있으면 which, 열려 있으면 what: What's your favourite colour? / Which colour, red or blue?",
+    usage: "witch(마녀)와 발음이 같습니다.",
+  },
+  {
+    id: "whose", word: "whose", ko: "누구의", ipa: "/huːz/", pos: "question word", level: "A1",
+    examples: [
+      { en: "Whose umbrella is this?", ko: "이거 누구 우산이야?" },
+      { en: "Whose is that car?", ko: "저 차는 누구 거야?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["whose bag", "whose turn", "whose idea"],
+    mistake: "who's(= who is)와 발음이 같지만 뜻이 다릅니다. Who's that? = 저 사람 누구야? / Whose is that? = 저거 누구 거야?",
+    usage: "대답은 소유격이나 소유대명사: It's mine. / It's Jisu's.",
+  },
+  {
+    id: "why", word: "why", ko: "왜", ipa: "/waɪ/", pos: "question word", level: "A1",
+    examples: [
+      { en: "Why are you laughing?", ko: "왜 웃어?" },
+      { en: "Why don't we take a break?", ko: "잠깐 쉬는 게 어때?" },
+    ],
+    synonyms: ["how come (구어)"], antonyms: [], collocations: ["why not", "that's why", "why don't you"],
+    mistake: "대답은 because로 시작합니다. 'Because of' 뒤에는 명사: because of the rain.",
+    usage: "Why don't you/we …?는 '왜 안 해?'가 아니라 제안입니다.",
+  },
+  {
+    id: "how-often", word: "how often", ko: "얼마나 자주", ipa: "/haʊ ˈɔːfən/", pos: "question phrase", level: "A1",
+    examples: [
+      { en: "How often do you go to the gym?", ko: "헬스장에 얼마나 자주 가?" },
+      { en: "How often does the bus come?", ko: "버스는 얼마나 자주 와요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["how often do you …", "once a week", "every day"],
+    mistake: "대답은 빈도 표현: always, once a week, every two days. 'How many times …?'로도 물을 수 있습니다.",
+    usage: "often의 t는 보통 소리 나지 않습니다: [오펀].",
+  },
+  {
+    id: "how-long", word: "how long", ko: "얼마나 오래, 얼마나 긴", ipa: "/haʊ ˈlɔːŋ/", pos: "question phrase", level: "A1",
+    examples: [
+      { en: "How long does the film last?", ko: "영화는 얼마나 길어?" },
+      { en: "How long is the bridge?", ko: "그 다리는 길이가 얼마나 돼?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["how long does it take", "how long have you …", "how long is …"],
+    mistake: "소요 시간은 How long does it take?: How long does it take to get there? (How long time ✗)",
+    usage: "기간과 길이 모두 how long으로 묻습니다.",
+  },
+  {
+    id: "how-far", word: "how far", ko: "얼마나 먼", ipa: "/haʊ ˈfɑːr/", pos: "question phrase", level: "A1",
+    examples: [
+      { en: "How far is the station from here?", ko: "여기서 역까지 얼마나 멀어요?" },
+      { en: "How far do you run every day?", ko: "매일 얼마나 멀리 달려?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["how far is it", "how far away", "from here"],
+    mistake: "대답은 거리나 시간으로: It's about two kilometres. / It's ten minutes on foot.",
+    usage: "주어 it을 써서 거리를 말합니다: It's not far.",
+  },
+  {
+    id: "address", word: "address", ko: "주소", ipa: "/ˈædres/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What's your address?", ko: "주소가 어떻게 되세요?" },
+      { en: "Please write your email address here.", ko: "여기에 이메일 주소를 써 주세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["home address", "email address", "change of address"],
+    mistake: "d와 s가 두 개씩: address (adress ✗).",
+    usage: "미국에서는 [ə-DRESS]처럼 뒤에 강세를 두기도 합니다.",
+  },
+  {
+    id: "age", word: "age", ko: "나이", ipa: "/eɪdʒ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My sister and I are the same age.", ko: "언니와 나는 동갑이다." },
+      { en: "At the age of five, he started piano lessons.", ko: "그는 다섯 살 때 피아노를 시작했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["the same age", "at the age of", "age group"],
+    mistake: "나이를 물을 때 'What's your age?'는 서류처럼 딱딱합니다. 보통 How old are you?",
+    usage: "처음 만난 어른에게 나이를 묻는 것은 영어권에서 실례일 수 있습니다.",
+  },
+  {
+    id: "phone-number", word: "phone number", ko: "전화번호", ipa: "/ˈfoʊn ˌnʌmbər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Can I have your phone number?", ko: "전화번호 알려 줄래?" },
+      { en: "My phone number is 010-2345-6789.", ko: "내 전화번호는 010-2345-6789야." },
+    ],
+    synonyms: ["mobile number", "cell number (미)"], antonyms: [], collocations: ["give someone your phone number", "wrong number", "phone number list"],
+    mistake: "번호는 한 자리씩 읽습니다. 0은 oh 또는 zero, 같은 숫자 두 개는 double: 4-4 = double four.",
+    usage: "'번호 잘못 거셨어요'는 Sorry, wrong number.",
+  },
+  {
+    id: "email", word: "email", ko: "이메일", ipa: "/ˈiːmeɪl/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "I'll email you the details tonight.", ko: "오늘 밤에 자세한 내용 이메일로 보낼게." },
+      { en: "What's your email address?", ko: "이메일 주소가 뭐예요?" },
+    ],
+    synonyms: ["e-mail"], antonyms: [], collocations: ["send an email", "email address", "check your email"],
+    mistake: "주소를 읽을 때 @ = at, . = dot, _ = underscore: mina_kim@mail.com → mina underscore kim at mail dot com.",
+    usage: "동사로도 씁니다: Email me.",
+  },
+  {
+    id: "surname", word: "surname", ko: "성", ipa: "/ˈsɜːrneɪm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Kim is the most common surname in Korea.", ko: "김은 한국에서 가장 흔한 성이다." },
+      { en: "What's your surname? — It's Park.", ko: "성이 뭐예요? — 박이에요." },
+    ],
+    synonyms: ["last name", "family name"], antonyms: ["first name"], collocations: ["first name and surname", "spell your surname", "same surname"],
+    mistake: "영어 서류는 보통 first name(이름)을 먼저, surname(성)을 나중에 씁니다: Minji Kim.",
+    usage: "미국에서는 last name을 더 많이 씁니다.",
+  },
+  {
+    id: "married", word: "married", ko: "결혼한", ipa: "/ˈmærid/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "Are you married? — No, I'm single.", ko: "결혼하셨어요? — 아니요, 미혼이에요." },
+      { en: "They got married last spring.", ko: "그들은 지난봄에 결혼했다." },
+    ],
+    synonyms: [], antonyms: ["single"], collocations: ["get married", "be married to", "a married couple"],
+    mistake: "'~와 결혼하다'는 marry someone 또는 get married to someone (married with ✗).",
+    usage: "서류에서는 Marital status: single / married로 묻습니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

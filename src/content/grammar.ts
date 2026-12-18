@@ -1226,6 +1226,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "명사 앞에서는 형용사를 순서대로 나열하고, 동사 뒤에서는 and로 잇습니다. 형용사 모양은 절대 바뀌지 않습니다.",
     },
   },
+  {
+    id: "wh-questions",
+    level: "A1",
+    title: "Wh- questions",
+    titleKo: "의문사 의문문",
+    concept:
+      "의문사 의문문은 Yes/No가 아니라 구체적인 정보를 묻는 질문입니다. what(무엇), who(누구), where(어디), when(언제), why(왜), which(어느 것), whose(누구의), how(어떻게)를 문장 맨 앞에 두고, 그 뒤는 일반 의문문 어순(be동사/조동사/do + 주어 + 동사)을 따릅니다: Where do you live? / What is your name? / When can you come? 단, 의문사 자체가 주어일 때(Who called you?)는 do를 쓰지 않습니다.",
+    structure: {
+      formulas: [
+        "의문사 + be동사 + 주어? (Where is the station?)",
+        "의문사 + do/does/did + 주어 + 동사원형? (What do you do?)",
+        "의문사 + can/will 등 + 주어 + 동사원형? (When can you start?)",
+        "How + 형용사/부사 …? (How old / How often / How long / How far)",
+        "의문사(주어) + 동사? (Who lives here? / What happened?)",
+      ],
+      parts: [
+        { label: "Question word", ko: "what, who, where, when, why, which, whose, how" },
+        { label: "Auxiliary", ko: "be / do / does / did / can …" },
+        { label: "Subject", ko: "you, she, your brother …" },
+        { label: "Main verb", ko: "조동사 뒤에는 동사원형" },
+      ],
+      wordOrder: "Wh- + 조동사 + 주어 + 동사 순서(QASV)가 기본입니다. 'Where you live?'처럼 조동사를 빼거나 'Where you do live?'처럼 순서를 바꾸면 틀립니다.",
+    },
+    explanation: [
+      {
+        heading: "의문사의 뜻과 짝",
+        body:
+          "what은 사물·행동(What do you want?), who는 사람(Who is she?), where는 장소, when은 시간, why는 이유(대답은 because), which는 정해진 몇 개 중 선택(Which colour, red or blue?), whose는 소유(Whose bag is this?)를 묻습니다. how는 방법(How do you go to school?)과 상태(How are you?)를 묻고, 형용사·부사와 결합해 How old(나이), How much(가격·양), How many(수), How often(빈도), How long(기간·길이), How far(거리)처럼 쓰입니다. what time, what kind of처럼 what 뒤에 명사를 붙이기도 합니다.",
+      },
+      {
+        heading: "어순: 의문사 + 조동사 + 주어 + 동사",
+        body:
+          "의문사 의문문은 Yes/No 의문문 앞에 의문사를 붙인 모양입니다. Do you live in Seoul? → Where do you live? / Is she your sister? → Who is she? / Can you start? → When can you start? 이처럼 조동사(do, does, is, can)가 주어 앞에 와야 합니다. 3인칭 단수 현재는 does, 과거는 did를 쓰고, 이때 본동사는 원형입니다: Where does she work?(works ✗) / What did you eat?(ate ✗). be동사 문장에는 do를 쓰지 않습니다: Where are you from?(Where do you are from ✗)",
+      },
+      {
+        heading: "주어를 묻는 질문: do를 쓰지 않아요",
+        body:
+          "Who와 What이 문장의 '주어'를 물을 때는 평서문 어순을 그대로 쓰고 do/does/did를 넣지 않습니다. 'Mina called Tom.'에서 전화한 사람(주어)을 물으면 'Who called Tom?'이고, 전화를 받은 사람(목적어)을 물으면 'Who did Mina call?'입니다. 주어 질문에서 현재시제는 3인칭 단수 동사를 씁니다: Who lives here? / What makes you happy? 'Who did call you?'는 강조가 아닌 한 틀린 문장입니다. 대답의 주어가 무엇인지를 먼저 생각하면 구별하기 쉽습니다.",
+      },
+      {
+        heading: "질문과 대답을 짝으로",
+        body:
+          "의문사 의문문에는 Yes/No로 대답하지 않고, 의문사가 묻는 정보를 줍니다. Where? → 장소(In Busan.), When? → 시간(At six.), Why? → 이유(Because I was tired.), How often? → 빈도(Twice a week.), How long? → 기간(For two years. / About an hour.) 일상 대화에서는 짧게 정보만 말해도 됩니다. 처음 만난 사람에게 질문할 때는 Why를 연달아 쓰면 따지는 것처럼 들릴 수 있어, 'What brings you to Korea?'처럼 부드럽게 바꿔 묻기도 합니다.",
+      },
+    ],
+    examples: [
+      { en: "Where do you work?", ko: "어디서 일하세요?", note: "의문사 + do + 주어 + 동사원형." },
+      { en: "What time does the class start?", ko: "수업은 몇 시에 시작해요?", note: "what + 명사, 3인칭 단수 → does." },
+      { en: "Whose phone is this?", ko: "이거 누구 휴대폰이야?", note: "whose + 명사." },
+      { en: "How often do you exercise?", ko: "얼마나 자주 운동하세요?", note: "빈도 묻기." },
+      { en: "Who made this cake?", ko: "이 케이크 누가 만들었어?", note: "주어 질문 → did 없음." },
+      { en: "Why are you learning English? — Because I want to travel.", ko: "왜 영어를 배워요? — 여행하고 싶어서요.", note: "why ↔ because." },
+    ],
+    mistakes: [
+      { wrong: "Where you live?", right: "Where do you live?", why: "조동사 do가 필요합니다." },
+      { wrong: "What does she likes?", right: "What does she like?", why: "does 뒤에는 동사원형." },
+      { wrong: "Who did break the window?", right: "Who broke the window?", why: "주어를 묻는 질문에는 did를 쓰지 않습니다." },
+      { wrong: "How many years do you have?", right: "How old are you?", why: "나이는 How old + be동사." },
+    ],
+    comparison: {
+      title: "목적어 질문 vs 주어 질문",
+      headers: ["목적어 질문 (do 있음)", "주어 질문 (do 없음)"],
+      rows: [
+        { a: "Who did you call? (네가 누구에게 전화했어?)", b: "Who called you? (누가 너에게 전화했어?)" },
+        { a: "What did she buy?", b: "What happened?" },
+        { a: "Who does he live with?", b: "Who lives here?" },
+      ],
+      summary: "대답이 문장의 주어가 되면 do 없이 평서문 어순, 그 밖의 모든 의문사 질문은 의문사 + 조동사 + 주어 + 동사입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

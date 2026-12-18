@@ -458,6 +458,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "one", ipa: "/wʌn/", ko: "하나 (철자에 w 없음)" },
     ],
   },
+  {
+    id: "question-intonation",
+    level: "A1",
+    title: "Question intonation",
+    titleKo: "의문문 억양",
+    sounds: [
+      { symbol: "↘", label: "Wh- 의문문: Where do you LIVE? ↘" },
+      { symbol: "↗", label: "Yes/No 의문문: Do you live HERE? ↗" },
+      { symbol: "↗↘", label: "선택 의문문: Tea ↗ or coffee? ↘" },
+    ],
+    mouth:
+      "억양은 입 모양보다 목소리 높낮이의 문제입니다. 문장에서 가장 중요한 단어(보통 마지막 내용어)의 강세 음절에서 목소리가 크게 움직입니다. 내릴 때는 그 음절에서 높게 시작해 끝까지 떨어뜨리고, 올릴 때는 그 음절에서 낮게 시작해 끝으로 갈수록 올립니다. 손을 위아래로 움직이며 따라 하면 감을 잡기 쉽습니다.",
+    voicing: "억양은 모음과 유성 자음에서만 들립니다. 그래서 마지막 단어의 모음을 충분히 길게 끌어야 오르내림이 분명해집니다: Where do you li-i-ve? ↘",
+    koreanDifficulty:
+      "한국어는 '어디 살아?↗'처럼 의문사가 있어도 끝을 올리는 경우가 많아, 영어 Wh- 의문문도 끝을 올리기 쉽습니다. 영어에서 Wh- 의문문을 끝까지 올리면 '어디라고? 다시 말해 줘'라는 되묻기나 놀람으로 들립니다. 반대로 Yes/No 의문문을 평평하게 말하면 질문인지 서술인지 모호해집니다. 질문의 종류에 따라 억양을 바꾸는 습관이 필요합니다.",
+    stress: "억양의 중심은 마지막 내용어의 강세 음절입니다: What's your NAME? ↘ / Are you a STU-dent? ↗ 기능어(do, you, a, the)는 낮고 약하게 지나갑니다.",
+    linking: "Where do you → [웨어두유] / [웨어쥬], What do you → [와루유], Did you → [디쥬]: 질문 앞부분은 빠르게 이어 말하고 중요한 단어에서 억양을 줍니다.",
+    intonation: "Wh- 의문문 ↘, Yes/No 의문문 ↗, 선택 의문문은 앞 선택지 ↗ 마지막 선택지 ↘. 되묻는 Wh- 질문(You live WHERE? ↗)은 예외적으로 올립니다.",
+    examples: [
+      { word: "What's your name? ↘", ipa: "/wɑːts jər ˈneɪm/", ko: "이름이 뭐예요?" },
+      { word: "Where do you live? ↘", ipa: "/wer də jə ˈlɪv/", ko: "어디 살아요?" },
+      { word: "How old are you? ↘", ipa: "/haʊ ˈoʊld ər juː/", ko: "몇 살이에요?" },
+      { word: "Why are you late? ↘", ipa: "/waɪ ər jə ˈleɪt/", ko: "왜 늦었어?" },
+      { word: "Are you a student? ↗", ipa: "/ər jə ə ˈstuːdənt/", ko: "학생이에요?" },
+      { word: "Do you like coffee? ↗", ipa: "/də jə laɪk ˈkɑːfi/", ko: "커피 좋아해요?" },
+      { word: "Can you swim? ↗", ipa: "/kən jə ˈswɪm/", ko: "수영할 줄 알아요?" },
+      { word: "Is this your bag? ↗", ipa: "/ɪz ðɪs jər ˈbæɡ/", ko: "이거 네 가방이야?" },
+      { word: "Tea or coffee? ↗↘", ipa: "/ˈtiː ɔːr ˈkɑːfi/", ko: "차 아니면 커피?" },
+      { word: "Which one, red or blue? ↗↘", ipa: "/ˈred ɔːr ˈbluː/", ko: "어느 거, 빨강 아니면 파랑?" },
+      { word: "You live where? ↗", ipa: "/juː lɪv ˈwer/", ko: "어디 산다고? (되묻기)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
