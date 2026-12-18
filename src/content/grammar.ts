@@ -810,6 +810,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "평소 좋아하는 것은 like + -ing, 지금 하고 싶은 것은 would like + to입니다.",
     },
   },
+  {
+    id: "demonstratives",
+    level: "A1",
+    title: "this, that, these, those",
+    titleKo: "지시어 this·that·these·those",
+    concept:
+      "this, that, these, those는 '이것, 저것, 이것들, 저것들'처럼 물건이나 사람을 가리키는 말입니다. 가까이 있으면 this(단수)·these(복수), 멀리 있으면 that(단수)·those(복수)를 씁니다. 혼자 쓰면 대명사(This is my bag.), 명사 앞에 오면 형용사(this bag)처럼 쓰입니다. 쇼핑할 때 'How much is this?', 'Can I see those shoes?'처럼 가장 자주 쓰는 표현입니다.",
+    structure: {
+      formulas: [
+        "This / That + is + 단수 명사 (This is my phone.)",
+        "These / Those + are + 복수 명사 (These are my keys.)",
+        "this / that + 단수 명사 (this shirt, that bag)",
+        "these / those + 복수 명사 (these shoes, those apples)",
+        "Is this / that …? / Are these / those …? (Is this yours?)",
+      ],
+      parts: [
+        { label: "Near · 가까이", ko: "this(하나) / these(여러 개)" },
+        { label: "Far · 멀리", ko: "that(하나) / those(여러 개)" },
+        { label: "Verb", ko: "this/that → is, these/those → are" },
+        { label: "Answer", ko: "대답할 때는 it / they로 받음: Is this new? — Yes, it is." },
+      ],
+      wordOrder: "지시어는 명사 앞, 형용사보다도 앞에 옵니다: these red shoes (O) / red these shoes (X). 'this one / that one'처럼 one으로 명사를 대신할 수도 있습니다.",
+    },
+    explanation: [
+      {
+        heading: "거리와 수, 두 가지만 정하면 됩니다",
+        body:
+          "한국어는 '이·그·저' 세 단계로 거리를 나누지만, 영어는 '가까이(this)'와 '멀리(that)' 두 단계뿐입니다. 한국어의 '그것'은 상황에 따라 that이나 it으로 옮깁니다. 그다음에 수를 정합니다. 하나면 this/that, 둘 이상이면 these/those입니다. 정리하면 '가까이 하나 = this, 가까이 여럿 = these, 멀리 하나 = that, 멀리 여럿 = those'입니다. 손에 들고 있거나 바로 앞에 있으면 this, 손으로 가리켜야 하는 거리면 that을 떠올리면 쉽습니다.",
+      },
+      {
+        heading: "뒤에 오는 동사와 명사도 맞춥니다",
+        body:
+          "these와 those는 복수이므로 뒤의 be동사도 are, 명사도 복수형이어야 합니다. 'These shoe is nice'는 세 군데가 모두 어긋난 문장이고, 바른 문장은 'These shoes are nice'입니다. 반대로 this와 that 뒤에는 is와 단수 명사가 옵니다. 바지(trousers, jeans), 안경(glasses), 가위(scissors)는 영어에서 항상 복수로 취급하므로 'These jeans are…', 'Those glasses are…'처럼 씁니다. 한국어로는 하나처럼 느껴지지만 영어에서는 두 다리, 두 렌즈로 이루어진 물건이라 복수입니다.",
+      },
+      {
+        heading: "대답할 때는 it과 they",
+        body:
+          "Is this your bag?이라고 물으면 대답은 'Yes, this is.'가 아니라 'Yes, it is.'입니다. 복수로 물으면 'Are those your keys? — Yes, they are.'처럼 they로 받습니다. 처음 가리킬 때만 지시어를 쓰고, 이미 무엇인지 알게 된 뒤에는 it/they로 바꾸는 것이 자연스럽습니다. 전화로 자기를 소개할 때도 'This is Minji.'(저 민지예요)처럼 this를 쓰고, 사람을 소개할 때도 'This is my friend, Tom.'이라고 합니다. 이때 'He is my friend'로 시작하면 어색합니다.",
+      },
+      {
+        heading: "쇼핑에서 쓰는 this one / that one",
+        body:
+          "가게에서 같은 종류의 물건 중 하나를 고를 때는 명사를 반복하지 않고 one을 씁니다: 'I like this one.'(이걸로 할게요), 'Can I try that one?'(저거 입어 봐도 될까요?). 복수는 ones를 써서 'these ones / those ones'라고 할 수도 있지만, 보통은 'these / those'만 써도 충분합니다. 시간 표현에도 지시어를 씁니다. this morning(오늘 아침), this week(이번 주), that day(그날)처럼 this는 '지금 속한 시간', that은 '떨어진 과거나 미래의 시간'을 가리킵니다.",
+      },
+    ],
+    examples: [
+      { en: "How much is this T-shirt?", ko: "이 티셔츠 얼마예요?", note: "가까이 있는 물건 하나 → this + 단수." },
+      { en: "Those shoes are really nice.", ko: "저 신발 정말 멋지다.", note: "멀리 있는 여러 개(신발 한 켤레도 복수) → those + are." },
+      { en: "Is that your umbrella? — Yes, it is.", ko: "저거 네 우산이야? — 응, 맞아.", note: "대답은 it으로." },
+      { en: "These apples are very sweet.", ko: "이 사과들은 아주 달다.", note: "these + 복수 명사 + are." },
+      { en: "Hello, this is Jisoo. Can I speak to Mr. Kim?", ko: "여보세요, 저 지수인데요. 김 선생님과 통화할 수 있을까요?", note: "전화에서 자기를 밝힐 때 this." },
+      { en: "I don't like this one. Can I see that one?", ko: "이건 마음에 안 들어요. 저것 좀 볼 수 있을까요?", note: "명사 대신 one." },
+    ],
+    mistakes: [
+      { wrong: "This shoes are cheap.", right: "These shoes are cheap.", why: "shoes는 복수이므로 these를 씁니다." },
+      { wrong: "Those is my car.", right: "That is my car.", why: "car는 하나이므로 that + is입니다." },
+      { wrong: "Is this your phone? — Yes, this is.", right: "Is this your phone? — Yes, it is.", why: "대답에서는 it으로 받습니다." },
+      { wrong: "This jean is too long.", right: "These jeans are too long.", why: "jeans는 항상 복수로 씁니다." },
+    ],
+    comparison: {
+      title: "this/these vs that/those",
+      headers: ["가까이 (this / these)", "멀리 (that / those)"],
+      rows: [
+        { a: "This is my bag.", b: "That is my bag." },
+        { a: "These are my keys.", b: "Those are my keys." },
+        { a: "this morning (오늘 아침)", b: "that morning (그날 아침)" },
+      ],
+      summary: "거리(가까이/멀리)와 수(하나/여럿)를 정하면 지시어가 결정되고, 동사와 명사도 그 수에 맞춥니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

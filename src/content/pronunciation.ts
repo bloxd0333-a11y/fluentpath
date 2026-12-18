@@ -295,6 +295,41 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "camping", ipa: "/ˈkæmpɪŋ/", ko: "캠핑 (CAMP-ing)" },
     ],
   },
+  {
+    id: "teen-ty",
+    level: "A1",
+    title: "Numbers: -teen vs -ty",
+    titleKo: "숫자 -teen과 -ty 구별 (13 vs 30)",
+    sounds: [
+      { symbol: "-teen /tiːn/", label: "thir-TEEN, four-TEEN, fif-TEEN" },
+      { symbol: "-ty /ti/ · /di/", label: "THIR-ty, FOR-ty, FIF-ty" },
+    ],
+    mouth:
+      "-teen은 혀끝을 윗니 뒤 잇몸에 대고 강하게 /t/를 터뜨린 뒤, 입꼬리를 옆으로 당겨 긴 /iː/를 내고, 마지막에 혀끝을 다시 잇몸에 붙여 /n/으로 끝냅니다. -ty는 짧고 약하게 지나가며, 미국 영어에서는 /t/가 혀끝으로 잇몸을 살짝 튕기는 [ㄹ]에 가까운 소리(flap)가 되어 thirty가 [써ㄹ디]처럼 들립니다.",
+    voicing: "/t/는 무성음, /n/과 /iː/는 유성음입니다. -teen 끝의 /n/은 코로 소리를 울려 분명히 들리게 하고, -ty에는 /n/이 없습니다. 끝에 콧소리가 있는지가 결정적인 단서입니다.",
+    koreanDifficulty:
+      "한국어로는 '서틴'과 '서티'가 받침 하나 차이라서 듣고 구별하기가 어렵고, 말할 때도 강세 없이 평평하게 발음해 상대가 13인지 30인지 되묻는 경우가 많습니다. 가격, 시간, 나이, 버스 번호처럼 숫자 하나가 틀리면 큰 문제가 생기는 상황에서 특히 중요합니다. 영어 원어민도 헷갈릴 때 'one-three or three-zero?'라고 확인하니, 확인 질문도 함께 익혀 두면 좋습니다.",
+    stress:
+      "단독으로 말할 때 -teen은 뒤에(thir-TEEN), -ty는 앞에(THIR-ty) 강세가 옵니다. 강세 음절이 더 길고 높게 들립니다. 단, 뒤에 명사가 바로 오면 -teen도 강세가 앞으로 이동할 수 있어(THIR-teen DOL-lars) 끝의 /n/ 소리와 모음 길이로 구별해야 합니다.",
+    linking: "fifteen euros → [피프티-뉴로스]처럼 /n/이 다음 모음과 이어집니다. fifty euros는 [피프티유로스]로 /n/ 연결이 없습니다.",
+    intonation: "가격을 확인할 때는 숫자에 힘을 주고 끝을 올려 묻습니다: Fif-TEEN? ↗ — No, FIF-ty. ↘",
+    examples: [
+      { word: "thirteen", ipa: "/ˌθɜːrˈtiːn/", ko: "13 (thir-TEEN)" },
+      { word: "thirty", ipa: "/ˈθɜːrti/", ko: "30 (THIR-ty)" },
+      { word: "fourteen", ipa: "/ˌfɔːrˈtiːn/", ko: "14 (four-TEEN)" },
+      { word: "forty", ipa: "/ˈfɔːrti/", ko: "40 (FOR-ty), u 없음 주의" },
+      { word: "fifteen", ipa: "/ˌfɪfˈtiːn/", ko: "15 (fif-TEEN)" },
+      { word: "fifty", ipa: "/ˈfɪfti/", ko: "50 (FIF-ty)" },
+      { word: "sixteen", ipa: "/ˌsɪksˈtiːn/", ko: "16 (six-TEEN)" },
+      { word: "sixty", ipa: "/ˈsɪksti/", ko: "60 (SIX-ty)" },
+      { word: "seventeen", ipa: "/ˌsevənˈtiːn/", ko: "17 (seven-TEEN)" },
+      { word: "seventy", ipa: "/ˈsevənti/", ko: "70 (SEV-en-ty)" },
+      { word: "eighteen", ipa: "/ˌeɪˈtiːn/", ko: "18 (eigh-TEEN), t 하나" },
+      { word: "eighty", ipa: "/ˈeɪti/", ko: "80 (EIGH-ty)" },
+      { word: "nineteen", ipa: "/ˌnaɪnˈtiːn/", ko: "19 (nine-TEEN)" },
+      { word: "ninety", ipa: "/ˈnaɪnti/", ko: "90 (NINE-ty), e 유지" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

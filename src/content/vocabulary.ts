@@ -1056,5 +1056,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "이미 '가장'의 뜻이 있어 most favourite이라고 하지 않습니다. 미국 철자는 favorite(u 없음).",
     usage: "발음은 보통 2음절처럼 [페이브릿]으로 줄여 말합니다.",
   },
+  {
+    id: "shop", word: "shop", ko: "가게; 쇼핑하다", ipa: "/ʃɑːp/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "There's a small flower shop near my house.", ko: "우리 집 근처에 작은 꽃집이 있다." },
+      { en: "I usually shop online.", ko: "나는 보통 온라인으로 쇼핑한다." },
+    ],
+    synonyms: ["store"], antonyms: [], collocations: ["a coffee shop", "go shopping", "shop assistant"],
+    mistake: "'쇼핑하러 가다'는 go to shopping이 아니라 go shopping입니다.",
+    usage: "영국은 shop, 미국은 큰 가게를 store라고 많이 부릅니다. 동사 shop은 p를 겹쳐 shopping, shopped.",
+  },
+  {
+    id: "buy", word: "buy", ko: "사다", ipa: "/baɪ/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I want to buy a new phone.", ko: "새 휴대폰을 사고 싶다." },
+      { en: "She bought a present for her mum.", ko: "그녀는 엄마 선물을 샀다." },
+    ],
+    synonyms: ["purchase", "get"], antonyms: ["sell"], collocations: ["buy something for someone", "buy online", "buy a ticket"],
+    mistake: "과거형은 buyed가 아니라 bought /bɔːt/입니다. 'by(옆에)', 'bye(안녕)'와 발음이 같습니다.",
+    usage: "일상 대화에서는 get도 자주 씁니다: I got a new bag.",
+  },
+  {
+    id: "sell", word: "sell", ko: "팔다", ipa: "/sel/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Do you sell phone chargers?", ko: "휴대폰 충전기 파세요?" },
+      { en: "That shop sells second-hand books.", ko: "저 가게는 중고책을 판다." },
+    ],
+    synonyms: [], antonyms: ["buy"], collocations: ["sell out", "sell something to someone", "best-selling"],
+    mistake: "과거형은 selled가 아니라 sold입니다. 'It's sold out.' = 매진이에요.",
+    usage: "가게에 물건이 있는지 물을 때 'Do you sell…?' 또는 'Do you have…?'로 묻습니다.",
+  },
+  {
+    id: "price", word: "price", ko: "가격", ipa: "/praɪs/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The price is on the label.", ko: "가격은 라벨에 있어요." },
+      { en: "Prices are high in this area.", ko: "이 지역은 물가가 높다." },
+    ],
+    synonyms: ["cost"], antonyms: [], collocations: ["a high / low price", "half price", "price tag"],
+    mistake: "가격은 expensive보다 high/low로 말합니다: The price is high. (The price is expensive ✗)",
+    usage: "물건이 비싸다고 할 때는 물건을 주어로: This bag is expensive.",
+  },
+  {
+    id: "cheap", word: "cheap", ko: "싼", ipa: "/tʃiːp/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "These T-shirts are really cheap.", ko: "이 티셔츠들은 정말 싸다." },
+      { en: "Is there a cheaper one?", ko: "더 싼 거 있어요?" },
+    ],
+    synonyms: ["inexpensive", "affordable"], antonyms: ["expensive"], collocations: ["cheap and cheerful", "a cheap flight", "dirt cheap"],
+    mistake: "cheap은 '싸구려'라는 부정적 느낌이 있을 수 있어, 정중하게는 affordable이나 a good price를 씁니다.",
+    usage: "긴 /iː/ 소리입니다. 짧게 발음하면 chip(칩)처럼 들립니다.",
+  },
+  {
+    id: "expensive", word: "expensive", ko: "비싼", ipa: "/ɪkˈspensɪv/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "This watch is too expensive for me.", ko: "이 시계는 나에게 너무 비싸다." },
+      { en: "Seoul is an expensive city.", ko: "서울은 물가가 비싼 도시다." },
+    ],
+    synonyms: ["pricey", "costly"], antonyms: ["cheap"], collocations: ["very expensive", "too expensive", "an expensive hobby"],
+    mistake: "비교급은 expensiver가 아니라 more expensive입니다. 강세는 ex-PEN-sive.",
+    usage: "too expensive(너무 비싸서 못 산다)와 very expensive(아주 비싸다)는 뉘앙스가 다릅니다.",
+  },
+  {
+    id: "colour", word: "colour", ko: "색깔", ipa: "/ˈkʌlər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What colour is your car?", ko: "네 차는 무슨 색이야?" },
+      { en: "Do you have this in another colour?", ko: "이거 다른 색 있어요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["bright colours", "dark colour", "favourite colour"],
+    mistake: "'무슨 색이에요?'는 What colour is it?이며 What's the colour?보다 자연스럽습니다. 미국 철자는 color.",
+    usage: "색 이름은 명사·형용사 둘 다: a red bag / Red is my favourite.",
+  },
+  {
+    id: "size", word: "size", ko: "크기, 사이즈", ipa: "/saɪz/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What size are you? — I'm a medium.", ko: "사이즈가 어떻게 되세요? — 미디엄이요." },
+      { en: "Do you have a bigger size?", ko: "더 큰 사이즈 있어요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["shoe size", "the right size", "one size fits all"],
+    mistake: "'사이즈가 커요'는 It's too big.이 자연스럽습니다. The size is big은 어색합니다.",
+    usage: "신발 사이즈는 나라마다 달라 'I'm a size 250 in Korea.'처럼 덧붙이면 좋습니다.",
+  },
+  {
+    id: "small", word: "small", ko: "작은", ipa: "/smɔːl/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "This shirt is too small for me.", ko: "이 셔츠는 나한테 너무 작다." },
+      { en: "Can I have a small coffee?", ko: "작은 사이즈 커피 주세요." },
+    ],
+    synonyms: ["little"], antonyms: ["large", "big"], collocations: ["small size", "a small town", "too small"],
+    mistake: "옷 사이즈를 말할 때 S는 small, M은 medium, L은 large입니다. big size보다 large가 표준입니다.",
+    usage: "little은 '작고 귀여운' 느낌이 있어 a little cat처럼 감정이 섞입니다.",
+  },
+  {
+    id: "large", word: "large", ko: "큰", ipa: "/lɑːrdʒ/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I'd like a large pizza, please.", ko: "라지 피자 하나 주세요." },
+      { en: "They live in a large house.", ko: "그들은 큰 집에 산다." },
+    ],
+    synonyms: ["big"], antonyms: ["small"], collocations: ["large size", "a large number of", "extra large"],
+    mistake: "large는 '넓은'이 아니라 '큰'입니다. '넓은 길'은 a wide road.",
+    usage: "big보다 조금 격식 있고, 사이즈·양을 말할 때 표준 표현입니다.",
+  },
+  {
+    id: "try-on", word: "try on", ko: "입어 보다, 신어 보다", ipa: "/traɪ ɑːn/", pos: "phrasal verb", level: "A1",
+    examples: [
+      { en: "Can I try on these jeans?", ko: "이 청바지 입어 봐도 돼요?" },
+      { en: "Try it on — the changing room is over there.", ko: "입어 보세요. 탈의실은 저쪽이에요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["try on a dress", "try it on", "changing room"],
+    mistake: "대명사는 가운데에: try it on (O) / try on it (X).",
+    usage: "음식을 '먹어 보다'는 try만 씁니다: Try this cake.",
+  },
+  {
+    id: "pay", word: "pay", ko: "지불하다, 계산하다", ipa: "/peɪ/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Can I pay by card?", ko: "카드로 계산해도 돼요?" },
+      { en: "I paid twenty dollars for this hat.", ko: "이 모자에 20달러를 냈다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["pay by card", "pay in cash", "pay for something"],
+    mistake: "카드는 by card, 현금은 in cash. 물건 값을 낼 때는 pay for: pay for the tickets (pay the tickets ✗).",
+    usage: "과거형은 payed가 아니라 paid입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
