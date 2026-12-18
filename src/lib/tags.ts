@@ -20,6 +20,7 @@ const LABELS: Record<string, string> = {
   "pron:i-ee": "/ɪ/ · /iː/ 발음",
   "pron:plural-s": "복수형 -s 발음",
   "pron:ing": "-ing /ŋ/ 발음",
+  "pron:word-stress": "단어 강세",
   "grammar:ing-spelling": "-ing 철자 규칙",
   "grammar:stative-verbs": "상태동사 (진행형 불가)",
   "grammar:been-gone": "been to vs gone to",

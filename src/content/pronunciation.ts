@@ -263,6 +263,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "kin", ipa: "/kɪn/", ko: "친척" },
     ],
   },
+  {
+    id: "word-stress-2",
+    level: "A1",
+    title: "Word stress in two-syllable words",
+    titleKo: "2음절 단어의 강세",
+    sounds: [
+      { symbol: "Oo", label: "MU-sic, HOB-by, PIC-ture" },
+      { symbol: "oO", label: "gui-TAR, ho-TEL, en-JOY" },
+    ],
+    mouth:
+      "강세 음절은 더 길게, 더 크게, 더 높게 발음하고 모음을 또렷하게 냅니다. 강세가 없는 음절은 짧고 약하며 모음이 흐린 /ə/(약한 '어')로 바뀌는 경우가 많습니다. 예를 들어 guitar는 [기-타-]가 아니라 [거TAR]처럼 첫 음절이 약해집니다. 입 모양보다 '길이와 힘'의 차이가 핵심입니다.",
+    voicing: "강세 자체는 유성·무성과 관계없지만, 강세 음절의 모음은 더 길게 울립니다. 손뼉을 치며 강세 음절에서만 크게 치면 리듬을 익히기 좋습니다.",
+    koreanDifficulty:
+      "한국어는 음절마다 비슷한 길이와 세기로 말하는 언어라서, 영어 단어를 모든 음절에 같은 힘을 주어 [기·타], [호·텔]처럼 발음하기 쉽습니다. 영어 원어민은 단어를 강세 위치로 알아듣기 때문에, 강세가 틀리면 발음이 정확해도 못 알아듣는 일이 생깁니다. 외래어로 익숙한 단어(guitar, hotel, camera, piano)일수록 한국어식 강세가 굳어 있어 특히 주의해야 합니다.",
+    stress: "대체로 2음절 명사·형용사는 앞 음절(MU-sic, HAP-py), 2음절 동사는 뒤 음절(en-JOY, re-LAX)에 강세가 옵니다. 같은 철자도 품사에 따라 강세가 바뀝니다: a RE-cord(명사) / to re-CORD(동사).",
+    linking: "강세가 없는 음절은 앞뒤 단어와 더 쉽게 이어집니다: I enjoy it → [아이 인조이잇], 강세는 JOY에만.",
+    intonation: "문장에서는 가장 중요한 단어의 강세 음절에서 목소리가 가장 높아집니다: I love MU-sic. / I really en-JOY it.",
+    examples: [
+      { word: "music", ipa: "/ˈmjuːzɪk/", ko: "음악 (MU-sic)" },
+      { word: "hobby", ipa: "/ˈhɑːbi/", ko: "취미 (HOB-by)" },
+      { word: "movie", ipa: "/ˈmuːvi/", ko: "영화 (MO-vie)" },
+      { word: "picture", ipa: "/ˈpɪktʃər/", ko: "그림, 사진 (PIC-ture)" },
+      { word: "dancing", ipa: "/ˈdænsɪŋ/", ko: "춤추기 (DAN-cing)" },
+      { word: "guitar", ipa: "/ɡɪˈtɑːr/", ko: "기타 (gui-TAR)" },
+      { word: "hotel", ipa: "/hoʊˈtel/", ko: "호텔 (ho-TEL)" },
+      { word: "enjoy", ipa: "/ɪnˈdʒɔɪ/", ko: "즐기다 (en-JOY)" },
+      { word: "relax", ipa: "/rɪˈlæks/", ko: "쉬다 (re-LAX)" },
+      { word: "concert", ipa: "/ˈkɑːnsərt/", ko: "콘서트 (CON-cert)" },
+      { word: "begin", ipa: "/bɪˈɡɪn/", ko: "시작하다 (be-GIN)" },
+      { word: "camping", ipa: "/ˈkæmpɪŋ/", ko: "캠핑 (CAMP-ing)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -935,5 +935,126 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'원피스'는 콩글리시입니다. 영어로는 dress라고 합니다(one-piece는 수영복).",
     usage: "get dressed = 옷을 입다(동작). dress up = 차려입다.",
   },
+  // ── A1 · Unit 7: Hobbies / music and films ─────────────────────────────
+  {
+    id: "hobby", word: "hobby", ko: "취미", ipa: "/ˈhɑːbi/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My hobby is baking.", ko: "내 취미는 베이킹이다." },
+      { en: "Do you have any hobbies?", ko: "취미 있어요?" },
+    ],
+    synonyms: ["pastime"], antonyms: [], collocations: ["have a hobby", "take up a hobby (취미를 시작하다)", "an expensive hobby"],
+    mistake: "'취미가 뭐예요?'를 What is your hobby?라고 해도 되지만, 'What do you do in your free time?'이 더 자연스럽습니다.",
+    usage: "hobby는 꾸준히 하는 활동(그림, 악기, 수집)에 씁니다. 가끔 하는 일(TV 보기)은 보통 hobby라고 하지 않습니다.",
+  },
+  {
+    id: "enjoy", word: "enjoy", ko: "즐기다", ipa: "/ɪnˈdʒɔɪ/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I enjoy reading on the subway.", ko: "나는 지하철에서 책 읽는 걸 즐긴다." },
+      { en: "Enjoy your meal!", ko: "맛있게 드세요!" },
+    ],
+    synonyms: ["like", "love"], antonyms: ["dislike", "hate"], collocations: ["enjoy + -ing", "enjoy yourself", "enjoy the view"],
+    mistake: "enjoy 뒤에는 목적어가 꼭 필요합니다: I enjoyed ✗ → I enjoyed it / I enjoyed myself ✓. to부정사는 쓰지 않습니다: enjoy to swim ✗.",
+    usage: "'즐거운 시간 보내!'는 Enjoy yourself! / Have fun!",
+  },
+  {
+    id: "free-time", word: "free time", ko: "여가 시간, 쉬는 시간", ipa: "/ˌfriː ˈtaɪm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What do you do in your free time?", ko: "여가 시간에 뭐 해요?" },
+      { en: "I don't have much free time these days.", ko: "요즘 쉬는 시간이 별로 없다." },
+    ],
+    synonyms: ["spare time", "leisure time"], antonyms: ["work time"], collocations: ["in my free time", "have free time"],
+    mistake: "free time 앞 전치사는 in입니다: on my free time ✗ → in my free time ✓.",
+    usage: "free에는 '무료의'라는 뜻도 있어 문맥으로 구별합니다: free tickets(무료 표).",
+  },
+  {
+    id: "sport", word: "sport", ko: "스포츠, 운동 경기", ipa: "/spɔːrt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What's your favourite sport?", ko: "제일 좋아하는 스포츠가 뭐예요?" },
+      { en: "I don't play any sports.", ko: "나는 운동을 하나도 안 한다." },
+    ],
+    synonyms: ["game"], antonyms: [], collocations: ["play sports", "team sports", "watch sports"],
+    mistake: "공을 쓰는 경기는 play, -ing 활동은 go, 무술·요가는 do를 씁니다: play soccer, go swimming, do yoga.",
+    usage: "미국은 sports(복수)를 더 자주 씁니다: I love sports.",
+  },
+  {
+    id: "hate", word: "hate", ko: "몹시 싫어하다", ipa: "/heɪt/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I hate waiting in line.", ko: "나는 줄 서서 기다리는 게 정말 싫다." },
+      { en: "My cat hates water.", ko: "우리 고양이는 물을 몹시 싫어한다." },
+    ],
+    synonyms: ["can't stand", "dislike"], antonyms: ["love"], collocations: ["hate + -ing", "I hate it when …"],
+    mistake: "hate는 매우 강한 말입니다. 사람에게 쓰거나 처음 만난 자리에서는 'I don't really like…'가 무난합니다.",
+    usage: "I hate it when + 문장 = '~할 때 정말 싫어': I hate it when it rains on Sunday.",
+  },
+  {
+    id: "interested", word: "interested", ko: "관심 있는", ipa: "/ˈɪntrəstɪd/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I'm interested in photography.", ko: "나는 사진에 관심이 있다." },
+      { en: "Are you interested in art?", ko: "미술에 관심 있어요?" },
+    ],
+    synonyms: ["keen on"], antonyms: ["bored", "uninterested"], collocations: ["interested in", "very interested"],
+    mistake: "interested(관심 있는: 사람)와 interesting(흥미로운: 대상)을 구별하세요: I'm interesting in music ✗. 그리고 전치사는 in: interested about ✗.",
+    usage: "interested in 뒤에 동사를 쓰려면 -ing: I'm interested in learning Spanish.",
+  },
+  {
+    id: "music", word: "music", ko: "음악", ipa: "/ˈmjuːzɪk/", pos: "noun (uncountable)", level: "A1",
+    examples: [
+      { en: "I listen to music every day.", ko: "나는 매일 음악을 듣는다." },
+      { en: "What kind of music do you like?", ko: "어떤 음악 좋아해요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["listen to music", "play music", "classical music", "a piece of music"],
+    mistake: "셀 수 없는 명사라 musics, a music으로 쓰지 않습니다. 노래 한 곡은 a song.",
+    usage: "강세는 첫 음절 MU-sic, s는 /z/ 소리입니다: [뮤-직].",
+  },
+  {
+    id: "song", word: "song", ko: "노래", ipa: "/sɔːŋ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "This is my favourite song.", ko: "이게 내가 제일 좋아하는 노래야." },
+      { en: "She wrote a song for her mother.", ko: "그녀는 어머니를 위해 노래를 만들었다." },
+    ],
+    synonyms: ["track", "tune"], antonyms: [], collocations: ["sing a song", "a love song", "write a song"],
+    mistake: "노래를 '부르다'는 sing a song입니다: call a song ✗.",
+    usage: "끝소리 /ŋ/은 'ㅇ' 받침: [쏭]. [쏭그]처럼 '그'를 붙이지 마세요.",
+  },
+  {
+    id: "movie", word: "movie", ko: "영화", ipa: "/ˈmuːvi/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Let's watch a movie tonight.", ko: "오늘 밤에 영화 보자." },
+      { en: "That movie was really scary.", ko: "그 영화 정말 무서웠어." },
+    ],
+    synonyms: ["film (영국)"], antonyms: [], collocations: ["watch a movie", "go to the movies", "an action movie", "a horror movie"],
+    mistake: "영화관에 '영화 보러 가다'는 go to the movies(미국) / go to the cinema(영국)입니다.",
+    usage: "미국은 movie, 영국은 film을 더 자주 씁니다.",
+  },
+  {
+    id: "concert", word: "concert", ko: "콘서트, 연주회", ipa: "/ˈkɑːnsərt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "We're going to a concert on Friday.", ko: "우리 금요일에 콘서트 가." },
+      { en: "The concert tickets sold out in a minute.", ko: "콘서트 표가 1분 만에 매진됐다." },
+    ],
+    synonyms: ["show", "gig (구어)"], antonyms: [], collocations: ["go to a concert", "a live concert", "concert tickets"],
+    mistake: "강세는 첫 음절: CON-cert. [콘서-트]처럼 뒤를 길게 하지 마세요.",
+    usage: "콘서트 '에서'는 at a concert: I met him at a concert.",
+  },
+  {
+    id: "actor", word: "actor", ko: "배우", ipa: "/ˈæktər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Who's your favourite actor?", ko: "제일 좋아하는 배우가 누구예요?" },
+      { en: "She's an actor in a TV drama.", ko: "그녀는 TV 드라마 배우다." },
+    ],
+    synonyms: ["actress (여배우, 덜 쓰임)"], antonyms: [], collocations: ["a famous actor", "a film actor", "the main actor"],
+    mistake: "모음으로 시작하므로 an actor입니다: a actor ✗.",
+    usage: "요즘은 성별 구분 없이 actor를 쓰는 경우가 많습니다.",
+  },
+  {
+    id: "favourite", word: "favourite", ko: "가장 좋아하는", ipa: "/ˈfeɪvərɪt/", pos: "adjective / noun", level: "A1",
+    examples: [
+      { en: "Pizza is my favourite food.", ko: "피자는 내가 제일 좋아하는 음식이다." },
+      { en: "Which song is your favourite?", ko: "어느 노래를 제일 좋아해?" },
+    ],
+    synonyms: ["best-loved"], antonyms: ["least favourite"], collocations: ["my favourite", "a favourite place", "a fan favourite"],
+    mistake: "이미 '가장'의 뜻이 있어 most favourite이라고 하지 않습니다. 미국 철자는 favorite(u 없음).",
+    usage: "발음은 보통 2음절처럼 [페이브릿]으로 줄여 말합니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

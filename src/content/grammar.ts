@@ -742,6 +742,74 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "'지금·요즘 잠시'는 진행형, '평소·늘'은 현재시제입니다. 같은 동사도 상황에 따라 시제가 바뀝니다.",
     },
   },
+  {
+    id: "like-ing",
+    level: "A1",
+    title: "like / love / hate + -ing",
+    titleKo: "좋아함·싫어함 + -ing",
+    concept:
+      "취미와 취향을 말할 때는 like(좋아하다), love(아주 좋아하다), enjoy(즐기다), don't mind(괜찮다), don't like(좋아하지 않다), hate(아주 싫어하다) 뒤에 동사-ing를 붙입니다. 'I like swimming.'(수영하는 걸 좋아해)처럼 -ing가 '~하는 것'이라는 명사 역할을 합니다.",
+    structure: {
+      formulas: [
+        "주어 + like / love / enjoy / hate + 동사-ing (I love cooking.)",
+        "주어 + don't / doesn't like + 동사-ing (She doesn't like running.)",
+        "Do you like + 동사-ing? (Do you like dancing?)",
+        "like / love / hate + 명사 (I like jazz.)",
+      ],
+      parts: [
+        { label: "Preference verb", ko: "love > like > don't mind > don't like > hate" },
+        { label: "Verb-ing (동명사)", ko: "'~하는 것'이라는 명사 역할" },
+        { label: "Object", ko: "-ing 뒤에 목적어가 올 수 있음: reading books" },
+      ],
+      wordOrder: "빈도부사와 함께 쓰면 '주어 + 빈도부사 + like + -ing' 순서입니다: I always enjoy cooking. 강조 부사 really는 동사 앞: I really love hiking.",
+    },
+    explanation: [
+      {
+        heading: "취향의 강도",
+        body:
+          "취향은 강도에 따라 표현이 달라집니다. 가장 강한 긍정은 love(정말 좋아하다), 그다음 like / enjoy(좋아하다, 즐기다), 중간은 don't mind(싫지 않다, 괜찮다), 부정은 don't like(좋아하지 않다), 가장 강한 부정은 hate(정말 싫어하다)입니다. 'I really like…'처럼 really를 붙이면 더 강해지고, 'I don't really like…'처럼 not really를 쓰면 부드러운 부정이 됩니다. 처음 만난 사람과 대화할 때 hate는 너무 강하게 들릴 수 있어, 'I'm not a big fan of…'나 'I don't really like…'가 더 자연스러울 때가 많습니다.",
+      },
+      {
+        heading: "왜 -ing를 쓰나요?",
+        body:
+          "동사는 그대로 주어나 목적어 자리에 올 수 없습니다. 'I like swim'은 동사 둘(like, swim)이 부딪혀 틀린 문장입니다. 동사에 -ing를 붙이면 '~하는 것'이라는 명사가 되어 like의 목적어가 될 수 있습니다: I like swimming. 이렇게 명사처럼 쓰이는 -ing를 동명사(gerund)라고 합니다. -ing 철자 규칙은 진행형과 같습니다(run → running, dance → dancing). like와 love는 to부정사(I like to swim)도 쓸 수 있고 뜻도 거의 같지만, enjoy와 don't mind 뒤에는 반드시 -ing만 씁니다: I enjoy to cook ✗.",
+      },
+      {
+        heading: "3인칭 단수와 의문문",
+        body:
+          "like는 일반동사라서 현재시제 규칙을 그대로 따릅니다. 3인칭 단수 주어에는 likes, loves, enjoys, hates로 -s를 붙입니다: My brother loves playing games. 부정문과 의문문에는 do/does를 쓰고, 이때 like는 원형입니다: She doesn't like cooking. / Does he enjoy fishing? 짧은 대답은 'Yes, I do. / No, he doesn't.'입니다. 상대의 취향을 물을 때는 'What do you like doing in your free time?'(쉬는 시간에 뭐 하는 걸 좋아해?)이라는 질문이 가장 흔합니다.",
+      },
+      {
+        heading: "would like와 구별하기",
+        body:
+          "I like와 I'd like(= I would like)는 모양은 비슷하지만 뜻이 다릅니다. I like는 '평소에 좋아한다'는 취향이고, I'd like는 '지금 ~하고 싶다, ~을 원한다'는 정중한 바람입니다. 'I like coffee.'(나는 커피를 좋아해) / 'I'd like a coffee.'(커피 한 잔 주세요). 또 I'd like 뒤에는 -ing가 아니라 to + 동사원형이 옵니다: I'd like to go home.(집에 가고 싶어요) 음식점에서 'I like pizza'라고 하면 주문이 아니라 취향 이야기가 되니 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "I love hiking on weekends.", ko: "나는 주말에 등산하는 걸 정말 좋아한다.", note: "love + -ing." },
+      { en: "My sister enjoys painting.", ko: "우리 언니는 그림 그리는 걸 즐긴다.", note: "3인칭 단수 → enjoys, enjoy 뒤는 -ing만." },
+      { en: "I don't mind doing the dishes.", ko: "설거지하는 건 괜찮아.", note: "don't mind = 싫지 않다." },
+      { en: "He hates getting up early.", ko: "그는 일찍 일어나는 걸 정말 싫어한다.", note: "-ing 뒤에 다른 말(up early)이 이어질 수 있음." },
+      { en: "Do you like dancing?", ko: "춤추는 거 좋아해?", note: "Do + 주어 + like + -ing?" },
+      { en: "What do you like doing in your free time?", ko: "쉬는 시간에 뭐 하는 걸 좋아해?", note: "취미를 묻는 대표 질문." },
+    ],
+    mistakes: [
+      { wrong: "I like swim.", right: "I like swimming.", why: "like 뒤 동사는 -ing(또는 to swim)." },
+      { wrong: "She enjoy to read.", right: "She enjoys reading.", why: "3인칭 단수 -s, enjoy 뒤는 -ing만." },
+      { wrong: "Do you like to playing games?", right: "Do you like playing games?", why: "to와 -ing를 함께 쓰지 않습니다." },
+      { wrong: "I'd like playing tennis now.", right: "I'd like to play tennis now.", why: "would like 뒤에는 to + 동사원형." },
+    ],
+    comparison: {
+      title: "like vs would like",
+      headers: ["like (평소 취향)", "would like (지금 원함)"],
+      rows: [
+        { a: "I like coffee.", b: "I'd like a coffee, please." },
+        { a: "I like going to the cinema.", b: "I'd like to go to the cinema tonight." },
+        { a: "like + -ing / 명사", b: "would like + to 동사 / 명사" },
+      ],
+      summary: "평소 좋아하는 것은 like + -ing, 지금 하고 싶은 것은 would like + to입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
