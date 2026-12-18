@@ -1416,5 +1416,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "친구와의 약속은 appointment보다 plans를 씁니다: I have plans with a friend.",
     usage: "식당·호텔 예약은 reservation/booking, 병원·미용실·상담은 appointment.",
   },
+  {
+    id: "kitchen", word: "kitchen", ko: "부엌", ipa: "/ˈkɪtʃən/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My mum is cooking in the kitchen.", ko: "엄마는 부엌에서 요리하고 계신다." },
+      { en: "We have a big kitchen with a window.", ko: "우리 집 부엌은 크고 창문이 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["kitchen table", "kitchen sink", "in the kitchen"],
+    mistake: "chicken(닭)과 철자·발음이 비슷합니다. kitchen은 [키친], chicken은 [치킨].",
+    usage: "집 안의 방은 보통 the와 함께: in the kitchen.",
+  },
+  {
+    id: "bedroom", word: "bedroom", ko: "침실", ipa: "/ˈbedruːm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Our flat has two bedrooms.", ko: "우리 아파트는 침실이 두 개다." },
+      { en: "My bedroom is small but bright.", ko: "내 침실은 작지만 밝다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a two-bedroom flat", "master bedroom", "spare bedroom"],
+    mistake: "'방 두 개짜리 집'은 a two-bedroom flat(형용사처럼 쓰이면 s 없음).",
+    usage: "그냥 room이라고만 해도 '내 방'은 통합니다: my room.",
+  },
+  {
+    id: "bathroom", word: "bathroom", ko: "욕실, 화장실", ipa: "/ˈbæθruːm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The bathroom is next to the kitchen.", ko: "욕실은 부엌 옆에 있다." },
+      { en: "Can I use your bathroom?", ko: "화장실 좀 써도 될까요?" },
+    ],
+    synonyms: ["toilet (영)", "restroom (미, 공공장소)"], antonyms: [], collocations: ["clean the bathroom", "bathroom sink", "en-suite bathroom"],
+    mistake: "공공 화장실을 물을 때 미국은 restroom, 영국은 toilets가 자연스럽습니다.",
+    usage: "bath의 th는 /θ/: [배θ룸].",
+  },
+  {
+    id: "sofa", word: "sofa", ko: "소파", ipa: "/ˈsoʊfə/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The cat is sleeping on the sofa.", ko: "고양이가 소파 위에서 자고 있다." },
+      { en: "We bought a new sofa last week.", ko: "지난주에 새 소파를 샀다." },
+    ],
+    synonyms: ["couch"], antonyms: [], collocations: ["sit on the sofa", "sofa bed", "a comfortable sofa"],
+    mistake: "'소파에 앉다'는 sit on the sofa(위에). 푹 파묻히는 안락의자는 sit in an armchair.",
+    usage: "끝 모음은 약한 /ə/: [소우퍼].",
+  },
+  {
+    id: "fridge", word: "fridge", ko: "냉장고", ipa: "/frɪdʒ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "There's some milk in the fridge.", ko: "냉장고에 우유가 좀 있어." },
+      { en: "Our fridge is very old and noisy.", ko: "우리 냉장고는 아주 오래되고 시끄럽다." },
+    ],
+    synonyms: ["refrigerator"], antonyms: [], collocations: ["in the fridge", "fridge magnet", "fridge door"],
+    mistake: "냉동실은 freezer입니다. fridge는 냉장실.",
+    usage: "refrigerator의 줄임말로 일상에서는 fridge를 훨씬 많이 씁니다.",
+  },
+  {
+    id: "window", word: "window", ko: "창문", ipa: "/ˈwɪndoʊ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Can you open the window? It's hot.", ko: "창문 좀 열어 줄래? 더워." },
+      { en: "My room has a big window.", ko: "내 방에는 큰 창문이 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["open / close the window", "window seat", "look out of the window"],
+    mistake: "'창밖을 보다'는 look out of the window (look out the window는 미국 구어).",
+    usage: "컴퓨터 화면의 창도 window입니다.",
+  },
+  {
+    id: "wash", word: "wash", ko: "씻다, 빨다", ipa: "/wɑːʃ/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Wash your hands before dinner.", ko: "저녁 먹기 전에 손 씻어." },
+      { en: "I wash my clothes on Sundays.", ko: "나는 일요일에 빨래를 한다." },
+    ],
+    synonyms: ["clean"], antonyms: [], collocations: ["wash your hands", "wash the car", "washing machine"],
+    mistake: "'설거지하다'는 wash the dishes 또는 do the dishes. 3인칭 단수는 washes.",
+    usage: "얼굴·손 같은 몸은 wash, 방·집은 clean.",
+  },
+  {
+    id: "tidy", word: "tidy", ko: "정돈하다; 깔끔한", ipa: "/ˈtaɪdi/", pos: "verb / adjective", level: "A1",
+    examples: [
+      { en: "Please tidy your room before the guests arrive.", ko: "손님 오기 전에 방 좀 치워." },
+      { en: "Her desk is always tidy.", ko: "그녀의 책상은 늘 깔끔하다." },
+    ],
+    synonyms: ["neat"], antonyms: ["messy", "untidy"], collocations: ["tidy up", "tidy your room", "keep it tidy"],
+    mistake: "clean은 먼지·때를 없애는 것, tidy는 물건을 제자리에 정리하는 것입니다.",
+    usage: "tidy up도 자주 씁니다: Let's tidy up.",
+  },
+  {
+    id: "vacuum", word: "vacuum", ko: "진공청소기로 청소하다", ipa: "/ˈvækjuːm/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "I vacuum the living room every Saturday.", ko: "토요일마다 거실을 청소기로 민다." },
+      { en: "The vacuum cleaner is in the cupboard.", ko: "청소기는 벽장 안에 있다." },
+    ],
+    synonyms: ["hoover (영)"], antonyms: [], collocations: ["vacuum the floor", "vacuum cleaner", "robot vacuum"],
+    mistake: "철자는 c 하나, u 둘: vacuum.",
+    usage: "영국에서는 상표명을 따서 hoover라고도 합니다.",
+  },
+  {
+    id: "iron", word: "iron", ko: "다림질하다; 다리미", ipa: "/ˈaɪərn/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "I need to iron my shirt for the interview.", ko: "면접 때문에 셔츠를 다려야 해." },
+      { en: "Be careful, the iron is hot.", ko: "조심해, 다리미 뜨거워." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["iron a shirt", "do the ironing", "steam iron"],
+    mistake: "r을 발음하지 않고 [아이언]입니다. 철자대로 [아이론]이라고 하지 않습니다.",
+    usage: "'다림질을 하다'는 do the ironing.",
+  },
+  {
+    id: "do-the-dishes", word: "do the dishes", ko: "설거지하다", ipa: "/duː ðə ˈdɪʃɪz/", pos: "phrase", level: "A1",
+    examples: [
+      { en: "I cook, and my husband does the dishes.", ko: "내가 요리하고 남편이 설거지를 한다." },
+      { en: "Whose turn is it to do the dishes?", ko: "설거지 누구 차례야?" },
+    ],
+    synonyms: ["wash the dishes", "wash up (영)"], antonyms: [], collocations: ["do the dishes", "do the laundry", "do the shopping"],
+    mistake: "make the dishes ✗. 집안일은 대부분 do를 씁니다.",
+    usage: "dishes는 끝이 /ɪz/로 한 음절이 더해집니다: [디쉬즈].",
+  },
+  {
+    id: "laundry", word: "laundry", ko: "빨래, 세탁물", ipa: "/ˈlɔːndri/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I do the laundry twice a week.", ko: "나는 일주일에 두 번 빨래를 한다." },
+      { en: "The laundry is still wet.", ko: "빨래가 아직 젖어 있다." },
+    ],
+    synonyms: ["washing (영)"], antonyms: [], collocations: ["do the laundry", "laundry basket", "dirty laundry"],
+    mistake: "셀 수 없는 명사라 laundries라고 하지 않습니다.",
+    usage: "영국에서는 do the washing도 같은 뜻입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

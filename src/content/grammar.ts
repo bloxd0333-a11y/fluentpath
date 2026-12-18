@@ -1019,6 +1019,74 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "점(at) → 하루(on) → 긴 기간(in). next·last·this·every 앞에는 아무것도 쓰지 않습니다.",
     },
   },
+  {
+    id: "articles",
+    level: "A1",
+    title: "a, an and the",
+    titleKo: "관사 a·an·the",
+    concept:
+      "영어에서는 셀 수 있는 명사 하나를 말할 때 앞에 관사를 붙여야 합니다. a/an은 '(여럿 중) 어떤 하나', the는 '말하는 사람과 듣는 사람이 둘 다 아는 바로 그것'을 가리킵니다. 처음 꺼내는 이야기에는 a/an, 다시 언급하거나 하나뿐인 것에는 the를 씁니다: I have a cat. The cat is black. a와 an은 뒤 단어의 첫 '소리'가 자음이면 a, 모음이면 an입니다. 한국어에는 관사가 없어 가장 자주 빠뜨리는 부분이니 명사를 쓸 때마다 '관사가 필요한가?'를 확인하는 습관이 중요합니다.",
+    structure: {
+      formulas: [
+        "a + 자음 소리로 시작하는 단수 명사 (a sofa, a university)",
+        "an + 모음 소리로 시작하는 단수 명사 (an apple, an hour)",
+        "the + 이미 아는 것 / 하나뿐인 것 (the kitchen in my flat, the sun)",
+        "관사 없음 + 일반적인 복수·셀 수 없는 명사 (I like dogs. Water is important.)",
+      ],
+      parts: [
+        { label: "a / an", ko: "처음 말하는 것, 여러 개 중 하나, 직업 (She's a nurse.)" },
+        { label: "the", ko: "앞에서 말한 것, 상황상 하나로 정해진 것, 유일한 것" },
+        { label: "No article (∅)", ko: "일반적인 복수/불가산, 식사·운동·언어, home/work/school 등" },
+      ],
+      wordOrder: "관사는 형용사보다 앞에 옵니다: a big kitchen, the old sofa. 형용사가 모음 소리로 시작하면 an으로 바뀝니다: an old sofa, an empty room.",
+    },
+    explanation: [
+      {
+        heading: "a인가 an인가: 철자가 아니라 소리",
+        body:
+          "a와 an은 뜻이 같고, 뒤 단어의 첫 '소리'에 따라 고릅니다. apple, egg, umbrella처럼 모음 소리로 시작하면 an을 씁니다. 중요한 것은 철자가 아니라 소리라는 점입니다. hour는 h가 소리 나지 않아 /aʊ/로 시작하므로 an hour, university는 u로 쓰지만 /juː/(유)로 시작하므로 a university입니다. 마찬가지로 an MP3 player(엠), a one-bedroom flat(원 = /w/)처럼 읽는 소리로 판단합니다. 형용사가 앞에 오면 형용사의 첫소리를 봅니다: an apartment → a big apartment.",
+      },
+      {
+        heading: "처음은 a, 두 번째부터는 the",
+        body:
+          "이야기에 처음 등장하는 것은 듣는 사람이 아직 모르므로 a/an을 씁니다. 한 번 말한 뒤에는 '아까 그것'이 되므로 the로 바꿉니다: There's a sofa and a table in the living room. The sofa is grey. 또 상황상 무엇인지 분명한 것도 the입니다. 같은 집에 사는 가족에게 'Close the door.'라고 하면 어느 문인지 서로 압니다. 집 안의 방(the kitchen, the bathroom), 하나뿐인 것(the sun, the moon, the internet)도 the를 씁니다.",
+      },
+      {
+        heading: "관사를 쓰지 않는 경우",
+        body:
+          "어떤 것을 '일반적으로' 말할 때는 복수형이나 셀 수 없는 명사를 관사 없이 씁니다: I like cats.(고양이라는 동물 전체) / Coffee is expensive here. 반면 'I like the cats.'는 특정 고양이들을 가리킵니다. 식사(have breakfast), 운동(play tennis), 언어(speak English), 과목(study maths) 앞에도 관사를 쓰지 않습니다. go home, at home, go to work, go to bed, go to school처럼 장소의 '본래 목적'을 말하는 표현도 관사가 없습니다. 하지만 학교에 다른 목적으로 갈 때는 'I went to the school to meet the teacher.'처럼 the를 씁니다.",
+      },
+      {
+        heading: "직업과 소개, 그리고 단수 명사 규칙",
+        body:
+          "셀 수 있는 명사가 단수일 때는 관사나 my, this 같은 한정어가 반드시 필요합니다. 'I live in apartment.'는 틀리고 'I live in an apartment.'가 맞습니다. 직업을 말할 때도 a/an을 붙입니다: My mum is a teacher. / He's an engineer. 한국어로는 '선생님이다'로 끝나지만 영어로는 a를 빼면 어색하게 들립니다. 복수(apartments)나 소유격(my apartment)이 있으면 a/an은 쓰지 않습니다: a my room ✗ → my room.",
+      },
+    ],
+    examples: [
+      { en: "I live in a small flat near the station.", ko: "나는 역 근처 작은 아파트에 산다.", note: "처음 말하는 집 → a, 근처의 그 역 → the." },
+      { en: "There's an old sofa in the living room.", ko: "거실에 오래된 소파가 있다.", note: "old가 모음 소리라 an." },
+      { en: "The sofa is very comfortable.", ko: "그 소파는 아주 편하다.", note: "두 번째 언급 → the." },
+      { en: "My brother is a university student.", ko: "내 남동생은 대학생이다.", note: "university는 /j/ 소리라 a." },
+      { en: "I usually have breakfast at home.", ko: "나는 보통 집에서 아침을 먹는다.", note: "식사·at home → 관사 없음." },
+      { en: "Can you turn off the light?", ko: "불 좀 꺼 줄래?", note: "서로 아는 그 불 → the." },
+    ],
+    mistakes: [
+      { wrong: "I have a apartment.", right: "I have an apartment.", why: "모음 소리 앞에는 an." },
+      { wrong: "My sister is nurse.", right: "My sister is a nurse.", why: "직업 앞에는 a/an." },
+      { wrong: "I go to the bed at 11.", right: "I go to bed at 11.", why: "go to bed는 관사 없이." },
+      { wrong: "The dogs are friendly animals. (개 전체)", right: "Dogs are friendly animals.", why: "일반적인 이야기는 관사 없는 복수." },
+    ],
+    comparison: {
+      title: "a/an vs the",
+      headers: ["a / an", "the"],
+      rows: [
+        { a: "There's a key on the table. (어떤 열쇠)", b: "Where's the key? (우리가 아는 그 열쇠)" },
+        { a: "처음 말할 때", b: "다시 말할 때, 하나뿐일 때" },
+        { a: "I want a new sofa.", b: "The new sofa is in the living room." },
+      ],
+      summary: "듣는 사람이 '어느 것인지' 알 수 있으면 the, 모르면 a/an입니다. 일반적인 복수·불가산 명사는 관사 없이 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

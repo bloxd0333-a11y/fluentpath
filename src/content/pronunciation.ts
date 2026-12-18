@@ -395,6 +395,37 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "month", ipa: "/mʌnθ/", ko: "달, 월 (끝소리 /θ/)" },
     ],
   },
+  {
+    id: "schwa",
+    level: "A1",
+    title: "The schwa /ə/",
+    titleKo: "약모음 슈와 /ə/",
+    sounds: [
+      { symbol: "/ə/", label: "a, the, sofa, kitchen, banana의 약한 모음" },
+    ],
+    mouth:
+      "/ə/는 입술과 혀에 힘을 완전히 빼고, 입을 살짝만 벌린 채 짧게 '어'라고 내는 소리입니다. 혀는 입 한가운데 편하게 놓이고 입술은 둥글게도 옆으로도 움직이지 않습니다. 한숨을 쉬듯 '으어'의 중간쯤에서 아주 짧게 냅니다. 영어에서 가장 흔한 모음으로, 강세가 없는 음절은 철자가 a, e, o, u 무엇이든 대부분 이 소리로 약해집니다.",
+    voicing: "/ə/는 유성 모음이지만 매우 짧고 약해서 거의 들리지 않을 때도 있습니다. 강세 음절보다 짧게, 낮게, 작게 내는 것이 핵심입니다.",
+    koreanDifficulty:
+      "한국어는 모든 음절을 또박또박 같은 세기로 읽기 때문에 sofa를 [소-파], banana를 [바-나-나]처럼 철자대로 모음을 살려 발음하기 쉽습니다. 영어 원어민에게는 이렇게 모든 모음을 강하게 말하면 리듬이 어색하고 강세 위치가 들리지 않습니다. 관사 a와 the, 전치사 to·of·for 같은 기능어도 문장 속에서는 /ə/로 약해지므로, 이를 알아야 빠른 영어도 들립니다.",
+    stress: "슈와는 항상 강세가 없는 음절에만 나타납니다. ba-NA-na는 /bəˈnænə/로 첫째·셋째 음절이 /ə/, SO-fa는 /ˈsoʊfə/로 둘째 음절이 /ə/입니다. 강세 음절은 길고 또렷하게, 슈와는 짧게 줄여 대비를 만드세요.",
+    linking: "a cup of tea → [어커버티], to the kitchen → [터더키친]: 기능어의 /ə/가 앞뒤 단어와 붙어 하나처럼 들립니다.",
+    intonation: "문장의 내용어(명사·동사·형용사)는 높고 길게, 관사·전치사의 /ə/는 낮고 짧게 말하면 영어다운 리듬이 생깁니다: There's a SO-fa in the LIV-ing room.",
+    examples: [
+      { word: "sofa", ipa: "/ˈsoʊfə/", ko: "소파 (SO-fə)" },
+      { word: "banana", ipa: "/bəˈnænə/", ko: "바나나 (bə-NA-nə)" },
+      { word: "kitchen", ipa: "/ˈkɪtʃən/", ko: "부엌 (KI-tchən)" },
+      { word: "about", ipa: "/əˈbaʊt/", ko: "~에 대해 (ə-BOUT)" },
+      { word: "camera", ipa: "/ˈkæmərə/", ko: "카메라 (CAM-ə-rə)" },
+      { word: "lemon", ipa: "/ˈlemən/", ko: "레몬 (LEM-ən)" },
+      { word: "teacher", ipa: "/ˈtiːtʃər/", ko: "선생님 (TEA-chər)" },
+      { word: "a table", ipa: "/ə ˈteɪbəl/", ko: "탁자 하나 (관사 a도 /ə/)" },
+      { word: "the bathroom", ipa: "/ðə ˈbæθruːm/", ko: "욕실 (the = /ðə/)" },
+      { word: "to work", ipa: "/tə ˈwɜːrk/", ko: "직장에 (to = /tə/)" },
+      { word: "a cup of tea", ipa: "/ə ˈkʌp əv ˈtiː/", ko: "차 한 잔 (of = /əv/)" },
+      { word: "apartment", ipa: "/əˈpɑːrtmənt/", ko: "아파트 (ə-PART-mənt)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

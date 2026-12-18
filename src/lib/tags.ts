@@ -4,7 +4,7 @@ import { vocabById } from "@/content/vocabulary";
 import { pronunciationById } from "@/content/pronunciation";
 
 const LABELS: Record<string, string> = {
-  "grammar:articles": "관사 a / an",
+  "grammar:articles": "관사 a·an·the",
   "grammar:be-vs-verb": "be동사와 일반동사 구별",
   "grammar:3rd-person-s": "3인칭 단수 -s",
   "grammar:do-does": "do / does 부정문·의문문",
@@ -25,6 +25,7 @@ const LABELS: Record<string, string> = {
   "pron:can-cant": "can / can't 구별",
   "grammar:can": "조동사 can",
   "pron:ordinal-th": "서수와 /θ/",
+  "pron:schwa": "약모음 /ə/",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
