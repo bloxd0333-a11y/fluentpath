@@ -782,6 +782,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Get OFF at CIty HALL.", ipa: "/ɡet ˈɔːf ət ˈsɪti ˈhɔːl/", ko: "시청에서 내리세요" },
     ],
   },
+  {
+    id: "past-continuous-rhythm",
+    level: "A2",
+    title: "Rhythm of the past continuous",
+    titleKo: "과거진행형의 리듬 (약형 was + -ing 연결)",
+    sounds: [
+      { symbol: "/wəz/", label: "문장 가운데 약하게 말하는 was (I was WALKing)" },
+      { symbol: "/wɜːr/ → /wər/", label: "약하게 말하는 were (they were WAITing)" },
+      { symbol: "/ɪŋ/", label: "-ing 끝소리: 혀 뒤쪽을 올려 콧소리, g를 따로 내지 않음" },
+      { symbol: "/wʌz/", label: "강하게 말하는 was (짧은 대답·강조: Yes, I WAS.)" },
+    ],
+    mouth:
+      "약형 was /wəz/는 입술을 살짝 둥글게 모았다가 바로 힘을 빼고, 가운데 모음을 아주 짧은 /ə/로 지나갑니다. 끝의 /z/는 혀끝을 윗잇몸 가까이 두고 목을 울리며 다음 단어로 곧장 넘어갑니다. -ing /ɪŋ/는 입을 조금만 벌린 /ɪ/ 다음, 혀끝은 아래에 두고 혀 뒤쪽을 여린입천장(입천장 뒤쪽)에 붙여 코로 소리를 냅니다. 한국어 받침 'ㅇ'과 거의 같은 위치이므로 [잉그]처럼 '그'를 붙이지 마세요.",
+    voicing: "was의 /z/, were의 /r/, -ing의 /ŋ/는 모두 유성음이라 목이 울립니다. was를 [워스]처럼 무성음 /s/로 끝내면 딱딱하게 들립니다. 다음 단어가 모음으로 시작하면 /z/가 그대로 이어집니다: was_eating → [워지팅].",
+    koreanDifficulty:
+      "한국어 화자는 was와 were를 글자 그대로 [워즈], [워]로 또박또박 크게 말하는 경향이 있습니다. 그러면 정작 중요한 동사(walking, raining)보다 was가 더 크게 들려 리듬이 무너집니다. 또 원어민이 빨리 말하는 'I was going'은 [아이워즈고잉]이 아니라 [아워ㅈ고잉]처럼 들려서 듣기에서 was를 놓치기 쉽습니다. -ing에 [그]를 붙이는 것도 흔한 실수입니다. 문장 가운데의 was/were는 작고 빠르게, 동사의 강세 음절은 크고 길게 말하는 연습이 필요합니다.",
+    stress: "과거진행형 문장에서는 동사 -ing의 강세 음절과 내용어에 강세를 둡니다: I was WALKing HOME. / It was RAINing. was/were는 약하게 말합니다. 단, 짧은 대답(Yes, I WAS.)이나 부정(I WASn't), 대조(I WAS listening! = 진짜 듣고 있었어)에서는 강하게 말합니다.",
+    linking: "was_eating → [워지팅], were_out → [워라웃], was_it → [워짓], wasn't_it → [워즌잇], doing_it → [두잉잇], what_were_you → [와러뤼유].",
+    intonation: "배경을 말하는 앞부분은 끝을 살짝 올려 '이야기가 이어진다'는 신호를 주고 ↗, 사건을 말하는 when 절에서 내립니다 ↘: I was walking home ↗ when I saw the accident ↘. What were you doing? 같은 Wh-의문문은 끝을 내립니다 ↘.",
+    examples: [
+      { word: "I was WALKing.", ipa: "/aɪ wəz ˈwɔːkɪŋ/", ko: "나는 걷고 있었다" },
+      { word: "It was RAINing.", ipa: "/ɪt wəz ˈreɪnɪŋ/", ko: "비가 오고 있었다" },
+      { word: "They were WAITing.", ipa: "/ðeɪ wər ˈweɪtɪŋ/", ko: "그들은 기다리고 있었다" },
+      { word: "She was EATing.", ipa: "/ʃi wəz ˈiːtɪŋ/", ko: "그녀는 먹고 있었다 (was_eating 연결)" },
+      { word: "We were OUT.", ipa: "/wi wər ˈaʊt/", ko: "우리는 밖에 있었다 (were_out 연결)" },
+      { word: "What were you DOing?", ipa: "/ˈwʌt wər jə ˈduːɪŋ/", ko: "뭐 하고 있었어?" },
+      { word: "Yes, I WAS.", ipa: "/jes aɪ ˈwʌz/", ko: "응, 그랬어 (강형)" },
+      { word: "No, I WASn't.", ipa: "/noʊ aɪ ˈwʌzənt/", ko: "아니, 안 그랬어" },
+      { word: "I WAS listening!", ipa: "/aɪ ˈwʌz ˈlɪsənɪŋ/", ko: "진짜 듣고 있었다니까! (강조)" },
+      { word: "SINGing", ipa: "/ˈsɪŋɪŋ/", ko: "노래하는 중 (ng를 [그] 없이)" },
+      { word: "DRIVing", ipa: "/ˈdraɪvɪŋ/", ko: "운전하는 중" },
+      { word: "was GOing", ipa: "/wəz ˈɡoʊɪŋ/", ko: "가고 있었다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -2405,6 +2405,143 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "until은 '거기까지 계속 가', when은 '거기 도착하면 다음 행동을 해'라는 뜻입니다. 둘 다 뒤에는 현재시제를 씁니다.",
     },
   },
+  {
+    id: "past-continuous",
+    level: "A2",
+    title: "Past continuous",
+    titleKo: "과거진행형 (was / were + -ing)",
+    concept:
+      "과거진행형은 과거의 어느 한 순간에 '진행 중이던' 일을 말합니다: At 9 p.m. last night, I was watching TV.(어젯밤 9시에 나는 TV를 보고 있었다) 형태는 was / were + 동사-ing입니다. 과거형(I watched TV)이 '봤다'라는 끝난 사건 하나를 말한다면, 과거진행형은 그 순간에 화면 앞에 앉아 '보는 중이었다'는 장면을 그립니다. 그래서 이야기의 배경을 깔거나, 어떤 일이 일어났을 때 무엇을 하고 있었는지 말할 때 아주 자주 씁니다: I was walking home when it started to rain.",
+    structure: {
+      formulas: [
+        "I / He / She / It + was + 동사-ing (I was cooking.)",
+        "You / We / They + were + 동사-ing (They were playing football.)",
+        "부정: wasn't / weren't + 동사-ing (She wasn't listening.)",
+        "의문: Was / Were + 주어 + 동사-ing? (What were you doing at 8?)",
+      ],
+      parts: [
+        { label: "was / were", ko: "주어에 맞춘 be동사 과거형" },
+        { label: "동사-ing", ko: "진행 중이던 동작" },
+        { label: "at + 시각 / when + 과거형", ko: "어느 순간이었는지" },
+        { label: "wasn't / weren't", ko: "부정 축약" },
+      ],
+      wordOrder: "주어 + was/were + 동사-ing + 나머지. 의문문은 Was/Were를 주어 앞으로 보냅니다: Were you sleeping? 짧은 대답: Yes, I was. / No, I wasn't.",
+    },
+    explanation: [
+      {
+        heading: "과거의 한 순간을 사진처럼",
+        body:
+          "과거진행형은 과거의 특정 시각을 정해 두고 그 순간의 장면을 사진처럼 보여 줍니다. 'What were you doing at 7 o'clock yesterday?' 'I was having dinner with my family.' 이 대답은 7시 정각에 저녁 식사가 '진행 중'이었다는 뜻입니다. 식사는 6시 반에 시작해서 7시 반에 끝났을 수도 있지만, 7시라는 순간에는 한가운데였습니다. 한국어로는 '~하고 있었다', '~하던 중이었다'에 해당합니다. at 7 o'clock, at midnight, this time last week처럼 시각을 함께 말하면 뜻이 더 분명해집니다.",
+      },
+      {
+        heading: "배경과 사건: 과거진행형 + 과거형",
+        body:
+          "이야기에서는 과거진행형이 배경(길게 이어지던 일)을, 과거형이 그 배경을 끊고 들어온 사건(짧게 일어난 일)을 맡습니다. 'I was walking to work when I saw the accident.'에서 걷기는 배경, 사고를 본 것은 갑자기 일어난 사건입니다. 'It was raining and people were running to the station. Suddenly, a car hit the wall.'처럼 앞부분에서 장면을 깔고 Suddenly로 사건을 넣으면 이야기가 생생해집니다. 사건 쪽에 진행형을 쓰면(When I was seeing the accident ✗) 어색하니, 짧은 사건은 과거형으로 두세요.",
+      },
+      {
+        heading: "was와 were 고르기, 진행형으로 쓰지 않는 동사",
+        body:
+          "주어가 I, he, she, it 또는 단수 명사이면 was, you, we, they 또는 복수 명사이면 were입니다: My brother was sleeping. / My parents were cooking. 한국어 화자가 자주 하는 실수는 be동사를 빼는 것(I watching TV ✗)과 -ing를 빼는 것(I was watch TV ✗)입니다. 두 부분이 모두 있어야 합니다. 또 know, like, want, need, believe 같은 상태 동사는 진행형으로 잘 쓰지 않습니다: I knew the answer.(I was knowing ✗) 상태는 '진행 중'이 아니라 그냥 '그랬던 것'이기 때문입니다.",
+      },
+      {
+        heading: "질문과 짧은 대답",
+        body:
+          "사건이 일어났을 때 무엇을 하고 있었는지 묻는 질문은 'What were you doing when …?'입니다. 경찰이나 보험 회사가 목격자에게 묻는 대표적인 질문이기도 합니다: 'What were you doing when the fire started?' 'I was sleeping.' 예/아니요 질문은 Was/Were로 시작합니다: 'Were you driving fast?' 'No, I wasn't.' 짧은 대답에서는 -ing를 반복하지 않고 Yes, I was. / No, I wasn't.로 끝냅니다. 길게 대답하고 싶으면 'No, I wasn't. I was driving slowly because it was raining.'처럼 이유를 덧붙이세요.",
+      },
+    ],
+    examples: [
+      { en: "At 10 p.m. I was reading in bed.", ko: "밤 10시에 나는 침대에서 책을 읽고 있었다.", note: "특정 시각에 진행 중." },
+      { en: "We were having lunch when the phone rang.", ko: "전화가 울렸을 때 우리는 점심을 먹고 있었다.", note: "배경 + 끼어든 사건." },
+      { en: "She wasn't listening to the teacher.", ko: "그녀는 선생님 말을 듣고 있지 않았다.", note: "부정." },
+      { en: "What were you doing at midnight?", ko: "자정에 뭐 하고 있었어?", note: "의문문." },
+      { en: "It was snowing, and the roads were icy.", ko: "눈이 오고 있었고 길이 얼어 있었다.", note: "이야기의 배경." },
+      { en: "Were they waiting for a long time? Yes, they were.", ko: "그들이 오래 기다리고 있었어? 응, 그랬어.", note: "짧은 대답." },
+    ],
+    mistakes: [
+      { wrong: "I watching TV at 9 last night.", right: "I was watching TV at 9 last night.", why: "be동사(was)가 꼭 필요합니다." },
+      { wrong: "They was playing outside.", right: "They were playing outside.", why: "they에는 were를 씁니다." },
+      { wrong: "When I was seeing the accident, I called 119.", right: "When I saw the accident, I called 119.", why: "짧게 일어난 사건은 과거형으로 씁니다." },
+      { wrong: "I was knowing his name.", right: "I knew his name.", why: "know 같은 상태 동사는 진행형으로 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "과거형 vs 과거진행형",
+      headers: ["과거형 (끝난 사건)", "과거진행형 (진행 중이던 장면)"],
+      rows: [
+        { a: "I cooked dinner. (요리를 했다)", b: "I was cooking dinner. (요리하는 중이었다)" },
+        { a: "The phone rang. (짧은 사건)", b: "I was taking a shower. (길게 이어지던 배경)" },
+        { a: "She called me at 8. (8시에 전화함)", b: "She was calling me at 8. (8시에 통화 중이었음)" },
+      ],
+      summary: "끝난 사건 하나는 과거형, 그 순간 진행 중이던 장면은 과거진행형입니다. 이야기에서는 둘을 함께 씁니다.",
+    },
+  },
+  {
+    id: "when-while",
+    level: "A2",
+    title: "when vs while",
+    titleKo: "when과 while (과거진행형과 함께)",
+    concept:
+      "when과 while은 둘 다 '~할 때'로 번역되지만, 과거진행형과 함께 쓸 때 역할이 다릅니다. while 뒤에는 보통 길게 이어지던 일(과거진행형)이 옵니다: While I was cooking, the lights went out.(요리하는 동안 불이 나갔다) when 뒤에는 보통 짧게 일어난 사건(과거형)이 옵니다: I was cooking when the lights went out.(요리하고 있는데 불이 나갔다) 두 문장은 같은 상황을 말하지만, 어느 쪽에 접속사를 붙이느냐에 따라 형태가 달라집니다. 또 while은 두 가지 일이 동시에 진행 중일 때도 씁니다: While I was washing the dishes, my sister was doing her homework.",
+    structure: {
+      formulas: [
+        "While + 과거진행형, 과거형 (While I was jogging, I saw a deer.)",
+        "과거진행형 + when + 과거형 (I was jogging when I saw a deer.)",
+        "When + 과거형, 과거형 (When the alarm rang, we left. = 순서대로 일어남)",
+        "While + 과거진행형, 과거진행형 (While he was driving, I was sleeping. = 동시 진행)",
+      ],
+      parts: [
+        { label: "while", ko: "~하는 동안 (긴 배경)" },
+        { label: "when", ko: "~했을 때 (짧은 사건, 시점)" },
+        { label: "쉼표", ko: "접속사 절이 문장 앞에 오면 쉼표" },
+        { label: "as", ko: "while과 비슷한 '~하는데' (격식)" },
+      ],
+      wordOrder: "When/While 절은 문장 앞이나 뒤에 둘 수 있습니다. 앞에 오면 쉼표를 찍고, 뒤에 오면 쉼표를 보통 생략합니다: While I was sleeping, someone knocked. / Someone knocked while I was sleeping.",
+    },
+    explanation: [
+      {
+        heading: "while = 길게 이어지던 시간",
+        body:
+          "while은 '~하는 동안'이라는 뜻이라 그 뒤에는 시간이 걸리는 일이 옵니다. 그래서 while 뒤에는 과거진행형이 가장 자연스럽습니다: 'While I was waiting for the bus, I met an old friend.' 버스를 기다리던 긴 시간 중 어느 순간에 친구를 만났다는 뜻입니다. 'While I met …'처럼 while 뒤에 순간적인 동작을 쓰면 '만나는 동안'이라는 이상한 뜻이 되어 어색합니다. 한국어 '~하는데', '~하던 중에'가 나오면 while + 과거진행형을 떠올리세요.",
+      },
+      {
+        heading: "when = 짧은 순간, 끼어든 사건",
+        body:
+          "when은 시점을 가리킵니다. 과거진행형 문장 뒤에 when + 과거형을 붙이면 '~하고 있는데 (갑자기) ~했다'라는 뜻이 됩니다: 'I was taking a shower when the doorbell rang.' 이 구조는 이야기에서 놀라운 일이 일어나는 장면에 아주 자주 쓰입니다. 또 when + 과거형, 과거형은 두 사건이 차례로 일어났다는 뜻입니다: 'When the fire alarm rang, everyone left the building.' 알람이 울리고 나서 사람들이 나갔습니다. 이때는 진행형이 아니라 둘 다 과거형입니다.",
+      },
+      {
+        heading: "동시에 진행된 두 가지 일",
+        body:
+          "두 가지 일이 같은 시간 동안 함께 진행되고 있었다면 양쪽 모두 과거진행형을 쓰고 while로 연결합니다: 'While my dad was driving, my mom was reading the map.' 둘 다 배경이고 끼어든 사건은 없습니다. 반면 한쪽만 진행형이면 '배경 + 사건' 구조입니다. 문장을 쓰기 전에 '이건 길게 이어진 일인가, 짧게 일어난 일인가?'를 먼저 따져 보면 시제를 쉽게 고를 수 있습니다. 목격자 진술이나 사고 보고서에서 이 구분이 특히 중요합니다.",
+      },
+      {
+        heading: "쉼표와 어순",
+        body:
+          "When이나 While로 시작하는 절이 문장 맨 앞에 오면 그 절이 끝나는 곳에 쉼표를 찍습니다: 'While we were having dinner, the power went out.' 절이 뒤에 오면 쉼표 없이 씁니다: 'The power went out while we were having dinner.' 뜻은 같습니다. 말할 때는 앞에 온 절의 끝을 살짝 올려 '아직 끝나지 않았다'는 신호를 주고, 문장 끝에서 내립니다. 글에서는 이 쉼표 하나로 문장이 훨씬 읽기 쉬워집니다.",
+      },
+    ],
+    examples: [
+      { en: "While I was cooking, I cut my finger.", ko: "요리하다가 손가락을 베였다.", note: "while + 긴 배경." },
+      { en: "I was cooking when my friend called.", ko: "요리하고 있는데 친구가 전화했다.", note: "when + 끼어든 사건." },
+      { en: "When the bell rang, the students left.", ko: "종이 울리자 학생들이 나갔다.", note: "두 사건이 차례로." },
+      { en: "While I was studying, my brother was playing games.", ko: "내가 공부하는 동안 형은 게임을 하고 있었다.", note: "동시 진행." },
+      { en: "The accident happened while we were crossing the road.", ko: "그 사고는 우리가 길을 건너는 중에 일어났다.", note: "절이 뒤에 오면 쉼표 없음." },
+      { en: "She fell asleep while she was watching the movie.", ko: "그녀는 영화를 보다가 잠들었다.", note: "while + 과거진행형." },
+    ],
+    mistakes: [
+      { wrong: "While I saw my teacher, I was shopping.", right: "While I was shopping, I saw my teacher.", why: "while 뒤에는 길게 이어지던 일(과거진행형)이 옵니다." },
+      { wrong: "I was sleeping when the phone was ringing.", right: "I was sleeping when the phone rang.", why: "끼어든 짧은 사건은 과거형입니다." },
+      { wrong: "While I was walking home I saw a cat.", right: "While I was walking home, I saw a cat.", why: "While 절이 앞에 오면 쉼표를 찍습니다." },
+    ],
+    comparison: {
+      title: "when vs while",
+      headers: ["when (짧은 순간)", "while (긴 시간)"],
+      rows: [
+        { a: "I was reading when he arrived.", b: "While I was reading, he arrived." },
+        { a: "뒤에 보통 과거형", b: "뒤에 보통 과거진행형" },
+        { a: "When I was a child … (시기를 말할 때는 예외)", b: "While she was talking, I was taking notes. (동시 진행)" },
+      ],
+      summary: "while 뒤에는 길게 이어지던 배경, when 뒤에는 짧게 일어난 사건을 둡니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

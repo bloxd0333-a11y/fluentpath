@@ -2856,5 +2856,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "비행기가 '지연되다'는 수동태 be delayed (The flight delayed ✗).",
     usage: "취소는 be cancelled.",
   },
+  {
+    id: "accident", word: "accident", ko: "사고; 우연", ipa: "/ˈæksɪdənt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "There was a car accident on the bridge.", ko: "다리 위에서 교통사고가 났다." },
+      { en: "Sorry, I broke it by accident.", ko: "미안, 실수로 깨뜨렸어." },
+    ],
+    synonyms: ["crash (차량)"], antonyms: ["on purpose (고의로)"], collocations: ["a car accident", "have an accident", "by accident"],
+    mistake: "'사고가 나다'는 have an accident / There was an accident (An accident occurred도 되지만 딱딱합니다).",
+    usage: "by accident = 우연히, 실수로. 반대는 on purpose.",
+  },
+  {
+    id: "crash", word: "crash", ko: "충돌(하다), 추락(하다)", ipa: "/kræʃ/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "A bus crashed into a tree.", ko: "버스가 나무에 들이받았다." },
+      { en: "My computer crashed again.", ko: "컴퓨터가 또 멈췄다." },
+    ],
+    synonyms: ["hit", "collide"], antonyms: [], collocations: ["crash into …", "a plane crash", "the computer crashed"],
+    mistake: "'~에 부딪히다'는 crash into (crash to ✗).",
+    usage: "컴퓨터·앱이 갑자기 멈출 때도 crash를 씁니다.",
+  },
+  {
+    id: "slip", word: "slip", ko: "미끄러지다", ipa: "/slɪp/", pos: "verb", level: "A2",
+    examples: [
+      { en: "I slipped on the ice and fell.", ko: "얼음 위에서 미끄러져 넘어졌다." },
+      { en: "Be careful, don't slip!", ko: "조심해, 미끄러지지 마!" },
+    ],
+    synonyms: ["slide"], antonyms: [], collocations: ["slip on the ice", "slip and fall", "a slippery floor"],
+    mistake: "과거형은 p를 두 번 씁니다: slipped (sliped ✗).",
+    usage: "형용사 slippery = 미끄러운: The floor is slippery.",
+  },
+  {
+    id: "drop", word: "drop", ko: "떨어뜨리다; 떨어지다", ipa: "/drɑːp/", pos: "verb", level: "A2",
+    examples: [
+      { en: "I dropped my phone and the screen broke.", ko: "휴대폰을 떨어뜨려서 화면이 깨졌다." },
+      { en: "The temperature dropped to minus ten.", ko: "기온이 영하 10도로 떨어졌다." },
+    ],
+    synonyms: ["let fall"], antonyms: ["pick up"], collocations: ["drop something", "drop by (잠깐 들르다)", "a drop of water"],
+    mistake: "과거형은 dropped (droped ✗).",
+    usage: "drop은 손에서 놓쳐 떨어뜨리는 것, fall은 사람이나 물건이 스스로 떨어지는 것입니다.",
+  },
+  {
+    id: "injured", word: "injured", ko: "다친, 부상을 입은", ipa: "/ˈɪndʒərd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Two people were injured in the accident.", ko: "그 사고로 두 사람이 다쳤다." },
+      { en: "He's injured, so he can't play today.", ko: "그는 부상 때문에 오늘 경기에 못 나온다." },
+    ],
+    synonyms: ["hurt", "wounded (무기로)"], antonyms: ["unhurt", "safe"], collocations: ["badly injured", "be injured in …", "an injured leg"],
+    mistake: "사고로 다친 것은 be injured (I injured ✗ → I was injured).",
+    usage: "명사 injury = 부상: a serious injury.",
+  },
+  {
+    id: "suddenly", word: "suddenly", ko: "갑자기", ipa: "/ˈsʌdənli/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "Suddenly, the lights went out.", ko: "갑자기 불이 나갔다." },
+      { en: "It suddenly started to rain.", ko: "갑자기 비가 오기 시작했다." },
+    ],
+    synonyms: ["all of a sudden"], antonyms: ["slowly", "gradually"], collocations: ["suddenly stop", "Suddenly, …", "all of a sudden"],
+    mistake: "형용사 sudden(갑작스러운)과 구별하세요: a sudden noise / It suddenly stopped.",
+    usage: "이야기에서 배경(과거진행형) 다음 사건을 시작할 때 자주 씁니다.",
+  },
+  {
+    id: "emergency", word: "emergency", ko: "비상, 응급 상황", ipa: "/ɪˈmɜːrdʒənsi/", pos: "noun", level: "A2",
+    examples: [
+      { en: "In an emergency, call 119.", ko: "비상시에는 119에 전화하세요." },
+      { en: "Use the emergency exit.", ko: "비상구를 이용하세요." },
+    ],
+    synonyms: ["crisis"], antonyms: [], collocations: ["in an emergency", "emergency exit", "emergency room (ER)"],
+    mistake: "강세는 둘째 음절: e-MER-gen-cy.",
+    usage: "미국의 긴급 번호는 911, 영국은 999, 한국은 119(화재·구급)와 112(경찰)입니다.",
+  },
+  {
+    id: "ambulance", word: "ambulance", ko: "구급차", ipa: "/ˈæmbjələns/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Call an ambulance! He's hurt.", ko: "구급차 불러! 그가 다쳤어." },
+      { en: "The ambulance arrived in five minutes.", ko: "구급차가 5분 만에 도착했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["call an ambulance", "by ambulance", "ambulance driver"],
+    mistake: "강세는 첫 음절: AM-bu-lance. [앰뷸런스].",
+    usage: "'구급차로 이송되다'는 be taken to hospital by ambulance.",
+  },
+  {
+    id: "fire", word: "fire", ko: "불, 화재", ipa: "/ˈfaɪər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "There was a fire in the kitchen.", ko: "부엌에서 불이 났다." },
+      { en: "The fire started at midnight.", ko: "화재는 자정에 시작됐다." },
+    ],
+    synonyms: ["flames"], antonyms: [], collocations: ["a fire breaks out", "fire alarm", "fire station", "Fire!"],
+    mistake: "'불이 났다'는 There was a fire (Fire happened ✗).",
+    usage: "소방관은 firefighter, 화재경보기는 fire alarm.",
+  },
+  {
+    id: "police", word: "police", ko: "경찰", ipa: "/pəˈliːs/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The police are asking witnesses to call them.", ko: "경찰이 목격자들에게 연락을 요청하고 있다." },
+      { en: "We called the police.", ko: "우리는 경찰에 신고했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["call the police", "police officer", "police station"],
+    mistake: "police는 항상 복수 취급: The police are … (The police is ✗). 한 명은 a police officer.",
+    usage: "강세는 둘째 음절: po-LICE.",
+  },
+  {
+    id: "witness", word: "witness", ko: "목격자; 목격하다", ipa: "/ˈwɪtnəs/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "Were there any witnesses?", ko: "목격자가 있었나요?" },
+      { en: "She witnessed the accident from her window.", ko: "그녀는 창문으로 사고를 목격했다." },
+    ],
+    synonyms: ["observer"], antonyms: [], collocations: ["a witness to …", "witness an accident", "witness statement"],
+    mistake: "복수는 witnesses (-es).",
+    usage: "목격자 진술에서는 과거진행형을 많이 씁니다: I was standing at the bus stop when …",
+  },
+  {
+    id: "rescue", word: "rescue", ko: "구조하다; 구조", ipa: "/ˈreskjuː/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "Firefighters rescued a cat from the roof.", ko: "소방관들이 지붕에서 고양이를 구조했다." },
+      { en: "The rescue took three hours.", ko: "구조는 세 시간이 걸렸다." },
+    ],
+    synonyms: ["save"], antonyms: [], collocations: ["rescue someone from …", "a rescue team", "come to the rescue"],
+    mistake: "'~에서 구하다'는 rescue A from B.",
+    usage: "save보다 위험한 상황에서 구해 내는 느낌이 강합니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
