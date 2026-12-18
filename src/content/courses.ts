@@ -6,6 +6,7 @@ import { b1Unit4 } from "./lessons/b1-unit4";
 import { a1Unit1More } from "./lessons/a1-unit1-more";
 import { a1Unit2More } from "./lessons/a1-unit2-more";
 import { a2Unit1 } from "./lessons/a2-unit1";
+import { a2Unit2 } from "./lessons/a2-unit2";
 import { a1Unit3 } from "./lessons/a1-unit3";
 import { a1Unit4 } from "./lessons/a1-unit4";
 import { a1Unit5 } from "./lessons/a1-unit5";
@@ -21,7 +22,7 @@ import { a1Unit14 } from "./lessons/a1-unit14";
 import { a1Unit15 } from "./lessons/a1-unit15";
 import { a1Unit16 } from "./lessons/a1-unit16";
 
-export const lessons: Lesson[] = [...a1Unit1, ...a1Unit1More, ...a1Unit2, ...a1Unit2More, ...a1Unit3, ...a1Unit4, ...a1Unit5, ...a1Unit6, ...a1Unit7, ...a1Unit8, ...a1Unit9, ...a1Unit10, ...a1Unit11, ...a1Unit12, ...a1Unit13, ...a1Unit14, ...a1Unit15, ...a1Unit16, ...a2Unit1, ...b1Unit4];
+export const lessons: Lesson[] = [...a1Unit1, ...a1Unit1More, ...a1Unit2, ...a1Unit2More, ...a1Unit3, ...a1Unit4, ...a1Unit5, ...a1Unit6, ...a1Unit7, ...a1Unit8, ...a1Unit9, ...a1Unit10, ...a1Unit11, ...a1Unit12, ...a1Unit13, ...a1Unit14, ...a1Unit15, ...a1Unit16, ...a2Unit1, ...a2Unit2, ...b1Unit4];
 export const lessonById: Record<string, Lesson> = Object.fromEntries(lessons.map((l) => [l.id, l]));
 
 const LEVEL_META: Record<CEFR, { name: string; nameKo: string; description: string }> = {

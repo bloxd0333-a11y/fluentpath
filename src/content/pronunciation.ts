@@ -589,6 +589,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Shall we ask?", ipa: "/ʃəl wi jæsk/", ko: "물어볼까? → [셜위얘스크]" },
     ],
   },
+  {
+    id: "gonna-wanna",
+    level: "A2",
+    title: "gonna and wanna",
+    titleKo: "구어 축약 gonna·wanna",
+    sounds: [
+      { symbol: "/ˈɡʌnə/", label: "going to → gonna (I'm gonna call her.)" },
+      { symbol: "/ˈwɑːnə/", label: "want to → wanna (Do you wanna come?)" },
+      { symbol: "/ˈɡɑːtə/", label: "got to → gotta (I gotta go.)" },
+    ],
+    mouth:
+      "gonna는 /ɡ/에서 혀 뒤쪽을 입천장에 붙였다 떼고, 짧고 약한 /ʌ/ 다음 혀끝을 잇몸에 대는 /n/, 마지막에 힘 뺀 /ə/로 끝냅니다. going to의 /ɪŋ/과 /t/가 사라진 형태입니다. wanna는 입술을 둥글게 내민 /w/ 후 턱을 내려 /ɑː/, 혀끝 /n/, 약한 /ə/입니다. 둘 다 2음절이고 첫 음절에만 가볍게 힘을 줍니다.",
+    voicing: "gonna와 wanna의 자음 /ɡ/, /w/, /n/은 모두 유성음이라 소리가 끊기지 않고 부드럽게 이어집니다. 원래의 /t/(무성음)가 사라지면서 빠르고 매끄러운 소리가 됩니다.",
+    koreanDifficulty:
+      "교과서식으로 [고잉 투], [원트 투]만 배운 한국어 화자는 원어민의 gonna, wanna를 들으면 다른 단어처럼 느껴 알아듣지 못하는 경우가 많습니다. 반대로 말할 때는 모든 상황에서 gonna, wanna를 쓰면 지나치게 가볍게 들릴 수 있습니다. 듣기에서는 반드시 알아들어야 하고, 말할 때는 친구와의 대화에서만 쓰며, 시험·이메일·보고서 같은 글에서는 쓰지 않는 것이 원칙입니다.",
+    stress: "gonna와 wanna 자체는 약하게 말하고, 뒤의 동사에 강세를 둡니다: I'm gonna CALL her. / Do you wanna EAT? 단, '가다'의 뜻인 I'm going to Busan.(장소)은 gonna로 줄이지 않습니다.",
+    linking: "I'm gonna → [아검나], are you gonna → [아유거나], do you wanna → [두유워나] / [주워나], what are you gonna → [워러유거나].",
+    intonation: "Are you gonna come? ↗ (Yes/No) / What are you gonna do? ↘ (Wh-) 억양 규칙은 원래 형태와 같습니다.",
+    examples: [
+      { word: "I'm gonna be late.", ipa: "/aɪm ˈɡʌnə bi ˈleɪt/", ko: "늦을 것 같아" },
+      { word: "It's gonna rain.", ipa: "/ɪts ˈɡʌnə ˈreɪn/", ko: "비 오겠다" },
+      { word: "What are you gonna do?", ipa: "/ˈwʌt ər jə ˈɡʌnə ˈduː/", ko: "뭐 할 거야?" },
+      { word: "We're not gonna stop.", ipa: "/wɪr ˈnɑːt ˈɡʌnə ˈstɑːp/", ko: "우린 멈추지 않을 거야" },
+      { word: "Are you gonna eat that?", ipa: "/ɑːr jə ˈɡʌnə ˈiːt ðæt/", ko: "그거 먹을 거야?" },
+      { word: "I wanna go home.", ipa: "/aɪ ˈwɑːnə ɡoʊ ˈhoʊm/", ko: "집에 가고 싶어" },
+      { word: "Do you wanna come?", ipa: "/də jə ˈwɑːnə ˈkʌm/", ko: "올래?" },
+      { word: "I don't wanna know.", ipa: "/aɪ ˈdoʊnt ˈwɑːnə ˈnoʊ/", ko: "알고 싶지 않아" },
+      { word: "I gotta go.", ipa: "/aɪ ˈɡɑːtə ˈɡoʊ/", ko: "가야 해 (got to)" },
+      { word: "She's going to Busan.", ipa: "/ʃiz ˈɡoʊɪŋ tə buˈsɑːn/", ko: "부산에 가 (장소 → 축약 안 함)" },
+      { word: "I'm going to study.", ipa: "/aɪm ˈɡoʊɪŋ tə ˈstʌdi/", ko: "공부할 거야 (격식체)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

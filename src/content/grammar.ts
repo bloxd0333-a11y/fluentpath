@@ -1576,6 +1576,145 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "about 뒤에만 -ing가 오고, 나머지 제안 표현은 동사원형입니다.",
     },
   },
+  {
+    id: "be-going-to",
+    level: "A2",
+    title: "be going to",
+    titleKo: "be going to (계획과 근거 있는 예측)",
+    concept:
+      "be going to + 동사원형은 미래를 말하는 가장 흔한 방법 중 하나입니다. 두 가지 경우에 씁니다. 첫째, 말하기 전에 이미 정해 둔 계획이나 의도(I'm going to study abroad next year.), 둘째, 지금 눈앞의 증거를 보고 하는 예측(Look at those clouds. It's going to rain.)입니다. be동사는 주어에 맞춰 am/is/are로 바꾸고, going to 뒤에는 항상 동사원형을 씁니다. 구어에서는 going to를 gonna로 줄여 말하는 경우가 많습니다.",
+    structure: {
+      formulas: [
+        "주어 + am/is/are + going to + 동사원형 (She's going to start a new job.)",
+        "주어 + am not / isn't / aren't + going to + 동사원형 (We aren't going to move.)",
+        "Am/Is/Are + 주어 + going to + 동사원형? (Are you going to apply?)",
+        "의문사 + am/is/are + 주어 + going to + 동사원형? (What are you going to do?)",
+      ],
+      parts: [
+        { label: "be", ko: "주어에 맞춘 am / is / are (시제 표시)" },
+        { label: "going to", ko: "고정된 덩어리, 구어로 gonna" },
+        { label: "Base verb", ko: "동사원형 (to 뒤)" },
+        { label: "Time", ko: "tomorrow, next …, this …, in 2030, soon" },
+      ],
+      wordOrder: "미래 시간 표현은 보통 문장 끝: I'm going to visit my parents next weekend. 장소로 '가다'를 말할 때도 그대로 씁니다: I'm going to go to Japan.(구어에서는 I'm going to Japan.도 가능)",
+    },
+    explanation: [
+      {
+        heading: "이미 정한 계획과 의도",
+        body:
+          "be going to의 가장 중요한 쓰임은 '말하기 전에 이미 마음먹은 일'입니다. 'I'm going to learn to drive this summer.'라고 하면 운전을 배우기로 이미 결정했다는 뜻입니다. 그래서 새해 결심, 진로 계획, 여행 계획을 말할 때 자연스럽습니다. 반대로 말하는 순간에 즉석에서 결정한 일에는 will을 씁니다(이 차이는 다음 문법 레슨에서 자세히 다룹니다). 계획을 물을 때는 'What are you going to do after graduation?', 'Are you going to apply for that job?'처럼 묻습니다.",
+      },
+      {
+        heading: "눈앞의 증거로 하는 예측",
+        body:
+          "be going to는 지금 보이는 증거나 상황을 바탕으로 곧 일어날 일을 예측할 때도 씁니다. 하늘에 먹구름이 잔뜩 끼었으면 'It's going to rain.', 아이가 식탁 끝에 컵을 두면 'That glass is going to fall!', 친구 배가 많이 나왔으면(임신) 'She's going to have a baby.'라고 합니다. 이 경우 '내 생각에는'이라는 의견보다는 '증거로 보아 확실하다'는 느낌이 강합니다. 개인적인 생각이나 믿음에 근거한 예측에는 주로 will을 씁니다: I think it'll be sunny tomorrow.",
+      },
+      {
+        heading: "형태: be동사를 잊지 마세요",
+        body:
+          "한국어 화자가 가장 자주 하는 실수는 be동사를 빼는 것입니다: I going to buy a car ✗ → I'm going to buy a car. be동사가 시제와 주어를 표시하므로 반드시 필요합니다. 부정문은 be 뒤에 not: He isn't going to come. 의문문은 be를 주어 앞으로: Is it going to be cold? 짧은 대답도 be동사로: Yes, it is. / No, I'm not. 또 going to 뒤에 -ing나 과거형을 쓰지 않습니다: I'm going to studying ✗ → I'm going to study.",
+      },
+      {
+        heading: "과거의 계획: was/were going to",
+        body:
+          "be going to를 과거형으로 바꾸면 '~하려고 했다(그런데 못 했다)'라는 뜻이 됩니다: I was going to call you, but I forgot.(전화하려고 했는데 잊어버렸어) We were going to go camping, but it rained. 계획이 바뀌었거나 이루어지지 않은 상황을 설명할 때 아주 유용합니다. 사과하거나 변명할 때도 자주 씁니다. 이처럼 be동사의 시제만 바꾸면 '과거에서 본 미래'를 표현할 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "I'm going to study design in Milan.", ko: "나는 밀라노에서 디자인을 공부할 거야.", note: "이미 정한 계획." },
+      { en: "Look at the sky! It's going to snow.", ko: "하늘 좀 봐! 눈이 오겠다.", note: "증거에 근거한 예측." },
+      { en: "We aren't going to buy a house this year.", ko: "올해는 집을 사지 않을 거야.", note: "부정." },
+      { en: "What are you going to do after graduation?", ko: "졸업 후에 뭐 할 거야?", note: "의문사 의문문." },
+      { en: "Is your sister going to move to Seoul?", ko: "네 언니 서울로 이사 와?", note: "Yes/No 의문문." },
+      { en: "I was going to call you, but my phone died.", ko: "전화하려고 했는데 휴대폰이 꺼졌어.", note: "이루지 못한 과거 계획." },
+    ],
+    mistakes: [
+      { wrong: "I going to start a business.", right: "I'm going to start a business.", why: "be동사가 필요합니다." },
+      { wrong: "She is going to visits Paris.", right: "She is going to visit Paris.", why: "to 뒤에는 동사원형." },
+      { wrong: "Are you going to studying tonight?", right: "Are you going to study tonight?", why: "-ing가 아니라 동사원형." },
+      { wrong: "Do you going to come?", right: "Are you going to come?", why: "의문문은 be동사를 앞으로." },
+    ],
+    comparison: {
+      title: "현재진행형 vs be going to",
+      headers: ["현재진행형 (확정된 일정)", "be going to (의도·계획)"],
+      rows: [
+        { a: "I'm meeting Jun at six. (약속이 잡혀 있음)", b: "I'm going to talk to Jun about it. (마음먹음)" },
+        { a: "We're flying to Osaka on Friday. (표 예매됨)", b: "We're going to travel more next year. (의도)" },
+        { a: "시간·장소가 정해진 약속", b: "결심·의도, 증거에 근거한 예측" },
+      ],
+      summary: "가까운 미래의 확정된 일정은 현재진행형, 결심이나 의도는 be going to로 표현하는 경우가 많습니다. 둘 다 '미리 정한 일'이라는 공통점이 있습니다.",
+    },
+  },
+  {
+    id: "will-going-to",
+    level: "A2",
+    title: "will vs be going to",
+    titleKo: "will과 be going to 구별",
+    concept:
+      "will과 be going to는 둘 다 미래를 나타내지만 쓰임이 다릅니다. will은 말하는 순간 즉석에서 내린 결정(I'll get it!), 개인적인 의견이나 믿음에 근거한 예측(I think you'll love it.), 약속·제안·거절(I'll help you. / I won't tell anyone.)에 씁니다. be going to는 미리 세운 계획과 눈앞의 증거에 근거한 예측에 씁니다. 같은 상황이라도 '언제 결정했는가'와 '무엇을 근거로 예측하는가'에 따라 선택이 달라집니다.",
+    structure: {
+      formulas: [
+        "주어 + will ('ll) + 동사원형 (I'll call you later.)",
+        "주어 + won't (will not) + 동사원형 (It won't take long.)",
+        "Will + 주어 + 동사원형? (Will you help me?)",
+        "I think / I don't think + 주어 + will … (I don't think he'll come.)",
+        "probably / definitely: will 뒤, won't 앞 (She'll probably win. / She probably won't win.)",
+      ],
+      parts: [
+        { label: "will", ko: "모든 주어에 같은 모양, 뒤에 동사원형" },
+        { label: "won't", ko: "will not의 축약, 발음 /woʊnt/ (want와 구별)" },
+        { label: "Decision now", ko: "즉석 결정: The phone's ringing. — I'll answer it." },
+        { label: "Opinion", ko: "I think / I hope / probably + will" },
+      ],
+      wordOrder: "부정 예측은 'I think he won't …'보다 'I don't think he'll …'이 자연스럽습니다. 부사 probably, definitely는 will 뒤, won't 앞에 둡니다.",
+    },
+    explanation: [
+      {
+        heading: "즉석 결정은 will, 미리 정한 계획은 going to",
+        body:
+          "말하는 그 순간 결정한 일에는 will을 씁니다. 식당에서 메뉴를 보다가 'I'll have the bibimbap.', 친구가 짐이 무거워 보일 때 'I'll carry that for you.', 전화가 울릴 때 'I'll get it.'처럼요. 반면 이미 결정해서 말하는 일은 be going to입니다: 'I'm going to have bibimbap tonight. I bought all the vegetables yesterday.' 대화에서 A가 'We need milk.'라고 하면 B는 즉석에서 'I'll buy some.'이라고 하고, 나중에 C가 B에게 묻자 'I'm going to buy some milk.'라고 대답합니다. 결정의 시점이 핵심입니다.",
+      },
+      {
+        heading: "의견에 근거한 예측은 will, 증거는 going to",
+        body:
+          "둘 다 예측에 쓸 수 있지만 근거가 다릅니다. 개인적인 생각·경험·믿음으로 예측할 때는 will을 쓰고, 보통 I think, I'm sure, probably, maybe와 함께 씁니다: I think Korea will win the match. / You'll probably like this film. 지금 보이는 증거가 있으면 be going to: Watch out! You're going to fall! 미래에 관한 일반적인 사실도 will로 말합니다: I'll be thirty next year. / The sun will rise at 6:12 tomorrow.",
+      },
+      {
+        heading: "약속, 제안, 부탁, 거절",
+        body:
+          "will은 사람의 의지를 나타내기 때문에 약속(I'll always remember this.), 제안(I'll help you with your homework.), 부탁(Will you open the door, please?), 거절(I won't do it!)에 씁니다. 특히 won't는 '절대 ~하지 않겠다'는 강한 거절이나, 물건이 작동하지 않는다는 뜻으로도 씁니다: The car won't start.(차 시동이 안 걸려) 'Shall I …?'(제가 ~할까요?)도 제안 표현으로 함께 익혀 두면 좋습니다: Shall I open the window? — Yes, please.",
+      },
+      {
+        heading: "자주 하는 실수와 발음",
+        body:
+          "will 뒤에는 to를 쓰지 않습니다: I will to call ✗. 주어가 3인칭이어도 wills ✗. 또 'I will going to'처럼 두 미래 형태를 섞지 마세요. 말할 때는 대부분 'll로 줄입니다: I'll [아일], you'll [율], it'll [이를], we'll [윌]. won't /woʊnt/는 want /wɑːnt/와 모음이 달라 [워운트]처럼 입술을 둥글게 오므리며 발음합니다. 듣기에서 'll이 너무 약해 들리지 않을 수 있으니 문맥(tomorrow, later)으로 미래를 확인하세요.",
+      },
+    ],
+    examples: [
+      { en: "It's cold in here. — I'll close the window.", ko: "여기 춥다. — 내가 창문 닫을게.", note: "즉석 결정 → will." },
+      { en: "I'm going to paint my room this weekend.", ko: "이번 주말에 방을 칠할 거야.", note: "미리 세운 계획 → going to." },
+      { en: "I think it'll be a great year.", ko: "멋진 한 해가 될 것 같아.", note: "의견에 근거한 예측." },
+      { en: "Look out! That car is going to hit the bin!", ko: "조심해! 저 차가 쓰레기통 박겠다!", note: "눈앞의 증거." },
+      { en: "Don't worry. I won't tell anyone.", ko: "걱정 마. 아무한테도 말 안 할게.", note: "약속 (won't)." },
+      { en: "She probably won't come to the meeting.", ko: "그녀는 아마 회의에 안 올 거야.", note: "probably는 won't 앞." },
+    ],
+    mistakes: [
+      { wrong: "I will to visit you.", right: "I'll visit you.", why: "will 뒤에 to를 쓰지 않습니다." },
+      { wrong: "The phone is ringing. — I'm going to answer it.", right: "The phone is ringing. — I'll answer it.", why: "즉석 결정은 will." },
+      { wrong: "I think he won't come.", right: "I don't think he'll come.", why: "부정은 think 쪽에 두는 것이 자연스럽습니다." },
+      { wrong: "She wills be here soon.", right: "She'll be here soon.", why: "will에는 -s가 없습니다." },
+    ],
+    comparison: {
+      title: "will vs be going to",
+      headers: ["will", "be going to"],
+      rows: [
+        { a: "즉석 결정: I'll take this one.", b: "미리 정한 계획: I'm going to buy a new laptop." },
+        { a: "의견 예측: I think it'll rain.", b: "증거 예측: Look at the clouds — it's going to rain." },
+        { a: "약속·제안: I'll help you.", b: "의도: I'm going to help her move on Saturday." },
+      ],
+      summary: "결정을 '지금' 했으면 will, '전에' 했으면 going to. 예측의 근거가 '생각'이면 will, '눈앞의 증거'면 going to입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

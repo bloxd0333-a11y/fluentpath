@@ -2136,5 +2136,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "by foot이 아니라 on foot. 다른 교통수단은 by bus, by car.",
     usage: "일상 대화에서는 I walked there.도 자주 씁니다.",
   },
+  {
+    id: "goal", word: "goal", ko: "목표", ipa: "/ɡoʊl/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My goal is to run a marathon next year.", ko: "내 목표는 내년에 마라톤을 완주하는 거야." },
+      { en: "It's important to set realistic goals.", ko: "현실적인 목표를 세우는 게 중요하다." },
+    ],
+    synonyms: ["aim", "target"], antonyms: [], collocations: ["set a goal", "reach / achieve a goal", "long-term goal"],
+    mistake: "My goal is + to 동사원형: My goal is to pass (My goal is pass ✗).",
+    usage: "축구의 '골'도 goal입니다.",
+  },
+  {
+    id: "career", word: "career", ko: "직업 경력, 진로", ipa: "/kəˈrɪr/", pos: "noun", level: "A2",
+    examples: [
+      { en: "She wants a career in medicine.", ko: "그녀는 의학 분야의 진로를 원한다." },
+      { en: "He changed careers at forty.", ko: "그는 마흔에 진로를 바꿨다." },
+    ],
+    synonyms: ["profession"], antonyms: [], collocations: ["a career in …", "career change", "career goals"],
+    mistake: "강세는 뒤: ca-REER [커리어]. carrier(운반하는 것) [캐리어]와 다릅니다.",
+    usage: "job은 지금 하는 일 하나, career는 평생에 걸친 직업 경로입니다.",
+  },
+  {
+    id: "graduate", word: "graduate", ko: "졸업하다; 졸업생", ipa: "/ˈɡrædʒueɪt/ (v) /ˈɡrædʒuət/ (n)", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "I'm going to graduate next February.", ko: "나는 내년 2월에 졸업한다." },
+      { en: "She's a graduate of Seoul National University.", ko: "그녀는 서울대 졸업생이다." },
+    ],
+    synonyms: ["finish school"], antonyms: [], collocations: ["graduate from", "a university graduate", "after graduation"],
+    mistake: "'~를 졸업하다'는 graduate from + 학교 (graduate the school ✗).",
+    usage: "동사는 끝을 [에잇], 명사는 [엇]으로 약하게 발음합니다.",
+  },
+  {
+    id: "save", word: "save", ko: "(돈을) 모으다, 저축하다; 구하다", ipa: "/seɪv/", pos: "verb", level: "A2",
+    examples: [
+      { en: "I'm saving money for a trip to Europe.", ko: "유럽 여행을 위해 돈을 모으고 있어." },
+      { en: "Don't forget to save the file.", ko: "파일 저장하는 거 잊지 마." },
+    ],
+    synonyms: ["put aside"], antonyms: ["spend", "waste"], collocations: ["save money", "save for …", "save time"],
+    mistake: "'~를 위해 저축하다'는 save for + 목적: save for a car.",
+    usage: "생명을 구하다(save a life), 파일 저장(save a file)에도 씁니다.",
+  },
+  {
+    id: "dream", word: "dream", ko: "꿈; 꿈꾸다", ipa: "/driːm/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "My dream is to open a small bakery.", ko: "내 꿈은 작은 빵집을 여는 거야." },
+      { en: "I dreamed about flying last night.", ko: "어젯밤 하늘을 나는 꿈을 꿨다." },
+    ],
+    synonyms: ["ambition", "wish"], antonyms: [], collocations: ["dream job", "follow your dream", "dream of / about"],
+    mistake: "'꿈을 꾸다'는 have a dream / dream about. see a dream ✗.",
+    usage: "dream job = 꿈의 직장. 과거형 dreamed / dreamt.",
+  },
+  {
+    id: "retire", word: "retire", ko: "은퇴하다", ipa: "/rɪˈtaɪər/", pos: "verb", level: "A2",
+    examples: [
+      { en: "My father is going to retire next year.", ko: "아버지는 내년에 은퇴하실 예정이다." },
+      { en: "She retired from teaching at sixty-two.", ko: "그녀는 예순둘에 교직에서 은퇴했다." },
+    ],
+    synonyms: ["stop working"], antonyms: ["start work"], collocations: ["retire early", "retire from", "retired teacher"],
+    mistake: "명사는 retirement. '은퇴한'은 retired.",
+    usage: "강세는 re-TIRE.",
+  },
+  {
+    id: "probably", word: "probably", ko: "아마", ipa: "/ˈprɑːbəbli/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "It'll probably rain this afternoon.", ko: "오늘 오후에 아마 비가 올 거야." },
+      { en: "I probably won't go to the party.", ko: "나는 아마 파티에 안 갈 거야." },
+    ],
+    synonyms: ["likely"], antonyms: ["unlikely"], collocations: ["probably not", "will probably", "most probably"],
+    mistake: "위치: will 뒤(will probably), won't 앞(probably won't).",
+    usage: "확신 정도: definitely(100%) > probably(80%) > maybe/perhaps(50%).",
+  },
+  {
+    id: "definitely", word: "definitely", ko: "확실히, 틀림없이", ipa: "/ˈdefɪnətli/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "I'll definitely call you tomorrow.", ko: "내일 꼭 전화할게." },
+      { en: "Are you coming? — Definitely!", ko: "올 거야? — 당연하지!" },
+    ],
+    synonyms: ["certainly", "for sure"], antonyms: ["maybe"], collocations: ["definitely not", "will definitely", "I'll definitely …"],
+    mistake: "철자 주의: defin-i-tely (definately ✗).",
+    usage: "단독 대답으로도 많이 씁니다: Definitely!",
+  },
+  {
+    id: "perhaps", word: "perhaps", ko: "아마도, 어쩌면", ipa: "/pərˈhæps/", pos: "adverb", level: "A2",
+    examples: [
+      { en: "Perhaps we'll meet again one day.", ko: "어쩌면 언젠가 다시 만날지도 몰라." },
+      { en: "Perhaps you're right.", ko: "네 말이 맞을지도 몰라." },
+    ],
+    synonyms: ["maybe", "possibly"], antonyms: ["definitely"], collocations: ["perhaps not", "perhaps one day", "or perhaps"],
+    mistake: "perhaps는 보통 문장 맨 앞에 둡니다. maybe보다 약간 격식 있습니다.",
+    usage: "maybe(한 단어)와 may be(~일지도 모른다, 동사)를 구별하세요.",
+  },
+  {
+    id: "future", word: "future", ko: "미래", ipa: "/ˈfjuːtʃər/", pos: "noun / adjective", level: "A2",
+    examples: [
+      { en: "What do you want to do in the future?", ko: "미래에 뭘 하고 싶어?" },
+      { en: "We're planning our future together.", ko: "우리는 함께 미래를 계획하고 있다." },
+    ],
+    synonyms: [], antonyms: ["past"], collocations: ["in the future", "in the near future", "future plans"],
+    mistake: "'미래에'는 in the future (the를 빠뜨리지 마세요).",
+    usage: "in future(영, 앞으로는)와 in the future(언젠가 미래에)는 뉘앙스가 조금 다릅니다.",
+  },
+  {
+    id: "hope", word: "hope", ko: "바라다; 희망", ipa: "/hoʊp/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "I hope you'll enjoy the trip.", ko: "여행 즐겁게 하길 바라." },
+      { en: "We hope to finish by Friday.", ko: "금요일까지 끝내길 바란다." },
+    ],
+    synonyms: ["wish"], antonyms: ["fear"], collocations: ["I hope so", "hope to + 동사", "I hope not"],
+    mistake: "hope + 문장(현재·미래)이 자연스럽습니다: I hope it doesn't rain. wish와 혼동하지 마세요.",
+    usage: "I hope so. = 그러길 바라. / I hope not. = 아니길 바라.",
+  },
+  {
+    id: "predict", word: "predict", ko: "예측하다", ipa: "/prɪˈdɪkt/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Experts predict that prices will rise.", ko: "전문가들은 물가가 오를 것이라고 예측한다." },
+      { en: "Nobody can predict the future.", ko: "아무도 미래를 예측할 수 없다." },
+    ],
+    synonyms: ["forecast", "expect"], antonyms: [], collocations: ["predict the future", "predict that …", "hard to predict"],
+    mistake: "명사는 prediction. 과거형 predicted는 /ɪd/로 3음절.",
+    usage: "날씨 예보는 forecast를 주로 씁니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
