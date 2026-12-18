@@ -330,6 +330,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "ninety", ipa: "/ˈnaɪnti/", ko: "90 (NINE-ty), e 유지" },
     ],
   },
+  {
+    id: "can-cant",
+    level: "A1",
+    title: "can /kən/ vs can't /kænt/",
+    titleKo: "can과 can't 구별",
+    sounds: [
+      { symbol: "/kən/", label: "약한 can: I can SWIM [아이큰스윔]" },
+      { symbol: "/kænt/", label: "강한 can't: I CAN'T swim [아이캔ㅌ스윔]" },
+      { symbol: "/kæn/", label: "강한 can: Yes, I CAN. (문장 끝)" },
+    ],
+    mouth:
+      "약한 /kən/은 입을 거의 벌리지 않고 혀를 가운데 둔 채 짧은 [큰]으로 지나갑니다. 강한 /kæn/과 /kænt/의 /æ/는 턱을 아래로 크게 내리고 입꼬리를 양옆으로 벌려 '애'와 '아'의 중간 소리를 길게 냅니다. can't의 마지막 /t/는 혀끝을 잇몸에 붙이고 멈추기만 하고 터뜨리지 않는 경우가 많습니다.",
+    voicing: "/k/와 /t/는 무성음, 모음과 /n/은 유성음입니다. can't 끝의 /t/는 소리가 거의 나지 않으므로, 대신 /n/ 직후 짧게 숨을 멈추는 느낌으로 구별합니다.",
+    koreanDifficulty:
+      "한국어 화자는 can과 can't를 모두 [캔]으로 같은 세기로 발음하는 경향이 있어 상대가 긍정인지 부정인지 헷갈립니다. 또 듣기에서는 받침 t를 기대하다가 들리지 않아 can't를 can으로 오해하기 쉽습니다. 핵심은 t가 아니라 강세입니다. 긍정 can은 약하고 짧게, 부정 can't는 강하고 길게 말하며 뒤의 동사보다 먼저 힘을 줍니다.",
+    stress:
+      "긍정문: can은 약하고 본동사가 강합니다(I can COOK). 부정문: can't와 본동사 모두 강하지만 can't가 더 분명합니다(I CAN'T COOK). 의문문 처음의 Can도 약합니다(Can you SWIM?). 짧은 대답 끝의 can은 강합니다(Yes, I CAN).",
+    linking: "can I → [크나이], can you → [큰유], can't go → [캔(ㅌ)고]: can't의 t는 자음 앞에서 거의 사라집니다.",
+    intonation: "Can you …? 의문문은 끝을 올리고(↗), 부탁하는 Can you …, please?는 부드럽게 올렸다 내립니다.",
+    examples: [
+      { word: "I can swim.", ipa: "/aɪ kən ˈswɪm/", ko: "수영할 수 있어 (can 약하게)" },
+      { word: "I can't swim.", ipa: "/aɪ ˈkænt ˈswɪm/", ko: "수영 못 해 (can't 강하게)" },
+      { word: "She can drive.", ipa: "/ʃi kən ˈdraɪv/", ko: "그녀는 운전할 수 있다" },
+      { word: "She can't drive.", ipa: "/ʃi ˈkænt ˈdraɪv/", ko: "그녀는 운전을 못 한다" },
+      { word: "Can you cook?", ipa: "/kən jə ˈkʊk/", ko: "요리할 줄 알아?" },
+      { word: "Yes, I can.", ipa: "/jes aɪ ˈkæn/", ko: "응, 할 수 있어 (끝에서 강하게)" },
+      { word: "No, I can't.", ipa: "/noʊ aɪ ˈkænt/", ko: "아니, 못 해" },
+      { word: "Can I help?", ipa: "/kən aɪ ˈhelp/", ko: "도와줄까요?" },
+      { word: "We can't come.", ipa: "/wi ˈkænt ˈkʌm/", ko: "우리는 못 가" },
+      { word: "He can ski.", ipa: "/hi kən ˈskiː/", ko: "그는 스키를 탈 수 있다" },
+      { word: "cannot", ipa: "/ˈkænɑːt/", ko: "can't의 원래 형태, 글에서 강조할 때" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -880,6 +880,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "거리(가까이/멀리)와 수(하나/여럿)를 정하면 지시어가 결정되고, 동사와 명사도 그 수에 맞춥니다.",
     },
   },
+  {
+    id: "can",
+    level: "A1",
+    title: "can and can't",
+    titleKo: "조동사 can (능력·허락·요청)",
+    concept:
+      "can은 동사 앞에 붙어 '~할 수 있다'(능력), '~해도 된다'(허락), '~해 줄래요?'(요청)라는 뜻을 더하는 조동사입니다. 부정은 cannot / can't, 의문문은 can을 주어 앞으로 보냅니다. 주어가 무엇이든 모양이 변하지 않고, 뒤에는 항상 동사원형이 옵니다. 'I can swim.', 'Can I open the window?', 'Can you help me?'처럼 초급 회화에서 가장 많이 쓰는 조동사입니다.",
+    structure: {
+      formulas: [
+        "주어 + can + 동사원형 (She can drive.)",
+        "주어 + can't / cannot + 동사원형 (I can't swim.)",
+        "Can + 주어 + 동사원형? (Can you cook?)",
+        "Yes, 주어 + can. / No, 주어 + can't.",
+        "Can I + 동사원형? (허락) / Can you + 동사원형? (요청)",
+      ],
+      parts: [
+        { label: "Modal verb", ko: "can: 모든 주어에 같은 모양 (cans ✗)" },
+        { label: "Base verb", ko: "can 뒤는 동사원형 (can swims ✗, can to swim ✗)" },
+        { label: "Negative", ko: "can't = cannot (붙여 씀), can not은 특별한 강조에만" },
+        { label: "Degree", ko: "well / a little / at all로 정도 표현" },
+      ],
+      wordOrder: "정도를 나타내는 말은 문장 끝에 둡니다: I can swim well. / I can't swim at all. 의문문에서는 can이 맨 앞: Can she play the piano?",
+    },
+    explanation: [
+      {
+        heading: "능력의 can: 할 수 있는 것과 없는 것",
+        body:
+          "can은 지금 가지고 있는 능력이나 기술을 말할 때 씁니다. 'I can speak English.'(영어를 할 수 있어), 'My dad can't drive.'(아빠는 운전을 못 해)처럼요. can은 조동사라서 주어가 3인칭 단수여도 -s를 붙이지 않습니다. 'He cans swim'이나 'He can swims'는 모두 틀립니다. 또 can 뒤에 to를 쓰지 않습니다: I can to cook ✗. 정도를 더하고 싶으면 문장 끝에 well(잘), a little(조금), not … at all(전혀 못)을 붙입니다: I can cook a little. / I can't sing at all.",
+      },
+      {
+        heading: "의문문과 짧은 대답",
+        body:
+          "능력을 물을 때는 can을 주어 앞으로 보내 'Can you swim?'이라고 합니다. do를 쓰지 않습니다(Do you can swim? ✗). 대답은 'Yes, I can.' / 'No, I can't.'처럼 can만 남기고 동사는 반복하지 않습니다. 의문사와 함께 쓰면 'What can you cook?', 'How many languages can you speak?'처럼 의문사 + can + 주어 + 동사원형 순서입니다. 면접이나 자기소개에서 'What can you do?'에 답할 때 능력을 구체적으로 말하는 연습이 중요합니다.",
+      },
+      {
+        heading: "허락과 요청의 can",
+        body:
+          "Can I …?는 '제가 ~해도 될까요?'라는 허락 요청입니다: Can I use your pen? / Can I go to the bathroom? 대답은 'Sure.', 'Of course.', 'Go ahead.' 또는 'Sorry, you can't.'입니다. Can you …?는 상대에게 '~해 줄래요?'라고 부탁하는 표현입니다: Can you open the window? 더 정중하게 말하고 싶으면 could를 씁니다: Could you help me, please? 선생님이나 처음 만난 어른에게는 could나 please를 붙이는 것이 좋습니다. 이때 could는 과거가 아니라 정중함을 나타냅니다.",
+      },
+      {
+        heading: "can과 can't의 발음",
+        body:
+          "긍정문의 can은 약하게 [큰] /kən/으로 말하고, 뒤의 동사에 강세를 둡니다: I can SWIM. 부정의 can't는 강하고 길게 [캔트] /kænt/로 말하며, 미국 영어에서는 끝의 t가 거의 들리지 않아 [캔]처럼 들립니다. 그래서 can과 can't는 t 소리보다 모음의 길이와 강세로 구별합니다. 짧은 대답 'Yes, I can.'에서는 can이 문장 끝에 와서 강하게 [캔]으로 발음합니다. 듣기에서 can't를 can으로 잘못 들으면 뜻이 정반대가 되니 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "I can play the guitar, but I can't sing.", ko: "나는 기타는 칠 수 있지만 노래는 못 한다.", note: "능력 / but으로 대조." },
+      { en: "My grandma can speak three languages.", ko: "우리 할머니는 3개 국어를 할 수 있다.", note: "3인칭 단수에도 can 그대로." },
+      { en: "Can you ride a bike? — Yes, I can.", ko: "자전거 탈 줄 알아? — 응, 탈 줄 알아.", note: "짧은 대답." },
+      { en: "Can I borrow your charger?", ko: "충전기 좀 빌려도 될까?", note: "허락 요청." },
+      { en: "Could you say that again, please?", ko: "다시 한번 말씀해 주시겠어요?", note: "정중한 요청 could." },
+      { en: "He can't swim at all.", ko: "그는 수영을 전혀 못 한다.", note: "not … at all = 전혀." },
+    ],
+    mistakes: [
+      { wrong: "She can dances very well.", right: "She can dance very well.", why: "can 뒤에는 동사원형입니다." },
+      { wrong: "Do you can drive?", right: "Can you drive?", why: "can 의문문에는 do를 쓰지 않습니다." },
+      { wrong: "I can to speak Chinese.", right: "I can speak Chinese.", why: "can 뒤에 to를 쓰지 않습니다." },
+      { wrong: "I can swimming well.", right: "I can swim well.", why: "-ing가 아니라 동사원형입니다." },
+    ],
+    comparison: {
+      title: "Can I …? vs Can you …?",
+      headers: ["Can I …? (허락 구하기)", "Can you …? (부탁하기)"],
+      rows: [
+        { a: "Can I sit here?", b: "Can you move your bag?" },
+        { a: "Can I open the window?", b: "Can you open the window?" },
+        { a: "제가 ~해도 될까요?", b: "당신이 ~해 줄래요?" },
+      ],
+      summary: "행동하는 사람이 나면 Can I, 상대면 Can you. 더 정중하게는 Could I / Could you를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

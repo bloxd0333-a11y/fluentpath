@@ -22,6 +22,8 @@ const LABELS: Record<string, string> = {
   "pron:ing": "-ing /ŋ/ 발음",
   "pron:word-stress": "단어 강세",
   "pron:teen-ty": "-teen / -ty 숫자",
+  "pron:can-cant": "can / can't 구별",
+  "grammar:can": "조동사 can",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

@@ -1176,5 +1176,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "카드는 by card, 현금은 in cash. 물건 값을 낼 때는 pay for: pay for the tickets (pay the tickets ✗).",
     usage: "과거형은 payed가 아니라 paid입니다.",
   },
+  {
+    id: "swim", word: "swim", ko: "수영하다", ipa: "/swɪm/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Can you swim? — Yes, a little.", ko: "수영할 줄 알아? — 응, 조금." },
+      { en: "We swam in the sea yesterday.", ko: "우리는 어제 바다에서 수영했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["go swimming", "swim in the sea", "swimming pool"],
+    mistake: "-ing형은 m을 겹쳐 swimming. 과거형은 swam, 과거분사는 swum.",
+    usage: "'수영장'은 swimming pool, 줄여서 pool.",
+  },
+  {
+    id: "drive", word: "drive", ko: "운전하다", ipa: "/draɪv/", pos: "verb", level: "A1",
+    examples: [
+      { en: "My mum can drive, but my dad can't.", ko: "엄마는 운전할 줄 알지만 아빠는 못 한다." },
+      { en: "I drive to work every day.", ko: "나는 매일 차로 출근한다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["drive a car", "drive to work", "driving licence"],
+    mistake: "자전거·오토바이·말은 drive가 아니라 ride입니다: ride a bike.",
+    usage: "'운전면허'는 영국 driving licence, 미국 driver's license.",
+  },
+  {
+    id: "ride", word: "ride", ko: "(자전거·말 등을) 타다", ipa: "/raɪd/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I learned to ride a bike when I was six.", ko: "나는 여섯 살 때 자전거 타는 법을 배웠다." },
+      { en: "Can you ride a horse?", ko: "말 탈 줄 알아?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["ride a bike", "ride a horse", "go for a ride"],
+    mistake: "버스·지하철은 보통 take를 씁니다: take the bus. ride the bus는 미국 구어에서만 씁니다.",
+    usage: "다리를 벌리고 올라타는 것(자전거, 말, 오토바이)에 ride를 씁니다.",
+  },
+  {
+    id: "draw", word: "draw", ko: "(선으로) 그리다", ipa: "/drɔː/", pos: "verb", level: "A1",
+    examples: [
+      { en: "She can draw really well.", ko: "그녀는 그림을 정말 잘 그린다." },
+      { en: "Can you draw me a map?", ko: "약도 좀 그려 줄래?" },
+    ],
+    synonyms: ["sketch"], antonyms: [], collocations: ["draw a picture", "draw a map", "draw a line"],
+    mistake: "물감으로 칠하는 그림은 paint입니다. 연필·펜으로 그리면 draw.",
+    usage: "과거형 drew, 과거분사 drawn. 그림은 a drawing.",
+  },
+  {
+    id: "speak", word: "speak", ko: "말하다, (언어를) 하다", ipa: "/spiːk/", pos: "verb", level: "A1",
+    examples: [
+      { en: "How many languages can you speak?", ko: "몇 개 언어를 할 수 있어?" },
+      { en: "Can I speak to the manager?", ko: "매니저와 이야기할 수 있을까요?" },
+    ],
+    synonyms: ["talk"], antonyms: [], collocations: ["speak English", "speak to someone", "speak slowly"],
+    mistake: "언어 앞에서는 speak를 씁니다: speak Korean (talk Korean ✗).",
+    usage: "speak는 talk보다 약간 격식 있고, 언어·연설에 씁니다.",
+  },
+  {
+    id: "climb", word: "climb", ko: "오르다, 등반하다", ipa: "/klaɪm/", pos: "verb", level: "A1",
+    examples: [
+      { en: "We climbed the mountain in four hours.", ko: "우리는 네 시간 만에 산을 올랐다." },
+      { en: "My little brother can climb trees.", ko: "내 남동생은 나무를 탈 수 있다." },
+    ],
+    synonyms: [], antonyms: ["descend"], collocations: ["climb a mountain", "climb the stairs", "rock climbing"],
+    mistake: "끝의 b는 소리 나지 않습니다: [클라임]. climbing도 [클라이밍].",
+    usage: "'산을 오르다'는 climb up 없이 climb a mountain으로 충분합니다.",
+  },
+  {
+    id: "borrow", word: "borrow", ko: "빌리다", ipa: "/ˈbɑːroʊ/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Can I borrow your pen?", ko: "펜 좀 빌려도 될까?" },
+      { en: "I borrowed three books from the library.", ko: "도서관에서 책 세 권을 빌렸다." },
+    ],
+    synonyms: [], antonyms: ["lend"], collocations: ["borrow something from someone", "borrow money", "borrow a book"],
+    mistake: "borrow는 내가 받는 것, lend는 내가 주는 것: Can you lend me your pen? = Can I borrow your pen?",
+    usage: "화장실처럼 옮길 수 없는 것은 use: Can I use your bathroom?",
+  },
+  {
+    id: "repeat", word: "repeat", ko: "반복하다, 다시 말하다", ipa: "/rɪˈpiːt/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Could you repeat that, please?", ko: "다시 말씀해 주시겠어요?" },
+      { en: "Listen and repeat.", ko: "듣고 따라 하세요." },
+    ],
+    synonyms: ["say again"], antonyms: [], collocations: ["repeat after me", "repeat a question", "repeat a mistake"],
+    mistake: "'다시 반복하다'를 repeat again이라고 하면 중복입니다.",
+    usage: "강세는 re-PEAT. 못 알아들었을 때 Sorry?만 말해도 됩니다.",
+  },
+  {
+    id: "open", word: "open", ko: "열다; 열린", ipa: "/ˈoʊpən/", pos: "verb / adjective", level: "A1",
+    examples: [
+      { en: "Can you open the window?", ko: "창문 좀 열어 줄래?" },
+      { en: "The shop is open until 9 p.m.", ko: "가게는 밤 9시까지 연다." },
+    ],
+    synonyms: [], antonyms: ["close", "shut"], collocations: ["open a door", "open your book", "open 24 hours"],
+    mistake: "'가게가 열려 있다'는 The shop is open. (is opened ✗)",
+    usage: "책을 펴다, 앱을 열다, 계좌를 개설하다에도 open을 씁니다.",
+  },
+  {
+    id: "close", word: "close", ko: "닫다", ipa: "/kloʊz/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Please close the door.", ko: "문 좀 닫아 주세요." },
+      { en: "The bank closes at four.", ko: "은행은 4시에 닫는다." },
+    ],
+    synonyms: ["shut"], antonyms: ["open"], collocations: ["close the door", "close your eyes", "closed on Sundays"],
+    mistake: "동사 close는 /kloʊz/(z 소리), 형용사 close(가까운)는 /kloʊs/(s 소리)입니다.",
+    usage: "'닫혀 있다'는 The shop is closed.",
+  },
+  {
+    id: "explain", word: "explain", ko: "설명하다", ipa: "/ɪkˈspleɪn/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Can you explain this word to me?", ko: "이 단어 좀 설명해 줄래요?" },
+      { en: "The teacher explained the rules.", ko: "선생님이 규칙을 설명했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["explain something to someone", "explain why", "explain clearly"],
+    mistake: "explain me ✗ → explain to me. 사람 앞에 to가 필요합니다.",
+    usage: "명사는 explanation(설명).",
+  },
+  {
+    id: "spell", word: "spell", ko: "철자를 말하다", ipa: "/spel/", pos: "verb", level: "A1",
+    examples: [
+      { en: "How do you spell your name?", ko: "이름 철자가 어떻게 돼요?" },
+      { en: "Can you spell that, please?", ko: "철자 좀 불러 주시겠어요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["spell a word", "spell your name", "spelling mistake"],
+    mistake: "How do you spell…?에서 do를 빠뜨리지 마세요. How spell ✗.",
+    usage: "철자를 부를 때는 알파벳을 하나씩: K-I-M.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
