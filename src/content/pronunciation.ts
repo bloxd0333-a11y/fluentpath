@@ -718,6 +718,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "hour", ipa: "/aʊər/", ko: "시간 (h 묵음)" },
     ],
   },
+  {
+    id: "have-to-hafta",
+    level: "A2",
+    title: "have to /hæftə/",
+    titleKo: "have to를 [해프터]로 말하기",
+    sounds: [
+      { symbol: "/ˈhæftə/", label: "have to (의무) — v가 /f/로 바뀜" },
+      { symbol: "/ˈhæstə/", label: "has to — s가 무성음 /s/" },
+      { symbol: "/ˈhætə/", label: "had to — d가 t에 흡수됨" },
+    ],
+    mouth:
+      "have to를 의무의 뜻으로 말할 때 v는 뒤의 무성음 /t/의 영향으로 /f/가 됩니다. 윗니를 아랫입술 안쪽에 가볍게 대고 목을 울리지 않은 채 바람만 내보낸 뒤, 바로 혀끝을 윗잇몸에 붙여 /t/, 힘 뺀 /ə/로 끝냅니다. /æ/는 턱을 크게 내리고 입꼬리를 옆으로 당기는 '애'보다 넓은 소리입니다. mustn't /ˈmʌsənt/는 첫 t를 소리 내지 않고 /s/에서 바로 /n/으로 넘어갑니다.",
+    voicing: "have의 v는 원래 유성음이지만, 의무의 have to에서는 무성음 /f/로 바뀝니다. has to의 s도 /z/가 아니라 무성음 /s/입니다. 반면 '가지다'라는 뜻의 have two cars에서는 v가 유성음 그대로입니다.",
+    koreanDifficulty:
+      "한국어 화자는 have to를 [해브 투]로 또박또박 끊어 말하는 경우가 많습니다. 그러면 원어민에게는 '두 개를 가지고 있다(have two)'처럼 들리거나 어색하게 느껴집니다. 또한 빠른 말 속의 [해프터], [해스터], [해러]를 알아듣지 못해 '의무'라는 핵심 정보를 놓치기 쉽습니다. mustn't를 [머스트 낫]처럼 두 단어로 말하는 것도 흔한 실수입니다.",
+    stress: "have to 자체는 약하게, 뒤의 동사에 강세: I have to GO. / You don't have to PAY. 의무를 강조할 때만 HAVE에 강세를 둡니다: I really HAVE to go.",
+    linking: "have to go → [해프터고우], has to work → [해스터워r크], had to wait → [해러웨잇] (미국식 t 탄음), don't have to → [돈해프터].",
+    intonation: "Do I have to pay? ↗ (Yes/No 질문) / What time do we have to leave? ↘ (Wh- 질문).",
+    examples: [
+      { word: "I have to go.", ipa: "/aɪ ˈhæftə ˈɡoʊ/", ko: "가야 해" },
+      { word: "She has to work.", ipa: "/ʃi ˈhæstə ˈwɜːrk/", ko: "그녀는 일해야 해" },
+      { word: "We had to wait.", ipa: "/wi ˈhætə ˈweɪt/", ko: "기다려야 했어" },
+      { word: "You don't have to pay.", ipa: "/ju ˈdoʊnt ˈhæftə ˈpeɪ/", ko: "돈 안 내도 돼" },
+      { word: "Do I have to sign?", ipa: "/də aɪ ˈhæftə ˈsaɪn/", ko: "서명해야 하나요?" },
+      { word: "He doesn't have to come.", ipa: "/hi ˈdʌzənt ˈhæftə ˈkʌm/", ko: "그는 안 와도 돼" },
+      { word: "You mustn't smoke.", ipa: "/ju ˈmʌsənt ˈsmoʊk/", ko: "담배 피우면 안 돼" },
+      { word: "You must wear it.", ipa: "/ju məst ˈwer ɪt/", ko: "그걸 착용해야 해" },
+      { word: "I have two cars.", ipa: "/aɪ ˈhæv tuː ˈkɑːrz/", ko: "차가 두 대 있어 (v 유성음)" },
+      { word: "I'll have to call him.", ipa: "/aɪl ˈhæftə ˈkɔːl hɪm/", ko: "그에게 전화해야 할 거야" },
+      { word: "Do we have to?", ipa: "/də wi ˈhæf tuː/", ko: "꼭 해야 해? (문장 끝 to는 강형)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

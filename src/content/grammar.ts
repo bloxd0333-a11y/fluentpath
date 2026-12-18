@@ -2129,6 +2129,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "친구에게는 Why don't you나 should, 걱정되는 상황에서는 You'd better를 씁니다. 공손함이 필요할수록 부드러운 쪽을 고르세요.",
     },
   },
+  {
+    id: "have-to",
+    level: "A2",
+    title: "have to / don't have to",
+    titleKo: "have to (의무)와 don't have to (불필요)",
+    concept:
+      "have to + 동사원형은 '~해야 한다'라는 의무나 필요를 나타냅니다. 규칙이나 상황 때문에 어쩔 수 없이 해야 하는 일에 주로 씁니다: I have to wear a uniform at work. 주어가 3인칭 단수면 has to, 과거는 had to입니다. 가장 중요한 점은 부정형 don't have to가 '~하면 안 된다'가 아니라 '~할 필요가 없다'라는 뜻이라는 것입니다: You don't have to come early.(일찍 올 필요 없어) 의문문은 Do/Does로 만듭니다: Do I have to pay?",
+    structure: {
+      formulas: [
+        "주어 + have to / has to + 동사원형 (She has to work on Saturdays.)",
+        "주어 + don't / doesn't have to + 동사원형 (You don't have to bring anything.)",
+        "Do / Does + 주어 + have to + 동사원형? (Do we have to wear a tie?)",
+        "주어 + had to + 동사원형 (과거) (I had to wait for an hour.)",
+      ],
+      parts: [
+        { label: "have to", ko: "일반동사처럼 변함: has to, had to, will have to" },
+        { label: "don't have to", ko: "필요 없음 (금지 아님!)" },
+        { label: "Do … have to?", ko: "의문문은 do/does 사용" },
+        { label: "had to", ko: "must에는 과거형이 없어서 과거 의무는 had to" },
+      ],
+      wordOrder: "have to는 조동사가 아니라 일반동사처럼 움직입니다. 그래서 부정과 의문에 do/does/did가 필요합니다: She doesn't have to …, Did you have to …?",
+    },
+    explanation: [
+      {
+        heading: "have to: 규칙과 상황이 만든 의무",
+        body:
+          "have to는 말하는 사람의 생각보다 외부의 규칙, 법, 상황 때문에 해야 하는 일에 씁니다. 'I have to get up at six because my train leaves at 6:40.'(기차 시간 때문에), 'Students have to wear a uniform.'(학교 규칙), 'You have to show your passport.'(공항 규정)처럼요. 한국어 '~해야 한다'와 거의 같아서 이해하기 쉽지만, 형태가 일반동사처럼 바뀐다는 점에 주의하세요. 주어가 he, she, it이면 has to [해스터], 과거는 had to, 미래는 will have to입니다: 'He has to work late tonight.' 'We had to cancel the trip.'",
+      },
+      {
+        heading: "don't have to: 할 필요가 없다",
+        body:
+          "한국어 화자가 가장 많이 틀리는 부분입니다. don't have to는 '하면 안 된다'가 아니라 '안 해도 된다, 할 필요가 없다'입니다. 'You don't have to wear a suit.'는 정장을 입어도 되고 안 입어도 된다는 뜻이지, 입으면 안 된다는 뜻이 아닙니다. 'It's free. You don't have to pay.'(무료라서 돈 낼 필요 없어) 반대로 '~하면 안 된다'는 금지는 mustn't나 can't로 말합니다: You mustn't smoke here. 이 차이를 모르면 상대를 크게 오해하게 만들 수 있으니 꼭 구별해서 기억하세요.",
+      },
+      {
+        heading: "의문문과 짧은 대답",
+        body:
+          "have to는 일반동사처럼 do/does로 의문문을 만듭니다. 'Do I have to fill in this form?'(이 양식을 작성해야 하나요?), 'Does she have to work tomorrow?'(그녀는 내일 일해야 해?) 대답은 'Yes, you do. / No, you don't.' 또는 'Yes, she does. / No, she doesn't.'입니다. 의문사와 함께: 'What time do we have to be there?', 'How long do I have to wait?' 이런 질문은 새 직장, 학교, 기숙사, 관공서에서 규칙을 확인할 때 매우 유용합니다. Have I to …?처럼 have를 앞으로 보내는 형태는 쓰지 않습니다.",
+      },
+      {
+        heading: "과거와 미래의 의무",
+        body:
+          "must에는 과거형이 없기 때문에, 과거에 해야 했던 일은 항상 had to로 말합니다: 'Yesterday I had to stay late at the office.' 'When I was at school, we had to clean the classroom every day.' 부정 과거는 didn't have to(~할 필요가 없었다): 'I didn't have to cook because my mom made dinner.' 미래는 will have to: 'You'll have to change trains at Seoul Station.' 이렇게 have to는 시제를 자유롭게 바꿀 수 있어서, 의무를 말하는 가장 기본적이고 활용도 높은 표현입니다. 발음은 보통 [해프터]로 v가 f처럼 들립니다.",
+      },
+    ],
+    examples: [
+      { en: "I have to wear a uniform at work.", ko: "나는 직장에서 유니폼을 입어야 한다.", note: "규칙에 따른 의무." },
+      { en: "She has to leave at five.", ko: "그녀는 5시에 나가야 한다.", note: "3인칭 has to." },
+      { en: "You don't have to bring food. We have lots.", ko: "음식 안 가져와도 돼. 많이 있어.", note: "불필요." },
+      { en: "Do we have to book in advance?", ko: "미리 예약해야 하나요?", note: "의문문." },
+      { en: "We had to wait two hours at the airport.", ko: "공항에서 두 시간을 기다려야 했다.", note: "과거 had to." },
+      { en: "You'll have to change trains.", ko: "기차를 갈아타야 할 거예요.", note: "미래." },
+    ],
+    mistakes: [
+      { wrong: "She have to work today.", right: "She has to work today.", why: "3인칭 단수는 has to." },
+      { wrong: "Have I to pay now?", right: "Do I have to pay now?", why: "의문문은 do를 씁니다." },
+      { wrong: "You don't have to smoke here. (금지의 뜻으로)", right: "You mustn't smoke here.", why: "금지는 mustn't, don't have to는 불필요." },
+      { wrong: "I must went to the bank yesterday.", right: "I had to go to the bank yesterday.", why: "과거 의무는 had to." },
+    ],
+    comparison: {
+      title: "don't have to vs mustn't",
+      headers: ["don't have to (필요 없음)", "mustn't (금지)"],
+      rows: [
+        { a: "You don't have to come. (와도 되고 안 와도 됨)", b: "You mustn't come. (오면 안 됨)" },
+        { a: "You don't have to pay. (무료)", b: "You mustn't take photos. (촬영 금지)" },
+        { a: "선택은 상대에게", b: "선택의 여지 없음" },
+      ],
+      summary: "긍정문 have to와 must는 비슷하지만, 부정문은 뜻이 완전히 다릅니다. don't have to = 안 해도 된다, mustn't = 하면 안 된다.",
+    },
+  },
+  {
+    id: "must-have-to",
+    level: "A2",
+    title: "must vs have to",
+    titleKo: "must와 have to, mustn't",
+    concept:
+      "must와 have to는 긍정문에서 둘 다 '~해야 한다'이지만 느낌이 다릅니다. must는 말하는 사람이 스스로 중요하다고 느끼는 의무나 강한 권고(I must call my mom tonight.), 그리고 공식 규칙과 표지판(Passengers must wear seatbelts.)에 씁니다. have to는 외부 상황이나 규칙 때문에 어쩔 수 없는 의무에 더 자주 씁니다. 부정형 mustn't는 '~하면 안 된다'는 금지로, '할 필요 없다'는 don't have to와 뜻이 완전히 다릅니다. must는 조동사라서 -s, to, do가 붙지 않습니다.",
+    structure: {
+      formulas: [
+        "주어 + must + 동사원형 (You must wear a helmet.)",
+        "주어 + mustn't (must not) + 동사원형 (You mustn't park here.)",
+        "주어 + have to + 동사원형 (I have to work this weekend.)",
+        "주어 + don't have to + 동사원형 (You don't have to wait.)",
+      ],
+      parts: [
+        { label: "must", ko: "말하는 사람의 판단·공식 규칙, 조동사" },
+        { label: "mustn't", ko: "금지, 발음 [머선트] (t 묵음)" },
+        { label: "have to", ko: "외부 상황의 의무, 일반동사처럼 변함" },
+        { label: "can't", ko: "일상 대화의 금지: You can't park here." },
+      ],
+      wordOrder: "must 뒤에는 바로 동사원형: must go (must to go ✗). must에는 과거형이 없으므로 과거 의무는 had to로 바꿉니다.",
+    },
+    explanation: [
+      {
+        heading: "must: 내가 중요하다고 느끼는 의무",
+        body:
+          "must는 말하는 사람이 '꼭 해야겠다'고 판단할 때 씁니다. 'I must remember to buy a birthday card.'(꼭 기억해야지), 'You must try this cake. It's amazing!'(꼭 먹어 봐)처럼 강한 권유에도 쓰입니다. 반면 'I have to work on Saturday.'는 회사 규칙 때문에 어쩔 수 없다는 느낌입니다. 같은 상황이라도 'I must study tonight.'는 '내가 스스로 공부해야겠다', 'I have to study tonight.'는 '시험이 있어서 해야 한다'에 가깝습니다. 다만 실제 대화에서는 have to가 훨씬 자주 쓰이고, must는 다소 강하고 격식 있게 들립니다.",
+      },
+      {
+        heading: "공식 규칙과 표지판의 must",
+        body:
+          "공문서, 안내문, 표지판, 규정에서는 must가 자주 등장합니다: 'All visitors must sign in at reception.', 'Passengers must not leave bags unattended.', 'Applications must be received by May 1.' 이런 문장은 의견이 아니라 공식적인 요구 사항입니다. 하지만 이 규칙을 다른 사람에게 말로 전할 때는 보통 have to로 바꿉니다: 'We have to sign in at reception.' 즉, 글로 된 규칙은 must, 그 규칙을 이야기할 때는 have to가 자연스럽습니다. 이 차이를 알면 공식 문서를 읽을 때와 대화할 때 모두 정확하게 이해할 수 있습니다.",
+      },
+      {
+        heading: "mustn't: 금지",
+        body:
+          "mustn't(must not)는 '절대 ~하면 안 된다'라는 강한 금지입니다: 'You mustn't use your phone during the exam.' 'You mustn't touch the paintings.' 발음은 [머선트]로 첫 번째 t가 소리 나지 않습니다. 일상 대화에서는 can't를 더 많이 씁니다: 'You can't smoke in here.' 가장 중요한 것은 mustn't와 don't have to를 혼동하지 않는 것입니다. 'You mustn't come to the meeting.'은 회의에 오면 안 된다는 뜻이고, 'You don't have to come to the meeting.'은 올 필요가 없다(와도 괜찮다)는 뜻입니다.",
+      },
+      {
+        heading: "형태 정리",
+        body:
+          "must는 조동사입니다. 그래서 He musts ✗, must to ✗, Do I must ✗는 모두 틀립니다. 의문문은 'Must I …?'도 가능하지만 오래되고 딱딱하게 들려서, 보통 'Do I have to …?'로 묻습니다. 과거는 must의 형태가 없으므로 had to, 미래는 will have to를 씁니다: 'Last year I had to take the bus.', 'Next year you'll have to pay more.' 정리하면, 현재 긍정에서만 must와 have to가 경쟁하고, 나머지 시제와 의문문은 have to가 담당합니다. 금지는 mustn't / can't, 불필요는 don't have to로 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "I must call my grandmother tonight.", ko: "오늘 밤에 할머니께 꼭 전화드려야겠어.", note: "내 판단." },
+      { en: "All staff must wear ID cards.", ko: "전 직원은 사원증을 착용해야 합니다.", note: "공식 규칙." },
+      { en: "You mustn't use your phone in the exam.", ko: "시험 중에 휴대폰을 사용하면 안 됩니다.", note: "금지." },
+      { en: "You don't have to print the ticket.", ko: "표를 출력할 필요는 없어요.", note: "불필요." },
+      { en: "We had to show our passports twice.", ko: "여권을 두 번 보여 줘야 했다.", note: "과거는 had to." },
+      { en: "You must try the kimchi stew here!", ko: "여기 김치찌개 꼭 먹어 봐!", note: "강한 권유." },
+    ],
+    mistakes: [
+      { wrong: "You must to show your ID.", right: "You must show your ID.", why: "must 뒤에 to를 쓰지 않습니다." },
+      { wrong: "He musts finish today.", right: "He must finish today.", why: "조동사에 -s를 붙이지 않습니다." },
+      { wrong: "Yesterday I must work late.", right: "Yesterday I had to work late.", why: "과거 의무는 had to." },
+      { wrong: "You mustn't bring a gift. It's not necessary.", right: "You don't have to bring a gift.", why: "불필요는 don't have to." },
+    ],
+    comparison: {
+      title: "must / have to / mustn't / don't have to",
+      headers: ["의무·금지", "뜻"],
+      rows: [
+        { a: "must / have to", b: "~해야 한다 (의무)" },
+        { a: "mustn't / can't", b: "~하면 안 된다 (금지)" },
+        { a: "don't have to", b: "~할 필요 없다 (선택)" },
+      ],
+      summary: "긍정문은 must와 have to가 비슷하지만, 부정문은 mustn't(금지)와 don't have to(불필요)로 뜻이 완전히 갈립니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

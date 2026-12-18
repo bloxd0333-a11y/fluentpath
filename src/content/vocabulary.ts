@@ -2616,5 +2616,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "과거형도 hurt입니다 (hurted ✗). 아픈 부위가 주어면 3인칭 -s: My head hurts.",
     usage: "'Where does it hurt?'는 병원에서 가장 먼저 듣는 질문입니다.",
   },
+  {
+    id: "rule", word: "rule", ko: "규칙", ipa: "/ruːl/", pos: "noun", level: "A2",
+    examples: [
+      { en: "You have to follow the rules.", ko: "규칙을 따라야 한다." },
+      { en: "It's against the rules to run by the pool.", ko: "수영장 옆에서 뛰는 것은 규칙 위반이다." },
+    ],
+    synonyms: ["regulation"], antonyms: [], collocations: ["follow / obey the rules", "break a rule", "against the rules"],
+    mistake: "규칙을 '지키다'는 follow (keep the rule도 가능하지만 follow가 더 흔함), '어기다'는 break.",
+    usage: "r로 시작합니다: [루울] (lule ✗).",
+  },
+  {
+    id: "sign", word: "sign", ko: "표지판; 서명하다", ipa: "/saɪn/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "The sign says 'No parking'.", ko: "표지판에 '주차 금지'라고 쓰여 있다." },
+      { en: "Please sign here.", ko: "여기에 서명해 주세요." },
+    ],
+    synonyms: ["notice"], antonyms: [], collocations: ["a road sign", "the sign says …", "sign a form"],
+    mistake: "g는 소리 나지 않습니다: [사인]. 연예인의 '사인'은 autograph입니다.",
+    usage: "표지판 내용을 말할 때 The sign says …를 씁니다.",
+  },
+  {
+    id: "allowed", word: "allowed", ko: "허용된", ipa: "/əˈlaʊd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Dogs are not allowed in the shop.", ko: "가게에 개는 출입할 수 없다." },
+      { en: "Are we allowed to take photos?", ko: "사진 찍어도 되나요?" },
+    ],
+    synonyms: ["permitted"], antonyms: ["forbidden", "banned"], collocations: ["be allowed to + 동사", "not allowed", "allowed in"],
+    mistake: "be allowed to + 동사원형: We're allowed to leave early (We allowed to ✗).",
+    usage: "발음은 [얼라우드], aloud(소리 내어)와 같은 발음입니다.",
+  },
+  {
+    id: "fine-penalty", word: "fine", ko: "벌금; 벌금을 물리다", ipa: "/faɪn/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "I got a parking fine.", ko: "주차 위반 벌금을 받았다." },
+      { en: "You'll be fined if you litter.", ko: "쓰레기를 버리면 벌금을 물게 됩니다." },
+    ],
+    synonyms: ["penalty"], antonyms: [], collocations: ["get a fine", "pay a fine", "a parking fine"],
+    mistake: "I'm fine(괜찮아)의 fine과 철자가 같지만 뜻이 다릅니다. 문맥으로 구별하세요.",
+    usage: "'벌금을 물다'는 get / pay a fine.",
+  },
+  {
+    id: "smoke", word: "smoke", ko: "담배를 피우다; 연기", ipa: "/smoʊk/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "You mustn't smoke in the building.", ko: "건물 안에서 담배를 피우면 안 된다." },
+      { en: "There's smoke coming from the kitchen!", ko: "부엌에서 연기가 나!" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["no smoking", "smoke-free", "give up smoking"],
+    mistake: "표지판은 No smoking (No smoke ✗).",
+    usage: "담배를 끊다는 quit / give up smoking.",
+  },
+  {
+    id: "parking", word: "parking", ko: "주차", ipa: "/ˈpɑːrkɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "There's no parking on this street.", ko: "이 길에는 주차할 수 없다." },
+      { en: "Is there free parking?", ko: "무료 주차가 되나요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["parking lot", "free parking", "no parking", "parking space"],
+    mistake: "주차장은 a parking lot (미국) / a car park (영국). 'parking'만으로 주차장을 뜻하지 않습니다.",
+    usage: "동사 park: Where can I park?",
+  },
+  {
+    id: "uniform", word: "uniform", ko: "유니폼, 교복", ipa: "/ˈjuːnɪfɔːrm/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Students have to wear a school uniform.", ko: "학생들은 교복을 입어야 한다." },
+      { en: "The staff uniform is blue.", ko: "직원 유니폼은 파란색이다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["wear a uniform", "school uniform", "in uniform"],
+    mistake: "u가 /juː/ 소리라서 a uniform (an uniform ✗).",
+    usage: "강세는 앞: U-ni-form [유니폼].",
+  },
+  {
+    id: "deadline", word: "deadline", ko: "마감", ipa: "/ˈdedlaɪn/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The deadline is Friday at noon.", ko: "마감은 금요일 정오다." },
+      { en: "I have to meet the deadline.", ko: "마감을 지켜야 한다." },
+    ],
+    synonyms: ["due date"], antonyms: [], collocations: ["meet a deadline", "miss a deadline", "a tight deadline"],
+    mistake: "마감을 '지키다'는 meet, '놓치다'는 miss (keep the deadline보다 meet이 자연스러움).",
+    usage: "과제는 due를 써서 The essay is due on Monday.라고도 합니다.",
+  },
+  {
+    id: "on-time", word: "on time", ko: "제시간에", ipa: "/ɑːn ˈtaɪm/", pos: "phrase", level: "A2",
+    examples: [
+      { en: "You have to be on time for work.", ko: "직장에 제시간에 와야 한다." },
+      { en: "The train left on time.", ko: "기차가 정시에 출발했다." },
+    ],
+    synonyms: ["punctual"], antonyms: ["late"], collocations: ["be on time", "arrive on time", "right on time"],
+    mistake: "on time(정각에)과 in time(늦지 않게, 여유 있게)은 조금 다릅니다.",
+    usage: "I made it just in time!(간신히 늦지 않았다)",
+  },
+  {
+    id: "attend", word: "attend", ko: "참석하다, 다니다", ipa: "/əˈtend/", pos: "verb", level: "A2",
+    examples: [
+      { en: "All staff must attend the meeting.", ko: "전 직원은 회의에 참석해야 한다." },
+      { en: "She attends a language school.", ko: "그녀는 어학원에 다닌다." },
+    ],
+    synonyms: ["go to", "be present at"], antonyms: ["miss"], collocations: ["attend a meeting", "attend classes", "attend school"],
+    mistake: "attend 뒤에 to를 쓰지 않습니다: attend the meeting (attend to the meeting ✗).",
+    usage: "go to보다 격식 있는 표현입니다.",
+  },
+  {
+    id: "permission", word: "permission", ko: "허락, 허가", ipa: "/pərˈmɪʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "You need permission to leave early.", ko: "일찍 나가려면 허락이 필요하다." },
+      { en: "Did you ask for permission?", ko: "허락을 받았어?" },
+    ],
+    synonyms: ["approval"], antonyms: [], collocations: ["ask for permission", "get permission", "without permission"],
+    mistake: "셀 수 없는 명사: get permission (get a permission ✗).",
+    usage: "동사는 permit, 일상에서는 allow를 더 자주 씁니다.",
+  },
+  {
+    id: "absent", word: "absent", ko: "결석한, 결근한", ipa: "/ˈæbsənt/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "He was absent from school yesterday.", ko: "그는 어제 학교에 결석했다." },
+      { en: "If you are absent, you have to call the office.", ko: "결근하면 사무실에 전화해야 한다." },
+    ],
+    synonyms: ["away", "off"], antonyms: ["present"], collocations: ["absent from …", "be absent", "absent without permission"],
+    mistake: "~에 결석하다는 absent from (absent in ✗).",
+    usage: "명사는 absence: an absence of three days.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
