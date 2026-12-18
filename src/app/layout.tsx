@@ -3,6 +3,7 @@ import { Nunito, Noto_Sans_KR } from "next/font/google";
 import "./globals.css";
 import { ProgressProvider } from "@/lib/store";
 import { AppShell } from "@/components/AppShell";
+import { PwaRegister } from "@/components/PwaRegister";
 
 const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", weight: ["400", "600", "700", "800", "900"] });
 const notoKr = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-noto-kr", weight: ["400", "500", "700", "900"], preload: false });
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="font-sans antialiased">
+        <PwaRegister />
         <ProgressProvider>
           <AppShell>{children}</AppShell>
         </ProgressProvider>

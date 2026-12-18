@@ -36,6 +36,11 @@ function Routes() {
   return <Page key={path} />;
 }
 
+declare const __FP_WEB__: boolean;
+if (__FP_WEB__ && "serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <ProgressProvider>
