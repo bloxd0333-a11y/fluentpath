@@ -329,6 +329,128 @@ export const vocabulary: VocabEntry[] = [
     mistake: "정각에만 씁니다: 7:30 o'clock ✗ → seven thirty / half past seven ✓. 숫자 뒤 a.m./p.m.과 함께 쓰지 않습니다: 9 o'clock a.m. ✗.",
     usage: "시각 앞 전치사는 at입니다: at seven o'clock. 구어에서는 o'clock을 생략하기도 합니다: at seven.",
   },
+  // ── A2 · Unit 1: Travel memories / holiday activities ──────────────────
+  {
+    id: "trip", word: "trip", ko: "여행 (다녀오는 짧은 여행)", ipa: "/trɪp/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We took a trip to Gyeongju last spring.", ko: "우리는 지난봄에 경주로 여행을 갔다." },
+      { en: "How was your trip?", ko: "여행 어땠어?" },
+    ],
+    synonyms: ["journey", "holiday"], antonyms: [], collocations: ["take a trip", "a business trip", "a day trip", "a school trip"],
+    mistake: "'여행 가다'를 go to trip으로 말하지 않습니다: go to trip ✗ → go on a trip / take a trip ✓.",
+    usage: "trip은 갔다가 돌아오는 비교적 짧은 여행입니다. 동사로 '여행하다'는 travel을 씁니다.",
+  },
+  {
+    id: "visit", word: "visit", ko: "방문하다; 방문", ipa: "/ˈvɪzɪt/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "We visited my aunt in Daegu.", ko: "우리는 대구에 있는 이모를 방문했다." },
+      { en: "It was my first visit to Japan.", ko: "그것이 나의 첫 일본 방문이었다." },
+    ],
+    synonyms: ["go to", "see"], antonyms: [], collocations: ["visit a museum", "pay a visit", "a short visit"],
+    mistake: "visit 뒤에는 전치사 없이 장소·사람이 바로 옵니다: visit to Paris ✗ → visit Paris ✓. 명사 visit에는 to를 씁니다: my visit to Paris.",
+    usage: "규칙동사라 과거형은 visited /ˈvɪzɪtɪd/입니다(t로 끝나므로 /ɪd/).",
+  },
+  {
+    id: "stay", word: "stay", ko: "머무르다, 묵다", ipa: "/steɪ/", pos: "verb", level: "A2",
+    examples: [
+      { en: "We stayed at a small hotel near the beach.", ko: "우리는 해변 근처의 작은 호텔에 묵었다." },
+      { en: "I stayed home all weekend.", ko: "나는 주말 내내 집에 있었다." },
+    ],
+    synonyms: ["remain", "spend time"], antonyms: ["leave"], collocations: ["stay at a hotel", "stay with friends", "stay up late", "stay home"],
+    mistake: "숙소에 묵을 때는 at, 사람 집에 머물 때는 with: stay in my friend ✗ → stay with my friend ✓.",
+    usage: "stay home은 미국식, stay at home은 영국식으로 둘 다 맞습니다.",
+  },
+  {
+    id: "beach", word: "beach", ko: "해변, 바닷가", ipa: "/biːtʃ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We walked along the beach at sunset.", ko: "우리는 해 질 녘에 해변을 따라 걸었다." },
+      { en: "Haeundae Beach was very crowded.", ko: "해운대 해수욕장은 매우 붐볐다." },
+    ],
+    synonyms: ["seaside", "shore"], antonyms: [], collocations: ["on the beach", "at the beach", "a sandy beach"],
+    mistake: "/iː/를 짧게 발음하면 전혀 다른(비속어) 단어처럼 들립니다. '비-치'처럼 길게 발음하세요.",
+    usage: "해변 '위에서' 하는 일은 on the beach(lie on the beach), 장소로서 '해변에'는 at the beach.",
+  },
+  {
+    id: "view", word: "view", ko: "경치, 전망; 견해", ipa: "/vjuː/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Our room had a great view of the sea.", ko: "우리 방은 바다 전망이 아주 좋았다." },
+      { en: "The view from the top was amazing.", ko: "정상에서 본 경치는 놀라웠다." },
+    ],
+    synonyms: ["scenery", "sight"], antonyms: [], collocations: ["a view of", "an ocean view", "enjoy the view", "in my view (내 생각에)"],
+    mistake: "scenery는 셀 수 없는 명사지만 view는 셀 수 있습니다: a beautiful scenery ✗ → beautiful scenery / a beautiful view ✓.",
+    usage: "'~의 경치'는 a view of + 장소, '~에서 본 경치'는 the view from + 장소입니다.",
+  },
+  {
+    id: "amazing", word: "amazing", ko: "놀라운, 굉장한", ipa: "/əˈmeɪzɪŋ/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "The food was amazing.", ko: "음식이 정말 굉장했다." },
+      { en: "We had an amazing time in Jeju.", ko: "우리는 제주에서 정말 멋진 시간을 보냈다." },
+    ],
+    synonyms: ["wonderful", "incredible", "fantastic"], antonyms: ["terrible", "boring"], collocations: ["an amazing time", "amazing view", "absolutely amazing"],
+    mistake: "amazing(놀라운: 대상)과 amazed(놀란: 사람의 감정)를 구별하세요: I was amazing ✗ → I was amazed ✓.",
+    usage: "very amazing보다 absolutely/really amazing이 자연스럽습니다. 이미 강한 형용사라 very와 잘 쓰지 않습니다.",
+    register: "구어에서 매우 흔합니다. 격식 있는 글에서는 remarkable, impressive를 씁니다.",
+  },
+  {
+    id: "sightseeing", word: "sightseeing", ko: "관광", ipa: "/ˈsaɪtsiːɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We went sightseeing in Rome.", ko: "우리는 로마에서 관광을 했다." },
+      { en: "There was no time for sightseeing.", ko: "관광할 시간이 없었다." },
+    ],
+    synonyms: ["touring"], antonyms: [], collocations: ["go sightseeing", "a sightseeing tour", "do some sightseeing"],
+    mistake: "go to sightseeing ✗ → go sightseeing ✓. 'go + -ing 활동'에는 to를 쓰지 않습니다(go shopping, go swimming).",
+    usage: "셀 수 없는 명사입니다: a sightseeing ✗.",
+  },
+  {
+    id: "souvenir", word: "souvenir", ko: "기념품", ipa: "/ˌsuːvəˈnɪr/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I bought some souvenirs for my coworkers.", ko: "동료들에게 줄 기념품을 샀다." },
+      { en: "This mug is a souvenir from London.", ko: "이 머그잔은 런던에서 산 기념품이다." },
+    ],
+    synonyms: ["keepsake", "memento"], antonyms: [], collocations: ["souvenir shop", "buy souvenirs", "a souvenir from"],
+    mistake: "강세는 마지막 음절입니다: sou-ve-NIR. [수베니어]처럼 첫 음절에 강세를 두지 마세요.",
+    usage: "'~에서 산 기념품'은 a souvenir from + 장소. 남에게 주는 선물은 gift / present라고도 합니다.",
+  },
+  {
+    id: "pack", word: "pack", ko: "(짐을) 싸다", ipa: "/pæk/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Did you pack your passport?", ko: "여권 챙겼어?" },
+      { en: "I packed my bag the night before.", ko: "전날 밤에 가방을 쌌다." },
+    ],
+    synonyms: ["get ready"], antonyms: ["unpack"], collocations: ["pack a bag", "pack light (짐을 가볍게 싸다)", "pack up"],
+    mistake: "'짐을 싸다'를 make a baggage라고 하지 않습니다: pack (my bags) ✓.",
+    usage: "목적어 없이 'I need to pack.'(짐 싸야 해)만으로도 씁니다. 반대는 unpack(짐을 풀다).",
+  },
+  {
+    id: "flight", word: "flight", ko: "비행, 항공편", ipa: "/flaɪt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Our flight was delayed for two hours.", ko: "우리 항공편이 두 시간 지연됐다." },
+      { en: "It's a twelve-hour flight to New York.", ko: "뉴욕까지는 12시간 비행이다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["catch a flight", "miss a flight", "book a flight", "a direct flight"],
+    mistake: "'12시간 비행'처럼 숫자가 형용사로 쓰이면 hour에 -s를 붙이지 않습니다: a twelve-hours flight ✗.",
+    usage: "비행기 자체는 plane, 그 비행기를 타는 일정·편은 flight입니다: I missed my flight.",
+  },
+  {
+    id: "tourist", word: "tourist", ko: "관광객", ipa: "/ˈtʊrɪst/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The palace was full of tourists.", ko: "궁궐은 관광객으로 가득했다." },
+      { en: "Insadong is popular with tourists.", ko: "인사동은 관광객에게 인기가 많다." },
+    ],
+    synonyms: ["visitor", "traveller"], antonyms: ["local"], collocations: ["tourist attraction", "tourist information", "foreign tourists"],
+    mistake: "tourist는 사람, tour는 여행·견학입니다: I joined a tourist ✗ → I joined a tour ✓.",
+    usage: "tourist attraction은 '관광 명소'입니다. 현지 사람은 local이라고 합니다.",
+  },
+  {
+    id: "rent", word: "rent", ko: "빌리다(돈을 내고); 임대료", ipa: "/rent/", pos: "verb / noun", level: "A2",
+    examples: [
+      { en: "We rented a car in Jeju.", ko: "우리는 제주에서 차를 빌렸다." },
+      { en: "The rent here is very high.", ko: "이곳은 월세가 매우 비싸다." },
+    ],
+    synonyms: ["hire (영국)"], antonyms: ["return"], collocations: ["rent a car", "rent a bike", "pay rent"],
+    mistake: "돈을 내고 빌리는 것은 rent, 무료로 빌리는 것은 borrow입니다: I borrowed a car from the company(렌터카) ✗ → I rented a car ✓.",
+    usage: "영국에서는 차·자전거를 빌릴 때 hire도 씁니다: hire a car.",
+  },
 ];
 
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

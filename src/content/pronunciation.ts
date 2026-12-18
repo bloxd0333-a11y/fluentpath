@@ -99,6 +99,41 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "although", ipa: "/ɔːlˈðoʊ/", ko: "비록 ~이지만" },
     ],
   },
+  {
+    id: "past-vowels",
+    level: "A2",
+    title: "Vowel changes in past forms",
+    titleKo: "과거형의 모음 변화",
+    sounds: [
+      { symbol: "/ɪ/ → /æ/", label: "sit → sat, drink → drank" },
+      { symbol: "/aɪ/ → /oʊ/", label: "write → wrote, drive → drove" },
+      { symbol: "/iː/ → /e/", label: "meet → met, feel → felt" },
+      { symbol: "/ɔː/", label: "bought, thought, taught" },
+    ],
+    mouth:
+      "/æ/(sat)는 턱을 크게 내리고 입꼬리를 옆으로 당긴 채 '애'와 '아' 사이 소리를 냅니다. 한국어 '애'보다 입을 훨씬 크게 벌립니다. /oʊ/(wrote)는 '오'로 시작해 입술을 점점 둥글게 오므리며 '우' 쪽으로 미끄러지는 이중모음입니다. /e/(met)는 한국어 '에'와 비슷하지만 짧고 가볍게 끝냅니다. /ɔː/(bought)는 입술을 살짝 둥글게 하고 턱을 내린 상태에서 '오'와 '아' 사이 소리를 길게 냅니다(미국식은 /ɑː/에 가깝게 들리기도 합니다).",
+    voicing: "모든 모음은 유성음입니다. 다만 뒤 자음이 무성음(/t/, /k/)이면 모음이 짧아지고, 유성음(/d/, /v/)이면 조금 길어집니다: wrote(짧게) vs rode(길게).",
+    koreanDifficulty:
+      "한국어에는 /æ/와 /e/의 구별이 거의 없어(애·에 통합) sat과 set, bad와 bed가 같게 들리기 쉽습니다. 또 /oʊ/를 '오' 하나로 짧게 끊어 wrote가 [롯]처럼 들리면 원어민은 rot과 혼동할 수 있습니다. 과거형은 철자도 불규칙해서, 철자를 보고 발음을 추측하면 틀리기 쉽습니다: read(과거) /red/, said /sed/, bought /bɔːt/.",
+    stress: "과거형 자체는 대부분 한 음절입니다. 문장에서는 과거형 동사에 자연스럽게 강세가 와서 시제를 분명히 전달합니다: We WENT to the BEACH.",
+    linking: "과거형 끝 자음은 다음 모음과 이어집니다: ate an apple → [에이레내플], got up → [가럽](미국식 t 탄음).",
+    intonation: "이야기를 할 때는 문장마다 끝을 내리면 단정한 사실 전달이 되고, 사건을 나열할 때 중간 항목은 살짝 올렸다가 마지막 항목에서 내립니다: We swam ↗, ate ↗, and slept ↘.",
+    examples: [
+      { word: "sat", ipa: "/sæt/", ko: "앉았다 (sit)" },
+      { word: "drank", ipa: "/dræŋk/", ko: "마셨다 (drink)" },
+      { word: "swam", ipa: "/swæm/", ko: "수영했다 (swim)" },
+      { word: "wrote", ipa: "/roʊt/", ko: "썼다 (write)" },
+      { word: "drove", ipa: "/droʊv/", ko: "운전했다 (drive)" },
+      { word: "rode", ipa: "/roʊd/", ko: "탔다 (ride)" },
+      { word: "met", ipa: "/met/", ko: "만났다 (meet)" },
+      { word: "felt", ipa: "/felt/", ko: "느꼈다 (feel)" },
+      { word: "slept", ipa: "/slept/", ko: "잤다 (sleep)" },
+      { word: "bought", ipa: "/bɔːt/", ko: "샀다 (buy)" },
+      { word: "thought", ipa: "/θɔːt/", ko: "생각했다 (think)" },
+      { word: "read", ipa: "/red/", ko: "읽었다 (read의 과거)" },
+      { word: "said", ipa: "/sed/", ko: "말했다 (say)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

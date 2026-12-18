@@ -265,6 +265,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "시점이 보이면 과거시제, '지금'과 연결되면 현재완료. 대화는 현재완료로 시작해 과거시제로 이어지는 경우가 많습니다.",
     },
   },
+  {
+    id: "past-simple-irregular",
+    level: "A2",
+    title: "Past simple: irregular verbs",
+    titleKo: "과거시제: 불규칙동사",
+    concept:
+      "과거시제(past simple)는 이미 끝난 과거의 일을 말할 때 씁니다. 대부분의 동사는 -ed를 붙여 과거형을 만들지만(walk → walked), 자주 쓰는 동사 상당수는 모양이 완전히 바뀌는 불규칙동사입니다(go → went, eat → ate). 일상 대화에서 가장 많이 쓰는 동사가 바로 이 불규칙동사들이라서, 여행·주말·경험 이야기를 하려면 꼭 익혀야 합니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + 과거형 (I went to Jeju.)",
+        "부정: 주어 + did not (didn't) + 동사원형 (I didn't go.)",
+        "의문: Did + 주어 + 동사원형 ~? (Did you go?)",
+        "의문사: 의문사 + did + 주어 + 동사원형 ~? (Where did you go?)",
+      ],
+      parts: [
+        { label: "Past form (과거형)", ko: "긍정문에서만 씁니다: went, saw, ate" },
+        { label: "did / didn't", ko: "부정문·의문문에서 과거 표시를 대신 가져갑니다" },
+        { label: "Time expression (시간 표현)", ko: "yesterday, last week, two days ago, in 2020" },
+      ],
+      wordOrder:
+        "과거 시간 표현은 보통 문장 끝에 둡니다(I saw her yesterday.). 강조하고 싶으면 문장 맨 앞에 쓸 수 있습니다(Last summer, we went to Busan.).",
+    },
+    explanation: [
+      {
+        heading: "언제 쓰나요?",
+        body:
+          "과거시제는 '언제 일어났는지'가 분명한, 이미 끝난 일에 씁니다. yesterday, last weekend, three years ago, in 2019, when I was a child 같은 표현이 함께 나오면 과거시제를 쓰라는 신호입니다. 여행 이야기, 어제 있었던 일, 어린 시절 추억처럼 이야기를 순서대로 풀어 갈 때 거의 모든 문장이 과거시제로 이어집니다. 한국어의 '~했다'와 대부분 일치하지만, 영어에서는 과거 시점이 분명할 때 현재완료(have + p.p.)를 쓰지 않는다는 점이 다릅니다. 'I have gone to Jeju last year'는 틀리고 'I went to Jeju last year'가 맞습니다.",
+      },
+      {
+        heading: "불규칙동사를 묶어서 외우기",
+        body:
+          "불규칙동사는 무작정 외우기보다 모양이 바뀌는 방식으로 묶으면 훨씬 쉽습니다. 첫째, 모음만 바뀌는 동사: sit → sat, drink → drank, swim → swam, begin → began. 둘째, i 소리가 o로 바뀌는 동사: write → wrote, drive → drove, ride → rode. 셋째, -ought / -aught로 끝나는 동사: buy → bought, think → thought, bring → brought, teach → taught, catch → caught. 넷째, 모양이 그대로인 동사: put → put, cut → cut, cost → cost, hit → hit. 다섯째, 완전히 다른 동사: go → went, be → was/were, have → had, do → did, make → made, see → saw. 하루에 한 묶음씩 소리 내어 읽으면 귀와 입이 함께 기억합니다.",
+      },
+      {
+        heading: "부정문과 의문문에서는 did",
+        body:
+          "과거 부정문과 의문문에는 조동사 did가 필요합니다. did가 이미 '과거'라는 정보를 가져갔기 때문에 뒤에 오는 동사는 반드시 원형으로 돌아갑니다. 즉 'I didn't went'가 아니라 'I didn't go', 'Did you saw it?'이 아니라 'Did you see it?'입니다. 현재시제에서 does가 -s를 가져가던 것과 같은 원리입니다. 과거 표시는 한 문장에 한 번만 붙는다고 기억하세요. 짧은 대답은 주어와 상관없이 'Yes, I did. / No, she didn't.'처럼 did로 합니다. be동사(was/were)는 예외로 did를 쓰지 않습니다: Were you tired? / I wasn't hungry.",
+      },
+      {
+        heading: "발음과 철자에 주의할 점",
+        body:
+          "불규칙 과거형 중에는 철자와 발음이 다른 것이 많습니다. read의 과거형은 철자가 똑같은 read지만 발음은 /red/(레드)입니다. bought, thought, brought, caught, taught는 gh를 발음하지 않고 모두 /ɔːt/ 소리로 끝납니다. said는 [세이드]가 아니라 /sed/(세드), ate는 미국식 /eɪt/(에잇)으로 발음합니다. 과거형을 외울 때 철자만 눈으로 보지 말고, 발음 기호와 함께 소리 내어 익혀야 듣기에서도 바로 알아들을 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "We went to Gangneung last weekend.", ko: "우리는 지난 주말에 강릉에 갔다.", note: "last weekend가 끝난 과거 시점이므로 과거형 went." },
+      { en: "I saw the sunrise at the beach.", ko: "해변에서 일출을 봤다.", note: "see → saw (완전히 다른 형태)." },
+      { en: "She bought a lot of souvenirs.", ko: "그녀는 기념품을 많이 샀다.", note: "buy → bought, gh는 발음하지 않습니다." },
+      { en: "We didn't take a taxi. We took the bus.", ko: "택시를 타지 않고 버스를 탔다.", note: "부정문은 didn't + 원형(take), 긍정문은 과거형(took)." },
+      { en: "Did you eat anything special?", ko: "뭔가 특별한 거 먹었어?", note: "Did가 과거를 표시하므로 eat은 원형." },
+      { en: "Where did you stay?", ko: "어디에서 묵었어?", note: "의문사 + did + 주어 + 동사원형." },
+    ],
+    mistakes: [
+      { wrong: "I goed to Busan.", right: "I went to Busan.", why: "go는 불규칙동사라 -ed를 붙이지 않습니다." },
+      { wrong: "I didn't went there.", right: "I didn't go there.", why: "didn't 뒤에는 동사원형을 씁니다." },
+      { wrong: "Did you saw the movie?", right: "Did you see the movie?", why: "Did가 과거를 표시하므로 동사는 원형입니다." },
+      { wrong: "I have visited Jeju last year.", right: "I visited Jeju last year.", why: "last year처럼 끝난 시점이 있으면 현재완료가 아니라 과거시제입니다." },
+    ],
+    comparison: {
+      title: "규칙동사 vs 불규칙동사",
+      headers: ["규칙동사 (-ed)", "불규칙동사"],
+      rows: [
+        { a: "visit → visited", b: "go → went" },
+        { a: "stay → stayed", b: "see → saw" },
+        { a: "부정: I didn't visit", b: "부정: I didn't go (원형은 똑같이)" },
+        { a: "발음 규칙: /t/ /d/ /ɪd/", b: "발음을 하나씩 익혀야 함: read /red/, said /sed/" },
+      ],
+      summary: "긍정문에서만 형태가 다르고, 부정문·의문문에서는 규칙·불규칙 상관없이 did + 동사원형입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
