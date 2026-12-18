@@ -3576,5 +3576,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "fly – flew – flown: I've flew ✗ → I've flown.",
     usage: "'비행기를 타 봤다'는 have flown 또는 have been on a plane.",
   },
+  {
+    id: "patient", word: "patient", ko: "참을성 있는; 환자", ipa: "/ˈpeɪʃənt/", pos: "adjective / noun", level: "A2",
+    examples: [
+      { en: "My teacher is very patient with us.", ko: "선생님은 우리에게 참을성이 많으시다." },
+      { en: "Please be patient. The doctor is busy.", ko: "조금만 기다려 주세요. 의사 선생님이 바쁘세요." },
+    ],
+    synonyms: ["calm"], antonyms: ["impatient"], collocations: ["be patient with …", "a patient teacher", "patiently"],
+    mistake: "명사로는 '환자'라는 뜻도 있으니 문맥을 확인하세요: The patient is sleeping.",
+    usage: "반대말은 impatient (un- 아님).",
+  },
+  {
+    id: "polite", word: "polite", ko: "예의 바른, 공손한", ipa: "/pəˈlaɪt/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "It's polite to say thank you.", ko: "고맙다고 말하는 것이 예의다." },
+      { en: "He asked politely.", ko: "그는 공손하게 물었다." },
+    ],
+    synonyms: ["well-mannered", "respectful"], antonyms: ["rude", "impolite"], collocations: ["be polite to …", "a polite request", "politely"],
+    mistake: "강세는 둘째 음절: po-LITE.",
+    usage: "It's polite to + 동사 = ~하는 것이 예의다.",
+  },
+  {
+    id: "confident", word: "confident", ko: "자신감 있는", ipa: "/ˈkɑːnfɪdənt/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "She's a confident speaker.", ko: "그녀는 자신감 있게 말하는 사람이다." },
+      { en: "I feel confident about the interview.", ko: "면접에 자신 있어." },
+    ],
+    synonyms: ["sure of yourself"], antonyms: ["shy", "nervous"], collocations: ["feel confident", "confident about …", "confidently"],
+    mistake: "강세는 첫 음절: CON-fi-dent.",
+    usage: "명사는 confidence: She has a lot of confidence.",
+  },
+  {
+    id: "shy", word: "shy", ko: "수줍은, 부끄러움을 타는", ipa: "/ʃaɪ/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "He was shy when he was a child.", ko: "그는 어렸을 때 수줍음이 많았다." },
+      { en: "Don't be shy. Come and join us!", ko: "부끄러워하지 말고 와서 같이 해!" },
+    ],
+    synonyms: ["quiet", "timid"], antonyms: ["confident", "outgoing"], collocations: ["a bit shy", "shy with strangers", "shyly"],
+    mistake: "부사는 shyly (shily도 가능하지만 shyly가 일반적).",
+    usage: "Don't be shy!는 격려할 때 자주 씁니다.",
+  },
+  {
+    id: "generous", word: "generous", ko: "너그러운, 인심 좋은", ipa: "/ˈdʒenərəs/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "My grandma is very generous. She always gives us food.", ko: "할머니는 인심이 좋으셔서 늘 음식을 주신다." },
+      { en: "Thank you. That's very generous of you.", ko: "고마워요. 정말 너그러우시네요." },
+    ],
+    synonyms: ["kind", "giving"], antonyms: ["mean", "selfish"], collocations: ["generous with …", "That's generous of you.", "generously"],
+    mistake: "g는 /dʒ/: [제너러스].",
+    usage: "That's very kind / generous of you.는 감사 표현입니다.",
+  },
+  {
+    id: "lazy", word: "lazy", ko: "게으른", ipa: "/ˈleɪzi/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I felt lazy on Sunday, so I stayed in bed.", ko: "일요일에 게을러져서 침대에 있었다." },
+      { en: "He's not lazy. He's just tired.", ko: "그는 게으른 게 아니라 그냥 피곤한 거야." },
+    ],
+    synonyms: ["idle"], antonyms: ["hard-working", "active"], collocations: ["a lazy day", "feel lazy", "lazily"],
+    mistake: "부사는 y → i: lazily.",
+    usage: "a lazy Sunday = 느긋한 일요일 (긍정적인 뜻으로도 씀).",
+  },
+  {
+    id: "careful", word: "careful", ko: "조심하는, 신중한", ipa: "/ˈkerfəl/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Be careful! The road is icy.", ko: "조심해! 길이 얼었어." },
+      { en: "She's a careful driver.", ko: "그녀는 조심스럽게 운전하는 사람이다." },
+    ],
+    synonyms: ["cautious"], antonyms: ["careless"], collocations: ["Be careful!", "careful with …", "carefully"],
+    mistake: "부사는 l을 두 번: carefully.",
+    usage: "Be careful with that knife.(그 칼 조심해)",
+  },
+  {
+    id: "careless", word: "careless", ko: "부주의한, 덜렁대는", ipa: "/ˈkerləs/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "I made a careless mistake on the test.", ko: "시험에서 실수로 틀렸다." },
+      { en: "It was careless of me to leave the door open.", ko: "문을 열어 둔 건 내가 부주의했어." },
+    ],
+    synonyms: ["sloppy"], antonyms: ["careful"], collocations: ["a careless mistake", "careless driving", "carelessly"],
+    mistake: "-less는 '~이 없는': care(주의) + less(없는).",
+    usage: "a careless mistake = 부주의한 실수(아는 문제를 틀림).",
+  },
+  {
+    id: "rude", word: "rude", ko: "무례한, 버릇없는", ipa: "/ruːd/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "It's rude to talk on the phone at dinner.", ko: "저녁 식사 중에 통화하는 건 무례하다." },
+      { en: "The waiter was very rude to us.", ko: "웨이터가 우리에게 아주 무례했다." },
+    ],
+    synonyms: ["impolite"], antonyms: ["polite"], collocations: ["be rude to …", "It's rude to …", "rudely"],
+    mistake: "r 발음에 주의: [루드] (lude ✗).",
+    usage: "Don't be rude!(버릇없게 굴지 마!)",
+  },
+  {
+    id: "honest", word: "honest", ko: "정직한, 솔직한", ipa: "/ˈɑːnɪst/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "To be honest, I didn't like the movie.", ko: "솔직히 말하면 그 영화 별로였어." },
+      { en: "He's an honest man.", ko: "그는 정직한 사람이다." },
+    ],
+    synonyms: ["truthful", "sincere"], antonyms: ["dishonest"], collocations: ["to be honest", "an honest answer", "honestly"],
+    mistake: "h는 묵음이라 an honest (a honest ✗). [아니스트].",
+    usage: "To be honest, … / Honestly, … = 솔직히 말하면.",
+  },
+  {
+    id: "hard-working", word: "hard-working", ko: "근면한, 열심히 일하는", ipa: "/ˌhɑːrdˈwɜːrkɪŋ/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "My parents are very hard-working.", ko: "우리 부모님은 정말 부지런하시다." },
+      { en: "She's a hard-working student.", ko: "그녀는 열심히 공부하는 학생이다." },
+    ],
+    synonyms: ["diligent"], antonyms: ["lazy"], collocations: ["a hard-working student / team"],
+    mistake: "형용사로 명사 앞에 쓸 때는 하이픈: a hard-working person. 동사로는 work hard.",
+    usage: "He works hard. = He's hard-working.",
+  },
+  {
+    id: "behave", word: "behave", ko: "행동하다, 처신하다; 얌전히 굴다", ipa: "/bɪˈheɪv/", pos: "verb", level: "A2",
+    examples: [
+      { en: "The children behaved very well at the restaurant.", ko: "아이들이 식당에서 아주 얌전하게 굴었다." },
+      { en: "He behaved strangely yesterday.", ko: "그는 어제 이상하게 행동했다." },
+    ],
+    synonyms: ["act"], antonyms: ["misbehave"], collocations: ["behave well / badly", "Behave yourself!", "behaviour (behavior)"],
+    mistake: "behave 뒤에는 부사: behave badly (behave bad ✗).",
+    usage: "명사는 behaviour(영) / behavior(미).",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

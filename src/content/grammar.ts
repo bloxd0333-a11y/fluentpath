@@ -3295,6 +3295,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "돌아왔거나 경험을 말하면 been, 떠나서 아직 거기 있으면 gone입니다.",
     },
   },
+  {
+    id: "adverbs-of-manner",
+    level: "A2",
+    title: "Adverbs of manner",
+    titleKo: "방법 부사 (어떻게 하는지)",
+    concept:
+      "방법 부사(adverb of manner)는 동작을 '어떻게' 하는지 설명합니다: She speaks quietly.(그녀는 조용히 말한다) He drives carefully.(그는 조심스럽게 운전한다) 대부분 형용사에 -ly를 붙여 만듭니다: quiet → quietly, careful → carefully, slow → slowly. 형용사가 사람이나 사물이 '어떤지'를 말한다면, 부사는 동작이 '어떻게' 이루어지는지를 말합니다. 한국어의 '-게, -히'(조용하게, 조심히)와 비슷한 역할입니다.",
+    structure: {
+      formulas: [
+        "형용사 + -ly (slow → slowly, careful → carefully)",
+        "-y로 끝나면 y → i + ly (easy → easily, happy → happily)",
+        "-le로 끝나면 e → y (gentle → gently, terrible → terribly)",
+        "동사 (+ 목적어) + 부사 (She sings beautifully. / He opened the door quietly.)",
+      ],
+      parts: [
+        { label: "형용사", ko: "명사를 꾸밈: a careful driver" },
+        { label: "부사", ko: "동사를 꾸밈: drive carefully" },
+        { label: "-ly", ko: "대부분의 방법 부사 어미" },
+        { label: "불규칙", ko: "good → well, fast → fast, hard → hard" },
+      ],
+      wordOrder: "방법 부사는 보통 동사 뒤, 목적어가 있으면 목적어 뒤에 둡니다: He speaks English fluently. (He speaks fluently English ✗) 동사와 목적어 사이에 넣지 않습니다.",
+    },
+    explanation: [
+      {
+        heading: "형용사는 명사, 부사는 동사",
+        body:
+          "같은 뜻이라도 꾸미는 대상에 따라 형태가 다릅니다. 'She is a careful driver.'에서 careful은 driver(명사)를 꾸미는 형용사입니다. 'She drives carefully.'에서 carefully는 drives(동사)를 꾸미는 부사입니다. 두 문장은 거의 같은 뜻이지만 구조가 다릅니다. 한국어 화자는 'She drives careful.'처럼 형용사를 동사 뒤에 그대로 쓰는 실수를 자주 합니다. 동사가 '어떻게' 이루어지는지 말할 때는 반드시 부사 형태를 쓰세요.",
+      },
+      {
+        heading: "-ly 만드는 규칙",
+        body:
+          "대부분은 형용사 끝에 -ly만 붙이면 됩니다: quick → quickly, polite → politely, honest → honestly. 형용사가 -l로 끝나면 l이 두 개가 됩니다: careful → carefully, beautiful → beautifully. 자음 + y로 끝나면 y를 i로 바꿉니다: easy → easily, angry → angrily, happy → happily. -le로 끝나면 e를 y로 바꿉니다: gentle → gently, simple → simply. -ic로 끝나면 -ally를 붙입니다: automatic → automatically. 철자 실수가 많은 부분이니 쓰기 연습을 꼭 하세요.",
+      },
+      {
+        heading: "부사의 위치",
+        body:
+          "방법 부사는 보통 동사 바로 뒤에 둡니다: 'He laughed loudly.' 동사 뒤에 목적어가 있으면 목적어 다음에 둡니다: 'She closed the door quietly.', 'He speaks Korean fluently.' 한국어 어순대로 'He fluently speaks Korean.'이나 'He speaks fluently Korean.'이라고 하면 어색하거나 틀립니다. 강조하거나 이야기에서 분위기를 만들 때는 문장 맨 앞에 둘 수도 있습니다: 'Slowly, the door opened.' 이 경우 뒤에 쉼표를 찍습니다.",
+      },
+      {
+        heading: "-ly 없는 불규칙 부사",
+        body:
+          "몇몇 부사는 -ly를 붙이지 않습니다. good의 부사는 well입니다: 'She sings well.'(She sings good ✗) fast, hard, late, early는 형용사와 부사의 형태가 같습니다: 'He runs fast.', 'She works hard.', 'The train arrived late.' 여기에 -ly를 붙이면 전혀 다른 단어가 되거나 틀린 말이 됩니다: fastly(✗), hardly(거의 ~않다), lately(최근에). 이 불규칙 부사들은 마지막 레슨에서 자세히 다룹니다.",
+      },
+    ],
+    examples: [
+      { en: "Please speak slowly.", ko: "천천히 말해 주세요.", note: "동사 뒤 부사." },
+      { en: "She closed the door quietly.", ko: "그녀는 문을 조용히 닫았다.", note: "목적어 뒤 부사." },
+      { en: "He answered the question easily.", ko: "그는 그 질문에 쉽게 답했다.", note: "easy → easily." },
+      { en: "The baby smiled happily.", ko: "아기가 행복하게 웃었다.", note: "happy → happily." },
+      { en: "Hold the cup gently.", ko: "컵을 살살 잡아.", note: "gentle → gently." },
+      { en: "Slowly, the sun went down.", ko: "천천히 해가 졌다.", note: "문장 앞 부사 + 쉼표." },
+    ],
+    mistakes: [
+      { wrong: "She drives very careful.", right: "She drives very carefully.", why: "동사(drives)를 꾸미는 것은 부사입니다." },
+      { wrong: "He speaks fluently English.", right: "He speaks English fluently.", why: "부사는 목적어 뒤에 둡니다." },
+      { wrong: "She answered easyly.", right: "She answered easily.", why: "자음 + y는 y → i + ly." },
+      { wrong: "Speak more quiet, please.", right: "Speak more quietly, please.", why: "동사를 꾸미므로 부사가 필요합니다." },
+    ],
+    comparison: {
+      title: "형용사 vs 부사",
+      headers: ["형용사 (명사를 꾸밈)", "부사 (동사를 꾸밈)"],
+      rows: [
+        { a: "He's a slow walker.", b: "He walks slowly." },
+        { a: "She has a beautiful voice.", b: "She sings beautifully." },
+        { a: "a polite answer", b: "answer politely" },
+      ],
+      summary: "누가·무엇이 어떤지는 형용사, 동작이 어떻게 이루어지는지는 부사입니다.",
+    },
+  },
+  {
+    id: "adjective-or-adverb",
+    level: "A2",
+    title: "Adjective or adverb?",
+    titleKo: "형용사일까, 부사일까?",
+    concept:
+      "문장에서 형용사와 부사 중 무엇을 써야 할지 헷갈릴 때는 '무엇을 꾸미는지' 확인하면 됩니다. 명사를 꾸미거나 be동사 뒤에서 주어의 상태를 말하면 형용사: She is quiet. / a quiet room. 일반동사의 동작 방식을 말하면 부사: She talks quietly. 특히 까다로운 것은 look, feel, sound, smell, taste, seem 같은 '감각·상태 동사'입니다. 이 동사들 뒤에는 부사가 아니라 형용사가 옵니다: You look tired. / This sounds great. / I feel bad.",
+    structure: {
+      formulas: [
+        "be + 형용사 (He is careful.)",
+        "일반동사 + 부사 (He works carefully.)",
+        "look / feel / sound / smell / taste / seem + 형용사 (It smells good.)",
+        "부사 + 형용사 (really good, very quiet, extremely tired)",
+      ],
+      parts: [
+        { label: "be동사 뒤", ko: "형용사 (상태)" },
+        { label: "일반동사 뒤", ko: "부사 (방식)" },
+        { label: "감각 동사 뒤", ko: "형용사 (look happy)" },
+        { label: "형용사 앞", ko: "부사 (really, very, extremely)" },
+      ],
+      wordOrder: "부사는 형용사나 다른 부사 앞에서 정도를 나타내기도 합니다: She's incredibly kind. / He speaks really slowly. 이때 형용사 앞에 형용사를 쓰지 않습니다: real good ✗ → really good.",
+    },
+    explanation: [
+      {
+        heading: "be동사 뒤에는 형용사",
+        body:
+          "be동사(am, is, are, was, were)는 '~이다, ~하다'라는 상태를 연결하는 동사라서 뒤에 형용사가 옵니다: 'The test was easy.', 'My boss is very patient.', 'They were angry.' 여기에 부사를 쓰면 틀립니다: 'The test was easily.'(✗) 반대로 일반동사 뒤에서 방식을 말할 때는 부사입니다: 'I passed the test easily.' 같은 easy라는 의미가 문장 구조에 따라 easy와 easily로 나뉘는 것입니다. 문장의 동사가 be동사인지 일반동사인지 먼저 확인하는 습관을 들이세요.",
+      },
+      {
+        heading: "look, feel, sound + 형용사",
+        body:
+          "look(~해 보이다), feel(~한 기분이다), sound(~하게 들리다), smell(~한 냄새가 나다), taste(~한 맛이 나다), seem(~인 것 같다)은 be동사처럼 주어의 상태를 말합니다. 그래서 뒤에 형용사가 옵니다: 'You look tired.', 'I feel sick.', 'That sounds fun!', 'This soup tastes delicious.' 한국어로 '피곤하게 보인다', '맛있게 난다'처럼 번역되어서 부사를 쓰고 싶어지지만 'You look tiredly.'(✗), 'It tastes deliciously.'(✗)는 틀립니다. 이 동사들은 꼭 따로 기억하세요.",
+      },
+      {
+        heading: "같은 동사, 다른 뜻",
+        body:
+          "look은 '~해 보이다'일 때는 형용사와, '바라보다'라는 동작일 때는 부사와 씁니다. 'She looked angry.'(그녀는 화나 보였다 — 상태) vs 'She looked at me angrily.'(그녀는 나를 화난 듯이 쳐다봤다 — 동작의 방식) feel도 마찬가지입니다: 'I feel bad.'(기분이 안 좋다) vs 'He felt the wall carefully.'(그는 벽을 조심스럽게 더듬었다). 이렇게 동사가 상태를 말하는지 동작을 말하는지에 따라 뒤에 오는 말의 품사가 결정됩니다.",
+      },
+      {
+        heading: "정도를 나타내는 부사",
+        body:
+          "really, very, so, extremely, quite, a bit 같은 부사는 형용사나 다른 부사 앞에서 정도를 조절합니다: 'She's really nice.', 'He drives extremely carefully.' 구어에서 'It's real good.'이라고 하는 원어민도 있지만, 표준 영어에서는 'really good'이 맞습니다. 또 'very'는 동사를 직접 꾸미지 않습니다: 'I very like it.'(✗) → 'I really like it.' / 'I like it very much.' 정도 부사와 방법 부사를 함께 쓰면 표현이 훨씬 풍부해집니다.",
+      },
+    ],
+    examples: [
+      { en: "The exam was easy. I passed it easily.", ko: "시험은 쉬웠다. 나는 쉽게 통과했다.", note: "be + 형용사 / 동사 + 부사." },
+      { en: "You look tired. Are you OK?", ko: "피곤해 보여. 괜찮아?", note: "look + 형용사." },
+      { en: "This pasta tastes amazing.", ko: "이 파스타 맛이 끝내줘.", note: "taste + 형용사." },
+      { en: "She looked at me angrily.", ko: "그녀는 나를 화난 듯 쳐다봤다.", note: "look at = 동작 → 부사." },
+      { en: "He's a really patient teacher.", ko: "그는 정말 인내심 있는 선생님이다.", note: "부사 + 형용사." },
+      { en: "I really like your idea.", ko: "네 아이디어 정말 좋아.", note: "very like ✗." },
+    ],
+    mistakes: [
+      { wrong: "You look sadly.", right: "You look sad.", why: "look(~해 보이다) 뒤에는 형용사입니다." },
+      { wrong: "The food smells deliciously.", right: "The food smells delicious.", why: "smell 뒤에는 형용사입니다." },
+      { wrong: "I very like K-pop.", right: "I really like K-pop.", why: "very는 동사를 직접 꾸미지 않습니다." },
+      { wrong: "He was very quietly.", right: "He was very quiet.", why: "be동사 뒤에는 형용사입니다." },
+    ],
+    comparison: {
+      title: "상태 vs 동작",
+      headers: ["상태 (형용사)", "동작 (부사)"],
+      rows: [
+        { a: "She looks happy.", b: "She smiled happily." },
+        { a: "The music sounds loud.", b: "He played the music loudly." },
+        { a: "I feel nervous.", b: "I waited nervously." },
+      ],
+      summary: "be, look, feel, sound, smell, taste 뒤에서 상태를 말하면 형용사, 일반동사의 방식을 말하면 부사입니다.",
+    },
+  },
+  {
+    id: "good-well-hard-hardly",
+    level: "A2",
+    title: "good vs well, hard vs hardly",
+    titleKo: "good과 well, hard와 hardly",
+    concept:
+      "몇몇 부사는 -ly 규칙을 따르지 않아 실수가 잦습니다. good(형용사)의 부사는 well입니다: She's a good singer. → She sings well. hard는 형용사와 부사가 같은 형태입니다: It's hard work. / He works hard. 여기에 -ly를 붙인 hardly는 '열심히'가 아니라 '거의 ~않다'라는 전혀 다른 뜻입니다: I hardly slept.(거의 못 잤다) fast, late, early도 형용사와 부사가 같고, lately는 '최근에'라는 다른 뜻입니다.",
+    structure: {
+      formulas: [
+        "good (형용사) → well (부사): a good cook / cook well",
+        "hard = hard: hard work / work hard",
+        "hardly = 거의 ~않다: I can hardly hear you.",
+        "fast = fast, late = late (lately = 최근에), early = early",
+      ],
+      parts: [
+        { label: "well", ko: "good의 부사; 건강한(형용사)" },
+        { label: "hard", ko: "열심히, 세게" },
+        { label: "hardly", ko: "거의 ~않다 (부정의 뜻)" },
+        { label: "fast / late", ko: "-ly를 붙이지 않음" },
+      ],
+      wordOrder: "hardly는 보통 동사 앞이나 can / could 뒤에 둡니다: I hardly know him. / I could hardly breathe. hardly 자체가 부정이므로 not과 함께 쓰지 않습니다.",
+    },
+    explanation: [
+      {
+        heading: "good과 well",
+        body:
+          "'그는 영어를 잘한다'를 'He speaks English good.'이라고 하는 실수가 아주 흔합니다. good은 형용사라서 명사를 꾸미거나 be동사 뒤에 옵니다: 'He's a good speaker.', 'His English is good.' 동작을 '잘' 한다고 할 때는 부사 well을 씁니다: 'He speaks English well.' 'You did well!'(잘했어!) 'Well done!'도 같은 well입니다. 단, 'I'm well.'처럼 be동사 뒤의 well은 '건강한'이라는 형용사입니다: 'How are you?' 'I'm well, thanks.'",
+      },
+      {
+        heading: "hard와 hardly",
+        body:
+          "hard는 형용사(어려운, 딱딱한, 열심인)와 부사(열심히, 세게)의 형태가 같습니다: 'This is a hard question.', 'She studies hard.', 'It's raining hard.' 여기에 -ly를 붙인 hardly는 완전히 다른 단어로 '거의 ~않다'라는 부정의 뜻입니다: 'I hardly studied.'는 '열심히 공부했다'가 아니라 '거의 공부하지 않았다'입니다. 정반대의 뜻이 되므로 매우 조심해야 합니다. 'I could hardly hear the teacher.'(선생님 말이 거의 안 들렸다)처럼 can / could와 자주 씁니다.",
+      },
+      {
+        heading: "fast, late, early",
+        body:
+          "fast는 형용사와 부사가 같습니다: 'a fast car', 'He drives fast.' fastly라는 단어는 없습니다. late도 같습니다: 'The bus was late.', 'I got up late.' lately는 '최근에'라는 뜻으로 현재완료와 자주 쓰입니다: 'Have you seen Mina lately?' early 역시 형용사·부사가 같습니다: 'an early flight', 'I woke up early.' 이 단어들에 습관적으로 -ly를 붙이지 않도록 주의하세요. 실수하기 쉬운 단어 목록을 따로 만들어 두면 좋습니다.",
+      },
+      {
+        heading: "hardly와 부정어를 함께 쓰지 않기",
+        body:
+          "hardly는 이미 부정의 뜻을 갖고 있어서 not, never 같은 부정어와 함께 쓰지 않습니다: 'I can't hardly see.'(✗) → 'I can hardly see.' 또 hardly ever(거의 ~않다, 빈도), hardly any(거의 없는)라는 표현도 자주 씁니다: 'I hardly ever eat fast food.'(패스트푸드를 거의 안 먹는다), 'There's hardly any milk left.'(우유가 거의 안 남았다) 빈도부사 never와 sometimes 사이에 hardly ever를 놓으면 위치를 기억하기 쉽습니다.",
+      },
+    ],
+    examples: [
+      { en: "She's a good dancer. She dances well.", ko: "그녀는 춤을 잘 춘다.", note: "good → well." },
+      { en: "You did really well on the test!", ko: "시험 정말 잘 봤구나!", note: "do well." },
+      { en: "He works hard every day.", ko: "그는 매일 열심히 일한다.", note: "hard = 열심히." },
+      { en: "I was so tired that I could hardly walk.", ko: "너무 피곤해서 거의 걸을 수가 없었다.", note: "hardly = 거의 ~않다." },
+      { en: "I hardly ever drink coffee.", ko: "나는 커피를 거의 안 마신다.", note: "hardly ever = 빈도." },
+      { en: "Have you been busy lately?", ko: "요즘 바빴어?", note: "lately = 최근에." },
+    ],
+    mistakes: [
+      { wrong: "He speaks English very good.", right: "He speaks English very well.", why: "동작을 꾸미는 부사는 well입니다." },
+      { wrong: "I studied hardly for the exam.", right: "I studied hard for the exam.", why: "hardly는 '거의 ~않다'입니다. 열심히는 hard." },
+      { wrong: "She runs very fastly.", right: "She runs very fast.", why: "fast는 부사도 fast입니다." },
+      { wrong: "I can't hardly hear you.", right: "I can hardly hear you.", why: "hardly는 not과 함께 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "헷갈리는 짝",
+      headers: ["단어", "뜻"],
+      rows: [
+        { a: "hard / hardly", b: "열심히·세게 / 거의 ~않다" },
+        { a: "late / lately", b: "늦게 / 최근에" },
+        { a: "good / well", b: "좋은(형용사) / 잘(부사)" },
+      ],
+      summary: "well, hard, fast, late는 -ly 없이 부사로 쓰고, hardly와 lately는 뜻이 완전히 다른 단어입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

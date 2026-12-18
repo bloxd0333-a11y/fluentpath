@@ -981,6 +981,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I've done it once.", ipa: "/aɪv ˈdʌn ɪt ˈwʌns/", ko: "한 번 해 봤어" },
     ],
   },
+  {
+    id: "ly-adverb-stress",
+    level: "A2",
+    title: "Stress in -ly adverbs",
+    titleKo: "-ly 부사의 강세와 리듬",
+    sounds: [
+      { symbol: "Oo → Ooo", label: "강세는 형용사 자리 그대로: QUIet → QUIetly" },
+      { symbol: "/li/", label: "-ly는 항상 약하게 [리]" },
+      { symbol: "/fəli/", label: "-fully는 [펄리]로 짧게: CAREfully" },
+      { symbol: "/ɪli/", label: "-ily는 [일리]: EAsily, HAPpily" },
+    ],
+    mouth:
+      "-ly 어미는 혀끝을 윗잇몸에 가볍게 대는 /l/에서 바로 짧은 /i/로 떨어집니다. 입을 거의 움직이지 않고 빠르게 지나가세요. -fully는 윗니를 아랫입술에 대는 /f/ 뒤에 약한 모음 /ə/와 /l/이 이어져 [펄리]처럼 짧게 들립니다. careful의 ful을 [풀]로 길게 말하지 마세요. 강세 음절만 입을 크게 벌리고 길게 말하면 나머지 음절은 자연스럽게 작아집니다.",
+    voicing: "-ly의 /l/과 /i/는 유성음입니다. 앞 음절이 무성 자음으로 끝나도(quick, nice) /l/에서 다시 목이 울립니다: quick-ly /ˈkwɪkli/. -ed 형용사에 -ly가 붙으면 /ɪd/가 살아납니다: excitedly /ɪkˈsaɪtɪdli/.",
+    koreanDifficulty:
+      "한국어 화자는 긴 부사를 모든 음절에 같은 힘을 주어 [케어-풀-리], [뷰-티-풀-리]처럼 또박또박 말하는 경향이 있습니다. 그러면 단어가 길고 무겁게 들리고, 문장 리듬이 무너집니다. 영어에서는 형용사의 강세 음절 하나만 강하게 말하고 -ful, -ly는 아주 약하게 붙입니다: BEAUtifully는 [뷰러플리]처럼 들립니다. 또 -ly를 [리이]처럼 길게 끌면 부자연스럽습니다.",
+    stress: "-ly를 붙여도 강세는 형용사 때와 같은 음절에 남습니다: CAREful → CAREfully, BEAUtiful → BEAUtifully, poLITE → poLITEly, comPLETE → comPLETEly. 문장 안에서는 동사보다 방법 부사에 강세가 오는 경우가 많습니다: She sang BEAUtifully. / Please drive CAREfully.",
+    linking: "speak_slowly → [스피크슬로울리], quietly_and → [콰이엇리앤], badly_injured → [배들리인저드], carefully_into → [케어펄리인투].",
+    intonation: "부탁하는 문장에서 부사는 강세를 받고 부드럽게 내립니다: Could you speak more SLOWly? ↗ / Please drive CAREfully ↘. 감탄할 때는 부사에서 크게 올렸다 내립니다: She sings so BEAUtifully! ↗↘",
+    examples: [
+      { word: "CAREfully", ipa: "/ˈkerfəli/", ko: "조심스럽게" },
+      { word: "QUIetly", ipa: "/ˈkwaɪətli/", ko: "조용히" },
+      { word: "BEAUtifully", ipa: "/ˈbjuːtɪfəli/", ko: "아름답게" },
+      { word: "EAsily", ipa: "/ˈiːzɪli/", ko: "쉽게" },
+      { word: "HAPpily", ipa: "/ˈhæpɪli/", ko: "행복하게" },
+      { word: "poLITEly", ipa: "/pəˈlaɪtli/", ko: "공손하게" },
+      { word: "comPLETEly", ipa: "/kəmˈpliːtli/", ko: "완전히" },
+      { word: "imMEdiately", ipa: "/ɪˈmiːdiətli/", ko: "즉시" },
+      { word: "PAtiently", ipa: "/ˈpeɪʃəntli/", ko: "참을성 있게" },
+      { word: "SLOWly", ipa: "/ˈsloʊli/", ko: "천천히" },
+      { word: "Please drive CAREfully.", ipa: "/pliːz draɪv ˈkerfəli/", ko: "조심해서 운전하세요" },
+      { word: "She sang BEAUtifully.", ipa: "/ʃi sæŋ ˈbjuːtɪfəli/", ko: "그녀는 아름답게 노래했다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -43,6 +43,7 @@ const LABELS: Record<string, string> = {
   "pron:polite-intonation": "공손한 억양",
   "pron:storytelling-rhythm": "이야기의 리듬",
   "pron:pp-contractions": "현재완료 축약형",
+  "pron:ly-adverb-stress": "-ly 부사 강세",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
