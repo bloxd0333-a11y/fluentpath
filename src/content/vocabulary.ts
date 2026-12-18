@@ -2376,5 +2376,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "셀 수 없는 명사: less pollution (fewer pollutions ✗).",
     usage: "동사는 pollute(오염시키다). 미세먼지는 fine dust라고 합니다.",
   },
+  {
+    id: "record", word: "record", ko: "기록; 기록하다", ipa: "/ˈrekərd/ (n) /rɪˈkɔːrd/ (v)", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "She broke the world record.", ko: "그녀는 세계 기록을 깼다." },
+      { en: "We recorded a song together.", ko: "우리는 함께 노래를 녹음했다." },
+    ],
+    synonyms: ["best result"], antonyms: [], collocations: ["break a record", "set a record", "world record"],
+    mistake: "명사는 앞 강세 RE-cord [레커드], 동사는 뒤 강세 re-CORD [리코드]입니다.",
+    usage: "'기록을 깨다'는 break a record, '기록을 세우다'는 set a record.",
+  },
+  {
+    id: "famous", word: "famous", ko: "유명한", ipa: "/ˈfeɪməs/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Jeonju is famous for bibimbap.", ko: "전주는 비빔밥으로 유명하다." },
+      { en: "It's the most famous building in the city.", ko: "그것은 그 도시에서 가장 유명한 건물이다." },
+    ],
+    synonyms: ["well-known"], antonyms: ["unknown"], collocations: ["famous for …", "world-famous", "the most famous"],
+    mistake: "'~로 유명하다'는 famous for (famous with ✗, famous by ✗).",
+    usage: "2음절이라 최상급은 the most famous (the famousest ✗).",
+  },
+  {
+    id: "popular", word: "popular", ko: "인기 있는", ipa: "/ˈpɑːpjələr/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "K-pop is popular all over the world.", ko: "케이팝은 전 세계에서 인기 있다." },
+      { en: "This is our most popular dish.", ko: "이것이 저희 가게에서 가장 인기 있는 메뉴입니다." },
+    ],
+    synonyms: ["well-liked"], antonyms: ["unpopular"], collocations: ["popular with …", "very popular", "the most popular"],
+    mistake: "'~에게 인기 있다'는 popular with + 사람 (popular to ✗).",
+    usage: "강세는 앞: PO-pu-lar [파퓰러r].",
+  },
+  {
+    id: "ancient", word: "ancient", ko: "고대의, 아주 오래된", ipa: "/ˈeɪnʃənt/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "Gyeongju has many ancient tombs.", ko: "경주에는 고대 무덤이 많다." },
+      { en: "It's one of the most ancient cities in Asia.", ko: "아시아에서 가장 오래된 도시 중 하나다." },
+    ],
+    synonyms: ["very old"], antonyms: ["modern"], collocations: ["ancient history", "ancient city", "ancient times"],
+    mistake: "발음은 [에인션트] (앤시언트 ✗).",
+    usage: "수백, 수천 년 된 것에 씁니다. 몇 년 된 물건에는 old를 씁니다.",
+  },
+  {
+    id: "huge", word: "huge", ko: "거대한, 엄청 큰", ipa: "/hjuːdʒ/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "The stadium is huge.", ko: "그 경기장은 엄청 크다." },
+      { en: "It was a huge mistake.", ko: "그건 엄청난 실수였다." },
+    ],
+    synonyms: ["enormous", "massive"], antonyms: ["tiny"], collocations: ["a huge crowd", "a huge difference", "huge success"],
+    mistake: "huge는 이미 '아주 큰'이라 very huge ✗. 강조는 absolutely huge.",
+    usage: "최상급은 the hugest보다 the biggest / the largest를 더 많이 씁니다.",
+  },
+  {
+    id: "tiny", word: "tiny", ko: "아주 작은", ipa: "/ˈtaɪni/", pos: "adjective", level: "A2",
+    examples: [
+      { en: "My first flat was tiny.", ko: "내 첫 집은 아주 작았다." },
+      { en: "It's the tiniest café I've ever seen.", ko: "내가 본 카페 중 가장 작은 카페다." },
+    ],
+    synonyms: ["very small"], antonyms: ["huge"], collocations: ["a tiny room", "a tiny bit", "tiny details"],
+    mistake: "y로 끝나서 비교급·최상급은 tinier, the tiniest.",
+    usage: "a tiny bit은 '아주 조금'이라는 뜻으로 자주 씁니다.",
+  },
+  {
+    id: "mountain", word: "mountain", ko: "산", ipa: "/ˈmaʊntən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Jirisan is a beautiful mountain.", ko: "지리산은 아름다운 산이다." },
+      { en: "We climbed the mountain in four hours.", ko: "우리는 네 시간 만에 그 산을 올랐다." },
+    ],
+    synonyms: [], antonyms: ["valley"], collocations: ["climb a mountain", "mountain top", "the highest mountain"],
+    mistake: "산 이름 앞에는 Mount를 쓰기도 합니다: Mount Everest (Everest Mountain ✗).",
+    usage: "마지막 음절은 약하게 [마운튼]. 높이는 high로 말합니다: the highest mountain.",
+  },
+  {
+    id: "river", word: "river", ko: "강", ipa: "/ˈrɪvər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The Han River runs through Seoul.", ko: "한강은 서울을 가로질러 흐른다." },
+      { en: "The Nile is one of the longest rivers in the world.", ko: "나일강은 세계에서 가장 긴 강 중 하나다." },
+    ],
+    synonyms: ["stream"], antonyms: [], collocations: ["along the river", "cross the river", "the longest river"],
+    mistake: "강 이름 앞에는 the를 씁니다: the Han River, the Nile.",
+    usage: "v는 윗니로 아랫입술을 살짝 물고 냅니다: [리버r] (리붜 ✗).",
+  },
+  {
+    id: "ocean", word: "ocean", ko: "대양, 바다", ipa: "/ˈoʊʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The Pacific is the biggest ocean.", ko: "태평양은 가장 큰 대양이다." },
+      { en: "I love swimming in the ocean.", ko: "나는 바다에서 수영하는 걸 좋아한다." },
+    ],
+    synonyms: ["sea"], antonyms: [], collocations: ["the Pacific Ocean", "ocean view", "deep ocean"],
+    mistake: "발음은 [오우션] (오시안 ✗). 대양 이름 앞에는 the.",
+    usage: "sea는 비교적 작은 바다(the East Sea), ocean은 대양입니다. 미국 영어에서는 바다 일반을 the ocean이라고도 합니다.",
+  },
+  {
+    id: "desert", word: "desert", ko: "사막", ipa: "/ˈdezərt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The Sahara is the largest hot desert.", ko: "사하라는 가장 큰 더운 사막이다." },
+      { en: "It almost never rains in the desert.", ko: "사막에는 비가 거의 오지 않는다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["in the desert", "desert island", "the Sahara Desert"],
+    mistake: "dessert(디저트, s 두 개, 뒤 강세)와 철자·발음이 다릅니다: DE-sert [데저r트].",
+    usage: "a desert island는 사람이 살지 않는 외딴섬을 말합니다.",
+  },
+  {
+    id: "island", word: "island", ko: "섬", ipa: "/ˈaɪlənd/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Jeju is the largest island in Korea.", ko: "제주는 한국에서 가장 큰 섬이다." },
+      { en: "We took a boat to a small island.", ko: "우리는 배를 타고 작은 섬에 갔다." },
+    ],
+    synonyms: ["isle"], antonyms: [], collocations: ["on an island", "a small island", "island life"],
+    mistake: "s는 소리가 나지 않습니다: [아일런드]. '섬에서'는 on the island.",
+    usage: "a가 아니라 an island (모음 소리로 시작).",
+  },
+  {
+    id: "population", word: "population", ko: "인구", ipa: "/ˌpɑːpjəˈleɪʃən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Seoul has a population of about nine million.", ko: "서울의 인구는 약 9백만 명이다." },
+      { en: "Which country has the largest population?", ko: "어느 나라가 인구가 가장 많을까?" },
+    ],
+    synonyms: ["number of people"], antonyms: [], collocations: ["a population of …", "a large / small population", "population growth"],
+    mistake: "인구가 '많다'는 many가 아니라 large: a large population (many population ✗).",
+    usage: "강세는 -LA-: po-pu-LA-tion [파퓰레이션].",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

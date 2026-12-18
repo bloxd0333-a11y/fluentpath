@@ -1853,6 +1853,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "같은 사실을 두 가지로 말할 수 있습니다. 상대방의 물건이나 상황을 낮춰 말할 때는 not as … as가 더 배려 있게 들립니다.",
     },
   },
+  {
+    id: "superlatives",
+    level: "A2",
+    title: "Superlatives",
+    titleKo: "최상급 (the -est / the most …)",
+    concept:
+      "최상급은 셋 이상의 대상 가운데 '가장 ~하다'라고 말하는 형태입니다. 짧은 형용사는 the + 형용사-est(the tallest, the biggest), 긴 형용사는 the most + 형용사(the most beautiful)로 만듭니다. 비교급과 같은 규칙으로 -e로 끝나면 -st만(the largest), 단모음 + 단자음이면 자음을 겹치고(the hottest), 자음 + y면 y를 i로 바꿉니다(the busiest). good → the best, bad → the worst, far → the farthest / furthest는 불규칙입니다. 범위는 in + 장소·집단(in the world, in my family), of + 복수·기간(of all, of the year)으로 나타냅니다.",
+    structure: {
+      formulas: [
+        "A + be + the + 형용사-est + (명사) + in/of … (Everest is the highest mountain in the world.)",
+        "A + be + the most + 긴 형용사 + (명사) + in/of … (It's the most popular café in town.)",
+        "A + be + the best / the worst + 명사 (That was the worst day of my life.)",
+        "A + be + one of the + 최상급 + 복수 명사 (Seoul is one of the biggest cities in Asia.)",
+      ],
+      parts: [
+        { label: "the", ko: "최상급 앞에는 거의 항상 the (또는 소유격 my/our)" },
+        { label: "-est", ko: "1음절과 -y 2음절: tall → the tallest, busy → the busiest" },
+        { label: "the most", ko: "2음절 이상: famous → the most famous" },
+        { label: "in / of", ko: "in + 장소·집단, of + 복수·기간" },
+      ],
+      wordOrder: "최상급 + 명사 + 범위(in/of)의 순서입니다: the oldest building in Seoul. 범위를 앞으로 보낼 수도 있습니다: In my family, my grandmother is the oldest. one of the 뒤에는 반드시 복수 명사가 옵니다.",
+    },
+    explanation: [
+      {
+        heading: "-est와 the most: 비교급과 같은 기준",
+        body:
+          "최상급을 만드는 기준은 비교급과 똑같습니다. 비교급이 -er이면 최상급은 -est, 비교급이 more면 최상급은 the most입니다. 1음절: tall → taller → the tallest, cheap → cheaper → the cheapest. -e로 끝나는 말: large → the largest, safe → the safest. 자음 겹침: big → the biggest, hot → the hottest. -y로 끝나는 2음절: busy → the busiest, happy → the happiest, easy → the easiest. 그 밖의 긴 형용사: famous → the most famous, expensive → the most expensive, beautiful → the most beautiful. 비교급과 마찬가지로 the most biggest처럼 두 방식을 섞으면 틀립니다.",
+      },
+      {
+        heading: "the를 잊지 마세요",
+        body:
+          "최상급은 '여럿 중 단 하나'를 가리키므로 앞에 the를 붙입니다. 'Seoul is biggest city in Korea'처럼 the를 빼는 것은 한국어 화자에게 아주 흔한 실수입니다. 소유격이 있으면 the 대신 소유격을 씁니다: my best friend, Korea's highest mountain. 불규칙 최상급도 the와 함께 씁니다: the best, the worst. 'the best'는 일상 대화에서 매우 자주 나오므로 덩어리로 익히세요: It's the best pizza in town. / That was the worst film I've seen.",
+      },
+      {
+        heading: "범위: in과 of",
+        body:
+          "최상급 뒤에는 '어떤 범위 안에서 가장 ~한지'를 덧붙이는 경우가 많습니다. 장소나 집단은 in을 씁니다: the longest river in the world, the tallest student in my class, the cheapest restaurant in this area. 복수 명사나 기간은 of를 씁니다: the best of all, the coldest day of the year, the youngest of my three brothers. 한국어 '세계에서'를 직역해 'from the world'나 'of the world'로 쓰는 실수가 많으니 in the world를 덩어리로 기억하세요.",
+      },
+      {
+        heading: "one of the + 최상급 + 복수 명사",
+        body:
+          "'가장 ~한 것들 중 하나'라고 말할 때는 one of the + 최상급 + 복수 명사를 씁니다: 'Busan is one of the biggest cities in Korea.' 여기서 명사는 반드시 복수(cities)입니다. 'one of the biggest city'는 틀립니다. 또한 주어가 one이므로 동사는 단수입니다: 'One of the most popular dishes is bibimbap.' 이 표현은 '최고'라고 단정하지 않고 부드럽게 말할 수 있어 리뷰, 발표, 소개 글에서 아주 자주 쓰입니다.",
+      },
+    ],
+    examples: [
+      { en: "Hallasan is the highest mountain in South Korea.", ko: "한라산은 남한에서 가장 높은 산이다.", note: "-est + in." },
+      { en: "August is the hottest month of the year.", ko: "8월은 일 년 중 가장 더운 달이다.", note: "자음 겹침 + of." },
+      { en: "Myeongdong is one of the busiest areas in Seoul.", ko: "명동은 서울에서 가장 붐비는 지역 중 하나다.", note: "one of the + 복수." },
+      { en: "It's the most famous palace in Korea.", ko: "그것은 한국에서 가장 유명한 궁이다.", note: "the most + 긴 형용사." },
+      { en: "This is the best kimchi I've ever eaten.", ko: "이건 내가 먹어 본 김치 중 최고다.", note: "불규칙 + ever." },
+      { en: "My grandmother is the oldest person in our family.", ko: "할머니가 우리 가족 중 가장 나이가 많으시다.", note: "in + 집단." },
+    ],
+    mistakes: [
+      { wrong: "Seoul is biggest city in Korea.", right: "Seoul is the biggest city in Korea.", why: "최상급 앞 the." },
+      { wrong: "It's the most cheapest hotel.", right: "It's the cheapest hotel.", why: "-est와 most를 함께 쓰지 않습니다." },
+      { wrong: "the longest river of the world", right: "the longest river in the world", why: "장소 범위는 in." },
+      { wrong: "one of the best restaurant", right: "one of the best restaurants", why: "one of the 뒤는 복수 명사." },
+    ],
+    comparison: {
+      title: "비교급 vs 최상급",
+      headers: ["비교급 (둘 비교)", "최상급 (셋 이상 중 최고)"],
+      rows: [
+        { a: "taller than", b: "the tallest (in / of …)" },
+        { a: "more famous than", b: "the most famous" },
+        { a: "better / worse than", b: "the best / the worst" },
+      ],
+      summary: "두 대상을 비교하면 비교급 + than, 여럿 가운데 하나를 고르면 the + 최상급 + in/of입니다. 형태 규칙(-er/-est, more/most)은 같은 기준을 따릅니다.",
+    },
+  },
+  {
+    id: "superlative-ever",
+    level: "A2",
+    title: "the + superlative + I've ever …",
+    titleKo: "최상급 + I've ever + 과거분사",
+    concept:
+      "'내가 지금까지 ~해 본 것 중 가장 ~한'이라는 뜻은 the + 최상급 + 명사 + (that) I've ever + 과거분사로 말합니다: 'It's the best film I've ever seen.' 여기서 I've ever seen은 현재완료로, 태어나서 지금까지의 경험 전체를 범위로 삼습니다. ever는 '지금까지 한 번이라도'라는 뜻이며 have와 과거분사 사이에 둡니다. 경험을 묻는 질문 'What's the most beautiful place you've ever visited?'에도 같은 구조를 씁니다. 이 표현은 감상, 리뷰, 여행 이야기에서 매우 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "the + 최상급 + 명사 + I've ever + 과거분사 (the best pizza I've ever had)",
+        "the + 최상급 + 명사 + 주어 + has/have ever + 과거분사 (the funniest movie she's ever watched)",
+        "What's the + 최상급 + 명사 + you've ever + 과거분사? (What's the scariest thing you've ever done?)",
+        "It was the + 최상급 + 명사 + I've ever + 과거분사. (It was the longest flight I've ever taken.)",
+      ],
+      parts: [
+        { label: "the + 최상급", ko: "the best / the most beautiful …" },
+        { label: "I've", ko: "I have의 축약, 현재완료" },
+        { label: "ever", ko: "지금까지 한 번이라도 (have와 과거분사 사이)" },
+        { label: "과거분사", ko: "seen, eaten, been, visited, had, read …" },
+      ],
+      wordOrder: "명사 뒤의 관계대명사 that은 보통 생략합니다: the best book (that) I've ever read. ever는 반드시 have 뒤, 과거분사 앞에 옵니다: I've ever seen (I ever have seen ✗).",
+    },
+    explanation: [
+      {
+        heading: "구조 이해하기",
+        body:
+          "'the best film I've ever seen'은 두 부분으로 나눌 수 있습니다. 앞부분 'the best film'은 최상급 + 명사, 뒷부분 'I've ever seen'은 그 영화를 설명하는 문장입니다. 원래 'the best film that I've ever seen'인데 that을 생략한 형태입니다. 한국어로는 '내가 지금까지 본 영화 중 최고'처럼 범위가 앞에 오지만, 영어는 최상급 명사가 먼저 나오고 범위(내 경험 전체)가 뒤에 붙습니다. 이 순서를 그대로 익히면 'the most delicious food I've ever eaten'처럼 다양한 문장을 쉽게 만들 수 있습니다.",
+      },
+      {
+        heading: "왜 현재완료(have + 과거분사)인가",
+        body:
+          "ever는 '태어나서 지금 이 순간까지'라는 기간 전체를 가리킵니다. 그래서 과거의 한 시점이 아니라 과거부터 현재까지 이어지는 경험을 말하는 현재완료와 함께 씁니다. 'the best film I ever saw'도 미국 구어에서 들리지만, 표준적이고 안전한 형태는 I've ever seen입니다. 과거분사를 정확히 알아야 하므로 자주 쓰는 동사를 함께 익혀 두세요: see → seen, eat → eaten, be → been, have → had, read → read, take → taken, meet → met, do → done, go → been(다녀온 경험).",
+      },
+      {
+        heading: "다른 주어와 질문",
+        body:
+          "주어가 3인칭 단수면 has를 씁니다: 'It's the hardest test she's ever taken.' 복수 주어는 have: 'the biggest crowd they've ever played for.' 질문은 you've ever를 씁니다: 'What's the best concert you've ever been to?', 'Who's the most interesting person you've ever met?' 대답은 'The best concert I've ever been to was …'처럼 질문의 구조를 그대로 받아 시작하면 쉽습니다. been to(다녀오다)는 장소 경험에 자주 쓰입니다: the most beautiful beach I've ever been to.",
+      },
+      {
+        heading: "자주 하는 실수",
+        body:
+          "첫째, the를 빠뜨리는 실수: 'It's best movie I've ever seen' ✗. 둘째, 과거분사 대신 과거형을 쓰는 실수: 'the best food I've ever ate' ✗ → eaten. 셋째, ever의 위치: 'I ever have seen' ✗. 넷째, 'in my life'를 ever와 중복해 쓰는 것은 틀리지는 않지만, ever만으로도 '평생'의 의미가 담겨 있으니 간결하게 쓰는 것이 좋습니다. 마지막으로 'never'와 혼동하지 마세요. 'the best film I've never seen'은 '내가 본 적 없는 최고의 영화'라는 엉뚱한 뜻이 됩니다.",
+      },
+    ],
+    examples: [
+      { en: "This is the best coffee I've ever had.", ko: "이건 내가 마셔 본 커피 중 최고다.", note: "have → had." },
+      { en: "It was the longest flight I've ever taken.", ko: "내가 타 본 비행 중 가장 긴 비행이었다.", note: "take → taken." },
+      { en: "She's the kindest person I've ever met.", ko: "그녀는 내가 만나 본 사람 중 가장 친절하다.", note: "meet → met." },
+      { en: "What's the most beautiful place you've ever visited?", ko: "가 본 곳 중 가장 아름다운 곳은 어디야?", note: "질문." },
+      { en: "That's the funniest show he's ever watched.", ko: "그가 본 쇼 중 가장 웃긴 쇼다.", note: "3인칭 has." },
+      { en: "It's the worst cold I've ever had.", ko: "이렇게 심한 감기는 처음이야.", note: "the worst." },
+    ],
+    mistakes: [
+      { wrong: "It's the best food I've ever ate.", right: "It's the best food I've ever eaten.", why: "현재완료에는 과거분사." },
+      { wrong: "It's best book I've ever read.", right: "It's the best book I've ever read.", why: "최상급 앞 the." },
+      { wrong: "the best movie I ever have seen", right: "the best movie I've ever seen", why: "ever는 have 뒤." },
+      { wrong: "the most beautiful place I've ever went", right: "the most beautiful place I've ever been to", why: "go의 경험은 been to." },
+    ],
+    comparison: {
+      title: "I've ever vs I've never",
+      headers: ["the + 최상급 + I've ever …", "I've never + 과거분사 + such …"],
+      rows: [
+        { a: "It's the best pizza I've ever had.", b: "I've never had such good pizza." },
+        { a: "It's the tallest building I've ever seen.", b: "I've never seen such a tall building." },
+        { a: "최고의 경험을 강조", b: "처음 겪는 일임을 강조" },
+      ],
+      summary: "두 문장은 거의 같은 뜻입니다. ever는 최상급과 함께, never는 '한 번도 ~해 본 적 없다'는 부정문에 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

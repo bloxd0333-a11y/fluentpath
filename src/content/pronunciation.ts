@@ -653,6 +653,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "as big as", ipa: "/əz ˈbɪɡ əz/", ko: "~만큼 큰 (as도 약형)" },
     ],
   },
+  {
+    id: "superlative-stress",
+    level: "A2",
+    title: "Stress in superlatives",
+    titleKo: "최상급의 강세와 -est 발음",
+    sounds: [
+      { symbol: "/ɪst/", label: "최상급 어미 -est (약하게, tallest [톨리스트])" },
+      { symbol: "/ðə/ /ði/", label: "the: 자음 앞 [더], 모음 앞 [디]" },
+      { symbol: "/moʊst/", label: "most (강세 받는 경우가 많음)" },
+    ],
+    mouth:
+      "-est는 철자와 달리 /est/[에스트]가 아니라 힘을 뺀 짧은 /ɪst/[이스트]로 발음합니다. 혀끝을 윗잇몸 가까이 두고 /s/의 바람 소리를 낸 다음, 혀끝을 잇몸에 붙였다 떼며 /t/로 끝냅니다. 뒤에 자음이 오면 /t/는 거의 들리지 않습니다(the biggest city → [비기스시티]). most는 입술을 둥글게 오므리는 /oʊ/[오우]를 분명히 냅니다.",
+    voicing: "-est의 /s/와 /t/는 무성음이라 목이 울리지 않습니다. 앞의 형용사 끝소리가 유성음이어도(big, long) -est 부분은 무성음으로 냅니다. the의 /ð/는 유성음이라 목을 울려야 합니다.",
+    koreanDifficulty:
+      "한국어 화자는 -est를 [에스트]로 또박또박 발음하고 마지막에 [으]를 붙여 [비기스트으]처럼 말하는 경향이 있습니다. 또 형용사가 아니라 -est에 힘을 주어 리듬이 어색해집니다. 강세는 항상 원래 형용사의 강세 음절에 그대로 두고 -est는 약하게 붙이세요: BIG-gest, HAP-piest, beau-TI-ful → the most BEAU-tiful. 모음 앞의 the를 [디]로 바꾸는 것도 자주 놓칩니다: the oldest [디 오울디스트].",
+    stress: "형용사의 원래 강세는 바뀌지 않습니다: TALL → TALLest, HAPpy → HAPpiest. the most + 형용사에서는 형용사의 강세 음절이 가장 강하고 most는 중간 세기입니다: the most exPENsive. 대조하거나 강조할 때는 most에 강세를 줄 수도 있습니다: It's the MOST expensive one!",
+    linking: "the biggest_city → [더비기스시티] (t 탈락), the oldest_one → [디오울디스트원], the best_in the world → [더베스틴더월드], the most_amazing → [더모스트어메이징].",
+    intonation: "최상급 문장은 평서문이라 끝을 내립니다 ↘. 퀴즈 질문 'What's the longest river in the world?'도 wh-의문문이라 끝을 내립니다. 감탄할 때는 최상급 형용사에서 음을 높였다가 내립니다: It's the BEST ↗↘ pizza ever!",
+    examples: [
+      { word: "the tallest", ipa: "/ðə ˈtɔːlɪst/", ko: "가장 키가 큰" },
+      { word: "the biggest city", ipa: "/ðə ˈbɪɡɪs ˈsɪti/", ko: "가장 큰 도시 (t 탈락)" },
+      { word: "the oldest", ipa: "/ði ˈoʊldɪst/", ko: "가장 오래된 (모음 앞 the)" },
+      { word: "the happiest", ipa: "/ðə ˈhæpiɪst/", ko: "가장 행복한" },
+      { word: "the hottest day", ipa: "/ðə ˈhɑːtɪs ˈdeɪ/", ko: "가장 더운 날" },
+      { word: "the best", ipa: "/ðə ˈbest/", ko: "최고의" },
+      { word: "the worst", ipa: "/ðə ˈwɜːrst/", ko: "최악의" },
+      { word: "the most famous", ipa: "/ðə moʊst ˈfeɪməs/", ko: "가장 유명한" },
+      { word: "the most expensive", ipa: "/ðə moʊst ɪkˈspensɪv/", ko: "가장 비싼" },
+      { word: "the highest mountain", ipa: "/ðə ˈhaɪɪst ˈmaʊntən/", ko: "가장 높은 산" },
+      { word: "the longest river", ipa: "/ðə ˈlɔːŋɡɪst ˈrɪvər/", ko: "가장 긴 강 (ng 뒤 /g/)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
