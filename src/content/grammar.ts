@@ -471,6 +471,142 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "주어 자리에는 주격, 명사 앞 '누구의' 자리에는 소유격을 씁니다. they're / their / there는 발음이 같으니 철자로 구별하세요.",
     },
   },
+  {
+    id: "countable-uncountable",
+    level: "A1",
+    title: "Countable and uncountable nouns",
+    titleKo: "셀 수 있는 명사와 셀 수 없는 명사",
+    concept:
+      "영어 명사는 하나, 둘 셀 수 있는 명사(an apple, two apples)와 셀 수 없는 명사(water, rice, bread)로 나뉩니다. 한국어는 이 구별이 없어서 '물 두 개', '빵 세 개'처럼 말하지만, 영어에서는 셀 수 없는 명사에 a/an이나 복수 -s를 붙이지 않고 a glass of water, two pieces of bread처럼 단위로 셉니다.",
+    structure: {
+      formulas: [
+        "셀 수 있는 명사: a / an + 단수 (an egg) · 숫자 + 복수 (three eggs)",
+        "셀 수 없는 명사: 관사·-s 없이 (milk, rice)",
+        "셀 수 없는 명사 세기: 단위 + of + 명사 (a cup of coffee)",
+      ],
+      parts: [
+        { label: "Countable (셀 수 있음)", ko: "개별로 나뉘는 것: apple, egg, sandwich, cookie" },
+        { label: "Uncountable (셀 수 없음)", ko: "액체·가루·덩어리·추상: water, rice, bread, cheese, money, advice" },
+        { label: "Unit (단위)", ko: "a glass of, a bottle of, a slice of, a bowl of, a piece of" },
+      ],
+      wordOrder: "단위 표현은 '숫자 + 단위(복수) + of + 명사' 순서입니다: two bottles of water (bottles에만 -s).",
+    },
+    explanation: [
+      {
+        heading: "어떻게 구별하나요?",
+        body:
+          "셀 수 있는 명사는 경계가 분명해서 하나씩 떨어진 것입니다: an apple, a banana, a sandwich. 셀 수 없는 명사는 나누어도 같은 이름으로 불리는 것입니다. 물을 반으로 나눠도 여전히 water이고, 쌀 한 줌을 나눠도 rice입니다. 액체(water, milk, coffee, juice), 알갱이·가루(rice, sugar, salt, flour), 덩어리 재료(bread, cheese, meat, butter), 그리고 추상 명사(money, information, advice)가 대표적입니다. 한국어로 '개'를 붙여 셀 수 있을 것 같은 bread, cheese가 영어에서는 셀 수 없다는 점에 주의하세요.",
+      },
+      {
+        heading: "셀 수 없는 명사를 세는 방법",
+        body:
+          "셀 수 없는 명사는 담는 그릇이나 모양을 나타내는 단위를 이용해 셉니다. a glass of milk(우유 한 잔), a cup of tea(차 한 잔), a bottle of water(물 한 병), a bowl of rice(밥 한 공기), a slice of pizza(피자 한 조각), a piece of cake(케이크 한 조각), a loaf of bread(빵 한 덩어리). 여러 개일 때는 단위에만 -s를 붙입니다: two cups of coffee, three slices of bread. 'two coffees'처럼 카페에서 주문할 때는 셀 수 없는 명사를 '한 잔'의 의미로 세기도 하지만, 초급 단계에서는 단위를 쓰는 것이 안전합니다.",
+      },
+      {
+        heading: "동사와 수 일치",
+        body:
+          "셀 수 없는 명사는 항상 단수 취급하므로 동사도 단수형을 씁니다: The water is cold. / Rice is cheap here. 'The rice are…'는 틀립니다. 반대로 셀 수 있는 명사의 복수는 복수 동사를 씁니다: The apples are fresh. 수량을 물을 때도 다릅니다. 셀 수 있는 명사에는 How many(How many eggs?), 셀 수 없는 명사에는 How much(How much milk?)를 씁니다. 이 구별은 뒤에서 배울 some/any, much/many의 기초가 됩니다.",
+      },
+      {
+        heading: "두 가지로 쓰이는 명사",
+        body:
+          "어떤 명사는 뜻에 따라 셀 수도 있고 없기도 합니다. chicken은 살아 있는 닭(a chicken, two chickens)일 때 셀 수 있지만, 음식인 닭고기(I like chicken.)일 때는 셀 수 없습니다. coffee도 재료·음료 전체로는 셀 수 없지만, 주문할 때 '커피 한 잔'을 뜻하면 a coffee라고 말하기도 합니다. room도 '방'은 셀 수 있지만 '공간, 자리'라는 뜻이면 셀 수 없습니다(There's no room in the car.). 처음에는 음식 단어를 '재료로 먹는 것은 셀 수 없다'고 기억하면 대부분 맞습니다.",
+      },
+    ],
+    examples: [
+      { en: "I'd like a glass of water, please.", ko: "물 한 잔 주세요.", note: "water는 셀 수 없어 a glass of로 셉니다." },
+      { en: "There are three eggs in the fridge.", ko: "냉장고에 계란이 세 개 있다.", note: "egg는 셀 수 있어 three eggs." },
+      { en: "Bread is cheap at this bakery.", ko: "이 빵집은 빵이 싸다.", note: "bread는 셀 수 없어 단수 동사 is." },
+      { en: "Can I have two slices of pizza?", ko: "피자 두 조각 주시겠어요?", note: "단위(slices)에만 -s." },
+      { en: "How much milk do we have?", ko: "우유가 얼마나 있지?", note: "셀 수 없는 명사의 양은 How much." },
+      { en: "We need some rice and a few onions.", ko: "쌀이랑 양파 몇 개가 필요해.", note: "rice(셀 수 없음) vs onions(셀 수 있음)." },
+    ],
+    mistakes: [
+      { wrong: "Can I have a water?", right: "Can I have a glass of water?", why: "water는 셀 수 없어 단위로 셉니다(식당 주문에서는 a water도 들리지만 단위가 안전합니다)." },
+      { wrong: "I ate two breads.", right: "I ate two pieces of bread.", why: "bread는 셀 수 없습니다." },
+      { wrong: "The rice are delicious.", right: "The rice is delicious.", why: "셀 수 없는 명사는 단수 동사." },
+      { wrong: "How many sugar do you want?", right: "How much sugar do you want?", why: "sugar는 셀 수 없어 How much." },
+    ],
+    comparison: {
+      title: "셀 수 있는 명사 vs 셀 수 없는 명사",
+      headers: ["셀 수 있음 (countable)", "셀 수 없음 (uncountable)"],
+      rows: [
+        { a: "an apple / two apples", b: "water / two glasses of water" },
+        { a: "a sandwich", b: "bread / a slice of bread" },
+        { a: "How many cookies?", b: "How much coffee?" },
+        { a: "The eggs are fresh.", b: "The milk is fresh." },
+      ],
+      summary: "a/an과 복수 -s는 셀 수 있는 명사에만 붙습니다. 셀 수 없는 명사는 단위 + of로 셉니다.",
+    },
+  },
+  {
+    id: "some-any",
+    level: "A1",
+    title: "some and any",
+    titleKo: "some과 any",
+    concept:
+      "some과 any는 정확한 수나 양을 말하지 않고 '조금, 몇몇'을 나타냅니다. 셀 수 있는 복수 명사(some eggs)와 셀 수 없는 명사(some milk) 모두에 쓸 수 있습니다. 기본적으로 긍정문에는 some, 부정문과 의문문에는 any를 씁니다.",
+    structure: {
+      formulas: [
+        "긍정: some + 복수/셀 수 없는 명사 (We have some apples.)",
+        "부정: not … any (We don't have any milk.)",
+        "의문: any (Do you have any questions?)",
+        "권유·부탁 의문문: some (Would you like some tea?)",
+      ],
+      parts: [
+        { label: "some", ko: "긍정문, 그리고 권유·부탁의 질문" },
+        { label: "any", ko: "부정문과 일반적인 질문" },
+        { label: "Noun (명사)", ko: "셀 수 있는 복수 또는 셀 수 없는 명사 (단수 셀 수 있는 명사 X)" },
+      ],
+      wordOrder: "some/any는 명사 바로 앞에 옵니다. 명사가 이미 나왔으면 생략할 수 있습니다: I need milk. Do we have any?",
+    },
+    explanation: [
+      {
+        heading: "기본 규칙",
+        body:
+          "긍정문에서 '좀, 몇 개'라고 말할 때는 some을 씁니다: I bought some bananas. / There's some juice in the fridge. 부정문에서는 any를 써서 '하나도, 조금도 없다'는 뜻을 만듭니다: I don't have any money. / There aren't any chairs. 일반 의문문에서는 any를 써서 있는지 없는지 묻습니다: Are there any good restaurants near here? some과 any 뒤에는 셀 수 있는 복수 명사나 셀 수 없는 명사가 옵니다. 셀 수 있는 단수 명사 앞에는 a/an을 씁니다: some apple ✗ → an apple / some apples ✓.",
+      },
+      {
+        heading: "질문인데 some을 쓰는 경우",
+        body:
+          "의문문이라도 상대에게 무언가를 권하거나 부탁할 때는 some을 씁니다. Would you like some coffee?(커피 좀 드릴까요?) / Can I have some water?(물 좀 주시겠어요?) 이런 질문은 '예'라는 대답을 기대하거나 실제로 무언가를 건네려는 상황이기 때문입니다. 반면 순수하게 있는지 없는지 확인할 때는 any입니다: Do you have any water?(물 있어요?). 식당·카페에서 주문할 때 some을 쓰면 훨씬 자연스럽고 공손하게 들립니다.",
+      },
+      {
+        heading: "no와 not any",
+        body:
+          "'하나도 없다'는 not … any로도, no로도 말할 수 있습니다. We don't have any bread. = We have no bread. 두 문장은 같은 뜻이지만 no가 조금 더 강하게 들립니다. 주의할 점은 no를 쓰면 동사를 부정형으로 만들지 않는다는 것입니다. 'We don't have no bread'는 이중 부정으로 표준 영어에서 틀린 문장입니다. 또 any를 긍정문에서 쓰면 '어떤 ~이든'이라는 다른 뜻이 됩니다: You can choose any dessert.(아무 디저트나 고르셔도 돼요.)",
+      },
+      {
+        heading: "한국어 화자가 자주 하는 실수",
+        body:
+          "한국어에는 some/any에 정확히 해당하는 단어가 없어서 이 단어를 아예 빼고 말하는 경우가 많습니다. 'Do you have water?'도 틀린 것은 아니지만, 'Do you have any water?'가 더 자연스럽습니다. 또 '몇 개'를 직역해 'a few'와 'some'을 혼동하기도 하는데, some은 수와 양 모두에 쓸 수 있는 가장 넓은 표현이라 초급에서는 some을 기본으로 쓰면 됩니다. 장보기 목록, 냉장고 속 재료, 식당 주문처럼 음식 이야기를 할 때 가장 자주 등장합니다.",
+      },
+    ],
+    examples: [
+      { en: "I need some eggs and some flour.", ko: "계란이랑 밀가루가 좀 필요해.", note: "긍정문 + 복수/셀 수 없는 명사 → some." },
+      { en: "We don't have any milk.", ko: "우유가 하나도 없어.", note: "부정문 → any." },
+      { en: "Are there any vegetarian dishes?", ko: "채식 요리가 있나요?", note: "있는지 묻는 질문 → any." },
+      { en: "Would you like some cake?", ko: "케이크 좀 드실래요?", note: "권유 질문 → some." },
+      { en: "There's no sugar in this coffee.", ko: "이 커피에는 설탕이 안 들어 있다.", note: "no = not any, 동사는 긍정." },
+      { en: "Can I have some napkins, please?", ko: "냅킨 좀 주시겠어요?", note: "부탁 질문 → some." },
+    ],
+    mistakes: [
+      { wrong: "I don't have some money.", right: "I don't have any money.", why: "부정문에는 any." },
+      { wrong: "Do you have some questions?", right: "Do you have any questions?", why: "있는지 묻는 일반 질문에는 any." },
+      { wrong: "I want some apple.", right: "I want an apple. / I want some apples.", why: "some 뒤에 셀 수 있는 단수 명사는 쓰지 않습니다." },
+      { wrong: "We don't have no time.", right: "We don't have any time. / We have no time.", why: "no와 not을 함께 쓰면 이중 부정입니다." },
+    ],
+    comparison: {
+      title: "some vs any",
+      headers: ["some", "any"],
+      rows: [
+        { a: "긍정: I have some ideas.", b: "부정: I don't have any ideas." },
+        { a: "권유: Would you like some tea?", b: "질문: Do you have any tea?" },
+        { a: "부탁: Can I have some help?", b: "긍정문의 any = 아무 ~나: Take any seat." },
+      ],
+      summary: "긍정·권유·부탁은 some, 부정·일반 질문은 any. no는 not any와 같은 뜻입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

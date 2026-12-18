@@ -166,6 +166,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "television", ipa: "/ˈtelɪvɪʒn/", ko: "텔레비전" },
     ],
   },
+  {
+    id: "short-long-i",
+    level: "A1",
+    title: "Short /ɪ/ and long /iː/",
+    titleKo: "짧은 /ɪ/ 와 긴 /iː/",
+    sounds: [
+      { symbol: "/ɪ/", label: "ship, live, fill, sit" },
+      { symbol: "/iː/", label: "sheep, leave, feel, seat" },
+    ],
+    mouth:
+      "/iː/는 입꼬리를 양옆으로 활짝 당겨 웃는 모양을 만들고, 혀를 높이 올린 채 '이-' 하고 길게 냅니다. 근육에 힘이 들어간 긴장된 소리입니다. /ɪ/는 입술과 혀의 힘을 빼고 턱을 살짝 내린 상태에서 '이'와 '에' 사이의 짧고 느슨한 소리를 냅니다. 한국어 '이'보다 혀가 조금 낮고 입이 덜 벌어집니다.",
+    voicing: "모음은 모두 유성음입니다. 뒤에 무성 자음(/p/, /t/, /k/, /s/)이 오면 모음이 짧아지고(seat), 유성 자음이 오면 길어집니다(seed).",
+    koreanDifficulty:
+      "한국어 '이'는 하나뿐이라서 ship과 sheep, live와 leave, fill과 feel이 같은 소리로 나기 쉽습니다. 특히 /ɪ/를 한국어 '이'처럼 긴장해서 발음하면 원어민에게는 /iː/로 들립니다. 'I live in Seoul'이 'I leave in Seoul'(서울에서 떠난다)로 들릴 수 있습니다. 길이만 다른 것이 아니라 입 모양(긴장 vs 이완)도 다르다는 점이 핵심입니다. 식당에서 'beans'와 'bins', 'cheese'와 'chips'처럼 음식 단어에서도 자주 문제가 됩니다.",
+    stress: "강세가 있는 음절에서 /iː/는 더 길어집니다: CHEESE, eat, Pizza(/ˈpiːtsə/). 강세 없는 음절의 /ɪ/는 아주 약해져 [으]처럼 들리기도 합니다: VEGetable /ˈvedʒtəbl/.",
+    linking: "모음으로 끝나고 모음으로 시작하는 단어 사이에는 /j/ 소리가 끼어듭니다: three eggs → [쓰리-예그즈], see it → [씨-이트].",
+    intonation: "음식 이름을 고를 때 두 선택지를 비교하면 첫 번째는 올리고 두 번째는 내립니다: Chicken ↗ or fish ↘?",
+    examples: [
+      { word: "ship", ipa: "/ʃɪp/", ko: "배" },
+      { word: "sheep", ipa: "/ʃiːp/", ko: "양" },
+      { word: "live", ipa: "/lɪv/", ko: "살다" },
+      { word: "leave", ipa: "/liːv/", ko: "떠나다" },
+      { word: "fill", ipa: "/fɪl/", ko: "채우다" },
+      { word: "feel", ipa: "/fiːl/", ko: "느끼다" },
+      { word: "chips", ipa: "/tʃɪps/", ko: "감자칩, 감자튀김(영국)" },
+      { word: "cheese", ipa: "/tʃiːz/", ko: "치즈" },
+      { word: "bin", ipa: "/bɪn/", ko: "쓰레기통" },
+      { word: "bean", ipa: "/biːn/", ko: "콩" },
+      { word: "milk", ipa: "/mɪlk/", ko: "우유" },
+      { word: "meal", ipa: "/miːl/", ko: "식사" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -572,6 +572,126 @@ export const vocabulary: VocabEntry[] = [
     mistake: "머리카락 전체는 셀 수 없는 명사입니다: She has long hairs ✗ → long hair ✓. 한 가닥만 a hair.",
     usage: "형용사 순서: 길이 → 모양 → 색: long straight brown hair.",
   },
+  // ── A1 · Unit 4: Food and ordering ─────────────────────────────────────
+  {
+    id: "water", word: "water", ko: "물", ipa: "/ˈwɔːtər/", pos: "noun (uncountable)", level: "A1",
+    examples: [
+      { en: "Can I have a glass of water, please?", ko: "물 한 잔 주시겠어요?" },
+      { en: "Drink more water in summer.", ko: "여름에는 물을 더 많이 마셔." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a glass of water", "a bottle of water", "tap water", "sparkling water"],
+    mistake: "셀 수 없는 명사라 waters, a water(일반 문장)로 쓰지 않습니다. 셀 때는 a glass/bottle of water.",
+    usage: "미국식은 t를 부드럽게 [워러], 영국식은 [워터]에 가깝게 발음합니다. 식당에서 수돗물은 tap water.",
+  },
+  {
+    id: "bread", word: "bread", ko: "빵", ipa: "/bred/", pos: "noun (uncountable)", level: "A1",
+    examples: [
+      { en: "I have bread and eggs for breakfast.", ko: "나는 아침으로 빵과 계란을 먹는다." },
+      { en: "Could you buy a loaf of bread?", ko: "빵 한 덩어리 사다 줄래?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a slice of bread", "a loaf of bread", "fresh bread", "bread and butter"],
+    mistake: "bread는 셀 수 없습니다: two breads ✗ → two slices / loaves of bread ✓. 빵 하나하나는 a roll, a bun이라고도 합니다.",
+    usage: "ea가 짧은 /e/ 소리입니다: [브레드]. [브리드]로 읽지 마세요.",
+  },
+  {
+    id: "vegetable", word: "vegetable", ko: "채소", ipa: "/ˈvedʒtəbl/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Eat more vegetables.", ko: "채소를 더 많이 먹어." },
+      { en: "Carrots are my favourite vegetable.", ko: "당근은 내가 제일 좋아하는 채소다." },
+    ],
+    synonyms: ["veggie (구어)"], antonyms: [], collocations: ["fresh vegetables", "vegetable soup", "grow vegetables"],
+    mistake: "보통 3음절로 발음합니다: VEG-ta-ble /ˈvedʒtəbl/. [베지테이블]처럼 4음절로 늘리지 마세요.",
+    usage: "셀 수 있는 명사라 복수 vegetables를 자주 씁니다.",
+  },
+  {
+    id: "fruit", word: "fruit", ko: "과일", ipa: "/fruːt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I eat fruit every day.", ko: "나는 매일 과일을 먹는다." },
+      { en: "Strawberries are my favourite fruit.", ko: "딸기는 내가 제일 좋아하는 과일이다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["fresh fruit", "a piece of fruit", "fruit juice", "fruit salad"],
+    mistake: "과일 전체를 말할 때는 보통 셀 수 없게 씁니다: I bought some fruit ✓ (fruits는 여러 '종류'를 강조할 때만).",
+    usage: "발음은 [프루트] /fruːt/ 한 음절이고, ui는 '우-' 소리입니다.",
+  },
+  {
+    id: "meat", word: "meat", ko: "고기", ipa: "/miːt/", pos: "noun (uncountable)", level: "A1",
+    examples: [
+      { en: "He doesn't eat meat.", ko: "그는 고기를 먹지 않는다." },
+      { en: "This meat is very tender.", ko: "이 고기는 아주 부드럽다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["red meat", "a piece of meat", "grilled meat"],
+    mistake: "meet(만나다)와 발음이 같습니다 /miːt/. 철자로만 구별됩니다.",
+    usage: "종류별 이름: beef(소고기), pork(돼지고기), chicken(닭고기), lamb(양고기).",
+  },
+  {
+    id: "cheese", word: "cheese", ko: "치즈", ipa: "/tʃiːz/", pos: "noun (uncountable)", level: "A1",
+    examples: [
+      { en: "Do you want cheese on your burger?", ko: "버거에 치즈 넣을래?" },
+      { en: "I bought a slice of cheese.", ko: "치즈 한 장을 샀다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a slice of cheese", "a piece of cheese", "cheese cake"],
+    mistake: "/iː/를 길게, 끝은 /z/: [치-즈]. chips(/ɪ/, /s/)와 헷갈리지 않게 하세요.",
+    usage: "셀 수 없는 명사입니다. 사진 찍을 때 'Say cheese!'라고 합니다.",
+  },
+  {
+    id: "menu", word: "menu", ko: "메뉴, 차림표", ipa: "/ˈmenjuː/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Can I see the menu, please?", ko: "메뉴판 좀 볼 수 있을까요?" },
+      { en: "What's on the menu today?", ko: "오늘 메뉴가 뭐예요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["on the menu", "the lunch menu", "a set menu"],
+    mistake: "한국어의 '메뉴'는 음식 하나를 뜻하기도 하지만 영어 menu는 차림표 전체입니다: What menu do you want? ✗ → What would you like? ✓",
+    usage: "음식 하나는 dish 또는 item이라고 합니다: This dish is very popular.",
+  },
+  {
+    id: "order", word: "order", ko: "주문하다; 주문", ipa: "/ˈɔːrdər/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "Are you ready to order?", ko: "주문하시겠어요?" },
+      { en: "I ordered a coffee and a muffin.", ko: "나는 커피와 머핀을 주문했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["ready to order", "take an order", "order food online", "place an order"],
+    mistake: "order 뒤에 바로 음식이 옵니다: order for a pizza ✗ → order a pizza ✓.",
+    usage: "점원이 'Can I take your order?'라고 물으면 'I'd like…'로 답합니다.",
+  },
+  {
+    id: "bill", word: "bill", ko: "계산서, 청구서", ipa: "/bɪl/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Could we have the bill, please?", ko: "계산서 주시겠어요?" },
+      { en: "The electricity bill is high this month.", ko: "이번 달 전기 요금이 많이 나왔다." },
+    ],
+    synonyms: ["check (미국)"], antonyms: [], collocations: ["ask for the bill", "pay the bill", "split the bill"],
+    mistake: "/ɪ/가 짧습니다: [빌]. 길게 [비-일]로 늘이면 다른 단어처럼 들립니다.",
+    usage: "미국에서는 식당 계산서를 check라고 많이 합니다: Can I get the check?",
+  },
+  {
+    id: "waiter", word: "waiter", ko: "종업원, 웨이터", ipa: "/ˈweɪtər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The waiter brought our food quickly.", ko: "종업원이 음식을 빨리 가져다주었다." },
+      { en: "Let's ask the waiter.", ko: "종업원에게 물어보자." },
+    ],
+    synonyms: ["server"], antonyms: ["customer"], collocations: ["ask the waiter", "a friendly waiter"],
+    mistake: "종업원을 부를 때 'Waiter!'라고 외치면 무례하게 들릴 수 있습니다. 'Excuse me!'라고 하세요.",
+    usage: "요즘은 성별 구분 없이 server라는 말도 많이 씁니다.",
+  },
+  {
+    id: "delicious", word: "delicious", ko: "아주 맛있는", ipa: "/dɪˈlɪʃəs/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "This soup is delicious!", ko: "이 국 정말 맛있다!" },
+      { en: "We had a delicious dinner.", ko: "우리는 맛있는 저녁을 먹었다." },
+    ],
+    synonyms: ["tasty", "yummy (구어)"], antonyms: ["disgusting"], collocations: ["absolutely delicious", "smell delicious", "look delicious"],
+    mistake: "이미 '아주 맛있는'이라는 강한 뜻이라 very delicious보다 really/absolutely delicious가 자연스럽습니다.",
+    usage: "강세는 두 번째 음절: de-LI-cious. 일상 대화에서는 'It's so good!'도 많이 씁니다.",
+  },
+  {
+    id: "spicy", word: "spicy", ko: "매운", ipa: "/ˈspaɪsi/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "Is this dish spicy?", ko: "이 요리 매워요?" },
+      { en: "I can't eat spicy food.", ko: "나는 매운 음식을 못 먹는다." },
+    ],
+    synonyms: ["hot"], antonyms: ["mild"], collocations: ["spicy food", "too spicy", "a little spicy", "not spicy at all"],
+    mistake: "hot은 '뜨거운'과 '매운' 두 뜻이 있어 헷갈릴 수 있습니다. 매운맛은 spicy가 분명합니다.",
+    usage: "덜 맵게 해 달라고 할 때: Can you make it less spicy? / mild(순한) 맛으로 주세요: Mild, please.",
+  },
 ];
-
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
