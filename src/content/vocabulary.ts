@@ -3816,5 +3816,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "분리할 수 없습니다: log in to the app (log the app in ✗).",
     usage: "명사는 login (한 단어): Your login details.",
   },
+  {
+    id: "freeze", word: "freeze", ko: "얼다, 얼리다", ipa: "/friːz/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Water freezes at zero degrees.", ko: "물은 0도에서 언다." },
+      { en: "I froze the soup for next week.", ko: "다음 주에 먹으려고 수프를 얼렸어." },
+    ],
+    synonyms: [], antonyms: ["melt"], collocations: ["freeze at 0°C", "frozen food", "I'm freezing!"],
+    mistake: "불규칙 동사: freeze - froze - frozen (freezed ✗).",
+    usage: "I'm freezing!은 '너무 추워!'라는 뜻의 구어 표현입니다.",
+  },
+  {
+    id: "melt", word: "melt", ko: "녹다, 녹이다", ipa: "/melt/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Ice melts quickly in the sun.", ko: "얼음은 햇빛에서 빨리 녹는다." },
+      { en: "Melt the butter in a pan.", ko: "팬에 버터를 녹이세요." },
+    ],
+    synonyms: [], antonyms: ["freeze"], collocations: ["melt in the sun", "melted cheese", "the snow melts"],
+    mistake: "설탕이 물에 '녹다'는 dissolve입니다: Sugar dissolves in water. melt는 열 때문에 녹는 것.",
+    usage: "규칙 동사: melt - melted - melted.",
+  },
+  {
+    id: "heat", word: "heat", ko: "열; 가열하다", ipa: "/hiːt/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "If you heat ice, it melts.", ko: "얼음을 가열하면 녹는다." },
+      { en: "I can't stand the summer heat.", ko: "여름 더위를 못 참겠어." },
+    ],
+    synonyms: ["warm (up)"], antonyms: ["cool"], collocations: ["heat the water", "heat up", "in the heat"],
+    mistake: "형용사 '뜨거운'은 hot입니다: The water is hot. (The water is heat ✗)",
+    usage: "heat up = 데우다: Heat up the soup in the microwave.",
+  },
+  {
+    id: "liquid", word: "liquid", ko: "액체", ipa: "/ˈlɪkwɪd/", pos: "noun / adjective", level: "A2",
+    examples: [
+      { en: "Water is a liquid at room temperature.", ko: "물은 실온에서 액체이다." },
+      { en: "You can't take liquids on the plane.", ko: "비행기에 액체를 가지고 탈 수 없다." },
+    ],
+    synonyms: ["fluid"], antonyms: ["solid"], collocations: ["a liquid", "liquid soap", "turn into a liquid"],
+    mistake: "발음은 [리퀴드] /ˈlɪkwɪd/, 강세는 첫 음절입니다.",
+    usage: "물질의 세 상태: solid(고체), liquid(액체), gas(기체).",
+  },
+  {
+    id: "solid", word: "solid", ko: "고체; 단단한", ipa: "/ˈsɑːlɪd/", pos: "noun / adjective", level: "A2",
+    examples: [
+      { en: "Ice is water in a solid form.", ko: "얼음은 고체 상태의 물이다." },
+      { en: "The table is made of solid wood.", ko: "그 탁자는 원목으로 만들어졌다." },
+    ],
+    synonyms: ["hard"], antonyms: ["liquid"], collocations: ["solid food", "a solid", "solid wood"],
+    mistake: "강세는 첫 음절: SOL-id.",
+    usage: "아기가 '이유식을 먹기 시작하다'는 start eating solid food라고 합니다.",
+  },
+  {
+    id: "float", word: "float", ko: "(물에) 뜨다", ipa: "/floʊt/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Wood floats on water.", ko: "나무는 물에 뜬다." },
+      { en: "If you relax, you float easily.", ko: "힘을 빼면 쉽게 뜬다." },
+    ],
+    synonyms: [], antonyms: ["sink"], collocations: ["float on water", "float in the air"],
+    mistake: "반대말 sink(가라앉다)는 불규칙: sink - sank - sunk.",
+    usage: "Ice floats because it is lighter than water.",
+  },
+  {
+    id: "press", word: "press", ko: "누르다", ipa: "/pres/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Press the green button to start.", ko: "시작하려면 초록 버튼을 누르세요." },
+      { en: "If you press this, the door opens.", ko: "이걸 누르면 문이 열려." },
+    ],
+    synonyms: ["push"], antonyms: ["release"], collocations: ["press a button", "press and hold", "press Enter"],
+    mistake: "버튼은 press / push / hit 모두 쓰지만 설명서에서는 press가 가장 흔합니다.",
+    usage: "press and hold = 길게 누르다.",
+  },
+  {
+    id: "remove", word: "remove", ko: "제거하다, 빼다", ipa: "/rɪˈmuːv/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Remove the plastic before you use it.", ko: "사용하기 전에 비닐을 제거하세요." },
+      { en: "Please remove your shoes.", ko: "신발을 벗어 주세요." },
+    ],
+    synonyms: ["take off", "take out"], antonyms: ["add", "put on"], collocations: ["remove the cover", "remove from the heat", "remove your shoes"],
+    mistake: "강세는 둘째 음절: re-MOVE.",
+    usage: "일상 대화에서는 take off / take out을 더 자주 쓰고, 안내문에서는 remove를 씁니다.",
+  },
+  {
+    id: "pour", word: "pour", ko: "붓다, 따르다", ipa: "/pɔːr/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Pour the water into the glass.", ko: "물을 컵에 따르세요." },
+      { en: "It's pouring outside!", ko: "밖에 비가 쏟아지고 있어!" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["pour … into …", "pour a drink", "it's pouring (rain)"],
+    mistake: "발음은 [포어] /pɔːr/. poor(가난한)와 거의 같은 소리지만 철자가 다릅니다.",
+    usage: "pour A into B = A를 B에 붓다.",
+  },
+  {
+    id: "fill", word: "fill", ko: "채우다", ipa: "/fɪl/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Fill the pot with water.", ko: "냄비에 물을 채우세요." },
+      { en: "Fill in the form, please.", ko: "양식을 작성해 주세요." },
+    ],
+    synonyms: [], antonyms: ["empty"], collocations: ["fill A with B", "fill up", "fill in a form"],
+    mistake: "fill A with B: 채우는 그릇이 목적어입니다 (Fill water in the pot ✗ → Fill the pot with water).",
+    usage: "fill in / fill out a form = 서류를 작성하다.",
+  },
+  {
+    id: "warning", word: "warning", ko: "경고, 주의", ipa: "/ˈwɔːrnɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Read the warning on the box.", ko: "상자에 있는 경고 문구를 읽으세요." },
+      { en: "Warning: Do not touch. Hot surface.", ko: "주의: 만지지 마세요. 뜨거운 표면." },
+    ],
+    synonyms: ["caution"], antonyms: [], collocations: ["a warning sign", "without warning", "give a warning"],
+    mistake: "동사는 warn: I warned him. (I warninged ✗)",
+    usage: "warning sign = 경고 표지판; 위험 신호.",
+  },
+  {
+    id: "emergency-exit", word: "emergency exit", ko: "비상구", ipa: "/ɪˈmɜːrdʒənsi ˌeɡzɪt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The emergency exit is at the back of the plane.", ko: "비상구는 비행기 뒤쪽에 있습니다." },
+      { en: "If there's a fire, use the emergency exit.", ko: "불이 나면 비상구를 이용하세요." },
+    ],
+    synonyms: ["fire exit"], antonyms: [], collocations: ["use the emergency exit", "nearest emergency exit", "block the exit"],
+    mistake: "exit의 발음은 [엑싯] 또는 [에그짓] 둘 다 씁니다.",
+    usage: "안전 안내에서는 the nearest exit(가장 가까운 출구)라는 표현을 자주 씁니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

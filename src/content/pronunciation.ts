@@ -1049,6 +1049,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I set it up last night.", ipa: "/aɪ ˈset ɪt ˈʌp læst naɪt/", ko: "어젯밤에 설치했어" },
     ],
   },
+  {
+    id: "if-clause-intonation",
+    level: "A2",
+    title: "Intonation in if-sentences",
+    titleKo: "조건문(if절)의 억양",
+    sounds: [
+      { symbol: "↗ |", label: "if절 끝에서 살짝 올리고 쉼: If you heat ice ↗ |" },
+      { symbol: "↘", label: "결과절 끝에서 내림: it melts ↘" },
+      { symbol: "/ɪf/", label: "if는 짧고 약하게 [이프]" },
+      { symbol: "/ənˈles/", label: "unless는 둘째 음절 강세: un-LESS" },
+    ],
+    mouth:
+      "if는 짧은 /ɪ/ 모음 뒤에 윗니를 아랫입술에 가볍게 대는 /f/로 끝납니다. [이프으]처럼 '으'를 붙이지 말고 바람만 살짝 내보내세요. 다음 단어가 모음이면 이어서 말합니다: if_it → [이핏], if_I → [이파이]. unless는 첫 음절 /ən/을 아주 약하게, 둘째 음절 /les/를 분명하게 말합니다. when은 입술을 둥글게 모았다가 펴며 [웬]으로 짧게 말합니다.",
+    voicing: "if의 /f/는 무성음이라 목이 울리지 않습니다. 반면 when의 /w/와 /n/은 유성음입니다. unless의 /s/는 무성음으로 끝나니 [언레즈]처럼 울리지 않게 하세요.",
+    koreanDifficulty:
+      "한국어 화자는 조건문 전체를 한 번에 평평하게 읽거나, if절 끝에서 문장이 끝난 것처럼 뚝 떨어뜨리는 경향이 있습니다. 그러면 듣는 사람은 '아직 말이 안 끝났다'는 신호를 받지 못합니다. 영어에서는 if절 끝에서 목소리를 살짝 올리거나 평평하게 유지하고 짧게 쉰 다음, 결과절에서 정보를 완성하며 내립니다. 또 if를 [이프으]처럼 두 음절로 늘리거나 강하게 말하는 것도 흔한 문제입니다.",
+    stress: "조건문에서는 핵심 내용어에 강세를 둡니다: If you HEAT ICE, it MELTS. if, you, it 같은 기능어는 약하게 말합니다. 대조를 강조하고 싶을 때만 if에 강세를 둡니다: I'll come, but only IF I finish work. unless는 항상 둘째 음절: unLESS.",
+    linking: "if_it → [이핏], if_I → [이파이], if_you → [이퓨], unless_it → [언레싯], when_I → [웨나이].",
+    intonation: "if절(↗ 또는 →) + 짧은 쉼 + 결과절(↘): If it RAINS ↗ | we STAY inSIDE ↘. 순서를 바꾸면 쉼 없이 한 번에 내려갑니다: We stay inside if it RAINS ↘. 경고문에서는 결과절의 명령을 강하게 말합니다: If you SMELL GAS ↗ | LEAVE the BUILDing ↘.",
+    examples: [
+      { word: "if", ipa: "/ɪf/", ko: "만약 ~하면" },
+      { word: "unless", ipa: "/ənˈles/", ko: "~하지 않으면" },
+      { word: "when", ipa: "/wen/", ko: "~할 때" },
+      { word: "if it", ipa: "/ɪf ɪt/", ko: "만약 그것이 [이핏]" },
+      { word: "if I", ipa: "/ɪf aɪ/", ko: "만약 내가 [이파이]" },
+      { word: "If you heat ice ↗ | it melts ↘.", ipa: "/ɪf ju ˈhiːt ˈaɪs | ɪt ˈmelts/", ko: "얼음을 가열하면 녹는다" },
+      { word: "If it rains ↗ | we stay inside ↘.", ipa: "/ɪf ɪt ˈreɪnz | wi ˈsteɪ ɪnˈsaɪd/", ko: "비가 오면 안에 있는다" },
+      { word: "When the water boils ↗ | add the salt ↘.", ipa: "/wen ðə ˈwɔːtər ˈbɔɪlz | ˈæd ðə ˈsɔːlt/", ko: "물이 끓으면 소금을 넣어" },
+      { word: "Unless you hurry ↗ | you'll be late ↘.", ipa: "/ənˈles ju ˈhɜːri | juːl bi ˈleɪt/", ko: "서두르지 않으면 늦을 거야" },
+      { word: "We stay inside if it rains ↘.", ipa: "/wi ˈsteɪ ɪnˈsaɪd ɪf ɪt ˈreɪnz/", ko: "비가 오면 우리는 안에 있는다" },
+      { word: "If you smell gas ↗ | leave the building ↘.", ipa: "/ɪf ju ˈsmel ˈɡæs | ˈliːv ðə ˈbɪldɪŋ/", ko: "가스 냄새가 나면 건물을 떠나세요" },
+      { word: "Don't touch it unless you're sure ↘.", ipa: "/ˈdoʊnt ˈtʌtʃ ɪt ənˈles jʊr ˈʃʊr/", ko: "확실하지 않으면 만지지 마" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

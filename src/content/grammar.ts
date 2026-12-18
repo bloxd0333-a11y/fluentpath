@@ -3709,6 +3709,211 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "뒤에 명사가 오면 my, your, their / 명사 없이 혼자 쓰면 mine, yours, theirs.",
     },
   },
+  {
+    id: "zero-conditional",
+    level: "A2",
+    title: "Zero conditional: If you heat ice, it melts.",
+    titleKo: "제로 조건문 (항상 참인 사실)",
+    concept:
+      "제로 조건문은 '~하면 (항상) …한다'처럼 언제나 같은 결과가 나오는 사실, 과학적 진리, 일반적인 규칙과 습관을 말할 때 씁니다: If you heat ice, it melts.(얼음을 가열하면 녹는다) If you mix red and blue, you get purple.(빨강과 파랑을 섞으면 보라색이 된다) 이름이 '제로'인 이유는 결과가 상황에 따라 달라지지 않고 늘 같기 때문입니다. 형태는 아주 간단합니다. if절과 결과절 모두 현재시제를 씁니다. 미래(will)나 과거를 쓰지 않는다는 점이 핵심입니다. 한국어의 '물은 100도에서 끓으면…'처럼 일반적인 사실을 설명할 때와 같은 느낌입니다.",
+    structure: {
+      formulas: [
+        "If + 주어 + 현재시제, 주어 + 현재시제 (If you heat water, it boils.)",
+        "주어 + 현재시제 + if + 주어 + 현재시제 (Water boils if you heat it.)",
+        "If + 주어 + 현재시제, 명령문 (If the alarm rings, leave the building.)",
+      ],
+      parts: [
+        { label: "if절 (조건)", ko: "If you heat ice" },
+        { label: "결과절 (항상 일어나는 일)", ko: "it melts" },
+        { label: "현재시제 + 현재시제", ko: "두 절 모두 현재" },
+        { label: "쉼표", ko: "if절이 앞에 오면 쉼표" },
+      ],
+      wordOrder: "if절은 앞이나 뒤에 올 수 있습니다. if절이 앞에 오면 쉼표를 찍고(If you press this, it stops.), 뒤에 오면 쉼표를 찍지 않습니다(It stops if you press this.).",
+    },
+    explanation: [
+      {
+        heading: "언제나 같은 결과",
+        body:
+          "제로 조건문은 '조건이 맞으면 결과는 항상 같다'는 것을 말합니다. 'If you drop a glass, it breaks.'는 유리를 떨어뜨리면 깨진다는 일반적인 사실입니다. 'If plants don't get water, they die.'도 과학적 사실입니다. 이런 문장에서 if는 when(~할 때마다)으로 바꿔도 뜻이 거의 같습니다. 반대로 '내일 비가 오면 집에 있을 거야'처럼 한 번의 특정한 미래 상황은 제로 조건문이 아니라 다음 단계에서 배울 1형 조건문(If it rains, I'll stay home.)을 씁니다.",
+      },
+      {
+        heading: "두 절 모두 현재시제",
+        body:
+          "가장 흔한 실수는 결과절에 will을 넣는 것입니다. 'If you heat ice, it will melt.'도 틀린 것은 아니지만, 항상 참인 사실을 말할 때는 'it melts'라고 현재시제를 쓰는 것이 기본입니다. 또 if절에는 절대 will을 쓰지 않습니다: 'If you will heat ice …'(✗). 주어가 3인칭 단수이면 동사에 -s를 붙이는 것도 잊지 마세요: 'If the temperature goes below zero, water freezes.'",
+      },
+      {
+        heading: "설명서와 규칙에서",
+        body:
+          "제로 조건문은 과학뿐 아니라 사용 설명서, 규칙, 안내문에서 아주 자주 쓰입니다. 'If the light is red, the battery is low.'(불이 빨간색이면 배터리가 부족한 것입니다) 'If you press this button, the machine stops.' 결과 자리에 명령문을 쓰면 지시 사항이 됩니다: 'If the machine stops, check the power.', 'If you feel sick, call a doctor.' 이 형태는 조건에 따라 무엇을 해야 하는지 알려 줄 때 매우 유용합니다.",
+      },
+      {
+        heading: "개인적인 습관",
+        body:
+          "나에게 늘 일어나는 일이나 습관을 말할 때도 제로 조건문을 씁니다. 'If I drink coffee at night, I can't sleep.'(밤에 커피를 마시면 잠을 못 자) 'If I'm stressed, I eat chocolate.' 이것은 과학적 사실은 아니지만, 나에게는 항상 같은 결과가 나오는 패턴이기 때문입니다. 친구와 생활 습관이나 건강에 대해 이야기할 때 자연스럽게 활용해 보세요.",
+      },
+    ],
+    examples: [
+      { en: "If you heat ice, it melts.", ko: "얼음을 가열하면 녹는다.", note: "과학적 사실." },
+      { en: "Water freezes if the temperature drops below zero.", ko: "기온이 영하로 떨어지면 물이 언다.", note: "if절이 뒤 = 쉼표 없음." },
+      { en: "If you mix yellow and blue, you get green.", ko: "노랑과 파랑을 섞으면 초록이 된다.", note: "항상 같은 결과." },
+      { en: "If plants don't get sunlight, they die.", ko: "식물은 햇빛을 못 받으면 죽는다.", note: "부정문 조건." },
+      { en: "If the light flashes, the battery is low.", ko: "불이 깜빡이면 배터리가 부족한 것이다.", note: "설명서 문장." },
+      { en: "If I drink coffee at night, I can't sleep.", ko: "밤에 커피를 마시면 잠을 못 자.", note: "개인적인 습관." },
+    ],
+    mistakes: [
+      { wrong: "If you will heat ice, it melts.", right: "If you heat ice, it melts.", why: "if절에는 will을 쓰지 않습니다." },
+      { wrong: "If you heat water, it boil.", right: "If you heat water, it boils.", why: "주어 it은 3인칭 단수이므로 -s." },
+      { wrong: "If you mixed red and white, you got pink.", right: "If you mix red and white, you get pink.", why: "항상 참인 사실은 현재시제로 말합니다." },
+      { wrong: "It melts, if you heat it.", right: "It melts if you heat it.", why: "if절이 뒤에 오면 쉼표를 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "제로 조건문 vs 1형 조건문",
+      headers: ["제로 (항상 참인 사실)", "1형 (특정한 미래 상황)"],
+      rows: [
+        { a: "If you heat ice, it melts.", b: "If it's sunny tomorrow, we'll go to the beach." },
+        { a: "If + 현재, 현재", b: "If + 현재, will + 동사" },
+        { a: "언제나 같은 결과", b: "한 번의 가능성 있는 결과" },
+      ],
+      summary: "늘 일어나는 일은 현재 + 현재, 앞으로 한 번 일어날 수 있는 일은 현재 + will입니다.",
+    },
+  },
+  {
+    id: "if-vs-when",
+    level: "A2",
+    title: "if vs when",
+    titleKo: "if와 when의 차이",
+    concept:
+      "if와 when은 둘 다 '~하면'으로 번역될 때가 많아 한국어 화자에게 헷갈리는 단어입니다. 핵심 차이는 '일어날지 확실한가'입니다. when은 반드시 일어날 일이나 언제 일어나는지만 문제인 일에 씁니다: When I get home, I'll call you.(집에 도착하면 전화할게, 집에는 꼭 감) if는 일어날지 안 일어날지 모르는 일에 씁니다: If I see Minji, I'll tell her.(민지를 보게 되면 말해 줄게, 볼지 모름) 단, 제로 조건문처럼 항상 참인 사실에서는 if와 when이 거의 같은 뜻으로 바뀌어 쓰입니다: If/When you heat ice, it melts.",
+    structure: {
+      formulas: [
+        "When + 확실한 일, … (When the class ends, we'll have lunch.)",
+        "If + 불확실한 일, … (If it rains, we'll stay inside.)",
+        "If / When + 현재, 현재 (일반적 사실에서는 둘 다 가능)",
+        "When / If 절에는 미래라도 현재시제 (When I finish, …)",
+      ],
+      parts: [
+        { label: "when", ko: "확실히 일어남, 시간이 문제" },
+        { label: "if", ko: "일어날지 불확실" },
+        { label: "일반적 사실", ko: "if = when (거의 같음)" },
+        { label: "시제", ko: "두 절 모두 미래라도 현재시제" },
+      ],
+      wordOrder: "if절과 when절 모두 문장 앞이나 뒤에 올 수 있고, 앞에 오면 쉼표를 찍습니다. 두 절 모두 미래의 일이라도 will 대신 현재시제를 씁니다: When I arrive, I'll text you. (When I will arrive ✗)",
+    },
+    explanation: [
+      {
+        heading: "확실하면 when",
+        body:
+          "앞으로 반드시 일어날 일은 when을 씁니다. 해가 지는 것, 수업이 끝나는 것, 집에 도착하는 것은 언제일지가 문제일 뿐 일어나는 것은 확실합니다: 'When the sun goes down, it gets cold.', 'When the movie finishes, let's get dinner.' 이런 문장에 if를 쓰면 '영화가 끝날지 안 끝날지 모르지만…'처럼 이상한 뉘앙스가 됩니다. 한국어의 '~하면'이 '~할 때'의 뜻인지 먼저 생각해 보세요.",
+      },
+      {
+        heading: "불확실하면 if",
+        body:
+          "일어날 수도, 안 일어날 수도 있는 일에는 if를 씁니다: 'If you have any questions, ask me.'(질문이 있을지 없을지 모름) 'If the bus is late, I'll take a taxi.'(버스가 늦을 수도 있고 아닐 수도 있음) 'When I win the lottery …'는 복권에 꼭 당첨된다는 뜻이 되어 농담처럼 들리고, 보통은 'If I win the lottery …'라고 합니다. 'If you see a fire, call 119.'처럼 안전 안내문에도 if가 자주 쓰입니다.",
+      },
+      {
+        heading: "일반적인 사실에서는 둘 다",
+        body:
+          "앞에서 배운 제로 조건문처럼 '~할 때마다 항상 …한다'는 일반적인 사실에서는 if와 when이 거의 같은 뜻입니다: 'If/When you press this button, the door opens.', 'If/When water reaches 100°C, it boils.' when을 쓰면 '~할 때마다'의 느낌이 조금 더 강하고, if를 쓰면 '~하는 경우에는'의 느낌이 조금 더 강합니다. 시험에서는 두 답이 모두 맞는 경우가 많으니 문맥을 확인하세요.",
+      },
+      {
+        heading: "미래라도 현재시제",
+        body:
+          "if절과 when절은 미래의 일을 말해도 will 대신 현재시제를 씁니다. 'When I will get home, I'll call you.'(✗)가 아니라 'When I get home, I'll call you.'가 맞습니다. 'If it will rain …'(✗) → 'If it rains …'. will은 결과절에만 씁니다. as soon as, before, after, until 같은 시간 접속사도 같은 규칙을 따릅니다: 'Call me as soon as you arrive.'",
+      },
+    ],
+    examples: [
+      { en: "When I get home, I'll call you.", ko: "집에 도착하면 전화할게.", note: "확실한 일 = when." },
+      { en: "If I see Minji, I'll tell her.", ko: "민지를 보게 되면 말해 줄게.", note: "불확실 = if." },
+      { en: "If you have any questions, please ask.", ko: "질문이 있으면 물어보세요.", note: "있을지 모름 = if." },
+      { en: "When the water boils, add the pasta.", ko: "물이 끓으면 파스타를 넣어.", note: "물은 반드시 끓음 = when." },
+      { en: "If/When you press this button, the door opens.", ko: "이 버튼을 누르면 문이 열린다.", note: "일반적 사실 = 둘 다." },
+      { en: "If it rains tomorrow, the game is cancelled.", ko: "내일 비가 오면 경기는 취소된다.", note: "비가 올지 모름 = if." },
+    ],
+    mistakes: [
+      { wrong: "If the movie ends, let's get dinner.", right: "When the movie ends, let's get dinner.", why: "영화는 반드시 끝납니다. 확실한 일은 when." },
+      { wrong: "When I will arrive, I'll text you.", right: "When I arrive, I'll text you.", why: "when절에는 미래라도 현재시제." },
+      { wrong: "When I win the lottery, I'll buy a house.", right: "If I win the lottery, I'll buy a house.", why: "복권 당첨은 불확실하므로 if." },
+      { wrong: "If it will rain, we'll stay home.", right: "If it rains, we'll stay home.", why: "if절에는 will을 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "if vs when",
+      headers: ["if (일어날지 모름)", "when (반드시 일어남)"],
+      rows: [
+        { a: "If I see her, I'll say hi.", b: "When I see her tomorrow, I'll say hi." },
+        { a: "If it snows, the roads are dangerous.", b: "When winter comes, it gets cold." },
+        { a: "If you're hungry, eat something.", b: "When you finish, close the door." },
+      ],
+      summary: "확실한 일의 '때'는 when, 일어날지 모르는 '조건'은 if입니다. 일반적 사실에서는 둘 다 됩니다.",
+    },
+  },
+  {
+    id: "unless",
+    level: "A2",
+    title: "unless = if … not",
+    titleKo: "unless (~하지 않으면)",
+    concept:
+      "unless는 '~하지 않으면, ~하는 경우가 아니면'이라는 뜻으로, if … not과 같은 의미입니다: Plants die unless they get water. = Plants die if they don't get water.(식물은 물을 받지 않으면 죽는다) You can't log in unless you have a password. = You can't log in if you don't have a password. unless 자체에 부정의 뜻이 들어 있으므로 unless절에 not을 또 쓰면 뜻이 반대가 되거나 어색해집니다. 경고, 규칙, 안전 수칙, 조건을 강조할 때 자주 쓰여 짧고 강한 느낌을 줍니다.",
+    structure: {
+      formulas: [
+        "unless + 긍정문 = if + 부정문 (unless you hurry = if you don't hurry)",
+        "결과절 + unless + 주어 + 현재시제 (Don't open it unless you're sure.)",
+        "Unless + 주어 + 현재시제, 결과절 (Unless it rains, we'll play.)",
+      ],
+      parts: [
+        { label: "unless", ko: "~하지 않으면 (= if … not)" },
+        { label: "unless절", ko: "긍정 형태로 씀" },
+        { label: "시제", ko: "미래라도 현재시제" },
+        { label: "쉼표", ko: "unless절이 앞에 오면 쉼표" },
+      ],
+      wordOrder: "unless절은 보통 문장 뒤에 와서 조건을 덧붙입니다: You'll be late unless you leave now. 앞에 오면 쉼표를 찍습니다: Unless you leave now, you'll be late.",
+    },
+    explanation: [
+      {
+        heading: "unless = if … not",
+        body:
+          "unless는 if와 not을 합친 단어라고 생각하면 쉽습니다. 'I'll go to the party if I don't have to work.'는 'I'll go to the party unless I have to work.'로 바꿀 수 있습니다. 둘 다 '일을 해야 하지 않으면 파티에 갈게'라는 뜻입니다. if … not 문장을 unless로 바꿀 때는 not을 빼고 동사를 긍정 형태로 바꾸는 것이 핵심입니다: if you don't study → unless you study, if it doesn't rain → unless it rains.",
+      },
+      {
+        heading: "unless 뒤에 not을 쓰지 않기",
+        body:
+          "한국어 화자가 가장 많이 하는 실수는 unless 뒤에 부정문을 쓰는 것입니다. 'Unless you don't hurry, you'll miss the bus.'는 부정이 두 번 들어가 '서두르지 않지 않으면'이 되어 뜻이 이상해집니다. 올바른 문장은 'Unless you hurry, you'll miss the bus.'입니다. unless를 쓸 때는 '이미 not이 들어 있다'는 것을 기억하고, 뒤의 동사는 긍정으로 쓰세요.",
+      },
+      {
+        heading: "경고와 규칙에서",
+        body:
+          "unless는 경고나 규칙을 짧고 강하게 말할 때 특히 많이 쓰입니다. 'Don't touch the machine unless you're trained.'(교육을 받지 않았으면 기계를 만지지 마세요) 'Visitors can't enter unless they have a pass.' 'Don't call 119 unless it's an emergency.' 안내문, 설명서, 회사 규칙에서 자주 볼 수 있습니다. 결과절에는 명령문(Don't …), can't, won't 같은 부정이 자주 옵니다.",
+      },
+      {
+        heading: "시제와 if와의 차이",
+        body:
+          "unless절도 if절처럼 미래의 일이라도 현재시제를 씁니다: 'We'll play outside unless it rains tomorrow.'(unless it will rain ✗) 모든 if … not 문장을 unless로 바꿀 수 있는 것은 아닙니다. 감정의 결과를 말할 때는 if … not이 자연스럽습니다: 'I'll be sad if you don't come.'(unless you come은 어색함) 처음에는 규칙과 조건을 말하는 문장에서 unless를 연습해 보세요.",
+      },
+    ],
+    examples: [
+      { en: "Plants die unless they get water.", ko: "식물은 물을 받지 않으면 죽는다.", note: "= if they don't get water." },
+      { en: "You can't log in unless you have a password.", ko: "비밀번호가 없으면 로그인할 수 없다.", note: "규칙." },
+      { en: "Don't open the door unless you know the person.", ko: "아는 사람이 아니면 문을 열지 마.", note: "경고 + 명령문." },
+      { en: "Unless you hurry, you'll miss the bus.", ko: "서두르지 않으면 버스를 놓칠 거야.", note: "앞에 오면 쉼표." },
+      { en: "We'll eat outside unless it rains.", ko: "비가 오지 않으면 밖에서 먹을 거야.", note: "미래라도 현재시제." },
+      { en: "Don't call 119 unless it's an emergency.", ko: "응급 상황이 아니면 119에 전화하지 마세요.", note: "안내문." },
+    ],
+    mistakes: [
+      { wrong: "Unless you don't hurry, you'll be late.", right: "Unless you hurry, you'll be late.", why: "unless에 이미 not의 뜻이 있습니다." },
+      { wrong: "We'll go unless it will rain.", right: "We'll go unless it rains.", why: "unless절에는 미래라도 현재시제." },
+      { wrong: "You can't enter unless you don't have a ticket.", right: "You can't enter unless you have a ticket.", why: "unless + 긍정 = if … not." },
+      { wrong: "Unless you study you won't pass.", right: "Unless you study, you won't pass.", why: "unless절이 앞에 오면 쉼표를 찍습니다." },
+    ],
+    comparison: {
+      title: "if … not vs unless",
+      headers: ["if … not", "unless"],
+      rows: [
+        { a: "If you don't hurry, you'll be late.", b: "Unless you hurry, you'll be late." },
+        { a: "Plants die if they don't get water.", b: "Plants die unless they get water." },
+        { a: "Don't come in if you don't have a pass.", b: "Don't come in unless you have a pass." },
+      ],
+      summary: "unless = if … not. unless 뒤에는 긍정문을 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
