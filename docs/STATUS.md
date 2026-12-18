@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-18 (batch 1)
+Last updated: 2026-12-18 (first patch: 200 lessons)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -13,10 +13,10 @@ Last updated: 2026-12-18 (batch 1)
 | Area | What works | How it was checked |
 |---|---|---|
 | Curriculum map | 1,028 planned lessons: A1–C2 × 16 units, fixed slot template (vocab, grammar, pronunciation, speaking, vocab 2, grammar practice, reading, listening, writing, [grammar 2], exam). Unwritten lessons show as "준비 중" on the Learn page with an honest "작성 완료" count | unit tests lock the 1,028 count, unique ids and titles |
-| Authored lessons | **26 of 1,028.** A1 Unit 1 complete (10/10), A1 Unit 2 complete (10/10), B1 Unit 4 (6/11) | tests: every exercise's own answer grades correct; ids unique; headless play-through of all 20 A1 lessons incl. exams, no errors |
-| Grammar teaching | be동사, 현재시제, 현재완료, 현재완료 vs 과거: sections A–G, 200+ Korean words, 6 examples, 3–4 mistakes, comparison table | test enforces minimums |
-| Pronunciation | /r/–/l/, /f/–/p/, th: mouth position, voicing, Korean-speaker issues, stress, linking, intonation, 12 examples each; lab with stress/linking/intonation drills and free practice | browser run |
-| Vocabulary | 32 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
+| Authored lessons | **206 of 1,028.** First patch of 200: all of A1 (Units 1–16, 160 lessons) and A2 Units 1–4 (40 lessons). Plus an early B1 Unit 4 sample (6/11) | tests: every exercise's own answer grades correct, every writing sample meets its own requirements and word count, ids unique; headless play-through of all 200 patch lessons in order (see below) |
+| Grammar teaching | 29 topics, each with sections A–G, 200+ Korean words, 6 examples, 3–4 mistakes and a comparison table. A1: be동사, 현재시제, have/has, 소유격, 가산·불가산, some/any, there is/are, 현재진행, like -ing, 지시사, can, 시간 전치사, 관사, 날씨 it, 형용사 위치, wh-의문문, was/were, 규칙 과거, want/would like, 제안. A2: 불규칙 과거, be going to, will vs going to, 비교급, as…as, 최상급, 최상급 + I've ever. Plus 현재완료 topics for B1 | test enforces minimums |
+| Pronunciation | 21 topics (e.g. /r/–/l/, /f/–/p/, th, /v/–/b/, short/long i, plural -s, -ing, teen/ty, can/can't, schwa, /w/, question intonation, weak was/were, -ed endings, linking, gonna/wanna, weak than, superlative stress): mouth position, voicing, Korean-speaker issues, stress, linking, intonation, 10+ examples each; lab with drills and free practice | browser run |
+| Vocabulary | 248 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
 | Exercise types | multiple choice, fill-in, word order, translation (both ways), error correction, transformation, listening (TTS), pronunciation (speech recognition), reading, writing, speaking | browser run of 3 lessons |
 | Feedback | correct answer, why my answer is wrong, explanation, rule, per-option notes, tip, extra example; missed items retried at the end; repeated-mistake detection with a recommended lesson | browser run |
 | Gamification | XP table from the spec, progressive levels, streak + milestones + freezes, hearts, Fish Coins, 12 achievements, 3 daily quests + daily-goal bonus, shop with 21 cosmetic items | unit tests + browser run |
@@ -24,7 +24,8 @@ Last updated: 2026-12-18 (batch 1)
 | Profile & stats | level, XP, streak, lessons, words, accuracy, study time, 7-day XP chart, weekly report vs last week, accuracy per skill, achievements, settings (theme, level, goal, challenge mode, private ranking, reminders) | browser run |
 | Persistence | guest progress survives reloads (localStorage) | browser run |
 | Database | full schema with RLS, triggers, league settle / league board / friends RPCs, seed of all content | ran against a local Postgres (PGlite) |
-| Build | `next build` passes, TypeScript strict, 26 tests pass, no console errors across pages | |
+| Build | `next build` passes, TypeScript strict, 28 tests pass, no console errors across pages | |
+| Published link | `npm run build:artifact` builds a single-page version (hash routes, same code, `artifact/`) that runs as a claude.ai artifact. Progress is saved in the browser. AI tutor, sign-in, leagues and microphone input are unavailable there; speaking exercises fall back to typing | every page opened headlessly in the built version, plus a headless play-through of all 200 patch lessons in order: 200/200 passed, 0 correct answers rejected, no console errors |
 
 ## Built but not yet verified live
 - **Supabase sign-in, cloud sync, leagues, friends:** code and SQL are done and the SQL was tested locally, but there is no Supabase project connected yet. Needs a project, then a live test.
@@ -36,7 +37,8 @@ Last updated: 2026-12-18 (batch 1)
 2. Push code to a GitHub repo and deploy on Vercel.
 3. Content: 1,002 lessons left to write (hand-written, in batches spread across levels, per Jian's choice). Batch log:
    - Batch 1 (2026-12-18): A1 U1 l5–l9, A1 U2 l4–l6, l8 → 26/1,028.
-   - Next: A2 U1, B1 U4 remainder, B2 U1, C1 U1, C2 U1 openers, then back to A1 U3.
+   - First patch (2026-12-18, Jian asked for 200): A1 U3–U16 and A2 U1–U4 → 206/1,028 (200 in the patch + the B1 U4 sample).
+   - Next: A2 U5–U16 (120 lessons) to finish A2, then B1.
 4. Placement test to set the starting level automatically.
 5. Offline support (service worker) for the PWA.
 6. Push notifications for streak reminders when the app is closed (currently only while the app is open, after 8 p.m.).

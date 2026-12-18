@@ -29,8 +29,12 @@ export function saveLocal(s: ProgressState) {
 }
 
 export function clearLocal() {
-  localStorage.removeItem(LOCAL_KEY);
-  localStorage.removeItem(QUEUE_KEY);
+  try {
+    localStorage.removeItem(LOCAL_KEY);
+    localStorage.removeItem(QUEUE_KEY);
+  } catch {
+    /* storage blocked: nothing to clear */
+  }
 }
 
 // ── Cloud ─────────────────────────────────────────────────────────────────
@@ -52,7 +56,11 @@ function pendingQueue(): DbEvent[] {
 export function enqueue(events: DbEvent[]) {
   if (!events.length) return;
   const q = pendingQueue();
-  localStorage.setItem(QUEUE_KEY, JSON.stringify([...q, ...events].slice(-2000)));
+  try {
+    localStorage.setItem(QUEUE_KEY, JSON.stringify([...q, ...events].slice(-2000)));
+  } catch {
+    /* storage full or blocked: events are only needed for cloud sync */
+  }
 }
 
 const UPSERT_KEYS: Partial<Record<DbEvent["table"], string>> = {
