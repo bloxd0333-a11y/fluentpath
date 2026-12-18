@@ -1296,5 +1296,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "How do you spell…?에서 do를 빠뜨리지 마세요. How spell ✗.",
     usage: "철자를 부를 때는 알파벳을 하나씩: K-I-M.",
   },
+  {
+    id: "month", word: "month", ko: "달, 월", ipa: "/mʌnθ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "December is my favourite month.", ko: "12월은 내가 제일 좋아하는 달이다." },
+      { en: "I visit my grandparents once a month.", ko: "나는 한 달에 한 번 조부모님을 뵈러 간다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["last month", "next month", "once a month"],
+    mistake: "복수 months는 /θs/가 겹쳐 발음이 어려워 [먼쓰]로 짧게 말해도 됩니다. 월 이름은 항상 대문자: May, June.",
+    usage: "'몇 월이야?'는 What month is it?",
+  },
+  {
+    id: "date", word: "date", ko: "날짜", ipa: "/deɪt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What's the date today? — It's the fifth of May.", ko: "오늘 며칠이야? — 5월 5일이야." },
+      { en: "Write the date at the top of the page.", ko: "페이지 맨 위에 날짜를 쓰세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["today's date", "date of birth", "save the date"],
+    mistake: "요일을 물을 때는 What day is it?, 날짜를 물을 때는 What's the date?입니다.",
+    usage: "date는 '데이트(약속)'라는 뜻도 있습니다: go on a date.",
+  },
+  {
+    id: "birthday", word: "birthday", ko: "생일", ipa: "/ˈbɜːrθdeɪ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "When is your birthday? — It's on 9 October.", ko: "생일이 언제야? — 10월 9일이야." },
+      { en: "Happy birthday! Here's a present for you.", ko: "생일 축하해! 너 주려고 선물 샀어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["birthday party", "birthday cake", "on my birthday"],
+    mistake: "'생일에'는 on my birthday (in my birthday ✗).",
+    usage: "첫 음절 birth에 /θ/가 있습니다: [벌θ데이].",
+  },
+  {
+    id: "calendar", word: "calendar", ko: "달력, 일정표", ipa: "/ˈkæləndər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I wrote the meeting on my calendar.", ko: "회의를 달력에 적어 두었다." },
+      { en: "Let me check my calendar.", ko: "일정 좀 확인해 볼게요." },
+    ],
+    synonyms: ["schedule", "diary (영)"], antonyms: [], collocations: ["check my calendar", "a wall calendar", "school calendar"],
+    mistake: "철자는 calender가 아니라 calendar. 강세는 CAL-en-dar.",
+    usage: "영국에서는 개인 일정 수첩을 diary라고도 합니다.",
+  },
+  {
+    id: "holiday", word: "holiday", ko: "휴일, 휴가", ipa: "/ˈhɑːlədeɪ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Chuseok is a big holiday in Korea.", ko: "추석은 한국의 큰 명절이다." },
+      { en: "We're going on holiday in August.", ko: "우리는 8월에 휴가를 간다." },
+    ],
+    synonyms: ["vacation (미)", "day off"], antonyms: ["working day"], collocations: ["public holiday", "summer holiday", "go on holiday"],
+    mistake: "'휴가 가다'는 go on holiday (go to holiday ✗). 미국은 go on vacation.",
+    usage: "하루 쉬는 날은 a day off: I have a day off tomorrow.",
+  },
+  {
+    id: "tomorrow", word: "tomorrow", ko: "내일", ipa: "/təˈmɑːroʊ/", pos: "adverb / noun", level: "A1",
+    examples: [
+      { en: "See you tomorrow!", ko: "내일 봐!" },
+      { en: "I have a test tomorrow morning.", ko: "나는 내일 아침에 시험이 있다." },
+    ],
+    synonyms: [], antonyms: ["yesterday"], collocations: ["tomorrow morning", "the day after tomorrow", "see you tomorrow"],
+    mistake: "on tomorrow, in tomorrow처럼 전치사를 붙이지 않습니다. 철자는 m 하나, r 둘.",
+    usage: "'모레'는 the day after tomorrow.",
+  },
+  {
+    id: "half-past", word: "half past", ko: "~시 반", ipa: "/hæf pæst/", pos: "phrase", level: "A1",
+    examples: [
+      { en: "It's half past seven.", ko: "7시 반이다." },
+      { en: "The shop opens at half past nine.", ko: "가게는 9시 반에 연다." },
+    ],
+    synonyms: ["thirty (seven thirty)"], antonyms: [], collocations: ["half past two", "at half past", "half an hour"],
+    mistake: "한국어 '7시 반'을 seven half라고 하지 않습니다. half past seven 또는 seven thirty.",
+    usage: "영국 구어에서는 half seven(= 7:30)이라고도 합니다.",
+  },
+  {
+    id: "quarter", word: "quarter", ko: "15분, 4분의 1", ipa: "/ˈkwɔːrtər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "It's quarter past three.", ko: "3시 15분이다." },
+      { en: "I'll meet you at quarter to six.", ko: "6시 15분 전(5시 45분)에 만나자." },
+    ],
+    synonyms: ["fifteen minutes"], antonyms: [], collocations: ["quarter past", "quarter to", "a quarter of an hour"],
+    mistake: "quarter past = ~시 15분, quarter to = ~시 15분 전. to와 past를 바꾸면 30분 차이가 납니다.",
+    usage: "미국에서는 quarter after / quarter of도 씁니다.",
+  },
+  {
+    id: "minute", word: "minute", ko: "분, 잠깐", ipa: "/ˈmɪnɪt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The bus comes every ten minutes.", ko: "버스는 10분마다 온다." },
+      { en: "Wait a minute, please.", ko: "잠깐만 기다려 주세요." },
+    ],
+    synonyms: ["moment"], antonyms: [], collocations: ["five minutes", "wait a minute", "last minute"],
+    mistake: "발음은 [미닛]. 형용사 minute(아주 작은)은 /maɪˈnjuːt/로 다릅니다.",
+    usage: "Just a minute! = 잠깐만요!",
+  },
+  {
+    id: "early", word: "early", ko: "이른; 일찍", ipa: "/ˈɜːrli/", pos: "adjective / adverb", level: "A1",
+    examples: [
+      { en: "I get up early on weekdays.", ko: "나는 평일에 일찍 일어난다." },
+      { en: "You're early! The class starts at ten.", ko: "일찍 왔네! 수업은 10시에 시작해." },
+    ],
+    synonyms: [], antonyms: ["late"], collocations: ["early morning", "get up early", "early bird"],
+    mistake: "early는 형용사와 부사 모양이 같습니다. earlyly ✗.",
+    usage: "아침형 인간은 an early bird, 저녁형은 a night owl.",
+  },
+  {
+    id: "late", word: "late", ko: "늦은; 늦게", ipa: "/leɪt/", pos: "adjective / adverb", level: "A1",
+    examples: [
+      { en: "Sorry I'm late!", ko: "늦어서 미안해!" },
+      { en: "He works late on Fridays.", ko: "그는 금요일에 늦게까지 일한다." },
+    ],
+    synonyms: [], antonyms: ["early", "on time"], collocations: ["be late for", "stay up late", "too late"],
+    mistake: "lately는 '최근에'라는 다른 뜻입니다. '늦게'는 late.",
+    usage: "'~에 늦다'는 be late for: I was late for class.",
+  },
+  {
+    id: "appointment", word: "appointment", ko: "(병원·업무) 약속, 예약", ipa: "/əˈpɔɪntmənt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I have a dentist appointment at 3 p.m.", ko: "오후 3시에 치과 예약이 있다." },
+      { en: "Can I make an appointment for Friday?", ko: "금요일로 예약할 수 있을까요?" },
+    ],
+    synonyms: ["booking", "reservation"], antonyms: [], collocations: ["make an appointment", "cancel an appointment", "doctor's appointment"],
+    mistake: "친구와의 약속은 appointment보다 plans를 씁니다: I have plans with a friend.",
+    usage: "식당·호텔 예약은 reservation/booking, 병원·미용실·상담은 appointment.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -950,6 +950,75 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "행동하는 사람이 나면 Can I, 상대면 Can you. 더 정중하게는 Could I / Could you를 씁니다.",
     },
   },
+  {
+    id: "time-prepositions",
+    level: "A1",
+    title: "Prepositions of time: in, on, at",
+    titleKo: "시간 전치사 in·on·at",
+    concept:
+      "시간을 말할 때 영어는 '시간의 크기'에 따라 전치사를 고릅니다. 정확한 시각과 짧은 때는 at(at 7 o'clock, at night), 요일과 날짜는 on(on Monday, on 3 May), 월·연도·계절·하루의 긴 부분은 in(in July, in 2025, in the morning)을 씁니다. 한국어는 '에' 하나로 모두 표현하므로, 영어에서는 '점(at) → 하루(on) → 그보다 긴 기간(in)'의 순서로 기억하면 쉽습니다. 그리고 next, last, this, every, tomorrow, yesterday 앞에는 전치사를 쓰지 않습니다.",
+    structure: {
+      formulas: [
+        "at + 시각 / 짧은 때 (at 6:30, at noon, at night, at the weekend(영))",
+        "on + 요일 / 날짜 / 특정한 날 (on Friday, on 25 December, on my birthday)",
+        "in + 월 / 연도 / 계절 / 하루의 부분 (in March, in 2010, in winter, in the evening)",
+        "전치사 없음 + next / last / this / every / tomorrow / yesterday (next Monday, every day)",
+      ],
+      parts: [
+        { label: "at (점)", ko: "시각, noon, midnight, night, the moment" },
+        { label: "on (하루)", ko: "요일, 날짜, Monday morning, Christmas Day" },
+        { label: "in (긴 기간)", ko: "월, 연도, 계절, 세기, the morning/afternoon/evening" },
+        { label: "No preposition", ko: "next/last/this/every + 시간, today, tonight" },
+      ],
+      wordOrder: "시간 표현은 보통 문장 끝에 오고, 장소와 함께 쓰면 '장소 → 시간' 순서입니다: I met her at the station at 5 p.m. 강조하려면 문장 앞에 둘 수 있습니다: On Sundays, we eat out.",
+    },
+    explanation: [
+      {
+        heading: "at: 시계 위의 한 점",
+        body:
+          "at은 시계에서 바늘이 가리키는 한 점처럼 짧은 순간에 씁니다. at 7 o'clock, at 9:30, at noon(정오), at midnight(자정), at lunchtime(점심시간에)처럼요. 하루의 부분 중 night만은 예외로 at night(밤에)이라고 합니다. in the night는 '한밤중 어느 때'라는 특별한 뜻입니다. 영국 영어에서는 주말도 at the weekend라고 하고, 미국 영어에서는 on the weekend라고 합니다. 둘 다 맞으니 한 가지를 골라 일관되게 쓰면 됩니다.",
+      },
+      {
+        heading: "on: 달력의 하루 칸",
+        body:
+          "on은 달력에서 하루 칸을 손가락으로 짚는 느낌입니다. 요일(on Monday), 날짜(on 5 June / on June 5th), 특정한 날(on my birthday, on Christmas Day, on New Year's Day)에 씁니다. 요일과 하루의 부분을 합치면 하루가 기준이므로 on을 씁니다: on Monday morning, on Friday night. 요일을 복수로 쓰면 '~요일마다'라는 습관이 됩니다: I play tennis on Saturdays. 날짜는 'the fifth of June'처럼 서수로 읽는다는 점도 기억하세요.",
+      },
+      {
+        heading: "in: 하루보다 긴 기간",
+        body:
+          "in은 하루보다 긴 기간 '안에'라는 느낌입니다. 월(in May), 연도(in 2024), 계절(in summer), 세기(in the 21st century), 그리고 하루를 크게 나눈 부분(in the morning, in the afternoon, in the evening)에 씁니다. 연도는 두 자리씩 끊어 'in twenty twenty-four'라고 읽습니다. 또 in은 '지금부터 ~후에'라는 뜻도 있습니다: The bus leaves in ten minutes.(10분 후에 출발해요) 이때 'after ten minutes'라고 하지 않습니다.",
+      },
+      {
+        heading: "전치사를 쓰지 않는 시간 표현",
+        body:
+          "next, last, this, every가 붙으면 그 자체로 시간을 가리키므로 전치사가 필요 없습니다: I'll see you next Friday.(on next Friday ✗), We met last year.(in last year ✗), I go running every morning.(in every morning ✗). today, tonight, tomorrow, yesterday도 전치사 없이 씁니다: See you tomorrow. 한국어로 '다음 주 금요일에'처럼 '에'가 붙어도 영어에서는 빼야 하니, 한국어 조사를 그대로 옮기지 않도록 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "The class starts at nine o'clock.", ko: "수업은 9시에 시작한다.", note: "정확한 시각 → at." },
+      { en: "My birthday is on 12 April.", ko: "내 생일은 4월 12일이다.", note: "날짜 → on. 'the twelfth of April'로 읽음." },
+      { en: "We usually go skiing in January.", ko: "우리는 보통 1월에 스키를 타러 간다.", note: "월 → in." },
+      { en: "I study in the evening and sleep at night.", ko: "나는 저녁에 공부하고 밤에 잔다.", note: "in the evening / at night." },
+      { en: "See you next Tuesday!", ko: "다음 주 화요일에 봐!", note: "next 앞에는 전치사 없음." },
+      { en: "The film starts in five minutes.", ko: "영화는 5분 후에 시작한다.", note: "in + 시간 = 지금부터 ~후에." },
+    ],
+    mistakes: [
+      { wrong: "I was born in 3 May.", right: "I was born on 3 May.", why: "날짜에는 on." },
+      { wrong: "See you on next Monday.", right: "See you next Monday.", why: "next 앞에는 전치사를 쓰지 않습니다." },
+      { wrong: "I go to bed in 11 o'clock.", right: "I go to bed at 11 o'clock.", why: "시각에는 at." },
+      { wrong: "I work in night.", right: "I work at night.", why: "night는 at night으로 씁니다." },
+    ],
+    comparison: {
+      title: "in · on · at 한눈에",
+      headers: ["표현", "예"],
+      rows: [
+        { a: "at + 시각·짧은 때", b: "at 6 p.m., at noon, at night" },
+        { a: "on + 요일·날짜", b: "on Sunday, on 1 March, on my birthday" },
+        { a: "in + 월·연도·계절·하루의 부분", b: "in June, in 2030, in spring, in the morning" },
+      ],
+      summary: "점(at) → 하루(on) → 긴 기간(in). next·last·this·every 앞에는 아무것도 쓰지 않습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

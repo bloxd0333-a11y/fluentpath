@@ -363,6 +363,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "cannot", ipa: "/ˈkænɑːt/", ko: "can't의 원래 형태, 글에서 강조할 때" },
     ],
   },
+  {
+    id: "ordinal-th",
+    level: "A1",
+    title: "Ordinal numbers and final /θ/",
+    titleKo: "서수와 끝소리 /θ/",
+    sounds: [
+      { symbol: "/θ/", label: "fourth, fifth, sixth, tenth, twentieth" },
+      { symbol: "/st/ /nd/ /rd/", label: "first, second, third" },
+    ],
+    mouth:
+      "/θ/는 혀끝을 윗니와 아랫니 사이에 살짝 내밀고, 그 틈으로 바람을 '스-' 하고 내보내는 소리입니다. 혀를 이 사이에 끼운 채로 소리를 끝내야 하며, 혀를 잇몸 쪽으로 넣으면 /s/(포스)나 /t/(포트)로 바뀝니다. fifth나 sixth처럼 자음이 여럿 겹치면 /f/ → /θ/, /k/ → /s/ → /θ/로 혀가 빠르게 이동해야 합니다.",
+    voicing: "/θ/는 성대가 울리지 않는 무성음입니다. 목에 손을 대고 '스-'처럼 바람만 나오는지 확인하세요. 유성음 /ð/(this, the)와 짝입니다.",
+    koreanDifficulty:
+      "한국어에는 /θ/가 없어 fourth를 [포스], fifth를 [피프스]처럼 /s/로 바꾸거나, 아예 끝소리를 빼고 [포], [피프]로 말하기 쉽습니다. 그러면 four(4)와 fourth(4번째)가 구별되지 않아 날짜와 층수를 잘못 전달하게 됩니다. 또 sixth /sɪksθ/처럼 자음이 세 개 이어지는 발음은 한국어식으로 모음을 넣어 [식스스]로 늘리기 쉬운데, 모음 없이 짧게 끝내는 연습이 필요합니다.",
+    stress: "서수의 강세는 기본 숫자와 같습니다: FOUR → FOURTH, thir-TEEN → thir-TEENTH, TWEN-ty → TWEN-ti-eth. -ieth로 끝나는 20th, 30th는 3음절이 됩니다.",
+    linking: "the fifth of May → [더피프θ어브메이]: θ가 of의 모음과 부드럽게 이어집니다. on the first → [온더퍼스트].",
+    intonation: "날짜를 말할 때는 서수에 힘을 주고 달 이름에서 내려옵니다: on the TWELFTH of A-pril ↘",
+    examples: [
+      { word: "first", ipa: "/fɜːrst/", ko: "첫 번째 (1st)" },
+      { word: "second", ipa: "/ˈsekənd/", ko: "두 번째 (2nd)" },
+      { word: "third", ipa: "/θɜːrd/", ko: "세 번째 (3rd), 첫소리도 /θ/" },
+      { word: "fourth", ipa: "/fɔːrθ/", ko: "네 번째 (4th)" },
+      { word: "fifth", ipa: "/fɪfθ/", ko: "다섯 번째 (5th), five의 v가 f로" },
+      { word: "sixth", ipa: "/sɪksθ/", ko: "여섯 번째 (6th)" },
+      { word: "eighth", ipa: "/eɪtθ/", ko: "여덟 번째 (8th), h 하나" },
+      { word: "ninth", ipa: "/naɪnθ/", ko: "아홉 번째 (9th), e 없음" },
+      { word: "twelfth", ipa: "/twelfθ/", ko: "열두 번째 (12th)" },
+      { word: "twentieth", ipa: "/ˈtwentiəθ/", ko: "스무 번째 (20th)" },
+      { word: "thirty-first", ipa: "/ˌθɜːrti ˈfɜːrst/", ko: "서른한 번째 (31st)" },
+      { word: "month", ipa: "/mʌnθ/", ko: "달, 월 (끝소리 /θ/)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
