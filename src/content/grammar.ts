@@ -3502,6 +3502,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "well, hard, fast, late는 -ly 없이 부사로 쓰고, hardly와 lately는 뜻이 완전히 다른 단어입니다.",
     },
   },
+  {
+    id: "object-pronouns",
+    level: "A2",
+    title: "Object pronouns: me, him, them",
+    titleKo: "목적격 대명사 (me, him, her, them)",
+    concept:
+      "목적격 대명사는 동사나 전치사 뒤에서 '~를, ~에게'의 대상이 되는 대명사입니다. 주어 자리에는 I, he, she, we, they를 쓰지만, 동사나 전치사 뒤에는 me, him, her, us, them을 씁니다: I called him.(나는 그에게 전화했다) Send it to me.(그거 나한테 보내 줘) 한국어는 '나는, 나를, 나에게'처럼 조사만 바꾸지만, 영어는 단어 자체가 바뀝니다. you와 it은 주어와 목적어의 형태가 같아서 헷갈리지 않지만, I/me, he/him, she/her, we/us, they/them은 반드시 자리에 맞게 골라야 합니다. 이미 말한 사람이나 물건을 다시 이름으로 부르지 않고 짧게 가리킬 때 매우 자주 씁니다.",
+    structure: {
+      formulas: [
+        "주어 + 동사 + 목적격 대명사 (She helped me.)",
+        "동사 + 목적어 + 전치사 + 목적격 대명사 (Give it to her.)",
+        "전치사 + 목적격 대명사 (with us, for them, about him)",
+        "동사 + 사람(목적격) + 물건 (Show me the photo.)",
+      ],
+      parts: [
+        { label: "I → me", ko: "나를, 나에게" },
+        { label: "he → him / she → her", ko: "그를 / 그녀를" },
+        { label: "we → us / they → them", ko: "우리를 / 그들을, 그것들을" },
+        { label: "you → you / it → it", ko: "형태가 같음" },
+      ],
+      wordOrder: "목적격 대명사는 동사 바로 뒤나 전치사 바로 뒤에 옵니다. 'Me and my sister went …'처럼 주어 자리에 목적격을 쓰는 것은 구어에서 들리지만 시험과 글에서는 'My sister and I went …'가 맞습니다.",
+    },
+    explanation: [
+      {
+        heading: "주어 자리 vs 목적어 자리",
+        body:
+          "문장에서 '누가' 하는지를 말하는 자리는 주어, '누구를·누구에게' 하는지 말하는 자리는 목적어입니다. 'She called him.'에서 she는 전화를 건 사람(주어), him은 전화를 받은 사람(목적어)입니다. 자리를 바꾸면 형태도 바뀝니다: 'He called her.' 한국어 화자는 'She called he.'나 'He helped I.'처럼 주격을 목적어 자리에 그대로 쓰는 실수를 자주 합니다. 동사 바로 뒤에 사람이 오면 목적격인지 먼저 확인하세요.",
+      },
+      {
+        heading: "전치사 뒤에도 목적격",
+        body:
+          "to, with, for, about, at, from 같은 전치사 뒤에는 항상 목적격을 씁니다: 'Come with us.', 'This message is for them.', 'I'm worried about him.' 'between you and I'는 원어민도 가끔 쓰지만 문법적으로는 'between you and me'가 맞습니다. 전치사 뒤에 사람 두 명이 오더라도 둘 다 목적격입니다: 'She sent a photo to him and me.'",
+      },
+      {
+        heading: "it과 them으로 물건 가리키기",
+        body:
+          "목적격 대명사는 사람뿐 아니라 물건에도 씁니다. 물건 하나는 it, 여러 개는 them입니다: 'Where's my phone? I can't find it.', 'I bought new earphones, but I lost them.' 한국어에서는 목적어를 생략하는 경우가 많아서 'I can't find.'처럼 it을 빠뜨리는 실수가 흔합니다. 영어에서 find, like, use, buy 같은 동사는 대부분 목적어가 꼭 필요합니다. 앞에서 말한 물건이라도 it이나 them으로 반드시 받아 주세요.",
+      },
+      {
+        heading: "동사 + 사람 + 물건",
+        body:
+          "give, send, show, tell, buy 같은 동사는 '사람에게 물건을' 주는 구조를 만듭니다. 사람을 먼저 쓰면 전치사 없이 목적격만 씁니다: 'Send me the link.', 'Show her your new phone.' 물건을 먼저 쓰면 사람 앞에 to나 for를 붙입니다: 'Send the link to me.' 물건이 대명사 it이면 보통 'Send it to me.'라고 하고, 'Send me it.'은 어색하게 들립니다.",
+      },
+    ],
+    examples: [
+      { en: "Can you help me with this app?", ko: "이 앱 좀 도와줄 수 있어?", note: "동사 뒤 me." },
+      { en: "I texted him, but he didn't answer.", ko: "그에게 문자했는데 답이 없었어.", note: "목적어 him / 주어 he." },
+      { en: "My phone is old. I want to replace it.", ko: "내 폰이 오래됐어. 바꾸고 싶어.", note: "물건 하나 = it." },
+      { en: "These earphones are great. I use them every day.", ko: "이 이어폰 좋아. 매일 써.", note: "물건 여러 개 = them." },
+      { en: "Please send the file to us.", ko: "그 파일을 우리에게 보내 주세요.", note: "전치사 뒤 us." },
+      { en: "Show her the photos.", ko: "그녀에게 사진을 보여 줘.", note: "동사 + 사람 + 물건." },
+    ],
+    mistakes: [
+      { wrong: "She called he yesterday.", right: "She called him yesterday.", why: "동사 뒤 목적어 자리에는 him." },
+      { wrong: "Where's my charger? I can't find.", right: "Where's my charger? I can't find it.", why: "find는 목적어가 필요합니다. 물건은 it으로 받습니다." },
+      { wrong: "This is a secret between you and I.", right: "This is a secret between you and me.", why: "전치사 뒤에는 목적격입니다." },
+      { wrong: "Me and Minsu fixed the computer.", right: "Minsu and I fixed the computer.", why: "주어 자리에는 I. 보통 다른 사람을 먼저 씁니다." },
+    ],
+    comparison: {
+      title: "주격 vs 목적격",
+      headers: ["주격 (주어 자리)", "목적격 (동사·전치사 뒤)"],
+      rows: [
+        { a: "I / he / she", b: "me / him / her" },
+        { a: "we / they", b: "us / them" },
+        { a: "He called me.", b: "I called him." },
+      ],
+      summary: "동사 앞(누가)은 주격, 동사나 전치사 뒤(누구를·누구에게)는 목적격입니다.",
+    },
+  },
+  {
+    id: "separable-phrasal-verbs",
+    level: "A2",
+    title: "Separable phrasal verbs",
+    titleKo: "분리 가능한 구동사 (turn it on)",
+    concept:
+      "구동사(phrasal verb)는 동사와 on, off, up, down, in, out 같은 작은 단어가 합쳐져 새로운 뜻을 만드는 표현입니다: turn on(켜다), turn off(끄다), plug in(꽂다), set up(설치하다, 설정하다), back up(백업하다). 이 중 많은 구동사는 목적어를 가운데에 넣을 수 있어서 '분리 가능한 구동사'라고 부릅니다. 목적어가 명사이면 두 가지 순서가 모두 가능합니다: turn on the TV / turn the TV on. 그런데 목적어가 it, them 같은 대명사이면 반드시 가운데에 넣어야 합니다: turn it on (turn on it ✗). 기술과 기계에 관한 말에서 아주 자주 쓰이므로 이 규칙을 정확히 익혀야 합니다.",
+    structure: {
+      formulas: [
+        "동사 + 부사 + 명사 (Turn off the light.)",
+        "동사 + 명사 + 부사 (Turn the light off.)",
+        "동사 + 대명사 + 부사 (Turn it off.) ← 대명사는 반드시 가운데",
+        "동사 + 부사 + 대명사 ✗ (Turn off it.)",
+      ],
+      parts: [
+        { label: "turn on / off", ko: "켜다 / 끄다" },
+        { label: "plug in", ko: "(플러그를) 꽂다" },
+        { label: "set up", ko: "설치하다, 설정하다" },
+        { label: "back up", ko: "백업하다" },
+      ],
+      wordOrder: "it, them, him, her 같은 짧은 대명사는 동사와 부사 사이에 넣습니다: Pick it up. / Turn them off. 반대로 log in, look after 같은 분리할 수 없는 구동사는 목적어가 항상 뒤에 옵니다: log in to the app (log the app in ✗).",
+    },
+    explanation: [
+      {
+        heading: "구동사란?",
+        body:
+          "영어는 동사 하나에 on, off, up 같은 단어를 붙여 아주 다양한 뜻을 만듭니다. turn은 '돌리다'지만 turn on은 '켜다', turn off는 '끄다', turn up은 '(소리를) 키우다', turn down은 '줄이다'입니다. 뒤에 붙는 단어의 원래 뜻이 힌트가 되기도 합니다: on은 작동 중, off는 멈춤, up은 위로·완전히, down은 아래로·줄이는 느낌입니다. 한국어의 '켜다, 끄다'처럼 단어 하나로 외우기보다 동사 + 작은 단어를 한 덩어리로 기억하세요.",
+      },
+      {
+        heading: "명사 목적어는 두 자리 모두 가능",
+        body:
+          "목적어가 명사(the TV, your phone, the printer)일 때는 구동사 뒤에 두어도 되고 가운데에 넣어도 됩니다. 'Please turn off your phones.'와 'Please turn your phones off.'는 같은 뜻입니다. 목적어가 길면 뒤에 두는 것이 자연스럽습니다: 'Set up the new wireless printer in the office.' 목적어가 짧으면 가운데에 넣는 것도 흔합니다: 'Turn the music down.'",
+      },
+      {
+        heading: "대명사는 반드시 가운데",
+        body:
+          "가장 중요한 규칙입니다. 목적어가 it, them, him, her 같은 대명사이면 반드시 동사와 부사 사이에 둡니다: 'Where's the charger? Plug it in.', 'The lights are on. Turn them off.' 'Plug in it.'이나 'Turn off them.'은 틀린 문장입니다. 대명사는 짧고 약하게 발음되므로 동사에 붙여 [터니로프]처럼 한 덩어리로 말하면 자연스럽습니다. 앞에서 배운 목적격 대명사가 여기서 다시 쓰입니다.",
+      },
+      {
+        heading: "분리할 수 없는 구동사",
+        body:
+          "모든 구동사가 분리되는 것은 아닙니다. log in (to), look after, get on (버스 등에 타다)처럼 목적어가 항상 뒤에 오는 구동사도 있습니다: 'I can't log in to my account.', 'Can you look after my laptop?' 이런 구동사는 대명사가 와도 뒤에 둡니다: 'look after it'. 사전에서 'turn sth on'처럼 sth이 가운데에 표시되어 있으면 분리 가능, 'look after sb/sth'처럼 뒤에 있으면 분리 불가능입니다.",
+      },
+    ],
+    examples: [
+      { en: "Turn on the TV. / Turn the TV on.", ko: "TV를 켜.", note: "명사는 두 자리 모두 가능." },
+      { en: "The TV is too loud. Turn it down.", ko: "TV가 너무 시끄러워. 소리 좀 줄여.", note: "대명사 it은 가운데." },
+      { en: "Plug the charger in, please.", ko: "충전기 좀 꽂아 줘.", note: "plug in." },
+      { en: "Don't forget to back up your photos.", ko: "사진 백업하는 거 잊지 마.", note: "back up + 명사." },
+      { en: "I bought a new printer, but I can't set it up.", ko: "새 프린터를 샀는데 설치를 못 하겠어.", note: "set it up." },
+      { en: "Your phones are ringing. Please switch them off.", ko: "휴대폰이 울리네요. 꺼 주세요.", note: "복수 대명사 them." },
+    ],
+    mistakes: [
+      { wrong: "The light is on. Turn off it.", right: "The light is on. Turn it off.", why: "대명사는 동사와 부사 사이에 넣습니다." },
+      { wrong: "I set up it yesterday.", right: "I set it up yesterday.", why: "set up + 대명사 → set it up." },
+      { wrong: "Please open the TV.", right: "Please turn on the TV.", why: "전자 기기를 '켜다'는 open이 아니라 turn on / switch on." },
+      { wrong: "I can't log my account in.", right: "I can't log in to my account.", why: "log in은 분리할 수 없고 to + 대상을 씁니다." },
+    ],
+    comparison: {
+      title: "명사 목적어 vs 대명사 목적어",
+      headers: ["명사 (두 자리 OK)", "대명사 (가운데만 OK)"],
+      rows: [
+        { a: "Turn off the light. / Turn the light off.", b: "Turn it off. (Turn off it ✗)" },
+        { a: "Plug in the cable. / Plug the cable in.", b: "Plug it in. (Plug in it ✗)" },
+        { a: "Back up your files. / Back your files up.", b: "Back them up. (Back up them ✗)" },
+      ],
+      summary: "명사는 앞뒤 어디든, 대명사는 반드시 동사와 부사 사이입니다.",
+    },
+  },
+  {
+    id: "possessive-pronouns",
+    level: "A2",
+    title: "Possessive pronouns: mine, yours, theirs",
+    titleKo: "소유대명사 (mine, yours, his)",
+    concept:
+      "소유대명사는 '~의 것'이라는 뜻으로, 소유격 + 명사를 한 단어로 줄인 말입니다: my phone → mine(내 것), your charger → yours(네 것), their laptops → theirs(그들의 것). 'Is this your phone?' 'No, it isn't mine. Mine is black.'처럼 같은 명사를 반복하지 않으려고 씁니다. 소유격(my, your, her)은 반드시 뒤에 명사가 와야 하지만, 소유대명사(mine, yours, hers)는 혼자 쓰이고 뒤에 명사를 붙이지 않습니다. his는 소유격과 소유대명사의 형태가 같고, it은 소유대명사로 거의 쓰지 않습니다. 누구의 것인지 물을 때는 Whose를 씁니다: Whose phone is this? It's hers.",
+    structure: {
+      formulas: [
+        "소유격 + 명사 = 소유대명사 (my bag = mine)",
+        "This / It is + 소유대명사 (It's mine.)",
+        "소유대명사 + 동사 (Mine is black.)",
+        "Whose + 명사 + is this? (Whose charger is this?)",
+      ],
+      parts: [
+        { label: "my → mine / your → yours", ko: "내 것 / 네 것" },
+        { label: "his → his / her → hers", ko: "그의 것 / 그녀의 것" },
+        { label: "our → ours / their → theirs", ko: "우리 것 / 그들의 것" },
+        { label: "명사's → 명사's", ko: "Minsu's (민수 것)" },
+      ],
+      wordOrder: "소유대명사는 명사 자리에 혼자 씁니다: That laptop is mine. (That laptop is mine laptop ✗) 소유대명사에는 아포스트로피(')를 쓰지 않습니다: yours, hers, ours, theirs (your's, her's ✗).",
+    },
+    explanation: [
+      {
+        heading: "소유격과 소유대명사의 차이",
+        body:
+          "소유격(my, your, his, her, our, their)은 형용사처럼 명사 앞에 붙어 '누구의 무엇'인지 말합니다: my phone, her password. 소유대명사(mine, yours, his, hers, ours, theirs)는 명사 없이 혼자서 '누구의 것'을 뜻합니다: 'This phone is mine.' 따라서 'This is mine phone.'은 틀리고 'This is my phone.' 또는 'This phone is mine.'이 맞습니다. 뒤에 명사가 있으면 소유격, 없으면 소유대명사라고 기억하세요.",
+      },
+      {
+        heading: "반복을 피하는 말",
+        body:
+          "소유대명사는 대화에서 같은 명사를 반복하지 않으려고 씁니다. 'My battery is dead. Can I use your charger?' 'Sure, but mine is a different type.' 여기서 mine은 my charger입니다. 비교할 때도 자주 씁니다: 'Your phone is newer than mine.', 'Their Wi-Fi is faster than ours.' 한국어의 '내 거, 네 거'와 거의 같은 느낌이라 익숙해지면 아주 편합니다.",
+      },
+      {
+        heading: "철자와 아포스트로피",
+        body:
+          "소유대명사 대부분은 -s로 끝나지만 아포스트로피(')를 붙이지 않습니다: yours, hers, ours, theirs. 'your's'나 'her's'는 틀린 철자입니다. 반면 사람 이름이나 명사에는 's를 붙이면 소유격과 '~의 것'이 모두 됩니다: 'This is Minsu's laptop.' / 'This laptop is Minsu's.' mine만 -s가 아니라 -ne로 끝나는 불규칙 형태입니다. its는 소유격(its battery)으로만 쓰고 it's(it is)와 혼동하지 마세요.",
+      },
+      {
+        heading: "Whose로 묻고 답하기",
+        body:
+          "누구의 것인지 물을 때는 Whose를 씁니다. 'Whose phone is this?'(이거 누구 폰이야?) 또는 짧게 'Whose is this?'(이거 누구 거야?) 대답은 소유대명사나 이름's로 합니다: 'It's mine.', 'I think it's Jisu's.', 'It's not ours.' Whose와 Who's(Who is)는 발음이 같으니 철자를 구별하세요: 'Who's calling?'(누가 전화해?) / 'Whose phone is ringing?'(누구 폰이 울려?)",
+      },
+    ],
+    examples: [
+      { en: "Is this your charger? No, mine is white.", ko: "이거 네 충전기야? 아니, 내 건 흰색이야.", note: "mine = my charger." },
+      { en: "Whose laptop is this? It's hers.", ko: "이거 누구 노트북이야? 그녀 거야.", note: "Whose + 소유대명사 대답." },
+      { en: "Your phone is newer than mine.", ko: "네 폰이 내 것보다 새거야.", note: "비교에서 반복 피하기." },
+      { en: "Their Wi-Fi is faster than ours.", ko: "그들의 와이파이가 우리 것보다 빨라.", note: "ours = our Wi-Fi." },
+      { en: "That password isn't his. It's Mina's.", ko: "그 비밀번호는 그의 것이 아니야. 미나 거야.", note: "his / 이름's." },
+      { en: "Can I borrow yours? My battery is dead.", ko: "네 거 빌려도 돼? 내 배터리가 다 됐어.", note: "yours = your phone/charger." },
+    ],
+    mistakes: [
+      { wrong: "This is mine phone.", right: "This is my phone. / This phone is mine.", why: "명사 앞에는 소유격 my, 혼자 쓸 때는 mine." },
+      { wrong: "Is this charger your's?", right: "Is this charger yours?", why: "소유대명사에는 아포스트로피가 없습니다." },
+      { wrong: "Who's phone is this?", right: "Whose phone is this?", why: "Who's = Who is. 소유는 Whose." },
+      { wrong: "Her phone is cheaper than my.", right: "Her phone is cheaper than mine.", why: "뒤에 명사가 없으므로 소유대명사 mine." },
+    ],
+    comparison: {
+      title: "소유격 vs 소유대명사",
+      headers: ["소유격 + 명사", "소유대명사 (혼자)"],
+      rows: [
+        { a: "It's my phone.", b: "It's mine." },
+        { a: "Is that your laptop?", b: "Is that yours?" },
+        { a: "This is their car.", b: "This car is theirs." },
+      ],
+      summary: "뒤에 명사가 오면 my, your, their / 명사 없이 혼자 쓰면 mine, yours, theirs.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

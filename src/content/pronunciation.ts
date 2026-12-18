@@ -1015,6 +1015,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "She sang BEAUtifully.", ipa: "/ʃi sæŋ ˈbjuːtɪfəli/", ko: "그녀는 아름답게 노래했다" },
     ],
   },
+  {
+    id: "phrasal-verb-linking",
+    level: "A2",
+    title: "Linking and stress in phrasal verbs",
+    titleKo: "구동사의 연음과 강세",
+    sounds: [
+      { symbol: "C+V", label: "자음 + 모음 연결: turn_on → [터논], plug_in → [플러긴]" },
+      { symbol: "/t/ → [ㄹ]", label: "모음 사이 t: set_it_up → [세리럽]" },
+      { symbol: "oO", label: "구동사는 뒤쪽 부사에 강세: turn ON, set UP" },
+      { symbol: "약한 it/them", label: "대명사는 약하게: turn it OFF [터닛오프]" },
+    ],
+    mouth:
+      "구동사는 동사의 마지막 자음을 다음 단어의 첫 모음에 바로 붙여 말합니다. turn on은 혀끝을 윗잇몸에 댄 /n/에서 떼지 않고 그대로 /ɑ/로 넘어가 [터논]처럼 들립니다. plug in은 /g/를 다음 모음에 붙여 [플러긴], log in은 [로긴]입니다. 미국 영어에서는 모음 사이의 /t/가 혀끝을 윗잇몸에 아주 짧게 튕기는 [ㄹ] 소리로 바뀝니다: set it up → [세리럽], put it on → [푸리론].",
+    voicing: "turn, plug, log의 마지막 소리 /n/ /g/는 유성음이라 다음 모음과 자연스럽게 이어집니다. back up의 /k/는 무성음이지만 다음 모음에 붙어 [배컵]처럼 들립니다. 플랩 [ㄹ]로 바뀐 /t/는 유성음처럼 울립니다.",
+    koreanDifficulty:
+      "한국어 화자는 단어마다 끊어서 [턴 / 온], [플러그 / 인]처럼 말하거나, 받침 뒤에 '으'를 넣어 [플러그인], [백크업]처럼 음절을 늘리는 경향이 있습니다. 그러면 원어민 귀에는 두 단어가 따로 들려 구동사라는 느낌이 사라집니다. 또 동사에만 강세를 주어 [TURN on]처럼 말하기 쉬운데, 구동사는 보통 뒤쪽 부사(on, off, up)를 더 강하게 말합니다. 듣기에서도 [세리럽]을 set it up으로 알아듣지 못하는 경우가 많습니다.",
+    stress: "구동사를 동사로 쓸 때는 부사에 주강세가 옵니다: Turn it OFF. / Can you set it UP? / Please log IN. 반대로 같은 말이 명사가 되면 앞쪽에 강세가 옵니다: a BACKup (명사) ↔ back UP (동사), a SETup (명사) ↔ set UP (동사), a LOGin (명사) ↔ log IN (동사).",
+    linking: "turn_it_off → [터니로프], plug_it_in → [플러기린], back_them_up → [배컴업], log_in → [로긴], pick_it_up → [피키럽].",
+    intonation: "부탁이나 지시는 부사에서 내려갑니다: Could you turn it DOWN? ↘ (공손한 부탁도 끝은 부드럽게 내림) / Did you back it UP? ↗ (Yes/No 질문은 올림).",
+    examples: [
+      { word: "turn ON", ipa: "/tɜːrn ˈɑːn/", ko: "켜다" },
+      { word: "turn it OFF", ipa: "/tɜːrn ɪt ˈɔːf/", ko: "그것을 끄다" },
+      { word: "plug it IN", ipa: "/plʌɡ ɪt ˈɪn/", ko: "그것을 꽂다" },
+      { word: "set it UP", ipa: "/set ɪt ˈʌp/", ko: "그것을 설치하다" },
+      { word: "back it UP", ipa: "/bæk ɪt ˈʌp/", ko: "그것을 백업하다" },
+      { word: "log IN", ipa: "/lɔːɡ ˈɪn/", ko: "로그인하다" },
+      { word: "pick it UP", ipa: "/pɪk ɪt ˈʌp/", ko: "집어 들다; 전화를 받다" },
+      { word: "a BACKup", ipa: "/ə ˈbækʌp/", ko: "백업 (명사)" },
+      { word: "a SETup", ipa: "/ə ˈsetʌp/", ko: "설정, 설치 (명사)" },
+      { word: "turn it DOWN", ipa: "/tɜːrn ɪt ˈdaʊn/", ko: "소리를 줄이다" },
+      { word: "Could you turn it down?", ipa: "/kʊdʒu tɜːrn ɪt ˈdaʊn/", ko: "소리 좀 줄여 줄래요?" },
+      { word: "I set it up last night.", ipa: "/aɪ ˈset ɪt ˈʌp læst naɪt/", ko: "어젯밤에 설치했어" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

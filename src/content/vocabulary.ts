@@ -3696,5 +3696,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "behave 뒤에는 부사: behave badly (behave bad ✗).",
     usage: "명사는 behaviour(영) / behavior(미).",
   },
+  {
+    id: "smartphone", word: "smartphone", ko: "스마트폰", ipa: "/ˈsmɑːrtfoʊn/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Almost everyone has a smartphone now.", ko: "이제 거의 모든 사람이 스마트폰을 가지고 있다." },
+      { en: "I check my smartphone too often.", ko: "나는 스마트폰을 너무 자주 확인한다." },
+    ],
+    synonyms: ["phone", "mobile (phone)", "cell phone"], antonyms: [], collocations: ["a new smartphone", "on my smartphone", "smartphone screen"],
+    mistake: "'핸드폰(handphone)'은 영어가 아닙니다. phone, cell phone(미), mobile(영)이라고 하세요.",
+    usage: "일상 대화에서는 그냥 phone이라고 하는 경우가 가장 많습니다.",
+  },
+  {
+    id: "battery", word: "battery", ko: "배터리, 건전지", ipa: "/ˈbætəri/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My battery is almost dead.", ko: "배터리가 거의 다 됐어." },
+      { en: "This laptop's battery lasts ten hours.", ko: "이 노트북 배터리는 10시간 간다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["low battery", "the battery is dead", "battery life", "charge the battery"],
+    mistake: "'배터리가 나갔다'는 The battery is dead / My phone died.라고 합니다 (battery went out ✗).",
+    usage: "강세는 첫 음절: BAT-tery. 미국 영어에서는 t가 [ㄹ]로 들려 [배러리].",
+  },
+  {
+    id: "charger", word: "charger", ko: "충전기", ipa: "/ˈtʃɑːrdʒər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Can I borrow your charger?", ko: "충전기 좀 빌려도 돼?" },
+      { en: "I left my phone charger at home.", ko: "휴대폰 충전기를 집에 두고 왔어." },
+    ],
+    synonyms: ["charging cable"], antonyms: [], collocations: ["phone charger", "a fast charger", "plug in the charger"],
+    mistake: "동사는 charge입니다: I need to charge my phone. (I need to charger ✗)",
+    usage: "charge는 '충전하다' 외에 '요금을 청구하다'라는 뜻도 있습니다.",
+  },
+  {
+    id: "password", word: "password", ko: "비밀번호", ipa: "/ˈpæswɜːrd/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I forgot my password again.", ko: "또 비밀번호를 잊어버렸어." },
+      { en: "Use a strong password with numbers and symbols.", ko: "숫자와 기호가 들어간 강력한 비밀번호를 쓰세요." },
+    ],
+    synonyms: ["PIN (숫자 비밀번호)"], antonyms: [], collocations: ["enter your password", "change your password", "a strong password", "forget a password"],
+    mistake: "'비밀번호를 치다'는 enter / type your password입니다 (hit password ✗).",
+    usage: "은행 카드나 휴대폰 잠금 숫자는 보통 PIN (number)이라고 합니다.",
+  },
+  {
+    id: "screen", word: "screen", ko: "화면, 스크린", ipa: "/skriːn/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I dropped my phone and cracked the screen.", ko: "폰을 떨어뜨려서 화면이 깨졌어." },
+      { en: "Don't look at a screen before bed.", ko: "자기 전에는 화면을 보지 마." },
+    ],
+    synonyms: ["display"], antonyms: [], collocations: ["a cracked screen", "screen time", "on the screen", "home screen"],
+    mistake: "'화면에'는 on the screen입니다 (in the screen ✗).",
+    usage: "screen time = 화면을 보는 시간 (스마트폰·TV 사용 시간).",
+  },
+  {
+    id: "app", word: "app", ko: "앱, 애플리케이션", ipa: "/æp/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I use this app to learn English.", ko: "나는 영어 공부할 때 이 앱을 써." },
+      { en: "You can download the app for free.", ko: "그 앱은 무료로 다운로드할 수 있어." },
+    ],
+    synonyms: ["application"], antonyms: [], collocations: ["download an app", "open the app", "a free app", "update the app"],
+    mistake: "발음은 [앱] /æp/. '어플'은 영어에서 쓰지 않습니다.",
+    usage: "app은 application의 줄임말입니다. 'There's an app for that!'은 유명한 표현입니다.",
+  },
+  {
+    id: "turn-on", word: "turn on", ko: "(전원을) 켜다", ipa: "/tɜːrn ˈɑːn/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "Turn on your computer and open the file.", ko: "컴퓨터를 켜고 파일을 열어." },
+      { en: "It's dark. Can you turn the light on?", ko: "어둡네. 불 좀 켜 줄래?" },
+    ],
+    synonyms: ["switch on"], antonyms: ["turn off"], collocations: ["turn on the TV", "turn it on", "turn on the light"],
+    mistake: "TV나 불을 '켜다'는 open이 아니라 turn on입니다 (open the TV ✗).",
+    usage: "대명사는 가운데: turn it on (turn on it ✗).",
+  },
+  {
+    id: "turn-off", word: "turn off", ko: "(전원을) 끄다", ipa: "/tɜːrn ˈɔːf/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "Please turn off your phones during the movie.", ko: "영화 상영 중에는 휴대폰을 꺼 주세요." },
+      { en: "I always turn the Wi-Fi off at night.", ko: "나는 밤에는 항상 와이파이를 꺼." },
+    ],
+    synonyms: ["switch off"], antonyms: ["turn on"], collocations: ["turn off the light", "turn it off", "turn off notifications"],
+    mistake: "'불을 끄다'를 close the light라고 하지 않습니다: turn off the light.",
+    usage: "소리를 줄이는 것은 turn down, 키우는 것은 turn up입니다.",
+  },
+  {
+    id: "plug-in", word: "plug in", ko: "(플러그를) 꽂다", ipa: "/plʌɡ ˈɪn/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "Is the TV plugged in?", ko: "TV 플러그 꽂혀 있어?" },
+      { en: "Plug the charger in and wait five minutes.", ko: "충전기를 꽂고 5분 기다려." },
+    ],
+    synonyms: ["connect"], antonyms: ["unplug"], collocations: ["plug it in", "plugged in", "plug in the cable"],
+    mistake: "'콘센트'는 영어로 outlet(미) / socket(영)입니다. concent는 영어가 아닙니다.",
+    usage: "반대말은 unplug: Unplug it before you clean it.",
+  },
+  {
+    id: "set-up", word: "set up", ko: "설치하다, 설정하다", ipa: "/set ˈʌp/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "Can you help me set up my new phone?", ko: "새 폰 설정하는 것 좀 도와줄래?" },
+      { en: "It only takes five minutes to set it up.", ko: "설치하는 데 5분밖에 안 걸려." },
+    ],
+    synonyms: ["install", "configure"], antonyms: [], collocations: ["set up an account", "set it up", "set up the Wi-Fi"],
+    mistake: "대명사는 가운데: set it up (set up it ✗).",
+    usage: "명사로 쓰면 한 단어 setup이고 강세가 앞에 옵니다: The SETup is easy.",
+  },
+  {
+    id: "back-up", word: "back up", ko: "백업하다", ipa: "/bæk ˈʌp/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "Always back up your important files.", ko: "중요한 파일은 항상 백업해." },
+      { en: "I lost my phone, but I backed my photos up.", ko: "폰을 잃어버렸지만 사진은 백업해 뒀어." },
+    ],
+    synonyms: ["save a copy"], antonyms: [], collocations: ["back up your files", "back them up", "make a backup"],
+    mistake: "명사는 한 단어 backup: Do you have a backup? (a back up ✗는 덜 일반적)",
+    usage: "back up은 '뒤로 물러서다, (사람을) 지지하다'라는 뜻도 있습니다.",
+  },
+  {
+    id: "log-in", word: "log in", ko: "로그인하다", ipa: "/lɔːɡ ˈɪn/", pos: "phrasal verb", level: "A2",
+    examples: [
+      { en: "I can't log in to my email.", ko: "이메일에 로그인을 못 하겠어." },
+      { en: "Log in with your email and password.", ko: "이메일과 비밀번호로 로그인하세요." },
+    ],
+    synonyms: ["sign in"], antonyms: ["log out"], collocations: ["log in to …", "log in with …", "log out"],
+    mistake: "분리할 수 없습니다: log in to the app (log the app in ✗).",
+    usage: "명사는 login (한 단어): Your login details.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
