@@ -850,6 +850,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "COLleague", ipa: "/ˈkɑːliːɡ/", ko: "동료 (Oo)" },
     ],
   },
+  {
+    id: "ae-vs-e",
+    level: "A2",
+    title: "/æ/ vs /e/",
+    titleKo: "/æ/와 /e/ 구별 (pan vs pen)",
+    sounds: [
+      { symbol: "/æ/", label: "입을 크게, 옆으로 벌리는 '애': pan, bag, salad, jam" },
+      { symbol: "/e/", label: "입을 반쯤만 벌리는 '에': pen, beg, lemon, bread" },
+    ],
+    mouth:
+      "/æ/는 턱을 아래로 크게 내리고 입꼬리를 옆으로 당겨서, 혀를 입 바닥에 평평하게 깐 채 소리 냅니다. 거울을 보면 아랫니가 잘 보일 정도로 입이 벌어집니다. /e/는 턱을 반쯤만 내리고 혀를 조금 더 높이 둡니다. 손가락 하나를 입에 물고 /e/를 말한 뒤, 손가락 두 개를 세로로 물 수 있을 만큼 입을 벌리면 /æ/에 가까워집니다. pan /pæn/과 pen /pen/을 번갈아 말하며 턱이 위아래로 움직이는 것을 느껴 보세요.",
+    voicing: "/æ/와 /e/는 둘 다 모음이라 유성음입니다. 다만 뒤에 유성 자음(/d/, /g/, /n/)이 오면 모음이 더 길어지고, 무성 자음(/t/, /k/, /p/)이 오면 짧아집니다: bad /bæd/는 길게, bat /bæt/는 짧게.",
+    koreanDifficulty:
+      "현대 한국어에서 '애'와 '에'의 발음 차이가 거의 사라져서, 많은 한국어 화자가 /æ/와 /e/를 같은 소리로 냅니다. 그래서 pan(프라이팬)과 pen(펜), bad(나쁜)와 bed(침대), man(남자)과 men(남자들)이 똑같이 들립니다. 요리와 장보기 상황에서는 pan, can, jam, salad, apple 같은 /æ/ 단어가 아주 많으니, '애'를 말할 때 입을 평소보다 두 배 크게 벌린다는 느낌으로 연습하세요.",
+    stress: "강세 음절의 /æ/는 특히 크고 길게 들립니다: SALad, APple, CARrot, BANana의 NA. 강세가 없는 음절의 a는 /æ/가 아니라 약한 /ə/가 되는 경우가 많습니다: baNAna /bəˈnænə/의 첫 a.",
+    linking: "a_bag_of → [어배거브], can_of → [캐너브], add_a → [애더], a_glass_of → [어글래서브], ten_eggs → [테넥스].",
+    intonation: "목록을 말할 때 /æ/ 단어도 앞 항목은 올리고 마지막에 내립니다: apples ↗, carrots ↗, and jam ↘.",
+    examples: [
+      { word: "pan / pen", ipa: "/pæn/ — /pen/", ko: "프라이팬 / 펜" },
+      { word: "bad / bed", ipa: "/bæd/ — /bed/", ko: "나쁜 / 침대" },
+      { word: "man / men", ipa: "/mæn/ — /men/", ko: "남자 / 남자들" },
+      { word: "sad / said", ipa: "/sæd/ — /sed/", ko: "슬픈 / 말했다" },
+      { word: "had / head", ipa: "/hæd/ — /hed/", ko: "가졌다 / 머리" },
+      { word: "salad", ipa: "/ˈsæləd/", ko: "샐러드" },
+      { word: "apple", ipa: "/ˈæpəl/", ko: "사과" },
+      { word: "carrot", ipa: "/ˈkærət/", ko: "당근" },
+      { word: "jam", ipa: "/dʒæm/", ko: "잼" },
+      { word: "lemon", ipa: "/ˈlemən/", ko: "레몬 (/e/)" },
+      { word: "bread", ipa: "/bred/", ko: "빵 (/e/)" },
+      { word: "Add ten eggs.", ipa: "/æd ten eɡz/", ko: "계란 열 개를 넣으세요 (/æ/ + /e/ + /e/)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

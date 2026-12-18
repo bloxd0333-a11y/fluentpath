@@ -2680,6 +2680,143 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "같은 동사라도 상태를 뜻하면 현재시제, 동작을 뜻하면 진행형을 씁니다.",
     },
   },
+  {
+    id: "much-many",
+    level: "A2",
+    title: "much, many, a lot of",
+    titleKo: "much / many / a lot of (양 말하기)",
+    concept:
+      "'많은'을 영어로 말할 때는 명사가 셀 수 있는지에 따라 단어가 달라집니다. 셀 수 있는 명사의 복수형(eggs, bottles, people)에는 many, 셀 수 없는 명사(water, sugar, money, time)에는 much를 씁니다. a lot of(= lots of)는 두 종류 모두에 쓸 수 있어서 가장 편리합니다. 양을 묻는 질문은 How many + 복수 명사?(How many eggs do we need?), How much + 셀 수 없는 명사?(How much milk is there?)입니다. 가격을 물을 때도 How much를 씁니다: How much is it?",
+    structure: {
+      formulas: [
+        "many + 셀 수 있는 복수 명사 (many eggs, many people)",
+        "much + 셀 수 없는 명사 (much sugar, much time)",
+        "a lot of / lots of + 둘 다 (a lot of eggs, a lot of sugar)",
+        "How many + 복수 명사 …? / How much + 셀 수 없는 명사 …?",
+      ],
+      parts: [
+        { label: "many", ko: "셀 수 있는 것 (개수)" },
+        { label: "much", ko: "셀 수 없는 것 (양)" },
+        { label: "a lot of", ko: "둘 다, 긍정문에서 특히 자연스러움" },
+        { label: "too much / too many", ko: "너무 많은 (부정적)" },
+      ],
+      wordOrder: "much와 many는 주로 부정문과 의문문에 씁니다: We don't have much time. / Are there many people? 긍정문에서는 a lot of가 더 자연스럽습니다: There's a lot of rice. (There's much rice는 어색함)",
+    },
+    explanation: [
+      {
+        heading: "셀 수 있는지 먼저 확인하기",
+        body:
+          "much와 many를 고르려면 먼저 명사가 셀 수 있는지 확인합니다. egg, tomato, bottle, onion은 하나, 둘 셀 수 있어서 복수형이 있습니다: many eggs. water, milk, rice, sugar, flour, money, time, information은 하나씩 세지 않고 덩어리나 양으로 생각해서 복수형이 없습니다: much water. 한국어에서는 '쌀이 많다', '계란이 많다'처럼 구별이 없어서 헷갈리기 쉽습니다. 특히 rice, bread, fruit, advice, homework, furniture는 한국어 감각으로는 셀 수 있을 것 같지만 영어에서는 셀 수 없는 명사입니다.",
+      },
+      {
+        heading: "긍정문에서는 a lot of",
+        body:
+          "원어민은 긍정문에서 much를 거의 쓰지 않습니다. 'There is much milk in the fridge.'는 문법적으로 틀리지는 않아도 매우 딱딱하게 들립니다. 대신 'There's a lot of milk in the fridge.' 또는 'There's lots of milk.'라고 합니다. many는 긍정문에도 쓰지만 a lot of가 더 일상적입니다: 'We have a lot of eggs.' 반대로 부정문과 의문문에서는 much와 many가 아주 자연스럽습니다: 'We don't have much flour.', 'Do you need many onions?' 이 감각만 익혀도 문장이 훨씬 자연스러워집니다.",
+      },
+      {
+        heading: "How much? How many?",
+        body:
+          "요리나 장보기에서 양을 물을 때 가장 많이 쓰는 질문입니다. 'How many potatoes do we need?' 'Four.' 'How much butter do we need?' 'About 100 grams.' How many 뒤에는 반드시 복수형이 오고(How many potato ✗), How much 뒤에는 단수 형태의 셀 수 없는 명사가 옵니다. 셀 수 없는 명사의 개수를 말하고 싶으면 용기나 단위를 씁니다: 'How many bottles of water?', 'two slices of bread', 'a packet of rice'. 이렇게 하면 셀 수 없는 것도 셀 수 있게 됩니다.",
+      },
+      {
+        heading: "too much와 too many",
+        body:
+          "too much, too many는 '너무 많아서 문제'라는 부정적인 뜻입니다. 'There's too much salt in this soup.'(소금이 너무 많아 짜다), 'I bought too many tomatoes.'(토마토를 너무 많이 샀다) a lot of는 중립적이지만 too much / too many는 불만이나 문제를 말합니다. 동사 뒤에서 '많이'라는 부사로 쓸 때는 a lot을 씁니다: 'He eats a lot.'(He eats much ✗) 이때 of는 붙이지 않습니다. 'I don't eat much.'처럼 부정문에서는 much도 부사로 자연스럽습니다.",
+      },
+    ],
+    examples: [
+      { en: "How many eggs do we need?", ko: "계란이 몇 개 필요해?", note: "셀 수 있는 명사." },
+      { en: "How much sugar is there?", ko: "설탕이 얼마나 있어?", note: "셀 수 없는 명사." },
+      { en: "We don't have much time.", ko: "시간이 별로 없어.", note: "부정문 + much." },
+      { en: "There are a lot of people at the market.", ko: "시장에 사람이 많다.", note: "긍정문 + a lot of." },
+      { en: "There's too much salt in this soup.", ko: "이 국에 소금이 너무 많아.", note: "too much = 문제." },
+      { en: "He doesn't eat much, but he drinks a lot of coffee.", ko: "그는 많이 먹지 않지만 커피는 많이 마신다.", note: "부사 much / a lot of." },
+    ],
+    mistakes: [
+      { wrong: "How many milk do you want?", right: "How much milk do you want?", why: "milk는 셀 수 없는 명사라 how much입니다." },
+      { wrong: "How many potato do we need?", right: "How many potatoes do we need?", why: "How many 뒤에는 복수형이 옵니다." },
+      { wrong: "There is much rice.", right: "There's a lot of rice.", why: "긍정문에서는 a lot of가 자연스럽습니다." },
+      { wrong: "I have many homeworks.", right: "I have a lot of homework.", why: "homework는 셀 수 없는 명사입니다." },
+    ],
+    comparison: {
+      title: "many vs much",
+      headers: ["many (셀 수 있음)", "much (셀 수 없음)"],
+      rows: [
+        { a: "How many onions?", b: "How much oil?" },
+        { a: "not many people", b: "not much money" },
+        { a: "too many cups", b: "too much coffee" },
+      ],
+      summary: "개수는 many, 양은 much, 긍정문과 둘 다에는 a lot of를 씁니다.",
+    },
+  },
+  {
+    id: "a-few-a-little",
+    level: "A2",
+    title: "a few, a little, few, little",
+    titleKo: "a few / a little / few / little",
+    concept:
+      "'조금'을 말할 때도 셀 수 있는지에 따라 단어가 다릅니다. 셀 수 있는 복수 명사에는 a few(몇 개), 셀 수 없는 명사에는 a little(조금)을 씁니다: a few eggs, a little milk. 그런데 a를 빼면 뜻이 달라집니다. few, little은 '거의 없는, 별로 없는'이라는 부정적인 뜻입니다. 'I have a few friends here.'는 '여기 친구가 몇 명 있다(괜찮다)', 'I have few friends here.'는 '여기 친구가 거의 없다(외롭다)'입니다. a 하나로 긍정과 부정의 느낌이 바뀝니다.",
+    structure: {
+      formulas: [
+        "a few + 셀 수 있는 복수 명사 (a few tomatoes = 몇 개 있음)",
+        "a little + 셀 수 없는 명사 (a little salt = 조금 있음)",
+        "few + 복수 명사 (few people = 거의 없음)",
+        "little + 셀 수 없는 명사 (little time = 거의 없음)",
+      ],
+      parts: [
+        { label: "a few / a little", ko: "조금 있다 (긍정적)" },
+        { label: "few / little", ko: "거의 없다 (부정적)" },
+        { label: "only a few / only a little", ko: "조금밖에 없다" },
+        { label: "very few / very little", ko: "아주 조금 (부정 강조)" },
+      ],
+      wordOrder: "a few / a little은 명사 앞에 둡니다. 명사 없이 대명사처럼도 씁니다: Do you want some sugar? Just a little, please. / Any questions? A few.",
+    },
+    explanation: [
+      {
+        heading: "a few vs a little: 셀 수 있는지",
+        body:
+          "a few는 셀 수 있는 명사의 복수형과 함께 '몇 개'를 뜻합니다: 'Add a few mushrooms.', 'I need a few minutes.' a little은 셀 수 없는 명사와 함께 '약간, 조금'을 뜻합니다: 'Add a little salt.', 'Can I have a little water?' 요리법에서 가장 자주 쓰는 표현 중 하나라서 'a little oil', 'a few drops of sauce', 'a little sugar'처럼 익혀 두면 좋습니다. 헷갈리면 many와 짝을 이루는 것은 a few, much와 짝을 이루는 것은 a little이라고 기억하세요.",
+      },
+      {
+        heading: "a가 빠지면 '거의 없다'",
+        body:
+          "a few와 few는 비슷해 보이지만 말하는 사람의 느낌이 정반대입니다. 'There are a few eggs left, so we can make an omelet.'은 '계란이 몇 개 남아 있어서 오믈렛을 만들 수 있다'는 긍정적인 말입니다. 'There are few eggs left, so we can't make a cake.'는 '계란이 거의 없어서 케이크를 못 만든다'는 부정적인 말입니다. 마찬가지로 'We have a little time.'은 '시간이 조금 있다(여유가 있다)', 'We have little time.'은 '시간이 거의 없다(서둘러야 한다)'입니다.",
+      },
+      {
+        heading: "일상 회화에서는 not many / not much",
+        body:
+          "few와 little(a 없이)은 조금 격식 있는 표현이라 일상 대화에서는 not many, not much를 더 자주 씁니다. 'There aren't many eggs.'와 'There are few eggs.'는 비슷한 뜻이지만 앞의 문장이 더 자연스럽게 들립니다. 'I don't have much money.'도 'I have little money.'보다 일상적입니다. 하지만 글이나 뉴스에서는 'Few people came to the event.'처럼 few, little을 자주 쓰니 뜻을 알아 두어야 합니다. only a few, only a little은 '조금밖에 없다'로 아쉬움을 나타냅니다.",
+      },
+      {
+        heading: "공손하게 양 말하기",
+        body:
+          "음식을 권할 때 'Would you like some more?'라고 물으면 'Just a little, please.'(조금만 주세요)나 'Just a few, thanks.'처럼 대답합니다. 물건 종류에 맞춰 a little(국물, 밥, 커피)과 a few(쿠키, 딸기, 만두)를 고르면 됩니다. 'a bit of'도 a little과 같은 뜻으로 구어에서 많이 씁니다: 'Can I have a bit of cake?' 반대로 더 달라고 할 때는 'A bit more, please.'라고 합니다. 이런 짧은 대답은 식사 자리에서 아주 유용합니다.",
+      },
+    ],
+    examples: [
+      { en: "Add a little salt and a few onions.", ko: "소금 조금과 양파 몇 개를 넣으세요.", note: "a little + 셀 수 없음 / a few + 복수." },
+      { en: "There are a few cookies left. Do you want one?", ko: "쿠키가 몇 개 남았어. 하나 먹을래?", note: "긍정적." },
+      { en: "Few people came to the party.", ko: "파티에 온 사람이 거의 없었다.", note: "부정적." },
+      { en: "We have very little time. Hurry!", ko: "시간이 거의 없어. 서둘러!", note: "very little = 아주 조금." },
+      { en: "Just a little, please.", ko: "조금만 주세요.", note: "음식 권유에 대한 대답." },
+      { en: "I only have a few minutes.", ko: "몇 분밖에 없어요.", note: "only a few = 조금밖에." },
+    ],
+    mistakes: [
+      { wrong: "Add a few salt.", right: "Add a little salt.", why: "salt는 셀 수 없는 명사라 a little입니다." },
+      { wrong: "I need a little eggs.", right: "I need a few eggs.", why: "eggs는 셀 수 있는 복수라 a few입니다." },
+      { wrong: "I have few money, so I can buy a coffee.", right: "I have a little money, so I can buy a coffee.", why: "'조금 있어서 할 수 있다'는 긍정이라 a little입니다." },
+    ],
+    comparison: {
+      title: "a few / a little vs few / little",
+      headers: ["a few / a little (조금 있다)", "few / little (거의 없다)"],
+      rows: [
+        { a: "I have a few friends here. 😊", b: "I have few friends here. 😢" },
+        { a: "There's a little milk. (조금 있음)", b: "There's little milk. (거의 없음)" },
+        { a: "긍정적, 충분한 느낌", b: "부정적, 부족한 느낌" },
+      ],
+      summary: "a가 있으면 '조금 있다', a가 없으면 '거의 없다'입니다. 셀 수 있으면 few, 셀 수 없으면 little.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

@@ -3096,5 +3096,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "가게·식당 손님은 customer, 집에 온 손님은 guest입니다.",
     usage: "변호사·회계사 같은 전문 서비스의 고객은 client라고 합니다.",
   },
+  {
+    id: "bottle", word: "bottle", ko: "병", ipa: "/ˈbɑːtəl/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Can you buy two bottles of water?", ko: "물 두 병 사 올래?" },
+      { en: "Recycle the plastic bottles, please.", ko: "플라스틱 병은 분리수거해 주세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a bottle of water / wine", "plastic bottle", "bottle opener"],
+    mistake: "'물 두 병'은 two bottles of water (two waters도 구어에서 쓰지만 bottles of가 정확).",
+    usage: "미국 발음은 t가 부드러워져 [바를]처럼 들립니다.",
+  },
+  {
+    id: "jar", word: "jar", ko: "(유리) 병, 단지", ipa: "/dʒɑːr/", pos: "noun", level: "A2",
+    examples: [
+      { en: "There's a jar of jam in the fridge.", ko: "냉장고에 잼 한 병이 있어." },
+      { en: "I can't open this jar.", ko: "이 병뚜껑이 안 열려." },
+    ],
+    synonyms: ["pot"], antonyms: [], collocations: ["a jar of jam / honey", "glass jar", "open a jar"],
+    mistake: "입구가 넓은 유리병은 jar, 입구가 좁은 병은 bottle입니다.",
+    usage: "김치통처럼 넓은 용기도 jar라고 할 수 있습니다: a jar of kimchi.",
+  },
+  {
+    id: "packet", word: "packet", ko: "(작은) 봉지, 팩", ipa: "/ˈpækɪt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I bought a packet of noodles.", ko: "라면 한 봉지를 샀다." },
+      { en: "Read the instructions on the packet.", ko: "봉지에 적힌 설명을 읽어." },
+    ],
+    synonyms: ["pack", "package (미국)", "bag"], antonyms: [], collocations: ["a packet of crisps / noodles", "sugar packet"],
+    mistake: "pocket(주머니)과 헷갈리지 마세요: PACK-et /æ/.",
+    usage: "미국에서는 package / bag을 더 많이 씁니다.",
+  },
+  {
+    id: "slice", word: "slice", ko: "(얇은) 조각; 얇게 썰다", ipa: "/slaɪs/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "Can I have a slice of pizza?", ko: "피자 한 조각 먹어도 돼?" },
+      { en: "Slice the tomatoes thinly.", ko: "토마토를 얇게 써세요." },
+    ],
+    synonyms: ["piece"], antonyms: [], collocations: ["a slice of bread / cake / pizza", "slice thinly"],
+    mistake: "bread는 셀 수 없어서 a bread ✗, a slice of bread ✓.",
+    usage: "piece보다 얇고 평평한 조각을 말합니다.",
+  },
+  {
+    id: "carton", word: "carton", ko: "(종이) 팩, 상자", ipa: "/ˈkɑːrtən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "We need a carton of milk.", ko: "우유 한 팩이 필요해." },
+      { en: "A carton of eggs has twelve eggs.", ko: "계란 한 판(팩)에는 12개가 들어 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a carton of milk / juice / eggs"],
+    mistake: "cartoon(만화)과 다릅니다: CAR-ton.",
+    usage: "우유·주스 팩과 계란 판에 씁니다.",
+  },
+  {
+    id: "dozen", word: "dozen", ko: "12개, 다스", ipa: "/ˈdʌzən/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I bought a dozen eggs.", ko: "계란 12개를 샀다." },
+      { en: "There were dozens of people.", ko: "수십 명이 있었다." },
+    ],
+    synonyms: ["twelve"], antonyms: [], collocations: ["a dozen eggs", "half a dozen", "dozens of …"],
+    mistake: "숫자와 함께면 -s 없이: two dozen eggs (two dozens of eggs ✗).",
+    usage: "dozens of = 수십 개의, 아주 많은.",
+  },
+  {
+    id: "boil", word: "boil", ko: "끓이다, 삶다", ipa: "/bɔɪl/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Boil the water first.", ko: "먼저 물을 끓이세요." },
+      { en: "Boil the eggs for ten minutes.", ko: "계란을 10분 동안 삶으세요." },
+    ],
+    synonyms: [], antonyms: ["cool"], collocations: ["boil water", "boiled eggs", "bring to the boil"],
+    mistake: "'물이 끓는다'는 The water is boiling (The water is boiled는 '끓여졌다').",
+    usage: "boiled egg = 삶은 계란.",
+  },
+  {
+    id: "fry", word: "fry", ko: "(기름에) 굽다, 튀기다, 볶다", ipa: "/fraɪ/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Fry the onions in a little oil.", ko: "기름을 조금 두르고 양파를 볶으세요." },
+      { en: "I fried two eggs for breakfast.", ko: "아침으로 계란 두 개를 부쳤다." },
+    ],
+    synonyms: ["stir-fry (볶다)", "deep-fry (튀기다)"], antonyms: [], collocations: ["fry in oil", "fried egg", "fried chicken", "frying pan"],
+    mistake: "과거형은 fried (fryed ✗).",
+    usage: "프라이팬은 frying pan.",
+  },
+  {
+    id: "chop", word: "chop", ko: "(잘게) 썰다, 다지다", ipa: "/tʃɑːp/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Chop the garlic into small pieces.", ko: "마늘을 잘게 다지세요." },
+      { en: "He chopped the vegetables.", ko: "그가 채소를 썰었다." },
+    ],
+    synonyms: ["cut", "dice"], antonyms: [], collocations: ["chop finely", "chopped onions", "chopping board"],
+    mistake: "과거형은 chopped (choped ✗).",
+    usage: "도마는 chopping board / cutting board.",
+  },
+  {
+    id: "mix", word: "mix", ko: "섞다", ipa: "/mɪks/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Mix the flour and the sugar.", ko: "밀가루와 설탕을 섞으세요." },
+      { en: "Mix everything together.", ko: "모두 함께 섞으세요." },
+    ],
+    synonyms: ["stir (저어 섞다)", "combine"], antonyms: ["separate"], collocations: ["mix A and B", "mix A with B", "mix well"],
+    mistake: "'A와 B를 섞다'는 mix A and B / mix A with B.",
+    usage: "stir는 숟가락으로 젓는 것, mix는 섞는 것 전반입니다.",
+  },
+  {
+    id: "add", word: "add", ko: "넣다, 더하다", ipa: "/æd/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Add a little salt.", ko: "소금을 조금 넣으세요." },
+      { en: "Add the eggs to the flour.", ko: "계란을 밀가루에 넣으세요." },
+    ],
+    synonyms: ["put in"], antonyms: ["remove", "take out"], collocations: ["add A to B", "add salt", "add more"],
+    mistake: "'B에 A를 넣다'는 add A to B (add A in B ✗).",
+    usage: "/æ/ 발음: 입을 크게 [애드].",
+  },
+  {
+    id: "recipe", word: "recipe", ko: "요리법, 레시피", ipa: "/ˈresəpi/", pos: "noun", level: "A2",
+    examples: [
+      { en: "This is my grandmother's recipe.", ko: "이건 할머니의 요리법이야." },
+      { en: "Can you send me the recipe?", ko: "레시피 좀 보내 줄래?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a recipe for …", "follow a recipe", "a simple recipe"],
+    mistake: "발음은 세 음절 [레서피]: RE-ci-pe (끝 e도 소리 남).",
+    usage: "a recipe for kimchi stew = 김치찌개 요리법.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
