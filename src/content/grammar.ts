@@ -1296,6 +1296,76 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "대답이 문장의 주어가 되면 do 없이 평서문 어순, 그 밖의 모든 의문사 질문은 의문사 + 조동사 + 주어 + 동사입니다.",
     },
   },
+  {
+    id: "was-were",
+    level: "A1",
+    title: "was and were",
+    titleKo: "be동사 과거형 was·were",
+    concept:
+      "be동사(am, is, are)의 과거형은 was와 were 두 가지뿐입니다. I, he, she, it과 단수 명사에는 was, you, we, they와 복수 명사에는 were를 씁니다. '~이었다, ~에 있었다, ~한 상태였다'를 말할 때 쓰며, 부정은 wasn't / weren't, 의문문은 Was/Were를 주어 앞으로 보냅니다. 일반동사 과거와 달리 did를 쓰지 않는다는 점이 중요합니다: Were you tired?(Did you tired ✗)",
+    structure: {
+      formulas: [
+        "I / He / She / It + was + 형용사·명사·장소 (I was tired.)",
+        "You / We / They + were + … (They were at home.)",
+        "주어 + wasn't / weren't + … (It wasn't cold.)",
+        "Was / Were + 주어 + …? (Were you at school?)",
+        "Yes, I was. / No, they weren't.",
+      ],
+      parts: [
+        { label: "was", ko: "I, he, she, it, 단수 명사 (am, is의 과거)" },
+        { label: "were", ko: "you, we, they, 복수 명사 (are의 과거)" },
+        { label: "Negative", ko: "was not = wasn't, were not = weren't" },
+        { label: "There was / were", ko: "There was a problem. / There were many people." },
+      ],
+      wordOrder: "과거 시간 표현은 보통 문장 끝에: I was at home yesterday. 의문사 의문문은 Wh- + was/were + 주어: Where were you last night?",
+    },
+    explanation: [
+      {
+        heading: "현재형에서 과거형으로",
+        body:
+          "현재형 be동사를 과거로 바꾸는 규칙은 간단합니다. am과 is는 was로, are는 were로 바뀝니다. I am tired → I was tired. / She is at work → She was at work. / They are happy → They were happy. 주의할 점은 you입니다. you는 한 사람이어도 항상 were를 씁니다: You were right.(You was ✗) 복수 명사 주어(My parents, The children)도 were입니다. 한국어로는 '피곤했다, 집에 있었다, 학생이었다'처럼 다양하게 해석되지만 영어로는 모두 was/were 하나로 표현합니다.",
+      },
+      {
+        heading: "부정문과 의문문",
+        body:
+          "부정문은 was/were 뒤에 not을 붙이고, 말할 때는 wasn't, weren't로 줄입니다: The test wasn't difficult. / We weren't late. 의문문은 was/were를 주어 앞으로 보냅니다: Was the film good? / Were you at the party? 짧은 대답은 Yes, it was. / No, I wasn't.처럼 was/were로 답합니다. 일반동사 과거 질문(Did you go?)과 섞어 'Did you tired?', 'Were you go?'처럼 쓰지 않도록 주의하세요. 형용사·명사·장소가 오면 was/were, 동작 동사가 오면 did입니다.",
+      },
+      {
+        heading: "의문사와 함께, There was/were",
+        body:
+          "의문사 질문은 Wh- + was/were + 주어 순서입니다: Where were you yesterday? / How was your weekend? / Why was he angry? 특히 'How was …?'(어땠어?)는 여행, 시험, 주말, 영화 등의 소감을 묻는 매우 흔한 질문입니다. 과거에 무엇이 '있었다'고 할 때는 There was + 단수/불가산, There were + 복수를 씁니다: There was a lot of traffic. / There were twenty people at the party. 부정은 There wasn't / There weren't any …입니다.",
+      },
+      {
+        heading: "was born: 태어나다",
+        body:
+          "'태어났다'는 영어에서 항상 be born의 과거형으로 말합니다: I was born in 2002. / My parents were born in Daegu. 'I born in …'이나 'I am born …'은 틀립니다. 태어난 연도·월에는 in, 날짜에는 on, 장소에는 in을 씁니다: I was born on 3 March in Gwangju. 생년월일을 묻는 질문은 'When were you born?', 'Where were you born?'입니다. 이렇게 was/were는 자기소개에서도 꼭 필요한 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "I was very tired last night.", ko: "어젯밤 나는 아주 피곤했다.", note: "I → was." },
+      { en: "My friends were at the cinema.", ko: "내 친구들은 영화관에 있었다.", note: "복수 주어 → were." },
+      { en: "The exam wasn't difficult.", ko: "시험은 어렵지 않았다.", note: "부정 wasn't." },
+      { en: "Were you at home on Sunday? — Yes, I was.", ko: "일요일에 집에 있었어? — 응, 있었어.", note: "의문문과 짧은 대답." },
+      { en: "How was your trip?", ko: "여행 어땠어?", note: "소감 묻기." },
+      { en: "I was born in Jeonju in 2003.", ko: "나는 2003년에 전주에서 태어났다.", note: "be born의 과거." },
+    ],
+    mistakes: [
+      { wrong: "You was late.", right: "You were late.", why: "you는 항상 were." },
+      { wrong: "Did you tired yesterday?", right: "Were you tired yesterday?", why: "형용사 앞에는 be동사 과거 was/were." },
+      { wrong: "I born in 2001.", right: "I was born in 2001.", why: "'태어나다'는 be born." },
+      { wrong: "There was many people.", right: "There were many people.", why: "복수 명사 → There were." },
+    ],
+    comparison: {
+      title: "was/were vs did",
+      headers: ["was / were (be동사 과거)", "did (일반동사 과거)"],
+      rows: [
+        { a: "Were you tired? (상태)", b: "Did you sleep well? (동작)" },
+        { a: "I wasn't at home.", b: "I didn't go home." },
+        { a: "Where were you?", b: "Where did you go?" },
+      ],
+      summary: "뒤에 형용사·명사·장소가 오면 was/were, 동작을 나타내는 동사가 오면 did를 씁니다. 둘을 한 문장에서 섞지 않습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

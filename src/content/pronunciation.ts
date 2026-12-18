@@ -490,6 +490,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "You live where? ↗", ipa: "/juː lɪv ˈwer/", ko: "어디 산다고? (되묻기)" },
     ],
   },
+  {
+    id: "weak-was-were",
+    level: "A1",
+    title: "Weak forms: was and were",
+    titleKo: "was·were 약형",
+    sounds: [
+      { symbol: "/wəz/", label: "약한 was: I was TIRED [아이워즈타이얼드]" },
+      { symbol: "/wər/", label: "약한 were: They were LATE [데이워레잇]" },
+      { symbol: "/wɑːz/ /wɜːr/", label: "강한 형태: Yes, I WAS. / WASN'T / WEREN'T" },
+    ],
+    mouth:
+      "약형 /wəz/와 /wər/는 /w/에서 입술을 둥글게 한 뒤 곧바로 힘을 빼 약한 /ə/로 넘어갑니다. 입을 거의 벌리지 않고 짧게 지나갑니다. 강형 /wɑːz/는 턱을 크게 내려 '와-'처럼, /wɜːr/는 혀를 말아 올린 채 '워-r'처럼 길게 냅니다. 부정형 wasn't /ˈwɑːzənt/, weren't /wɜːrnt/는 항상 강하게 발음합니다.",
+    voicing: "was의 끝 /z/는 유성음이라 목이 울려야 합니다. [워스]처럼 /s/로 내지 마세요. were는 끝에 r 소리만 있고 모음이 하나 더 붙지 않습니다([웨어] ✗).",
+    koreanDifficulty:
+      "한국어 화자는 was를 철자대로 [와즈]처럼 또박또박 강하게 발음하는 경우가 많습니다. 그러면 문장의 리듬이 무너지고, 원어민이 실제로 말하는 약한 [워즈]를 들을 때 놓치게 됩니다. 또 were를 [웨어]로 말해 where와 헷갈리게 만들기도 합니다. 긍정문에서는 was/were를 약하게, 부정이나 짧은 대답에서는 강하게 말하는 규칙을 익히면 말하기와 듣기가 모두 좋아집니다.",
+    stress: "긍정 평서문과 의문문 중간에서는 약형: I was at HOME. / Where were you LAST night? 문장 끝, 부정, 강조에서는 강형: Yes, I WAS. / I WASN'T there. / You WERE there!",
+    linking: "was at → [워잿], were in → [워린], was it → [워짓]: 약형 뒤에 모음이 오면 /z/와 /r/이 다음 단어로 이어집니다.",
+    intonation: "Were you at the PAR-ty? ↗ (Yes/No 의문문 올림) / How was your WEEK-end? ↘ (Wh- 의문문 내림)",
+    examples: [
+      { word: "I was tired.", ipa: "/aɪ wəz ˈtaɪərd/", ko: "피곤했어 (was 약형)" },
+      { word: "It was great.", ipa: "/ɪt wəz ˈɡreɪt/", ko: "정말 좋았어" },
+      { word: "We were late.", ipa: "/wi wər ˈleɪt/", ko: "우리는 늦었어 (were 약형)" },
+      { word: "They were at home.", ipa: "/ðeɪ wər ət ˈhoʊm/", ko: "그들은 집에 있었어" },
+      { word: "Was it good?", ipa: "/wəz ɪt ˈɡʊd/", ko: "좋았어?" },
+      { word: "Where were you?", ipa: "/wer wər ˈjuː/", ko: "어디 있었어?" },
+      { word: "Yes, I was.", ipa: "/jes aɪ ˈwɑːz/", ko: "응, 그랬어 (강형)" },
+      { word: "Yes, they were.", ipa: "/jes ðeɪ ˈwɜːr/", ko: "응, 그랬어 (강형)" },
+      { word: "It wasn't easy.", ipa: "/ɪt ˈwɑːzənt ˈiːzi/", ko: "쉽지 않았어 (부정은 강하게)" },
+      { word: "We weren't there.", ipa: "/wi ˈwɜːrnt ðer/", ko: "우리는 거기 없었어" },
+      { word: "How was your day?", ipa: "/haʊ wəz jər ˈdeɪ/", ko: "오늘 하루 어땠어?" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

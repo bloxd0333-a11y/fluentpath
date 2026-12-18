@@ -1776,5 +1776,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'~와 결혼하다'는 marry someone 또는 get married to someone (married with ✗).",
     usage: "서류에서는 Marital status: single / married로 묻습니다.",
   },
+  {
+    id: "yesterday", word: "yesterday", ko: "어제", ipa: "/ˈjestərdeɪ/", pos: "adverb / noun", level: "A1",
+    examples: [
+      { en: "I was at the dentist yesterday.", ko: "어제 치과에 있었어." },
+      { en: "Yesterday was my day off.", ko: "어제는 내 휴일이었다." },
+    ],
+    synonyms: [], antonyms: ["tomorrow"], collocations: ["yesterday morning", "the day before yesterday", "all day yesterday"],
+    mistake: "'어젯밤'은 yesterday night보다 last night이 자연스럽습니다. 전치사도 붙이지 않습니다(on yesterday ✗).",
+    usage: "'그저께'는 the day before yesterday.",
+  },
+  {
+    id: "ago", word: "ago", ko: "(지금부터) ~ 전에", ipa: "/əˈɡoʊ/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "I moved to Seoul three years ago.", ko: "나는 3년 전에 서울로 이사했다." },
+      { en: "She left five minutes ago.", ko: "그녀는 5분 전에 나갔다." },
+    ],
+    synonyms: [], antonyms: ["later", "in (…time)"], collocations: ["a long time ago", "two days ago", "a few minutes ago"],
+    mistake: "ago는 기간 '뒤'에 옵니다: two years ago (ago two years ✗, before two years ✗).",
+    usage: "ago 문장은 항상 과거시제: I met him a week ago.",
+  },
+  {
+    id: "last-night", word: "last night", ko: "어젯밤", ipa: "/ˌlæst ˈnaɪt/", pos: "phrase", level: "A1",
+    examples: [
+      { en: "Where were you last night?", ko: "어젯밤에 어디 있었어?" },
+      { en: "There was a big storm last night.", ko: "어젯밤 큰 폭풍이 있었다." },
+    ],
+    synonyms: [], antonyms: ["tonight"], collocations: ["last night", "late last night", "last night's game"],
+    mistake: "in last night, at last night ✗. 전치사 없이 씁니다.",
+    usage: "last week, last month, last year도 같은 모양.",
+  },
+  {
+    id: "then", word: "then", ko: "그때; 그 다음에", ipa: "/ðen/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "I was a student then.", ko: "그때 나는 학생이었다." },
+      { en: "We had lunch, and then we went shopping.", ko: "우리는 점심을 먹고 나서 쇼핑하러 갔다." },
+    ],
+    synonyms: ["at that time", "after that"], antonyms: ["now"], collocations: ["back then", "and then", "since then"],
+    mistake: "than(~보다)과 철자가 비슷합니다. then = 그때/그 다음, than = 비교.",
+    usage: "이야기를 순서대로 이어 갈 때 First … then … finally ….",
+  },
+  {
+    id: "born", word: "born", ko: "태어난", ipa: "/bɔːrn/", pos: "adjective (be born)", level: "A1",
+    examples: [
+      { en: "I was born in Ulsan.", ko: "나는 울산에서 태어났다." },
+      { en: "When were you born?", ko: "언제 태어났어요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["be born in", "be born on", "newborn"],
+    mistake: "항상 be동사와 함께: I was born (I born ✗, I am born ✗).",
+    usage: "연도·장소는 in, 날짜는 on.",
+  },
+  {
+    id: "busy", word: "busy", ko: "바쁜; 붐비는", ipa: "/ˈbɪzi/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I was really busy last week.", ko: "지난주에 정말 바빴다." },
+      { en: "The streets were busy on Saturday.", ko: "토요일에 거리가 붐볐다." },
+    ],
+    synonyms: ["crowded (장소)"], antonyms: ["free", "quiet"], collocations: ["busy day", "busy with work", "a busy street"],
+    mistake: "발음은 [비지]. [버지]가 아닙니다. 비교급 busier.",
+    usage: "be busy + -ing: I was busy cleaning.",
+  },
+  {
+    id: "tired", word: "tired", ko: "피곤한", ipa: "/ˈtaɪərd/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I was so tired after work.", ko: "퇴근 후 너무 피곤했다." },
+      { en: "Are you tired? You look sleepy.", ko: "피곤해? 졸려 보여." },
+    ],
+    synonyms: ["exhausted", "sleepy"], antonyms: ["energetic"], collocations: ["very tired", "tired of", "feel tired"],
+    mistake: "tired of + 명사 = ~에 질린: I'm tired of rice.(피곤하다는 뜻이 아님)",
+    usage: "tiring(피곤하게 만드는) / tired(피곤한)를 구별하세요: The trip was tiring.",
+  },
+  {
+    id: "bored", word: "bored", ko: "지루한(지루함을 느끼는)", ipa: "/bɔːrd/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I was bored at home all weekend.", ko: "주말 내내 집에서 지루했다." },
+      { en: "The kids were bored in the car.", ko: "아이들은 차 안에서 지루해했다." },
+    ],
+    synonyms: [], antonyms: ["interested", "excited"], collocations: ["get bored", "bored with", "bored to death"],
+    mistake: "'나는 지루한 사람이다'가 되지 않게: I'm bored.(지루해) / I'm boring.(나는 재미없는 사람이야)",
+    usage: "대상이 지루하면 boring: The class was boring.",
+  },
+  {
+    id: "excited", word: "excited", ko: "신난, 들뜬", ipa: "/ɪkˈsaɪtɪd/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "We were so excited about the trip.", ko: "우리는 여행 때문에 아주 들떴다." },
+      { en: "I'm excited to see you!", ko: "너를 만날 생각에 신나!" },
+    ],
+    synonyms: ["thrilled"], antonyms: ["bored"], collocations: ["excited about", "excited to + 동사", "really excited"],
+    mistake: "exciting(신나게 하는) / excited(신이 난): The game was exciting. I was excited.",
+    usage: "-ed로 끝나는 감정 형용사는 사람의 감정, -ing는 원인.",
+  },
+  {
+    id: "nervous", word: "nervous", ko: "긴장한, 불안한", ipa: "/ˈnɜːrvəs/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "I was nervous before my interview.", ko: "면접 전에 긴장했다." },
+      { en: "Don't be nervous. You'll be fine.", ko: "긴장하지 마. 잘할 거야." },
+    ],
+    synonyms: ["anxious"], antonyms: ["calm", "relaxed"], collocations: ["nervous about", "feel nervous", "a little nervous"],
+    mistake: "'신경질적인'이라는 뜻이 아닙니다. 그건 irritable / bad-tempered.",
+    usage: "시험·발표 전 긴장을 말할 때 가장 흔한 단어입니다.",
+  },
+  {
+    id: "angry", word: "angry", ko: "화난", ipa: "/ˈæŋɡri/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "My mum was angry because I was late.", ko: "내가 늦어서 엄마가 화나셨다." },
+      { en: "Why are you angry with me?", ko: "왜 나한테 화났어?" },
+    ],
+    synonyms: ["mad (미, 구어)", "upset"], antonyms: ["calm", "happy"], collocations: ["angry with / at someone", "angry about something", "get angry"],
+    mistake: "사람에게 화난 것은 angry with/at, 일에 화난 것은 angry about.",
+    usage: "hungry(배고픈)와 발음이 비슷하니 주의: [앵그리] / [헝그리].",
+  },
+  {
+    id: "worried", word: "worried", ko: "걱정하는", ipa: "/ˈwɜːrid/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "We were worried about you!", ko: "우리 너 걱정했어!" },
+      { en: "She looks worried. Is everything OK?", ko: "그녀가 걱정스러워 보여. 괜찮은 거야?" },
+    ],
+    synonyms: ["anxious"], antonyms: ["relaxed", "calm"], collocations: ["worried about", "a worried look", "very worried"],
+    mistake: "'걱정하다'는 be worried about 또는 동사 worry about: I worry about my exams.",
+    usage: "Don't worry. = 걱정 마.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
