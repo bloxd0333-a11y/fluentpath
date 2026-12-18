@@ -750,6 +750,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Do we have to?", ipa: "/də wi ˈhæf tuː/", ko: "꼭 해야 해? (문장 끝 to는 강형)" },
     ],
   },
+  {
+    id: "directions-stress",
+    level: "A2",
+    title: "Sentence stress in directions",
+    titleKo: "길 안내 문장의 강세",
+    sounds: [
+      { symbol: "STRESSED", label: "핵심 정보: 동사, 방향, 장소 (TURN LEFT at the BANK)" },
+      { symbol: "weak", label: "기능어: at, the, to, and, on (약하게)" },
+      { symbol: "contrast", label: "정정할 때 대조 강세: Not LEFT — RIGHT." },
+    ],
+    mouth:
+      "강세 음절은 입을 더 크게 벌리고, 조금 더 길고, 조금 더 높게 말합니다. left /left/는 혀끝을 윗잇몸에 대는 /l/로 시작해 입을 반쯤 벌린 /e/, 윗니를 아랫입술에 대는 /f/, 혀끝으로 막는 /t/로 끝납니다. right /raɪt/는 혀끝을 어디에도 닿지 않게 뒤로 살짝 말아 /r/을 만들고, 입을 크게 벌리는 /aɪ/로 미끄러집니다. 약한 기능어 at, the는 입을 거의 움직이지 않고 /ət/, /ðə/로 짧게 지나갑니다.",
+    voicing: "left의 /f/, /t/는 무성음이고 right의 /r/은 유성음입니다. straight /streɪt/의 s, t는 무성음이라 [스트레잇]처럼 모음을 넣지 않고 자음을 이어 붙입니다.",
+    koreanDifficulty:
+      "한국어는 음절마다 비슷한 세기로 말하는 경향이 있어서, 한국어 화자가 길을 안내하면 모든 단어가 같은 무게로 들려 핵심 정보(left, right, bank)가 묻히기 쉽습니다. 또 left와 right의 /l/과 /r/을 구별하지 않으면 정반대 방향을 안내하게 됩니다. straight를 [스트레이트]로 모음을 넣어 길게 말하는 것도 흔한 실수입니다. 핵심 단어만 크고 길게, 나머지는 짧고 약하게 말하는 리듬을 연습하세요.",
+    stress: "길 안내의 핵심 정보에 강세를 둡니다: GO STRAIGHT ON. / TAKE the SECOND RIGHT. / It's on your LEFT. 숫자와 서수도 강하게: the THIRD street. 상대가 잘못 이해했을 때는 틀린 부분에 대조 강세: Not the FIRST street — the SECOND.",
+    linking: "turn_left → [턴레프트], go_along → [고우얼롱], next_to_it → [넥스투잇], on_your_left → [오뉴어레프트], get_off → [게로프].",
+    intonation: "안내 문장은 끝을 내리고 ↘, 확인 질문 'Turn LEFT? ↗'은 끝을 올립니다. 단계를 나열할 때는 앞 단계 끝을 살짝 올려 이어짐을 알리고 ↗, 마지막 단계에서 내립니다 ↘.",
+    examples: [
+      { word: "Turn LEFT.", ipa: "/ˈtɜːrn ˈleft/", ko: "왼쪽으로 도세요" },
+      { word: "Turn RIGHT.", ipa: "/ˈtɜːrn ˈraɪt/", ko: "오른쪽으로 도세요" },
+      { word: "Go STRAIGHT on.", ipa: "/ɡoʊ ˈstreɪt ɑːn/", ko: "직진하세요" },
+      { word: "Take the SECOND left.", ipa: "/teɪk ðə ˈsekənd left/", ko: "두 번째 왼쪽 길로 가세요" },
+      { word: "It's on your RIGHT.", ipa: "/ɪts ɑːn jər ˈraɪt/", ko: "오른쪽에 있어요" },
+      { word: "at the BANK", ipa: "/ət ðə ˈbæŋk/", ko: "은행에서" },
+      { word: "OPposite the STAtion", ipa: "/ˈɑːpəzɪt ðə ˈsteɪʃən/", ko: "역 맞은편" },
+      { word: "NEXT to the CAFÉ", ipa: "/ˈnekst tə ðə kæˈfeɪ/", ko: "카페 옆" },
+      { word: "Not LEFT — RIGHT.", ipa: "/nɑːt ˈleft ˈraɪt/", ko: "왼쪽 말고 오른쪽 (대조)" },
+      { word: "CROSS the ROAD.", ipa: "/ˈkrɔːs ðə ˈroʊd/", ko: "길을 건너세요" },
+      { word: "Get OFF at CIty HALL.", ipa: "/ɡet ˈɔːf ət ˈsɪti ˈhɔːl/", ko: "시청에서 내리세요" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

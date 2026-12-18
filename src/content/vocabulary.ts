@@ -2736,5 +2736,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "~에 결석하다는 absent from (absent in ✗).",
     usage: "명사는 absence: an absence of three days.",
   },
+  {
+    id: "turn", word: "turn", ko: "돌다, 방향을 바꾸다", ipa: "/tɜːrn/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Turn left at the corner.", ko: "모퉁이에서 왼쪽으로 도세요." },
+      { en: "Take the second turn on the right.", ko: "오른쪽 두 번째 길로 들어가세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["turn left / right", "turn around", "the next turn"],
+    mistake: "'왼쪽으로 돌다'는 turn left (turn to left ✗, turn the left ✗).",
+    usage: "명사로 '차례'도 됩니다: It's your turn.",
+  },
+  {
+    id: "straight", word: "straight", ko: "곧장, 똑바로", ipa: "/streɪt/", pos: "adverb / adjective", level: "A2",
+    examples: [
+      { en: "Go straight on for two blocks.", ko: "두 블록 직진하세요." },
+      { en: "She has straight hair.", ko: "그녀는 생머리다." },
+    ],
+    synonyms: ["directly"], antonyms: ["curly (hair)"], collocations: ["go straight (on / ahead)", "straight away", "straight hair"],
+    mistake: "gh는 소리 나지 않습니다: [스트레잇]. street(거리)와 헷갈리지 마세요.",
+    usage: "straight away = 곧바로, 즉시.",
+  },
+  {
+    id: "corner", word: "corner", ko: "모퉁이, 구석", ipa: "/ˈkɔːrnər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The bakery is on the corner.", ko: "빵집은 모퉁이에 있다." },
+      { en: "Put the lamp in the corner.", ko: "램프를 구석에 두세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["on the corner (길)", "in the corner (방)", "around the corner"],
+    mistake: "길모퉁이는 on the corner, 방 구석은 in the corner.",
+    usage: "around the corner = 아주 가까운 곳에.",
+  },
+  {
+    id: "traffic-lights", word: "traffic lights", ko: "신호등", ipa: "/ˈtræfɪk laɪts/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Turn right at the traffic lights.", ko: "신호등에서 오른쪽으로 도세요." },
+      { en: "Wait until the lights turn green.", ko: "신호가 초록색으로 바뀔 때까지 기다리세요." },
+    ],
+    synonyms: ["the lights", "traffic signal"], antonyms: [], collocations: ["at the (traffic) lights", "the lights are red", "stop at the lights"],
+    mistake: "보통 복수 lights로 씁니다: at the lights.",
+    usage: "줄여서 the lights라고 많이 말합니다.",
+  },
+  {
+    id: "cross", word: "cross", ko: "건너다", ipa: "/krɔːs/", pos: "verb", level: "A2",
+    examples: [
+      { en: "Cross the road at the crosswalk.", ko: "횡단보도에서 길을 건너세요." },
+      { en: "We crossed the bridge on foot.", ko: "우리는 걸어서 다리를 건넜다." },
+    ],
+    synonyms: ["go across"], antonyms: [], collocations: ["cross the road / street", "cross a bridge", "crosswalk"],
+    mistake: "cross는 바로 목적어를 받습니다: cross the road (cross over the road도 가능).",
+    usage: "횡단보도는 crosswalk(미국) / zebra crossing(영국).",
+  },
+  {
+    id: "along", word: "along", ko: "~을 따라", ipa: "/əˈlɔːŋ/", pos: "preposition", level: "A2",
+    examples: [
+      { en: "Walk along the river for five minutes.", ko: "강을 따라 5분 걸으세요." },
+      { en: "There are shops all along this street.", ko: "이 길을 따라 가게가 쭉 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["walk along", "go along this road", "all along"],
+    mistake: "along(따라서)과 across(가로질러)를 구별하세요.",
+    usage: "강세는 뒤: a-LONG [얼롱].",
+  },
+  {
+    id: "airport", word: "airport", ko: "공항", ipa: "/ˈerpɔːrt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "How do I get to the airport?", ko: "공항에 어떻게 가나요?" },
+      { en: "We arrived at the airport two hours early.", ko: "우리는 공항에 두 시간 일찍 도착했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["at the airport", "airport bus", "airport security"],
+    mistake: "공항에 도착하다는 arrive at the airport (arrive to ✗).",
+    usage: "강세는 앞: AIR-port.",
+  },
+  {
+    id: "passport", word: "passport", ko: "여권", ipa: "/ˈpæspɔːrt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Don't forget your passport!", ko: "여권 잊지 마!" },
+      { en: "Can I see your passport, please?", ko: "여권 좀 보여 주시겠어요?" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["show your passport", "passport control", "renew a passport"],
+    mistake: "여권을 '보여 주다'는 show (give도 가능하지만 show가 일반적).",
+    usage: "출입국 심사는 passport control / immigration.",
+  },
+  {
+    id: "boarding-pass", word: "boarding pass", ko: "탑승권", ipa: "/ˈbɔːrdɪŋ pæs/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Please have your boarding pass ready.", ko: "탑승권을 준비해 주세요." },
+      { en: "I printed my boarding pass at home.", ko: "탑승권을 집에서 출력했다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["show your boarding pass", "mobile boarding pass", "print a boarding pass"],
+    mistake: "탑승 = boarding, 비행기 표 = ticket. 게이트에서는 boarding pass를 보여 줍니다.",
+    usage: "board = (비행기·배에) 타다: We're now boarding.",
+  },
+  {
+    id: "gate", word: "gate", ko: "탑승구, 문", ipa: "/ɡeɪt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "Our flight leaves from Gate 12.", ko: "우리 비행기는 12번 게이트에서 출발한다." },
+      { en: "The gate closes 20 minutes before departure.", ko: "탑승구는 출발 20분 전에 닫힌다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["Gate 12", "go to the gate", "the gate closes"],
+    mistake: "번호 앞에서는 대문자 + 숫자: Gate 12 (the 12 gate ✗).",
+    usage: "정원 대문도 gate입니다.",
+  },
+  {
+    id: "luggage", word: "luggage", ko: "짐, 수하물", ipa: "/ˈlʌɡɪdʒ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "How much luggage do you have?", ko: "짐이 얼마나 있으세요?" },
+      { en: "I lost one piece of luggage.", ko: "짐 하나를 잃어버렸다." },
+    ],
+    synonyms: ["baggage", "bags"], antonyms: [], collocations: ["check in luggage", "hand luggage", "a piece of luggage"],
+    mistake: "셀 수 없는 명사: two pieces of luggage / two bags (two luggages ✗).",
+    usage: "기내 반입 짐은 hand luggage / carry-on.",
+  },
+  {
+    id: "delay", word: "delay", ko: "지연; 지연시키다", ipa: "/dɪˈleɪ/", pos: "noun / verb", level: "A2",
+    examples: [
+      { en: "Our flight was delayed by two hours.", ko: "비행기가 두 시간 지연됐다." },
+      { en: "Sorry for the delay.", ko: "늦어져서 죄송합니다." },
+    ],
+    synonyms: ["hold-up"], antonyms: [], collocations: ["be delayed", "a long delay", "without delay"],
+    mistake: "비행기가 '지연되다'는 수동태 be delayed (The flight delayed ✗).",
+    usage: "취소는 be cancelled.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -36,6 +36,7 @@ const LABELS: Record<string, string> = {
   "pron:superlative-stress": "최상급 강세",
   "pron:silent-letters": "묵음",
   "pron:have-to-hafta": "have to 발음",
+  "pron:directions-stress": "길 안내 강세",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

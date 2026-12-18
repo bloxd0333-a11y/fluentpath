@@ -2267,6 +2267,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "긍정문은 must와 have to가 비슷하지만, 부정문은 mustn't(금지)와 don't have to(불필요)로 뜻이 완전히 갈립니다.",
     },
   },
+  {
+    id: "imperatives",
+    level: "A2",
+    title: "Imperatives",
+    titleKo: "명령문 (지시·안내·부탁)",
+    concept:
+      "명령문은 주어 You를 생략하고 동사원형으로 시작하는 문장입니다: Turn left. / Take the subway. / Wait here. 이름은 '명령문'이지만 실제로는 길 안내, 요리법, 사용 설명, 경고, 부탁 등 아주 다양한 상황에서 씁니다. 부정 명령은 Don't + 동사원형(Don't cross here.)이고, 함께 하자는 제안은 Let's + 동사원형(Let's take a taxi.)입니다. please를 붙이거나 억양을 부드럽게 하면 공손해지고, Always / Never를 앞에 두면 습관적인 지시가 됩니다.",
+    structure: {
+      formulas: [
+        "동사원형 + … (Go straight on.)",
+        "Don't + 동사원형 + … (Don't miss the turn.)",
+        "Please + 동사원형 / 동사원형 + …, please. (Please wait here.)",
+        "Let's (not) + 동사원형 (Let's walk. / Let's not take the bus.)",
+      ],
+      parts: [
+        { label: "동사원형", ko: "주어 You 생략, 문장 첫머리" },
+        { label: "Don't", ko: "부정 명령 (Not go ✗)" },
+        { label: "please", ko: "앞이나 뒤에 붙여 공손하게" },
+        { label: "Let's", ko: "Let us의 축약, 나를 포함한 제안" },
+      ],
+      wordOrder: "주어 없이 동사원형으로 시작합니다. 강조할 때 Do를 앞에 둘 수 있습니다: Do come in!(꼭 들어오세요) 길 안내에서는 순서대로 명령문을 나열하고 then, and으로 연결합니다.",
+    },
+    explanation: [
+      {
+        heading: "명령문은 무례하지 않다",
+        body:
+          "한국어 화자는 '명령문'이라는 이름 때문에 무례하게 들릴까 걱정하지만, 영어에서 명령문은 정보를 전달하는 가장 일반적인 방법입니다. 길을 알려 줄 때 'Go straight and turn right at the bank.', 요리법에서 'Boil the water. Add the noodles.', 공항 안내에서 'Show your boarding pass at the gate.'처럼 씁니다. 상대가 도움을 청한 상황에서 명령문은 전혀 무례하지 않고 오히려 간결하고 분명합니다. 다만 상대에게 무언가를 부탁할 때는 please를 붙이거나 Could you …?처럼 질문 형태로 바꾸면 더 공손합니다.",
+      },
+      {
+        heading: "Don't로 부정 명령",
+        body:
+          "하지 말라는 명령은 Don't + 동사원형입니다: 'Don't turn left here.', 'Don't forget your passport.', 'Don't worry!' 'Not go'나 'No turn' 같은 형태는 틀립니다. be 동사도 같은 규칙을 따릅니다: 'Be careful!', 'Don't be late!' 강한 금지나 일반 규칙은 Never를 쓸 수 있습니다: 'Never leave your bag alone at the airport.' 표지판에서는 짧게 No + 명사/-ing를 쓰기도 합니다: No entry, No parking. 하지만 말로 할 때는 Don't를 쓰세요.",
+      },
+      {
+        heading: "공손하게 만들기",
+        body:
+          "명령문에 please를 앞이나 뒤에 붙이면 공손해집니다: 'Please take a seat.', 'Wait here, please.' 뒤에 붙일 때는 쉼표를 찍고 끝을 살짝 올리면 부드럽게 들립니다. 낯선 사람에게 부탁할 때는 명령문보다 질문이 더 자연스럽습니다: 'Could you show me the way?', 'Can you tell me where the station is?' 반대로 친한 사람에게 강하게 권할 때는 Do를 앞에 둡니다: 'Do try the cake!'(꼭 먹어 봐) 'Just + 동사원형'은 '그냥 ~해'라는 편한 느낌입니다: 'Just follow the signs.'",
+      },
+      {
+        heading: "Let's: 함께 하자",
+        body:
+          "Let's + 동사원형은 나와 상대가 함께 하자는 제안입니다: 'Let's take the subway. It's faster.' 부정은 Let's not + 동사원형: 'Let's not walk. It's too far.' Let's 뒤에도 동사원형이 오며 to를 쓰지 않습니다(Let's to go ✗). 대답은 'OK, let's do that.' 'Good idea.' 또는 'Actually, I'd rather …'입니다. 길 찾기나 여행 계획에서 'Let's ask someone.', 'Let's check the map.'처럼 아주 자주 씁니다. 명령문과 Let's를 구별하면 '너 혼자 해'와 '같이 하자'를 정확히 표현할 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "Go straight on and turn left at the lights.", ko: "쭉 가다가 신호등에서 왼쪽으로 도세요.", note: "길 안내." },
+      { en: "Don't cross the road here.", ko: "여기서 길을 건너지 마세요.", note: "부정 명령." },
+      { en: "Please show your passport.", ko: "여권을 보여 주세요.", note: "공손한 요청." },
+      { en: "Be careful. The floor is wet.", ko: "조심하세요. 바닥이 젖었어요.", note: "be 명령문." },
+      { en: "Let's take a taxi. It's raining.", ko: "택시 타자. 비 온다.", note: "함께 하자는 제안." },
+      { en: "Never leave your bag alone.", ko: "가방을 절대 혼자 두지 마세요.", note: "Never로 강한 금지." },
+    ],
+    mistakes: [
+      { wrong: "You turn left at the bank.", right: "Turn left at the bank.", why: "명령문은 주어 없이 동사원형으로 시작합니다." },
+      { wrong: "Not cross the street here.", right: "Don't cross the street here.", why: "부정 명령은 Don't." },
+      { wrong: "Don't be worry.", right: "Don't worry.", why: "worry는 동사라 be가 필요 없습니다." },
+      { wrong: "Let's to go by bus.", right: "Let's go by bus.", why: "Let's 뒤에 to를 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "명령문 vs Let's",
+      headers: ["명령문 (너에게)", "Let's (우리 함께)"],
+      rows: [
+        { a: "Take the subway.", b: "Let's take the subway." },
+        { a: "Don't walk. It's far.", b: "Let's not walk. It's far." },
+        { a: "말하는 사람은 하지 않음", b: "말하는 사람도 함께 함" },
+      ],
+      summary: "동사원형으로 시작하면 상대에게 하는 지시, Let's로 시작하면 함께 하자는 제안입니다.",
+    },
+  },
+  {
+    id: "sequencing-directions",
+    level: "A2",
+    title: "Sequencing directions",
+    titleKo: "순서대로 안내하기",
+    concept:
+      "길이나 방법을 안내할 때는 단계를 순서대로 연결하는 표현이 필요합니다. First(먼저), Then / Next(그다음), After that(그 후에), Finally(마지막으로)로 단계를 나누고, until(~까지), when(~하면), as soon as(~하자마자)로 조건을 붙입니다: Go straight until you see the post office. When you get to the corner, turn right. 위치를 확인시키는 You'll see …(~이 보일 거예요), It's on your left(왼쪽에 있어요)도 길 안내의 핵심 표현입니다.",
+    structure: {
+      formulas: [
+        "First, … Then … After that, … Finally, … (단계 연결)",
+        "Go along … until you + 동사 (Go along this road until you reach the bridge.)",
+        "When you get to …, turn left / right. (When you get to the lights, turn left.)",
+        "You'll see … / It's on your left / right. (You'll see a big park. The station is on your right.)",
+      ],
+      parts: [
+        { label: "First / Then / Finally", ko: "단계 순서" },
+        { label: "until", ko: "~할 때까지 계속" },
+        { label: "when you get to", ko: "~에 도착하면" },
+        { label: "You'll see / on your left", ko: "목적지 확인" },
+      ],
+      wordOrder: "until, when 뒤에는 미래의 일이라도 현재시제를 씁니다: When you get to the bank (When you will get ✗). 시간 표현이 앞에 오면 쉼표를 찍습니다.",
+    },
+    explanation: [
+      {
+        heading: "단계 나누기: First, Then, After that, Finally",
+        body:
+          "긴 안내를 한꺼번에 말하면 듣는 사람이 기억하기 어렵습니다. 그래서 First, Then, After that, Finally로 단계를 나눕니다. 'First, take Line 2 to City Hall. Then change to Line 1. After that, get off at Jonggak. Finally, take exit 3.' Then 뒤에는 보통 쉼표를 찍지 않고, First, After that, Finally 뒤에는 쉼표를 찍는 경우가 많습니다. Next도 Then과 같은 뜻입니다. 이 표현들은 길 안내뿐 아니라 요리법, 앱 사용법, 업무 설명에서도 그대로 쓸 수 있어서 활용도가 매우 높습니다.",
+      },
+      {
+        heading: "until과 when으로 조건 붙이기",
+        body:
+          "'Go straight until you see a big church.'는 '큰 교회가 보일 때까지 직진하세요'라는 뜻으로, 언제 멈춰야 할지 알려 줍니다. 'When you get to the lights, turn left.'는 '신호등에 도착하면 왼쪽으로 도세요'입니다. 중요한 문법 규칙은 until, when, as soon as 뒤에는 미래의 일이라도 현재시제를 쓴다는 것입니다: 'When you arrive, call me.'(When you will arrive ✗) 한국어 '~하면, ~할 때까지'를 영어로 옮길 때 will을 넣고 싶어지지만, 시간 접속사 뒤에는 현재형이 원칙입니다.",
+      },
+      {
+        heading: "목적지 확인 표현",
+        body:
+          "안내의 마지막에는 목적지가 어디에 있는지 분명히 알려 줍니다. 'You'll see the museum on your left.'(왼쪽에 박물관이 보일 거예요), 'It's opposite the bank.'(은행 맞은편에 있어요), 'It's next to a convenience store.', 'You can't miss it.'(쉽게 찾을 수 있어요) on your left / right는 듣는 사람 기준의 방향이라 'on the left'보다 분명합니다. 'It's about five minutes on foot.'(걸어서 5분쯤)처럼 거리와 시간을 덧붙이면 더 친절한 안내가 됩니다.",
+      },
+      {
+        heading: "확인하고 되묻기",
+        body:
+          "안내를 들은 사람은 정확히 이해했는지 확인하는 것이 좋습니다. 'So, I go straight, then turn right at the bank?'처럼 평서문에 끝을 올려 되묻거나, 'Sorry, could you say that again?', 'Is it far from here?', 'How long does it take?'라고 묻습니다. 안내하는 사람도 'Is that clear?', 'Got it?'으로 확인할 수 있습니다. 이렇게 순서 표현과 확인 질문을 함께 쓰면 길 찾기 대화가 훨씬 매끄러워집니다. 실제 여행에서 가장 자주 쓰게 될 대화 패턴입니다.",
+      },
+    ],
+    examples: [
+      { en: "First, go out of the station from exit 5.", ko: "먼저 5번 출구로 역을 나가세요.", note: "첫 단계." },
+      { en: "Then walk along the river for about 200 metres.", ko: "그다음 강을 따라 200미터쯤 걸으세요.", note: "Then." },
+      { en: "Go straight until you see a big bookshop.", ko: "큰 서점이 보일 때까지 직진하세요.", note: "until + 현재." },
+      { en: "When you get to the crossroads, turn right.", ko: "사거리에 도착하면 오른쪽으로 도세요.", note: "when + 현재." },
+      { en: "Finally, the café is on your left.", ko: "마지막으로, 카페는 왼쪽에 있어요.", note: "목적지." },
+      { en: "It takes about ten minutes. You can't miss it.", ko: "10분쯤 걸려요. 쉽게 찾을 거예요.", note: "확인 표현." },
+    ],
+    mistakes: [
+      { wrong: "When you will get to the bank, turn left.", right: "When you get to the bank, turn left.", why: "when 뒤에는 현재시제." },
+      { wrong: "Go straight until you will see a church.", right: "Go straight until you see a church.", why: "until 뒤에도 현재시제." },
+      { wrong: "The station is in your right.", right: "The station is on your right.", why: "방향은 on your right." },
+      { wrong: "At finally, turn left.", right: "Finally, turn left.", why: "Finally 앞에 전치사가 필요 없습니다." },
+    ],
+    comparison: {
+      title: "until vs when",
+      headers: ["until (~까지 계속)", "when (~하면 그때)"],
+      rows: [
+        { a: "Walk until you see the bridge.", b: "When you see the bridge, turn left." },
+        { a: "행동을 계속하는 끝 지점", b: "새 행동을 시작하는 시점" },
+        { a: "뒤에 현재시제", b: "뒤에 현재시제" },
+      ],
+      summary: "until은 '거기까지 계속 가', when은 '거기 도착하면 다음 행동을 해'라는 뜻입니다. 둘 다 뒤에는 현재시제를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
