@@ -335,6 +335,142 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "긍정문에서만 형태가 다르고, 부정문·의문문에서는 규칙·불규칙 상관없이 did + 동사원형입니다.",
     },
   },
+  {
+    id: "have-has",
+    level: "A1",
+    title: "have and has",
+    titleKo: "have와 has (가지고 있다)",
+    concept:
+      "have는 '가지고 있다, 있다'라는 뜻으로 소유·가족·특징을 말할 때 씁니다. 한국어에서는 '나는 오빠가 있다', '그녀는 머리가 길다'처럼 '있다'나 형용사로 말하는 내용을 영어는 have 한 단어로 표현합니다. 주어가 he, she, it이면 has로 바뀝니다.",
+    structure: {
+      formulas: [
+        "I / you / we / they + have (I have a sister.)",
+        "he / she / it + has (She has two brothers.)",
+        "부정: 주어 + don't / doesn't + have",
+        "의문: Do / Does + 주어 + have ~?",
+      ],
+      parts: [
+        { label: "Subject (주어)", ko: "가지고 있는 사람" },
+        { label: "have / has", ko: "3인칭 단수만 has" },
+        { label: "Object (목적어)", ko: "가족, 물건, 신체 특징: a brother, a car, long hair" },
+      ],
+      wordOrder: "have 뒤에는 가진 대상이 바로 옵니다. 수량은 명사 앞에: I have two cats. / She has a big family.",
+    },
+    explanation: [
+      {
+        heading: "언제 쓰나요?",
+        body:
+          "have는 세 가지 경우에 특히 많이 씁니다. 첫째, 가족과 사람 관계입니다(I have two brothers. 나는 남자 형제가 둘 있다). 둘째, 물건 소유입니다(We have a small car.). 셋째, 외모와 특징입니다(She has long hair and brown eyes.). 한국어 '~이 있다'를 영어로 옮길 때 There is를 떠올리기 쉽지만, 사람이 무언가를 '가지고' 있으면 have를 씁니다. 'There is a brother to me'가 아니라 'I have a brother'입니다.",
+      },
+      {
+        heading: "has는 3인칭 단수에만",
+        body:
+          "have는 현재시제 동사이므로 3인칭 단수 주어(he, she, it, my mom, Jimin)에서 형태가 바뀝니다. 그런데 haves가 아니라 has라는 특별한 형태가 됩니다. 다른 동사의 -s 규칙과 같은 원리이지만 모양만 불규칙합니다. 'My father have a car'는 아주 흔한 실수입니다. 주어가 한 사람(또는 하나)이고 I나 you가 아니면 has라고 기억하세요.",
+      },
+      {
+        heading: "부정문과 의문문",
+        body:
+          "have는 일반동사라서 부정문과 의문문에 do/does를 씁니다. 'I don't have a car.', 'Does she have any children?'처럼 말합니다. 이때 does가 3인칭 표시를 가져가므로 has가 아니라 원형 have를 씁니다. 'Does she has…?'는 틀립니다. 짧은 대답은 'Yes, I do. / No, she doesn't.'입니다. 영국 영어에서는 have got(I've got a sister)도 자주 쓰는데, 뜻은 같습니다.",
+      },
+      {
+        heading: "have의 다른 뜻",
+        body:
+          "have는 소유 말고도 '먹다, 마시다, 경험하다'의 뜻으로 아주 자주 쓰입니다: have breakfast(아침을 먹다), have coffee(커피를 마시다), have a good time(즐거운 시간을 보내다), have a cold(감기에 걸리다). 이런 표현은 동작을 나타내므로 진행형도 가능합니다(I'm having lunch.). 하지만 '가지고 있다'는 뜻일 때는 상태이므로 진행형을 쓰지 않습니다: I'm having a brother ✗.",
+      },
+    ],
+    examples: [
+      { en: "I have one older sister.", ko: "나는 언니(누나)가 한 명 있다.", note: "가족 관계를 have로 말합니다." },
+      { en: "My grandfather has a farm in Icheon.", ko: "우리 할아버지는 이천에 농장을 가지고 계신다.", note: "3인칭 단수 주어 → has." },
+      { en: "She has short hair and glasses.", ko: "그녀는 머리가 짧고 안경을 썼다.", note: "외모 특징도 have로 표현합니다." },
+      { en: "We don't have a pet.", ko: "우리는 반려동물이 없다.", note: "부정문은 don't have." },
+      { en: "Does your brother have a girlfriend?", ko: "네 남동생 여자 친구 있어?", note: "Does 뒤에는 원형 have." },
+      { en: "They have three children.", ko: "그들은 아이가 셋이다.", note: "복수 주어 → have." },
+    ],
+    mistakes: [
+      { wrong: "My mother have a car.", right: "My mother has a car.", why: "3인칭 단수 주어에는 has를 씁니다." },
+      { wrong: "Does he has a sister?", right: "Does he have a sister?", why: "does 뒤에는 동사원형 have." },
+      { wrong: "I'm having two brothers.", right: "I have two brothers.", why: "소유·관계의 have는 진행형으로 쓰지 않습니다." },
+      { wrong: "I haven't a car.", right: "I don't have a car.", why: "현대 영어에서 소유의 have 부정은 don't have가 일반적입니다." },
+    ],
+    comparison: {
+      title: "have vs There is",
+      headers: ["have (누가 가지고 있다)", "There is / are (어디에 있다)"],
+      rows: [
+        { a: "I have a dog.", b: "There is a dog in the park." },
+        { a: "She has a lot of books.", b: "There are a lot of books on the shelf." },
+        { a: "주어 = 가진 사람", b: "주어 자리에 there, 장소 표현이 함께 옴" },
+      ],
+      summary: "'누가' 가졌는지 말하면 have, '어디에' 있는지 말하면 There is/are입니다.",
+    },
+  },
+  {
+    id: "possessives",
+    level: "A1",
+    title: "Possessives: my, his, 's",
+    titleKo: "소유격 (my, his, 's)",
+    concept:
+      "소유격은 '누구의' 것인지 나타내는 말입니다. 한국어는 '나의, 그의, 민수의'처럼 '의'를 붙이지만, 영어는 대명사마다 정해진 소유격(my, your, his, her, its, our, their)이 있고, 사람 이름이나 명사에는 's를 붙입니다(Minsu's bag).",
+    structure: {
+      formulas: [
+        "소유격 대명사 + 명사: my mother, their house",
+        "명사 + 's + 명사: my sister's room",
+        "복수 명사(-s) + ' : my parents' car",
+      ],
+      parts: [
+        { label: "Possessive (소유격)", ko: "my, your, his, her, its, our, their" },
+        { label: "'s", ko: "사람·동물 이름이나 명사 뒤에 붙임" },
+        { label: "Noun (명사)", ko: "소유되는 대상. 소유격 뒤에는 a/the를 쓰지 않음" },
+      ],
+      wordOrder: "소유하는 사람이 먼저, 소유되는 대상이 나중입니다: Jimin's phone(지민의 폰). 한국어 어순과 같아서 쉽습니다.",
+    },
+    explanation: [
+      {
+        heading: "인칭별 소유격",
+        body:
+          "소유격은 주어 대명사와 짝으로 외우면 쉽습니다. I → my, you → your, he → his, she → her, it → its, we → our, they → their. 소유격 뒤에는 반드시 명사가 옵니다: my brother, her job, their kids. 소유격이 이미 '누구의 것'인지 정해 주므로 a나 the를 함께 쓰지 않습니다. 'the my brother'나 'a his friend'는 틀린 표현입니다. '내 친구 중 한 명'은 'a friend of mine' 또는 'one of my friends'라고 합니다.",
+      },
+      {
+        heading: "his와 her 구별",
+        body:
+          "한국어에서는 '그의', '그녀의'를 자주 생략하거나 '자기'라고 말하기 때문에 his와 her를 헷갈리는 실수가 많습니다. 영어에서는 소유하는 사람의 성별에 맞춰야 합니다. 'Minho loves her mother'라고 하면 민호가 아니라 다른 여성의 어머니를 사랑한다는 뜻이 됩니다. 민호 자신의 어머니라면 'Minho loves his mother'입니다. 소유되는 대상(mother)이 아니라 소유하는 사람(Minho)을 보고 고르세요.",
+      },
+      {
+        heading: "'s 와 s' 쓰는 법",
+        body:
+          "사람 이름이나 명사에는 's를 붙여 소유를 나타냅니다: Jisoo's bag, my dad's car, the teacher's desk. 이미 -s로 끝나는 복수 명사에는 아포스트로피(')만 붙입니다: my parents' house(부모님의 집), the students' books. 반대로 -s로 끝나지 않는 복수 명사는 's를 씁니다: the children's toys. 발음은 복수형 -s와 같습니다(/s/, /z/, /ɪz/). its(그것의)에는 아포스트로피가 없다는 점도 주의하세요. it's는 it is의 줄임말입니다.",
+      },
+      {
+        heading: "사물에는 of를 쓰기도 합니다",
+        body:
+          "사람과 동물에는 's를 주로 쓰지만, 사물의 부분을 말할 때는 of를 쓰는 것이 자연스럽습니다: the end of the movie(영화의 끝), the name of the street(거리의 이름). 'the movie's end'도 가능은 하지만 덜 흔합니다. 반대로 사람에게 of를 쓰면 어색합니다: the car of my father보다 my father's car가 자연스럽습니다. 초급 단계에서는 '사람·동물 → 's, 사물 → of'로 기억하면 충분합니다.",
+      },
+    ],
+    examples: [
+      { en: "This is my brother. His name is Junho.", ko: "이쪽은 우리 형이에요. 이름은 준호예요.", note: "남성인 brother의 이름 → His." },
+      { en: "Her parents live in Gwangju.", ko: "그녀의 부모님은 광주에 사신다.", note: "소유하는 사람이 여성 → Her." },
+      { en: "That's my sister's room.", ko: "저기가 우리 언니 방이에요.", note: "명사 + 's." },
+      { en: "My parents' house is near the river.", ko: "부모님 집은 강 근처에 있다.", note: "-s로 끝나는 복수 → ' 만 붙임." },
+      { en: "The dog is wagging its tail.", ko: "개가 꼬리를 흔들고 있다.", note: "its에는 아포스트로피가 없습니다." },
+      { en: "Our kids go to the same school.", ko: "우리 아이들은 같은 학교에 다닌다.", note: "we → our." },
+    ],
+    mistakes: [
+      { wrong: "Minho called her mother.", right: "Minho called his mother.", why: "소유하는 사람(Minho)이 남성이므로 his." },
+      { wrong: "This is the my car.", right: "This is my car.", why: "소유격 앞에 the/a를 쓰지 않습니다." },
+      { wrong: "The dog wagged it's tail.", right: "The dog wagged its tail.", why: "it's = it is. 소유격은 its." },
+      { wrong: "My parent's house is big.", right: "My parents' house is big.", why: "부모님 두 분이면 복수 parents + '." },
+    ],
+    comparison: {
+      title: "주격 대명사 vs 소유격",
+      headers: ["주격 (~는)", "소유격 (~의)"],
+      rows: [
+        { a: "I / you", b: "my / your" },
+        { a: "he / she / it", b: "his / her / its" },
+        { a: "we / they", b: "our / their" },
+        { a: "Jisoo", b: "Jisoo's" },
+      ],
+      summary: "주어 자리에는 주격, 명사 앞 '누구의' 자리에는 소유격을 씁니다. they're / their / there는 발음이 같으니 철자로 구별하세요.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

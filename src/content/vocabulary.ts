@@ -451,6 +451,127 @@ export const vocabulary: VocabEntry[] = [
     mistake: "돈을 내고 빌리는 것은 rent, 무료로 빌리는 것은 borrow입니다: I borrowed a car from the company(렌터카) ✗ → I rented a car ✓.",
     usage: "영국에서는 차·자전거를 빌릴 때 hire도 씁니다: hire a car.",
   },
+  // ── A1 · Unit 3: Family and people ─────────────────────────────────────
+  {
+    id: "parents", word: "parents", ko: "부모님", ipa: "/ˈperənts/", pos: "noun (plural)", level: "A1",
+    examples: [
+      { en: "My parents live in Suwon.", ko: "우리 부모님은 수원에 사신다." },
+      { en: "I call my parents every Sunday.", ko: "나는 일요일마다 부모님께 전화한다." },
+    ],
+    synonyms: ["mom and dad", "mother and father"], antonyms: ["children"], collocations: ["my parents", "live with my parents", "parents' house"],
+    mistake: "'부모님 집'은 parents' house(아포스트로피가 s 뒤)입니다. parent's는 부모 한 분입니다.",
+    usage: "한 분을 말할 때는 parent(a single parent = 한부모). 대화에서는 my mom and dad도 자주 씁니다.",
+  },
+  {
+    id: "sibling", word: "sibling", ko: "형제자매", ipa: "/ˈsɪblɪŋ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Do you have any siblings?", ko: "형제자매 있어요?" },
+      { en: "I have two siblings, a brother and a sister.", ko: "형제자매가 둘 있어요, 남자 하나 여자 하나." },
+    ],
+    synonyms: ["brother or sister"], antonyms: ["only child"], collocations: ["older sibling", "younger sibling", "an only child (외동)"],
+    mistake: "영어에는 '형, 오빠, 언니, 누나' 구별이 없습니다. older brother / older sister로 말합니다.",
+    usage: "질문할 때 특히 유용합니다: Do you have any siblings? 형제자매가 없으면 I'm an only child.",
+  },
+  {
+    id: "cousin", word: "cousin", ko: "사촌", ipa: "/ˈkʌzn/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My cousin is the same age as me.", ko: "내 사촌은 나랑 동갑이다." },
+      { en: "We have a lot of cousins.", ko: "우리는 사촌이 많다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["first cousin", "my cousin's wedding"],
+    mistake: "발음은 [커즌] /ˈkʌzn/입니다. 철자 ou를 [쿠]로 읽지 마세요.",
+    usage: "영어 cousin은 성별과 친가·외가 구별이 없습니다. 필요하면 'my cousin on my mom's side'라고 합니다.",
+  },
+  {
+    id: "aunt", word: "aunt", ko: "이모, 고모, 숙모", ipa: "/ænt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My aunt is a nurse.", ko: "우리 이모는 간호사다." },
+      { en: "We visited Aunt Mira on Chuseok.", ko: "우리는 추석에 미라 고모를 찾아뵀다." },
+    ],
+    synonyms: ["auntie (친근)"], antonyms: ["uncle"], collocations: ["my aunt and uncle", "Aunt + 이름"],
+    mistake: "aunt는 이모·고모·숙모를 모두 포함합니다. 구별하려면 my mom's sister(이모)처럼 설명합니다.",
+    usage: "미국식은 /ænt/(앤트), 영국식은 /ɑːnt/(안트). 이름 앞 호칭으로 쓸 때는 대문자: Aunt Mira.",
+  },
+  {
+    id: "uncle", word: "uncle", ko: "삼촌, 외삼촌, 이모부, 고모부", ipa: "/ˈʌŋkl/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My uncle has a restaurant in Busan.", ko: "우리 삼촌은 부산에서 식당을 하신다." },
+      { en: "Uncle Tom taught me to swim.", ko: "톰 삼촌이 수영을 가르쳐 주셨다." },
+    ],
+    synonyms: [], antonyms: ["aunt"], collocations: ["my uncle's house", "Uncle + 이름"],
+    mistake: "한국어처럼 '아저씨'라는 뜻으로 모르는 사람에게 uncle이라고 부르지 않습니다.",
+    usage: "아버지·어머니의 남자 형제, 그리고 이모·고모의 남편 모두 uncle입니다.",
+  },
+  {
+    id: "grandparents", word: "grandparents", ko: "조부모님", ipa: "/ˈɡrænperənts/", pos: "noun (plural)", level: "A1",
+    examples: [
+      { en: "My grandparents live in the countryside.", ko: "우리 조부모님은 시골에 사신다." },
+      { en: "I visit my grandparents twice a year.", ko: "나는 일 년에 두 번 조부모님을 찾아뵌다." },
+    ],
+    synonyms: [], antonyms: ["grandchildren"], collocations: ["grandmother / grandfather", "grandma / grandpa (친근)"],
+    mistake: "발음할 때 d는 거의 소리 나지 않습니다: [그랜페어런츠].",
+    usage: "친가·외가 구별 없이 grandmother, grandfather를 씁니다. 필요하면 my mom's parents라고 합니다.",
+  },
+  {
+    id: "tall", word: "tall", ko: "키가 큰, 높은", ipa: "/tɔːl/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "My brother is very tall.", ko: "우리 오빠는 키가 아주 크다." },
+      { en: "How tall are you?", ko: "키가 얼마예요?" },
+    ],
+    synonyms: [], antonyms: ["short"], collocations: ["tall and thin", "a tall building", "180 centimetres tall"],
+    mistake: "사람의 키에는 big이 아니라 tall을 씁니다: He is big은 '덩치가 크다'는 뜻입니다.",
+    usage: "키를 말할 때: I'm 170 centimetres tall. / How tall is she?",
+  },
+  {
+    id: "young", word: "young", ko: "젊은, 어린", ipa: "/jʌŋ/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "My mother looks young for her age.", ko: "우리 엄마는 나이에 비해 젊어 보이신다." },
+      { en: "She has a young son.", ko: "그녀에게는 어린 아들이 있다." },
+    ],
+    synonyms: ["little (어린)"], antonyms: ["old"], collocations: ["young people", "look young", "when I was young"],
+    mistake: "동생은 young brother가 아니라 younger brother(비교급)라고 합니다.",
+    usage: "the young은 '젊은이들'이라는 뜻입니다. 비교급 younger, 최상급 youngest.",
+  },
+  {
+    id: "kind", word: "kind", ko: "친절한, 다정한; 종류", ipa: "/kaɪnd/", pos: "adjective / noun", level: "A1",
+    examples: [
+      { en: "My grandmother is very kind.", ko: "우리 할머니는 정말 다정하시다." },
+      { en: "It's kind of you to help.", ko: "도와주시다니 친절하시네요." },
+    ],
+    synonyms: ["nice", "friendly"], antonyms: ["unkind", "mean"], collocations: ["kind to someone", "It's kind of you", "what kind of (어떤 종류의)"],
+    mistake: "'~에게 친절하다'는 kind to입니다: kind for me ✗ → kind to me ✓.",
+    usage: "명사로는 '종류'입니다: What kind of music do you like? 문맥으로 구별합니다.",
+  },
+  {
+    id: "funny", word: "funny", ko: "웃긴, 재미있는", ipa: "/ˈfʌni/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "My dad is really funny.", ko: "우리 아빠는 정말 웃기시다." },
+      { en: "That's a funny story.", ko: "그거 웃긴 이야기다." },
+    ],
+    synonyms: ["humorous"], antonyms: ["serious"], collocations: ["a funny story", "really funny", "funny-looking"],
+    mistake: "'재미있는(흥미로운)'은 interesting, '재미있는 시간'은 fun입니다: The class was funny는 '수업이 우스꽝스러웠다'로 들립니다.",
+    usage: "funny는 웃음을 주는 것, fun은 즐거운 것, interesting은 흥미로운 것입니다.",
+  },
+  {
+    id: "quiet", word: "quiet", ko: "조용한, 말수가 적은", ipa: "/ˈkwaɪət/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "My sister is quiet, but she's very smart.", ko: "우리 언니는 조용하지만 아주 똑똑하다." },
+      { en: "Please be quiet in the library.", ko: "도서관에서는 조용히 해 주세요." },
+    ],
+    synonyms: ["shy", "calm"], antonyms: ["loud", "talkative"], collocations: ["a quiet person", "a quiet street", "keep quiet"],
+    mistake: "quite(꽤)와 철자를 혼동하지 마세요: quiet /ˈkwaɪət/ 두 음절, quite /kwaɪt/ 한 음절.",
+    usage: "사람에게 쓰면 '말수가 적은', 장소에 쓰면 '조용한'입니다.",
+  },
+  {
+    id: "hair", word: "hair", ko: "머리카락, 털", ipa: "/her/", pos: "noun", level: "A1",
+    examples: [
+      { en: "She has long black hair.", ko: "그녀는 머리가 길고 검다." },
+      { en: "He has short curly hair.", ko: "그는 짧은 곱슬머리다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["long / short hair", "curly / straight hair", "dye my hair", "get a haircut"],
+    mistake: "머리카락 전체는 셀 수 없는 명사입니다: She has long hairs ✗ → long hair ✓. 한 가닥만 a hair.",
+    usage: "형용사 순서: 길이 → 모양 → 색: long straight brown hair.",
+  },
 ];
 
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -86,6 +86,14 @@ describe("content quality", () => {
       }
     }
   });
+  it("no exercise marks a correct option as wrong", () => {
+    for (const l of lessons)
+      for (const ex of l.exercises)
+        if (ex.type === "mcq" || ex.type === "read")
+          ex.options.forEach((o, i) => {
+            if (i !== ex.answer) expect(o.why, ex.id).not.toMatch(/틀린 (것|문장)은 아니지만|맞는 문장입니다/);
+          });
+  });
   it("each level has 10 units", () => {
     for (const c of courses) expect(c.units.length).toBeGreaterThanOrEqual(10);
   });

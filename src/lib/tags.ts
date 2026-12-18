@@ -16,6 +16,7 @@ const LABELS: Record<string, string> = {
   "grammar:did": "did 부정문·의문문",
   "grammar:subject-questions": "주어를 묻는 의문문 (Who took…?)",
   "pron:past-vowels": "과거형 모음 변화 발음",
+  "pron:v-b": "/v/ · /b/ 발음",
   "grammar:been-gone": "been to vs gone to",
   "grammar:past-participle": "과거분사 형태",
   "grammar:since-for": "since vs for",

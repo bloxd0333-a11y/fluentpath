@@ -134,6 +134,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "said", ipa: "/sed/", ko: "말했다 (say)" },
     ],
   },
+  {
+    id: "v-vs-b",
+    level: "A1",
+    title: "/v/ and /b/",
+    titleKo: "/v/ 와 /b/ 구별하기",
+    sounds: [
+      { symbol: "/v/", label: "very, vest, have" },
+      { symbol: "/b/", label: "berry, best, cab" },
+    ],
+    mouth:
+      "/b/는 두 입술을 꽉 붙였다가 한 번에 터뜨리는 소리입니다(한국어 'ㅂ'과 비슷). /v/는 입술끼리 붙이지 않습니다. 윗니를 아랫입술 안쪽에 가볍게 올려놓고, 그 틈으로 공기를 계속 흘려보내며 목을 울립니다. /f/와 입 모양이 같고 성대 울림만 더한 소리입니다. 그래서 /v/는 길게 늘일 수 있지만(vvvv), /b/는 늘일 수 없습니다.",
+    voicing: "/v/와 /b/ 모두 유성음입니다. /v/를 낼 때 아랫입술이 간지러울 정도로 떨리면 제대로 내고 있는 것입니다.",
+    koreanDifficulty:
+      "한국어에는 /v/ 소리가 없어서 very를 [베리], video를 [비디오]처럼 'ㅂ'으로 발음하기 쉽습니다. 이렇게 하면 very가 berry(베리 열매)로, vest가 best로 들립니다. 또 단어 끝의 /v/(have, five, love)를 생략하거나 [브]처럼 모음을 붙여 '해브', '파이브'로 발음하는 경향이 있는데, 끝의 /v/는 입술에 윗니를 댄 채 짧게 울리기만 하고 '으' 모음을 붙이지 않습니다.",
+    stress: "강세 음절의 /v/는 더 분명하게 냅니다: VI-de-o, in-VITE, e-LE-ven.",
+    linking: "단어 끝 /v/는 뒤 모음과 이어집니다: have a → [해버], five eggs → [파이베그즈]. 이때도 입술을 붙이지 않아야 have a가 'ha-ba'로 들리지 않습니다.",
+    intonation: "가족을 소개할 때 'I have…'의 have는 약하게, 뒤의 명사(two brothers)를 강하고 높게 말합니다: I have ↘ TWO BROTHers.",
+    examples: [
+      { word: "very", ipa: "/ˈveri/", ko: "매우" },
+      { word: "berry", ipa: "/ˈberi/", ko: "베리 (열매)" },
+      { word: "vest", ipa: "/vest/", ko: "조끼" },
+      { word: "best", ipa: "/best/", ko: "최고의" },
+      { word: "van", ipa: "/væn/", ko: "승합차" },
+      { word: "ban", ipa: "/bæn/", ko: "금지하다" },
+      { word: "vote", ipa: "/voʊt/", ko: "투표하다" },
+      { word: "boat", ipa: "/boʊt/", ko: "배" },
+      { word: "have", ipa: "/hæv/", ko: "가지다" },
+      { word: "five", ipa: "/faɪv/", ko: "다섯" },
+      { word: "love", ipa: "/lʌv/", ko: "사랑하다" },
+      { word: "television", ipa: "/ˈtelɪvɪʒn/", ko: "텔레비전" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
