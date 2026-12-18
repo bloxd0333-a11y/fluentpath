@@ -18,6 +18,7 @@ const LABELS: Record<string, string> = {
   "pron:past-vowels": "과거형 모음 변화 발음",
   "pron:v-b": "/v/ · /b/ 발음",
   "pron:i-ee": "/ɪ/ · /iː/ 발음",
+  "pron:plural-s": "복수형 -s 발음",
   "grammar:been-gone": "been to vs gone to",
   "grammar:past-participle": "과거분사 형태",
   "grammar:since-for": "since vs for",

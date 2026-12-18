@@ -607,6 +607,74 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "긍정·권유·부탁은 some, 부정·일반 질문은 any. no는 not any와 같은 뜻입니다.",
     },
   },
+  {
+    id: "there-is-are",
+    level: "A1",
+    title: "There is / There are",
+    titleKo: "There is / There are (~이 있다)",
+    concept:
+      "There is / There are는 어떤 장소에 무엇이 '있다, 존재한다'고 처음 알려 줄 때 쓰는 구문입니다. 한국어 '우리 동네에 큰 공원이 있다'를 영어로는 'There is a big park in my neighbourhood.'라고 합니다. 여기서 there는 '거기'라는 뜻이 아니라 문장을 시작하는 형식상의 주어입니다.",
+    structure: {
+      formulas: [
+        "There is (There's) + a/an + 단수 명사 + 장소",
+        "There is + 셀 수 없는 명사 + 장소 (There's some water.)",
+        "There are + 복수 명사 + 장소 (There are two banks.)",
+        "부정: There isn't / There aren't · 의문: Is there…? / Are there…?",
+      ],
+      parts: [
+        { label: "There", ko: "형식상 주어 (뜻 없음)" },
+        { label: "is / are", ko: "뒤에 오는 명사의 수에 맞춤" },
+        { label: "Noun + Place", ko: "있는 것 + 장소 (in, on, near, next to …)" },
+      ],
+      wordOrder: "'There + be + 무엇 + 어디에' 순서입니다. 한국어(어디에 무엇이 있다)와 반대로, 장소는 보통 문장 끝에 옵니다.",
+    },
+    explanation: [
+      {
+        heading: "언제 쓰나요?",
+        body:
+          "There is/are는 듣는 사람이 아직 모르는 것을 처음 소개할 때 씁니다. 동네 소개(There's a bakery on my street.), 방 묘사(There are two windows in my room.), 길 안내(There's a bank next to the station.)처럼 장소를 설명할 때 거의 빠지지 않습니다. 이미 서로 아는 특정한 대상이라면 There is를 쓰지 않고 그 대상을 주어로 씁니다. 'The bank is next to the station.'(그 은행은 역 옆에 있다)처럼요. 그래서 There is 뒤에는 보통 a/an, some, 숫자 같은 '처음 소개하는' 표현이 오고, the는 잘 오지 않습니다.",
+      },
+      {
+        heading: "is와 are 고르기",
+        body:
+          "be동사는 There가 아니라 뒤에 오는 명사에 맞춥니다. 단수 명사나 셀 수 없는 명사면 is, 복수 명사면 are입니다: There is a café. / There is some coffee. / There are three cafés. 여러 개를 나열할 때는 바로 뒤 첫 번째 명사에 맞추는 것이 일반적입니다: There is a sofa and two chairs. 구어에서는 복수 명사 앞에서도 There's를 쓰는 사람이 많지만, 글과 시험에서는 are가 정확합니다.",
+      },
+      {
+        heading: "부정문과 의문문",
+        body:
+          "부정문은 be동사 뒤에 not을 붙입니다: There isn't a gym near here. / There aren't any buses after midnight. 복수·셀 수 없는 명사의 부정에는 보통 any를 함께 씁니다. 'There is no…'도 같은 뜻입니다. 의문문은 be동사를 there 앞으로 옮깁니다: Is there a pharmacy near here? / Are there any good restaurants? 짧은 대답은 'Yes, there is. / No, there aren't.'처럼 there를 그대로 씁니다. 'Yes, it is'라고 대답하지 않도록 주의하세요.",
+      },
+      {
+        heading: "have와 헷갈리지 않기",
+        body:
+          "한국어 '있다'는 소유(나는 차가 있다)와 존재(공원에 벤치가 있다)를 모두 나타냅니다. 영어는 둘을 구별합니다. 사람이 가지고 있으면 have, 장소에 존재하면 There is/are입니다. 'My town has a big park'와 'There is a big park in my town'은 둘 다 맞지만, 앞 문장은 town을 주어로, 뒤 문장은 공원의 존재를 소개합니다. 반면 'In my room has a desk'처럼 장소를 주어 자리에 두고 has를 쓰는 것은 틀립니다. 장소 표현(in my room)으로 시작하고 싶다면 'In my room, there is a desk.'라고 합니다.",
+      },
+    ],
+    examples: [
+      { en: "There's a convenience store on the corner.", ko: "모퉁이에 편의점이 있다.", note: "단수 명사를 처음 소개 → There's a …" },
+      { en: "There are two parks near my apartment.", ko: "우리 아파트 근처에 공원이 두 개 있다.", note: "복수 → There are." },
+      { en: "There isn't a subway station in my town.", ko: "우리 동네에는 지하철역이 없다.", note: "부정 → There isn't." },
+      { en: "Is there a bank near here? — Yes, there is.", ko: "이 근처에 은행 있어요? — 네, 있어요.", note: "의문문과 짧은 대답." },
+      { en: "There's some milk in the fridge.", ko: "냉장고에 우유가 좀 있다.", note: "셀 수 없는 명사 → is." },
+      { en: "Are there any cafés on this street?", ko: "이 거리에 카페가 있나요?", note: "복수 질문 → Are there any." },
+    ],
+    mistakes: [
+      { wrong: "There are a bank near my house.", right: "There is a bank near my house.", why: "단수 명사(a bank) → is." },
+      { wrong: "In my room has two windows.", right: "There are two windows in my room.", why: "장소는 주어가 될 수 없습니다. 존재는 There are." },
+      { wrong: "Is there a park? — Yes, it is.", right: "Is there a park? — Yes, there is.", why: "짧은 대답에도 there를 씁니다." },
+      { wrong: "There is the hospital next to the school.", right: "The hospital is next to the school.", why: "이미 아는 특정한 것은 There is로 소개하지 않습니다." },
+    ],
+    comparison: {
+      title: "There is/are vs have",
+      headers: ["There is / are (존재)", "have / has (소유)"],
+      rows: [
+        { a: "There's a garden behind the house.", b: "The house has a garden." },
+        { a: "There are 30 students in the class.", b: "Our class has 30 students." },
+        { a: "주어 = there, 장소가 끝에", b: "주어 = 소유자" },
+      ],
+      summary: "'어디에 무엇이 있다'면 There is/are, '누가(무엇이) 가지고 있다'면 have입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

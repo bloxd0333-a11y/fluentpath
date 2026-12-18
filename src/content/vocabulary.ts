@@ -693,5 +693,126 @@ export const vocabulary: VocabEntry[] = [
     mistake: "hot은 '뜨거운'과 '매운' 두 뜻이 있어 헷갈릴 수 있습니다. 매운맛은 spicy가 분명합니다.",
     usage: "덜 맵게 해 달라고 할 때: Can you make it less spicy? / mild(순한) 맛으로 주세요: Mild, please.",
   },
+  // ── A1 · Unit 5: Around town ───────────────────────────────────────────
+  {
+    id: "bank", word: "bank", ko: "은행; 둑", ipa: "/bæŋk/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Is there a bank near here?", ko: "이 근처에 은행 있어요?" },
+      { en: "I need to go to the bank.", ko: "은행에 가야 해." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["go to the bank", "bank account", "river bank"],
+    mistake: "/æ/를 크게 벌려 [뱅크]가 아닌 [배앵크]에 가깝게 말하세요. 끝에 '으'를 붙이지 마세요.",
+    usage: "'go to the bank'는 특정 은행이 아니어도 the를 씁니다(일상적인 장소). river bank는 '강둑'입니다.",
+  },
+  {
+    id: "hospital", word: "hospital", ko: "병원 (종합병원)", ipa: "/ˈhɑːspɪtl/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My mother works at a hospital.", ko: "우리 엄마는 병원에서 일하신다." },
+      { en: "He's in hospital with a broken leg.", ko: "그는 다리가 부러져 입원해 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["go to hospital (입원·치료)", "in hospital", "a children's hospital"],
+    mistake: "가벼운 진료를 받는 동네 의원은 hospital이 아니라 clinic 또는 the doctor's입니다.",
+    usage: "영국은 'in hospital'(입원 중), 미국은 'in the hospital'이라고 합니다. 강세는 첫 음절 HOS-pi-tal.",
+  },
+  {
+    id: "library", word: "library", ko: "도서관", ipa: "/ˈlaɪbreri/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I study at the library on weekends.", ko: "나는 주말에 도서관에서 공부한다." },
+      { en: "The library opens at nine.", ko: "도서관은 9시에 연다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["public library", "library card", "borrow books from the library"],
+    mistake: "책을 사는 서점은 bookstore(bookshop)입니다. library는 빌리는 곳입니다.",
+    usage: "r이 두 번 나옵니다: LI-brar-y. [라이브러리]보다 [라이브레리]에 가깝습니다.",
+  },
+  {
+    id: "supermarket", word: "supermarket", ko: "슈퍼마켓, 마트", ipa: "/ˈsuːpərmɑːrkɪt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "There's a big supermarket next to the station.", ko: "역 옆에 큰 마트가 있다." },
+      { en: "I buy vegetables at the supermarket.", ko: "나는 마트에서 채소를 산다." },
+    ],
+    synonyms: ["grocery store (미국)"], antonyms: [], collocations: ["go to the supermarket", "supermarket checkout"],
+    mistake: "'마트'를 그대로 mart라고 하면 잘 통하지 않습니다. supermarket이나 grocery store를 쓰세요.",
+    usage: "작은 편의점은 convenience store입니다.",
+  },
+  {
+    id: "park", word: "park", ko: "공원; 주차하다", ipa: "/pɑːrk/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "Let's take a walk in the park.", ko: "공원에서 산책하자." },
+      { en: "You can't park here.", ko: "여기에 주차하시면 안 됩니다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["in the park", "a theme park", "park the car", "parking lot"],
+    mistake: "공원 '안에서' 하는 일은 in the park입니다: at the park도 쓰지만 활동은 in이 더 흔합니다.",
+    usage: "동사 park는 '주차하다'. 주차장은 parking lot(미국) / car park(영국).",
+  },
+  {
+    id: "station", word: "station", ko: "역, 정거장", ipa: "/ˈsteɪʃn/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The station is a five-minute walk from here.", ko: "역은 여기서 걸어서 5분이다." },
+      { en: "Get off at Seoul Station.", ko: "서울역에서 내리세요." },
+    ],
+    synonyms: ["stop (버스 정류장)"], antonyms: [], collocations: ["train station", "subway station", "police station", "gas station"],
+    mistake: "버스 정류장은 보통 bus stop이라고 합니다. bus station은 터미널입니다.",
+    usage: "역 이름 앞에는 관사를 쓰지 않습니다: at Gangnam Station.",
+  },
+  {
+    id: "next-to", word: "next to", ko: "~ 옆에", ipa: "/ˈnekst tə/", pos: "preposition", level: "A1",
+    examples: [
+      { en: "The café is next to the bank.", ko: "카페는 은행 옆에 있다." },
+      { en: "Can I sit next to you?", ko: "옆에 앉아도 될까요?" },
+    ],
+    synonyms: ["beside"], antonyms: [], collocations: ["right next to", "next to each other"],
+    mistake: "next to 뒤에 of를 쓰지 않습니다: next to of the bank ✗.",
+    usage: "'바로 옆'은 right next to. beside도 같은 뜻이지만 조금 더 문어적입니다.",
+  },
+  {
+    id: "between", word: "between", ko: "(둘) 사이에", ipa: "/bɪˈtwiːn/", pos: "preposition", level: "A1",
+    examples: [
+      { en: "The pharmacy is between the bakery and the bank.", ko: "약국은 빵집과 은행 사이에 있다." },
+      { en: "I'm free between two and four.", ko: "2시에서 4시 사이에 시간이 돼." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["between A and B", "in between"],
+    mistake: "between 뒤에는 두 대상을 and로 연결합니다: between the bank or the café ✗.",
+    usage: "셋 이상 '사이에(가운데)'는 among을 씁니다: among the trees.",
+  },
+  {
+    id: "opposite", word: "opposite", ko: "~ 맞은편에; 반대의", ipa: "/ˈɑːpəzɪt/", pos: "preposition / adjective", level: "A1",
+    examples: [
+      { en: "The bus stop is opposite the school.", ko: "버스 정류장은 학교 맞은편에 있다." },
+      { en: "Hot is the opposite of cold.", ko: "뜨거운은 차가운의 반대말이다." },
+    ],
+    synonyms: ["across from (미국)"], antonyms: [], collocations: ["opposite the station", "the opposite of", "on the opposite side"],
+    mistake: "전치사 opposite 뒤에는 of를 쓰지 않습니다: opposite of the school ✗ → opposite the school ✓. 명사 '반대'일 때만 the opposite of.",
+    usage: "미국에서는 across from을 더 자주 씁니다: across from the school.",
+  },
+  {
+    id: "behind", word: "behind", ko: "~ 뒤에", ipa: "/bɪˈhaɪnd/", pos: "preposition", level: "A1",
+    examples: [
+      { en: "There's a parking lot behind the building.", ko: "건물 뒤에 주차장이 있다." },
+      { en: "The cat is hiding behind the sofa.", ko: "고양이가 소파 뒤에 숨어 있다." },
+    ],
+    synonyms: ["at the back of"], antonyms: ["in front of"], collocations: ["right behind", "behind the house", "leave behind (두고 오다)"],
+    mistake: "behind 뒤에 of를 붙이지 않습니다: behind of the building ✗.",
+    usage: "강세는 두 번째 음절: be-HIND.",
+  },
+  {
+    id: "in-front-of", word: "in front of", ko: "~ 앞에", ipa: "/ɪn ˈfrʌnt əv/", pos: "preposition", level: "A1",
+    examples: [
+      { en: "Let's meet in front of the cinema.", ko: "영화관 앞에서 만나자." },
+      { en: "There's a tree in front of my house.", ko: "우리 집 앞에 나무가 있다." },
+    ],
+    synonyms: [], antonyms: ["behind"], collocations: ["in front of the station", "right in front of"],
+    mistake: "of를 빼먹지 마세요: in front the bank ✗. 그리고 '맞은편'(길 건너)은 opposite입니다.",
+    usage: "만남 장소를 정할 때 가장 많이 씁니다: Meet me in front of exit 3.",
+  },
+  {
+    id: "near", word: "near", ko: "~ 가까이에, 근처에", ipa: "/nɪr/", pos: "preposition / adjective", level: "A1",
+    examples: [
+      { en: "I live near the river.", ko: "나는 강 근처에 산다." },
+      { en: "Is there a pharmacy near here?", ko: "이 근처에 약국 있어요?" },
+    ],
+    synonyms: ["close to"], antonyms: ["far from"], collocations: ["near here", "near the station", "the nearest (가장 가까운)"],
+    mistake: "near 뒤에 to를 쓰지 않는 것이 일반적입니다: near to here ✗ → near here ✓. close to에는 to가 필요합니다.",
+    usage: "길을 물을 때 'near here'를 문장 끝에 붙이면 됩니다. 가장 가까운 곳은 the nearest …",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -198,6 +198,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "meal", ipa: "/miːl/", ko: "식사" },
     ],
   },
+  {
+    id: "plural-s",
+    level: "A1",
+    title: "Plural -s endings: /s/, /z/, /ɪz/",
+    titleKo: "복수형 -s의 세 가지 발음",
+    sounds: [
+      { symbol: "/s/", label: "shops, banks, streets" },
+      { symbol: "/z/", label: "cafés, schools, trees" },
+      { symbol: "/ɪz/", label: "buses, churches, places" },
+    ],
+    mouth:
+      "/s/는 혀끝을 윗잇몸 가까이 두고 이 사이로 바람만 '스-' 내보내는 소리입니다. /z/는 같은 위치에서 성대를 울려 벌이 나는 듯한 '즈-' 소리를 냅니다. /ɪz/는 짧고 약한 모음 /ɪ/를 하나 더한 [이즈]입니다. 세 경우 모두 끝에 한국어 '으' 모음을 붙이지 않는 것이 중요합니다.",
+    voicing: "단어의 마지막 소리가 무성음(/p/ /t/ /k/ /f/ /θ/)이면 /s/, 유성음(모음, /b/ /d/ /g/ /l/ /m/ /n/ /v/ 등)이면 /z/, 쉿 소리(/s/ /z/ /ʃ/ /tʃ/ /dʒ/)면 /ɪz/입니다.",
+    koreanDifficulty:
+      "한국어는 단어가 자음으로 끝나는 경우가 적고, 'ㅅ' 받침도 [ㄷ]처럼 닫히기 때문에 복수형 -s를 아예 빼먹거나 [스]처럼 모음을 붙여 한 음절을 늘리는 경우가 많습니다. banks를 [뱅크스](3음절)처럼 말하면 원어민에게 어색하게 들리고, 반대로 -s를 빼면 단수인지 복수인지 알 수 없습니다. 또 /z/를 /s/로 발음해 schools를 [스쿨스]처럼 말하는 경향이 있는데, 끝을 살짝 울려 [스쿨즈]로 내야 자연스럽습니다.",
+    stress: "-s는 강세에 영향을 주지 않습니다. 단, /ɪz/는 음절이 하나 늘어납니다: bus(1음절) → BUS-es(2음절), place → PLA-ces.",
+    linking: "복수 -s 뒤에 모음으로 시작하는 단어가 오면 이어서 발음합니다: shops are → [샵사], cars and buses → [카즌버시즈].",
+    intonation: "장소를 나열할 때는 앞 항목을 올리고 마지막에 내립니다: There are banks ↗, cafés ↗, and two schools ↘.",
+    examples: [
+      { word: "shops", ipa: "/ʃɑːps/", ko: "가게들" },
+      { word: "banks", ipa: "/bæŋks/", ko: "은행들" },
+      { word: "streets", ipa: "/striːts/", ko: "거리들" },
+      { word: "cafés", ipa: "/kæˈfeɪz/", ko: "카페들" },
+      { word: "schools", ipa: "/skuːlz/", ko: "학교들" },
+      { word: "trees", ipa: "/triːz/", ko: "나무들" },
+      { word: "hospitals", ipa: "/ˈhɑːspɪtlz/", ko: "병원들" },
+      { word: "buses", ipa: "/ˈbʌsɪz/", ko: "버스들" },
+      { word: "churches", ipa: "/ˈtʃɜːrtʃɪz/", ko: "교회들" },
+      { word: "places", ipa: "/ˈpleɪsɪz/", ko: "장소들" },
+      { word: "bridges", ipa: "/ˈbrɪdʒɪz/", ko: "다리들" },
+      { word: "parks", ipa: "/pɑːrks/", ko: "공원들" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
