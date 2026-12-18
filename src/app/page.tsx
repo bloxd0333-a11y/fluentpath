@@ -1,0 +1,212 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useMemo, useState } from "react";
+import { Check, ChevronRight, Lock, Sparkles, Star } from "lucide-react";
+import { useStore } from "@/lib/store";
+import { courses, lessonById, unitById } from "@/content/courses";
+import type { CEFR, Lesson } from "@/content/types";
+import { isLessonUnlocked, isUnitUnlocked, nextLesson, todaysQuests } from "@/lib/progress";
+import { levelFromXp } from "@/lib/gamification";
+import { dueItems } from "@/lib/srs";
+import { ButtonLink, Card, Modal, Pill, Progress, SectionTitle, Spinner, cn } from "@/components/ui";
+import { KIND_META, LessonIcon } from "@/components/learn/LessonIcon";
+import { useNow } from "@/components/AppShell";
+
+function greeting(h: number) {
+  if (h < 5) return "늦은 밤에도 열공 중이네요";
+  if (h < 12) return "좋은 아침이에요";
+  if (h < 18) return "좋은 오후예요";
+  return "좋은 저녁이에요";
+}
+
+export default function LearnPage() {
+  const { ready, state } = useStore();
+  const now = useNow();
+  const [level, setLevel] = useState<CEFR>(state.profile.cefr);
+  const [open, setOpen] = useState<Lesson | null>(null);
+  useEffect(() => setLevel(state.profile.cefr), [state.profile.cefr]);
+
+  const next = useMemo(() => nextLesson(state), [state]);
+  const quests = todaysQuests(state);
+  const lv = levelFromXp(state.xp);
+  const due = dueItems(state.srs, now).length;
+  const course = courses.find((c) => c.level === level)!;
+
+  if (!ready) return <Spinner />;
+
+  return (
+    <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
+      <div className="min-w-0">
+        <div className="mb-5">
+          <p className="text-sm font-bold text-[var(--muted)]">{greeting(new Date(now).getHours())}, {state.profile.displayName}님!</p>
+          <h1 className="text-2xl font-black">오늘도 한 걸음 나아가 볼까요?</h1>
+        </div>
+
+        {next && (
+          <Card className="animate-rise mb-6 overflow-hidden">
+            <div className="flex flex-col gap-4 bg-gradient-to-br from-sky-400 to-sky-600 p-5 text-white sm:flex-row sm:items-center">
+              <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-white/20">
+                <LessonIcon kind={next.kind} size={34} />
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="text-sm font-bold opacity-90">
+                  이어서 학습 · {unitById[next.unitId].level} · {unitById[next.unitId].index}단원 · {KIND_META[next.kind].label}
+                </p>
+                <p className="text-xl font-black">{next.titleKo}</p>
+                <p className="keep-all mt-1 text-sm opacity-90">{next.objective}</p>
+              </div>
+              <ButtonLink href={`/lesson/${next.id}`} variant="secondary" className="shrink-0 !border-white/0 !text-sky-600">
+                시작하기 <ChevronRight size={18} />
+              </ButtonLink>
+            </div>
+          </Card>
+        )}
+
+        {due > 0 && (
+          <Link href="/session/review" className="mb-6 flex items-center gap-3 rounded-2xl border-2 border-dashed border-gold bg-amber-50 px-4 py-3 font-bold text-amber-800 dark:bg-amber-950/30 dark:text-amber-200">
+            <Sparkles size={20} /> 복습할 항목이 {due}개 있어요. 잊기 전에 복습하면 기억이 훨씬 오래가요.
+            <ChevronRight size={18} className="ml-auto" />
+          </Link>
+        )}
+
+        <div className="mb-4 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="CEFR 레벨">
+          {courses.map((c) => (
+            <button
+              key={c.level}
+              role="tab"
+              aria-selected={level === c.level}
+              onClick={() => setLevel(c.level)}
+              className={cn(
+                "shrink-0 rounded-2xl border-2 px-4 py-2 font-extrabold transition",
+                level === c.level ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:bg-[var(--surface-2)]",
+              )}
+            >
+              {c.level} <span className="hidden font-bold sm:inline">{c.nameKo}</span>
+            </button>
+          ))}
+        </div>
+
+        <div className="flex flex-col gap-5">
+          {course.units.map((u) => {
+            const unlocked = isUnitUnlocked(state, u.id);
+            const passed = u.lessonIds.filter((id) => state.lessons[id]?.passed).length;
+            const authored = u.lessonIds.length > 0;
+            return (
+              <section key={u.id} aria-labelledby={`${u.id}-t`}>
+                <div className={cn("rounded-3xl p-4 text-white", authored && unlocked ? "bg-[var(--accent)]" : "bg-navy-600/70")}>
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <p className="text-xs font-extrabold uppercase tracking-wider opacity-85">{u.level} · Unit {u.index}</p>
+                      <h3 id={`${u.id}-t`} className="text-lg font-black">{u.titleKo} <span className="font-bold opacity-80">· {u.title}</span></h3>
+                      <p className="keep-all text-sm opacity-90">{u.objective}</p>
+                    </div>
+                    {authored ? <Pill className="shrink-0 bg-white/20">{passed}/{u.lessonIds.length}</Pill> : <Pill className="shrink-0 bg-white/20">준비 중</Pill>}
+                  </div>
+                </div>
+                {authored ? (
+                  <div className="relative mx-auto flex max-w-sm flex-col items-center gap-4 py-5">
+                    {u.lessonIds.map((id, i) => {
+                      const l = lessonById[id];
+                      const rec = state.lessons[id];
+                      const can = isLessonUnlocked(state, id);
+                      const done = rec?.passed;
+                      const current = next?.id === id;
+                      const offset = [0, 48, 72, 48, 0, -48, -72, -48][i % 8];
+                      return (
+                        <div key={id} style={{ transform: `translateX(${offset}px)` }} className="relative">
+                          {current && <span className="animate-rise absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-xs font-black text-[var(--accent)]">START</span>}
+                          <button
+                            onClick={() => setOpen(l)}
+                            aria-label={`${l.titleKo} ${done ? "(완료)" : can ? "" : "(잠김)"}`}
+                            className={cn(
+                              "grid size-[72px] place-items-center rounded-full border-b-[6px] transition active:translate-y-1 active:border-b-2",
+                              done ? "border-amber-500 bg-gold text-white" : can ? "border-black/20 bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface-2)] text-[var(--muted)]",
+                              current && "ring-8 ring-sky-200 dark:ring-navy-700",
+                            )}
+                          >
+                            {done ? (l.kind === "exam" ? <Star size={30} className="fill-white" /> : <Check size={32} strokeWidth={3} />) : can ? <LessonIcon kind={l.kind} size={30} /> : <Lock size={26} />}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  <p className="keep-all px-2 py-4 text-sm text-[var(--muted)]">
+                    이 단원의 레슨은 아직 작성 중입니다. 정확한 한국어 설명과 예문을 갖춘 레슨만 공개합니다.
+                  </p>
+                )}
+                {authored && !unlocked && <p className="keep-all -mt-2 mb-2 text-center text-sm text-[var(--muted)]">이전 단원을 마치면 열려요.</p>}
+              </section>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Right column: goals */}
+      <aside className="flex flex-col gap-4 lg:sticky lg:top-20 lg:self-start">
+        <Card className="p-4">
+          <div className="flex items-center justify-between">
+            <p className="font-extrabold">레벨 {lv.level}</p>
+            <p className="text-sm font-bold text-[var(--muted)]">{lv.into} / {lv.needed} XP</p>
+          </div>
+          <Progress value={lv.into} max={lv.needed} className="mt-2" label="다음 레벨까지" />
+          <p className="mt-2 text-sm text-[var(--muted)]">총 ⭐ {state.xp.toLocaleString()} XP</p>
+        </Card>
+        <Card className="p-4">
+          <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">{state.daily.xp}/{state.profile.dailyGoalXp} XP</span>}>오늘의 목표</SectionTitle>
+          <Progress value={state.daily.xp} max={state.profile.dailyGoalXp} color="var(--color-gold)" label="하루 XP 목표" />
+          <ul className="mt-4 flex flex-col gap-3">
+            {quests.map((q) => (
+              <li key={q.id}>
+                <div className="mb-1 flex items-center justify-between text-sm font-bold">
+                  <span className={cn(q.done && "text-mint")}>{q.done && "✓ "}{q.label}</span>
+                  <span className="text-[var(--muted)]">{q.progress}/{q.target}</span>
+                </div>
+                <Progress value={q.progress} max={q.target} color={q.done ? "var(--color-mint)" : "var(--accent)"} className="h-2.5" label={q.label} />
+              </li>
+            ))}
+          </ul>
+          <p className="keep-all mt-3 text-xs text-[var(--muted)]">퀘스트마다 🐟10, 세 개 모두 완료하면 +50 XP와 🐟20을 더 받아요.</p>
+        </Card>
+      </aside>
+
+      <Modal open={!!open} onClose={() => setOpen(null)} title={open?.titleKo ?? ""}>
+        {open && <LessonPreview lesson={open} onClose={() => setOpen(null)} />}
+      </Modal>
+    </div>
+  );
+}
+
+function LessonPreview({ lesson }: { lesson: Lesson; onClose: () => void }) {
+  const { state } = useStore();
+  const can = isLessonUnlocked(state, lesson.id);
+  const rec = state.lessons[lesson.id];
+  const xp = lesson.kind === "exam" ? 100 : lesson.kind === "grammar" || lesson.kind === "pronunciation" ? 25 : 20;
+  return (
+    <div>
+      <div className="flex flex-wrap gap-2">
+        <Pill className="bg-sky-100 text-sky-700 dark:bg-navy-800 dark:text-sky-300">{KIND_META[lesson.kind].label}</Pill>
+        <Pill className="bg-[var(--surface-2)] text-[var(--muted)]">난이도 {"●".repeat(lesson.difficulty)}{"○".repeat(5 - lesson.difficulty)}</Pill>
+        <Pill className="bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">+{xp} XP</Pill>
+        <Pill className="bg-[var(--surface-2)] text-[var(--muted)]">{lesson.exercises.length}문제</Pill>
+      </div>
+      <p className="mt-3 text-sm font-bold text-[var(--muted)]">{lesson.title}</p>
+      <p className="keep-all mt-2">{lesson.objective}</p>
+      <p className="mt-2 text-sm text-[var(--muted)]">통과 기준: 정답률 {Math.round(lesson.passAccuracy * 100)}% 이상</p>
+      {rec && <p className="mt-1 text-sm text-[var(--muted)]">최고 정답률 {Math.round(rec.bestAccuracy * 100)}% · 시도 {rec.attempts}회</p>}
+      <div className="mt-5 flex flex-col gap-2">
+        {can ? (
+          <ButtonLink href={`/lesson/${lesson.id}`}>{rec?.passed ? "다시 학습하기" : "시작하기"}</ButtonLink>
+        ) : (
+          <p className="rounded-2xl bg-[var(--surface-2)] p-3 text-center text-sm font-bold text-[var(--muted)]">
+            <Lock size={14} className="mr-1 inline" /> 앞의 레슨을 먼저 통과하면 열려요.
+          </p>
+        )}
+        {(lesson.grammarTopicId || lesson.pronunciationId || lesson.vocabIds) && (
+          <ButtonLink href={`/lesson/${lesson.id}?study=1`} variant="secondary">설명만 읽기</ButtonLink>
+        )}
+      </div>
+    </div>
+  );
+}

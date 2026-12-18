@@ -1,0 +1,124 @@
+"use client";
+
+import { useParams, useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useCallback, useState } from "react";
+import { ArrowLeft, Heart, Lock } from "lucide-react";
+import { lessonById, unitById } from "@/content/courses";
+import { grammarById } from "@/content/grammar";
+import { pronunciationById } from "@/content/pronunciation";
+import { vocabById } from "@/content/vocabulary";
+import { completeLesson, isLessonUnlocked } from "@/lib/progress";
+import { currentHearts } from "@/lib/gamification";
+import { useStore } from "@/lib/store";
+import { Button, ButtonLink, Empty, Spinner } from "@/components/ui";
+import { GrammarExplanation, PronunciationGuide, VocabCard } from "@/components/lesson/Teaching";
+import { Session, type SessionItem } from "@/components/lesson/Session";
+import { SummaryScreen } from "@/components/lesson/Summary";
+import { KIND_META } from "@/components/learn/LessonIcon";
+
+function LessonInner() {
+  const { id } = useParams<{ id: string }>();
+  const search = useSearchParams();
+  const router = useRouter();
+  const { ready, state, getState, commit } = useStore();
+  const lesson = lessonById[id];
+  const studyOnly = search.get("study") === "1";
+  const hasTeaching = !!(lesson?.grammarTopicId || lesson?.pronunciationId || lesson?.vocabIds?.length);
+  const [phase, setPhase] = useState<"teach" | "practice">(hasTeaching ? "teach" : "practice");
+  const [run, setRun] = useState(0);
+
+  // Unit exams always use hearts; normal lessons only in challenge mode.
+  const useHearts = lesson?.kind === "exam" || state.profile.challengeMode;
+  const finish = useCallback(
+    (t: { correct: number; total: number }) => {
+      const r = completeLesson(getState(), lesson, t);
+      commit(r);
+      return r.summary;
+    },
+    [lesson, commit, getState],
+  );
+
+  if (!ready) return <Spinner />;
+  if (!lesson)
+    return <Empty icon="BookOpen" title="레슨을 찾을 수 없어요" body="주소가 올바른지 확인해 주세요." action={<ButtonLink href="/" className="mt-3">학습으로 돌아가기</ButtonLink>} />;
+
+  const unit = unitById[lesson.unitId];
+  const unlocked = isLessonUnlocked(state, lesson.id);
+
+  const teaching = (
+    <>
+      {lesson.grammarTopicId && <GrammarExplanation topic={grammarById[lesson.grammarTopicId]} />}
+      {lesson.pronunciationId && <PronunciationGuide topic={pronunciationById[lesson.pronunciationId]} />}
+      {lesson.vocabIds && (
+        <div className="flex flex-col gap-4">
+          <div>
+            <h2 className="text-2xl font-black">{lesson.titleKo}</h2>
+            <p className="keep-all text-[var(--muted)]">단어를 따로 외우기보다, 예문과 자주 쓰는 표현(연어) 속에서 익혀 보세요. 학습한 단어는 단어장에 저장되어 간격 반복으로 다시 나옵니다.</p>
+          </div>
+          {lesson.vocabIds.map((v) => <VocabCard key={v} v={vocabById[v]} />)}
+        </div>
+      )}
+    </>
+  );
+
+  if (studyOnly || phase === "teach") {
+    const hearts = currentHearts(state.hearts).count;
+    return (
+      <div className="pb-32 pt-4">
+        <button onClick={() => router.back()} className="mb-4 flex items-center gap-1 font-bold text-[var(--muted)] hover:text-[var(--text)]"><ArrowLeft size={18} /> 뒤로</button>
+        <p className="mb-1 text-sm font-extrabold text-[var(--accent)]">{unit.level} · {unit.index}단원 · {KIND_META[lesson.kind].label}</p>
+        <div className="mb-6 rounded-2xl bg-[var(--surface-2)] p-4">
+          <p className="text-sm font-extrabold">학습 목표</p>
+          <p className="keep-all">{lesson.objective}</p>
+        </div>
+        {teaching}
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border)] bg-[var(--bg)] pb-[env(safe-area-inset-bottom)]">
+          <div className="mx-auto max-w-2xl px-4 py-4">
+            {unlocked ? (
+              lesson.kind === "exam" && hearts === 0 ? (
+                <p className="text-center font-bold text-berry"><Heart className="mr-1 inline" size={18} />하트가 없어요. 복습으로 하트를 얻은 뒤 시험을 볼 수 있어요.</p>
+              ) : studyOnly ? (
+                <ButtonLink href={`/lesson/${lesson.id}`} className="w-full">연습 문제 풀기 ({lesson.exercises.length}문제)</ButtonLink>
+              ) : (
+                <Button className="w-full" onClick={() => setPhase("practice")}>연습 문제 풀기 ({lesson.exercises.length}문제)</Button>
+              )
+            ) : (
+              <p className="text-center text-sm font-bold text-[var(--muted)]"><Lock size={14} className="mr-1 inline" />설명은 언제든 읽을 수 있어요. 연습 문제는 앞 레슨을 통과하면 열립니다.</p>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (!unlocked) {
+    return <Empty icon="BookOpen" title="아직 잠긴 레슨이에요" body="같은 단원의 앞 레슨을 먼저 통과해 주세요." action={<ButtonLink href="/" className="mt-3">학습으로 돌아가기</ButtonLink>} />;
+  }
+  if (lesson.kind === "exam" && currentHearts(state.hearts).count === 0) {
+    return <Empty icon="BookOpen" title="하트가 없어요" body="단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다." action={<ButtonLink href="/session/review" className="mt-3">복습하고 하트 얻기</ButtonLink>} />;
+  }
+
+  const items: SessionItem[] = lesson.exercises.map((ex) => ({ ex }));
+  return (
+    <Session
+      key={run}
+      items={items}
+      mode="lesson"
+      lessonId={lesson.id}
+      useHearts={useHearts}
+      onExit={() => router.push("/")}
+      onFinish={finish}
+      renderSummary={(summary, tally) => (
+        <SummaryScreen summary={summary} tally={tally} title={lesson.titleKo} passAccuracy={lesson.passAccuracy} onRetry={() => setRun((r) => r + 1)} />
+      )}
+    />
+  );
+}
+
+export default function LessonPage() {
+  return (
+    <Suspense fallback={<Spinner />}>
+      <LessonInner />
+    </Suspense>
+  );
+}

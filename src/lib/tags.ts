@@ -1,0 +1,65 @@
+import { lessons } from "@/content/courses";
+import { grammarById } from "@/content/grammar";
+import { vocabById } from "@/content/vocabulary";
+import { pronunciationById } from "@/content/pronunciation";
+
+const LABELS: Record<string, string> = {
+  "grammar:articles": "관사 a / an",
+  "grammar:be-vs-verb": "be동사와 일반동사 구별",
+  "grammar:3rd-person-s": "3인칭 단수 -s",
+  "grammar:do-does": "do / does 부정문·의문문",
+  "grammar:simple-vs-continuous": "현재시제 vs 현재진행형",
+  "grammar:been-gone": "been to vs gone to",
+  "grammar:past-participle": "과거분사 형태",
+  "grammar:since-for": "since vs for",
+  "grammar:finished-time": "끝난 과거 시점과 시제",
+  "pron:r-l": "/r/ · /l/ 발음",
+  "pron:f-p": "/f/ · /p/ 발음",
+  "pron:th": "th 발음",
+  reading: "읽기 이해",
+  listening: "듣기 이해",
+  writing: "쓰기",
+  speaking: "말하기",
+};
+
+export function tagLabel(tag: string): string {
+  if (LABELS[tag]) return LABELS[tag];
+  const [kind, id] = tag.split(":");
+  if (kind === "grammar" && grammarById[id]) return grammarById[id].titleKo;
+  if (kind === "vocab" && vocabById[id]) return `단어: ${vocabById[id].word}`;
+  return tag;
+}
+
+/** The lesson that teaches a tag, used for "targeted revision" recommendations. */
+export function lessonForTag(tag: string): string | null {
+  const [kind, id] = tag.split(":");
+  if (kind === "grammar") {
+    const direct = lessons.find((l) => l.grammarTopicId === id);
+    if (direct) return direct.id;
+  }
+  if (kind === "vocab") {
+    const l = lessons.find((x) => x.vocabIds?.includes(id));
+    if (l) return l.id;
+  }
+  if (kind === "pron") {
+    const l = lessons.find((x) => x.exercises.some((e) => e.tags.includes(tag)) && x.pronunciationId);
+    if (l) return l.id;
+    if (pronunciationById[id]) return lessons.find((x) => x.pronunciationId === id)?.id ?? null;
+  }
+  // Fall back to the teaching lesson (not exam) that uses this tag most.
+  let best: { id: string; n: number } | null = null;
+  for (const l of lessons) {
+    if (l.kind === "exam") continue;
+    const n = l.exercises.filter((e) => e.tags.includes(tag)).length;
+    if (n && (!best || n > best.n)) best = { id: l.id, n };
+  }
+  return best?.id ?? null;
+}
+
+export function skillOfTag(tag: string): "grammar" | "vocabulary" | "pronunciation" | "reading" | "listening" | "writing" | "speaking" | null {
+  if (tag.startsWith("grammar:")) return "grammar";
+  if (tag.startsWith("vocab:")) return "vocabulary";
+  if (tag.startsWith("pron:")) return "pronunciation";
+  if (["reading", "listening", "writing", "speaking"].includes(tag)) return tag as "reading";
+  return null;
+}

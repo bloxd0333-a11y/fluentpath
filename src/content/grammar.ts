@@ -1,0 +1,270 @@
+import type { GrammarTopic } from "./types";
+
+export const grammarTopics: GrammarTopic[] = [
+  {
+    id: "be-verb",
+    level: "A1",
+    title: "The verb be (am / is / are)",
+    titleKo: "be동사 (am / is / are)",
+    concept:
+      "be동사는 영어에서 가장 기본이 되는 동사로, '~이다', '~에 있다', '~한 상태이다'라는 뜻을 나타냅니다. 무언가가 '무엇인지', '어떤 상태인지', '어디에 있는지'를 말할 때 사용하며, 자기소개처럼 아주 처음 배우는 문장부터 바로 필요합니다.",
+    structure: {
+      formulas: [
+        "주어 + am / is / are + 명사 (I am a student.)",
+        "주어 + am / is / are + 형용사 (She is tired.)",
+        "주어 + am / is / are + 장소 표현 (They are at home.)",
+      ],
+      parts: [
+        { label: "Subject (주어)", ko: "문장의 주인공: I, you, he, she, it, we, they, 또는 명사" },
+        { label: "be verb (동사)", ko: "주어에 따라 am / is / are 중 하나를 고릅니다" },
+        { label: "Complement (보어)", ko: "주어가 무엇인지, 어떤 상태인지 설명하는 명사나 형용사" },
+      ],
+      wordOrder:
+        "영어는 '주어 → 동사 → 나머지'의 순서가 고정되어 있습니다. 한국어처럼 '나는 학생이다'에서 '이다'가 맨 끝에 오는 것이 아니라, 'I am a student'처럼 동사가 주어 바로 뒤에 옵니다.",
+    },
+    explanation: [
+      {
+        heading: "주어에 따라 모양이 바뀝니다",
+        body:
+          "be동사는 주어에 따라 형태가 정해집니다. I 뒤에는 항상 am, he·she·it이나 단수 명사(my mom, the book) 뒤에는 is, you·we·they나 복수 명사(my friends) 뒤에는 are를 씁니다. 한국어의 '~이다'는 주어가 누구든 모양이 같지만, 영어는 주어와 동사의 짝을 반드시 맞춰야 합니다. 이것을 '주어-동사 일치'라고 하며, 앞으로 배울 거의 모든 문법의 기초가 됩니다. 특히 you는 한 명이든 여러 명이든 항상 are를 쓴다는 점을 기억하세요.",
+      },
+      {
+        heading: "한국어에는 없는 '이다'가 꼭 필요합니다",
+        body:
+          "한국어에서는 '나 피곤해', '그녀는 집에'처럼 '이다'나 '있다'를 생략하거나 형용사 자체가 서술어 역할을 합니다. 하지만 영어의 형용사(tired, happy)나 장소 표현(at home)은 혼자서 서술어가 될 수 없습니다. 그래서 'I tired'가 아니라 반드시 'I am tired'라고 해야 합니다. 한국인 학습자가 가장 자주 빠뜨리는 것이 바로 이 be동사이므로, 형용사로 상태를 말할 때는 '주어 + be + 형용사'를 하나의 덩어리로 기억하는 것이 좋습니다.",
+      },
+      {
+        heading: "be동사의 세 가지 의미",
+        body:
+          "be동사는 문맥에 따라 세 가지 의미로 해석됩니다. 첫째, '~이다'라는 정체나 신분입니다(He is a doctor.). 둘째, '~하다'라는 상태나 감정입니다(I am happy.). 셋째, '~에 있다'라는 위치입니다(The bank is on the corner.). 한국어에서는 이 세 가지를 '이다', '하다', '있다'처럼 서로 다른 말로 표현하지만, 영어에서는 모두 같은 be동사 하나로 해결됩니다. 그래서 문장을 영어로 옮길 때 '이다/하다/있다' 중 무엇이든 주어의 상태나 위치를 설명하는 말이라면 먼저 be동사를 떠올리면 됩니다. 반대로 '먹다, 가다, 좋아하다'처럼 구체적인 행동을 나타내는 말은 일반동사를 쓰고 be동사를 함께 쓰지 않습니다.",
+      },
+      {
+        heading: "부정문, 의문문, 줄임말",
+        body:
+          "부정문은 be동사 바로 뒤에 not을 붙입니다(I am not busy. / He is not here.). 의문문은 be동사를 주어 앞으로 보내면 됩니다(Are you a student? / Is she Korean?). 다른 동사처럼 do를 쓰지 않는다는 점이 중요합니다. 일상 대화에서는 I'm, you're, he's, isn't, aren't 같은 줄임말을 훨씬 많이 씁니다. 단, 'am not'은 'amn't'로 줄이지 않고 I'm not으로만 줄입니다. 짧게 대답할 때는 'Yes, I am.'처럼 줄이지 않은 형태를 쓰며 'Yes, I'm.'은 틀린 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "I am a student.", ko: "나는 학생이다.", note: "주어가 I이므로 am을 씁니다. 직업·신분은 'be + a/an + 명사'로 말합니다." },
+      { en: "She is from Busan.", ko: "그녀는 부산 출신이다.", note: "출신은 'be from + 장소'로 표현합니다. 주어가 she이므로 is." },
+      { en: "We are tired today.", ko: "우리는 오늘 피곤하다.", note: "형용사 tired는 혼자 서술어가 될 수 없어 are가 필요합니다." },
+      { en: "My keys are on the table.", ko: "내 열쇠는 탁자 위에 있다.", note: "복수 명사 주어(keys) → are. 위치를 말할 때도 be동사를 씁니다." },
+      { en: "Is he your brother?", ko: "그가 너의 형(오빠)이니?", note: "의문문은 be동사를 주어 앞으로 옮깁니다. do를 쓰지 않습니다." },
+      { en: "I'm not hungry.", ko: "나는 배고프지 않다.", note: "부정은 be 뒤에 not. I am not은 I'm not으로 줄입니다." },
+    ],
+    mistakes: [
+      { wrong: "I tired.", right: "I am tired.", why: "형용사는 혼자 동사 역할을 할 수 없습니다. be동사가 꼭 필요합니다." },
+      { wrong: "She are my friend.", right: "She is my friend.", why: "he/she/it과 단수 명사 뒤에는 is를 씁니다." },
+      { wrong: "Do you are a teacher?", right: "Are you a teacher?", why: "be동사 의문문에는 do를 쓰지 않고 be동사를 앞으로 보냅니다." },
+      { wrong: "Yes, I'm.", right: "Yes, I am.", why: "짧은 대답의 끝에서는 줄임말을 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "be동사 vs 일반동사",
+      headers: ["be동사 (am/is/are)", "일반동사 (like, go, have…)"],
+      rows: [
+        { a: "상태·정체·위치: I am happy.", b: "행동·습관: I like music." },
+        { a: "의문문: Are you busy?", b: "의문문: Do you like coffee?" },
+        { a: "부정문: She is not here.", b: "부정문: She does not live here." },
+        { a: "한 문장에 하나만: I am study ✗", b: "be와 함께 쓰지 않음: I am like ✗" },
+      ],
+      summary:
+        "한 문장에는 기본적으로 동사가 하나입니다. '무엇이다/어떤 상태이다'면 be동사, '무엇을 한다'면 일반동사를 고르세요. 'I am like coffee'처럼 둘을 섞는 실수가 매우 흔합니다.",
+    },
+  },
+  {
+    id: "present-simple",
+    level: "A1",
+    title: "Present simple (habits and facts)",
+    titleKo: "현재시제 (습관과 사실)",
+    concept:
+      "현재시제(present simple)는 지금 이 순간의 행동보다는 반복되는 습관, 일상, 변하지 않는 사실, 일정표를 말할 때 쓰는 시제입니다. '나는 매일 아침 커피를 마신다', '물은 100도에서 끓는다'처럼 시간에 크게 상관없이 '늘 그렇다'는 내용을 표현합니다.",
+    structure: {
+      formulas: [
+        "I / you / we / they + 동사원형 (I work.)",
+        "he / she / it + 동사원형 + -s / -es (She works.)",
+        "부정: 주어 + do not / does not + 동사원형",
+        "의문: Do / Does + 주어 + 동사원형 ~?",
+      ],
+      parts: [
+        { label: "Subject (주어)", ko: "행동하는 사람이나 사물" },
+        { label: "Verb (동사)", ko: "3인칭 단수 주어일 때만 -s/-es를 붙입니다" },
+        { label: "Object / Adverb", ko: "목적어(coffee)와 빈도부사(always, usually, often)" },
+      ],
+      wordOrder:
+        "빈도부사(always, usually, often, sometimes, never)는 일반동사 앞, be동사 뒤에 둡니다: I usually walk. / She is always late.",
+    },
+    explanation: [
+      {
+        heading: "언제 쓰나요?",
+        body:
+          "현재시제는 크게 세 가지 상황에서 씁니다. 첫째, 습관과 일상입니다(I get up at seven.). 둘째, 일반적인 사실이나 진리입니다(The sun rises in the east.). 셋째, 정해진 일정입니다(The train leaves at 9.). 한국어로 '~한다'라고 번역되지만, 한국어의 '~한다'는 지금 하고 있는 일에도 쓰기 때문에 주의해야 합니다. '나 지금 밥 먹어'는 영어로 현재진행형 'I'm eating now'가 자연스럽고, 'I eat now'는 어색합니다. 현재시제는 '지금 이 순간'이 아니라 '평소에'라는 느낌이라고 기억하세요.",
+      },
+      {
+        heading: "3인칭 단수 -s 규칙",
+        body:
+          "주어가 he, she, it이거나 단수 명사(my father, the shop)일 때 동사 끝에 -s를 붙입니다. 대부분은 -s만 붙이지만(work → works), -s, -sh, -ch, -x, -o로 끝나면 -es(watch → watches, go → goes), '자음 + y'로 끝나면 y를 i로 바꾸고 -es(study → studies)를 붙입니다. have는 예외로 has가 됩니다. 이 -s는 의미에는 큰 영향이 없지만, 빠뜨리면 원어민에게 바로 문법 오류로 들리기 때문에 정확도를 보여주는 중요한 표시입니다.",
+      },
+      {
+        heading: "빈도부사와 시간 표현",
+        body:
+          "현재시제는 얼마나 자주 하는지를 알려 주는 빈도부사와 함께 쓰일 때 가장 자연스럽습니다. always(항상), usually(보통), often(자주), sometimes(가끔), rarely(드물게), never(절대 ~않다) 순서로 빈도가 줄어듭니다. 빈도부사는 일반동사 앞(I often cook.), be동사 뒤(He is often late.)에 둡니다. every day, on Mondays, twice a week 같은 시간 표현은 보통 문장 끝에 옵니다(I go swimming twice a week.). never는 그 자체가 부정의 뜻이므로 don't와 함께 쓰지 않습니다. 'I don't never eat breakfast'가 아니라 'I never eat breakfast'라고 해야 합니다. 이런 표현들이 보이면 현재시제를 쓰라는 강력한 신호라고 생각하세요.",
+      },
+      {
+        heading: "부정문과 의문문에서는 do / does",
+        body:
+          "일반동사의 부정문과 의문문에는 조동사 do 또는 does가 필요합니다. 주어가 3인칭 단수이면 does를 쓰는데, 이때 -s는 does가 가져가므로 뒤의 동사는 원형으로 돌아갑니다. 즉 'She doesn't works'가 아니라 'She doesn't work', 'Does he likes?'가 아니라 'Does he like?'입니다. -s는 한 문장에 한 번만 붙는다고 생각하면 쉽습니다. 대답은 'Yes, she does. / No, she doesn't.'처럼 do/does로 짧게 합니다.",
+      },
+    ],
+    examples: [
+      { en: "I drink coffee every morning.", ko: "나는 매일 아침 커피를 마신다.", note: "every morning이 반복되는 습관을 보여 줍니다." },
+      { en: "My sister works at a hospital.", ko: "내 여동생은 병원에서 일한다.", note: "3인칭 단수 주어 → works. 현재의 직업·상황도 현재시제." },
+      { en: "Water boils at 100 degrees.", ko: "물은 100도에서 끓는다.", note: "변하지 않는 과학적 사실입니다." },
+      { en: "He doesn't eat meat.", ko: "그는 고기를 먹지 않는다.", note: "does가 -s를 가져가므로 eat은 원형." },
+      { en: "Do you live near here?", ko: "이 근처에 사세요?", note: "일반동사 의문문은 Do + 주어 + 동사원형." },
+      { en: "The bus leaves at 8:15.", ko: "버스는 8시 15분에 출발한다.", note: "정해진 시간표는 현재시제로 말합니다." },
+    ],
+    mistakes: [
+      { wrong: "She work in Seoul.", right: "She works in Seoul.", why: "3인칭 단수 주어에는 동사에 -s를 붙입니다." },
+      { wrong: "He doesn't likes pizza.", right: "He doesn't like pizza.", why: "does 뒤에는 동사원형. -s는 한 번만." },
+      { wrong: "I am go to school every day.", right: "I go to school every day.", why: "be동사와 일반동사를 함께 쓰지 않습니다." },
+      { wrong: "I eat lunch now.", right: "I'm eating lunch now.", why: "지금 진행 중인 일은 현재진행형을 씁니다." },
+    ],
+    comparison: {
+      title: "현재시제 vs 현재진행형",
+      headers: ["현재시제 (I work)", "현재진행형 (I am working)"],
+      rows: [
+        { a: "평소의 습관: I walk to work.", b: "지금 하는 중: I'm walking to work now." },
+        { a: "영구적 사실: She lives in Seoul.", b: "일시적 상황: She's living with friends this month." },
+        { a: "신호어: always, usually, every day", b: "신호어: now, right now, at the moment" },
+      ],
+      summary: "'평소에 늘'이면 현재시제, '지금 이 순간 또는 잠시 동안'이면 현재진행형입니다.",
+    },
+  },
+  {
+    id: "present-perfect",
+    level: "B1",
+    title: "Present perfect",
+    titleKo: "현재완료 (have / has + 과거분사)",
+    concept:
+      "현재완료는 과거에 일어난 일이 현재와 연결되어 있을 때 쓰는 시제입니다. 이름은 '현재'완료이지만, 실제로 말하는 내용은 '과거의 일 + 지금의 관점'입니다. 언제 일어났는지보다 그 일이 지금 어떤 의미를 갖는지에 초점을 둡니다.",
+    structure: {
+      formulas: [
+        "주어 + have / has + 과거분사(p.p.)",
+        "부정: 주어 + have / has + not + 과거분사",
+        "의문: Have / Has + 주어 + 과거분사 ~?",
+      ],
+      parts: [
+        { label: "Subject (주어)", ko: "I/you/we/they → have, he/she/it → has" },
+        { label: "Auxiliary have/has (조동사)", ko: "시제를 만드는 조동사. '가지다'라는 뜻이 아닙니다" },
+        { label: "Past participle (과거분사)", ko: "규칙동사는 -ed(worked), 불규칙동사는 따로 외웁니다(go → gone, see → seen)" },
+      ],
+      wordOrder:
+        "ever, never, already, just는 보통 have/has와 과거분사 사이에 들어갑니다: I have just finished. / Have you ever been to Jeju? yet은 문장 끝에 옵니다.",
+    },
+    explanation: [
+      {
+        heading: "과거와 현재를 잇는 시제",
+        body:
+          "한국어에는 현재완료에 정확히 대응하는 시제가 없어서 많은 한국인 학습자가 어려워합니다. 'I lost my key'와 'I have lost my key'는 모두 '열쇠를 잃어버렸다'로 번역되지만 느낌이 다릅니다. 과거시제는 '과거에 잃어버렸다'는 사실만 말하고 지금은 찾았는지 알 수 없습니다. 현재완료는 '잃어버려서 지금 열쇠가 없다'는 현재 상황을 함께 전달합니다. 즉, 현재완료를 쓰는 사람의 시선은 과거가 아니라 지금에 있습니다.",
+      },
+      {
+        heading: "네 가지 주요 용법: 경험, 완료, 계속, 결과",
+        body:
+          "첫째, 경험은 '지금까지 살면서 ~해 본 적이 있다'는 뜻으로 ever, never, before, once 등과 자주 씁니다(I have been to Japan twice.). 둘째, 완료는 '방금·이미 ~했다'로 just, already, yet과 어울립니다(She has already left.). 셋째, 계속은 과거에 시작된 일이 지금까지 이어지는 경우로 for와 since가 핵심입니다(I have lived here for three years.). 넷째, 결과는 과거 행동의 결과가 지금 남아 있는 경우입니다(He has gone to London. → 그래서 지금 여기 없다). 특히 has been to(가 본 적이 있다, 지금은 돌아옴)와 has gone to(가 버렸다, 지금 거기 있음)의 차이는 시험에도 자주 나옵니다.",
+      },
+      {
+        heading: "since와 for, 그리고 함께 쓸 수 없는 표현",
+        body:
+          "for 뒤에는 기간(for two hours, for ten years)이, since 뒤에는 시작 시점(since 2020, since Monday, since I was a child)이 옵니다. 또 하나 중요한 규칙은 현재완료가 yesterday, last week, in 2019, ago처럼 '끝난 과거 시점'을 나타내는 표현과 함께 쓰일 수 없다는 점입니다. 'I have seen him yesterday'는 틀린 문장입니다. 특정한 과거 시점을 말하는 순간 시선이 과거로 이동하므로 과거시제(I saw him yesterday)를 써야 합니다. 반대로 today, this week처럼 아직 끝나지 않은 시간과는 현재완료를 쓸 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "I have lived in Germany for three years.", ko: "나는 3년째 독일에 살고 있다.", note: "계속 용법: 3년 전에 시작해 지금도 살고 있습니다. for + 기간." },
+      { en: "Have you ever tried kimchi stew?", ko: "김치찌개 먹어 본 적 있어요?", note: "경험 용법: 지금까지의 인생 전체를 묻습니다. 언제인지는 중요하지 않습니다." },
+      { en: "She has just finished her report.", ko: "그녀는 방금 보고서를 끝냈다.", note: "완료 용법: just가 '바로 조금 전'을 강조하며 결과가 지금 중요합니다." },
+      { en: "They haven't arrived yet.", ko: "그들은 아직 도착하지 않았다.", note: "완료 용법의 부정. yet은 부정문·의문문 끝에 옵니다." },
+      { en: "He has gone to Busan.", ko: "그는 부산에 가 버렸다(지금 여기 없다).", note: "결과 용법: 간 결과로 지금 부산에 있습니다. has been to와 비교하세요." },
+      { en: "We have known each other since 2015.", ko: "우리는 2015년부터 알고 지냈다.", note: "since + 시작 시점. know처럼 상태 동사는 진행형 대신 현재완료로 '계속'을 나타냅니다." },
+    ],
+    mistakes: [
+      { wrong: "I have seen that movie last week.", right: "I saw that movie last week.", why: "last week처럼 끝난 과거 시점이 있으면 과거시제를 씁니다." },
+      { wrong: "I live here since 2020.", right: "I have lived here since 2020.", why: "과거부터 지금까지의 계속은 현재시제가 아니라 현재완료입니다." },
+      { wrong: "She has went home.", right: "She has gone home.", why: "have/has 뒤에는 과거형(went)이 아니라 과거분사(gone)가 옵니다." },
+      { wrong: "I have lived here since three years.", right: "I have lived here for three years.", why: "기간에는 for, 시작 시점에는 since를 씁니다." },
+    ],
+    comparison: {
+      title: "has been to vs has gone to",
+      headers: ["has been to", "has gone to"],
+      rows: [
+        { a: "가 본 적이 있다 (경험)", b: "가 버렸다 (결과)" },
+        { a: "지금은 돌아와 있음", b: "지금 그곳에 있거나 가는 중" },
+        { a: "She has been to Paris twice.", b: "She has gone to Paris. (그래서 지금 없음)" },
+      ],
+      summary: "been은 '다녀온' 경험, gone은 '떠나서 아직 안 돌아온' 결과입니다.",
+    },
+  },
+  {
+    id: "pp-vs-past",
+    level: "B1",
+    title: "Present perfect vs past simple",
+    titleKo: "현재완료 vs 과거시제",
+    concept:
+      "현재완료와 과거시제는 모두 과거에 일어난 일을 말하지만, 말하는 사람의 시선이 다릅니다. 과거시제는 이미 끝나 버린 과거의 한 시점을 바라보고, 현재완료는 지금의 시점에서 과거를 되돌아봅니다. 이 차이를 이해하면 두 시제를 자연스럽게 구별할 수 있습니다.",
+    structure: {
+      formulas: [
+        "과거시제: 주어 + 동사의 과거형 (+ 끝난 시점)",
+        "현재완료: 주어 + have / has + 과거분사 (+ 지금까지)",
+      ],
+      parts: [
+        { label: "Finished time", ko: "yesterday, last year, in 2010, two days ago, when I was a child → 과거시제" },
+        { label: "Unfinished time", ko: "today, this week, so far, ever, since, for (지금까지) → 현재완료 가능" },
+        { label: "No time mentioned", ko: "시점 없이 경험·결과를 말하면 보통 현재완료" },
+      ],
+      wordOrder:
+        "대화는 흔히 현재완료로 주제를 꺼낸 뒤, 구체적인 내용은 과거시제로 이어 갑니다: Have you been to Jeju? — Yes, I went there last summer.",
+    },
+    explanation: [
+      {
+        heading: "핵심은 '시점'과 '현재와의 관련성'",
+        body:
+          "가장 확실한 기준은 문장에 끝난 과거 시점이 있는지입니다. yesterday, last month, in 2019, two years ago, when I was young 같은 표현이 있으면 무조건 과거시제를 씁니다. 반대로 시점을 밝히지 않고 '그런 일이 있었다'는 사실이나 그 결과가 지금 중요하다면 현재완료를 씁니다. 예를 들어 'I've lost my phone'은 '휴대폰을 잃어버려서 지금 없다'는 현재 상황을 알리는 말이고, 'I lost my phone last week'는 지난주에 일어난 사건을 보고하는 말입니다.",
+      },
+      {
+        heading: "기간과 사람의 생존 여부",
+        body:
+          "for와 함께 쓸 때도 의미가 달라집니다. 'I lived in Seoul for five years'는 서울에서 5년 살았지만 지금은 살지 않는다는 뜻이고, 'I have lived in Seoul for five years'는 5년 전부터 지금까지 계속 서울에 산다는 뜻입니다. 경험을 말할 때도 비슷합니다. 'My grandfather visited Paris three times'는 할아버지가 돌아가셨거나 더 이상 그런 경험을 추가할 수 없는 상황을 암시할 수 있고, 'My grandfather has visited Paris three times'는 앞으로도 경험이 늘어날 수 있는 살아 있는 시간 범위를 말합니다.",
+      },
+      {
+        heading: "질문 패턴과 미국·영국 영어의 차이",
+        body:
+          "When으로 시작하는 질문은 특정 시점을 묻기 때문에 현재완료와 함께 쓰지 않습니다. 'When have you arrived?'가 아니라 'When did you arrive?'가 맞습니다. 또한 미국 영어에서는 just, already, yet과 함께 과거시제를 쓰는 경우도 흔합니다(Did you eat yet? / I already did it.). 영국 영어에서는 현재완료를 더 엄격하게 씁니다. 시험이나 격식 있는 글에서는 현재완료를 쓰는 것이 안전하지만, 미국식 대화에서 과거시제를 들어도 틀린 것은 아니라는 점을 알아 두세요.",
+      },
+    ],
+    examples: [
+      { en: "I've lost my wallet. Can you lend me some money?", ko: "지갑을 잃어버렸어. 돈 좀 빌려줄래?", note: "잃어버린 결과(지금 지갑이 없음)가 중요하므로 현재완료." },
+      { en: "I lost my wallet on the subway yesterday.", ko: "어제 지하철에서 지갑을 잃어버렸어.", note: "yesterday라는 끝난 시점이 있어 과거시제." },
+      { en: "She has worked here since March.", ko: "그녀는 3월부터 여기서 일하고 있다.", note: "3월부터 지금까지 계속 → 현재완료." },
+      { en: "She worked here for two years before she moved.", ko: "그녀는 이사하기 전에 여기서 2년 일했다.", note: "이미 끝난 기간 → 과거시제." },
+      { en: "Have you seen the new Korean film everyone is talking about? — Yes, I saw it on Friday.", ko: "다들 이야기하는 그 새 한국 영화 봤어? — 응, 금요일에 봤어.", note: "주제를 꺼낼 때는 현재완료, 구체적 시점을 말하면 과거시제." },
+      { en: "When did you start learning English?", ko: "언제 영어 공부를 시작했어요?", note: "When은 특정 시점을 묻기 때문에 과거시제." },
+    ],
+    mistakes: [
+      { wrong: "When have you finished?", right: "When did you finish?", why: "When 질문은 시점을 묻기 때문에 과거시제를 씁니다." },
+      { wrong: "I have visited Jeju in 2022.", right: "I visited Jeju in 2022.", why: "in 2022는 끝난 시점이므로 현재완료를 쓸 수 없습니다." },
+      { wrong: "I didn't see him since Monday.", right: "I haven't seen him since Monday.", why: "since는 '그때부터 지금까지'를 뜻하므로 현재완료와 씁니다." },
+    ],
+    comparison: {
+      title: "한눈에 비교",
+      headers: ["과거시제 (Past simple)", "현재완료 (Present perfect)"],
+      rows: [
+        { a: "끝난 시점: yesterday, last year, ago", b: "지금까지: ever, never, so far, since, yet" },
+        { a: "사건 보고: I broke my arm in 2020.", b: "현재 결과: I've broken my arm. (지금 깁스 중)" },
+        { a: "끝난 기간: I lived there for 5 years.", b: "계속 중: I've lived here for 5 years." },
+        { a: "When did you…?", b: "Have you ever…?" },
+      ],
+      summary: "시점이 보이면 과거시제, '지금'과 연결되면 현재완료. 대화는 현재완료로 시작해 과거시제로 이어지는 경우가 많습니다.",
+    },
+  },
+];
+
+export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

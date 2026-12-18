@@ -1,0 +1,480 @@
+// Pure progress engine. Every mutation returns the next state plus the database
+// events it implies, so persistence (local or Supabase) stays separate from rules.
+
+import type { CEFR, Exercise, Lesson } from "@/content/types";
+import { courses, lessonById } from "@/content/courses";
+import {
+  COINS, XP, dayKey, weekKey, gainHearts, levelFromXp, lessonXp, loseHeart, questsFor, touchStreak,
+  type Hearts, type QuestDef, type Streak, MAX_HEARTS,
+} from "./gamification";
+import { ACHIEVEMENTS, DEFAULT_OWNED, MAX_FREEZES, shopItemById, type AchievementStats } from "./catalog";
+import { newItem, review, type SrsItem } from "./srs";
+
+export interface LessonRecord {
+  attempts: number;
+  completions: number;
+  bestAccuracy: number;
+  passed: boolean;
+  lastCompleted: number | null;
+}
+
+export interface DailyCounters {
+  day: string;
+  lessons: number;
+  xp: number;
+  perfect: number;
+  pronunciation: number;
+  reviews: number;
+  words: number;
+  seconds: number;
+  claimed: string[];
+  goalBonus: boolean;
+}
+
+export interface ProgressState {
+  version: 1;
+  profile: {
+    displayName: string;
+    cefr: CEFR;
+    dailyGoalXp: number;
+    theme: "light" | "dark" | "system";
+    notifications: boolean;
+    onboarded: boolean;
+    leaderboardPrivate: boolean;
+    /** Hearts are also used in normal lessons (exams always use them). */
+    challengeMode: boolean;
+  };
+  xp: number;
+  coins: number;
+  hearts: Hearts;
+  streak: Streak;
+  lessons: Record<string, LessonRecord>;
+  skills: Record<string, { correct: number; total: number }>;
+  missed: Record<string, number>;
+  srs: Record<string, SrsItem>;
+  notebook: string[];
+  daily: DailyCounters;
+  activity: Record<string, { xp: number; seconds: number; lessons: number; correct: number; total: number }>;
+  achievements: Record<string, number>;
+  inventory: { owned: string[]; equipped: { avatar: string; background: string; theme: string; accessory: string | null; animation: string } };
+  counters: { pronunciationExercises: number; perfectLessons: number; reviews: number; grammarLessons: number; examsPassed: number };
+  weekly: { week: string; xp: number };
+  xpLog: { at: number; amount: number; reason: string }[];
+}
+
+export type DbEvent =
+  | { table: "user_answers"; row: { exercise_id: string; lesson_id: string | null; correct: boolean; answer: string | null; mode: string; tags: string[]; answered_at: string } }
+  | { table: "xp_transactions"; row: { amount: number; reason: string; created_at: string; week: string } }
+  | { table: "lesson_progress"; row: { lesson_id: string } & LessonRecord }
+  | { table: "srs_items"; row: SrsItem }
+  | { table: "user_achievements"; row: { achievement_id: string; unlocked_at: string } }
+  | { table: "daily_quests"; row: { day: string; quest_id: string; completed_at: string } }
+  | { table: "purchases"; row: { item_id: string; price: number; purchased_at: string } };
+
+export interface Result {
+  state: ProgressState;
+  events: DbEvent[];
+}
+
+const iso = (ms: number) => new Date(ms).toISOString();
+
+export function emptyDaily(day: string): DailyCounters {
+  return { day, lessons: 0, xp: 0, perfect: 0, pronunciation: 0, reviews: 0, words: 0, seconds: 0, claimed: [], goalBonus: false };
+}
+
+export function initialState(now = Date.now()): ProgressState {
+  return {
+    version: 1,
+    profile: { displayName: "Learner", cefr: "A1", dailyGoalXp: 50, theme: "system", notifications: false, onboarded: false, leaderboardPrivate: false, challengeMode: false },
+    xp: 0,
+    coins: 100,
+    hearts: { count: MAX_HEARTS, since: now },
+    streak: { current: 0, longest: 0, lastActive: null, freezes: 0, frozenDays: [] },
+    lessons: {},
+    skills: {},
+    missed: {},
+    srs: {},
+    notebook: [],
+    daily: emptyDaily(dayKey(new Date(now))),
+    activity: {},
+    achievements: {},
+    inventory: { owned: [...DEFAULT_OWNED], equipped: { avatar: "avatar-fish", background: "bg-sky", theme: "theme-sky", accessory: null, animation: "anim-confetti" } },
+    counters: { pronunciationExercises: 0, perfectLessons: 0, reviews: 0, grammarLessons: 0, examsPassed: 0 },
+    weekly: { week: weekKey(new Date(now)), xp: 0 },
+    xpLog: [],
+  };
+}
+
+/** Fill in fields added after a state was saved, so old saves keep working. */
+export function migrate(raw: unknown, now = Date.now()): ProgressState {
+  const base = initialState(now);
+  if (!raw || typeof raw !== "object") return base;
+  const s = raw as Partial<ProgressState>;
+  return {
+    ...base,
+    ...s,
+    profile: { ...base.profile, ...s.profile },
+    inventory: { owned: s.inventory?.owned ?? base.inventory.owned, equipped: { ...base.inventory.equipped, ...s.inventory?.equipped } },
+    counters: { ...base.counters, ...s.counters },
+    streak: { ...base.streak, ...s.streak },
+    version: 1,
+  };
+}
+
+/** Reset per-day and per-week counters when the calendar moves on. */
+export function rollover(s: ProgressState, now = Date.now()): ProgressState {
+  const d = new Date(now);
+  const today = dayKey(d);
+  const week = weekKey(d);
+  let next = s;
+  if (s.daily.day !== today) next = { ...next, daily: emptyDaily(today) };
+  if (s.weekly.week !== week) next = { ...next, weekly: { week, xp: 0 } };
+  return next;
+}
+
+// ── Quests ────────────────────────────────────────────────────────────────
+export function todaysQuests(s: ProgressState): (QuestDef & { progress: number; done: boolean })[] {
+  return questsFor(s.daily.day, s.profile.displayName).map((q) => {
+    const v = { lessons: s.daily.lessons, xp: s.daily.xp, perfect: s.daily.perfect, pronunciation: s.daily.pronunciation, reviews: s.daily.reviews, words: s.daily.words, minutes: Math.floor(s.daily.seconds / 60) }[q.metric];
+    return { ...q, progress: Math.min(v, q.target), done: v >= q.target };
+  });
+}
+
+function settleQuests(s: ProgressState, now: number, events: DbEvent[], notes: string[]): ProgressState {
+  let next = s;
+  for (const q of todaysQuests(next)) {
+    if (q.done && !next.daily.claimed.includes(q.id)) {
+      next = { ...next, coins: next.coins + COINS.quest, daily: { ...next.daily, claimed: [...next.daily.claimed, q.id] } };
+      events.push({ table: "daily_quests", row: { day: next.daily.day, quest_id: q.id, completed_at: iso(now) } });
+      notes.push(`퀘스트 완료: ${q.label} (+${COINS.quest} 🐟)`);
+    }
+  }
+  const all = todaysQuests(next);
+  if (all.every((q) => q.done) && !next.daily.goalBonus) {
+    next = { ...next, daily: { ...next.daily, goalBonus: true }, coins: next.coins + COINS.allQuests };
+    next = addXp(next, XP.dailyGoals, "daily-goals", now, events);
+    notes.push(`오늘의 목표 모두 달성! +${XP.dailyGoals} XP, +${COINS.allQuests} 🐟`);
+  }
+  return next;
+}
+
+// ── XP ────────────────────────────────────────────────────────────────────
+function addXp(s: ProgressState, amount: number, reason: string, now: number, events: DbEvent[]): ProgressState {
+  const day = s.daily.day;
+  const act = s.activity[day] ?? { xp: 0, seconds: 0, lessons: 0, correct: 0, total: 0 };
+  events.push({ table: "xp_transactions", row: { amount, reason, created_at: iso(now), week: s.weekly.week } });
+  return {
+    ...s,
+    xp: s.xp + amount,
+    daily: { ...s.daily, xp: s.daily.xp + amount },
+    weekly: { ...s.weekly, xp: s.weekly.xp + amount },
+    activity: { ...s.activity, [day]: { ...act, xp: act.xp + amount } },
+    xpLog: [...s.xpLog, { at: now, amount, reason }].slice(-200),
+  };
+}
+
+// ── Answers ───────────────────────────────────────────────────────────────
+export type AnswerMode = "lesson" | "practice" | "review";
+
+export function recordAnswer(
+  s: ProgressState,
+  ex: Exercise,
+  correct: boolean,
+  opts: { mode: AnswerMode; lessonId: string | null; answer?: string; useHearts: boolean },
+  now = Date.now(),
+): Result {
+  const events: DbEvent[] = [];
+  const skills = { ...s.skills };
+  for (const t of ex.tags) {
+    const cur = skills[t] ?? { correct: 0, total: 0 };
+    skills[t] = { correct: cur.correct + (correct ? 1 : 0), total: cur.total + 1 };
+  }
+  const missed = { ...s.missed };
+  const srs = { ...s.srs };
+  const key = `ex:${ex.id}`;
+  if (!correct) {
+    missed[ex.id] = (missed[ex.id] ?? 0) + 1;
+    // Wrong answers are queued for review and prioritised.
+    srs[key] = srs[key] ? review(srs[key], false, now) : { ...newItem(key, now), lapses: 1 };
+    events.push({ table: "srs_items", row: srs[key] });
+  } else if (opts.mode === "review" && srs[key]) {
+    srs[key] = review(srs[key], true, now);
+    events.push({ table: "srs_items", row: srs[key] });
+  }
+  const day = s.daily.day;
+  const act = s.activity[day] ?? { xp: 0, seconds: 0, lessons: 0, correct: 0, total: 0 };
+  const hearts = !correct && opts.useHearts ? loseHeart(s.hearts, now) : s.hearts;
+  const isPron = ex.tags.some((t) => t.startsWith("pron:"));
+  events.push({
+    table: "user_answers",
+    row: { exercise_id: ex.id, lesson_id: opts.lessonId, correct, answer: opts.answer ?? null, mode: opts.mode, tags: ex.tags, answered_at: iso(now) },
+  });
+  return {
+    state: {
+      ...s,
+      skills,
+      missed,
+      srs,
+      hearts,
+      activity: { ...s.activity, [day]: { ...act, correct: act.correct + (correct ? 1 : 0), total: act.total + 1 } },
+      counters: { ...s.counters, pronunciationExercises: s.counters.pronunciationExercises + (isPron && correct ? 1 : 0) },
+    },
+    events,
+  };
+}
+
+/** Review an SRS item that is not an exercise (e.g. a vocabulary card). */
+export function reviewKey(s: ProgressState, key: string, correct: boolean, now = Date.now()): Result {
+  const item = review(s.srs[key] ?? newItem(key, now), correct, now);
+  return { state: { ...s, srs: { ...s.srs, [key]: item } }, events: [{ table: "srs_items", row: item }] };
+}
+
+// ── Lessons ───────────────────────────────────────────────────────────────
+export interface LessonSummary {
+  accuracy: number;
+  passed: boolean;
+  perfect: boolean;
+  xp: number;
+  coins: number;
+  levelUp: number | null;
+  streak: number;
+  streakMilestone?: number;
+  achievements: string[];
+  notes: string[];
+}
+
+export function completeLesson(
+  s0: ProgressState,
+  lesson: Lesson,
+  tally: { correct: number; total: number },
+  now = Date.now(),
+): Result & { summary: LessonSummary } {
+  const events: DbEvent[] = [];
+  const notes: string[] = [];
+  let s = rollover(s0, now);
+  const accuracy = tally.total ? tally.correct / tally.total : 0;
+  const passed = accuracy >= lesson.passAccuracy;
+  const perfect = tally.total > 0 && tally.correct === tally.total;
+  const prev = s.lessons[lesson.id] ?? { attempts: 0, completions: 0, bestAccuracy: 0, passed: false, lastCompleted: null };
+  const rec: LessonRecord = {
+    attempts: prev.attempts + 1,
+    completions: prev.completions + (passed ? 1 : 0),
+    bestAccuracy: Math.max(prev.bestAccuracy, accuracy),
+    passed: prev.passed || passed,
+    lastCompleted: passed ? now : prev.lastCompleted,
+  };
+  s = { ...s, lessons: { ...s.lessons, [lesson.id]: rec } };
+  events.push({ table: "lesson_progress", row: { lesson_id: lesson.id, ...rec } });
+
+  const levelBefore = levelFromXp(s.xp).level;
+  let xp = 0;
+  let coins = 0;
+  let streakMilestone: number | undefined;
+  if (passed) {
+    // Replays still earn XP (practice is learning) but exam XP and coins are only paid once.
+    const firstPass = !prev.passed;
+    xp = lesson.kind === "exam" && !firstPass ? XP.lesson + (perfect ? XP.perfectBonus : 0) : lessonXp(lesson.kind, perfect);
+    coins = COINS.lesson + (perfect ? COINS.perfect : 0) + (lesson.kind === "exam" && firstPass ? COINS.exam : 0);
+    s = addXp(s, xp, `lesson:${lesson.id}`, now, events);
+    s = { ...s, coins: s.coins + coins };
+
+    const day = s.daily.day;
+    const act = s.activity[day] ?? { xp: 0, seconds: 0, lessons: 0, correct: 0, total: 0 };
+    const newWords = firstPass ? (lesson.vocabIds ?? []).filter((v) => !s.notebook.includes(v)) : [];
+    const srs = { ...s.srs };
+    for (const v of newWords) srs[`vocab:${v}`] = newItem(`vocab:${v}`, now);
+    for (const v of newWords) events.push({ table: "srs_items", row: srs[`vocab:${v}`] });
+    s = {
+      ...s,
+      srs,
+      notebook: [...s.notebook, ...newWords],
+      activity: { ...s.activity, [day]: { ...act, lessons: act.lessons + 1 } },
+      daily: {
+        ...s.daily,
+        lessons: s.daily.lessons + 1,
+        perfect: s.daily.perfect + (perfect ? 1 : 0),
+        pronunciation: s.daily.pronunciation + (lesson.kind === "pronunciation" ? 1 : 0),
+        words: s.daily.words + newWords.length,
+      },
+      counters: {
+        ...s.counters,
+        perfectLessons: s.counters.perfectLessons + (perfect ? 1 : 0),
+        grammarLessons: s.counters.grammarLessons + (lesson.kind === "grammar" ? 1 : 0),
+        examsPassed: s.counters.examsPassed + (lesson.kind === "exam" && firstPass ? 1 : 0),
+      },
+    };
+    const st = touchStreak(s.streak, s.daily.day);
+    s = { ...s, streak: st.streak };
+    if (st.usedFreezes) notes.push(`스트릭 보호 ${st.usedFreezes}개가 사용되어 연속 기록이 유지되었습니다.`);
+    if (st.milestone) {
+      streakMilestone = st.milestone;
+      s = { ...s, coins: s.coins + COINS.streakMilestone };
+      notes.push(`${st.milestone}일 연속 학습 달성! +${COINS.streakMilestone} 🐟`);
+    }
+    s = settleQuests(s, now, events, notes);
+  }
+  const ach = unlockAchievements(s, now, events);
+  s = ach.state;
+  const levelAfter = levelFromXp(s.xp).level;
+  return {
+    state: s,
+    events,
+    summary: {
+      accuracy, passed, perfect, xp, coins,
+      levelUp: levelAfter > levelBefore ? levelAfter : null,
+      streak: s.streak.current, streakMilestone,
+      achievements: ach.unlocked, notes,
+    },
+  };
+}
+
+/** Finish a revision session: XP, a heart back, quest progress. */
+export function completeReview(s0: ProgressState, tally: { correct: number; total: number }, now = Date.now()): Result & { summary: LessonSummary } {
+  const events: DbEvent[] = [];
+  const notes: string[] = [];
+  let s = rollover(s0, now);
+  const accuracy = tally.total ? tally.correct / tally.total : 0;
+  const levelBefore = levelFromXp(s.xp).level;
+  s = addXp(s, XP.revision, "revision", now, events);
+  const heartsBefore = s.hearts.count;
+  s = { ...s, coins: s.coins + COINS.revision, hearts: gainHearts(s.hearts, 1, now) };
+  if (s.hearts.count > heartsBefore) notes.push("복습으로 하트 1개를 회복했습니다.");
+  s = {
+    ...s,
+    daily: { ...s.daily, reviews: s.daily.reviews + tally.total },
+    counters: { ...s.counters, reviews: s.counters.reviews + tally.total },
+  };
+  const st = touchStreak(s.streak, s.daily.day);
+  s = { ...s, streak: st.streak };
+  s = settleQuests(s, now, events, notes);
+  const ach = unlockAchievements(s, now, events);
+  s = ach.state;
+  const levelAfter = levelFromXp(s.xp).level;
+  return {
+    state: s, events,
+    summary: {
+      accuracy, passed: true, perfect: accuracy === 1, xp: XP.revision, coins: COINS.revision,
+      levelUp: levelAfter > levelBefore ? levelAfter : null, streak: s.streak.current,
+      streakMilestone: st.milestone, achievements: ach.unlocked, notes,
+    },
+  };
+}
+
+export function addStudyTime(s0: ProgressState, seconds: number, now = Date.now()): Result {
+  const events: DbEvent[] = [];
+  let s = rollover(s0, now);
+  const day = s.daily.day;
+  const act = s.activity[day] ?? { xp: 0, seconds: 0, lessons: 0, correct: 0, total: 0 };
+  s = { ...s, daily: { ...s.daily, seconds: s.daily.seconds + seconds }, activity: { ...s.activity, [day]: { ...act, seconds: act.seconds + seconds } } };
+  s = settleQuests(s, now, events, []);
+  return { state: s, events };
+}
+
+// ── Achievements ──────────────────────────────────────────────────────────
+export function achievementStats(s: ProgressState): AchievementStats {
+  const levelsCompleted = courses.filter((c) => {
+    const ids = c.units.flatMap((u) => u.lessonIds);
+    const fullyAuthored = c.units.every((u) => u.lessonIds.length > 0);
+    return fullyAuthored && ids.length > 0 && ids.every((id) => s.lessons[id]?.passed);
+  }).length;
+  return {
+    lessons: Object.values(s.lessons).filter((l) => l.passed).length,
+    grammarLessons: s.counters.grammarLessons,
+    pronunciationExercises: s.counters.pronunciationExercises,
+    words: s.notebook.length,
+    longestStreak: s.streak.longest,
+    examsPassed: s.counters.examsPassed,
+    perfectLessons: s.counters.perfectLessons,
+    reviews: s.counters.reviews,
+    levelsCompleted,
+  };
+}
+
+function unlockAchievements(s: ProgressState, now: number, events: DbEvent[]): { state: ProgressState; unlocked: string[] } {
+  const stats = achievementStats(s);
+  const unlocked: string[] = [];
+  const achievements = { ...s.achievements };
+  let coins = s.coins;
+  for (const a of ACHIEVEMENTS) {
+    if (!achievements[a.id] && a.value(stats) >= a.target) {
+      achievements[a.id] = now;
+      coins += COINS.achievement;
+      unlocked.push(a.id);
+      events.push({ table: "user_achievements", row: { achievement_id: a.id, unlocked_at: iso(now) } });
+    }
+  }
+  return { state: { ...s, achievements, coins }, unlocked };
+}
+
+// ── Shop ──────────────────────────────────────────────────────────────────
+export function buyItem(s: ProgressState, itemId: string, now = Date.now()): Result & { error?: string } {
+  const item = shopItemById[itemId];
+  if (!item) return { state: s, events: [], error: "존재하지 않는 아이템입니다." };
+  if (s.coins < item.price) return { state: s, events: [], error: "Fish Coins가 부족합니다." };
+  if (item.category === "powerup") {
+    if (s.streak.freezes >= MAX_FREEZES) return { state: s, events: [], error: `스트릭 보호는 최대 ${MAX_FREEZES}개까지 보유할 수 있습니다.` };
+    return {
+      state: { ...s, coins: s.coins - item.price, streak: { ...s.streak, freezes: s.streak.freezes + 1 } },
+      events: [{ table: "purchases", row: { item_id: itemId, price: item.price, purchased_at: iso(now) } }],
+    };
+  }
+  if (s.inventory.owned.includes(itemId)) return { state: s, events: [], error: "이미 보유한 아이템입니다." };
+  return {
+    state: { ...s, coins: s.coins - item.price, inventory: { ...s.inventory, owned: [...s.inventory.owned, itemId] } },
+    events: [{ table: "purchases", row: { item_id: itemId, price: item.price, purchased_at: iso(now) } }],
+  };
+}
+
+export function equipItem(s: ProgressState, itemId: string | null, slot: keyof ProgressState["inventory"]["equipped"]): ProgressState {
+  if (itemId && !s.inventory.owned.includes(itemId)) return s;
+  if (!itemId && slot !== "accessory") return s;
+  return { ...s, inventory: { ...s.inventory, equipped: { ...s.inventory.equipped, [slot]: itemId } } };
+}
+
+// ── Course unlocking ──────────────────────────────────────────────────────
+/** A unit is open when it is the first unit of a level or the previous unit's lessons are all passed. */
+export function isUnitUnlocked(s: ProgressState, unitId: string): boolean {
+  for (const c of courses) {
+    const i = c.units.findIndex((u) => u.id === unitId);
+    if (i < 0) continue;
+    if (i === 0) return true;
+    // Learners placed at a level may open any unit up to the first unfinished authored one.
+    for (let j = 0; j < i; j++) {
+      const u = c.units[j];
+      if (u.lessonIds.length === 0) continue;
+      if (!u.lessonIds.every((id) => s.lessons[id]?.passed)) return false;
+    }
+    return true;
+  }
+  return false;
+}
+
+/** Lessons inside a unit unlock in order. */
+export function isLessonUnlocked(s: ProgressState, lessonId: string): boolean {
+  const lesson = lessonById[lessonId];
+  if (!lesson) return false;
+  if (!isUnitUnlocked(s, lesson.unitId)) return false;
+  const ids = courses.flatMap((c) => c.units).find((u) => u.id === lesson.unitId)!.lessonIds;
+  const idx = ids.indexOf(lessonId);
+  return idx === 0 || !!s.lessons[ids[idx - 1]]?.passed;
+}
+
+/** Next lesson to continue: first unlocked, unpassed lesson at the learner's level (or any). */
+export function nextLesson(s: ProgressState): Lesson | null {
+  const order = [s.profile.cefr, ...courses.map((c) => c.level).filter((l) => l !== s.profile.cefr)];
+  for (const level of order) {
+    const c = courses.find((x) => x.level === level)!;
+    for (const u of c.units) for (const id of u.lessonIds) if (!s.lessons[id]?.passed && isLessonUnlocked(s, id)) return lessonById[id];
+  }
+  return null;
+}
+
+/** Tags the learner gets wrong most often (min 3 attempts), weakest first. */
+export function weakestTags(s: ProgressState, limit = 5): { tag: string; accuracy: number; total: number }[] {
+  return Object.entries(s.skills)
+    .filter(([, v]) => v.total >= 3)
+    .map(([tag, v]) => ({ tag, accuracy: v.correct / v.total, total: v.total }))
+    .filter((t) => t.accuracy < 0.8)
+    .sort((a, b) => a.accuracy - b.accuracy)
+    .slice(0, limit);
+}
