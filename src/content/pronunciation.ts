@@ -556,6 +556,39 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "decided", ipa: "/dɪˈsaɪdɪd/", ko: "결정했다 (/ɪd/)" },
     ],
   },
+  {
+    id: "linking",
+    level: "A1",
+    title: "Linking sounds",
+    titleKo: "연음 (소리 연결)",
+    sounds: [
+      { symbol: "C+V", label: "자음 + 모음: an apple → [어내플], get up → [게럽]" },
+      { symbol: "/w/ /j/", label: "모음 + 모음: go out → [고우와웃], I am → [아이얌]" },
+      { symbol: "C+C", label: "같은 자음: want to → [원투], bus stop → [버스탑]" },
+    ],
+    mouth:
+      "연음은 단어와 단어 사이를 끊지 않고 하나의 긴 단어처럼 이어 말하는 것입니다. 앞 단어의 마지막 자음을 다음 단어의 첫 모음에 붙여 발음하세요: Let's eat → [렛치잇]. 모음끼리 만나면 입 모양에 따라 /w/(입술이 둥근 모음 뒤)나 /j/(입꼬리가 옆으로 당겨진 모음 뒤) 소리를 살짝 넣어 이어 줍니다. 같은 자음이 연달아 오면 한 번만, 조금 길게 발음합니다.",
+    voicing: "연음할 때도 원래 소리의 유성·무성은 그대로입니다. 단, 미국 영어에서 모음 사이의 /t/는 [ㄹ]에 가까운 유성음으로 바뀝니다: get up [게럽], what about [와러바웃].",
+    koreanDifficulty:
+      "한국어도 '밥을 → [바블]'처럼 받침이 다음 모음으로 넘어가는 연음이 있어 원리는 익숙합니다. 그런데 영어를 말할 때는 단어마다 또박또박 끊어 [렛츠 / 잇]처럼 말하는 경향이 있어 부자연스럽게 들립니다. 듣기에서는 원어민이 단어를 이어 말해 'What are you going to do?'가 [워러유고나두]처럼 들려 한 단어도 못 알아듣는 일이 생깁니다. 연음 규칙을 알면 말하기와 듣기가 모두 쉬워집니다.",
+    stress: "연음으로 이어지는 단어들은 대부분 약한 기능어(an, of, at, to, it)입니다. 강세는 여전히 내용어에 둡니다: Let's GO out at SEV-en → [렛츠 고우와웃앳 세븐].",
+    linking: "자주 쓰는 덩어리: want to → wanna(구어), going to → gonna(구어), Let's eat out → [렛치잇아웃], pick it up → [피키럽], an hour → [어나워].",
+    intonation: "연음된 덩어리는 한 번의 호흡으로 말하고, 덩어리 끝에서 억양을 정합니다: Let's go out ↘ / Do you want to come? ↗",
+    examples: [
+      { word: "Let's eat out.", ipa: "/lets iːt aʊt/", ko: "외식하자 → [렛치잇아웃]" },
+      { word: "Let's go out.", ipa: "/lets ɡoʊ waʊt/", ko: "나가자 → [렛츠고우와웃]" },
+      { word: "an apple", ipa: "/ən ˈæpəl/", ko: "사과 하나 → [어내플]" },
+      { word: "get up", ipa: "/ɡet ʌp/", ko: "일어나다 → [게럽] (미국)" },
+      { word: "What about it?", ipa: "/wʌt əˈbaʊt ɪt/", ko: "그건 어때? → [와러바우릿]" },
+      { word: "I'd like to", ipa: "/aɪd laɪk tə/", ko: "~하고 싶어요 → [아이들라익트]" },
+      { word: "want to", ipa: "/ˈwɑːnt tə/", ko: "~하고 싶다 → [원트] / wanna" },
+      { word: "bus stop", ipa: "/ˈbʌs stɑːp/", ko: "버스 정류장 → s 하나처럼" },
+      { word: "take a taxi", ipa: "/teɪk ə ˈtæksi/", ko: "택시를 타다 → [테이커택시]" },
+      { word: "go on foot", ipa: "/ɡoʊ wɑːn ˈfʊt/", ko: "걸어가다 → [고우완풋]" },
+      { word: "see you at eight", ipa: "/siː jə ət ˈeɪt/", ko: "8시에 봐 → [씨유앳에잇]" },
+      { word: "Shall we ask?", ipa: "/ʃəl wi jæsk/", ko: "물어볼까? → [셜위얘스크]" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

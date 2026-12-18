@@ -1436,6 +1436,146 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "긍정은 -ed 하나로, 부정·의문은 did + 동사원형으로. 과거 표시는 한 번만 합니다.",
     },
   },
+  {
+    id: "want-would-like",
+    level: "A1",
+    title: "want to and would like to",
+    titleKo: "want to와 would like to",
+    concept:
+      "하고 싶은 일을 말할 때는 want to + 동사원형 또는 would like to + 동사원형을 씁니다. 둘 다 '~하고 싶다'는 뜻이지만, want는 직접적이고 일상적이며, would like(줄여서 'd like)는 더 정중하고 부드럽습니다. 친구에게는 'I want to see that film.', 가게·식당이나 처음 만난 사람에게는 'I'd like to book a table.'처럼 상황에 따라 고릅니다. 상대의 바람을 묻거나 초대할 때는 'Would you like to …?'를 씁니다.",
+    structure: {
+      formulas: [
+        "주어 + want(s) to + 동사원형 (I want to go home.)",
+        "주어 + would ('d) like to + 동사원형 (I'd like to try it.)",
+        "주어 + don't / doesn't want to + 동사원형 (She doesn't want to come.)",
+        "Do you want to …? / Would you like to …? (초대·제안)",
+        "want / would like + 명사 (I want a coffee. / I'd like a coffee.)",
+      ],
+      parts: [
+        { label: "want to", ko: "직접적인 바람, 3인칭 단수 wants" },
+        { label: "would like to", ko: "정중한 바람, 모든 주어에 같은 모양" },
+        { label: "to + base verb", ko: "to 뒤에는 동사원형 (to go, to see)" },
+        { label: "Invitation", ko: "Would you like to …? — I'd love to! / Sorry, I can't." },
+      ],
+      wordOrder: "시간 표현은 문장 끝: I'd like to go to the beach this weekend. 부정은 want 앞에 don't/doesn't, would like는 보통 부정 대신 'I'd rather not' 또는 'I don't want to'를 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "want to: 가장 기본적인 바람",
+        body:
+          "want to + 동사원형은 '~하고 싶다'를 가장 직접적으로 말합니다: I want to learn Spanish. / We want to go camping. 주어가 3인칭 단수면 wants: My son wants to be a pilot. 부정은 don't/doesn't want to, 의문은 Do/Does … want to …?입니다. want 뒤에 -ing를 쓰지 않으니 주의하세요: I want going ✗. 또 want는 직설적이라 식당에서 'I want a steak.'라고 하면 아이처럼 들릴 수 있습니다. 이럴 때는 would like가 좋습니다.",
+      },
+      {
+        heading: "would like to: 정중한 바람",
+        body:
+          "would like to는 want to의 정중한 표현입니다. 말할 때는 I'd, you'd, we'd처럼 줄여 씁니다: I'd like to make a reservation. / We'd like to see the menu. would는 모든 주어에 같은 모양이어서 'She would likes'처럼 -s를 붙이지 않습니다. 명사가 오면 to 없이 씁니다: I'd like a window seat. A1 단원 7에서 배운 I like(평소 취향)와 I'd like(지금 원함)를 꼭 구별하세요. 'I like to dance'는 춤추는 걸 좋아한다는 뜻이고, 'I'd like to dance'는 지금 춤추고 싶다는 뜻입니다.",
+      },
+      {
+        heading: "초대하고 대답하기",
+        body:
+          "누군가를 초대하거나 함께하자고 할 때는 'Would you like to + 동사원형?'이 가장 정중하고, 친한 사이에서는 'Do you want to …?'도 자주 씁니다: Would you like to come to my party? / Do you want to grab lunch? 수락은 'I'd love to!', 'Sure, that sounds great!', 거절은 'I'd love to, but I can't. I'm busy on Saturday.'처럼 이유를 덧붙여 부드럽게 합니다. 'Would you like …?'에 'Yes, I would like.'처럼 대답하면 어색하고, 'Yes, please.'나 'I'd love to.'가 자연스럽습니다.",
+      },
+      {
+        heading: "want와 would like 비교 정리",
+        body:
+          "의미는 거의 같지만 상황과 관계에 따라 고릅니다. 가족·친구와 편하게: I want to stay home tonight. 가게·회사·처음 만난 사람에게: I'd like to ask a question. 과거에 원했던 일은 wanted to: I wanted to call you, but I forgot. would like의 과거는 A1 단계에서는 wanted to로 말하면 충분합니다. 원하는 것이 다른 사람의 행동이면 want + 사람 + to: I want you to come.(네가 왔으면 좋겠어) / I'd like you to meet my sister.(내 여동생을 소개할게)",
+      },
+    ],
+    examples: [
+      { en: "I want to go to the cherry blossom festival.", ko: "벚꽃 축제에 가고 싶어.", note: "want to + 원형." },
+      { en: "My brother doesn't want to come.", ko: "내 남동생은 오고 싶어 하지 않아.", note: "doesn't want to." },
+      { en: "I'd like to book two tickets, please.", ko: "표 두 장 예매하고 싶어요.", note: "정중한 would like to." },
+      { en: "Would you like to have dinner with us?", ko: "저희랑 저녁 드실래요?", note: "정중한 초대." },
+      { en: "I'd love to, but I'm busy tonight.", ko: "정말 그러고 싶은데 오늘 밤엔 바빠.", note: "부드러운 거절." },
+      { en: "I'd like you to meet my friend Jae.", ko: "내 친구 재를 소개할게.", note: "would like + 사람 + to." },
+    ],
+    mistakes: [
+      { wrong: "I want go to the park.", right: "I want to go to the park.", why: "want 뒤에 to가 필요합니다." },
+      { wrong: "She would likes to come.", right: "She would like to come.", why: "would 뒤에는 원형 like." },
+      { wrong: "Would you like to coming?", right: "Would you like to come?", why: "to 뒤에는 동사원형." },
+      { wrong: "Would you like some tea? — Yes, I would like.", right: "Yes, please. / I'd love some.", why: "would like 뒤를 비워 두지 않습니다." },
+    ],
+    comparison: {
+      title: "want to vs would like to",
+      headers: ["want to (직접적)", "would like to (정중)"],
+      rows: [
+        { a: "I want to sit here.", b: "I'd like to sit here, please." },
+        { a: "Do you want to come?", b: "Would you like to come?" },
+        { a: "가족·친구, 편한 상황", b: "가게·식당·처음 만난 사람" },
+      ],
+      summary: "뜻은 같고 정중함이 다릅니다. 두 표현 모두 뒤에 to + 동사원형이 옵니다.",
+    },
+  },
+  {
+    id: "suggestions",
+    level: "A1",
+    title: "Let's… / Why don't we…? / How about…?",
+    titleKo: "제안하기",
+    concept:
+      "함께 무언가를 하자고 제안할 때 영어는 몇 가지 정해진 틀을 씁니다. Let's + 동사원형(~하자), Why don't we + 동사원형?(~하는 게 어때?), How about / What about + -ing 또는 명사?(~는 어때?), Shall we + 동사원형?(~할까?)입니다. 각 틀마다 뒤에 오는 동사 모양이 달라서 섞어 쓰면 틀리기 쉽습니다. 대답할 때는 동의(Good idea! / Sounds great!)와 거절(I'm not sure… / Maybe another time.)을 정중하게 하는 표현도 함께 익힙니다.",
+    structure: {
+      formulas: [
+        "Let's + 동사원형 (Let's take the bus.)",
+        "Let's not + 동사원형 (Let's not go by taxi.)",
+        "Why don't we + 동사원형? (Why don't we meet at six?)",
+        "How about / What about + -ing / 명사? (How about going to the beach?)",
+        "Shall we + 동사원형? (Shall we start?)",
+      ],
+      parts: [
+        { label: "Let's = Let us", ko: "말하는 사람을 포함한 제안" },
+        { label: "Why don't we …?", ko: "이유를 묻는 게 아니라 부드러운 제안" },
+        { label: "How about + -ing", ko: "about은 전치사라 뒤에 -ing나 명사" },
+        { label: "Replies", ko: "Good idea! / Sounds good! / I'd rather … / Maybe another time." },
+      ],
+      wordOrder: "제안 뒤에 시간·장소를 덧붙입니다: Let's meet at the station at ten. 의문문 형태(Why don't we …? / How about …?)는 끝에 물음표를 붙입니다.",
+    },
+    explanation: [
+      {
+        heading: "Let's: 가장 짧고 직접적인 제안",
+        body:
+          "Let's는 Let us의 줄임말로 '(우리) ~하자'라는 뜻입니다. 뒤에는 반드시 동사원형이 옵니다: Let's go! / Let's have lunch. 'Let's going'이나 'Let's to go'는 틀립니다. 하지 말자고 할 때는 Let's not + 동사원형: Let's not take the car. It's hard to park. 대답은 동의하면 'OK, let's do that!', 'Great idea!', 다른 생각이 있으면 'Hmm, how about …?'으로 새 제안을 합니다. Let's는 친구나 동료 사이에서 가장 많이 쓰는 표현입니다.",
+      },
+      {
+        heading: "Why don't we …? 는 질문이 아니에요",
+        body:
+          "Why don't we + 동사원형?은 글자 그대로는 '왜 우리는 ~하지 않나요?'지만 실제로는 '~하는 게 어때?'라는 부드러운 제안입니다: Why don't we take the subway? 상대에게만 권할 때는 Why don't you …?를 씁니다: Why don't you take a break?(좀 쉬는 게 어때?) 한국어 화자가 이 표현을 '왜'의 질문으로 오해하고 'Because …'로 대답하면 대화가 어색해집니다. 대답은 제안에 대한 동의나 거절입니다: That's a good idea.",
+      },
+      {
+        heading: "How about / What about + -ing",
+        body:
+          "How about과 What about은 뒤에 명사나 동사-ing가 옵니다. about이 전치사이기 때문입니다: How about Saturday? / What about going by bike? 'How about go'처럼 원형을 쓰면 틀립니다. 이 표현은 앞의 제안이나 질문에 다른 선택지를 내놓을 때 특히 자연스럽습니다: A: Let's meet on Friday. B: I'm busy on Friday. How about Saturday? 또 상대의 의견을 물을 때도 씁니다: I'm having pizza. What about you?(너는?)",
+      },
+      {
+        heading: "Shall we …? 와 대답 표현",
+        body:
+          "Shall we + 동사원형?은 '~할까요?'라는 제안으로, 영국 영어에서 특히 많이 쓰고 약간 정중합니다: Shall we go? / Shall we order now? 미국 영어에서는 'Should we …?'도 비슷하게 씁니다. 제안에 대한 대답은 다양하게 익혀 두면 좋습니다. 동의: Sounds great! / Good idea! / Sure, why not? 부분 동의: OK, but … 거절: I'm not sure. / I'd rather stay home. / Maybe another time. 거절할 때는 이유를 덧붙이는 것이 예의입니다.",
+      },
+    ],
+    examples: [
+      { en: "Let's go to the festival on Saturday.", ko: "토요일에 축제 가자.", note: "Let's + 원형." },
+      { en: "Let's not take a taxi. It's expensive.", ko: "택시 타지 말자. 비싸.", note: "Let's not." },
+      { en: "Why don't we meet at the station?", ko: "역에서 만나는 게 어때?", note: "제안 (이유 질문 아님)." },
+      { en: "How about taking the train?", ko: "기차 타는 건 어때?", note: "How about + -ing." },
+      { en: "What about Sunday instead?", ko: "대신 일요일은 어때?", note: "What about + 명사." },
+      { en: "Shall we order now? — Good idea.", ko: "이제 주문할까? — 좋아.", note: "Shall we + 원형." },
+    ],
+    mistakes: [
+      { wrong: "Let's going to the cinema.", right: "Let's go to the cinema.", why: "Let's 뒤에는 원형." },
+      { wrong: "How about go to the park?", right: "How about going to the park?", why: "How about 뒤에는 -ing." },
+      { wrong: "Why don't we to meet later?", right: "Why don't we meet later?", why: "to 없이 원형." },
+      { wrong: "Why don't we eat out? — Because I'm hungry.", right: "Why don't we eat out? — Good idea!", why: "제안에는 이유가 아니라 동의/거절로 답합니다." },
+    ],
+    comparison: {
+      title: "제안 표현과 뒤에 오는 형태",
+      headers: ["표현", "뒤에 오는 형태"],
+      rows: [
+        { a: "Let's / Why don't we / Shall we", b: "동사원형 (go, meet, take)" },
+        { a: "How about / What about", b: "-ing 또는 명사 (going, Sunday)" },
+        { a: "Would you like to", b: "to + 동사원형 (to come)" },
+      ],
+      summary: "about 뒤에만 -ing가 오고, 나머지 제안 표현은 동사원형입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

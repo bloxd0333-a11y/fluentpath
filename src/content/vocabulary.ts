@@ -2016,5 +2016,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "comed ✗. come – came – come.",
     usage: "came over = (집에) 놀러 왔다.",
   },
+  {
+    id: "plan", word: "plan", ko: "계획; 계획하다", ipa: "/plæn/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "Do you have any plans for the weekend?", ko: "주말에 계획 있어?" },
+      { en: "We're planning a trip to Gyeongju.", ko: "우리는 경주 여행을 계획하고 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["make plans", "have plans", "plan a trip"],
+    mistake: "'약속이 있다'는 I have an appointment보다 I have plans(친구와의 약속)가 자연스럽습니다.",
+    usage: "동사 plan의 과거형은 n을 겹쳐 planned.",
+  },
+  {
+    id: "free", word: "free", ko: "한가한; 무료의", ipa: "/friː/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "Are you free on Saturday afternoon?", ko: "토요일 오후에 시간 있어?" },
+      { en: "The concert in the park is free.", ko: "공원 콘서트는 무료야." },
+    ],
+    synonyms: ["available"], antonyms: ["busy"], collocations: ["free time", "for free", "free entry"],
+    mistake: "'시간 있어?'를 Do you have time?이라고 하면 '몇 시야?'(Do you have the time?)와 헷갈릴 수 있어 Are you free?가 안전합니다.",
+    usage: "free는 '자유로운', '무료의', '한가한' 세 뜻을 모두 가집니다.",
+  },
+  {
+    id: "festival", word: "festival", ko: "축제", ipa: "/ˈfestɪvəl/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The lantern festival starts next Friday.", ko: "연등 축제는 다음 주 금요일에 시작한다." },
+      { en: "We went to a music festival last summer.", ko: "지난여름 음악 축제에 갔다." },
+    ],
+    synonyms: ["fair", "celebration"], antonyms: [], collocations: ["music festival", "film festival", "food festival"],
+    mistake: "강세는 FES-ti-val(첫 음절).",
+    usage: "축제'에' 가다는 go to a festival, 축제'에서'는 at the festival.",
+  },
+  {
+    id: "ticket", word: "ticket", ko: "표, 티켓", ipa: "/ˈtɪkɪt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I'd like two tickets for the seven o'clock show.", ko: "7시 공연 표 두 장 주세요." },
+      { en: "The tickets are sold out.", ko: "표가 매진됐어요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["buy a ticket", "a return ticket", "ticket office"],
+    mistake: "왕복표는 return ticket(영) / round-trip ticket(미), 편도는 single / one-way.",
+    usage: "book tickets = 표를 예매하다.",
+  },
+  {
+    id: "together", word: "together", ko: "함께", ipa: "/təˈɡeðər/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "Let's go together!", ko: "같이 가자!" },
+      { en: "We had lunch together yesterday.", ko: "우리는 어제 같이 점심을 먹었다." },
+    ],
+    synonyms: ["with each other"], antonyms: ["alone", "separately"], collocations: ["go together", "work together", "all together"],
+    mistake: "강세는 to-GE-ther. together with + 사람: I went together with Mina.",
+    usage: "보통 문장 끝에 둡니다: Let's study together.",
+  },
+  {
+    id: "join", word: "join", ko: "함께하다, 가입하다", ipa: "/dʒɔɪn/", pos: "verb", level: "A1",
+    examples: [
+      { en: "Would you like to join us for dinner?", ko: "저녁 같이 하실래요?" },
+      { en: "I joined a hiking club last month.", ko: "지난달에 등산 동호회에 가입했다." },
+    ],
+    synonyms: ["come with", "become a member"], antonyms: ["leave"], collocations: ["join us", "join a club", "join in"],
+    mistake: "join 뒤에 with를 쓰지 않습니다: join us (join with us ✗).",
+    usage: "Can I join you? = 저도 껴도 될까요?",
+  },
+  {
+    id: "bus", word: "bus", ko: "버스", ipa: "/bʌs/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I take the bus to work.", ko: "나는 버스로 출근한다." },
+      { en: "The bus stop is across the street.", ko: "버스 정류장은 길 건너에 있다." },
+    ],
+    synonyms: ["coach (장거리)"], antonyms: [], collocations: ["take the bus", "by bus", "bus stop"],
+    mistake: "'버스로'는 by bus(관사 없음), '버스를 타다'는 take the bus / get on the bus.",
+    usage: "복수형은 buses.",
+  },
+  {
+    id: "subway", word: "subway", ko: "지하철", ipa: "/ˈsʌbweɪ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The subway is the fastest way to get there.", ko: "지하철이 거기 가는 가장 빠른 방법이야." },
+      { en: "Let's take the subway to Gangnam.", ko: "강남까지 지하철 타고 가자." },
+    ],
+    synonyms: ["underground (영)", "metro", "tube (런던)"], antonyms: [], collocations: ["take the subway", "subway station", "subway line"],
+    mistake: "영국에서 subway는 '지하도'라는 뜻이니 런던에서는 the Underground / the Tube.",
+    usage: "서울 지하철은 영어 안내에서 subway 또는 metro.",
+  },
+  {
+    id: "taxi", word: "taxi", ko: "택시", ipa: "/ˈtæksi/", pos: "noun", level: "A1",
+    examples: [
+      { en: "It's late. Let's take a taxi.", ko: "늦었어. 택시 타자." },
+      { en: "Can you call a taxi for me?", ko: "택시 좀 불러 주시겠어요?" },
+    ],
+    synonyms: ["cab"], antonyms: [], collocations: ["take a taxi", "by taxi", "taxi driver"],
+    mistake: "'택시를 잡다'는 get / catch a taxi.",
+    usage: "미국에서는 cab도 많이 씁니다.",
+  },
+  {
+    id: "train", word: "train", ko: "기차", ipa: "/treɪn/", pos: "noun", level: "A1",
+    examples: [
+      { en: "We took the KTX train to Busan.", ko: "우리는 KTX를 타고 부산에 갔다." },
+      { en: "The train leaves at 9:15.", ko: "기차는 9시 15분에 출발한다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["take the train", "by train", "train station"],
+    mistake: "'기차역'은 train station(미) / railway station(영).",
+    usage: "train은 동사로 '훈련하다'라는 뜻도 있습니다.",
+  },
+  {
+    id: "bike", word: "bike", ko: "자전거", ipa: "/baɪk/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I go to school by bike.", ko: "나는 자전거로 학교에 간다." },
+      { en: "Let's rent bikes by the river.", ko: "강변에서 자전거 빌리자." },
+    ],
+    synonyms: ["bicycle"], antonyms: [], collocations: ["ride a bike", "by bike", "bike lane"],
+    mistake: "자전거는 drive가 아니라 ride. 오토바이는 motorbike.",
+    usage: "bicycle의 줄임말로 일상에서는 bike가 훨씬 흔합니다.",
+  },
+  {
+    id: "on-foot", word: "on foot", ko: "걸어서", ipa: "/ɑːn ˈfʊt/", pos: "phrase", level: "A1",
+    examples: [
+      { en: "The museum is ten minutes on foot.", ko: "박물관은 걸어서 10분이다." },
+      { en: "We went there on foot.", ko: "우리는 거기에 걸어서 갔다." },
+    ],
+    synonyms: ["walking"], antonyms: [], collocations: ["go on foot", "ten minutes on foot", "travel on foot"],
+    mistake: "by foot이 아니라 on foot. 다른 교통수단은 by bus, by car.",
+    usage: "일상 대화에서는 I walked there.도 자주 씁니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

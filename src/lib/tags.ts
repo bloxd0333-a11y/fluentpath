@@ -30,6 +30,7 @@ const LABELS: Record<string, string> = {
   "pron:question-intonation": "의문문 억양",
   "pron:weak-was-were": "was·were 약형",
   "pron:ed-endings": "-ed 발음",
+  "pron:linking": "연음",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
