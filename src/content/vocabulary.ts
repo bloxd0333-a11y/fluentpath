@@ -814,5 +814,126 @@ export const vocabulary: VocabEntry[] = [
     mistake: "near 뒤에 to를 쓰지 않는 것이 일반적입니다: near to here ✗ → near here ✓. close to에는 to가 필요합니다.",
     usage: "길을 물을 때 'near here'를 문장 끝에 붙이면 됩니다. 가장 가까운 곳은 the nearest …",
   },
+  // ── A1 · Unit 6: Everyday actions / clothes ────────────────────────────
+  {
+    id: "cook", word: "cook", ko: "요리하다; 요리사", ipa: "/kʊk/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "I'm cooking dinner for my family.", ko: "가족을 위해 저녁을 만들고 있다." },
+      { en: "My dad is a great cook.", ko: "우리 아빠는 요리를 정말 잘하신다." },
+    ],
+    synonyms: ["make (food)"], antonyms: [], collocations: ["cook dinner", "cook rice", "a good cook"],
+    mistake: "요리하는 사람은 cook입니다. cooker는 요리 기구(가스레인지)입니다: My mom is a good cooker ✗.",
+    usage: "직업 요리사는 chef라고도 합니다. 집에서 요리를 잘하는 사람은 a good cook.",
+  },
+  {
+    id: "clean", word: "clean", ko: "청소하다; 깨끗한", ipa: "/kliːn/", pos: "verb / adjective", level: "A1",
+    examples: [
+      { en: "I'm cleaning my room.", ko: "방 청소하는 중이야." },
+      { en: "The kitchen is very clean.", ko: "부엌이 아주 깨끗하다." },
+    ],
+    synonyms: ["tidy"], antonyms: ["dirty", "messy"], collocations: ["clean the house", "clean up", "keep it clean"],
+    mistake: "'청소하다'를 do cleaning이라고만 쓰지 마세요. clean + 장소가 가장 간단합니다: clean the bathroom.",
+    usage: "clean up은 '어질러진 것을 치우다'라는 뜻으로 많이 씁니다.",
+  },
+  {
+    id: "wait", word: "wait", ko: "기다리다", ipa: "/weɪt/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I'm waiting for the bus.", ko: "버스를 기다리고 있다." },
+      { en: "Wait a minute!", ko: "잠깐만!" },
+    ],
+    synonyms: [], antonyms: [], collocations: ["wait for", "wait in line", "can't wait to"],
+    mistake: "'~을 기다리다'는 wait for입니다: I'm waiting you ✗ → I'm waiting for you ✓.",
+    usage: "can't wait to는 '빨리 ~하고 싶다'입니다: I can't wait to see you!",
+  },
+  {
+    id: "watch", word: "watch", ko: "(지켜)보다; 손목시계", ipa: "/wɑːtʃ/", pos: "verb / noun", level: "A1",
+    examples: [
+      { en: "The kids are watching cartoons.", ko: "아이들이 만화를 보고 있다." },
+      { en: "I bought a new watch.", ko: "새 손목시계를 샀다." },
+    ],
+    synonyms: ["look at", "see"], antonyms: [], collocations: ["watch TV", "watch a movie", "watch out (조심해)"],
+    mistake: "TV·경기·영화처럼 움직이는 것을 오래 보면 watch, 잠깐 눈을 돌려 보면 look at, 자연스럽게 보이면 see입니다.",
+    usage: "영화관에서 보는 영화는 see a movie도 자주 씁니다. 3인칭 단수는 watches.",
+  },
+  {
+    id: "listen", word: "listen", ko: "듣다, 귀 기울이다", ipa: "/ˈlɪsn/", pos: "verb", level: "A1",
+    examples: [
+      { en: "I'm listening to a podcast.", ko: "팟캐스트를 듣고 있다." },
+      { en: "Listen! Someone is singing.", ko: "들어 봐! 누가 노래하고 있어." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["listen to music", "listen carefully"],
+    mistake: "대상 앞에는 to가 필요합니다: listen music ✗ → listen to music ✓. t는 발음하지 않습니다: [리슨].",
+    usage: "listen은 의도적으로 듣기, hear는 소리가 들리는 것입니다: I can't hear you.",
+  },
+  {
+    id: "talk", word: "talk", ko: "말하다, 이야기하다", ipa: "/tɔːk/", pos: "verb", level: "A1",
+    examples: [
+      { en: "She's talking on the phone.", ko: "그녀는 통화 중이다." },
+      { en: "Can we talk later?", ko: "나중에 이야기할 수 있을까?" },
+    ],
+    synonyms: ["speak", "chat"], antonyms: [], collocations: ["talk to someone", "talk about", "talk on the phone"],
+    mistake: "l은 발음하지 않습니다: [토크] /tɔːk/. walk도 같습니다.",
+    usage: "talk는 대화 중심, speak는 언어·격식 있는 말하기입니다: speak English, talk to a friend.",
+  },
+  {
+    id: "wear", word: "wear", ko: "입다, 쓰다, 신다 (착용한 상태)", ipa: "/wer/", pos: "verb", level: "A1",
+    examples: [
+      { en: "She's wearing a red dress.", ko: "그녀는 빨간 원피스를 입고 있다." },
+      { en: "I wear glasses.", ko: "나는 안경을 쓴다." },
+    ],
+    synonyms: ["have on"], antonyms: ["take off"], collocations: ["wear a hat", "wear glasses", "wear a uniform"],
+    mistake: "한국어는 입다·쓰다·신다·끼다를 구별하지만 영어는 모두 wear입니다. 동작(입는 행위)은 put on: I'm putting on my coat.",
+    usage: "과거형은 wore, 과거분사는 worn입니다.",
+  },
+  {
+    id: "shirt", word: "shirt", ko: "셔츠", ipa: "/ʃɜːrt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "He's wearing a white shirt.", ko: "그는 흰 셔츠를 입고 있다." },
+      { en: "This shirt is too small.", ko: "이 셔츠는 너무 작다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a T-shirt", "a long-sleeved shirt", "iron a shirt"],
+    mistake: "/ɜːr/ 모음은 입을 작게 하고 [셔-ㄹ트]처럼 냅니다. short(짧은)와 혼동하지 마세요.",
+    usage: "반팔 티셔츠는 T-shirt, 와이셔츠는 (dress) shirt입니다. 'Y-shirt'는 콩글리시입니다.",
+  },
+  {
+    id: "jacket", word: "jacket", ko: "재킷, 웃옷", ipa: "/ˈdʒækɪt/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Take a jacket. It's cold outside.", ko: "재킷 챙겨. 밖에 추워." },
+      { en: "I'm wearing my leather jacket.", ko: "가죽 재킷을 입고 있다." },
+    ],
+    synonyms: ["coat (더 길고 두꺼운 것)"], antonyms: [], collocations: ["a leather jacket", "a denim jacket", "put on a jacket"],
+    mistake: "강세는 첫 음절: JACK-et. [자켓]보다 [재킷]에 가깝습니다.",
+    usage: "무릎까지 오는 두꺼운 외투는 coat, 짧은 겉옷은 jacket입니다.",
+  },
+  {
+    id: "shoes", word: "shoes", ko: "신발", ipa: "/ʃuːz/", pos: "noun (plural)", level: "A1",
+    examples: [
+      { en: "Please take off your shoes.", ko: "신발을 벗어 주세요." },
+      { en: "I need new running shoes.", ko: "새 운동화가 필요하다." },
+    ],
+    synonyms: ["footwear"], antonyms: [], collocations: ["a pair of shoes", "take off your shoes", "running shoes"],
+    mistake: "신발은 두 짝이라 보통 복수 shoes로 씁니다. 개수를 셀 때는 a pair of shoes.",
+    usage: "끝소리는 /z/입니다: [슈-즈].",
+  },
+  {
+    id: "jeans", word: "jeans", ko: "청바지", ipa: "/dʒiːnz/", pos: "noun (plural)", level: "A1",
+    examples: [
+      { en: "She's wearing blue jeans.", ko: "그녀는 청바지를 입고 있다." },
+      { en: "These jeans are too long.", ko: "이 청바지는 너무 길다." },
+    ],
+    synonyms: ["denim"], antonyms: [], collocations: ["a pair of jeans", "skinny jeans", "ripped jeans"],
+    mistake: "jeans는 항상 복수라 동사도 복수: My jeans is ✗ → My jeans are ✓. 한 벌은 a pair of jeans.",
+    usage: "pants(trousers), shorts, glasses도 같은 복수 명사입니다.",
+  },
+  {
+    id: "dress", word: "dress", ko: "원피스, 드레스; 옷을 입다", ipa: "/dres/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "That's a beautiful dress.", ko: "정말 예쁜 원피스네요." },
+      { en: "I'm getting dressed.", ko: "옷 입는 중이야." },
+    ],
+    synonyms: [], antonyms: ["undress"], collocations: ["a summer dress", "get dressed", "dress up (차려입다)"],
+    mistake: "'원피스'는 콩글리시입니다. 영어로는 dress라고 합니다(one-piece는 수영복).",
+    usage: "get dressed = 옷을 입다(동작). dress up = 차려입다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

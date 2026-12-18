@@ -6,7 +6,7 @@ import { review, newItem } from "./srs";
 import { lessonById, lessons, courses } from "@/content/courses";
 import { grammarTopics } from "@/content/grammar";
 import { pronunciationTopics } from "@/content/pronunciation";
-import { vocabById } from "@/content/vocabulary";
+import { vocabById, vocabulary } from "@/content/vocabulary";
 
 const NOW = new Date("2026-12-18T10:00:00").getTime();
 const DAY = 86_400_000;
@@ -84,6 +84,12 @@ describe("content quality", () => {
         expect(ids.has(e.id), e.id).toBe(false);
         ids.add(e.id);
       }
+    }
+  });
+  it("vocabulary, grammar and pronunciation ids are unique", () => {
+    for (const list of [vocabulary, grammarTopics, pronunciationTopics]) {
+      const ids = list.map((x) => x.id);
+      expect(ids.filter((x, i) => ids.indexOf(x) !== i)).toEqual([]);
     }
   });
   it("no exercise marks a correct option as wrong", () => {

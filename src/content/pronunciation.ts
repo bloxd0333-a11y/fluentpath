@@ -231,6 +231,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "parks", ipa: "/pɑːrks/", ko: "공원들" },
     ],
   },
+  {
+    id: "ing-ng",
+    level: "A1",
+    title: "The -ing ending /ŋ/",
+    titleKo: "-ing 의 /ŋ/ 소리",
+    sounds: [
+      { symbol: "/ŋ/", label: "sing, working, morning" },
+      { symbol: "/n/", label: "sin, win, nine" },
+    ],
+    mouth:
+      "/ŋ/은 혀의 뒷부분을 입천장 뒤쪽(여린입천장)에 붙이고 코로 소리를 내보냅니다. 한국어 받침 'ㅇ'(강, 방)과 같은 소리입니다. /n/은 혀끝을 윗잇몸에 붙이는 'ㄴ' 받침 소리입니다. -ing의 끝은 /ŋ/ 하나로 끝나며, 뒤에 /g/를 터뜨리지 않습니다(표준 발음).",
+    voicing: "/ŋ/과 /n/ 모두 코로 나오는 유성음입니다. 코를 막으면 소리가 나지 않아야 정상입니다.",
+    koreanDifficulty:
+      "한국어에 'ㅇ' 받침이 있어서 /ŋ/ 자체는 어렵지 않지만, 두 가지 실수가 흔합니다. 첫째, -ing를 [잉그]처럼 끝에 '그'를 붙여 음절을 늘립니다. working이 [워킹그]가 되면 어색하게 들립니다. 둘째, i 모음을 길게 [이-잉]으로 늘입니다. -ing의 i는 짧은 /ɪ/라서 [잉]보다 약간 [잉/엥] 사이로 짧게 납니다. 또 'thinking'과 'thing' 같은 단어에서 th와 함께 나오면 더 어려워집니다.",
+    stress: "-ing는 강세를 받지 않습니다. 강세는 원래 동사 쪽에 있습니다: WORK-ing, LIS-ten-ing, COOK-ing.",
+    linking: "-ing 뒤에 모음으로 시작하는 단어가 오면 /ŋ/이 다음 모음에 이어집니다: going out → [고잉아웃], doing it → [두잉잇].",
+    intonation: "'What are you doing?'은 의문사 의문문이라 doing에서 올렸다 내립니다(↘). 'Are you working?'은 Yes/No 질문이라 끝을 올립니다(↗).",
+    examples: [
+      { word: "sing", ipa: "/sɪŋ/", ko: "노래하다" },
+      { word: "sin", ipa: "/sɪn/", ko: "죄" },
+      { word: "thing", ipa: "/θɪŋ/", ko: "것, 물건" },
+      { word: "thin", ipa: "/θɪn/", ko: "얇은" },
+      { word: "working", ipa: "/ˈwɜːrkɪŋ/", ko: "일하는 중" },
+      { word: "cooking", ipa: "/ˈkʊkɪŋ/", ko: "요리하는 중" },
+      { word: "morning", ipa: "/ˈmɔːrnɪŋ/", ko: "아침" },
+      { word: "listening", ipa: "/ˈlɪsnɪŋ/", ko: "듣는 중" },
+      { word: "running", ipa: "/ˈrʌnɪŋ/", ko: "달리는 중" },
+      { word: "evening", ipa: "/ˈiːvnɪŋ/", ko: "저녁" },
+      { word: "king", ipa: "/kɪŋ/", ko: "왕" },
+      { word: "kin", ipa: "/kɪn/", ko: "친척" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

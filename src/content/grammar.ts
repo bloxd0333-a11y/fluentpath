@@ -675,6 +675,73 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "'어디에 무엇이 있다'면 There is/are, '누가(무엇이) 가지고 있다'면 have입니다.",
     },
   },
+  {
+    id: "present-continuous",
+    level: "A1",
+    title: "Present continuous",
+    titleKo: "현재진행형 (be + -ing)",
+    concept:
+      "현재진행형은 '지금 이 순간 하고 있는 일'이나 '요즘 잠시 하고 있는 일'을 말할 때 씁니다. 형태는 be동사(am/is/are) + 동사-ing입니다. 'I'm eating lunch.'(점심 먹고 있어), 'She's studying for an exam this week.'(이번 주에 시험 공부 중이야)처럼, 진행 중이고 곧 끝날 일이라는 느낌을 줍니다.",
+    structure: {
+      formulas: [
+        "주어 + am / is / are + 동사-ing (I'm working.)",
+        "부정: 주어 + am / is / are + not + 동사-ing (He isn't sleeping.)",
+        "의문: Am / Is / Are + 주어 + 동사-ing ~? (Are you listening?)",
+      ],
+      parts: [
+        { label: "be (am / is / are)", ko: "주어에 맞춰 고름. 빼먹으면 안 됨" },
+        { label: "Verb-ing", ko: "동사원형 + ing: work → working" },
+        { label: "Time (시간 표현)", ko: "now, right now, at the moment, today, this week" },
+      ],
+      wordOrder: "now, right now는 문장 끝에, at the moment도 보통 끝에 둡니다: I'm cooking right now.",
+    },
+    explanation: [
+      {
+        heading: "언제 쓰나요?",
+        body:
+          "현재진행형은 두 가지 상황에 씁니다. 첫째, 말하는 바로 지금 진행 중인 동작입니다: Look! It's snowing.(봐! 눈 온다) / I can't talk now. I'm driving.(지금 통화 못 해. 운전 중이야) 둘째, 지금 이 순간은 아니어도 요즘 일시적으로 하고 있는 일입니다: I'm reading a great book these days.(요즘 좋은 책을 읽고 있어) / He's working from home this month.(이번 달엔 재택근무 중이야). 두 경우 모두 '끝이 있는, 진행 중인 일'이라는 공통점이 있습니다.",
+      },
+      {
+        heading: "-ing 만드는 규칙",
+        body:
+          "대부분의 동사는 원형에 -ing만 붙입니다: work → working, read → reading. 묵음 e로 끝나면 e를 빼고 -ing: make → making, write → writing. 단, see → seeing처럼 ee는 그대로입니다. '단모음 + 단자음'으로 끝나는 짧은 동사는 마지막 자음을 한 번 더 쓰고 -ing: sit → sitting, run → running, swim → swimming, stop → stopping. -ie로 끝나면 y로 바꾸고 -ing: lie → lying, die → dying. 철자 실수가 많은 부분이니 자주 쓰는 동사부터 손으로 써 보며 익히세요.",
+      },
+      {
+        heading: "be동사를 빼먹지 마세요",
+        body:
+          "한국어 '-고 있다'에는 be동사에 해당하는 말이 따로 없어서 'I eating now', 'She cooking'처럼 be동사를 빼먹는 실수가 아주 흔합니다. 진행형은 반드시 be + -ing 두 부분이 함께 있어야 합니다. 구어에서는 줄여서 I'm, you're, he's, she's, it's, we're, they're로 말합니다. 부정문은 be 뒤에 not(isn't, aren't, I'm not), 의문문은 be를 주어 앞으로 옮깁니다(Is she sleeping?). 짧은 대답은 'Yes, she is. / No, she isn't.'입니다.",
+      },
+      {
+        heading: "진행형으로 쓰지 않는 동사",
+        body:
+          "상태를 나타내는 동사는 보통 진행형으로 쓰지 않습니다. 대표적으로 know(알다), like/love/hate(좋아하다·사랑하다·싫어하다), want(원하다), need(필요하다), understand(이해하다), believe(믿다), have(가지고 있다)가 있습니다. 'I'm knowing him'이 아니라 'I know him', 'I'm wanting coffee'가 아니라 'I want coffee'입니다. 이 동사들은 '진행 중'이 아니라 계속되는 '상태'이기 때문입니다. 다만 have가 '먹다, 보내다'라는 동작의 뜻이면 진행형이 가능합니다: I'm having lunch.",
+      },
+    ],
+    examples: [
+      { en: "I'm cooking dinner right now.", ko: "나 지금 저녁 만들고 있어.", note: "말하는 순간 진행 중인 동작." },
+      { en: "Look! The baby is sleeping.", ko: "봐! 아기가 자고 있어.", note: "Look!은 지금 일어나는 일을 가리키는 신호." },
+      { en: "We're learning Spanish this year.", ko: "우리는 올해 스페인어를 배우고 있다.", note: "요즘 일시적으로 하는 일." },
+      { en: "He isn't listening to me.", ko: "그는 내 말을 안 듣고 있다.", note: "부정 → isn't + -ing." },
+      { en: "Are you watching this?", ko: "이거 보고 있어?", note: "의문 → Are + 주어 + -ing." },
+      { en: "They're sitting in the garden.", ko: "그들은 정원에 앉아 있다.", note: "sit → sitting (자음 반복)." },
+    ],
+    mistakes: [
+      { wrong: "I eating breakfast now.", right: "I'm eating breakfast now.", why: "진행형에는 be동사가 꼭 필요합니다." },
+      { wrong: "She is writeing an email.", right: "She is writing an email.", why: "묵음 e는 빼고 -ing." },
+      { wrong: "I'm knowing the answer.", right: "I know the answer.", why: "know는 상태동사라 진행형으로 쓰지 않습니다." },
+      { wrong: "He is runing.", right: "He is running.", why: "단모음 + 단자음 → 자음을 겹쳐 씁니다." },
+    ],
+    comparison: {
+      title: "현재진행형 vs 현재시제",
+      headers: ["현재진행형 (I'm working)", "현재시제 (I work)"],
+      rows: [
+        { a: "지금 하는 중: I'm cooking now.", b: "평소 습관: I cook every day." },
+        { a: "요즘 잠시: I'm staying with friends.", b: "영구적 사실: I live in Seoul." },
+        { a: "now, at the moment, today", b: "always, usually, every day" },
+      ],
+      summary: "'지금·요즘 잠시'는 진행형, '평소·늘'은 현재시제입니다. 같은 동사도 상황에 따라 시제가 바뀝니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
