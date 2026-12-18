@@ -119,13 +119,13 @@ export const b1Unit4: Lesson[] = [
     ],
   },
   {
-    id: `${U}-l3`, unitId: U, kind: "grammar", difficulty: 4, passAccuracy: 0.7,
+    id: `${U}-l10`, unitId: U, kind: "grammar", difficulty: 4, passAccuracy: 0.7,
     title: "Present perfect vs past simple", titleKo: "현재완료 vs 과거시제",
     objective: "시간 표현과 현재와의 관련성을 근거로 현재완료와 과거시제를 정확히 선택합니다.",
     grammarTopicId: "pp-vs-past",
     exercises: [
       {
-        id: `${U}-l3-e1`, type: "mcq", tags: ["grammar:pp-vs-past"], prompt: "I ___ my keys. I can't get into my house!",
+        id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:pp-vs-past"], prompt: "I ___ my keys. I can't get into my house!",
         options: [
           { text: "lost", why: "가능은 하지만, 지금 집에 못 들어간다는 현재 결과를 강조할 때는 현재완료가 더 자연스럽습니다(영국식 기준)." },
           { text: "have lost", why: "정답. 잃어버린 결과로 지금 열쇠가 없습니다." },
@@ -135,17 +135,17 @@ export const b1Unit4: Lesson[] = [
         feedback: fb("시점 없이, 과거 사건의 결과(지금 열쇠가 없음)를 전달하므로 현재완료입니다.", "현재 결과 → 현재완료", "미국 영어에서는 'I lost my keys'도 흔히 쓰지만, 현재완료가 더 정확한 선택입니다.", "Oh no, I've forgotten my wallet!", "이런, 지갑을 깜빡했어!"),
       },
       {
-        id: `${U}-l3-e2`, type: "fill", tags: ["grammar:pp-vs-past", "grammar:finished-time"], sentence: "We ___ (move) to Gwangju in 2019.", answers: ["moved"],
+        id: `${U}-l10-e2`, type: "fill", tags: ["grammar:pp-vs-past", "grammar:finished-time"], sentence: "We ___ (move) to Gwangju in 2019.", answers: ["moved"],
         traps: { "have moved": "in 2019는 끝난 과거 시점이므로 현재완료를 쓸 수 없습니다." },
         feedback: fb("in 2019라는 특정 과거 시점이 있으므로 과거시제입니다.", "끝난 시점 → 과거시제", "in + 연도, ago, last ~, yesterday가 보이면 과거시제.", "She graduated two years ago.", "그녀는 2년 전에 졸업했다."),
       },
       {
-        id: `${U}-l3-e3`, type: "correct", tags: ["grammar:pp-vs-past"], sentence: "When have you arrived in Seoul?",
+        id: `${U}-l10-e3`, type: "correct", tags: ["grammar:pp-vs-past"], sentence: "When have you arrived in Seoul?",
         answers: ["When did you arrive in Seoul?", "When did you arrive in Seoul"],
         feedback: fb("When은 특정 시점을 묻기 때문에 과거시제와 씁니다.", "When + did + 주어 + 동사원형?", "How long, ever와는 현재완료, When과는 과거시제.", "When did you start this job?", "이 일은 언제 시작했어요?"),
       },
       {
-        id: `${U}-l3-e4`, type: "mcq", tags: ["grammar:pp-vs-past"], prompt: "Which sentence means 'I still live in Daegu'?",
+        id: `${U}-l10-e4`, type: "mcq", tags: ["grammar:pp-vs-past"], prompt: "Which sentence means 'I still live in Daegu'?",
         options: [
           { text: "I lived in Daegu for five years.", why: "끝난 기간 → 지금은 대구에 살지 않습니다." },
           { text: "I have lived in Daegu for five years.", why: "정답. 5년 전부터 지금까지 계속 삽니다." },
@@ -155,17 +155,17 @@ export const b1Unit4: Lesson[] = [
         feedback: fb("for와 함께 쓸 때, 현재완료는 '지금도 계속', 과거시제는 '이미 끝남'을 뜻합니다.", "have lived (계속) vs lived (종료)", "같은 for라도 시제가 의미를 결정합니다.", "I worked there for two years, then I quit.", "나는 거기서 2년 일하고 그만뒀다."),
       },
       {
-        id: `${U}-l3-e5`, type: "transform", tags: ["grammar:pp-vs-past"], instruction: "yesterday를 넣어 다시 쓰세요.",
+        id: `${U}-l10-e5`, type: "transform", tags: ["grammar:pp-vs-past"], instruction: "yesterday를 넣어 다시 쓰세요.",
         source: "I have finished the book.", answers: ["I finished the book yesterday", "Yesterday I finished the book", "Yesterday, I finished the book"],
         feedback: fb("yesterday가 들어가는 순간 시선이 과거로 이동하므로 과거시제로 바꿔야 합니다.", "+ 과거 시점 → 과거시제", "시간 표현을 추가할 때 시제도 함께 점검하세요.", "I called her this morning.", "오늘 아침에 그녀에게 전화했다. (오전이 끝난 뒤라면)"),
       },
       {
-        id: `${U}-l3-e6`, type: "translate", direction: "ko-en", tags: ["grammar:pp-vs-past"], source: "나는 월요일 이후로 그를 보지 못했다.",
+        id: `${U}-l10-e6`, type: "translate", direction: "ko-en", tags: ["grammar:pp-vs-past"], source: "나는 월요일 이후로 그를 보지 못했다.",
         answers: ["I haven't seen him since Monday", "I have not seen him since Monday"],
         feedback: fb("since Monday는 '월요일부터 지금까지'이므로 현재완료입니다. 과거시제(didn't see)는 쓸 수 없습니다.", "since + 시점 → 현재완료", "'~이후로 계속 ~하지 못했다'는 haven't + p.p. + since.", "It hasn't rained since June.", "6월 이후로 비가 오지 않았다."),
       },
       {
-        id: `${U}-l3-e7`, type: "read", tags: ["reading", "grammar:pp-vs-past"], passage: BLOG,
+        id: `${U}-l10-e7`, type: "read", tags: ["reading", "grammar:pp-vs-past"], passage: BLOG,
         question: "Why does the writer use 'I've visited three more countries'?",
         options: [
           { text: "Because the visits happened at a specific time in March.", why: "3월은 포르투갈 여행이며, 이 문장에는 특정 시점이 없습니다." },
@@ -178,21 +178,21 @@ export const b1Unit4: Lesson[] = [
     ],
   },
   {
-    id: `${U}-l4`, unitId: U, kind: "pronunciation", difficulty: 3, passAccuracy: 0.6,
+    id: `${U}-l3`, unitId: U, kind: "pronunciation", difficulty: 3, passAccuracy: 0.6,
     title: "Pronunciation: th /θ/ /ð/", titleKo: "발음: th 소리",
     objective: "무성음 /θ/와 유성음 /ð/를 /s/, /d/와 구별해 듣고 정확히 발음합니다.",
     pronunciationId: "th-sounds",
     exercises: [
       {
-        id: `${U}-l4-e1`, type: "listen", mode: "choose", tags: ["pron:th", "listening"], audio: "think", options: ["think", "sink"], answers: ["think"],
+        id: `${U}-l3-e1`, type: "listen", mode: "choose", tags: ["pron:th", "listening"], audio: "think", options: ["think", "sink"], answers: ["think"],
         feedback: fb("/θ/는 /s/보다 소리가 부드럽고 바람이 넓게 퍼집니다.", "/θ/ vs /s/", "/s/는 '쉭' 하는 날카로운 소리, /θ/는 '흐' 하는 부드러운 소리입니다.", "I think so.", "그런 것 같아."),
       },
       {
-        id: `${U}-l4-e2`, type: "listen", mode: "choose", tags: ["pron:th", "listening"], audio: "they", options: ["they", "day"], answers: ["they"],
+        id: `${U}-l3-e2`, type: "listen", mode: "choose", tags: ["pron:th", "listening"], audio: "they", options: ["they", "day"], answers: ["they"],
         feedback: fb("/ð/는 혀를 이 사이에 두고 성대를 울리는 소리로, 터뜨리는 /d/와 다릅니다.", "/ð/ vs /d/", "they를 '데이'로 발음하면 day로 들립니다.", "They're here.", "그들이 왔어."),
       },
       {
-        id: `${U}-l4-e3`, type: "mcq", tags: ["pron:th"], prompt: "Which word has the VOICED th /ð/?",
+        id: `${U}-l3-e3`, type: "mcq", tags: ["pron:th"], prompt: "Which word has the VOICED th /ð/?",
         options: [
           { text: "three", why: "three는 무성음 /θ/입니다." },
           { text: "month", why: "month는 무성음 /θ/입니다." },
@@ -203,22 +203,22 @@ export const b1Unit4: Lesson[] = [
         feedback: fb("모음 사이의 th(mother, father, other)와 기능어(the, this, they)는 대부분 유성음 /ð/입니다.", "/ð/ = 유성 th", "목에 손을 대고 떨림을 확인하세요.", "My father and mother", "우리 아버지와 어머니"),
       },
       {
-        id: `${U}-l4-e4`, type: "speak", mode: "repeat", tags: ["pron:th", "speaking"], target: "I think this is the third one.",
+        id: `${U}-l3-e4`, type: "speak", mode: "repeat", tags: ["pron:th", "speaking"], target: "I think this is the third one.",
         feedback: fb("think(/θ/), this(/ð/), the(/ð/), third(/θ/)가 섞여 있어 무성·유성 전환을 연습할 수 있습니다.", "/θ/ ↔ /ð/", "처음에는 단어마다 끊어 말하고, 점차 이어서 말하세요.", "Thank you for the weather update.", "날씨 소식 알려 줘서 고마워."),
       },
       {
-        id: `${U}-l4-e5`, type: "speak", mode: "repeat", tags: ["pron:th", "speaking"], target: "breathe",
+        id: `${U}-l3-e5`, type: "speak", mode: "repeat", tags: ["pron:th", "speaking"], target: "breathe",
         feedback: fb("breath(명사, /θ/)와 breathe(동사, /ð/)는 th의 유·무성으로 구별됩니다.", "breath /breθ/ · breathe /briːð/", "동사 breathe는 모음도 더 깁니다.", "Take a deep breath.", "숨을 깊이 들이쉬세요."),
       },
     ],
   },
   {
-    id: `${U}-l5`, unitId: U, kind: "writing", difficulty: 4, passAccuracy: 0.5,
+    id: `${U}-l9`, unitId: U, kind: "writing", difficulty: 4, passAccuracy: 0.5,
     title: "Reading & writing: a travel story", titleKo: "읽고 쓰기: 여행 이야기",
     objective: "현재완료와 과거시제가 섞인 글을 이해하고, 자신의 경험을 두 시제를 구별해 씁니다.",
     exercises: [
       {
-        id: `${U}-l5-e1`, type: "read", tags: ["reading"], passage: BLOG, question: "When did the writer first go abroad?",
+        id: `${U}-l9-e1`, type: "read", tags: ["reading"], passage: BLOG, question: "When did the writer first go abroad?",
         options: [
           { text: "Many years ago", why: "'until last year I had never left Korea'라고 했습니다." },
           { text: "In March last year", why: "정답." },
@@ -228,7 +228,7 @@ export const b1Unit4: Lesson[] = [
         feedback: fb("'until last year I had never left Korea… In March I finally went abroad'에서 시점을 알 수 있습니다.", "특정 시점 질문 → 과거시제 문장에서 답 찾기", "When 질문의 답은 보통 과거시제 문장에 있습니다.", "I first went to Japan in 2015.", "나는 2015년에 처음 일본에 갔다."),
       },
       {
-        id: `${U}-l5-e2`, type: "read", tags: ["reading", "grammar:present-perfect"], passage: BLOG, question: "What does 'we've kept in touch ever since' mean?",
+        id: `${U}-l9-e2`, type: "read", tags: ["reading", "grammar:present-perfect"], passage: BLOG, question: "What does 'we've kept in touch ever since' mean?",
         options: [
           { text: "They stopped talking after the dinner.", why: "반대 의미입니다." },
           { text: "They have stayed in contact from then until now.", why: "정답. keep in touch = 연락을 유지하다, ever since = 그 이후로 계속." },
@@ -238,7 +238,7 @@ export const b1Unit4: Lesson[] = [
         feedback: fb("현재완료 + ever since는 '그때부터 지금까지 계속'을 나타냅니다.", "have kept in touch (계속)", "keep in touch with someone을 하나의 표현으로 외우세요.", "Let's keep in touch!", "계속 연락하자!"),
       },
       {
-        id: `${U}-l5-e3`, type: "write", tags: ["writing", "grammar:pp-vs-past"],
+        id: `${U}-l9-e3`, type: "write", tags: ["writing", "grammar:pp-vs-past"],
         prompt: "Write a short paragraph (5–7 sentences) about a memorable experience.",
         promptKo: "기억에 남는 경험을 5~7문장으로 쓰세요. 현재완료로 경험을 소개하고(I've…), 과거시제로 구체적인 일을 묘사하세요(Last summer I…).",
         minWords: 50,

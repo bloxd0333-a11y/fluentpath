@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Check, ChevronRight, Lock, Sparkles, Star } from "lucide-react";
 import { useStore } from "@/lib/store";
-import { courses, lessonById, unitById } from "@/content/courses";
+import { AUTHORED_TOTAL, PLANNED_TOTAL, courses, lessonById, unitById } from "@/content/courses";
 import type { CEFR, Lesson } from "@/content/types";
 import { isLessonUnlocked, isUnitUnlocked, nextLesson, todaysQuests } from "@/lib/progress";
 import { levelFromXp } from "@/lib/gamification";
@@ -87,6 +87,9 @@ export default function LearnPage() {
           ))}
         </div>
 
+        <p className="keep-all mb-3 text-sm font-bold text-[var(--muted)]">
+          전체 커리큘럼 {PLANNED_TOTAL.toLocaleString()}개 레슨 중 {AUTHORED_TOTAL}개 작성 완료 · 이 레벨 {course.units.reduce((n, u) => n + u.lessonIds.length, 0)}/{course.units.reduce((n, u) => n + u.planned.length, 0)}
+        </p>
         <div className="flex flex-col gap-5">
           {course.units.map((u) => {
             const unlocked = isUnitUnlocked(state, u.id);
@@ -101,41 +104,54 @@ export default function LearnPage() {
                       <h3 id={`${u.id}-t`} className="text-lg font-black">{u.titleKo} <span className="font-bold opacity-80">· {u.title}</span></h3>
                       <p className="keep-all text-sm opacity-90">{u.objective}</p>
                     </div>
-                    {authored ? <Pill className="shrink-0 bg-white/20">{passed}/{u.lessonIds.length}</Pill> : <Pill className="shrink-0 bg-white/20">준비 중</Pill>}
+                    <Pill className="shrink-0 bg-white/20">
+                      {authored ? `${passed}/${u.lessonIds.length}` : "준비 중"}
+                      {u.lessonIds.length < u.planned.length && <span className="ml-1 opacity-75">· 계획 {u.planned.length}</span>}
+                    </Pill>
                   </div>
                 </div>
-                {authored ? (
-                  <div className="relative mx-auto flex max-w-sm flex-col items-center gap-4 py-5">
-                    {u.lessonIds.map((id, i) => {
-                      const l = lessonById[id];
-                      const rec = state.lessons[id];
-                      const can = isLessonUnlocked(state, id);
-                      const done = rec?.passed;
-                      const current = next?.id === id;
-                      const offset = [0, 48, 72, 48, 0, -48, -72, -48][i % 8];
+                <div className="relative mx-auto flex max-w-sm flex-col items-center gap-4 py-5">
+                  {u.planned.map((p, i) => {
+                    const offset = [0, 48, 72, 48, 0, -48, -72, -48][i % 8];
+                    const l = lessonById[p.id];
+                    if (!l) {
                       return (
-                        <div key={id} style={{ transform: `translateX(${offset}px)` }} className="relative">
-                          {current && <span className="animate-rise absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-xs font-black text-[var(--accent)]">START</span>}
-                          <button
-                            onClick={() => setOpen(l)}
-                            aria-label={`${l.titleKo} ${done ? "(완료)" : can ? "" : "(잠김)"}`}
-                            className={cn(
-                              "grid size-[72px] place-items-center rounded-full border-b-[6px] transition active:translate-y-1 active:border-b-2",
-                              done ? "border-amber-500 bg-gold text-white" : can ? "border-black/20 bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface-2)] text-[var(--muted)]",
-                              current && "ring-8 ring-sky-200 dark:ring-navy-700",
-                            )}
+                        <div key={p.id} style={{ transform: `translateX(${offset}px)` }} className="flex flex-col items-center">
+                          <div
+                            role="img"
+                            aria-label={`${p.titleKo} (준비 중)`}
+                            title={`${p.titleKo} · 준비 중`}
+                            className="grid size-[60px] place-items-center rounded-full border-2 border-dashed border-[var(--border)] text-[var(--muted)] opacity-70"
                           >
-                            {done ? (l.kind === "exam" ? <Star size={30} className="fill-white" /> : <Check size={32} strokeWidth={3} />) : can ? <LessonIcon kind={l.kind} size={30} /> : <Lock size={26} />}
-                          </button>
+                            <LessonIcon kind={p.kind} size={24} />
+                          </div>
+                          <span className="mt-1 max-w-[9rem] truncate text-[11px] font-bold text-[var(--muted)]">{p.titleKo} · 준비 중</span>
                         </div>
                       );
-                    })}
-                  </div>
-                ) : (
-                  <p className="keep-all px-2 py-4 text-sm text-[var(--muted)]">
-                    이 단원의 레슨은 아직 작성 중입니다. 정확한 한국어 설명과 예문을 갖춘 레슨만 공개합니다.
-                  </p>
-                )}
+                    }
+                    const id = l.id;
+                    const rec = state.lessons[id];
+                    const can = isLessonUnlocked(state, id);
+                    const done = rec?.passed;
+                    const current = next?.id === id;
+                    return (
+                      <div key={id} style={{ transform: `translateX(${offset}px)` }} className="relative">
+                        {current && <span className="animate-rise absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-xs font-black text-[var(--accent)]">START</span>}
+                        <button
+                          onClick={() => setOpen(l)}
+                          aria-label={`${l.titleKo} ${done ? "(완료)" : can ? "" : "(잠김)"}`}
+                          className={cn(
+                            "grid size-[72px] place-items-center rounded-full border-b-[6px] transition active:translate-y-1 active:border-b-2",
+                            done ? "border-amber-500 bg-gold text-white" : can ? "border-black/20 bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface-2)] text-[var(--muted)]",
+                            current && "ring-8 ring-sky-200 dark:ring-navy-700",
+                          )}
+                        >
+                          {done ? (l.kind === "exam" ? <Star size={30} className="fill-white" /> : <Check size={32} strokeWidth={3} />) : can ? <LessonIcon kind={l.kind} size={30} /> : <Lock size={26} />}
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
                 {authored && !unlocked && <p className="keep-all -mt-2 mb-2 text-center text-sm text-[var(--muted)]">이전 단원을 마치면 열려요.</p>}
               </section>
             );

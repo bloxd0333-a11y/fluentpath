@@ -153,12 +153,12 @@ export const a1Unit2: Lesson[] = [
     ],
   },
   {
-    id: `${U}-l4`, unitId: U, kind: "reading", difficulty: 2, passAccuracy: 0.6,
+    id: `${U}-l7`, unitId: U, kind: "reading", difficulty: 2, passAccuracy: 0.6,
     title: "Reading: Minho's day", titleKo: "읽기: 민호의 하루",
     objective: "현재시제로 쓴 짧은 글을 읽고 세부 정보와 빈도를 정확히 파악합니다.",
     exercises: [
       {
-        id: `${U}-l4-e1`, type: "read", tags: ["reading"], passage: ROUTINE, question: "Where does Minho have breakfast?",
+        id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: ROUTINE, question: "Where does Minho have breakfast?",
         options: [
           { text: "At home", why: "'He doesn't have breakfast at home'이라고 했습니다." },
           { text: "He buys a sandwich near the office.", why: "정답. 회사 근처에서 샌드위치를 삽니다." },
@@ -168,7 +168,7 @@ export const a1Unit2: Lesson[] = [
         feedback: fb("doesn't have breakfast at home(집에서 먹지 않는다) 다음 문장에 실제 장소가 나옵니다.", "부정문 다음의 대안 정보", "부정문(doesn't)을 놓치면 정반대로 이해하게 됩니다.", "I don't cook. I eat out.", "나는 요리하지 않아. 외식해."),
       },
       {
-        id: `${U}-l4-e2`, type: "read", tags: ["reading"], passage: ROUTINE, question: "How often does Minho go to the gym?",
+        id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: ROUTINE, question: "How often does Minho go to the gym?",
         options: [
           { text: "Every day", why: "글에 every day는 없습니다." },
           { text: "Three times a week", why: "정답." },
@@ -178,7 +178,7 @@ export const a1Unit2: Lesson[] = [
         feedback: fb("'three times a week'는 '일주일에 세 번'이라는 빈도 표현입니다.", "숫자 + times + a + 기간", "once(1번), twice(2번), three times(3번)…", "I visit my grandmother once a month.", "나는 한 달에 한 번 할머니 댁에 간다."),
       },
       {
-        id: `${U}-l4-e3`, type: "read", tags: ["reading", "grammar:present-simple"], passage: ROUTINE, question: "Which sentence is TRUE?",
+        id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:present-simple"], passage: ROUTINE, question: "Which sentence is TRUE?",
         options: [
           { text: "Minho lives in Busan.", why: "부산에는 부모님이 사십니다. 민호는 대전에 삽니다." },
           { text: "Minho gets up late on Sundays.", why: "정답. 'On Sundays, he sleeps late.'" },
@@ -188,29 +188,29 @@ export const a1Unit2: Lesson[] = [
         feedback: fb("sleep late = 늦잠을 자다 → 일요일에는 늦게 일어난다는 뜻입니다.", "sleep late = 늦잠 자다", "같은 의미를 다른 단어로 바꿔 말한 선택지(paraphrase)를 찾는 연습을 하세요.", "I sleep in on weekends.", "나는 주말에 늦잠을 잔다."),
       },
       {
-        id: `${U}-l4-e4`, type: "listen", mode: "type", tags: ["listening", "grammar:present-simple"], audio: "He goes to the gym after work.",
+        id: `${U}-l7-e4`, type: "listen", mode: "type", tags: ["listening", "grammar:present-simple"], audio: "He goes to the gym after work.",
         answers: ["He goes to the gym after work"],
         feedback: fb("goes의 /z/ 소리와 after work의 연결을 들어 보세요.", "go → goes", "3인칭 단수 -s/-es는 듣기에서도 중요한 단서입니다.", "She goes to bed early.", "그녀는 일찍 잔다."),
       },
       {
-        id: `${U}-l4-e5`, type: "transform", tags: ["grammar:present-simple", "grammar:do-does"], instruction: "질문을 만드세요: Minho / call / his parents?",
+        id: `${U}-l7-e5`, type: "transform", tags: ["grammar:present-simple", "grammar:do-does"], instruction: "질문을 만드세요: Minho / call / his parents?",
         source: "Minho calls his parents on Sundays.", answers: ["Does Minho call his parents on Sundays?", "Does Minho call his parents on Sundays", "Does Minho call his parents?", "Does Minho call his parents"],
         feedback: fb("Does + 주어 + 동사원형: calls → call.", "Does + 주어 + 동사원형?", "의문문에서 동사의 -s를 지우는 것을 잊지 마세요.", "Does she live alone?", "그녀는 혼자 사니?"),
       },
     ],
   },
   {
-    id: `${U}-l5`, unitId: U, kind: "writing", difficulty: 3, passAccuracy: 0.5,
+    id: `${U}-l9`, unitId: U, kind: "writing", difficulty: 3, passAccuracy: 0.5,
     title: "Writing: my daily routine", titleKo: "쓰기: 나의 하루 일과",
     objective: "현재시제와 빈도부사를 사용해 자신의 하루 일과를 4~5문장으로 씁니다.",
     exercises: [
       {
-        id: `${U}-l5-e1`, type: "order", tags: ["grammar:present-simple", "vocab:usually"], ko: "그녀는 항상 수업에 늦는다.",
+        id: `${U}-l9-e1`, type: "order", tags: ["grammar:present-simple", "vocab:usually"], ko: "그녀는 항상 수업에 늦는다.",
         words: ["is", "for", "always", "She", "class", "late"], answers: ["She is always late for class"],
         feedback: fb("빈도부사는 be동사 뒤에 옵니다: is always.", "be + 빈도부사", "일반동사 앞 / be동사 뒤를 기억하세요.", "He is never angry.", "그는 절대 화를 내지 않는다."),
       },
       {
-        id: `${U}-l5-e2`, type: "write", tags: ["writing", "grammar:present-simple"],
+        id: `${U}-l9-e2`, type: "write", tags: ["writing", "grammar:present-simple"],
         prompt: "Describe your typical weekday in 4–5 sentences.",
         promptKo: "평일 하루를 4~5문장으로 써 보세요. 일어나는 시간, 아침 식사, 일·공부, 저녁 활동을 포함하세요.",
         minWords: 25,
@@ -223,7 +223,7 @@ export const a1Unit2: Lesson[] = [
         feedback: fb("현재시제로 습관을 쓰고, 빈도부사로 얼마나 자주 하는지 표현하면 글이 훨씬 자연스러워집니다.", "현재시제 + 빈도부사 + 시간 표현", "다 쓴 후 동사마다 주어와 맞는지(-s), 빈도부사 위치가 맞는지 점검하세요.", "On weekends, I sometimes go hiking with my friends.", "주말에 나는 가끔 친구들과 등산을 간다."),
       },
       {
-        id: `${U}-l5-e3`, type: "write", tags: ["writing", "grammar:3rd-person-s"],
+        id: `${U}-l9-e3`, type: "write", tags: ["writing", "grammar:3rd-person-s"],
         prompt: "Write 3 sentences about a family member's routine.",
         promptKo: "가족 한 명의 일과를 3문장으로 써 보세요. 3인칭 단수 -s를 정확히 쓰는 것이 목표입니다.",
         minWords: 15,

@@ -1,3 +1,4 @@
+import type { PlannedLesson } from "./blueprint";
 // Content model for FluentPath. All teaching content is authored here as typed data,
 // rendered by the app, and exported to the database by scripts/generate-seed.ts.
 
@@ -226,6 +227,8 @@ export interface Unit {
   objective: string;
   /** Lessons authored so far. Units with none are shown as "in preparation". */
   lessonIds: string[];
+  /** Every lesson in the curriculum map for this unit, written or not. */
+  planned: PlannedLesson[];
 }
 
 export interface Course {

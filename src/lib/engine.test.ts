@@ -35,7 +35,7 @@ describe("grading", () => {
     expect(grade(ex, { kind: "text", value: "그녀는 내 가장 친한 친구예요" }).correct).toBe(true);
   });
   it("checks writing requirements", () => {
-    const ex = lessonById["a1-u2-l5"].exercises[1];
+    const ex = lessonById["a1-u2-l9"].exercises[1];
     const ok = grade(ex, { kind: "text", value: "I usually get up at 7. I have rice for breakfast. Then I take the bus to my office in Seoul and work until six. In the evening I often cook dinner and read a book before bed." });
     expect(ok.correct).toBe(true);
     const bad = grade(ex, { kind: "text", value: "I like coffee." });
@@ -190,5 +190,32 @@ describe("srs", () => {
     i = review(i, false, t);
     expect(i.stage).toBe(0);
     expect(i.lapses).toBe(1);
+  });
+});
+
+describe("curriculum blueprint", () => {
+  it("plans exactly 1,028 lessons in 96 units", async () => {
+    const { blueprint, PLANNED_TOTAL } = await import("@/content/blueprint");
+    expect(blueprint.length).toBe(96);
+    expect(PLANNED_TOTAL).toBe(1028);
+    const ids = blueprint.flatMap((u) => u.lessons.map((l) => l.id));
+    expect(new Set(ids).size).toBe(1028);
+    for (const u of blueprint) expect(u.lessons.at(-1)!.kind).toBe("exam");
+  });
+  it("every authored lesson sits in a planned slot of the same kind", async () => {
+    const { plannedById } = await import("@/content/blueprint");
+    const { lessons } = await import("@/content/courses");
+    for (const l of lessons) {
+      expect(plannedById[l.id], l.id).toBeDefined();
+      expect(plannedById[l.id].kind, l.id).toBe(l.kind);
+    }
+  });
+  it("planned titles are unique within a level", async () => {
+    const { blueprint } = await import("@/content/blueprint");
+    for (const lv of ["A1", "A2", "B1", "B2", "C1", "C2"]) {
+      const t = blueprint.filter((u) => u.level === lv).flatMap((u) => u.lessons.filter((l) => l.kind !== "exam").map((l) => l.title));
+      const dup = t.filter((x, i) => t.indexOf(x) !== i);
+      expect(dup, lv).toEqual([]);
+    }
   });
 });

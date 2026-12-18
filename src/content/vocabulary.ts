@@ -206,6 +206,129 @@ export const vocabulary: VocabEntry[] = [
     mistake: "짧은 여행·출장은 trip이 자연스럽습니다: a business journey ✗ → a business trip ✓",
     usage: "journey는 A에서 B로 이동하는 과정 자체, trip은 다녀오는 여행 전체를 강조합니다.",
   },
+  // ── A1 · Unit 1 (l5): Countries and jobs ───────────────────────────────
+  {
+    id: "country", word: "country", ko: "나라, 국가; 시골", ipa: "/ˈkʌntri/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Which country are you from?", ko: "어느 나라에서 오셨어요?" },
+      { en: "Korea is a small country with a big population.", ko: "한국은 인구가 많은 작은 나라다." },
+    ],
+    synonyms: ["nation"], antonyms: [], collocations: ["foreign country", "home country", "in the country (시골에서)"],
+    mistake: "복수형은 countrys가 아니라 countries입니다 (자음 + y → ies).",
+    usage: "'the country'는 '시골'이라는 뜻도 있어 문맥으로 구별합니다: live in the country = 시골에 살다.",
+  },
+  {
+    id: "korean", word: "Korean", ko: "한국의; 한국인; 한국어", ipa: "/kəˈriːən/", pos: "adjective / noun", level: "A1",
+    examples: [
+      { en: "I'm Korean.", ko: "저는 한국인이에요." },
+      { en: "She speaks Korean and English.", ko: "그녀는 한국어와 영어를 한다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["Korean food", "speak Korean", "a Korean company"],
+    mistake: "국적·언어 이름은 항상 대문자로 시작합니다: korean ✗ → Korean ✓. 나라 이름(Korea)과 형용사(Korean)를 혼동하지 마세요: I'm Korea ✗.",
+    usage: "나라(Korea) → 국적·언어(Korean). 같은 패턴: Japan → Japanese, China → Chinese, Canada → Canadian.",
+  },
+  {
+    id: "teacher", word: "teacher", ko: "선생님, 교사", ipa: "/ˈtiːtʃər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "My mother is a teacher.", ko: "우리 엄마는 교사예요." },
+      { en: "Our English teacher is from Ireland.", ko: "우리 영어 선생님은 아일랜드 출신이다." },
+    ],
+    synonyms: ["instructor", "tutor"], antonyms: ["student"], collocations: ["English teacher", "high school teacher", "a good teacher"],
+    mistake: "선생님을 부를 때 'Teacher!'라고 하지 않습니다. 'Mr. Kim', 'Ms. Lee'처럼 성으로 부르세요.",
+    usage: "직업을 말할 때는 a/an을 꼭 붙입니다: I'm teacher ✗ → I'm a teacher ✓.",
+  },
+  {
+    id: "doctor", word: "doctor", ko: "의사", ipa: "/ˈdɑːktər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "He is a doctor at a big hospital.", ko: "그는 큰 병원의 의사다." },
+      { en: "You should see a doctor.", ko: "병원에 가 보는 게 좋겠어." },
+    ],
+    synonyms: ["physician"], antonyms: ["patient"], collocations: ["see a doctor", "go to the doctor", "family doctor"],
+    mistake: "'병원에 가다'를 go to hospital로만 말하지 마세요. 가벼운 진료는 'see a doctor / go to the doctor'가 자연스럽습니다.",
+    usage: "Dr.는 이름 앞 호칭입니다: Dr. Park. 박사 학위자에게도 씁니다.",
+  },
+  {
+    id: "engineer", word: "engineer", ko: "엔지니어, 기술자", ipa: "/ˌendʒɪˈnɪr/", pos: "noun", level: "A1",
+    examples: [
+      { en: "I'm an engineer at a car company.", ko: "저는 자동차 회사 엔지니어예요." },
+      { en: "My sister wants to be a software engineer.", ko: "내 여동생은 소프트웨어 엔지니어가 되고 싶어 한다." },
+    ],
+    synonyms: ["technician"], antonyms: [], collocations: ["software engineer", "civil engineer", "sound engineer"],
+    mistake: "모음 소리로 시작하므로 a가 아니라 an을 씁니다: a engineer ✗ → an engineer ✓.",
+    usage: "강세가 마지막 음절에 있습니다: en-gi-NEER. 한국어식 [엔지니어]처럼 평평하게 읽지 마세요.",
+  },
+  {
+    id: "job", word: "job", ko: "일, 직업, 일자리", ipa: "/dʒɑːb/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What's your job?", ko: "직업이 뭐예요?" },
+      { en: "She has a new job in Busan.", ko: "그녀는 부산에서 새 일자리를 얻었다." },
+    ],
+    synonyms: ["work", "occupation"], antonyms: [], collocations: ["get a job", "part-time job", "do a good job"],
+    mistake: "job은 셀 수 있고 work는 셀 수 없습니다: a work ✗ → a job ✓.",
+    usage: "직업을 물을 때 'What's your job?'보다 'What do you do?'가 더 자연스럽고 공손합니다.",
+    register: "occupation은 서류·양식에 쓰는 격식 있는 말입니다.",
+  },
+  // ── A1 · Unit 2 (l5): Time and frequency ───────────────────────────────
+  {
+    id: "always", word: "always", ko: "항상, 언제나", ipa: "/ˈɔːlweɪz/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "I always drink coffee in the morning.", ko: "나는 아침에 항상 커피를 마신다." },
+      { en: "He is always late.", ko: "그는 항상 늦는다." },
+    ],
+    synonyms: ["all the time", "every time"], antonyms: ["never"], collocations: ["almost always", "as always", "always remember"],
+    mistake: "일반동사 앞, be동사 뒤에 씁니다: I go always ✗ → I always go ✓ / He always is ✗ → He is always ✓.",
+    usage: "빈도 100%. 진행형과 쓰면 짜증·불평을 나타냅니다: You're always complaining!",
+  },
+  {
+    id: "often", word: "often", ko: "자주, 종종", ipa: "/ˈɔːfn/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "We often eat out on Fridays.", ko: "우리는 금요일에 자주 외식한다." },
+      { en: "How often do you exercise?", ko: "얼마나 자주 운동해요?" },
+    ],
+    synonyms: ["frequently"], antonyms: ["rarely", "seldom"], collocations: ["how often", "quite often", "not often"],
+    mistake: "t는 보통 발음하지 않습니다: [오픈]에 가깝게 /ˈɔːfn/. [오프텐]도 들리지만 덜 흔합니다.",
+    usage: "빈도 약 70%. 'How often…?'은 빈도를 묻는 기본 질문입니다.",
+  },
+  {
+    id: "sometimes", word: "sometimes", ko: "가끔, 때때로", ipa: "/ˈsʌmtaɪmz/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "I sometimes walk to work.", ko: "나는 가끔 걸어서 출근한다." },
+      { en: "Sometimes I cook, and sometimes my husband cooks.", ko: "가끔은 내가, 가끔은 남편이 요리한다." },
+    ],
+    synonyms: ["occasionally", "now and then"], antonyms: ["always"], collocations: ["only sometimes", "sometimes…, sometimes…"],
+    mistake: "sometime(언젠가)과 다릅니다: Call me sometime. (언젠가 전화해) / I sometimes call. (가끔 전화한다)",
+    usage: "빈도 약 30~50%. 다른 빈도부사와 달리 문장 맨 앞이나 끝에도 자유롭게 올 수 있습니다.",
+  },
+  {
+    id: "never", word: "never", ko: "절대 ~않다, 한 번도 ~않다", ipa: "/ˈnevər/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "I never eat breakfast.", ko: "나는 아침을 절대 안 먹는다." },
+      { en: "She never drinks alcohol.", ko: "그녀는 술을 전혀 마시지 않는다." },
+    ],
+    synonyms: ["not ever"], antonyms: ["always"], collocations: ["never mind", "never again", "almost never"],
+    mistake: "never 자체가 부정이므로 not과 함께 쓰지 않습니다: I don't never eat ✗ → I never eat ✓.",
+    usage: "빈도 0%. 동사는 긍정형을 씁니다: She never drinks (drinks에 -s 유지).",
+  },
+  {
+    id: "weekend", word: "weekend", ko: "주말", ipa: "/ˈwiːkend/", pos: "noun", level: "A1",
+    examples: [
+      { en: "What do you do on the weekend?", ko: "주말에 뭐 해요?" },
+      { en: "I visit my grandparents at weekends.", ko: "나는 주말마다 조부모님을 찾아뵌다." },
+    ],
+    synonyms: [], antonyms: ["weekday"], collocations: ["on the weekend (미국)", "at the weekend (영국)", "this weekend", "a long weekend"],
+    mistake: "this/next/last 앞에는 전치사를 쓰지 않습니다: on this weekend ✗ → this weekend ✓.",
+    usage: "미국식은 on the weekend, 영국식은 at the weekend. 둘 다 맞습니다.",
+  },
+  {
+    id: "oclock", word: "o'clock", ko: "~시 (정각)", ipa: "/əˈklɑːk/", pos: "adverb", level: "A1",
+    examples: [
+      { en: "The meeting starts at nine o'clock.", ko: "회의는 9시 정각에 시작한다." },
+      { en: "It's three o'clock.", ko: "3시다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["at … o'clock", "eleven o'clock"],
+    mistake: "정각에만 씁니다: 7:30 o'clock ✗ → seven thirty / half past seven ✓. 숫자 뒤 a.m./p.m.과 함께 쓰지 않습니다: 9 o'clock a.m. ✗.",
+    usage: "시각 앞 전치사는 at입니다: at seven o'clock. 구어에서는 o'clock을 생략하기도 합니다: at seven.",
+  },
 ];
 
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

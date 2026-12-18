@@ -374,7 +374,7 @@ export function addStudyTime(s0: ProgressState, seconds: number, now = Date.now(
 export function achievementStats(s: ProgressState): AchievementStats {
   const levelsCompleted = courses.filter((c) => {
     const ids = c.units.flatMap((u) => u.lessonIds);
-    const fullyAuthored = c.units.every((u) => u.lessonIds.length > 0);
+    const fullyAuthored = c.units.every((u) => u.lessonIds.length === u.planned.length);
     return fullyAuthored && ids.length > 0 && ids.every((id) => s.lessons[id]?.passed);
   }).length;
   return {
