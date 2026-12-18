@@ -2542,6 +2542,144 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "while 뒤에는 길게 이어지던 배경, when 뒤에는 짧게 일어난 사건을 둡니다.",
     },
   },
+  {
+    id: "simple-vs-continuous",
+    level: "A2",
+    title: "Present simple vs present continuous",
+    titleKo: "현재시제와 현재진행형 (일과 직업)",
+    concept:
+      "일과 직업에 대해 말할 때 영어는 두 가지 현재 시제를 나눠 씁니다. 현재시제(present simple)는 늘 그런 일, 직업, 반복되는 일과를 말합니다: I work in a hospital. She starts work at 9. 현재진행형(present continuous)은 지금 이 순간 진행 중인 일, 또는 요즘 잠깐 하고 있는 일을 말합니다: I'm working from home today. He's training a new colleague this week. 한국어는 '일해요' 하나로 둘 다 말할 수 있지만, 영어에서는 '평소'인지 '지금·요즘'인지에 따라 형태가 달라집니다.",
+    structure: {
+      formulas: [
+        "현재시제: 주어 + 동사(-s) (I work / She works in sales.)",
+        "현재진행형: 주어 + am / is / are + 동사-ing (I'm working on a big project.)",
+        "평소: usually, every day, on Mondays, always",
+        "지금·요즘: now, at the moment, today, this week, these days",
+      ],
+      parts: [
+        { label: "현재시제", ko: "직업, 습관, 늘 사실인 일" },
+        { label: "현재진행형", ko: "지금 진행 중, 일시적인 일" },
+        { label: "시간 표현", ko: "시제를 고르는 힌트" },
+        { label: "What do you do?", ko: "직업을 묻는 질문 (현재시제)" },
+      ],
+      wordOrder: "현재시제 의문문은 Do/Does + 주어 + 동사원형?(What does she do?), 현재진행형 의문문은 Am/Is/Are + 주어 + -ing?(What are you working on?)입니다.",
+    },
+    explanation: [
+      {
+        heading: "What do you do? vs What are you doing?",
+        body:
+          "'What do you do?'는 '직업이 뭐예요?'라는 뜻이고, 'What are you doing?'은 '지금 뭐 하고 있어요?'라는 뜻입니다. 처음 만난 사람에게 직업을 물을 때는 반드시 현재시제를 씁니다: 'What do you do?' 'I'm a nurse. I work at Seoul Hospital.' 반면 친구에게 전화해서 'What are you doing?'이라고 하면 지금 이 순간 하고 있는 일을 묻는 것입니다: 'I'm writing a report.' 두 질문을 바꿔 쓰면 상대가 엉뚱한 대답을 하게 되니, 시제가 질문의 뜻 자체를 바꾼다는 점을 기억하세요.",
+      },
+      {
+        heading: "평소의 일 vs 요즘의 일",
+        body:
+          "현재진행형은 '바로 지금'뿐 아니라 '요즘 잠깐' 하고 있는 일에도 씁니다. 'I usually work in the office, but this week I'm working from home.' 앞부분은 평소 규칙(현재시제), 뒷부분은 이번 주만의 일시적인 상황(현재진행형)입니다. 'She teaches English. At the moment, she's teaching a business class.'처럼 직업은 현재시제, 지금 맡고 있는 특별한 일은 현재진행형입니다. this week, this month, these days, at the moment 같은 표현이 보이면 진행형을 먼저 떠올리세요.",
+      },
+      {
+        heading: "3인칭 -s와 be동사 빠뜨리지 않기",
+        body:
+          "현재시제에서 주어가 he, she, it, my boss처럼 3인칭 단수이면 동사에 -s를 붙입니다: 'My boss works long hours.', 'She doesn't work on Fridays.' 현재진행형에서는 be동사(am/is/are)를 빠뜨리지 않아야 합니다: 'He is meeting a client now.'(He meeting ✗) 한국어 화자가 자주 하는 실수는 두 형태를 섞어 'I am work in a bank'처럼 말하는 것입니다. be동사와 일반동사를 동시에 쓰지 않으니, 직업은 'I work in a bank.' 또는 'I'm a bank clerk.'로 말하세요.",
+      },
+      {
+        heading: "시간 표현이 주는 힌트",
+        body:
+          "시제를 고르기 어렵다면 문장 속 시간 표현을 보세요. always, usually, often, every day, on weekdays는 반복되는 일과라 현재시제와 어울립니다: 'I always check my email first.' now, right now, at the moment, today, this week, currently는 지금이나 요즘의 일이라 현재진행형과 어울립니다: 'I'm currently looking for a new job.' 자기소개를 할 때는 두 가지를 섞으면 자연스럽습니다: 'I work for a game company. I'm designing a new mobile game at the moment.'",
+      },
+    ],
+    examples: [
+      { en: "What do you do? I'm an accountant.", ko: "직업이 뭐예요? 회계사예요.", note: "직업 질문은 현재시제." },
+      { en: "She works in a factory near Incheon.", ko: "그녀는 인천 근처 공장에서 일한다.", note: "3인칭 -s." },
+      { en: "I'm working from home today.", ko: "오늘은 재택근무 중이에요.", note: "오늘만의 일 = 진행형." },
+      { en: "He usually drives to work, but this week he's taking the bus.", ko: "그는 보통 차로 출근하는데 이번 주는 버스를 탄다.", note: "평소 vs 이번 주." },
+      { en: "What are you working on at the moment?", ko: "요즘 무슨 일 하고 있어요?", note: "진행 중인 프로젝트." },
+      { en: "Our team doesn't work on weekends.", ko: "우리 팀은 주말에 일하지 않는다.", note: "현재시제 부정." },
+    ],
+    mistakes: [
+      { wrong: "I am work in a bank.", right: "I work in a bank.", why: "be동사와 일반동사를 함께 쓰지 않습니다." },
+      { wrong: "What are you doing? I'm a teacher.", right: "What do you do? I'm a teacher.", why: "직업은 What do you do?로 묻습니다." },
+      { wrong: "This week I work from home.", right: "This week I'm working from home.", why: "이번 주만의 일시적인 일은 현재진행형입니다." },
+      { wrong: "My manager work late every day.", right: "My manager works late every day.", why: "3인칭 단수 주어에는 -s가 붙습니다." },
+    ],
+    comparison: {
+      title: "현재시제 vs 현재진행형",
+      headers: ["현재시제 (평소·직업)", "현재진행형 (지금·요즘)"],
+      rows: [
+        { a: "I work in marketing.", b: "I'm working on a new ad campaign." },
+        { a: "She usually starts at 9.", b: "She's starting early this week." },
+        { a: "What do you do?", b: "What are you doing?" },
+      ],
+      summary: "늘 그런 일과 직업은 현재시제, 지금 이 순간이나 요즘 잠깐 하는 일은 현재진행형입니다.",
+    },
+  },
+  {
+    id: "stative-verbs",
+    level: "A2",
+    title: "Stative verbs",
+    titleKo: "상태 동사 (진행형으로 쓰지 않는 동사)",
+    concept:
+      "어떤 동사는 '동작'이 아니라 '상태'를 나타내서 보통 진행형(-ing)으로 쓰지 않습니다. 생각과 지식(know, understand, believe, remember), 감정과 선호(like, love, hate, want, need, prefer), 소유(have = 가지다, own, belong), 감각과 인상(seem, look like) 등이 대표적입니다. 그래서 지금 이 순간의 일이라도 'I know the answer.'(I'm knowing ✗), 'I need a break.'(I'm needing ✗)처럼 현재시제를 씁니다. 상태는 시작과 끝이 있는 '진행 중인 동작'이 아니라 그냥 '그런 것'이기 때문입니다.",
+    structure: {
+      formulas: [
+        "상태 동사 + 현재시제 (I understand. / She wants a raise.)",
+        "생각: know, understand, believe, remember, think(= 의견)",
+        "감정·바람: like, love, hate, want, need, prefer",
+        "소유·관계: have(= 가지다), own, belong to, cost",
+      ],
+      parts: [
+        { label: "상태 동사", ko: "진행형으로 잘 쓰지 않음" },
+        { label: "동작 동사", ko: "work, write, meet: 진행형 가능" },
+        { label: "think / have", ko: "뜻에 따라 둘 다 가능" },
+        { label: "지금이라도", ko: "상태는 현재시제" },
+      ],
+      wordOrder: "상태 동사도 일반동사이므로 부정은 don't / doesn't, 의문은 Do / Does를 씁니다: Do you understand? / She doesn't remember his name.",
+    },
+    explanation: [
+      {
+        heading: "동작과 상태 구별하기",
+        body:
+          "동작 동사(work, type, meet, call)는 시작하고 진행되다가 끝나는 '움직임'이라서 진행형이 자연스럽습니다: 'I'm typing an email.' 반면 상태 동사는 머릿속이나 마음속의 '상태'라서 '진행 중'이라는 개념이 어울리지 않습니다. 회의 중에 상사가 'Do you understand?'라고 물으면 'Yes, I understand.'라고 답합니다(I'm understanding ✗). 'I need more time.', 'This bag belongs to Mina.', 'The new laptop costs two million won.'도 모두 지금의 일이지만 현재시제를 씁니다.",
+      },
+      {
+        heading: "think와 have: 뜻에 따라 달라진다",
+        body:
+          "think가 '~라고 생각하다(의견)'일 때는 상태라서 현재시제: 'I think the plan is good.' 하지만 '곰곰이 생각하는 중'이라는 동작일 때는 진행형이 가능합니다: 'I'm thinking about changing jobs.'(이직을 고민 중이야) have도 '가지고 있다'라는 소유는 상태: 'I have two monitors.'(I'm having two monitors ✗). 하지만 '먹다, 하다, 보내다' 같은 동작일 때는 진행형이 가능합니다: 'We're having a meeting.', 'I'm having lunch with a client.'",
+      },
+      {
+        heading: "직장에서 자주 틀리는 문장",
+        body:
+          "업무 이메일과 회의에서 한국어 화자가 자주 하는 실수는 정중하게 보이려고 진행형을 쓰는 것입니다. 'I'm wanting to ask a question.'이나 'We are needing your help.'는 어색합니다. 'I want to ask a question.' 또는 더 공손하게 'I'd like to ask a question.', 'We need your help.'가 자연스럽습니다. 또 'I'm knowing him.' 대신 'I know him.'이라고 합니다. 이런 동사는 '지금'을 강조하고 싶을 때도 right now를 붙여 현재시제로 씁니다: 'I don't need it right now.'",
+      },
+      {
+        heading: "예외와 자연스러운 구어",
+        body:
+          "광고 문구 'I'm loving it.'처럼 구어에서는 상태 동사를 진행형으로 써서 '지금 이 순간 특히 그렇다'는 느낌을 주기도 합니다. 하지만 이것은 일부러 규칙을 비튼 표현이라 A2 단계에서는 따라 하지 않는 것이 안전합니다. 시험과 업무 영어에서는 '상태 동사는 진행형 불가'를 기본 규칙으로 기억하세요. 판단이 어려울 때는 '이 동사를 몇 분 동안 하다가 멈출 수 있나?'라고 스스로 물어보세요. 멈출 수 있으면 동작, 그냥 그런 상태라면 상태 동사입니다.",
+      },
+    ],
+    examples: [
+      { en: "I don't understand the new system.", ko: "새 시스템을 이해 못 하겠어요.", note: "understand = 상태." },
+      { en: "She wants a pay rise.", ko: "그녀는 월급 인상을 원한다.", note: "want = 상태." },
+      { en: "This laptop belongs to the company.", ko: "이 노트북은 회사 소유다.", note: "belong = 소유." },
+      { en: "I think your idea is great.", ko: "네 아이디어가 좋다고 생각해.", note: "think = 의견." },
+      { en: "I'm thinking about my presentation.", ko: "발표에 대해 생각하는 중이야.", note: "think = 고민하는 동작." },
+      { en: "We're having a meeting at the moment.", ko: "지금 회의 중이에요.", note: "have a meeting = 동작." },
+    ],
+    mistakes: [
+      { wrong: "I'm knowing the answer.", right: "I know the answer.", why: "know는 상태 동사라 진행형으로 쓰지 않습니다." },
+      { wrong: "We are needing more staff.", right: "We need more staff.", why: "need는 상태 동사입니다." },
+      { wrong: "I'm having two computers.", right: "I have two computers.", why: "소유의 have는 진행형으로 쓰지 않습니다." },
+      { wrong: "I'm wanting to ask something.", right: "I'd like to ask something.", why: "want는 진행형 불가. 공손하게는 I'd like to." },
+    ],
+    comparison: {
+      title: "상태 vs 동작 (같은 동사)",
+      headers: ["상태 (현재시제)", "동작 (진행형 가능)"],
+      rows: [
+        { a: "I think it's a good idea. (의견)", b: "I'm thinking about it. (고민 중)" },
+        { a: "I have a car. (소유)", b: "I'm having lunch. (먹는 중)" },
+        { a: "She looks tired. (~해 보이다)", b: "She's looking at the report. (보는 중)" },
+      ],
+      summary: "같은 동사라도 상태를 뜻하면 현재시제, 동작을 뜻하면 진행형을 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

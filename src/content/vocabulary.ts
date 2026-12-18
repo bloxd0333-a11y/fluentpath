@@ -2976,5 +2976,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'~에서 구하다'는 rescue A from B.",
     usage: "save보다 위험한 상황에서 구해 내는 느낌이 강합니다.",
   },
+  {
+    id: "nurse", word: "nurse", ko: "간호사", ipa: "/nɜːrs/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My sister is a nurse at a children's hospital.", ko: "언니는 어린이 병원 간호사다." },
+      { en: "The nurse checked my temperature.", ko: "간호사가 내 체온을 쟀다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["work as a nurse", "a night-shift nurse", "head nurse"],
+    mistake: "직업 앞에는 a / an을 씁니다: She is a nurse (She is nurse ✗).",
+    usage: "nurse는 남녀 모두에게 씁니다(male nurse라고 굳이 하지 않아도 됩니다).",
+  },
+  {
+    id: "lawyer", word: "lawyer", ko: "변호사", ipa: "/ˈlɔɪər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "She wants to become a lawyer.", ko: "그녀는 변호사가 되고 싶어 한다." },
+      { en: "You should talk to a lawyer first.", ko: "먼저 변호사와 상담해 보세요." },
+    ],
+    synonyms: ["attorney (미국)"], antonyms: [], collocations: ["a lawyer for …", "hire a lawyer", "law firm"],
+    mistake: "발음은 [로이어]: LAW-yer, 첫 음절 강세.",
+    usage: "law(법) + -yer. 법률 사무소는 law firm.",
+  },
+  {
+    id: "chef", word: "chef", ko: "요리사, 셰프", ipa: "/ʃef/", pos: "noun", level: "A2",
+    examples: [
+      { en: "He's a chef at an Italian restaurant.", ko: "그는 이탈리아 식당의 요리사다." },
+      { en: "The chef recommends the fish today.", ko: "오늘은 셰프가 생선 요리를 추천합니다." },
+    ],
+    synonyms: ["cook"], antonyms: [], collocations: ["head chef", "a famous chef", "chef's special"],
+    mistake: "ch를 /ʃ/로 발음합니다: [셰프] (첫소리 [체]가 아님).",
+    usage: "cook은 요리하는 사람 일반, chef는 식당 주방의 전문 요리사입니다.",
+  },
+  {
+    id: "accountant", word: "accountant", ko: "회계사", ipa: "/əˈkaʊntənt/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I'm an accountant at a small company.", ko: "저는 작은 회사의 회계사예요." },
+      { en: "Our accountant checks the numbers every month.", ko: "회계사가 매달 숫자를 확인한다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["work as an accountant", "an accounting firm", "the accounts department"],
+    mistake: "모음으로 시작하므로 an accountant. 강세는 ac-COUNT-ant.",
+    usage: "account = 계좌, 장부. accounting = 회계(학).",
+  },
+  {
+    id: "factory", word: "factory", ko: "공장", ipa: "/ˈfæktəri/", pos: "noun", level: "A2",
+    examples: [
+      { en: "My uncle works in a car factory.", ko: "삼촌은 자동차 공장에서 일한다." },
+      { en: "The factory makes phone parts.", ko: "그 공장은 휴대폰 부품을 만든다." },
+    ],
+    synonyms: ["plant"], antonyms: [], collocations: ["work in a factory", "factory worker", "a car factory"],
+    mistake: "'공장에서 일하다'는 work in / at a factory (work on a factory ✗).",
+    usage: "복수형은 factories.",
+  },
+  {
+    id: "office", word: "office", ko: "사무실", ipa: "/ˈɔːfɪs/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I work in an office in Gangnam.", ko: "나는 강남의 사무실에서 일한다." },
+      { en: "She's not in the office today.", ko: "그녀는 오늘 사무실에 없어요." },
+    ],
+    synonyms: ["workplace"], antonyms: [], collocations: ["office worker", "in the office", "head office", "office hours"],
+    mistake: "'회사원'은 office worker (salaryman은 영어에서 거의 쓰지 않습니다).",
+    usage: "I'm out of the office = 지금 자리에 없어요(부재중).",
+  },
+  {
+    id: "colleague", word: "colleague", ko: "(직장) 동료", ipa: "/ˈkɑːliːɡ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I had lunch with my colleagues.", ko: "동료들과 점심을 먹었다." },
+      { en: "She's a colleague from my old job.", ko: "그녀는 예전 직장 동료다." },
+    ],
+    synonyms: ["co-worker"], antonyms: [], collocations: ["a close colleague", "work colleague", "colleagues at work"],
+    mistake: "발음은 [칼리그]: COL-league, 첫 음절 강세. 끝의 ue는 소리 나지 않습니다.",
+    usage: "co-worker는 조금 더 구어적인 같은 뜻입니다.",
+  },
+  {
+    id: "manager", word: "manager", ko: "관리자, 매니저, 팀장", ipa: "/ˈmænɪdʒər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I need to ask my manager first.", ko: "먼저 팀장님께 여쭤봐야 해요." },
+      { en: "She became a manager last year.", ko: "그녀는 작년에 관리자가 됐다." },
+    ],
+    synonyms: ["boss (구어)", "supervisor"], antonyms: ["employee", "staff"], collocations: ["sales manager", "project manager", "my line manager"],
+    mistake: "강세는 첫 음절: MAN-a-ger [매니저] (마지막 음절에 강세 ✗).",
+    usage: "boss는 구어, manager는 직함으로 씁니다.",
+  },
+  {
+    id: "meeting", word: "meeting", ko: "회의, 만남", ipa: "/ˈmiːtɪŋ/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I have a meeting at 2 p.m.", ko: "오후 2시에 회의가 있어요." },
+      { en: "Sorry, she's in a meeting right now.", ko: "죄송하지만 지금 회의 중이세요." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have a meeting", "be in a meeting", "a team meeting", "cancel a meeting"],
+    mistake: "'회의를 열다'는 have / hold a meeting (open a meeting ✗).",
+    usage: "be in a meeting = 회의 중이다.",
+  },
+  {
+    id: "salary", word: "salary", ko: "월급, 연봉", ipa: "/ˈsæləri/", pos: "noun", level: "A2",
+    examples: [
+      { en: "The salary is good, but the hours are long.", ko: "월급은 좋지만 근무 시간이 길다." },
+      { en: "I get my salary on the 25th.", ko: "월급은 25일에 받아요." },
+    ],
+    synonyms: ["pay", "wage (시급·주급)"], antonyms: [], collocations: ["a high / low salary", "get a salary", "annual salary"],
+    mistake: "'월급이 많다'는 a high salary (a big salary도 가능, many salary ✗).",
+    usage: "salary는 정기적인 월급·연봉, wage는 시간이나 주 단위 임금입니다.",
+  },
+  {
+    id: "overtime", word: "overtime", ko: "초과 근무, 야근", ipa: "/ˈoʊvərtaɪm/", pos: "noun / adverb", level: "A2",
+    examples: [
+      { en: "I worked overtime three days this week.", ko: "이번 주에 사흘 야근했다." },
+      { en: "Do you get paid for overtime?", ko: "초과 근무 수당 받아요?" },
+    ],
+    synonyms: ["extra hours"], antonyms: [], collocations: ["work overtime", "do overtime", "overtime pay"],
+    mistake: "'야근하다'는 work overtime / work late (do night work ✗).",
+    usage: "work late도 같은 뜻으로 구어에서 아주 자주 씁니다.",
+  },
+  {
+    id: "customer", word: "customer", ko: "고객, 손님", ipa: "/ˈkʌstəmər/", pos: "noun", level: "A2",
+    examples: [
+      { en: "I answer customer emails all day.", ko: "나는 하루 종일 고객 이메일에 답한다." },
+      { en: "The customer wants a refund.", ko: "그 손님이 환불을 원해요." },
+    ],
+    synonyms: ["client (전문 서비스)"], antonyms: [], collocations: ["customer service", "a regular customer", "serve customers"],
+    mistake: "가게·식당 손님은 customer, 집에 온 손님은 guest입니다.",
+    usage: "변호사·회계사 같은 전문 서비스의 고객은 client라고 합니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

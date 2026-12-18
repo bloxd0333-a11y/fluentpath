@@ -816,6 +816,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "was GOing", ipa: "/wəz ˈɡoʊɪŋ/", ko: "가고 있었다" },
     ],
   },
+  {
+    id: "job-word-stress",
+    level: "A2",
+    title: "Word stress in job names",
+    titleKo: "직업 이름의 단어 강세",
+    sounds: [
+      { symbol: "Oo / Ooo", label: "첫 음절 강세: TEACHer, MANager, LAWyer" },
+      { symbol: "oOo", label: "둘째 음절 강세: acCOUNTant, reCEPtionist" },
+      { symbol: "-ian / -tion", label: "바로 앞 음절 강세: elecTRIcian, muSIcian, poliTIcian" },
+      { symbol: "-eer / -ee", label: "끝 음절 강세: engiNEER, voluNTEER, employEE" },
+    ],
+    mouth:
+      "강세 음절은 입을 더 크게 벌리고, 조금 더 길고 높게 말합니다. 강세가 없는 음절의 모음은 대부분 입을 거의 움직이지 않는 약한 /ə/로 줄어듭니다. 예를 들어 accountant /əˈkaʊntənt/는 첫 a가 /ə/로 아주 짧고, COUNT에서 입을 크게 /aʊ/로 벌린 뒤, 마지막 -ant도 /ənt/로 약해집니다. electrician /ɪˌlekˈtrɪʃən/는 TRI에서 입을 옆으로 살짝 당기고, -cian은 /ʃən/으로 짧게 끝납니다.",
+    voicing: "-tion, -cian의 /ʃ/는 무성음이라 목이 울리지 않습니다. 이어지는 /ən/의 /n/은 유성음입니다. engineer의 /dʒ/는 유성음, manager의 /dʒ/도 유성음이라 [매니저]처럼 목을 울려 말합니다.",
+    koreanDifficulty:
+      "한국어로 들어온 외래어는 강세 없이 모든 음절을 같은 세기로 말하기 때문에 직업 이름을 영어로 말할 때도 [엔지니어], [매니저]처럼 평평하게 발음하기 쉽습니다. 영어에서는 강세 위치가 틀리면 원어민이 단어를 알아듣지 못하는 경우가 많습니다. 특히 engineer는 첫 음절이 아니라 마지막 NEER에, manager는 마지막이 아니라 첫 음절 MAN에 강세가 있습니다. 외래어 발음 습관을 버리고 강세 음절 하나만 크게 말하는 연습을 하세요.",
+    stress: "-ian, -ic, -tion으로 끝나는 단어는 바로 앞 음절에 강세가 옵니다: muSIcian, poliTIcian, phoTOgrapher(-pher도 앞 앞 음절). -eer, -ee로 끝나는 단어는 끝 음절에 강세: engiNEER, refeREE. -er, -or, -ist로 끝나는 대부분의 직업은 앞쪽 강세: TEACHer, DOCtor, DENtist, ARtist.",
+    linking: "I'm_an_engineer → [아이머넨지니어], She's_a_lawyer → [쉬저로이어], work_as_a → [워커저], in_an_office → [이너노피스].",
+    intonation: "직업을 소개할 때 'I'm an acCOUNTant ↘'처럼 직업 이름의 강세 음절에서 음을 올렸다가 끝에서 내립니다. 'What do you DO? ↘'는 DO에 강세를 두고 내립니다.",
+    examples: [
+      { word: "TEACHer", ipa: "/ˈtiːtʃər/", ko: "교사 (Oo)" },
+      { word: "MANager", ipa: "/ˈmænɪdʒər/", ko: "관리자 (Ooo)" },
+      { word: "LAWyer", ipa: "/ˈlɔɪər/", ko: "변호사 (Oo)" },
+      { word: "acCOUNTant", ipa: "/əˈkaʊntənt/", ko: "회계사 (oOo)" },
+      { word: "engiNEER", ipa: "/ˌendʒɪˈnɪr/", ko: "엔지니어 (ooO)" },
+      { word: "elecTRIcian", ipa: "/ɪˌlekˈtrɪʃən/", ko: "전기 기사 (ooOo)" },
+      { word: "muSIcian", ipa: "/mjuˈzɪʃən/", ko: "음악가 (oOo)" },
+      { word: "phoTOgrapher", ipa: "/fəˈtɑːɡrəfər/", ko: "사진작가 (oOoo)" },
+      { word: "reCEPtionist", ipa: "/rɪˈsepʃənɪst/", ko: "접수 직원 (oOoo)" },
+      { word: "DENtist", ipa: "/ˈdentɪst/", ko: "치과의사 (Oo)" },
+      { word: "employEE", ipa: "/ɪmˌplɔɪˈiː/", ko: "직원 (ooO)" },
+      { word: "COLleague", ipa: "/ˈkɑːliːɡ/", ko: "동료 (Oo)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
