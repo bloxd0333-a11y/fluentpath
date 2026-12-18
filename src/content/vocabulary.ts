@@ -1536,5 +1536,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "셀 수 없는 명사라 laundries라고 하지 않습니다.",
     usage: "영국에서는 do the washing도 같은 뜻입니다.",
   },
+  {
+    id: "sunny", word: "sunny", ko: "화창한", ipa: "/ˈsʌni/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "It's sunny and warm today.", ko: "오늘은 화창하고 따뜻하다." },
+      { en: "We had a picnic on a sunny afternoon.", ko: "화창한 오후에 소풍을 갔다." },
+    ],
+    synonyms: ["bright", "clear"], antonyms: ["cloudy"], collocations: ["a sunny day", "sunny weather", "sunny spells"],
+    mistake: "sun(해)은 명사, sunny(화창한)는 형용사. 'It's sun' ✗ → It's sunny.",
+    usage: "n을 겹쳐 sunny. 성격이 밝은 사람에게도 a sunny personality라고 씁니다.",
+  },
+  {
+    id: "rain", word: "rain", ko: "비; 비가 오다", ipa: "/reɪn/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "It's raining. Take an umbrella.", ko: "비 와. 우산 가져가." },
+      { en: "There was a lot of rain last night.", ko: "어젯밤 비가 많이 왔다." },
+    ],
+    synonyms: ["shower"], antonyms: [], collocations: ["heavy rain", "in the rain", "rain stops"],
+    mistake: "'비가 와'는 It's raining / It rains. It's rain ✗. 형용사는 rainy.",
+    usage: "'비가 많이 오다'는 It rains a lot 또는 It rains heavily.",
+  },
+  {
+    id: "snow", word: "snow", ko: "눈; 눈이 오다", ipa: "/snoʊ/", pos: "noun / verb", level: "A1",
+    examples: [
+      { en: "It often snows in Gangwon-do in winter.", ko: "강원도는 겨울에 자주 눈이 온다." },
+      { en: "The children are playing in the snow.", ko: "아이들이 눈 속에서 놀고 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["heavy snow", "snow falls", "make a snowman"],
+    mistake: "셀 수 없는 명사라 a snow, snows(명사)는 쓰지 않습니다. 동사 snows는 가능: It snows.",
+    usage: "눈사람은 snowman, 눈송이는 snowflake.",
+  },
+  {
+    id: "windy", word: "windy", ko: "바람 부는", ipa: "/ˈwɪndi/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "It's very windy by the sea.", ko: "바닷가는 바람이 아주 세다." },
+      { en: "Jeju is famous for windy weather.", ko: "제주는 바람이 많은 날씨로 유명하다." },
+    ],
+    synonyms: ["breezy"], antonyms: ["calm", "still"], collocations: ["a windy day", "cold and windy", "windy weather"],
+    mistake: "wind(바람, 명사)와 windy(형용사)를 구별하세요. 'The wind is strong.' = 'It's windy.'",
+    usage: "약한 바람은 a breeze, 강한 바람은 a strong wind.",
+  },
+  {
+    id: "cloudy", word: "cloudy", ko: "흐린, 구름 낀", ipa: "/ˈklaʊdi/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "It's cloudy, but it isn't raining.", ko: "흐리지만 비는 안 온다." },
+      { en: "The sky is cloudy this morning.", ko: "오늘 아침 하늘이 흐리다." },
+    ],
+    synonyms: ["grey", "overcast"], antonyms: ["sunny", "clear"], collocations: ["cloudy sky", "partly cloudy", "a cloudy day"],
+    mistake: "'날씨가 흐리다'를 It's dark라고 하면 '어둡다'(밤)로 들립니다. It's cloudy.",
+    usage: "일기예보의 partly cloudy = 구름 조금.",
+  },
+  {
+    id: "temperature", word: "temperature", ko: "기온, 온도", ipa: "/ˈtemprətʃər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The temperature is 30 degrees today.", ko: "오늘 기온은 30도다." },
+      { en: "Temperatures drop at night in the desert.", ko: "사막에서는 밤에 기온이 떨어진다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["high / low temperature", "room temperature", "the temperature drops"],
+    mistake: "기온은 high/low로 말합니다: The temperature is high. (hot temperature ✗). 철자: tem-per-a-ture.",
+    usage: "보통 [템프러쳐]로 3음절처럼 줄여 발음합니다. 체온·열은 have a temperature(열이 있다).",
+  },
+  {
+    id: "spring", word: "spring", ko: "봄", ipa: "/sprɪŋ/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Cherry blossoms come out in spring.", ko: "벚꽃은 봄에 핀다." },
+      { en: "Spring is warm but windy in Seoul.", ko: "서울의 봄은 따뜻하지만 바람이 분다." },
+    ],
+    synonyms: [], antonyms: ["autumn"], collocations: ["in spring", "early spring", "spring break"],
+    mistake: "계절 이름은 대문자로 쓰지 않습니다: spring (Spring ✗, 문장 처음 제외).",
+    usage: "spring은 '용수철', '샘'이라는 뜻도 있습니다.",
+  },
+  {
+    id: "summer", word: "summer", ko: "여름", ipa: "/ˈsʌmər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "Summer in Korea is hot and humid.", ko: "한국의 여름은 덥고 습하다." },
+      { en: "We go to the beach every summer.", ko: "우리는 매년 여름 바다에 간다." },
+    ],
+    synonyms: [], antonyms: ["winter"], collocations: ["in summer", "summer holiday", "this summer"],
+    mistake: "every summer, this summer, last summer 앞에는 전치사를 쓰지 않습니다.",
+    usage: "humid(습한)는 한국 여름을 설명할 때 꼭 필요한 단어입니다.",
+  },
+  {
+    id: "autumn", word: "autumn", ko: "가을", ipa: "/ˈɔːtəm/", pos: "noun", level: "A1",
+    examples: [
+      { en: "The leaves turn red and yellow in autumn.", ko: "가을에는 나뭇잎이 빨갛고 노랗게 물든다." },
+      { en: "Autumn is the best season for hiking.", ko: "가을은 등산하기 가장 좋은 계절이다." },
+    ],
+    synonyms: ["fall (미)"], antonyms: ["spring"], collocations: ["in autumn", "autumn leaves", "late autumn"],
+    mistake: "끝의 n은 소리 나지 않습니다: [오텀].",
+    usage: "미국에서는 fall을 더 많이 씁니다.",
+  },
+  {
+    id: "winter", word: "winter", ko: "겨울", ipa: "/ˈwɪntər/", pos: "noun", level: "A1",
+    examples: [
+      { en: "It gets dark early in winter.", ko: "겨울에는 일찍 어두워진다." },
+      { en: "I love winter because I can go skiing.", ko: "스키를 탈 수 있어서 겨울이 좋다." },
+    ],
+    synonyms: [], antonyms: ["summer"], collocations: ["in winter", "a cold winter", "winter clothes"],
+    mistake: "/w/ 입술을 둥글게 내밀고 시작하세요. [인터]처럼 들리지 않게.",
+    usage: "'한겨울'은 the middle of winter / midwinter.",
+  },
+  {
+    id: "warm", word: "warm", ko: "따뜻한", ipa: "/wɔːrm/", pos: "adjective", level: "A1",
+    examples: [
+      { en: "It's warm enough to sit outside.", ko: "밖에 앉아 있을 만큼 따뜻하다." },
+      { en: "Wear a warm coat. It's freezing.", ko: "따뜻한 코트 입어. 엄청 추워." },
+    ],
+    synonyms: ["mild"], antonyms: ["cool"], collocations: ["warm weather", "warm clothes", "keep warm"],
+    mistake: "warm은 [웜]이 아니라 [워름]에 가깝습니다. worm(벌레) [웖]과 모음이 다릅니다.",
+    usage: "온도 순서: freezing < cold < cool < warm < hot.",
+  },
+  {
+    id: "cold", word: "cold", ko: "추운, 차가운; 감기", ipa: "/koʊld/", pos: "adjective / noun", level: "A1",
+    examples: [
+      { en: "It's really cold this morning.", ko: "오늘 아침 정말 춥다." },
+      { en: "I have a cold, so I'm staying home.", ko: "감기에 걸려서 집에 있을 거야." },
+    ],
+    synonyms: ["chilly", "freezing"], antonyms: ["hot"], collocations: ["cold weather", "catch a cold", "a cold drink"],
+    mistake: "'추워요'는 I'm cold(내가 춥다) 또는 It's cold(날씨가 춥다). I have cold ✗ → I have a cold(감기).",
+    usage: "아주 추우면 freezing: It's freezing!",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

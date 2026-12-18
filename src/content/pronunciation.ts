@@ -426,6 +426,38 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "apartment", ipa: "/əˈpɑːrtmənt/", ko: "아파트 (ə-PART-mənt)" },
     ],
   },
+  {
+    id: "w-sound",
+    level: "A1",
+    title: "The /w/ sound",
+    titleKo: "반모음 /w/",
+    sounds: [
+      { symbol: "/w/", label: "weather, warm, winter, windy, wet" },
+      { symbol: "/wʊ/ /wuː/", label: "woman, wood, wool, would (한국어에 없는 결합)" },
+    ],
+    mouth:
+      "/w/는 입술을 작고 둥글게 앞으로 내밀어 '우' 모양을 만든 뒤, 다음 모음으로 넘어가면서 입술을 빠르게 풉니다. 휘파람을 불기 직전처럼 입술을 오므리는 것이 핵심입니다. 혀 뒤쪽은 살짝 올라가 있습니다. 입술을 내밀지 않고 [웨더]처럼 '웨'로 바로 시작하면 /w/가 약하게 들립니다.",
+    voicing: "/w/는 유성음으로 성대가 울립니다. 자음이지만 모음처럼 소리가 이어지는 반모음입니다. 입술을 둥글게 만드는 순간부터 소리를 내기 시작하세요.",
+    koreanDifficulty:
+      "한국어의 '워, 웨, 위'에는 /w/와 비슷한 소리가 있지만, 영어보다 입술을 훨씬 덜 내밉니다. 특히 woman, wood, would, wool처럼 /w/ 뒤에 /ʊ/(짧은 '우')나 /uː/가 오는 결합은 한국어에 없어서 [우먼]처럼 /w/를 빼고 발음하기 쉽습니다. 그러면 woman이 '우먼'으로 들려 원어민이 알아듣기 어렵습니다. 또 /v/와 /w/를 헷갈려 very를 [웨리]로 말하지 않도록 윗니가 입술에 닿는지(v) 입술만 둥근지(w)를 구별하세요.",
+    stress: "/w/로 시작하는 단어 대부분은 첫 음절에 강세가 옵니다: WEA-ther, WIN-ter, WIN-dy. 문장에서는 would, was, were 같은 기능어의 /w/는 약해지지만 입술 모양은 유지합니다.",
+    linking: "go out → [고우와웃]: /oʊ/ 뒤에 모음이 오면 /w/ 소리가 끼어들며 이어집니다. two apples → [투와플즈].",
+    intonation: "What's the weather like? ↘처럼 wh- 의문문은 끝을 내립니다. What의 /w/를 확실히 만들고 시작하세요.",
+    examples: [
+      { word: "weather", ipa: "/ˈweðər/", ko: "날씨" },
+      { word: "warm", ipa: "/wɔːrm/", ko: "따뜻한" },
+      { word: "winter", ipa: "/ˈwɪntər/", ko: "겨울" },
+      { word: "windy", ipa: "/ˈwɪndi/", ko: "바람 부는" },
+      { word: "wet", ipa: "/wet/", ko: "젖은" },
+      { word: "woman", ipa: "/ˈwʊmən/", ko: "여자 (wʊ 결합)" },
+      { word: "wood", ipa: "/wʊd/", ko: "나무, 숲" },
+      { word: "wool", ipa: "/wʊl/", ko: "양털, 울" },
+      { word: "would", ipa: "/wʊd/", ko: "~할 것이다 (l 묵음)" },
+      { word: "week", ipa: "/wiːk/", ko: "주" },
+      { word: "quick", ipa: "/kwɪk/", ko: "빠른 (qu = /kw/)" },
+      { word: "one", ipa: "/wʌn/", ko: "하나 (철자에 w 없음)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

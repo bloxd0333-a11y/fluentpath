@@ -1087,6 +1087,145 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "듣는 사람이 '어느 것인지' 알 수 있으면 the, 모르면 a/an입니다. 일반적인 복수·불가산 명사는 관사 없이 씁니다.",
     },
   },
+  {
+    id: "weather-it",
+    level: "A1",
+    title: "It's + weather",
+    titleKo: "날씨를 말하는 it",
+    concept:
+      "영어 문장에는 주어가 꼭 필요합니다. 그래서 날씨·기온·시간·거리처럼 특별한 주어가 없는 말을 할 때는 뜻이 없는 it을 주어로 씁니다. 한국어로는 '더워', '비 와'처럼 주어 없이 말하지만 영어로는 It's hot. / It's raining.이라고 해야 합니다. 이 it은 '그것'이라고 해석하지 않습니다. 날씨를 말하는 방법은 크게 두 가지입니다. It's + 형용사(It's sunny), It's + 동사-ing(It's raining)입니다.",
+    structure: {
+      formulas: [
+        "It's + 날씨 형용사 (It's cold. / It's windy.)",
+        "It's + 동사-ing: 지금 오는 비·눈 (It's raining. / It's snowing.)",
+        "It + 동사(s): 일반적인 날씨 (It rains a lot in July.)",
+        "What's the weather like? — It's …",
+        "It's + 숫자 + degrees (It's 25 degrees.)",
+      ],
+      parts: [
+        { label: "it", ko: "뜻 없는 형식상 주어 (해석하지 않음)" },
+        { label: "Adjective", ko: "sunny, cloudy, windy, foggy, hot, cold, warm" },
+        { label: "Verb", ko: "rain, snow (지금 = -ing, 습관 = 현재시제)" },
+        { label: "Noun", ko: "There's a lot of rain / snow. (명사로도 가능)" },
+      ],
+      wordOrder: "정도는 형용사 앞에: It's very hot. / It's a bit cold. 시간 표현은 끝에: It's sunny today. 의문문은 Is it raining? / Is it cold outside?",
+    },
+    explanation: [
+      {
+        heading: "주어가 없어 보여도 it을 씁니다",
+        body:
+          "'추워요'를 영어로 'Is cold'라고 하면 주어가 없어 틀린 문장이 됩니다. 영어는 주어 없이 문장을 시작할 수 없어서, 날씨처럼 특정 주체가 없을 때는 it을 빈 주어로 넣습니다. 이 it은 날씨뿐 아니라 시각(It's 3 o'clock), 요일(It's Monday), 거리(It's 2 km to the station), 상황(It's quiet here)에도 씁니다. 'Weather is cold'처럼 weather를 주어로 쓰면 어색하므로, 날씨 자체를 말할 때는 항상 It으로 시작하세요.",
+      },
+      {
+        heading: "형용사와 동사: sunny와 rain",
+        body:
+          "날씨 단어는 명사, 형용사, 동사 모양이 다르니 함께 외워야 합니다. sun(해) → sunny(화창한), cloud(구름) → cloudy(흐린), wind(바람) → windy(바람 부는), fog(안개) → foggy(안개 낀)처럼 명사에 -y를 붙이면 형용사가 됩니다. 반면 rain과 snow는 그 자체로 동사입니다. 그래서 '비가 온다'는 It's raining.(진행형) 또는 It rains.(현재시제)이고, 'It's rain.'은 틀립니다. 형용사가 필요하면 rainy, snowy를 씁니다: a rainy day, It's rainy today.",
+      },
+      {
+        heading: "지금의 날씨와 평소의 날씨",
+        body:
+          "지금 창밖에 비가 오고 있으면 현재진행형을 씁니다: Look! It's snowing! 어떤 계절이나 지역의 일반적인 날씨를 말할 때는 현재시제를 씁니다: It snows a lot in Gangwon-do in winter. / It doesn't rain much in spring. 의문문도 같은 규칙입니다: Is it raining now?(지금 비 와?) / Does it rain a lot in London?(런던은 비가 많이 와?). 형용사는 시제와 상관없이 be동사를 씁니다: It's usually hot in August.",
+      },
+      {
+        heading: "날씨를 묻고 답하기",
+        body:
+          "날씨를 물을 때 가장 흔한 질문은 'What's the weather like?'입니다. 'How's the weather?'도 같은 뜻입니다. 이때 like는 '좋아하다'가 아니라 '~와 같은'이라는 뜻이라 'What's the weather like?' = '날씨가 어때?'가 됩니다. 대답은 It's로 시작합니다: It's sunny but a bit cold. 기온은 It's 30 degrees.라고 하며, 한국처럼 섭씨를 쓰는 곳에서는 degrees Celsius, 미국은 Fahrenheit입니다. 'It's minus five.'(영하 5도)도 함께 알아 두세요.",
+      },
+    ],
+    examples: [
+      { en: "It's really hot today.", ko: "오늘 정말 덥다.", note: "It's + 형용사." },
+      { en: "Take an umbrella. It's raining.", ko: "우산 가져가. 비 오고 있어.", note: "지금 오는 비 → 진행형." },
+      { en: "It snows a lot here in January.", ko: "여기는 1월에 눈이 많이 온다.", note: "일반적인 날씨 → 현재시제." },
+      { en: "What's the weather like in Busan?", ko: "부산은 날씨가 어때?", note: "날씨 묻기." },
+      { en: "It's cloudy and windy this morning.", ko: "오늘 아침은 흐리고 바람이 분다.", note: "형용사 두 개를 and로." },
+      { en: "It's minus ten degrees outside!", ko: "밖이 영하 10도야!", note: "기온 말하기." },
+    ],
+    mistakes: [
+      { wrong: "Is very cold today.", right: "It's very cold today.", why: "주어 it이 필요합니다." },
+      { wrong: "It's rain now.", right: "It's raining now.", why: "rain은 동사이므로 진행형 raining 또는 형용사 rainy." },
+      { wrong: "The weather is sun.", right: "It's sunny.", why: "sun은 명사. 형용사는 sunny." },
+      { wrong: "How is the weather like?", right: "What's the weather like? / How's the weather?", why: "like는 What과 함께 씁니다." },
+    ],
+    comparison: {
+      title: "It's raining vs It rains",
+      headers: ["It's raining (지금)", "It rains (평소)"],
+      rows: [
+        { a: "Look, it's raining!", b: "It rains a lot in summer." },
+        { a: "Is it snowing now?", b: "Does it snow in Jeju?" },
+        { a: "지금 눈앞의 날씨", b: "계절·지역의 일반적인 날씨" },
+      ],
+      summary: "지금 날씨는 진행형, 평소 날씨는 현재시제. 형용사(sunny, cold)는 언제나 It's + 형용사입니다.",
+    },
+  },
+  {
+    id: "adjective-position",
+    level: "A1",
+    title: "Adjective position and order basics",
+    titleKo: "형용사의 위치와 기본 순서",
+    concept:
+      "형용사는 명사를 꾸며 '어떤' 것인지 설명합니다. 영어에서 형용사가 들어가는 자리는 두 곳입니다. 명사 바로 앞(a cold day)과 be동사 같은 연결 동사 뒤(The day is cold)입니다. 영어 형용사는 명사가 복수여도 모양이 바뀌지 않고(cold days, colds days ✗), 형용사 두 개 이상을 쓰면 '의견 → 크기 → 나이 → 색' 같은 기본 순서를 따릅니다: a lovely big old red house.",
+    structure: {
+      formulas: [
+        "a/an/the + 형용사 + 명사 (a sunny day)",
+        "주어 + be / look / feel + 형용사 (It looks cold.)",
+        "형용사 + and + 형용사 (be동사 뒤) (It's cold and windy.)",
+        "의견 + 크기 + 나이 + 색 + 명사 (a nice big new blue coat)",
+      ],
+      parts: [
+        { label: "Before the noun", ko: "관사/소유격 + 형용사 + 명사" },
+        { label: "After linking verbs", ko: "be, look, feel, get, become 뒤" },
+        { label: "No plural", ko: "형용사는 -s를 붙이지 않음: warm clothes" },
+        { label: "Order", ko: "의견(nice) → 크기(big) → 나이(old) → 색(red)" },
+      ],
+      wordOrder: "명사 앞에 형용사를 둘 이상 쓸 때는 보통 and를 쓰지 않고 순서대로 나열합니다: a big black umbrella. be동사 뒤에서는 and로 잇습니다: The umbrella is big and black.",
+    },
+    explanation: [
+      {
+        heading: "두 자리: 명사 앞, 동사 뒤",
+        body:
+          "형용사는 명사 바로 앞에서 그 명사를 꾸미거나(a warm jacket), be동사·look·feel 같은 연결 동사 뒤에서 주어를 설명합니다(The jacket is warm. / You look tired.). 한국어는 '따뜻한 재킷'처럼 형용사가 앞에 오는 점은 같지만, '재킷이 따뜻하다'에서 영어는 반드시 be동사가 필요합니다. 'The jacket warm.'은 동사가 없어 틀린 문장입니다. 또 look, feel 뒤에는 부사가 아니라 형용사가 옵니다: You look happy.(You look happily ✗)",
+      },
+      {
+        heading: "형용사는 복수형이 없습니다",
+        body:
+          "영어 형용사는 꾸미는 명사가 하나든 여럿이든 모양이 같습니다. two hot days(hots days ✗), these new shoes(news shoes ✗)처럼요. 한국어 화자는 복수 명사에 맞춰 형용사에도 -s를 붙이는 실수를 하기도 하는데, -s는 명사에만 붙습니다. 마찬가지로 형용사 앞의 관사는 명사의 수를 따릅니다: a cold day / cold days. 단수 명사 앞에 형용사가 있어도 관사는 빠지지 않습니다: It's a beautiful day.(It's beautiful day ✗)",
+      },
+      {
+        heading: "형용사를 여러 개 쓸 때의 순서",
+        body:
+          "원어민은 형용사를 여러 개 쓸 때 자연스러운 순서를 지킵니다. A1 단계에서는 '의견 → 크기 → 나이 → 색'만 기억하면 충분합니다. a nice small old car(멋지고 작은 오래된 차), a big new red umbrella(크고 새 빨간 우산)처럼요. 의견(nice, lovely, beautiful)은 개인의 판단이라 가장 앞에, 색(red, blue)은 명사에 가장 가까이 옵니다. 순서가 틀려도 뜻은 통하지만 'a red big umbrella'는 원어민에게 매우 어색하게 들립니다. 보통은 형용사를 두세 개 이상 겹쳐 쓰지 않습니다.",
+      },
+      {
+        heading: "날씨와 옷을 묘사할 때",
+        body:
+          "날씨 형용사는 명사 앞(a rainy day, a cold wind)과 동사 뒤(It's rainy, The wind is cold) 모두에 씁니다. 옷과 계절을 말할 때도 자주 씁니다: In winter I wear a thick warm coat. / Summer days are long and hot. 계절 이름 앞에서는 형용사가 붙어도 관사를 보통 쓰지 않지만(in early spring), 특정한 해의 계절은 the를 씁니다: The summer was very hot last year. 형용사를 잘 쓰면 짧은 문장도 훨씬 생생해집니다.",
+      },
+    ],
+    examples: [
+      { en: "It's a beautiful sunny day.", ko: "아름답고 화창한 날이다.", note: "의견(beautiful) → 날씨(sunny) → 명사." },
+      { en: "The sky looks dark.", ko: "하늘이 어두워 보인다.", note: "look + 형용사." },
+      { en: "I need some warm clothes.", ko: "따뜻한 옷이 좀 필요하다.", note: "형용사는 복수형 없음." },
+      { en: "She has a lovely little white dog.", ko: "그녀는 사랑스럽고 작은 흰 개를 키운다.", note: "의견 → 크기 → 색." },
+      { en: "The wind is strong and cold.", ko: "바람이 강하고 차갑다.", note: "be동사 뒤 형용사 두 개는 and." },
+      { en: "Autumn days are cool and dry.", ko: "가을날은 서늘하고 건조하다.", note: "복수 명사 + are + 형용사." },
+    ],
+    mistakes: [
+      { wrong: "I bought a umbrella red.", right: "I bought a red umbrella.", why: "형용사는 명사 앞. 관사도 형용사 첫소리에 맞춰 a." },
+      { wrong: "They are kinds people.", right: "They are kind people.", why: "형용사에는 -s를 붙이지 않습니다." },
+      { wrong: "It's beautiful day.", right: "It's a beautiful day.", why: "단수 명사 앞 관사가 필요합니다." },
+      { wrong: "a red big car", right: "a big red car", why: "크기 → 색 순서." },
+    ],
+    comparison: {
+      title: "명사 앞 vs 동사 뒤",
+      headers: ["명사 앞 (attributive)", "동사 뒤 (predicative)"],
+      rows: [
+        { a: "a cold day", b: "The day is cold." },
+        { a: "a big black umbrella", b: "The umbrella is big and black." },
+        { a: "tired students", b: "The students look tired." },
+      ],
+      summary: "명사 앞에서는 형용사를 순서대로 나열하고, 동사 뒤에서는 and로 잇습니다. 형용사 모양은 절대 바뀌지 않습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
