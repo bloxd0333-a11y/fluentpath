@@ -8,5 +8,6 @@ import { b2u16 } from "./b2-u16";
 import { c1u1 } from "./c1-u1";
 import { c1u2 } from "./c1-u2";
 import { c1u3 } from "./c1-u3";
+import { c1u4 } from "./c1-u4";
 
-export const units: UnitContent[] = [b2u11, b2u12, b2u13, b2u14, b2u15, b2u16, c1u1, c1u2, c1u3];
+export const units: UnitContent[] = [b2u11, b2u12, b2u13, b2u14, b2u15, b2u16, c1u1, c1u2, c1u3, c1u4];
