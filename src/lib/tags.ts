@@ -69,6 +69,7 @@ const LABELS: Record<string, string> = {
   "pron:debate-contrastive-stress": "토론 대조 강세",
   "pron:reading-aloud-formally": "격식 낭독",
   "pron:phrasal-noun-stress": "구동사 명사 강세",
+  "pron:long-conditional-rhythm": "긴 조건문 리듬",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

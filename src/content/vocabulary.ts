@@ -6756,5 +6756,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "allocate A to B. 강세는 첫 음절 AL.",
     usage: "명사 allocation.",
   },
+  {
+    id: "take-the-plunge", word: "take the plunge", ko: "(망설이다가) 과감히 결정하다", ipa: "/ˌteɪk ðə ˈplʌndʒ/", pos: "idiom", level: "B2",
+    examples: [
+      { en: "After years of thinking about it, she finally took the plunge and started her own business.", ko: "몇 년을 고민한 끝에 그녀는 마침내 과감히 자기 사업을 시작했다." },
+      { en: "We're taking the plunge and moving abroad.", ko: "우리는 과감히 해외로 이주하기로 했다." },
+    ],
+    synonyms: ["go for it", "commit"], antonyms: ["play it safe", "hold back"], collocations: ["finally take the plunge", "take the plunge and + 동사"],
+    mistake: "plunge = (물속으로) 뛰어듦. 비유적 표현.",
+    usage: "결혼, 이직, 창업처럼 큰 결정을 내릴 때.",
+  },
+  {
+    id: "play-it-safe", word: "play it safe", ko: "신중하게 행동하다, 안전하게 가다", ipa: "/ˌpleɪ ɪt ˈseɪf/", pos: "idiom", level: "B2",
+    examples: [
+      { en: "I decided to play it safe and keep my job.", ko: "나는 안전하게 가기로 하고 직장을 유지했다." },
+      { en: "Let's play it safe and leave early.", ko: "안전하게 일찍 출발하자." },
+    ],
+    synonyms: ["be careful", "be cautious"], antonyms: ["take a risk", "take the plunge"], collocations: ["decide to play it safe", "play it safe with"],
+    mistake: "it을 빼지 않습니다: play safe도 영국에서 쓰지만 play it safe가 일반적.",
+    usage: "위험을 피하는 선택.",
+  },
+  {
+    id: "commitment", word: "commitment", ko: "헌신, 약속, 책임", ipa: "/kəˈmɪtmənt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Having children is a huge commitment.", ko: "아이를 갖는 것은 엄청난 책임이다." },
+      { en: "I can't come – I have family commitments.", ko: "못 가요. 가족 일이 있어서요." },
+    ],
+    synonyms: ["dedication", "responsibility", "obligation"], antonyms: [], collocations: ["make a commitment", "a long-term commitment", "commitment to"],
+    mistake: "철자: commitment (t 하나 뒤 ment). commit → committed.",
+    usage: "commitment to + 명사/-ing.",
+  },
+  {
+    id: "sacrifice", word: "sacrifice", ko: "희생(하다)", ipa: "/ˈsækrɪfaɪs/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "My parents made many sacrifices for my education.", ko: "부모님은 내 교육을 위해 많은 희생을 하셨다." },
+      { en: "She sacrificed her career to look after her children.", ko: "그녀는 아이들을 돌보기 위해 경력을 희생했다." },
+    ],
+    synonyms: ["give up"], antonyms: ["gain"], collocations: ["make sacrifices", "sacrifice A for B", "a personal sacrifice"],
+    mistake: "make a sacrifice (do a sacrifice ✗).",
+    usage: "더 중요한 것을 위해 무언가를 포기함.",
+  },
+  {
+    id: "gap-year", word: "gap year", ko: "갭 이어 (진학·취업 전 1년 휴식)", ipa: "/ˈɡæp jɪə(r)/", pos: "noun", level: "B2",
+    examples: [
+      { en: "He took a gap year to travel before university.", ko: "그는 대학 입학 전에 여행하려고 1년을 쉬었다." },
+      { en: "Many students do volunteer work during their gap year.", ko: "많은 학생이 갭 이어 동안 봉사 활동을 한다." },
+    ],
+    synonyms: ["year out", "break"], antonyms: [], collocations: ["take a gap year", "during a gap year"],
+    mistake: "take a gap year (have도 가능).",
+    usage: "영국에서 흔한 관습. 여행, 일, 봉사로 보냄.",
+  },
+  {
+    id: "follow-your-heart", word: "follow your heart", ko: "마음이 시키는 대로 하다", ipa: "/ˌfɒləʊ jɔː ˈhɑːt/", pos: "idiom", level: "B2",
+    examples: [
+      { en: "My teacher told me to follow my heart and study art.", ko: "선생님은 마음 가는 대로 미술을 공부하라고 하셨다." },
+      { en: "Sometimes you have to follow your heart, not your head.", ko: "때로는 머리가 아니라 마음을 따라야 한다." },
+    ],
+    synonyms: ["follow your dreams", "go with your gut"], antonyms: ["be practical", "play it safe"], collocations: ["follow your heart", "follow your head"],
+    mistake: "소유격은 주어에 맞춤: I followed my heart.",
+    usage: "follow your head = 이성적으로 판단하다.",
+  },
+  {
+    id: "apprenticeship", word: "apprenticeship", ko: "견습 과정, 도제 교육", ipa: "/əˈprentɪʃɪp/", pos: "noun", level: "B2",
+    examples: [
+      { en: "He did a four-year apprenticeship as an electrician.", ko: "그는 전기 기사로 4년간 견습 과정을 거쳤다." },
+      { en: "Apprenticeships let you earn while you learn.", ko: "견습 과정에서는 배우면서 돈을 벌 수 있다." },
+    ],
+    synonyms: ["training", "traineeship"], antonyms: [], collocations: ["do an apprenticeship", "start an apprenticeship"],
+    mistake: "apprentice = 견습생(사람).",
+    usage: "대학 대신 현장에서 기술을 배우는 경로.",
+  },
+  {
+    id: "qualification", word: "qualification", ko: "자격(증), 학위", ipa: "/ˌkwɒlɪfɪˈkeɪʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "You need a teaching qualification for this job.", ko: "이 일에는 교사 자격증이 필요하다." },
+      { en: "She left school with no qualifications.", ko: "그녀는 아무 자격도 없이 학교를 그만두었다." },
+    ],
+    synonyms: ["certificate", "degree", "diploma"], antonyms: [], collocations: ["gain a qualification", "professional qualifications", "a qualification in"],
+    mistake: "형용사 qualified = 자격을 갖춘.",
+    usage: "학위, 자격증, 시험 합격 등 공식 자격.",
+  },
+  {
+    id: "freelance", word: "freelance", ko: "프리랜서의; 프리랜서로 일하다", ipa: "/ˈfriːlɑːns/", pos: "adjective / verb", level: "B2",
+    examples: [
+      { en: "She works as a freelance translator.", ko: "그녀는 프리랜서 번역가로 일한다." },
+      { en: "I've been freelancing for three years.", ko: "나는 3년째 프리랜서로 일하고 있다." },
+    ],
+    synonyms: ["self-employed", "independent"], antonyms: ["employed", "full-time staff"], collocations: ["freelance work", "go freelance", "a freelance writer"],
+    mistake: "사람은 a freelancer. a freelance도 가능.",
+    usage: "회사에 소속되지 않고 프로젝트별로 일함.",
+  },
+  {
+    id: "entrepreneur", word: "entrepreneur", ko: "기업가, 창업가", ipa: "/ˌɒntrəprəˈnɜː(r)/", pos: "noun", level: "B2",
+    examples: [
+      { en: "She is a successful entrepreneur.", ko: "그녀는 성공한 기업가다." },
+      { en: "Young entrepreneurs need support.", ko: "젊은 창업가들에게는 지원이 필요하다." },
+    ],
+    synonyms: ["businessperson", "founder"], antonyms: ["employee"], collocations: ["a young entrepreneur", "a successful entrepreneur"],
+    mistake: "철자 entre-pre-neur, 강세는 마지막 NEUR.",
+    usage: "형용사 entrepreneurial.",
+  },
+  {
+    id: "internship", word: "internship", ko: "인턴십, 실습", ipa: "/ˈɪntɜːnʃɪp/", pos: "noun", level: "B2",
+    examples: [
+      { en: "I did a three-month internship at a bank.", ko: "나는 은행에서 3개월간 인턴을 했다." },
+      { en: "Many internships are unpaid.", ko: "많은 인턴십이 무급이다." },
+    ],
+    synonyms: ["work placement", "work experience"], antonyms: [], collocations: ["do an internship", "an unpaid internship", "apply for an internship"],
+    mistake: "intern = 인턴(사람).",
+    usage: "영국에서는 work placement도 자주 씀.",
+  },
+  {
+    id: "vocation", word: "vocation", ko: "천직, 소명", ipa: "/vəʊˈkeɪʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "For her, nursing is a vocation, not just a job.", ko: "그녀에게 간호는 단순한 직업이 아니라 천직이다." },
+      { en: "He found his vocation late in life.", ko: "그는 늦은 나이에 천직을 찾았다." },
+    ],
+    synonyms: ["calling", "true path"], antonyms: [], collocations: ["find your vocation", "a sense of vocation"],
+    mistake: "vacation(휴가)과 혼동하지 마세요.",
+    usage: "형용사 vocational = 직업의 (vocational training).",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -8759,6 +8759,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "구동사를 알면 명사 뜻도 추측 가능. 명사는 붙여 쓰거나 하이픈, 강세는 앞.",
     },
   },
+  {
+    id: "mixed-conditionals",
+    level: "B2",
+    title: "Mixed conditionals",
+    titleKo: "혼합 가정법 (과거의 조건 → 현재의 결과, 현재의 조건 → 과거의 결과)",
+    concept:
+      "지금까지 배운 2형식 가정법(If I had more time, I would travel.)은 현재의 비현실을, 3형식 가정법(If I had studied, I would have passed.)은 과거의 비현실을 말합니다. 그런데 실제 삶에서는 과거의 선택이 현재에 영향을 주는 경우가 많습니다. '그때 그 일자리를 받아들였다면, 지금 도쿄에 살고 있을 텐데.' 이처럼 조건은 과거, 결과는 현재일 때 혼합 가정법을 씁니다: 'If I had taken that job, I would be living in Tokyo now.' 반대로 조건은 현재(또는 변하지 않는 성격·사실), 결과는 과거일 때도 있습니다: 'If I weren't so shy, I would have spoken to her at the party.'(내가 이렇게 수줍음이 많지 않다면, 파티에서 그녀에게 말을 걸었을 텐데.) 혼합 가정법의 핵심은 if절과 주절의 '시간'을 따로따로 판단하는 것입니다. 각 절이 과거의 일인지 현재의 일인지 확인한 뒤, 과거면 had + p.p. / would have + p.p., 현재면 과거시제 / would + 원형을 씁니다.",
+    structure: {
+      formulas: [
+        "과거 조건 → 현재 결과: If + had + p.p., 주어 + would + 원형 (now)",
+        "현재 조건 → 과거 결과: If + 과거시제, 주어 + would have + p.p.",
+        "If I had studied medicine, I would be a doctor now.",
+        "If I weren't afraid of flying, I would have visited you last year.",
+      ],
+      parts: [
+        { label: "If + had + p.p.", ko: "과거에 실제와 다른 일" },
+        { label: "would + 원형 (now / today)", ko: "그 결과 현재 실제와 다른 상태" },
+        { label: "If + 과거시제 (were)", ko: "현재 실제와 다른 성격·상황" },
+        { label: "would have + p.p.", ko: "그 결과 과거에 실제와 다른 일" },
+      ],
+      wordOrder: "now, today, still 같은 현재 시간 표현이 주절에 있으면 'would + 원형'을, yesterday, last year 같은 과거 시간 표현이 있으면 'would have + p.p.'를 씁니다. 'd는 had와 would 모두의 축약이므로 뒤의 동사 형태로 구별합니다: If I'd known(had), I'd be(would).",
+    },
+    explanation: [
+      {
+        heading: "과거의 조건 → 현재의 결과",
+        body:
+          "가장 많이 쓰는 혼합 가정법은 과거에 다르게 행동했다면 지금 상황이 달라졌을 것이라고 말하는 형태입니다. 'If I had saved more money, I wouldn't be in debt now.'(돈을 더 모아 두었다면 지금 빚이 없을 텐데) 'If she hadn't missed the flight, she would be in Paris today.' 'If we had bought that house ten years ago, it would be worth twice as much now.' if절은 3형식 가정법(had + p.p.)과 같고, 주절은 2형식 가정법(would + 원형)과 같습니다. 주절에 now, today, still, at the moment 같은 현재 표현을 넣으면 의미가 분명해집니다. 후회나 다른 삶을 상상할 때 아주 자주 쓰는 표현입니다.",
+      },
+      {
+        heading: "현재의 조건 → 과거의 결과",
+        body:
+          "두 번째 형태는 현재에도 계속되는 사실, 특히 사람의 성격이나 능력, 변하지 않는 상황이 과거의 결과에 영향을 주었을 때 씁니다. 'If I spoke French, I would have understood what they were saying.'(내가 프랑스어를 할 줄 안다면, 그들이 한 말을 알아들었을 텐데) 'If he weren't so stubborn, he would have apologised by now.' 'If I didn't have a meeting this afternoon, I would have gone with you.' 여기서 if절의 과거시제는 과거가 아니라 '현재의 비현실'을 나타냅니다. 이 형태는 첫 번째보다 덜 쓰이지만, 성격이나 능력에 대해 말할 때 매우 자연스럽습니다.",
+      },
+      {
+        heading: "시간 판단하기",
+        body:
+          "혼합 가정법을 쓸 때는 두 절의 시간을 따로 판단합니다. 1단계: if절의 일이 과거에 일어난(또는 일어나지 않은) 일인가, 지금도 사실인 일인가? 2단계: 주절의 결과가 과거의 일인가, 지금의 상태인가? 예를 들어 '어제 늦게 자지 않았다면 지금 피곤하지 않을 텐데'라는 문장에서 조건(늦게 잠)은 과거, 결과(피곤함)는 현재입니다. 따라서 'If I hadn't gone to bed so late, I wouldn't be tired now.'가 됩니다. 반면 '내가 키가 더 크다면 그 농구팀에 뽑혔을 텐데'는 조건(키)이 현재, 결과(선발)가 과거이므로 'If I were taller, I would have been chosen for the team.'입니다.",
+      },
+      {
+        heading: "might, could와 축약형",
+        body:
+          "주절에는 would 대신 might(~일지도 모른다)나 could(~할 수 있을 텐데)를 써서 확신의 정도를 조절할 수 있습니다. 'If I had studied harder, I might have a better job now.' 'If you had told me earlier, I could have helped.' 말할 때는 축약형을 많이 씁니다. 'If I'd known, I'd be there now.'에서 첫 'd는 had, 두 번째 'd는 would입니다. 뒤에 과거분사(known)가 오면 had, 동사원형(be)이 오면 would입니다. 한국어 화자는 'If I would have known'처럼 if절에 would를 넣는 실수를 자주 하는데, 표준 영어에서는 if절에 would를 쓰지 않습니다.",
+      },
+    ],
+    examples: [
+      { en: "If I had taken that job, I would be living in Tokyo now.", ko: "그 일자리를 받아들였다면 지금 도쿄에 살고 있을 텐데.", note: "과거 조건 → 현재 결과" },
+      { en: "If she hadn't missed the flight, she would be in Paris today.", ko: "그녀가 비행기를 놓치지 않았다면 오늘 파리에 있을 텐데.", note: "today" },
+      { en: "If I hadn't gone to bed so late, I wouldn't be so tired now.", ko: "어젯밤 그렇게 늦게 자지 않았다면 지금 이렇게 피곤하지 않을 텐데.", note: "now" },
+      { en: "If I spoke Spanish, I would have understood the guide.", ko: "내가 스페인어를 할 줄 안다면 가이드의 말을 알아들었을 텐데.", note: "현재 능력 → 과거 결과" },
+      { en: "If he weren't so shy, he would have asked her out years ago.", ko: "그가 그렇게 수줍음이 많지 않다면 몇 년 전에 그녀에게 데이트 신청을 했을 텐데.", note: "현재 성격 → 과거 결과" },
+      { en: "If I'd studied harder at school, I might have a better job now.", ko: "학교에서 더 열심히 공부했다면 지금 더 좋은 직장을 갖고 있을지도 모른다.", note: "might" },
+    ],
+    mistakes: [
+      { wrong: "If I would have taken the job, I would be rich now.", right: "If I had taken the job, I would be rich now.", why: "if절에는 would를 쓰지 않습니다." },
+      { wrong: "If I had taken the job, I would have been in Tokyo now.", right: "If I had taken the job, I would be in Tokyo now.", why: "결과가 현재(now)이므로 would + 원형." },
+      { wrong: "If I was braver, I would speak to her at the party last night.", right: "If I were braver, I would have spoken to her at the party last night.", why: "결과가 과거(last night)이므로 would have + p.p." },
+      { wrong: "If I hadn't eaten so much, I wouldn't have felt sick now.", right: "If I hadn't eaten so much, I wouldn't feel sick now.", why: "now = 현재 결과 → would + 원형." },
+    ],
+    comparison: {
+      title: "가정법 형태 비교",
+      headers: ["if절", "주절"],
+      rows: [
+        { a: "2형식: If I had time (현재),", b: "I would go. (현재)" },
+        { a: "3형식: If I had had time (과거),", b: "I would have gone. (과거)" },
+        { a: "혼합 ①: If I had saved (과거),", b: "I would be rich now. (현재)" },
+        { a: "혼합 ②: If I were braver (현재),", b: "I would have asked her. (과거)" },
+      ],
+      summary: "두 절의 시간을 따로 판단: 과거면 had p.p. / would have p.p., 현재면 과거시제 / would + 원형.",
+    },
+  },
+  {
+    id: "conditionals-without-if",
+    level: "B2",
+    title: "Conditionals without if",
+    titleKo: "if 없는 조건문 (provided that, as long as, supposing, otherwise, even if)",
+    concept:
+      "조건을 말할 때 if만 쓰면 단조롭고, 정확한 뉘앙스를 전달하기 어렵습니다. 영어에는 if를 대신하는 다양한 조건 표현이 있습니다. as long as와 provided / providing (that)은 '~하기만 하면, ~라는 조건으로'라는 뜻으로, 조건을 강조합니다: 'You can borrow my car as long as you bring it back by six.' on condition that은 더 격식 있는 계약·규칙의 조건입니다. unless는 '~하지 않으면'(= if not)으로 이미 배웠습니다. even if는 '설령 ~하더라도'로, 조건이 결과에 영향을 주지 않음을 말합니다: 'Even if it rains, we'll go.' suppose / supposing (that)과 imagine은 '~라고 가정해 보자'로 가상의 상황을 제시합니다. otherwise는 '그렇지 않으면'으로 앞 문장의 반대 상황의 결과를 말합니다: 'Hurry up, otherwise we'll miss the train.' 마지막으로 in case는 조건이 아니라 '~할 경우에 대비해서'라는 뜻이므로 if와 구별해야 합니다. 이 표현들을 알면 협상, 규칙 설명, 조언을 훨씬 정밀하게 할 수 있습니다.",
+    structure: {
+      formulas: [
+        "주절 + as long as / provided (that) / providing + 현재시제",
+        "Even if + 절, 주절 (조건과 무관한 결과)",
+        "Suppose / Supposing (that) + 과거시제 (가상) / 현재시제 (가능), …?",
+        "명령·주장. Otherwise, + 결과. / 주절 + in case + 현재시제 (대비)",
+      ],
+      parts: [
+        { label: "as long as / provided that", ko: "~하기만 하면 (조건 강조)" },
+        { label: "on condition that", ko: "~라는 조건으로 (격식, 계약)" },
+        { label: "even if", ko: "설령 ~하더라도" },
+        { label: "otherwise / in case", ko: "그렇지 않으면 / ~에 대비해서" },
+      ],
+      wordOrder: "as long as, provided, unless 같은 조건 접속사 뒤에서는 미래의 일도 현재시제로 씁니다: as long as you finish (will finish ✗). otherwise는 접속사가 아니라 부사이므로 보통 앞에 마침표나 쉼표 + and / or를 둡니다.",
+    },
+    explanation: [
+      {
+        heading: "as long as, provided (that)",
+        body:
+          "as long as와 provided (that) / providing (that)은 '오직 그 조건이 충족될 때만'이라는 뜻으로 if보다 조건을 강하게 강조합니다. 'You can stay out late as long as you text me.'(문자만 보내면 늦게 들어와도 돼) 'The company will pay for the course provided that you stay for two years.' provided가 providing보다 조금 더 격식 있고, as long as는 대화에서 가장 자주 씁니다. 더 격식 있는 문서나 계약에서는 on condition that을 씁니다: 'The loan was approved on condition that it is repaid within a year.' 이 표현들 뒤에서는 미래의 일이라도 현재시제를 쓰는 것을 잊지 마세요.",
+      },
+      {
+        heading: "even if와 unless",
+        body:
+          "even if는 '설령 ~하더라도'라는 뜻으로, 조건이 어떻게 되든 결과는 같다는 것을 강조합니다. 'Even if I won the lottery, I would keep working.' 'I'm going to the beach even if it rains.' even though와 혼동하기 쉬운데, even though는 사실(실제로 비가 오고 있다)을, even if는 가정(비가 올 수도 있다)을 말합니다. unless는 '~하지 않으면'(= if … not)으로, 'You won't pass unless you study.'처럼 씁니다. unless 뒤에는 이미 부정의 의미가 있으므로 not을 또 넣지 않습니다: 'unless you don't study' ✗.",
+      },
+      {
+        heading: "suppose, supposing, imagine",
+        body:
+          "suppose, supposing, imagine은 '~라고 가정해 보자'라는 뜻으로 가상의 상황을 질문이나 제안의 형태로 제시합니다. 실현 가능성이 있는 상황은 현재시제를, 비현실적인 상황은 과거시제를 씁니다: 'Suppose it rains tomorrow – what will we do?' 'Supposing you lost your job, how would you pay the rent?' 'Imagine you could live anywhere. Where would you go?' 'What if …?'도 같은 기능을 합니다: 'What if we miss the last train?' 이런 표현들은 토론, 인터뷰 질문, 문제 해결 회의에서 아주 유용합니다.",
+      },
+      {
+        heading: "otherwise와 in case",
+        body:
+          "otherwise는 '그렇지 않으면'이라는 뜻으로, 앞 문장의 조건이 충족되지 않았을 때의 결과를 말합니다. 'Write it down, otherwise you'll forget.'(적어 둬, 안 그러면 잊어버릴 거야) 과거에 대해서는 혼합·3형식 가정법과 함께 씁니다: 'I set an alarm. Otherwise, I would have overslept.' in case는 조건이 아니라 '~할 경우에 대비해서'라는 뜻입니다. 'Take an umbrella in case it rains.'(비가 올 경우에 대비해 우산을 가져가)는 비가 오든 안 오든 우산을 가져가라는 뜻이고, 'Take an umbrella if it rains.'는 비가 오면 그때 가져가라는 뜻이 되어 어색합니다. 한국어 '~하면'으로 둘 다 번역될 수 있으므로 특히 주의해야 합니다.",
+      },
+    ],
+    examples: [
+      { en: "You can borrow my car as long as you bring it back by six.", ko: "6시까지 돌려주기만 하면 내 차를 빌려 가도 돼.", note: "as long as" },
+      { en: "The company will pay for the course provided that you stay for two years.", ko: "2년간 근무한다는 조건으로 회사가 수강료를 내 줄 것이다.", note: "provided that" },
+      { en: "Even if I won the lottery, I would keep working.", ko: "설령 복권에 당첨되더라도 나는 계속 일할 것이다.", note: "even if (가정)" },
+      { en: "Supposing you lost your job, how would you pay the rent?", ko: "만약 일자리를 잃는다면 월세를 어떻게 낼 거야?", note: "supposing + 과거시제" },
+      { en: "Write it down, otherwise you'll forget.", ko: "적어 둬, 안 그러면 잊어버릴 거야.", note: "otherwise" },
+      { en: "Take a jacket in case it gets cold.", ko: "추워질 경우에 대비해 재킷을 가져가.", note: "in case = 대비" },
+    ],
+    mistakes: [
+      { wrong: "You can go as long as you will be home by ten.", right: "You can go as long as you are home by ten.", why: "조건 접속사 뒤에는 미래 대신 현재시제." },
+      { wrong: "I'll call you unless I don't have time.", right: "I'll call you unless I'm busy. / I'll call you if I have time.", why: "unless에 이미 부정의 뜻이 있습니다." },
+      { wrong: "Take an umbrella if it rains. (미리 챙기라는 뜻)", right: "Take an umbrella in case it rains.", why: "대비해서 미리 하는 행동은 in case." },
+      { wrong: "Even though I won the lottery, I would keep working.", right: "Even if I won the lottery, I would keep working.", why: "가정은 even if, 사실은 even though." },
+    ],
+    comparison: {
+      title: "if를 대신하는 표현",
+      headers: ["표현", "뉘앙스"],
+      rows: [
+        { a: "as long as / provided (that)", b: "그 조건만 충족되면 (조건 강조)" },
+        { a: "unless", b: "~하지 않으면 (= if not)" },
+        { a: "even if", b: "설령 ~하더라도 (결과 불변)" },
+        { a: "otherwise / in case", b: "안 그러면 / 대비해서 (조건 아님)" },
+      ],
+      summary: "조건 강조 = as long as, 결과 불변 = even if, 가상 질문 = supposing, 대비 = in case.",
+    },
+  },
+  {
+    id: "inverted-conditionals",
+    level: "B2",
+    title: "Inverted conditionals: Had I known",
+    titleKo: "도치 가정법 (Had I known …, Were I …, Should you …)",
+    concept:
+      "격식 있는 영어에서는 if를 생략하고 주어와 조동사의 순서를 바꾸어(도치) 조건을 나타낼 수 있습니다. 세 가지 형태가 있습니다. 3형식 가정법의 'If I had known'은 'Had I known'이 됩니다: 'Had I known about the traffic, I would have left earlier.'(교통 체증을 알았더라면 더 일찍 출발했을 텐데) 2형식 가정법의 'If I were'는 'Were I'가 됩니다: 'Were I in your position, I would accept the offer.' 1형식 조건의 'If you should …'(혹시라도 ~하면)는 'Should you …'가 됩니다: 'Should you have any questions, please contact us.'(문의 사항이 있으시면 연락 주세요) 이 구조는 일상 대화에서는 드물지만, 비즈니스 이메일, 공식 안내문, 연설, 소설, 뉴스에서는 자주 보입니다. 특히 'Should you need any help, …'는 고객 응대 이메일의 단골 표현입니다. B2 수준에서는 이 형태를 읽고 이해하는 것은 물론, 격식 있는 글에서 적절히 사용할 수 있어야 합니다.",
+    structure: {
+      formulas: [
+        "Had + 주어 + p.p., 주어 + would have + p.p. (= If 주어 had p.p.)",
+        "Were + 주어 + 보어 / to + 원형, 주어 + would + 원형 (= If 주어 were)",
+        "Should + 주어 + 원형, 명령문 / 주어 + will … (= If 주어 should)",
+        "부정: Had I not known … / Were it not for … / Should you not …",
+      ],
+      parts: [
+        { label: "Had I known", ko: "내가 알았더라면 (과거)" },
+        { label: "Were I you / Were it not for", ko: "내가 너라면 / ~이 없다면 (현재)" },
+        { label: "Should you need", ko: "혹시 ~이 필요하시면 (미래, 공손)" },
+        { label: "not의 위치", ko: "도치 후 주어 뒤: Had I not … (Hadn't I ✗)" },
+      ],
+      wordOrder: "부정형은 축약하지 않고 not을 주어 뒤에 둡니다: Had I not seen it ✓ / Hadn't I seen it ✗. Were it not for + 명사 = ~이 없다면 (If it weren't for).",
+    },
+    explanation: [
+      {
+        heading: "Had I known: 과거의 가정",
+        body:
+          "가장 자주 쓰는 도치 가정법은 Had + 주어 + p.p.입니다. 'If I had known you were coming, I would have cooked.' → 'Had I known you were coming, I would have cooked.' 의미는 3형식 가정법과 같지만, 더 격식 있고 문어적인 느낌을 줍니다. 혼합 가정법과도 함께 쓸 수 있습니다: 'Had I taken that job, I would be living in Tokyo now.' 'Had the government acted sooner, many lives could have been saved.' 뉴스와 역사 서술에서 특히 자주 보입니다. 부정형은 'Had I not missed the bus, …'처럼 not을 주어 뒤에 두며, 'Hadn't I missed the bus'는 의문문처럼 들리므로 쓰지 않습니다.",
+      },
+      {
+        heading: "Were I: 현재의 가정",
+        body:
+          "2형식 가정법의 'If I were …'는 'Were I …'로 도치할 수 있습니다. 'Were I in your position, I would think carefully.'(내가 당신 입장이라면 신중히 생각하겠어요) 'Were the company to fail, thousands of jobs would be lost.'(만약 그 회사가 파산한다면 수천 개의 일자리가 사라질 것이다) 일반 동사의 경우 'Were + 주어 + to + 원형' 형태를 씁니다. 'Were it not for …'는 '~이 없다면'이라는 뜻의 고정 표현입니다: 'Were it not for your help, I would never finish on time.' 과거형은 'Had it not been for …'(~이 없었다면)입니다: 'Had it not been for the rain, the match would have finished.'",
+      },
+      {
+        heading: "Should you: 공손한 미래 조건",
+        body:
+          "'If you should need …'(혹시라도 ~이 필요하시면)는 'Should you need …'로 도치합니다. 이 형태는 가능성이 낮거나, 상대에게 부담을 주지 않으려는 공손한 표현입니다. 비즈니스 이메일과 공식 안내문에서 매우 자주 쓰입니다: 'Should you have any questions, please do not hesitate to contact me.' 'Should the flight be delayed, passengers will be informed by text message.' 'Should you wish to cancel your order, please call us within 24 hours.' 주절에는 보통 명령문(please …)이나 will이 옵니다. 이 표현 하나만 익혀도 업무 이메일의 격식이 크게 올라갑니다.",
+      },
+      {
+        heading: "언제 쓰고 언제 피할까",
+        body:
+          "도치 가정법은 격식 있는 글과 공식 연설에서 효과적이지만, 친구와의 대화에서 쓰면 지나치게 딱딱하거나 연극적으로 들릴 수 있습니다. 'Had I known you liked pizza, I'd have ordered more!'는 농담처럼 들리기도 합니다. 일상 대화에서는 'If I'd known …'이 자연스럽습니다. 반대로 비즈니스 이메일에서 'If you have any questions, …'도 틀리지 않지만, 'Should you have any questions, …'가 더 정중하고 전문적으로 들립니다. 상황과 상대에 맞게 선택하는 것이 B2 수준의 핵심입니다. 또 도치는 had, were, should 세 가지에만 쓰며, 'Did I know …'나 'Would I …'처럼 다른 조동사로는 조건을 만들 수 없습니다.",
+      },
+    ],
+    examples: [
+      { en: "Had I known about the traffic, I would have left earlier.", ko: "교통 체증을 알았더라면 더 일찍 출발했을 텐데.", note: "Had I known" },
+      { en: "Had the government acted sooner, many lives could have been saved.", ko: "정부가 더 빨리 행동했더라면 많은 생명을 구할 수 있었을 것이다.", note: "뉴스·역사 서술" },
+      { en: "Were I in your position, I would accept the offer.", ko: "내가 당신 입장이라면 그 제안을 받아들이겠어요.", note: "Were I" },
+      { en: "Were it not for your help, I would never finish on time.", ko: "당신의 도움이 없다면 나는 절대 제시간에 끝내지 못할 거예요.", note: "Were it not for" },
+      { en: "Should you have any questions, please do not hesitate to contact me.", ko: "문의 사항이 있으시면 언제든지 연락 주십시오.", note: "Should you (이메일)" },
+      { en: "Had I not missed the bus, I would never have met her.", ko: "버스를 놓치지 않았더라면 그녀를 만나지 못했을 것이다.", note: "부정: Had I not" },
+    ],
+    mistakes: [
+      { wrong: "Hadn't I missed the bus, I would have been on time.", right: "Had I not missed the bus, I would have been on time.", why: "도치 부정형은 축약하지 않고 not을 주어 뒤에 둡니다." },
+      { wrong: "Had I know, I would have helped.", right: "Had I known, I would have helped.", why: "Had + 과거분사(known)." },
+      { wrong: "Should you will need help, call me.", right: "Should you need help, call me.", why: "Should + 주어 + 동사원형." },
+      { wrong: "If had I known, I would have come.", right: "Had I known, I would have come. / If I had known, …", why: "도치할 때는 if를 생략합니다." },
+    ],
+    comparison: {
+      title: "if 가정법 vs 도치 가정법",
+      headers: ["if 형태 (일반)", "도치 형태 (격식)"],
+      rows: [
+        { a: "If I had known, …", b: "Had I known, …" },
+        { a: "If I were you, …", b: "Were I you, …" },
+        { a: "If you should need help, …", b: "Should you need help, …" },
+        { a: "If it weren't for …", b: "Were it not for …" },
+      ],
+      summary: "had / were / should만 도치. 부정은 Had I not. 대화는 if, 이메일·연설·뉴스는 도치.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

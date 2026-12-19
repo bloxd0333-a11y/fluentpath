@@ -1865,6 +1865,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "milestone", ipa: "/ˈmaɪlstəʊn/", ko: "중요한 단계" },
     ],
   },
+  {
+    id: "long-conditional-rhythm",
+    level: "B2",
+    title: "Long conditional rhythm",
+    titleKo: "긴 조건문 리듬 (If I'd known, I'd have …)",
+    sounds: [
+      { symbol: "/aɪd/", label: "I'd [아이드]: had 또는 would의 축약" },
+      { symbol: "/ˈaɪd əv/", label: "I'd have [아이더브]: would have" },
+      { symbol: "/ˈwʊdnt əv/", label: "wouldn't have [우든터브]" },
+      { symbol: "/↗ | ↘/", label: "if절 끝은 올리고, 주절 끝은 내림" },
+    ],
+    mouth:
+      "가정법 문장은 길지만 리듬은 단순합니다. if절과 주절을 두 개의 큰 덩어리로 나누고, 그 사이에 짧게 쉽니다: 'If I'd taken that job ↗ | I'd be living in Tokyo now ↘.' 각 덩어리 안에서는 내용어(TAKen, JOB, LIVing, TOkyo, NOW)만 강하게 말하고, 나머지(if, I'd, that, be, in)는 짧게 이어 붙입니다. 'd는 혀끝을 윗잇몸에 살짝 대었다 떼는 작은 /d/ 소리로, 거의 들리지 않을 만큼 약합니다. would have는 [우더브], wouldn't have는 [우든터브]로 줄어들며, have의 /h/는 사라집니다.",
+    voicing: "I'd /aɪd/의 /d/는 뒤에 자음이 오면 거의 사라집니다: I'd be → [아이비], I'd known → [아인노운]. 그래서 문맥과 뒤의 동사 형태(과거분사 vs 원형)로 had인지 would인지 판단합니다. Had I known의 Had는 강하게 [해드] 말해 도치임을 분명히 합니다.",
+    koreanDifficulty:
+      "한국어 화자는 긴 가정법 문장을 말할 때 'If I had taken that job, I would be …'처럼 모든 조동사를 완전한 형태로 또박또박 말해서 문장이 지나치게 길고 딱딱하게 들립니다. 반대로 듣기에서는 'I'd'의 /d/가 거의 들리지 않아 'I be living'처럼 들려서 혼란스러워합니다. 또 if절이 끝나기 전에 숨을 쉬거나, 주절의 끝을 올려서 문장이 끝나지 않은 것처럼 들리게 하는 경우도 많습니다. 두 덩어리 리듬(↗ | ↘)을 지키는 것이 핵심입니다.",
+    stress: "내용어에 강세: if I'd KNOWN ↗ | I'd have HELPED ↘. 후회를 강조할 때는 부정어나 조동사에: I WOULDN'T have DONE it. 도치에서는 Had에 강세: HAD I KNOWN.",
+    linking: "I'd_have → [아이더브], would_have_been → [우더빈], wouldn't_have → [우든터브], if_I'd → [이파이드], had_I → [해다이].",
+    intonation: "if절(또는 Had I known 절) 끝에서 음을 올려(↗) 말이 이어진다는 것을 알리고, 주절 끝에서 확실히 내립니다(↘). 주절이 앞에 오면(I'd have helped if you'd asked) 쉼 없이 한 덩어리로 말하고 끝에서 내립니다.",
+    examples: [
+      { word: "If I'd known, …", ipa: "/ɪf aɪd ˈnəʊn/", ko: "내가 알았더라면" },
+      { word: "I'd have helped.", ipa: "/aɪd əv ˈhelpt/", ko: "도왔을 텐데." },
+      { word: "I'd be living in Tokyo now.", ipa: "/aɪd bi ˈlɪvɪŋ ɪn ˈtəʊkjəʊ naʊ/", ko: "지금 도쿄에 살고 있을 텐데." },
+      { word: "I wouldn't have gone.", ipa: "/aɪ ˈwʊdnt əv ˈɡɒn/", ko: "가지 않았을 텐데." },
+      { word: "We could have won.", ipa: "/wi ˈkʊd əv ˈwʌn/", ko: "우리가 이길 수 있었을 텐데." },
+      { word: "Had I known, …", ipa: "/ˈhæd aɪ ˈnəʊn/", ko: "내가 알았더라면 (도치)" },
+      { word: "Were I you, …", ipa: "/ˈwɜːr aɪ ˈjuː/", ko: "내가 너라면 (도치)" },
+      { word: "Should you need help, …", ipa: "/ˈʃʊd juː ˈniːd ˈhelp/", ko: "혹시 도움이 필요하시면" },
+      { word: "as long as", ipa: "/əz ˈlɒŋ əz/", ko: "~하기만 하면" },
+      { word: "provided that", ipa: "/prəˈvaɪdɪd ðət/", ko: "~라는 조건으로" },
+      { word: "otherwise", ipa: "/ˈʌðəwaɪz/", ko: "그렇지 않으면" },
+      { word: "apprenticeship", ipa: "/əˈprentɪʃɪp/", ko: "견습 과정" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
