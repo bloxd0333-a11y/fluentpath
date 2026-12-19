@@ -6053,6 +6053,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "지금도 계속되면 have (been), 끝났으면 did, 앞으로면 will로 묻습니다.",
     },
   },
+  {
+    id: "indirect-questions",
+    level: "B1",
+    title: "Indirect questions",
+    titleKo: "간접 의문문 (Could you tell me where …?)",
+    concept:
+      "간접 의문문은 질문을 다른 문장 안에 넣어 더 정중하게 묻는 방법입니다: Where is the station? → Could you tell me where the station is?(역이 어디 있는지 알려주시겠어요?) Do you know …?, Could you tell me …?, I was wondering …, Can I ask …? 같은 표현 뒤에 질문을 붙이면 됩니다. 이때 질문 부분은 평서문 어순(주어 + 동사)으로 바뀌고, do / does / did는 사라집니다. 의문사가 없는 Yes/No 질문은 if 또는 whether를 넣습니다: Do you know if the shop is open? 낯선 사람, 손님, 상사에게 질문할 때 꼭 필요한 표현입니다.",
+    structure: {
+      formulas: [
+        "Could you tell me + 의문사 + 주어 + 동사? (Could you tell me what time it is?)",
+        "Do you know + 의문사 + 주어 + 동사? (Do you know where she lives?)",
+        "Yes/No: Do you know if / whether + 주어 + 동사? (Do you know if it's open?)",
+        "I was wondering if / whether + 주어 + could … (I was wondering if you could help.)",
+      ],
+      parts: [
+        { label: "도입 표현", ko: "Could you tell me / Do you know / I wonder" },
+        { label: "의문사 / if", ko: "질문의 종류에 따라" },
+        { label: "주어 + 동사", ko: "평서문 어순 (do / does / did 삭제)" },
+        { label: "물음표", ko: "도입 표현이 질문이면 ?, I wonder …면 ." },
+      ],
+      wordOrder: "직접 질문 'What time does the train leave?' → 간접 질문 'Do you know what time the train leaves?' does가 사라지고, leave에 -s가 붙습니다. 'I wonder where he is.'처럼 도입이 평서문이면 마침표를 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "왜 간접 의문문을 쓰는가",
+        body:
+          "'Where is the toilet?'은 문법적으로 맞지만 낯선 사람에게 하면 조금 직접적으로 들립니다. 'Excuse me, could you tell me where the toilet is?'라고 하면 훨씬 정중합니다. 한국어에서 '화장실 어디예요?'와 '화장실이 어디 있는지 여쭤봐도 될까요?'의 차이와 비슷합니다. 호텔, 가게, 공항, 회사 같은 공적인 장소나 처음 만난 사람과 대화할 때 간접 의문문을 쓰면 예의 바른 인상을 줍니다.",
+      },
+      {
+        heading: "어순이 바뀐다: 주어 + 동사",
+        body:
+          "간접 의문문에서 가장 중요한 규칙은 질문 부분이 평서문 어순이 된다는 것입니다. 'Where is the bank?' → 'Could you tell me where the bank is?' (is가 뒤로) 'When does the shop open?' → 'Do you know when the shop opens?' (does 삭제, open → opens) 'Why did he leave?' → 'Do you know why he left?' (did 삭제, leave → left) 한국어 화자는 'Could you tell me where is the bank?'처럼 질문 어순을 그대로 두는 실수를 가장 많이 합니다.",
+      },
+      {
+        heading: "Yes/No 질문은 if / whether",
+        body:
+          "의문사가 없는 질문을 간접 의문문으로 만들 때는 if나 whether를 넣습니다. 'Is the museum open today?' → 'Do you know if the museum is open today?' 'Does this bus go to the airport?' → 'Could you tell me whether this bus goes to the airport?' 'Can I pay by card?' → 'I was wondering if I could pay by card.' whether는 if보다 조금 더 격식 있습니다. if를 빠뜨리고 'Do you know the museum is open?'이라고 하면 '박물관이 연 거 알아?'라는 다른 뜻이 됩니다.",
+      },
+      {
+        heading: "I was wondering if …: 가장 정중한 부탁",
+        body:
+          "I was wondering if …는 '혹시 ~해 주실 수 있을까 해서요'라는 아주 정중한 부탁 표현입니다. 'I was wondering if you could send me the file.' 'I was wondering if I could leave early today.' 과거진행형을 쓰지만 시간은 현재이며, 과거형을 쓸수록 더 조심스럽고 공손한 느낌을 줍니다. 상사에게 부탁할 때, 이메일에서 요청할 때, 호텔이나 가게에서 특별한 요청을 할 때 매우 유용합니다.",
+      },
+    ],
+    examples: [
+      { en: "Could you tell me where the station is?", ko: "역이 어디 있는지 알려주시겠어요?", note: "where + 주어 + 동사." },
+      { en: "Do you know what time the shop opens?", ko: "가게가 몇 시에 여는지 아세요?", note: "does 삭제, opens." },
+      { en: "Do you know if this seat is free?", ko: "이 자리 비어 있는지 아세요?", note: "Yes/No → if." },
+      { en: "Can I ask how much this costs?", ko: "이게 얼마인지 여쭤봐도 될까요?", note: "Can I ask + 의문사." },
+      { en: "I was wondering if you could help me.", ko: "혹시 도와주실 수 있을까 해서요.", note: "아주 정중한 부탁." },
+      { en: "I wonder why she didn't call.", ko: "그녀가 왜 전화를 안 했는지 궁금하다.", note: "평서문 도입 → 마침표." },
+    ],
+    mistakes: [
+      { wrong: "Could you tell me where is the bank?", right: "Could you tell me where the bank is?", why: "평서문 어순: the bank is." },
+      { wrong: "Do you know what time does the train leave?", right: "Do you know what time the train leaves?", why: "does 삭제, leaves." },
+      { wrong: "Do you know is the shop open?", right: "Do you know if the shop is open?", why: "Yes/No 질문은 if." },
+      { wrong: "I wonder where is she?", right: "I wonder where she is.", why: "평서문 어순 + 마침표." },
+    ],
+    comparison: {
+      title: "직접 질문 vs 간접 질문",
+      headers: ["직접 질문", "간접 질문 (더 정중함)"],
+      rows: [
+        { a: "Where is the lift?", b: "Could you tell me where the lift is?" },
+        { a: "How much does it cost?", b: "Do you know how much it costs?" },
+        { a: "Is breakfast included?", b: "Could you tell me if breakfast is included?" },
+      ],
+      summary: "도입 표현 + 의문사(또는 if) + 주어 + 동사. 질문 어순과 do / does / did는 사라집니다.",
+    },
+  },
+  {
+    id: "polite-requests",
+    level: "B1",
+    title: "Could you …? / Would you mind …?",
+    titleKo: "정중한 요청 (Could you / Would you / Do you think you could)",
+    concept:
+      "영어에는 부탁의 정중함 단계가 있습니다. 친한 사람에게는 Can you …?, 조금 더 정중하게는 Could you …? / Would you …?, 매우 정중하게는 Would you mind -ing? / Do you think you could …? / I was wondering if you could …를 씁니다. 같은 부탁이라도 상대(친구, 직원, 상사, 처음 보는 사람)와 부탁의 크기(작은 일, 큰 일)에 따라 표현을 바꾸면 훨씬 자연스럽고 예의 바르게 들립니다. 한국어의 '~해 줘', '~해 주세요', '~해 주실 수 있을까요?'처럼 단계를 생각하면 쉽습니다.",
+    structure: {
+      formulas: [
+        "편함: Can you + 동사원형? (Can you pass the salt?)",
+        "정중: Could you / Would you + 동사원형? (Could you open the window?)",
+        "매우 정중: Do you think you could + 동사원형? / Would you mind + -ing?",
+        "허락 구하기: Can I / Could I / May I + 동사원형? (Could I use your phone?)",
+      ],
+      parts: [
+        { label: "Can you", ko: "친구, 가족 (편함)" },
+        { label: "Could you / Would you", ko: "직원, 동료 (기본 정중)" },
+        { label: "Do you think you could", ko: "큰 부탁, 상사 (매우 정중)" },
+        { label: "please", ko: "끝이나 동사 앞에 (Could you please …?)" },
+      ],
+      wordOrder: "please는 문장 끝이나 동사 바로 앞에 둡니다: Could you help me, please? / Could you please help me? 'Please could you …'도 영국 영어에서 쓰입니다. 대답: Sure. / Of course. / No problem. / I'm afraid I can't.",
+    },
+    explanation: [
+      {
+        heading: "Can you vs Could you",
+        body:
+          "Can you …?는 친구나 가족에게 자연스럽고, Could you …?는 모르는 사람이나 직원, 동료에게 기본적으로 쓰는 정중한 표현입니다. 'Can you pass me the remote?'(리모컨 좀 줘) 'Could you tell me the Wi-Fi password, please?'(와이파이 비밀번호 좀 알려주시겠어요?) 한국어 화자는 어디서나 Can you를 쓰거나 반대로 명령문 + please(Give me water, please)를 쓰는 경우가 많은데, 명령문은 please를 붙여도 꽤 직접적으로 들립니다. 식당이나 가게에서는 Could I have …? / Could you …?가 가장 안전합니다.",
+      },
+      {
+        heading: "큰 부탁은 더 부드럽게",
+        body:
+          "상대에게 시간이나 노력이 많이 드는 부탁일수록 더 간접적인 표현을 씁니다. 'Do you think you could cover my shift on Saturday?'(토요일 근무 대신 서 줄 수 있을 것 같아?) 'I was wondering if you could look at my CV.'(제 이력서를 봐 주실 수 있을까 해서요) 이런 표현은 상대에게 거절할 여지를 남겨 주기 때문에 부담을 덜어 줍니다. 부탁 앞에 'Sorry to bother you, but …'(번거롭게 해서 죄송하지만)을 붙이면 더 정중합니다.",
+      },
+      {
+        heading: "허락을 구할 때: Could I / May I",
+        body:
+          "상대에게 무언가를 해 달라는 것이 아니라 내가 해도 되는지 물을 때는 주어가 I입니다. 'Can I sit here?'(편함) 'Could I borrow your pen?'(정중) 'May I ask a question?'(격식) 식당에서 주문할 때도 'Could I have the steak, please?'가 'I want steak.'보다 훨씬 자연스럽습니다. 'Can you give me …?'보다 'Could I have …?'가 손님으로서 더 공손한 표현입니다.",
+      },
+      {
+        heading: "요청에 대답하기",
+        body:
+          "요청을 들어줄 때: 'Sure.', 'Of course.', 'No problem.', 'Certainly.'(격식) 거절할 때는 이유와 함께 부드럽게: 'I'm afraid I can't. I'm busy that day.', 'Sorry, I'd love to, but …' 단, Would you mind …?로 물으면 대답이 반대가 됩니다. 'Would you mind opening the window?' – 'No, not at all.'(전혀 안 꺼려요 = 열어 드릴게요) 이 부분은 다음 문법에서 자세히 다룹니다.",
+      },
+    ],
+    examples: [
+      { en: "Can you pass me the salt?", ko: "소금 좀 건네줄래?", note: "친한 사이." },
+      { en: "Could you tell me the Wi-Fi password, please?", ko: "와이파이 비밀번호 좀 알려주시겠어요?", note: "기본 정중." },
+      { en: "Would you close the door, please?", ko: "문 좀 닫아 주시겠어요?", note: "Would you = Could you." },
+      { en: "Do you think you could help me move on Saturday?", ko: "토요일에 이사 좀 도와줄 수 있을 것 같아?", note: "큰 부탁." },
+      { en: "Could I have the bill, please?", ko: "계산서 좀 주시겠어요?", note: "Could I have = 주문·요청." },
+      { en: "Sorry to bother you, but could you check my room?", ko: "번거롭게 해서 죄송한데 제 방 좀 확인해 주시겠어요?", note: "부드러운 도입." },
+    ],
+    mistakes: [
+      { wrong: "Give me a coffee.", right: "Could I have a coffee, please?", why: "명령문은 손님으로서 무례하게 들립니다." },
+      { wrong: "Could you to help me?", right: "Could you help me?", why: "could 뒤에 to ✗." },
+      { wrong: "Do you think could you help me?", right: "Do you think you could help me?", why: "Do you think 뒤는 평서문 어순." },
+      { wrong: "Can you please to wait?", right: "Can you please wait?", why: "please 뒤에도 동사원형." },
+    ],
+    comparison: {
+      title: "요청의 정중함 단계",
+      headers: ["표현", "상황"],
+      rows: [
+        { a: "Can you …?", b: "친구, 가족에게 작은 부탁" },
+        { a: "Could you … / Would you …?", b: "직원, 동료, 모르는 사람에게 일반적인 부탁" },
+        { a: "Do you think you could …? / I was wondering if you could …", b: "상사, 큰 부탁, 이메일" },
+      ],
+      summary: "상대와의 거리, 부탁의 크기가 커질수록 더 길고 간접적인 표현을 씁니다.",
+    },
+  },
+  {
+    id: "would-you-mind",
+    level: "B1",
+    title: "Would you mind + -ing",
+    titleKo: "Would you mind + -ing (~해 주시겠어요?)",
+    concept:
+      "Would you mind + -ing?는 '~하는 것을 꺼리시나요?'라는 뜻으로, 상대에게 정중하게 부탁하는 표현입니다: Would you mind closing the window?(창문 좀 닫아 주시겠어요?) 허락을 구할 때는 Would you mind if I + 과거시제?를 씁니다: Would you mind if I opened the window?(창문 좀 열어도 될까요?) mind가 '꺼리다'이므로 대답이 반대가 됩니다. 들어줄 때는 'No, not at all.' 'No, of course not.'(전혀 안 꺼려요 = 괜찮아요), 거절할 때는 'Sorry, I'd rather you didn't.' 또는 'Actually, I do mind.'라고 합니다.",
+    structure: {
+      formulas: [
+        "부탁: Would you mind + -ing? (Would you mind waiting a moment?)",
+        "허락: Would you mind if I + 과거시제? (Would you mind if I sat here?)",
+        "덜 격식: Do you mind if I + 현재시제? (Do you mind if I sit here?)",
+        "수락: No, not at all. / No, of course not. / Go ahead.",
+      ],
+      parts: [
+        { label: "mind", ko: "꺼리다, 싫어하다" },
+        { label: "-ing", ko: "mind 뒤에는 항상 동명사" },
+        { label: "if I + 과거", ko: "내가 해도 되는지 (would와 짝)" },
+        { label: "No", ko: "'괜찮다'는 뜻의 수락" },
+      ],
+      wordOrder: "부정 부탁은 not + -ing: Would you mind not smoking here?(여기서 담배 안 피워 주시겠어요?) 다른 사람이 하는 것을 물을 때: Would you mind me asking a question? (격식, 덜 흔함)",
+    },
+    explanation: [
+      {
+        heading: "mind 뒤에는 -ing",
+        body:
+          "mind는 동명사를 목적어로 가지는 동사입니다. 그래서 'Would you mind to open the door?'(✗)가 아니라 'Would you mind opening the door?'입니다. 앞에서 배운 enjoy, avoid, finish와 같은 그룹입니다. 'Would you mind speaking more slowly?'(조금 천천히 말씀해 주시겠어요?)는 외국어로 대화할 때 정말 유용한 문장이니 통째로 외워 두세요. 'Would you mind repeating that?'(다시 말씀해 주시겠어요?)도 마찬가지입니다.",
+      },
+      {
+        heading: "대답이 반대가 되는 이유",
+        body:
+          "Would you mind …?는 '~하는 게 싫으세요?'라는 질문이므로, 부탁을 들어줄 때는 'No'(안 싫어요)라고 대답합니다. 'Would you mind helping me?' – 'No, not at all!'(전혀요, 도와드릴게요) 여기서 'Yes'라고 하면 '네, 싫어요'라는 뜻이 되어 거절로 들립니다. 한국어 화자는 '네, 해 드릴게요'라는 생각으로 'Yes, sure.'라고 대답하는 실수를 자주 하는데, 원어민은 문맥으로 이해하기도 하지만 'No problem.', 'Not at all.', 'Sure, no problem.'처럼 대답하는 것이 안전합니다.",
+      },
+      {
+        heading: "Would you mind if I …?: 허락 구하기",
+        body:
+          "내가 무언가를 해도 되는지 물을 때는 Would you mind if I + 과거시제를 씁니다. 'Would you mind if I opened the window?' 'Would you mind if I left a bit early?' 과거시제를 쓰는 이유는 2차 조건문처럼 가정의 거리감을 주어 더 공손하게 들리기 때문입니다. 덜 격식 있게는 Do you mind if I + 현재시제: 'Do you mind if I sit here?' 대답은 똑같이 'No, go ahead.'(괜찮아요, 그러세요)입니다.",
+      },
+      {
+        heading: "부정 부탁: not + -ing",
+        body:
+          "'~하지 말아 달라'고 정중하게 부탁할 때는 not을 -ing 앞에 붙입니다. 'Would you mind not talking during the film?'(영화 상영 중에는 대화를 자제해 주시겠어요?) 'Would you mind not parking here?'(여기 주차하지 말아 주시겠어요?) 직접적인 'Don't talk!'보다 훨씬 부드럽지만, 상황에 따라 약간의 불만이나 짜증이 담긴 정중한 경고로 들릴 수도 있습니다. 호텔이나 공공장소에서 다른 사람에게 불편을 이야기할 때 유용합니다.",
+      },
+    ],
+    examples: [
+      { en: "Would you mind closing the window?", ko: "창문 좀 닫아 주시겠어요?", note: "mind + -ing." },
+      { en: "Would you mind speaking more slowly?", ko: "조금 천천히 말씀해 주시겠어요?", note: "유용한 표현." },
+      { en: "Would you mind if I sat here?", ko: "여기 앉아도 될까요?", note: "허락 + 과거시제." },
+      { en: "Do you mind if I open the window?", ko: "창문 열어도 돼요?", note: "덜 격식 + 현재." },
+      { en: "No, not at all. Go ahead.", ko: "전혀요. 그러세요.", note: "수락 = No." },
+      { en: "Would you mind not using your phone here?", ko: "여기서 휴대폰 사용을 자제해 주시겠어요?", note: "not + -ing." },
+    ],
+    mistakes: [
+      { wrong: "Would you mind to wait here?", right: "Would you mind waiting here?", why: "mind + -ing." },
+      { wrong: "Would you mind if I open the door? (would와 짝)", right: "Would you mind if I opened the door?", why: "Would you mind if I + 과거시제." },
+      { wrong: "Would you mind helping me? – Yes, of course! (도와준다는 뜻으로)", right: "No, not at all! / Sure, no problem.", why: "Yes = 싫다는 뜻이 될 수 있습니다." },
+      { wrong: "Would you mind don't smoke?", right: "Would you mind not smoking?", why: "부정은 not + -ing." },
+    ],
+    comparison: {
+      title: "Could you vs Would you mind",
+      headers: ["Could you …?", "Would you mind …?"],
+      rows: [
+        { a: "Could you close the door?", b: "Would you mind closing the door?" },
+        { a: "Yes, sure. (수락)", b: "No, not at all. (수락)" },
+        { a: "Could I sit here?", b: "Would you mind if I sat here?" },
+      ],
+      summary: "Would you mind는 -ing / if I + 과거와 쓰고, 수락할 때는 No로 대답합니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

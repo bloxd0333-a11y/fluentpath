@@ -1423,6 +1423,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "We've been working hard.", ipa: "/wiːv bɪn ˈwɜːrkɪŋ ˈhɑːrd/", ko: "우리는 열심히 일하고 있다" },
     ],
   },
+  {
+    id: "fall-rise-tone",
+    level: "B1",
+    title: "Polite fall-rise intonation",
+    titleKo: "정중한 내림-올림 억양 (↘↗)",
+    sounds: [
+      { symbol: "↘↗ (fall-rise)", label: "내렸다가 다시 살짝 올림: 정중함, 망설임, 여지 남기기" },
+      { symbol: "↘ (fall)", label: "단호하게 내림: 확신, 명령, 끝맺음" },
+      { symbol: "/kʊdʒə/", label: "Could you → [쿠쥬]" },
+      { symbol: "/wʊdʒə/", label: "Would you → [우쥬]" },
+    ],
+    mouth:
+      "Could you, Would you는 d와 y가 만나 /dʒ/ 소리로 합쳐집니다: [쿠드 유]가 아니라 [쿠쥬]. 혀끝을 윗잇몸에 대고 있다가 혀를 넓게 펴면서 [쥬] 소리를 냅니다. you는 약형 /jə/로 짧게 줄어듭니다. 이 연음 덕분에 요청 문장이 부드럽고 빠르게 시작됩니다.",
+    voicing: "/dʒ/는 유성음이라 Could you, Would you, Did you가 모두 부드럽게 이어집니다. Can you는 /n/과 /j/가 만나 [캐뉴]처럼 연결됩니다.",
+    koreanDifficulty:
+      "한국어 화자는 영어 요청을 모두 평평하게 말하거나 끝을 세게 내려서, 정중한 단어를 써도 명령처럼 들리게 하는 경우가 많습니다. 'Could you help me?'를 끝까지 단조롭게 내리면 짜증 난 것처럼 들릴 수 있습니다. 또 'Excuse me'를 [익스큐즈 미]로 세게 말하면 '비켜요!'처럼 들릴 수 있습니다. 정중한 요청과 사과에는 내림-올림(↘↗) 억양을 써서 말끝에 부드러운 여지를 남기세요.",
+    stress: "요청의 핵심 동사와 대상에 강세가 오고, Could you / Would you는 약합니다: could-ju OPen the WINdow? 정중하게 거절할 때는 I'm AFraid ↘↗ …처럼 첫 단어를 내렸다 올립니다.",
+    linking: "Could_you → [쿠쥬], Would_you → [우쥬], Would_you_mind → [우쥬마인드], Can_I → [캐나이], Could_I → [쿠다이], Excuse_me → [익스큐즈미].",
+    intonation: "정중한 Yes/No 요청: Could you open the WINdow? ↗ 정중한 시작이나 망설임: Excuse me ↘↗, I'm sorry ↘↗, but … 부드러운 거절: Well ↘↗, I'm afraid I CAN'T ↘. 간접 의문문 Could you tell me where the STAtion is? ↗는 Yes/No 질문이므로 끝을 올립니다.",
+    examples: [
+      { word: "Could you", ipa: "/kʊdʒə/", ko: "[쿠쥬]" },
+      { word: "Would you", ipa: "/wʊdʒə/", ko: "[우쥬]" },
+      { word: "Would you mind", ipa: "/wʊdʒə ˈmaɪnd/", ko: "[우쥬마인드]" },
+      { word: "Could I", ipa: "/ˈkʊd aɪ/", ko: "[쿠다이]" },
+      { word: "Excuse me ↘↗", ipa: "/ɪkˈskjuːz mi/", ko: "실례합니다 (부드럽게)" },
+      { word: "I'm afraid ↘↗", ipa: "/aɪm əˈfreɪd/", ko: "죄송하지만 (거절 도입)" },
+      { word: "Could you help me?", ipa: "/kʊdʒə ˈhelp mi/", ko: "도와주시겠어요?" },
+      { word: "Would you mind waiting?", ipa: "/wʊdʒə ˈmaɪnd ˈweɪtɪŋ/", ko: "기다려 주시겠어요?" },
+      { word: "Could I have the bill?", ipa: "/kʊd aɪ hæv ðə ˈbɪl/", ko: "계산서 주시겠어요?" },
+      { word: "Do you know where it is?", ipa: "/dʒə noʊ wer ɪt ˈɪz/", ko: "그게 어디 있는지 아세요?" },
+      { word: "Sorry to bother you.", ipa: "/ˈsɑːri tə ˈbɑːðər ju/", ko: "번거롭게 해서 죄송해요" },
+      { word: "No, not at all.", ipa: "/noʊ nɑːt ət ˈɔːl/", ko: "전혀요 (괜찮아요)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -5196,5 +5196,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "catch up with + 사람 / catch up on + 일.",
     usage: "a catch-up = 근황 나누는 만남 (명사).",
   },
+  {
+    id: "refund", word: "refund", ko: "환불; 환불하다", ipa: "/ˈriːfʌnd/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "I'd like a refund, please.", ko: "환불해 주세요." },
+      { en: "They refunded the money within a week.", ko: "그들은 일주일 안에 돈을 환불해 주었다." },
+    ],
+    synonyms: ["money back"], antonyms: [], collocations: ["get a refund", "ask for a refund", "a full refund"],
+    mistake: "명사 RE-fund, 동사 re-FUND (강세 차이).",
+    usage: "a full refund = 전액 환불.",
+  },
+  {
+    id: "receipt", word: "receipt", ko: "영수증", ipa: "/rɪˈsiːt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Do you have the receipt?", ko: "영수증 있으세요?" },
+      { en: "Keep your receipt in case you need to return it.", ko: "반품할 경우를 대비해 영수증을 보관하세요." },
+    ],
+    synonyms: ["proof of purchase"], antonyms: [], collocations: ["keep the receipt", "a copy of the receipt"],
+    mistake: "p는 묵음: [리시트].",
+    usage: "bill은 식당 계산서, receipt는 지불 후 받는 영수증.",
+  },
+  {
+    id: "faulty", word: "faulty", ko: "결함이 있는", ipa: "/ˈfɔːlti/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "The charger was faulty, so I took it back.", ko: "충전기가 불량이라 반품했다." },
+      { en: "A faulty wire caused the fire.", ko: "결함 있는 전선이 화재를 일으켰다." },
+    ],
+    synonyms: ["broken", "defective"], antonyms: ["working", "perfect"], collocations: ["faulty goods", "a faulty product"],
+    mistake: "'불량품'은 a faulty product / item.",
+    usage: "명사 fault (결함; 잘못): It's not my fault.",
+  },
+  {
+    id: "complaint", word: "complaint", ko: "불만, 항의", ipa: "/kəmˈpleɪnt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I'd like to make a complaint about the noise.", ko: "소음에 대해 항의하고 싶습니다." },
+      { en: "The hotel received many complaints.", ko: "그 호텔은 많은 불만을 받았다." },
+    ],
+    synonyms: ["protest", "grievance"], antonyms: ["compliment"], collocations: ["make a complaint", "a formal complaint", "complaint about …"],
+    mistake: "동사 complain, 명사 complaint: make a complain(✗).",
+    usage: "compliment(칭찬)와 철자가 비슷하니 주의.",
+  },
+  {
+    id: "replace", word: "replace", ko: "교체하다, 대신하다", ipa: "/rɪˈpleɪs/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Could you replace this broken lamp?", ko: "이 고장 난 램프를 교체해 주시겠어요?" },
+      { en: "Robots may replace some workers.", ko: "로봇이 일부 노동자를 대체할 수도 있다." },
+    ],
+    synonyms: ["change", "swap"], antonyms: ["keep"], collocations: ["replace A with B", "replace a battery"],
+    mistake: "replace A with B = A를 B로 교체하다.",
+    usage: "명사 replacement (교체품).",
+  },
+  {
+    id: "damaged", word: "damaged", ko: "손상된, 파손된", ipa: "/ˈdæmɪdʒd/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "The box arrived damaged.", ko: "상자가 파손된 채로 도착했다." },
+      { en: "My suitcase was damaged on the flight.", ko: "비행 중에 내 여행 가방이 파손되었다." },
+    ],
+    synonyms: ["broken", "harmed"], antonyms: ["undamaged", "perfect"], collocations: ["badly damaged", "arrive damaged"],
+    mistake: "명사 damage는 셀 수 없음: a damage(✗).",
+    usage: "발음: [대미지드].",
+  },
+  {
+    id: "reception", word: "reception", ko: "(호텔·회사) 안내 데스크", ipa: "/rɪˈsepʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Please leave your key at reception.", ko: "열쇠는 프런트에 맡겨 주세요." },
+      { en: "I called reception to ask for more towels.", ko: "수건을 더 달라고 프런트에 전화했다." },
+    ],
+    synonyms: ["front desk"], antonyms: [], collocations: ["at reception", "call reception", "the reception desk"],
+    mistake: "한국어 '프런트'는 영어로 reception / front desk.",
+    usage: "receptionist = 접수 직원. wedding reception = 결혼 피로연.",
+  },
+  {
+    id: "reservation", word: "reservation", ko: "예약", ipa: "/ˌrezərˈveɪʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I have a reservation under the name Kim.", ko: "김이라는 이름으로 예약했습니다." },
+      { en: "Do I need to make a reservation?", ko: "예약해야 하나요?" },
+    ],
+    synonyms: ["booking"], antonyms: [], collocations: ["make a reservation", "have a reservation", "cancel a reservation"],
+    mistake: "'예약하다'는 make a reservation / book (reserve도 가능).",
+    usage: "영국에서는 booking이 더 흔합니다.",
+  },
+  {
+    id: "check-in", word: "check in", ko: "체크인하다, 투숙 수속하다", ipa: "/ˌtʃek ˈɪn/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "What time can we check in?", ko: "몇 시에 체크인할 수 있나요?" },
+      { en: "We checked in at 3 p.m. and checked out at noon.", ko: "우리는 오후 3시에 체크인하고 정오에 체크아웃했다." },
+    ],
+    synonyms: ["register"], antonyms: ["check out"], collocations: ["check in at a hotel", "online check-in", "check-in desk"],
+    mistake: "명사는 하이픈: check-in time / check-out time.",
+    usage: "공항에서도 씁니다: check in for a flight.",
+  },
+  {
+    id: "facilities", word: "facilities", ko: "시설", ipa: "/fəˈsɪlətiz/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The hotel has excellent facilities, including a pool and gym.", ko: "그 호텔은 수영장과 헬스장을 포함한 훌륭한 시설을 갖추고 있다." },
+      { en: "Are there any facilities for disabled guests?", ko: "장애가 있는 손님을 위한 시설이 있나요?" },
+    ],
+    synonyms: ["amenities", "services"], antonyms: [], collocations: ["sports facilities", "modern facilities", "hotel facilities"],
+    mistake: "보통 복수형으로 씁니다: facilities.",
+    usage: "강세: fa-CIL-i-ties.",
+  },
+  {
+    id: "room-service", word: "room service", ko: "룸서비스", ipa: "/ˈruːm ˌsɜːrvɪs/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We ordered room service because we were too tired to go out.", ko: "너무 피곤해서 나가지 않고 룸서비스를 시켰다." },
+      { en: "Is room service available 24 hours?", ko: "룸서비스는 24시간 이용 가능한가요?" },
+    ],
+    synonyms: ["in-room dining"], antonyms: [], collocations: ["order room service", "room service menu"],
+    mistake: "관사 없이: order room service.",
+    usage: "housekeeping = 객실 청소 서비스.",
+  },
+  {
+    id: "upgrade", word: "upgrade", ko: "업그레이드(하다), 상위 등급으로 바꾸다", ipa: "/ˈʌpɡreɪd/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "They upgraded us to a suite for free!", ko: "무료로 스위트룸으로 업그레이드해 줬어!" },
+      { en: "Is it possible to get an upgrade?", ko: "업그레이드가 가능할까요?" },
+    ],
+    synonyms: ["improve"], antonyms: ["downgrade"], collocations: ["get an upgrade", "upgrade to …", "a free upgrade"],
+    mistake: "upgrade A to B: upgrade us to a better room.",
+    usage: "소프트웨어 업그레이드에도 씁니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
