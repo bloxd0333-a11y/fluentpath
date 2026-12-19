@@ -4535,6 +4535,75 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "관계대명사 바로 뒤에 주어가 있으면 생략할 수 있고, 동사가 있으면 생략할 수 없습니다.",
     },
   },
+  {
+    id: "for-since-already-yet",
+    level: "B1",
+    title: "for, since, already, yet, just",
+    titleKo: "현재완료와 함께 쓰는 for·since·already·yet·just",
+    concept:
+      "현재완료(have/has + 과거분사)는 과거와 현재를 연결하는 시제라서, 시간의 길이나 완료 여부를 나타내는 표현과 함께 자주 쓰입니다. for는 기간(for three years), since는 시작 시점(since 2020)을 나타냅니다: I've lived here for five years. = I've lived here since 2021. already는 '이미, 벌써'로 예상보다 빨리 끝난 일에, yet은 '아직 / 벌써'로 부정문과 의문문에 씁니다: I've already finished. / I haven't finished yet. / Have you finished yet? just는 '방금'입니다: I've just arrived. 한국어 '~동안, ~부터, 이미, 아직'과 비슷하지만, 위치와 쓰이는 문장 종류가 정해져 있어 정확히 익혀야 합니다.",
+    structure: {
+      formulas: [
+        "have/has + p.p. + for + 기간 (for two hours, for ten years)",
+        "have/has + p.p. + since + 시작 시점 (since Monday, since I was a child)",
+        "have/has + already / just + p.p. (I've already eaten.)",
+        "haven't + p.p. + yet / Have you + p.p. + yet? (I haven't eaten yet.)",
+      ],
+      parts: [
+        { label: "for", ko: "기간의 길이: for 3 years" },
+        { label: "since", ko: "시작 시점: since 2020" },
+        { label: "already / just", ko: "긍정문, have와 p.p. 사이" },
+        { label: "yet", ko: "부정문·의문문, 문장 끝" },
+      ],
+      wordOrder: "already와 just는 have와 과거분사 사이에 둡니다: I've already seen it. yet은 문장 맨 끝에 둡니다: Have you seen it yet? since 뒤에는 시점(날짜, 요일, 과거시제 절)이 오고, for 뒤에는 기간이 옵니다.",
+    },
+    explanation: [
+      {
+        heading: "for vs since",
+        body:
+          "for 뒤에는 '얼마나 오래'인지 기간이 옵니다: for two weeks, for a long time, for ages. since 뒤에는 '언제부터'인지 시작 시점이 옵니다: since Monday, since 2019, since last summer. 한국어 '3년 동안'은 for three years, '3년 전부터'는 since three years ago가 아니라 for three years 또는 since 2022처럼 말합니다. since 뒤에 절을 쓸 때는 과거시제를 씁니다: 'I've known her since we were children.'",
+      },
+      {
+        heading: "How long …? 과 현재완료",
+        body:
+          "'How long have you lived here?'(여기 얼마나 오래 살았어?)처럼 과거에 시작해 지금도 계속되는 일의 기간을 물을 때 현재완료를 씁니다. 한국어로는 '3년째 살고 있어'라고 현재형으로 말하기 때문에 'I live here for three years.'(✗)라고 하기 쉽지만, 'I've lived here for three years.'가 맞습니다. 'How long are you here?'는 '언제까지 여기 있어?'라는 다른 뜻으로 들릴 수 있습니다.",
+      },
+      {
+        heading: "already, just, yet",
+        body:
+          "already는 긍정문에서 '이미, 벌써'라는 뜻으로 예상보다 빨리 일어난 일을 말합니다: 'I've already booked the tickets.' just는 '방금, 막'입니다: 'She's just left.' yet은 부정문에서 '아직', 의문문에서 '벌써, 이제'라는 뜻입니다: 'I haven't decided yet.', 'Have you decided yet?' yet은 항상 문장 끝에 오고, already와 just는 have와 과거분사 사이에 옵니다.",
+      },
+      {
+        heading: "과거시제와 함께 쓰지 않기",
+        body:
+          "for, since, already, yet, just가 있다고 무조건 현재완료를 쓰는 것은 아니지만, 이 표현들은 현재와 연결된 시간을 말하기 때문에 현재완료와 가장 잘 어울립니다. 반대로 yesterday, last year, in 2010, ago처럼 끝난 과거 시점을 말하는 표현은 현재완료와 쓰지 않습니다: 'I've seen him yesterday.'(✗) → 'I saw him yesterday.' 미국 영어에서는 대화에서 'Did you eat yet?'처럼 과거시제와 yet을 쓰기도 하지만, 시험과 글에서는 현재완료가 안전합니다.",
+      },
+    ],
+    examples: [
+      { en: "I've lived in Seoul for ten years.", ko: "나는 서울에서 10년째 살고 있다.", note: "for + 기간." },
+      { en: "She's worked here since 2021.", ko: "그녀는 2021년부터 여기서 일했다.", note: "since + 시점." },
+      { en: "I've known him since we were at school.", ko: "학교 다닐 때부터 그를 알았다.", note: "since + 과거시제 절." },
+      { en: "We've already booked the hotel.", ko: "우리는 이미 호텔을 예약했다.", note: "already는 have와 p.p. 사이." },
+      { en: "I haven't finished my report yet.", ko: "아직 보고서를 다 못 끝냈다.", note: "부정문 yet은 문장 끝." },
+      { en: "Have you heard the news yet? He's just got engaged!", ko: "소식 들었어? 그가 막 약혼했대!", note: "의문문 yet / just." },
+    ],
+    mistakes: [
+      { wrong: "I live here for three years.", right: "I've lived here for three years.", why: "과거부터 지금까지 계속된 일은 현재완료." },
+      { wrong: "I've worked here since three years.", right: "I've worked here for three years.", why: "기간에는 for, 시작 시점에는 since." },
+      { wrong: "I haven't yet finished it yet.", right: "I haven't finished it yet.", why: "yet은 문장 끝에 한 번만." },
+      { wrong: "I've already seen it yesterday.", right: "I saw it yesterday.", why: "yesterday 같은 과거 시점은 과거시제." },
+    ],
+    comparison: {
+      title: "for vs since",
+      headers: ["for + 기간", "since + 시작 시점"],
+      rows: [
+        { a: "for three years", b: "since 2023" },
+        { a: "for a week", b: "since last Monday" },
+        { a: "for a long time", b: "since I was a child" },
+      ],
+      summary: "얼마나 오래(기간)는 for, 언제부터(시점)는 since. 둘 다 현재완료와 함께 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

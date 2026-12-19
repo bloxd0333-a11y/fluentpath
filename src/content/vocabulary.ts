@@ -4296,5 +4296,65 @@ export const vocabulary: VocabEntry[] = [
     mistake: "셀 수 없는 명사: an electricity ✗. 형용사는 electric / electrical.",
     usage: "강세는 셋째 음절: e-lec-TRI-ci-ty.",
   },
+  {
+    id: "promotion", word: "promotion", ko: "승진; 판촉", ipa: "/prəˈmoʊʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "She's just got a promotion at work.", ko: "그녀는 막 회사에서 승진했다." },
+      { en: "There's a special promotion on drinks this week.", ko: "이번 주에 음료 특별 할인 행사가 있다." },
+    ],
+    synonyms: ["advancement"], antonyms: ["demotion"], collocations: ["get a promotion", "be promoted to …", "a sales promotion"],
+    mistake: "'승진하다'는 get a promotion / be promoted (promote는 '승진시키다').",
+    usage: "He was promoted to manager. = 그는 매니저로 승진했다.",
+  },
+  {
+    id: "get-married", word: "get married", ko: "결혼하다", ipa: "/ɡet ˈmærid/", pos: "phrase", level: "B1",
+    examples: [
+      { en: "They got married in 2019.", ko: "그들은 2019년에 결혼했다." },
+      { en: "My sister is getting married next month.", ko: "언니가 다음 달에 결혼한다." },
+    ],
+    synonyms: ["marry"], antonyms: ["get divorced"], collocations: ["get married to someone", "be married", "a married couple"],
+    mistake: "'~와 결혼하다'는 marry someone / get married to someone (marry with ✗).",
+    usage: "상태는 be married: They've been married for ten years.",
+  },
+  {
+    id: "settle-down", word: "settle down", ko: "정착하다, 자리를 잡다", ipa: "/ˈsetəl ˈdaʊn/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "After years of travelling, he settled down in Jeju.", ko: "수년간 여행한 뒤 그는 제주에 정착했다." },
+      { en: "I'm not ready to settle down yet.", ko: "아직 정착할 준비가 안 됐어." },
+    ],
+    synonyms: ["settle"], antonyms: ["move around"], collocations: ["settle down in …", "settle down and have a family"],
+    mistake: "'진정하다'라는 뜻도 있습니다: Settle down, everyone! (조용히 해!)",
+    usage: "결혼하고 한곳에 자리 잡는다는 뜻으로 자주 씁니다.",
+  },
+  {
+    id: "raise", word: "raise", ko: "(아이를) 키우다; 올리다", ipa: "/reɪz/", pos: "verb", level: "B1",
+    examples: [
+      { en: "She raised three children on her own.", ko: "그녀는 혼자서 세 아이를 키웠다." },
+      { en: "Raise your hand if you have a question.", ko: "질문이 있으면 손을 드세요." },
+    ],
+    synonyms: ["bring up"], antonyms: ["lower"], collocations: ["raise a family", "raise money", "raise your hand"],
+    mistake: "raise는 목적어가 필요(올리다), rise는 목적어 없음(오르다): Prices rose. / They raised prices.",
+    usage: "be raised in … = ~에서 자라다: I was raised in Daegu.",
+  },
+  {
+    id: "memorable", word: "memorable", ko: "기억에 남는", ipa: "/ˈmemərəbəl/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "It was the most memorable trip of my life.", ko: "내 인생에서 가장 기억에 남는 여행이었다." },
+      { en: "Her speech was short but memorable.", ko: "그녀의 연설은 짧았지만 기억에 남았다." },
+    ],
+    synonyms: ["unforgettable"], antonyms: ["forgettable"], collocations: ["a memorable day", "the most memorable …", "memorable moments"],
+    mistake: "강세는 첫 음절: MEM-o-ra-ble.",
+    usage: "명사는 memory: a happy memory.",
+  },
+  {
+    id: "turning-point", word: "turning point", ko: "전환점", ipa: "/ˈtɜːrnɪŋ ˌpɔɪnt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Moving to Canada was a turning point in my life.", ko: "캐나다로 이사한 것이 내 인생의 전환점이었다." },
+      { en: "That game was the turning point of the season.", ko: "그 경기가 시즌의 전환점이었다." },
+    ],
+    synonyms: ["milestone", "key moment"], antonyms: [], collocations: ["a turning point in …", "the turning point of …", "reach a turning point"],
+    mistake: "강세는 TURNing에: TURNing point.",
+    usage: "인생 이야기, 성취 이야기에서 자주 씁니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
