@@ -4176,5 +4176,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "result in은 '~을 낳다', result from은 '~에서 비롯되다'로 방향이 반대입니다.",
     usage: "As a result, … 는 결과를 연결하는 격식 있는 표현입니다.",
   },
+  {
+    id: "object", word: "object", ko: "물건, 사물", ipa: "/ˈɑːbdʒɪkt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "What's this strange object on the table?", ko: "탁자 위의 이 이상한 물건은 뭐야?" },
+      { en: "The museum has objects from 3,000 years ago.", ko: "그 박물관에는 3,000년 전의 물건들이 있다." },
+    ],
+    synonyms: ["thing", "item"], antonyms: [], collocations: ["a strange object", "everyday objects", "a sharp object"],
+    mistake: "동사 obJECT(반대하다)는 강세가 둘째 음절입니다. 명사는 OBject.",
+    usage: "대화에서는 thing을 더 자주 쓰고, 설명문에서는 object를 씁니다.",
+  },
+  {
+    id: "material", word: "material", ko: "재료, 소재", ipa: "/məˈtɪriəl/", pos: "noun", level: "B1",
+    examples: [
+      { en: "What material is this bag made of?", ko: "이 가방은 무슨 소재로 만들었어?" },
+      { en: "Bamboo is a strong, light material.", ko: "대나무는 튼튼하고 가벼운 소재다." },
+    ],
+    synonyms: ["substance", "fabric (천)"], antonyms: [], collocations: ["made of … material", "building materials", "natural materials"],
+    mistake: "'~로 만들어진'은 be made of / from: It's made of wood.",
+    usage: "made of는 재료가 보이는 경우, made from은 재료가 변한 경우: Paper is made from wood.",
+  },
+  {
+    id: "shape", word: "shape", ko: "모양", ipa: "/ʃeɪp/", pos: "noun", level: "B1",
+    examples: [
+      { en: "It's a box in the shape of a heart.", ko: "하트 모양의 상자야." },
+      { en: "What shape is it? It's round.", ko: "어떤 모양이야? 동그래." },
+    ],
+    synonyms: ["form"], antonyms: [], collocations: ["in the shape of …", "round / square shape", "in good shape (건강한)"],
+    mistake: "'모양이 뭐야?'는 What shape is it? (What is the shape? 도 가능하지만 덜 자연스러움).",
+    usage: "be in good shape = 몸 상태가 좋다.",
+  },
+  {
+    id: "handle", word: "handle", ko: "손잡이; 다루다", ipa: "/ˈhændəl/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "The handle of the cup is broken.", ko: "컵 손잡이가 부러졌다." },
+      { en: "She handles stress very well.", ko: "그녀는 스트레스를 아주 잘 다룬다." },
+    ],
+    synonyms: ["grip (손잡이)", "deal with (다루다)"], antonyms: [], collocations: ["door handle", "handle with care", "handle a problem"],
+    mistake: "자동차 '핸들'은 steering wheel입니다 (handle ✗).",
+    usage: "Handle with care. = 취급 주의.",
+  },
+  {
+    id: "device", word: "device", ko: "기기, 장치", ipa: "/dɪˈvaɪs/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Please turn off all electronic devices.", ko: "모든 전자 기기를 꺼 주세요." },
+      { en: "This small device measures your heart rate.", ko: "이 작은 기기는 심박수를 측정한다." },
+    ],
+    synonyms: ["gadget", "machine"], antonyms: [], collocations: ["electronic device", "mobile device", "a useful device"],
+    mistake: "devise(고안하다, 동사)와 철자를 구별하세요. 명사는 device.",
+    usage: "발음은 [디바이스], 강세는 둘째 음절.",
+  },
+  {
+    id: "tool", word: "tool", ko: "도구, 연장", ipa: "/tuːl/", pos: "noun", level: "B1",
+    examples: [
+      { en: "A hammer is a tool for hitting nails.", ko: "망치는 못을 박는 도구다." },
+      { en: "The internet is a great tool for learning.", ko: "인터넷은 훌륭한 학습 도구다." },
+    ],
+    synonyms: ["instrument", "equipment"], antonyms: [], collocations: ["a tool for -ing", "a useful tool", "tool box"],
+    mistake: "a tool for + -ing / a tool to + 동사원형 둘 다 가능: a tool for cutting / a tool to cut.",
+    usage: "비유적으로 '수단'이라는 뜻으로도 자주 씁니다.",
+  },
+  {
+    id: "invent", word: "invent", ko: "발명하다", ipa: "/ɪnˈvent/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Who invented the telephone?", ko: "누가 전화기를 발명했나요?" },
+      { en: "King Sejong invented Hangeul.", ko: "세종대왕이 한글을 창제했다." },
+    ],
+    synonyms: ["create", "come up with"], antonyms: [], collocations: ["invent a machine", "invented by …", "invent an excuse"],
+    mistake: "discover(이미 있던 것을 발견하다)와 다릅니다: invent the light bulb / discover a new planet.",
+    usage: "invent an excuse = 핑계를 지어내다.",
+  },
+  {
+    id: "invention", word: "invention", ko: "발명(품)", ipa: "/ɪnˈvenʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The printing press was an amazing invention.", ko: "인쇄기는 놀라운 발명품이었다." },
+      { en: "What's the most useful invention in history?", ko: "역사상 가장 유용한 발명품은 뭘까?" },
+    ],
+    synonyms: ["creation"], antonyms: [], collocations: ["a great invention", "a recent invention", "the invention of …"],
+    mistake: "-tion으로 끝나는 명사는 -tion 바로 앞 음절에 강세: in-VEN-tion.",
+    usage: "발명가는 inventor.",
+  },
+  {
+    id: "discover", word: "discover", ko: "발견하다", ipa: "/dɪˈskʌvər/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Scientists discovered a new type of fish.", ko: "과학자들이 새로운 종류의 물고기를 발견했다." },
+      { en: "I discovered a great café near my office.", ko: "회사 근처에서 좋은 카페를 발견했어." },
+    ],
+    synonyms: ["find", "find out"], antonyms: ["hide", "lose"], collocations: ["discover a cure", "discover that …", "newly discovered"],
+    mistake: "invent와 구별: 이미 존재하던 것은 discover, 새로 만든 것은 invent.",
+    usage: "명사는 discovery: an important discovery.",
+  },
+  {
+    id: "design", word: "design", ko: "디자인; 설계하다", ipa: "/dɪˈzaɪn/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "She designed her own house.", ko: "그녀는 자기 집을 직접 설계했다." },
+      { en: "I love the simple design of this chair.", ko: "이 의자의 단순한 디자인이 좋아." },
+    ],
+    synonyms: ["plan", "create"], antonyms: [], collocations: ["design a product", "simple design", "be designed for …"],
+    mistake: "강세는 둘째 음절: de-SIGN. g는 묵음입니다.",
+    usage: "be designed to + 동사 = ~하도록 설계되다.",
+  },
+  {
+    id: "develop", word: "develop", ko: "개발하다, 발전하다", ipa: "/dɪˈveləp/", pos: "verb", level: "B1",
+    examples: [
+      { en: "The company is developing a new app.", ko: "그 회사는 새로운 앱을 개발하고 있다." },
+      { en: "Her English has developed a lot.", ko: "그녀의 영어는 많이 발전했다." },
+    ],
+    synonyms: ["create", "improve", "grow"], antonyms: [], collocations: ["develop a product", "develop skills", "developing countries"],
+    mistake: "강세는 둘째 음절: de-VEL-op. '디벨롭'이 아니라 [디벨럽].",
+    usage: "명사는 development.",
+  },
+  {
+    id: "electricity", word: "electricity", ko: "전기", ipa: "/ɪˌlekˈtrɪsəti/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Life without electricity would be very hard.", ko: "전기 없는 삶은 매우 힘들 것이다." },
+      { en: "This car runs on electricity.", ko: "이 차는 전기로 달린다." },
+    ],
+    synonyms: ["power"], antonyms: [], collocations: ["use electricity", "run on electricity", "electricity bill"],
+    mistake: "셀 수 없는 명사: an electricity ✗. 형용사는 electric / electrical.",
+    usage: "강세는 셋째 음절: e-lec-TRI-ci-ty.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

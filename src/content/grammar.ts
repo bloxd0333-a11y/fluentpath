@@ -4328,6 +4328,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "maybe는 문장 앞에 오는 부사, may / might는 동사 앞에 오는 조동사입니다. 뜻은 비슷합니다.",
     },
   },
+  {
+    id: "defining-relative-clauses",
+    level: "B1",
+    title: "Defining relative clauses: who, which, that",
+    titleKo: "제한적 관계절 (who, which, that)",
+    concept:
+      "관계절은 명사 뒤에 붙어 '어떤' 사람이나 사물인지 설명하는 문장 조각입니다: A dishwasher is a machine that washes dishes.(식기세척기는 접시를 씻는 기계다) The woman who lives next door is a doctor.(옆집에 사는 여자는 의사다) 한국어는 '접시를 씻는 기계'처럼 꾸미는 말이 명사 앞에 오지만, 영어는 명사를 먼저 말하고 그 뒤에 who, which, that으로 시작하는 설명을 붙입니다. 사람은 who 또는 that, 사물과 동물은 which 또는 that을 씁니다. '제한적'이라는 말은 이 정보가 없으면 누구·무엇을 말하는지 알 수 없는 필수 정보라는 뜻이라서 쉼표를 찍지 않습니다.",
+    structure: {
+      formulas: [
+        "사람 + who / that + 동사 (the man who fixed my car)",
+        "사물 + which / that + 동사 (a phone that has two screens)",
+        "사람·사물 + who / which / that + 주어 + 동사 (the book that I bought)",
+        "관계절 안에서는 대명사를 반복하지 않음 (the book that I bought it ✗)",
+      ],
+      parts: [
+        { label: "who", ko: "사람" },
+        { label: "which", ko: "사물, 동물" },
+        { label: "that", ko: "사람·사물 모두 (구어에서 가장 흔함)" },
+        { label: "쉼표 없음", ko: "필수 정보 = 제한적 관계절" },
+      ],
+      wordOrder: "관계절은 꾸미는 명사 바로 뒤에 옵니다. 주어를 꾸미면 관계절이 끝난 뒤에 본동사가 옵니다: The man who called you is my boss. 이때 관계절 끝에서 문장이 끝난 것처럼 끊지 않도록 주의하세요.",
+    },
+    explanation: [
+      {
+        heading: "명사 먼저, 설명은 뒤에",
+        body:
+          "한국어는 '어제 내가 산 책'처럼 설명이 명사 앞에 오지만, 영어는 'the book (that) I bought yesterday'처럼 명사가 먼저 나오고 설명이 뒤따릅니다. 이 순서가 익숙하지 않아 한국어 화자는 관계절을 피하고 짧은 문장을 여러 개 쓰는 경향이 있습니다: 'I have a friend. She lives in Busan.' 관계절을 쓰면 'I have a friend who lives in Busan.'처럼 한 문장으로 자연스럽게 연결할 수 있습니다. 정의와 설명이 필요한 B1 수준에서 꼭 익혀야 할 구조입니다.",
+      },
+      {
+        heading: "who, which, that 고르기",
+        body:
+          "사람에게는 who, 사물과 동물에게는 which를 씁니다. that은 사람과 사물 모두에 쓸 수 있고 대화에서 가장 흔합니다. 'a person who/that helps others', 'a tool which/that opens bottles'. 사물에 who를 쓰거나('a phone who …') 사람에게 which를 쓰는('a teacher which …') 실수를 주의하세요. 애완동물처럼 사람처럼 여기는 동물에는 who를 쓰기도 합니다.",
+      },
+      {
+        heading: "관계절 안의 주어와 목적어",
+        body:
+          "관계대명사가 관계절의 주어 역할을 할 수도 있고 목적어 역할을 할 수도 있습니다. 주어일 때: 'the man who called me'(그 남자가 전화했다). 목적어일 때: 'the man (who) I called'(내가 그 남자에게 전화했다). 목적어 역할을 할 때 가장 흔한 실수는 대명사를 한 번 더 쓰는 것입니다: 'the book that I bought it'(✗). 관계대명사 that이 이미 it의 역할을 하므로 it을 빼야 합니다.",
+      },
+      {
+        heading: "쉼표를 찍지 않는 이유",
+        body:
+          "'The students who studied hard passed.'는 '열심히 공부한 학생들은 합격했다'로, 그렇지 않은 학생도 있다는 뜻을 포함합니다. 관계절이 어떤 학생인지 '제한'해 주므로 쉼표를 쓰지 않습니다. 반대로 'My mother, who is a nurse, works at night.'처럼 이미 누구인지 아는 사람에게 추가 정보를 덧붙일 때는 쉼표를 쓰고 that을 쓸 수 없습니다(비제한적 관계절, 다음 단계에서 배움). B1에서는 먼저 쉼표 없는 제한적 관계절을 정확히 쓰는 데 집중하세요.",
+      },
+    ],
+    examples: [
+      { en: "A dishwasher is a machine that washes dishes.", ko: "식기세척기는 접시를 씻는 기계다.", note: "사물 + that (주어)." },
+      { en: "The woman who lives next door is a doctor.", ko: "옆집에 사는 여자는 의사다.", note: "사람 + who." },
+      { en: "I lost the umbrella which you gave me.", ko: "네가 준 우산을 잃어버렸어.", note: "사물 + which (목적어)." },
+      { en: "He's the teacher that everyone likes.", ko: "그는 모두가 좋아하는 선생님이다.", note: "사람 + that (목적어)." },
+      { en: "Do you know anyone who speaks Spanish?", ko: "스페인어 하는 사람 알아?", note: "anyone + who." },
+      { en: "The bus that goes to the airport leaves every hour.", ko: "공항에 가는 버스는 매시간 출발한다.", note: "주어 + 관계절 + 본동사." },
+    ],
+    mistakes: [
+      { wrong: "This is the phone who I bought.", right: "This is the phone that/which I bought.", why: "사물에는 which / that." },
+      { wrong: "This is the book that I read it.", right: "This is the book that I read.", why: "관계대명사가 목적어 역할을 하므로 it을 빼야 합니다." },
+      { wrong: "I have a friend lives in Busan.", right: "I have a friend who lives in Busan.", why: "주어 역할의 관계대명사는 생략할 수 없습니다." },
+      { wrong: "The man who called you, is my boss.", right: "The man who called you is my boss.", why: "제한적 관계절에는 쉼표를 찍지 않습니다." },
+    ],
+    comparison: {
+      title: "한국어 vs 영어 어순",
+      headers: ["한국어 (설명 + 명사)", "영어 (명사 + 관계절)"],
+      rows: [
+        { a: "옆집에 사는 여자", b: "the woman who lives next door" },
+        { a: "접시를 씻는 기계", b: "a machine that washes dishes" },
+        { a: "내가 어제 산 책", b: "the book (that) I bought yesterday" },
+      ],
+      summary: "영어는 명사를 먼저 말하고 who / which / that으로 설명을 뒤에 붙입니다.",
+    },
+  },
+  {
+    id: "where-whose",
+    level: "B1",
+    title: "where and whose in relative clauses",
+    titleKo: "관계부사 where와 소유격 whose",
+    concept:
+      "관계절은 who, which, that 외에도 where와 whose로 시작할 수 있습니다. where는 장소를 꾸미며 '~하는 곳'이라는 뜻입니다: This is the café where we first met.(여기가 우리가 처음 만난 카페야) whose는 소유를 나타내며 '그 사람(것)의 ~가 …한'이라는 뜻입니다: I have a friend whose father is a pilot.(아버지가 조종사인 친구가 있어) where 뒤에는 주어와 동사가 모두 있는 완전한 절이 오고, whose 뒤에는 반드시 명사가 옵니다. 박물관 안내, 정의, 인물 소개처럼 정보를 압축해서 전달할 때 매우 유용합니다.",
+    structure: {
+      formulas: [
+        "장소 + where + 주어 + 동사 (the city where I was born)",
+        "사람·사물 + whose + 명사 + 동사 (a woman whose son is famous)",
+        "장소 + which/that + 주어 + 동사 + 전치사 (the city that I live in)",
+        "the place / the house / the room + where …",
+      ],
+      parts: [
+        { label: "where", ko: "장소: ~하는 곳 (= in which)" },
+        { label: "whose", ko: "소유: ~의 (+ 명사)" },
+        { label: "who's", ko: "who is의 축약 (whose와 다름)" },
+        { label: "완전한 절", ko: "where 뒤에는 주어 + 동사" },
+      ],
+      wordOrder: "where 뒤에는 빠진 것이 없는 완전한 절이 옵니다: the town where I grew up. 장소 명사라도 관계절에 목적어나 주어가 빠져 있으면 which/that을 씁니다: the museum that we visited (visit의 목적어가 빠짐).",
+    },
+    explanation: [
+      {
+        heading: "where: 장소를 꾸미기",
+        body:
+          "where는 장소 명사 뒤에서 '그곳에서 무슨 일이 일어나는지' 설명합니다. 'This is the hospital where I was born.'(내가 태어난 병원) 'Is there a shop where I can buy stamps?'(우표를 살 수 있는 가게가 있나요?) where는 'in which, at which'와 같은 뜻이라서 'the city in which I live'라고 쓸 수도 있지만, 일상에서는 where나 'the city (that) I live in'이 훨씬 자연스럽습니다.",
+      },
+      {
+        heading: "where vs which: 빠진 것이 있는가?",
+        body:
+          "장소 명사 뒤라고 무조건 where를 쓰는 것은 아닙니다. 관계절 안에 주어나 목적어가 빠져 있으면 which / that을 씁니다. 'This is the museum which we visited.'에서 visited의 목적어(the museum)가 빠져 있으므로 which입니다. 'This is the museum where we saw the dinosaur.'에서는 we saw the dinosaur가 완전하므로 where입니다. 관계절만 떼어 내서 문장이 완전한지 확인하면 쉽게 고를 수 있습니다.",
+      },
+      {
+        heading: "whose: 소유 관계",
+        body:
+          "whose는 앞의 명사가 뒤의 명사를 '가지고 있다'는 관계를 나타냅니다. 'I met a man whose car was stolen.'은 'I met a man. His car was stolen.'을 합친 문장입니다. his가 whose로 바뀌고 앞으로 이동했습니다. 사람뿐 아니라 사물에도 쓸 수 있습니다: 'a company whose products are popular'. whose 뒤에는 반드시 명사가 와야 합니다(whose car, whose name, whose idea).",
+      },
+      {
+        heading: "whose vs who's",
+        body:
+          "whose와 who's는 발음이 /huːz/로 똑같아 철자 실수가 매우 흔합니다. who's는 'who is' 또는 'who has'의 축약입니다: 'Who's calling?'(누가 전화했어?), 'the girl who's been to Japan'. whose는 소유입니다: 'the girl whose brother plays soccer'. 뒤에 명사가 오면 whose, 동사(is, has, -ing)가 오면 who's라고 생각하면 됩니다.",
+      },
+    ],
+    examples: [
+      { en: "This is the café where we first met.", ko: "여기가 우리가 처음 만난 카페야.", note: "장소 + where + 완전한 절." },
+      { en: "I want to live in a city where I can walk everywhere.", ko: "어디든 걸어갈 수 있는 도시에 살고 싶어.", note: "where + 주어 + 동사." },
+      { en: "I have a friend whose father is a pilot.", ko: "아버지가 조종사인 친구가 있어.", note: "whose + 명사." },
+      { en: "Edison was the inventor whose light bulb changed the world.", ko: "에디슨은 전구로 세상을 바꾼 발명가였다.", note: "whose + 명사구." },
+      { en: "This is the museum that we visited last year.", ko: "이곳이 작년에 우리가 방문한 박물관이다.", note: "목적어가 빠짐 = that." },
+      { en: "Who's the man whose bag is on my seat?", ko: "내 자리에 가방을 둔 남자는 누구야?", note: "who's (= who is) vs whose." },
+    ],
+    mistakes: [
+      { wrong: "This is the town which I grew up.", right: "This is the town where I grew up.", why: "I grew up은 완전한 절이므로 where (또는 that I grew up in)." },
+      { wrong: "This is the museum where we visited.", right: "This is the museum that/which we visited.", why: "visited의 목적어가 빠졌으므로 which / that." },
+      { wrong: "I know a girl who's mother is a singer.", right: "I know a girl whose mother is a singer.", why: "소유는 whose. who's = who is." },
+      { wrong: "She's the woman whose is a doctor.", right: "She's the woman who is a doctor.", why: "whose 뒤에는 명사가 필요합니다." },
+    ],
+    comparison: {
+      title: "where vs which / that",
+      headers: ["where + 완전한 절", "which / that + 불완전한 절"],
+      rows: [
+        { a: "the park where we played soccer", b: "the park that we visited" },
+        { a: "the hotel where I stayed", b: "the hotel which has a pool" },
+        { a: "(in which = where)", b: "(주어나 목적어가 빠짐)" },
+      ],
+      summary: "관계절이 완전하면 where, 주어나 목적어가 빠져 있으면 which / that입니다. 소유는 whose + 명사.",
+    },
+  },
+  {
+    id: "omitting-relative-pronoun",
+    level: "B1",
+    title: "Omitting the relative pronoun",
+    titleKo: "관계대명사 생략",
+    concept:
+      "관계대명사가 관계절 안에서 목적어 역할을 할 때는 생략할 수 있습니다: The movie (that) we watched was great.(우리가 본 영화는 훌륭했다) the movie 뒤에 바로 주어 we가 오므로 that이 없어도 뜻이 분명합니다. 원어민은 대화에서 목적격 관계대명사를 생략하는 경우가 훨씬 많습니다. 반대로 관계대명사가 주어 역할을 할 때는 생략할 수 없습니다: The man who called me (who 생략 ✗). 듣기에서 명사 바로 뒤에 주어 + 동사가 이어지면 '생략된 관계절'이라고 알아차리는 것이 중요하고, 말하기에서는 생략해서 더 자연스럽고 빠르게 말할 수 있습니다.",
+    structure: {
+      formulas: [
+        "명사 + (that/which/who) + 주어 + 동사 → 생략 가능",
+        "명사 + who/which/that + 동사 → 생략 불가",
+        "명사 + 주어 + 동사 + 전치사 (the person I talked to)",
+        "확인법: 관계사 바로 뒤에 주어가 오면 생략 가능",
+      ],
+      parts: [
+        { label: "목적격", ko: "생략 가능: the book (that) I read" },
+        { label: "주격", ko: "생략 불가: the book that changed my life" },
+        { label: "전치사 끝", ko: "the girl I sat next to" },
+        { label: "whose / where", ko: "생략하지 않음" },
+      ],
+      wordOrder: "생략된 관계절은 명사 + 주어 + 동사의 순서가 됩니다: the food my mom makes. 전치사가 있는 경우 대화에서는 전치사를 관계절 끝에 둡니다: the music I listen to (the music to which I listen은 아주 격식 있는 표현).",
+    },
+    explanation: [
+      {
+        heading: "생략할 수 있는 경우",
+        body:
+          "관계대명사 바로 뒤에 새로운 주어(I, you, she, my friend 등)가 오면 그 관계대명사는 목적어 역할을 하는 것이므로 생략할 수 있습니다. 'The pizza that we ordered was cold.' → 'The pizza we ordered was cold.' 'Is this the bag which you lost?' → 'Is this the bag you lost?' 'She's the person who I trust most.' → 'She's the person I trust most.' 대화에서는 생략한 형태가 더 자연스럽게 들립니다.",
+      },
+      {
+        heading: "생략할 수 없는 경우",
+        body:
+          "관계대명사 바로 뒤에 동사가 오면 그 관계대명사는 주어 역할을 하므로 생략할 수 없습니다. 'The man who lives upstairs is noisy.'에서 who를 빼면 'The man lives upstairs is noisy.'가 되어 동사가 두 개인 틀린 문장이 됩니다. 'a machine that makes coffee'에서도 that을 뺄 수 없습니다. 또 whose와 where는 생략하지 않습니다.",
+      },
+      {
+        heading: "전치사가 끝에 오는 관계절",
+        body:
+          "생략된 관계절에서 전치사는 동사 뒤, 관계절 끝에 남습니다. 'the girl I sat next to'(내가 옆에 앉았던 여자), 'the music I listen to'(내가 듣는 음악), 'the house we live in'(우리가 사는 집). 한국어 화자는 전치사를 빠뜨리기 쉽습니다: 'the music I listen'(✗). listen to, talk to, live in, look for처럼 동사와 짝을 이루는 전치사를 그대로 남겨 두세요.",
+      },
+      {
+        heading: "듣기에서 알아차리기",
+        body:
+          "원어민 대화에서는 관계대명사가 거의 생략되기 때문에, 명사 뒤에 갑자기 주어 + 동사가 나오면 '관계절이구나'하고 알아차려야 합니다. 'The guy I met yesterday called me.'는 'The guy (that) I met yesterday / called me.'로 끊어 들어야 합니다. 'The guy I met'에서 문장이 끝났다고 생각하면 뒤의 called me를 이해할 수 없습니다. 긴 주어 뒤에서 본동사를 찾는 연습을 하세요.",
+      },
+    ],
+    examples: [
+      { en: "The movie we watched last night was amazing.", ko: "어젯밤 우리가 본 영화는 놀라웠어.", note: "that 생략." },
+      { en: "Is this the bag you were looking for?", ko: "이게 네가 찾던 가방이야?", note: "전치사 for가 끝에." },
+      { en: "She's the person I trust most.", ko: "그녀는 내가 가장 믿는 사람이야.", note: "who 생략." },
+      { en: "The man who lives upstairs plays the drums.", ko: "위층에 사는 남자는 드럼을 친다.", note: "주격 = 생략 불가." },
+      { en: "Everything you said is true.", ko: "네가 말한 모든 것이 사실이야.", note: "everything + (that) 생략." },
+      { en: "The guy I met yesterday called me.", ko: "어제 만난 남자가 나한테 전화했어.", note: "듣기: 본동사 called 찾기." },
+    ],
+    mistakes: [
+      { wrong: "The man lives next door is friendly.", right: "The man who lives next door is friendly.", why: "주격 관계대명사는 생략할 수 없습니다." },
+      { wrong: "This is the music I listen.", right: "This is the music I listen to.", why: "listen to의 전치사를 남겨야 합니다." },
+      { wrong: "The food my mom makes it is delicious.", right: "The food my mom makes is delicious.", why: "관계절 안에서 목적어(it)를 반복하지 않습니다." },
+      { wrong: "I know a girl brother is a chef.", right: "I know a girl whose brother is a chef.", why: "whose는 생략할 수 없습니다." },
+    ],
+    comparison: {
+      title: "생략 가능 vs 불가능",
+      headers: ["생략 가능 (뒤에 주어)", "생략 불가 (뒤에 동사)"],
+      rows: [
+        { a: "the book (that) I bought", b: "the book that won the prize" },
+        { a: "the people (who) we met", b: "the people who helped us" },
+        { a: "the city (that) she lives in", b: "the city where she lives (where 생략 ✗)" },
+      ],
+      summary: "관계대명사 바로 뒤에 주어가 있으면 생략할 수 있고, 동사가 있으면 생략할 수 없습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

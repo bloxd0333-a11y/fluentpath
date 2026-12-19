@@ -48,6 +48,7 @@ const LABELS: Record<string, string> = {
   "pron:if-clause-intonation": "조건문 억양",
   "pron:emphasis-stress": "강조 강세",
   "pron:will-contractions": "will 축약형",
+  "pron:thought-groups": "긴 문장 끊어 읽기",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

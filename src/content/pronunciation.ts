@@ -1151,6 +1151,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "That'll cost a lot.", ipa: "/ˈðætəl ˈkɔːst ə ˈlɑːt/", ko: "그거 돈 많이 들 거야" },
     ],
   },
+  {
+    id: "thought-groups",
+    level: "B1",
+    title: "Pausing in long sentences (thought groups)",
+    titleKo: "긴 문장 끊어 읽기 (의미 단위)",
+    sounds: [
+      { symbol: "|", label: "의미 단위 끝에서 짧게 쉼: The man who called you | is my boss." },
+      { symbol: "↗ →", label: "문장이 안 끝났으면 쉼 앞을 살짝 올리거나 평평하게" },
+      { symbol: "↘", label: "문장 끝은 내림" },
+      { symbol: "1 강세", label: "의미 단위마다 가장 중요한 단어 하나에 강세" },
+    ],
+    mouth:
+      "긴 문장은 3~6단어 정도의 '의미 단위(thought group)'로 나누어 말합니다. 한 단위 안에서는 단어를 끊지 않고 이어 말하고, 단위가 끝나는 곳에서 0.2~0.3초 정도 숨을 고릅니다. 쉬는 곳 바로 앞의 단어는 조금 길게 늘이면 듣는 사람이 단위의 끝을 알아차립니다. 숨이 차서 아무 곳에서나 끊지 않도록, 말하기 전에 문장을 미리 단위로 나눠 보세요.",
+    voicing: "쉼 앞의 마지막 단어 끝 자음은 분명하게 발음합니다: the man who called you | is … 에서 you를 약간 길게. 의미 단위 안에서는 앞에서 배운 연음 규칙(자음 + 모음)이 그대로 적용됩니다: who_is → [후이즈].",
+    koreanDifficulty:
+      "한국어 화자는 긴 영어 문장을 단어 하나하나 같은 간격으로 읽거나, 숨이 찰 때 의미와 상관없는 곳에서 끊는 경향이 있습니다. 특히 관계절이 있는 긴 주어에서 'The man who called | you is my boss.'처럼 잘못 끊으면 듣는 사람이 문장 구조를 이해하기 어렵습니다. 한국어는 조사(은/는, 을/를)가 구조를 알려 주지만, 영어는 쉼과 억양이 그 역할을 합니다.",
+    stress: "각 의미 단위에는 보통 하나의 핵심 강세가 있습니다. 대개 그 단위의 마지막 내용어입니다: The WOMAN who lives NEXT door | is a DOCtor. 관계대명사(who, that, which)는 약하게 말합니다: that /ðət/, who /hu/.",
+    linking: "단위 안에서는 이어 말하기: a_machine_that_makes_coffee → [어머쉰댓메익스커피]. 단위 사이에서는 연음하지 않고 살짝 끊습니다: … called you | is my boss.",
+    intonation: "쉼 앞에서는 목소리를 살짝 올리거나 평평하게 유지해 '아직 끝나지 않았다'는 신호를 줍니다(→ 또는 ↗). 문장의 마지막 단위에서만 내립니다(↘): The phone I bought last week ↗ | already has a broken screen ↘.",
+    examples: [
+      { word: "The man who called you | is my boss.", ipa: "/ðə ˈmæn hu ˈkɔːld ju | ɪz maɪ ˈbɔːs/", ko: "너한테 전화한 남자는 내 상사야" },
+      { word: "A dishwasher | is a machine | that washes dishes.", ipa: "/ə ˈdɪʃwɑːʃər | ɪz ə məˈʃiːn | ðət ˈwɑːʃɪz ˈdɪʃɪz/", ko: "식기세척기는 접시를 씻는 기계다" },
+      { word: "The movie we watched | was amazing.", ipa: "/ðə ˈmuːvi wi ˈwɑːtʃt | wəz əˈmeɪzɪŋ/", ko: "우리가 본 영화는 놀라웠다" },
+      { word: "This is the café | where we first met.", ipa: "/ðɪs ɪz ðə kæˈfeɪ | wer wi ˈfɜːrst ˈmet/", ko: "여기가 우리가 처음 만난 카페야" },
+      { word: "I have a friend | whose father is a pilot.", ipa: "/aɪ hæv ə ˈfrend | huːz ˈfɑːðər ɪz ə ˈpaɪlət/", ko: "아버지가 조종사인 친구가 있어" },
+      { word: "The bus that goes to the airport | leaves every hour.", ipa: "/ðə ˈbʌs ðət ɡoʊz tə ði ˈerpɔːrt | liːvz ˈevri ˈaʊər/", ko: "공항 가는 버스는 매시간 출발한다" },
+      { word: "Everything you said | is true.", ipa: "/ˈevriθɪŋ ju ˈsed | ɪz ˈtruː/", ko: "네가 말한 모든 게 사실이야" },
+      { word: "The guy I met yesterday | called me.", ipa: "/ðə ˈɡaɪ aɪ met ˈjestərdeɪ | ˈkɔːld mi/", ko: "어제 만난 남자가 전화했어" },
+      { word: "the woman who lives next door", ipa: "/ðə ˈwʊmən hu lɪvz ˈnekst ˈdɔːr/", ko: "옆집에 사는 여자" },
+      { word: "a tool that opens bottles", ipa: "/ə ˈtuːl ðət ˈoʊpənz ˈbɑːtəlz/", ko: "병을 따는 도구" },
+      { word: "the city where I was born", ipa: "/ðə ˈsɪti wer aɪ wəz ˈbɔːrn/", ko: "내가 태어난 도시" },
+      { word: "The invention that changed my life | was the internet.", ipa: "/ði ɪnˈvenʃən ðət ˈtʃeɪndʒd maɪ ˈlaɪf | wəz ði ˈɪntərnet/", ko: "내 삶을 바꾼 발명은 인터넷이었다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
