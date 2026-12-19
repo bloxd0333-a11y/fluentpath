@@ -5796,5 +5796,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "t는 묵음 [모r기지].",
     usage: "pay off = (빚을) 다 갚다.",
   },
+  {
+    id: "anecdote", word: "anecdote", ko: "일화, (짧은) 재미있는 이야기", ipa: "/ˈænɪkdoʊt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "He told a funny anecdote about his first day at work.", ko: "그는 첫 출근 날에 대한 재미있는 일화를 들려주었다." },
+      { en: "Her speech was full of personal anecdotes.", ko: "그녀의 연설은 개인적인 일화로 가득했다." },
+    ],
+    synonyms: ["story", "tale"], antonyms: [], collocations: ["tell an anecdote", "a funny anecdote", "anecdotal evidence"],
+    mistake: "앞 강세 [애닉도트]. antidote(해독제)와 혼동하지 마세요.",
+    usage: "anecdotal evidence = 개인 경험에 근거한 (과학적이지 않은) 증거.",
+  },
+  {
+    id: "plot", word: "plot", ko: "줄거리; 음모", ipa: "/plɑːt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The plot was so complicated that I got lost.", ko: "줄거리가 너무 복잡해서 길을 잃었다." },
+      { en: "Don't tell me the plot – I haven't seen it yet!", ko: "줄거리 말하지 마. 아직 안 봤어!" },
+    ],
+    synonyms: ["storyline"], antonyms: [], collocations: ["the main plot", "a gripping plot", "plot twist"],
+    mistake: "story는 이야기 전체, plot은 사건이 전개되는 구조.",
+    usage: "plot은 동사로 '음모를 꾸미다'라는 뜻도 있습니다.",
+  },
+  {
+    id: "twist", word: "twist", ko: "(이야기의) 반전", ipa: "/twɪst/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The film has an amazing twist at the end.", ko: "그 영화는 끝에 놀라운 반전이 있다." },
+      { en: "In a strange twist of fate, they met again in Rome.", ko: "기묘한 운명의 장난으로 그들은 로마에서 다시 만났다." },
+    ],
+    synonyms: ["surprise", "turn"], antonyms: [], collocations: ["a plot twist", "an unexpected twist", "a twist of fate"],
+    mistake: "'반전'을 reverse라고 하지 않습니다. 이야기의 반전은 twist.",
+    usage: "동사 twist = 비틀다, 삐다 (twist your ankle).",
+  },
+  {
+    id: "gripping", word: "gripping", ko: "손에 땀을 쥐게 하는, 몰입감 있는", ipa: "/ˈɡrɪpɪŋ/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "It's a gripping thriller – I read it in one night.", ko: "몰입감 있는 스릴러라서 하룻밤에 다 읽었다." },
+      { en: "The final episode was absolutely gripping.", ko: "마지막 회는 정말 손에 땀을 쥐게 했다." },
+    ],
+    synonyms: ["exciting", "thrilling", "page-turner (책)"], antonyms: ["dull", "boring"], collocations: ["a gripping story", "absolutely gripping"],
+    mistake: "grip = 꽉 잡다. 이야기가 독자를 꽉 붙잡는다는 이미지.",
+    usage: "책이나 드라마 리뷰에서 자주 쓰입니다.",
+  },
+  {
+    id: "flashback", word: "flashback", ko: "회상 장면, 플래시백", ipa: "/ˈflæʃbæk/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The film starts with a flashback to the hero's childhood.", ko: "영화는 주인공의 어린 시절 회상 장면으로 시작한다." },
+      { en: "The smell gave me a flashback to my grandmother's kitchen.", ko: "그 냄새가 할머니 부엌의 기억을 갑자기 떠올리게 했다." },
+    ],
+    synonyms: ["memory", "recollection"], antonyms: ["flash-forward"], collocations: ["in a flashback", "a flashback to"],
+    mistake: "a flashback to + 시점/장소 (of ✗가 아닌 to).",
+    usage: "영어 이야기에서 플래시백은 주로 과거완료로 시작합니다.",
+  },
+  {
+    id: "unexpectedly", word: "unexpectedly", ko: "뜻밖에, 예상치 못하게", ipa: "/ˌʌnɪkˈspektɪdli/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "My cousin arrived unexpectedly last night.", ko: "어젯밤 사촌이 예고 없이 찾아왔다." },
+      { en: "Unexpectedly, the shy student won the speech contest.", ko: "뜻밖에도 그 수줍은 학생이 말하기 대회에서 우승했다." },
+    ],
+    synonyms: ["surprisingly", "suddenly", "out of the blue"], antonyms: ["predictably", "as expected"], collocations: ["arrive unexpectedly", "die unexpectedly"],
+    mistake: "un- + expected + -ly. 철자 주의.",
+    usage: "out of the blue = 아무 예고 없이 (구어).",
+  },
+  {
+    id: "grab", word: "grab", ko: "움켜잡다, 낚아채다", ipa: "/ɡræb/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Someone grabbed my bag and ran away.", ko: "누군가 내 가방을 낚아채고 도망갔다." },
+      { en: "Let's grab a coffee before the meeting.", ko: "회의 전에 커피 한잔하자." },
+    ],
+    synonyms: ["seize", "snatch"], antonyms: ["release", "let go of"], collocations: ["grab sb's arm", "grab a bite", "grab a coffee"],
+    mistake: "과거형 grabbed (b 두 번).",
+    usage: "구어에서 grab a coffee / a bite = 간단히 먹다.",
+  },
+  {
+    id: "rush", word: "rush", ko: "급히 가다, 서두르다", ipa: "/rʌʃ/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "She rushed to the hospital when she heard the news.", ko: "소식을 듣고 그녀는 병원으로 급히 달려갔다." },
+      { en: "Sorry, I'm in a rush.", ko: "미안, 지금 급해." },
+    ],
+    synonyms: ["hurry", "dash"], antonyms: ["dawdle", "take your time"], collocations: ["rush to", "in a rush", "rush hour"],
+    mistake: "rush는 hurry보다 더 급하고 극적인 느낌.",
+    usage: "Don't rush me! = 재촉하지 마!",
+  },
+  {
+    id: "stare", word: "stare", ko: "빤히 쳐다보다, 응시하다", ipa: "/ster/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Everyone stared at me when I walked in.", ko: "내가 들어가자 모두가 나를 빤히 쳐다봤다." },
+      { en: "He sat staring out of the window.", ko: "그는 창밖을 응시하며 앉아 있었다." },
+    ],
+    synonyms: ["gaze", "gape"], antonyms: ["glance"], collocations: ["stare at", "stare into space", "stare in disbelief"],
+    mistake: "stare at + 대상. stair(계단)와 발음이 같습니다.",
+    usage: "It's rude to stare. = 빤히 쳐다보는 건 무례해.",
+  },
+  {
+    id: "scream", word: "scream", ko: "비명을 지르다; 비명", ipa: "/skriːm/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "She screamed when she saw the spider.", ko: "거미를 보고 그녀는 비명을 질렀다." },
+      { en: "We heard a scream from the next room.", ko: "옆방에서 비명 소리가 들렸다." },
+    ],
+    synonyms: ["shriek", "yell"], antonyms: ["whisper"], collocations: ["scream in pain", "scream for help", "let out a scream"],
+    mistake: "shout는 크게 외치다, scream은 공포·고통의 비명.",
+    usage: "scream with laughter = 자지러지게 웃다.",
+  },
+  {
+    id: "glance", word: "glance", ko: "흘끗 보다; 흘끗 봄", ipa: "/ɡlæns/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "She glanced at her watch and stood up.", ko: "그녀는 시계를 흘끗 보더니 일어섰다." },
+      { en: "At first glance, the room looked empty.", ko: "언뜻 보기에 방은 비어 있는 것 같았다." },
+    ],
+    synonyms: ["peek", "glimpse"], antonyms: ["stare"], collocations: ["glance at", "at first glance", "a quick glance"],
+    mistake: "glance at (짧게 보다) ↔ stare at (오래 보다).",
+    usage: "at a glance = 한눈에.",
+  },
+  {
+    id: "collapse", word: "collapse", ko: "쓰러지다, 무너지다", ipa: "/kəˈlæps/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "The runner collapsed just before the finish line.", ko: "그 주자는 결승선 직전에 쓰러졌다." },
+      { en: "The old bridge collapsed in the storm.", ko: "오래된 다리가 폭풍에 무너졌다." },
+    ],
+    synonyms: ["fall down", "break down"], antonyms: ["stand", "recover"], collocations: ["collapse with exhaustion", "the collapse of a company"],
+    mistake: "뒤 강세 [컬랩스].",
+    usage: "회사나 경제의 붕괴에도 씁니다: the collapse of the bank.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

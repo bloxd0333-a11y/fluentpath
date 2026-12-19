@@ -61,6 +61,7 @@ const LABELS: Record<string, string> = {
   "pron:either-neither": "either / neither 발음",
   "pron:particle-stress": "구동사 강세",
   "pron:emotional-intonation": "감정 억양",
+  "pron:contracted-had": "had 축약",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

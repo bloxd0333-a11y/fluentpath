@@ -1593,6 +1593,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I wish it were Friday.", ko: "금요일이면 좋겠다.", ipa: "/aɪ ˈwɪʃ ɪt wər ˈfraɪdeɪ/" },
     ],
   },
+  {
+    id: "contracted-had",
+    level: "B2",
+    title: "Contracted had: I'd",
+    titleKo: "had 축약 (I'd, she'd, they'd)",
+    sounds: [
+      { symbol: "/aɪd/", label: "I'd [아이드]: I had 또는 I would" },
+      { symbol: "/ʃiːd/ /wiːd/ /ðeɪd/", label: "she'd, we'd, they'd" },
+      { symbol: "/həd/ /əd/", label: "축약하지 않은 had도 약형 [허드] [어드]" },
+      { symbol: "/ˈhædənt/", label: "hadn't [해든트]: 부정은 강하게" },
+    ],
+    mouth:
+      "'d는 혀끝을 윗잇몸에 대고 짧게 터뜨리는 /d/입니다. 뒤에 자음이 오면 거의 들리지 않을 정도로 약해집니다: I'd seen → [아이씬], she'd left → [쉬레프트]. 그래서 듣기에서는 'd 소리보다 뒤에 오는 동사의 형태(seen, been, gone)로 had를 알아차리는 경우가 많습니다. 말할 때는 'd를 완전히 생략하지 말고 혀끝만 살짝 대었다 떼세요.",
+    voicing: "'d 뒤에 모음이 오면 연음됩니다: I'd already → [아이돌레디], we'd eaten → [위디튼]. had가 문장 끝에 오거나 강조될 때는 축약하지 않고 강형 /hæd/로 말합니다: 'Had you?' 'Yes, I had.'",
+    koreanDifficulty:
+      "한국어 화자는 'd를 듣지 못해 과거완료를 과거형으로 알아듣는 경우가 많습니다: 'I'd finished'를 'I finished'로 듣는 식입니다. 또 'd가 had인지 would인지 헷갈립니다. 규칙은 간단합니다: 'd 뒤에 과거분사(been, gone, seen)가 오면 had, 동사원형(go, like)이 오면 would입니다. 'I'd gone' = I had gone, 'I'd go' = I would go. 말할 때는 축약형을 쓰지 않고 'I had'를 또박또박 말해서 어색하게 들리기도 합니다.",
+    stress: "축약된 'd와 약형 had는 강세를 받지 않습니다: i'd ALready LEFT. 강세는 과거분사와 핵심 정보에 옵니다. 부정 hadn't는 강세를 받습니다: i HADN'T SEEN it. 대답에서 had는 강형: Yes, I HAD.",
+    linking: "I'd_already → [아이돌레디], she'd_only → [쉬도운리], they'd_eaten → [데이디튼], we'd_never → [위네버r] (d가 거의 사라짐), had_been → [허빈].",
+    intonation: "이야기 속 플래시백 문장은 보통 평서문 하강으로 끝납니다: We'd MET in PAris ↘. 놀라움을 나타낼 때는 과거분사를 높게: She'd ALready GONE ↗↘!",
+    examples: [
+      { word: "I'd forgotten.", ipa: "/aɪd fərˈɡɑːtən/", ko: "깜빡했었다." },
+      { word: "She'd already left.", ipa: "/ʃiːd ɔːlˈredi ˈleft/", ko: "그녀는 이미 떠난 뒤였다." },
+      { word: "We'd never met.", ipa: "/wiːd ˈnevər ˈmet/", ko: "우리는 만난 적이 없었다." },
+      { word: "They'd been waiting.", ipa: "/ðeɪd bɪn ˈweɪtɪŋ/", ko: "그들은 기다리고 있었다." },
+      { word: "He'd lost his keys.", ipa: "/hiːd ˈlɔːst ɪz ˈkiːz/", ko: "그는 열쇠를 잃어버렸었다." },
+      { word: "It'd stopped raining.", ipa: "/ˈɪtəd ˈstɑːpt ˈreɪnɪŋ/", ko: "비가 그친 뒤였다." },
+      { word: "I hadn't noticed.", ipa: "/aɪ ˈhædənt ˈnoʊtɪst/", ko: "알아채지 못했었다." },
+      { word: "Had you been there before?", ipa: "/həd ju bɪn ˈðer bɪˈfɔːr/", ko: "전에 거기 가 본 적 있었어?" },
+      { word: "Yes, I had.", ipa: "/jes aɪ ˈhæd/", ko: "응, 있었어. (강형)" },
+      { word: "I'd go (= would)", ipa: "/aɪd ˈɡoʊ/", ko: "나라면 갈 거야 (would)" },
+      { word: "I'd gone (= had)", ipa: "/aɪd ˈɡɔːn/", ko: "나는 가 버린 뒤였다 (had)" },
+      { word: "By the time we'd arrived …", ipa: "/baɪ ðə ˈtaɪm wiːd əˈraɪvd/", ko: "우리가 도착했을 때쯤 …" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

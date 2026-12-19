@@ -7088,6 +7088,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "현재에 대한 아쉬움은 과거형, 과거에 대한 후회는 과거완료를 씁니다.",
     },
   },
+  {
+    id: "past-perfect",
+    level: "B2",
+    title: "Past perfect",
+    titleKo: "과거완료 (had + 과거분사)",
+    concept:
+      "과거완료(had + 과거분사)는 과거의 어느 시점보다 '더 이전에' 일어난 일을 말할 때 씁니다. 이야기를 할 때 우리는 보통 과거형으로 사건을 순서대로 말하지만, 시간을 거슬러 그 전에 있었던 일을 설명해야 할 때 과거완료가 필요합니다. 'When I arrived at the station, the train had left.'는 '내가 도착했을 때 기차는 이미 떠난 뒤였다'라는 뜻으로, 기차가 떠난 것이 내가 도착한 것보다 먼저입니다. 같은 문장을 'the train left'로 바꾸면 '내가 도착하자 기차가 떠났다'는 다른 의미가 됩니다. 한국어에는 과거완료 시제가 따로 없어서 '~했었다', '이미 ~한 뒤였다'로 옮기지만, 영어에서는 사건의 순서를 분명히 하는 중요한 장치입니다. B2에서는 단순히 형태를 아는 것을 넘어, 이야기 속에서 언제 과거완료가 꼭 필요하고 언제 생략할 수 있는지를 판단하는 법을 배웁니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + had + 과거분사 (She had already left.)",
+        "부정: 주어 + hadn't + 과거분사 (I hadn't seen him before.)",
+        "의문: Had + 주어 + 과거분사? (Had you met her before?)",
+        "시간 표현: by the time, when, after, before, already, just, never … before",
+      ],
+      parts: [
+        { label: "had", ko: "모든 주어에 had (축약 'd)" },
+        { label: "과거분사", ko: "gone, seen, finished, left …" },
+        { label: "기준 시점", ko: "과거형으로 표현된 더 나중의 사건" },
+        { label: "already / just / never", ko: "had와 과거분사 사이" },
+      ],
+      wordOrder: "부사 already, just, never는 had와 과거분사 사이에 둡니다: By the time we got there, the film had already started.",
+    },
+    explanation: [
+      {
+        heading: "두 개의 과거 사건과 순서",
+        body:
+          "과거완료는 과거에 일어난 두 사건 중 먼저 일어난 일에 씁니다. 'I couldn't get in because I had lost my keys.'(열쇠를 잃어버린 것이 먼저, 못 들어간 것이 나중) 'She was nervous because she had never flown before.' 'By the time the police arrived, the thief had escaped.' 기준이 되는 나중 사건은 과거형으로 말합니다. 기준 시점 없이 과거완료만 쓰면 어색합니다: 'I had visited Paris.'(언제보다 전인지 불분명)",
+      },
+      {
+        heading: "과거완료가 꼭 필요할 때",
+        body:
+          "when으로 연결된 문장에서는 과거형과 과거완료의 뜻이 달라집니다. 'When I got home, my wife cooked dinner.'(내가 집에 온 뒤에 요리했다) 'When I got home, my wife had cooked dinner.'(내가 오기 전에 이미 요리를 다 해 두었다) 이처럼 순서가 의미를 바꾸는 경우에는 반드시 과거완료를 씁니다. 또한 이야기 도중 과거를 되돌아보는 플래시백에서도 과거완료가 쓰입니다: 'She looked at the photo. Ten years earlier, they had met in Paris.'",
+      },
+      {
+        heading: "생략할 수 있을 때",
+        body:
+          "before, after처럼 순서를 분명히 보여 주는 접속사가 있으면 과거형만 써도 됩니다. 'After she finished / had finished her work, she went home.' 둘 다 맞습니다. 또한 사건을 일어난 순서대로 말할 때는 과거형이 자연스럽습니다: 'I woke up, had a shower and left.' 이때 과거완료를 쓰면 오히려 이야기가 무거워집니다. 원어민은 대화에서 과거완료를 생각보다 적게 쓰지만, 글쓰기와 시험에서는 순서를 분명히 하는 것이 중요합니다.",
+      },
+      {
+        heading: "현재완료와의 차이",
+        body:
+          "현재완료(have + p.p.)는 '지금'을 기준으로 그 전의 일을, 과거완료(had + p.p.)는 '과거의 어느 시점'을 기준으로 그 전의 일을 말합니다. 'I have never seen snow.'(지금까지 본 적 없다) 'Until I moved to Canada, I had never seen snow.'(캐나다에 가기 전까지는 본 적 없었다) 기준점이 현재인지 과거인지를 먼저 확인하면 두 시제를 쉽게 고를 수 있습니다. 또 reported speech에서도 과거형이 과거완료로 바뀝니다: 'She said she had lost her phone.'",
+      },
+    ],
+    examples: [
+      { en: "When we got to the cinema, the film had already started.", ko: "우리가 영화관에 도착했을 때 영화는 이미 시작한 뒤였다.", note: "already는 had 뒤." },
+      { en: "I didn't recognise him because he had shaved off his beard.", ko: "그가 턱수염을 밀어서 알아보지 못했다.", note: "원인이 먼저." },
+      { en: "She had never travelled alone before that trip.", ko: "그녀는 그 여행 전에는 혼자 여행해 본 적이 없었다.", note: "never … before." },
+      { en: "By the time the ambulance arrived, he had stopped breathing.", ko: "구급차가 도착했을 때 그는 이미 숨을 멈춘 상태였다.", note: "by the time." },
+      { en: "Had you met Jisu before the party?", ko: "파티 전에 지수를 만난 적 있었어?", note: "의문문." },
+      { en: "When I got home, my flatmate had eaten all the pizza.", ko: "내가 집에 왔을 때 룸메이트가 피자를 다 먹어 버린 뒤였다.", note: "순서가 의미를 결정." },
+    ],
+    mistakes: [
+      { wrong: "When I arrived, the train left. (이미 떠난 뒤였다는 뜻으로)", right: "When I arrived, the train had left.", why: "도착 전에 떠났으므로 과거완료." },
+      { wrong: "I had visited Paris last year.", right: "I visited Paris last year.", why: "기준이 되는 과거 시점이 없으면 과거형." },
+      { wrong: "She said she has lost her phone.", right: "She said she had lost her phone.", why: "전달 문장에서 시제를 한 단계 뒤로." },
+      { wrong: "He had already went home.", right: "He had already gone home.", why: "had + 과거분사 gone." },
+    ],
+    comparison: {
+      title: "과거형 vs 과거완료",
+      headers: ["문장", "순서"],
+      rows: [
+        { a: "When I arrived, she left.", b: "내가 도착 → 그녀가 떠남" },
+        { a: "When I arrived, she had left.", b: "그녀가 떠남 → 내가 도착" },
+        { a: "I have never seen it. / I had never seen it until 2020.", b: "현재 기준 / 과거 기준" },
+      ],
+      summary: "과거의 두 사건 중 먼저 일어난 일을 분명히 할 때 과거완료를 씁니다.",
+    },
+  },
+  {
+    id: "past-perfect-continuous",
+    level: "B2",
+    title: "Past perfect continuous",
+    titleKo: "과거완료진행형 (had been + -ing)",
+    concept:
+      "과거완료진행형(had been + -ing)은 과거의 어느 시점까지 일정 기간 동안 계속된 동작을 말할 때 씁니다. 'She was exhausted because she had been working all night.'(밤새 일하고 있었기 때문에 녹초였다)처럼, 과거의 어떤 상태나 결과의 원인이 '계속된 활동'일 때 특히 자연스럽습니다. 현재완료진행형(have been -ing)을 과거로 한 단계 옮긴 형태라고 생각하면 이해하기 쉽습니다: 'I'm tired because I've been running.' → 'I was tired because I had been running.' 과거완료가 '완료된 사건'에 초점을 둔다면, 과거완료진행형은 '그때까지 이어진 과정과 기간'에 초점을 둡니다. 이야기에서 장면의 배경을 설명하거나, 등장인물이 왜 그런 상태였는지 보여 줄 때 자주 쓰여 글을 훨씬 생생하게 만듭니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + had been + -ing (We had been waiting for an hour.)",
+        "부정: 주어 + hadn't been + -ing (He hadn't been sleeping well.)",
+        "의문: Had + 주어 + been + -ing? (How long had you been living there?)",
+        "기간: for + 기간, since + 시작 시점, all day / all night",
+      ],
+      parts: [
+        { label: "had been", ko: "모든 주어에 동일" },
+        { label: "-ing", ko: "계속된 동작" },
+        { label: "for / since", ko: "얼마나 오래 계속되었는지" },
+        { label: "기준 시점", ko: "과거형으로 표현된 나중 사건" },
+      ],
+      wordOrder: "How long 질문은 Had + 주어 + been + -ing 어순입니다: How long had you been waiting when the bus finally came?",
+    },
+    explanation: [
+      {
+        heading: "과거의 결과와 그 원인이 된 활동",
+        body:
+          "과거에 눈에 보이는 결과가 있었고, 그 원인이 일정 시간 계속된 활동일 때 씁니다. 'The ground was wet. It had been raining.'(땅이 젖어 있었다. 비가 오고 있었던 것이다) 'His eyes were red because he had been crying.' 'I was out of breath because I had been running.' 결과는 과거형, 원인이 된 계속 활동은 과거완료진행형으로 말합니다.",
+      },
+      {
+        heading: "기간 강조: for, since, how long",
+        body:
+          "어떤 일이 과거의 한 시점까지 얼마나 오래 이어졌는지 강조할 때 씁니다. 'We had been dating for five years when he proposed.' 'She had been working there since 2015 when the company closed.' 'How long had you been waiting when they finally called your name?' 이때 기간 표현이 핵심 정보입니다.",
+      },
+      {
+        heading: "과거완료와의 차이",
+        body:
+          "과거완료는 완료된 결과와 횟수에, 과거완료진행형은 과정과 지속에 초점을 둡니다. 'I had written three emails by lunchtime.'(세 통을 다 씀 – 결과·횟수) 'I had been writing emails all morning.'(오전 내내 쓰고 있었음 – 과정) 횟수나 양을 말할 때는 진행형을 쓰지 않습니다: 'I had been writing three emails'는 어색합니다. 또한 know, believe, own 같은 상태 동사는 진행형으로 쓰지 않습니다: 'I had known him for years.'(O) 'I had been knowing him'(X)",
+      },
+      {
+        heading: "이야기 속의 과거완료진행형",
+        body:
+          "서사에서 과거완료진행형은 장면이 시작되기 전까지 무슨 일이 이어지고 있었는지 보여 줍니다. 'When the phone rang, Mina had been staring at the screen for hours, unable to write a single word.' 독자는 이 문장 하나로 등장인물의 상황과 감정을 이해합니다. 과거진행형(was -ing)은 그 순간에 진행 중이던 일, 과거완료진행형은 그 순간까지 계속되어 온 일이라는 차이를 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "The streets were wet because it had been raining all night.", ko: "밤새 비가 와서 거리가 젖어 있었다.", note: "결과 + 원인." },
+      { en: "We had been waiting for two hours when the flight was finally cancelled.", ko: "두 시간을 기다렸는데 결국 비행기가 취소되었다.", note: "기간 강조." },
+      { en: "She was exhausted because she had been looking after the baby all day.", ko: "하루 종일 아기를 돌봐서 그녀는 지쳐 있었다.", note: "피곤함의 원인." },
+      { en: "How long had they been living in Busan before they moved?", ko: "그들은 이사하기 전에 부산에 얼마나 살았었어?", note: "How long 의문." },
+      { en: "He hadn't been sleeping well, so he made a lot of mistakes.", ko: "그는 잠을 잘 못 자고 있었기 때문에 실수를 많이 했다.", note: "부정." },
+      { en: "I had been learning Spanish for a year before I visited Madrid.", ko: "마드리드에 가기 전에 1년 동안 스페인어를 배우고 있었다.", note: "for + 기간." },
+    ],
+    mistakes: [
+      { wrong: "I had been knowing her for ten years.", right: "I had known her for ten years.", why: "know는 상태 동사라 진행형 ✗." },
+      { wrong: "She had been writing four letters by noon.", right: "She had written four letters by noon.", why: "횟수·완료 결과는 과거완료." },
+      { wrong: "We had waited for hours, so we were really tired. (과정 강조로)", right: "We had been waiting for hours, so we were really tired.", why: "지친 원인이 계속된 기다림 → 진행형이 더 자연스러움." },
+      { wrong: "He had being working all day.", right: "He had been working all day.", why: "had + been + -ing." },
+    ],
+    comparison: {
+      title: "세 가지 과거 시제",
+      headers: ["시제", "초점"],
+      rows: [
+        { a: "was working (과거진행)", b: "그 순간에 진행 중" },
+        { a: "had worked (과거완료)", b: "그 전에 완료된 일, 횟수" },
+        { a: "had been working (과거완료진행)", b: "그 순간까지 계속된 과정과 기간" },
+      ],
+      summary: "과거 어느 시점까지 이어진 활동의 기간과 과정을 강조할 때 had been + -ing를 씁니다.",
+    },
+  },
+  {
+    id: "narrative-tenses",
+    level: "B2",
+    title: "Choosing narrative tenses",
+    titleKo: "서사 시제 선택 (과거형·과거진행·과거완료)",
+    concept:
+      "영어로 이야기를 할 때는 네 가지 과거 시제를 섞어 씁니다. 과거형(walked)은 이야기의 주요 사건을 순서대로, 과거진행형(was walking)은 배경과 진행 중인 장면을, 과거완료(had walked)는 이야기 이전에 일어난 일을, 과거완료진행형(had been walking)은 그 시점까지 이어진 활동을 나타냅니다. 이 네 가지를 적절히 조합하면 듣는 사람이 사건의 순서와 장면을 쉽게 그릴 수 있습니다. 한국어 화자는 모든 사건을 과거형 하나로 말하는 경향이 있어서 이야기가 단조롭거나 순서가 헷갈리게 됩니다. 반대로 과거완료를 지나치게 많이 쓰면 이야기가 무겁고 부자연스럽습니다. B2 수준에서는 각 시제의 역할을 이해하고, 일화나 서사 에세이에서 필요한 곳에만 정확히 쓰는 능력이 중요합니다.",
+    structure: {
+      formulas: [
+        "배경: 과거진행형 (It was raining and people were rushing home.)",
+        "주요 사건: 과거형 (Suddenly, a man grabbed my bag.)",
+        "이전 사건: 과거완료 (I had just taken out my wallet.)",
+        "이전의 계속된 활동: 과거완료진행형 (He had been following me since the station.)",
+      ],
+      parts: [
+        { label: "과거진행", ko: "장면 설정, 동시에 진행 중인 일" },
+        { label: "과거형", ko: "이야기를 앞으로 진행시키는 사건" },
+        { label: "과거완료", ko: "플래시백, 원인" },
+        { label: "과거완료진행", ko: "그때까지 이어진 과정" },
+      ],
+      wordOrder: "while + 과거진행 (긴 동작), when + 과거형 (짧은 사건): I was crossing the road when I heard a scream.",
+    },
+    explanation: [
+      {
+        heading: "장면을 여는 과거진행형",
+        body:
+          "좋은 이야기는 보통 배경으로 시작합니다. 'It was a cold winter evening. Snow was falling, and the streets were almost empty.' 과거진행형은 이야기의 무대를 만들고, 동작이 이미 진행 중이었다는 느낌을 줍니다. 그 위에 과거형으로 사건이 끼어듭니다: 'I was walking home when my phone rang.' 긴 배경 동작에는 while, 짧고 갑작스러운 사건에는 when을 자주 씁니다.",
+      },
+      {
+        heading: "이야기를 움직이는 과거형",
+        body:
+          "사건의 흐름은 과거형으로 순서대로 이어집니다. 'I picked up the phone, listened for a moment and then dropped it.' 사건을 일어난 순서대로 말할 때는 과거완료가 필요 없습니다. 연결어 then, after that, suddenly, eventually, in the end를 함께 쓰면 이야기에 리듬이 생깁니다.",
+      },
+      {
+        heading: "시간을 거슬러: 과거완료와 과거완료진행형",
+        body:
+          "이야기 중간에 그 전의 일을 설명해야 할 때 과거완료를 씁니다. 'It was my old friend Minho. We hadn't spoken for ten years.' 'He had moved to Australia after university.' 그 시점까지 계속된 활동이라면 과거완료진행형을 씁니다: 'He had been trying to find my number for months.' 플래시백이 끝나면 다시 과거형으로 돌아옵니다: 'Anyway, he said he was in Seoul and wanted to meet.'",
+      },
+      {
+        heading: "자연스러운 일화를 위한 팁",
+        body:
+          "원어민은 일화를 말할 때 과거완료를 한두 번만 쓰고, 나머지는 과거형과 과거진행형으로 처리합니다. 모든 문장에 과거완료를 쓰면 오히려 이해하기 어렵습니다. 또한 이야기의 끝에는 결과나 감정을 과거형으로 정리합니다: 'In the end, we talked for hours. I realised how much I had missed him.' 시제는 사건의 '순서'와 '역할'을 보여 주는 도구라는 것을 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "It was getting dark, and I was walking along the river.", ko: "날이 어두워지고 있었고, 나는 강을 따라 걷고 있었다.", note: "배경 = 과거진행." },
+      { en: "Suddenly, a dog ran out and knocked me over.", ko: "갑자기 개 한 마리가 뛰어나와 나를 넘어뜨렸다.", note: "사건 = 과거형." },
+      { en: "I had forgotten my phone, so I couldn't call anyone.", ko: "휴대폰을 깜빡하고 안 가져와서 아무에게도 전화할 수 없었다.", note: "이전 사건 = 과거완료." },
+      { en: "The owner had been looking for the dog all afternoon.", ko: "주인은 오후 내내 그 개를 찾고 있었다.", note: "이전의 계속된 활동." },
+      { en: "While we were having dinner, the lights went out.", ko: "우리가 저녁을 먹고 있는데 불이 나갔다.", note: "while + 진행 / 사건 = 과거형." },
+      { en: "In the end, I realised I had worried for nothing.", ko: "결국 나는 괜한 걱정을 했다는 걸 깨달았다.", note: "결말." },
+    ],
+    mistakes: [
+      { wrong: "I walked home when it rained. (배경으로)", right: "I was walking home when it started to rain.", why: "배경은 과거진행형, 끼어드는 사건은 과거형." },
+      { wrong: "I had woken up, I had had a shower and I had left.", right: "I woke up, had a shower and left.", why: "순서대로 말할 때는 과거형." },
+      { wrong: "When I opened the door, I realised someone broke in.", right: "When I opened the door, I realised someone had broken in.", why: "문을 열기 전의 일 → 과거완료." },
+      { wrong: "While I walked, I was seeing an accident.", right: "While I was walking, I saw an accident.", why: "while + 진행, 짧은 사건은 과거형; see는 진행형 ✗." },
+    ],
+    comparison: {
+      title: "서사 시제의 역할",
+      headers: ["시제", "이야기 속 역할"],
+      rows: [
+        { a: "was / were -ing", b: "배경, 장면" },
+        { a: "과거형", b: "사건의 흐름" },
+        { a: "had + p.p. / had been -ing", b: "플래시백, 원인, 그때까지의 과정" },
+      ],
+      summary: "배경은 진행형, 사건은 과거형, 그 이전 이야기는 과거완료로 말합니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
