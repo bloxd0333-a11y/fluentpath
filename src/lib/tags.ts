@@ -67,6 +67,7 @@ const LABELS: Record<string, string> = {
   "pron:pausing-linkers": "연결어 끊어 읽기",
   "pron:will-have-contraction": "will have 축약",
   "pron:debate-contrastive-stress": "토론 대조 강세",
+  "pron:reading-aloud-formally": "격식 낭독",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

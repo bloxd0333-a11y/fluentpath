@@ -8339,6 +8339,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "답이 정해진 질문으로 주장을 강조. 끝을 내려 말하고, 한 편에 한두 번만.",
     },
   },
+  {
+    id: "topic-sentences",
+    level: "B2",
+    title: "Topic sentences",
+    titleKo: "주제문 쓰기 (문단의 첫 문장)",
+    concept:
+      "영어 에세이의 각 본론 문단은 보통 주제문(topic sentence)으로 시작합니다. 주제문은 그 문단 전체가 무엇에 관한 것인지, 그리고 글쓴이가 그 주제에 대해 어떤 입장을 갖고 있는지를 한 문장으로 알려 줍니다. 'One major advantage of public transport is that it reduces air pollution.' 이 문장을 읽으면 독자는 이 문단이 대중교통의 장점 중 '대기 오염 감소'를 다룰 것이라고 바로 예상할 수 있습니다. 좋은 주제문에는 두 부분이 있습니다. 주제(topic: public transport)와 그 주제에 대한 핵심 생각(controlling idea: reduces air pollution)입니다. 문단의 나머지 문장들은 모두 이 핵심 생각을 설명하고, 예시와 근거로 뒷받침해야 합니다. 한국어 글은 근거를 먼저 쌓고 결론을 마지막에 말하는 경우가 많지만, 영어 에세이는 결론(주장)을 먼저 말하고 근거를 뒤에 놓는 두괄식이 기본입니다. 이 차이를 이해하는 것이 B2 쓰기 시험에서 매우 중요합니다.",
+    structure: {
+      formulas: [
+        "주제 + 핵심 생각: One major advantage of X is that …",
+        "순서 표지 + 주제문: Firstly, / Another reason why … is that …",
+        "대조 주제문: On the other hand, X also has serious drawbacks.",
+        "주제문 → 설명 → 예시·근거 → (마무리 문장)",
+      ],
+      parts: [
+        { label: "topic", ko: "문단의 주제 (무엇에 관해)" },
+        { label: "controlling idea", ko: "주제에 대한 핵심 주장 (어떻게 생각하는지)" },
+        { label: "supporting sentences", ko: "설명, 예시, 근거" },
+        { label: "concluding sentence", ko: "문단 정리 또는 다음 문단 연결 (선택)" },
+      ],
+      wordOrder: "주제문은 너무 넓지도(Technology is important.) 너무 좁지도(Seoul has 23 subway lines.) 않아야 합니다. 한 문단에서 증명할 수 있는 하나의 주장을 담습니다.",
+    },
+    explanation: [
+      {
+        heading: "주제 + 핵심 생각",
+        body:
+          "좋은 주제문은 주제만 말하지 않고, 그 주제에 대한 글쓴이의 생각을 담습니다. 'This paragraph is about exercise.'나 'Exercise.'는 주제만 있고 핵심 생각이 없어서 좋은 주제문이 아닙니다. 'Regular exercise improves not only physical health but also mental well-being.'처럼 쓰면 독자는 이 문단이 운동의 신체적·정신적 효과를 다룰 것을 알 수 있습니다. 핵심 생각은 보통 형용사, 동사, 또는 '~라는 것'을 나타내는 that절에 담깁니다: 'The main problem with fast fashion is that it creates huge amounts of waste.' 이렇게 쓰면 문단의 방향이 분명해지고, 쓰는 사람도 무엇을 써야 할지 쉽게 정리할 수 있습니다.",
+      },
+      {
+        heading: "너무 넓거나 너무 좁은 주제문",
+        body:
+          "'Technology has changed the world.'는 너무 넓어서 한 문단으로 증명할 수 없습니다. 반대로 'My phone has 128 GB of storage.'는 단순한 사실이라서 더 설명할 것이 없습니다. 좋은 주제문은 그 중간, 즉 한 문단(4~7문장) 안에서 설명하고 근거를 댈 수 있는 크기의 주장입니다. 'Smartphones have made it easier for small businesses to reach customers.' 이 문장은 범위가 적당하고, 소셜 미디어 광고나 온라인 결제 같은 예시로 뒷받침할 수 있습니다. 주제문을 쓴 뒤 '이 문장을 증명하려면 어떤 예시가 필요할까?'라고 스스로 물어보면 크기를 점검할 수 있습니다.",
+      },
+      {
+        heading: "주제문과 연결어",
+        body:
+          "주제문은 앞 문단과의 관계도 보여 줍니다. 첫 번째 본론 문단은 'Firstly,'나 'The most obvious benefit of …'로, 두 번째는 'Another important reason …'이나 'In addition to …, '로, 반대 관점은 'On the other hand,'나 'However, critics argue that …'으로 시작할 수 있습니다. 'In addition to reducing pollution, public transport also saves people money.'처럼 앞 문단의 내용을 짧게 언급한 뒤 새 내용을 소개하면 문단 사이의 흐름이 아주 자연스러워집니다. 이것을 '연결형 주제문'이라고 부르며, B2 이상의 에세이에서 높이 평가받는 기술입니다.",
+      },
+      {
+        heading: "뒷받침 문장과의 관계",
+        body:
+          "주제문 다음 문장들은 모두 주제문의 핵심 생각을 뒷받침해야 합니다. 설명(This is because …), 예시(For example, …), 근거(According to a recent survey, …), 결과(As a result, …) 순서로 쓰면 논리적인 문단이 됩니다. 주제문과 관계없는 문장이 섞이면 문단의 통일성(unity)이 깨집니다. 예를 들어 '대중교통은 오염을 줄인다'는 주제문 아래에 '버스 기사들은 친절하다'는 문장을 넣으면 안 됩니다. 문단을 다 쓴 뒤, 각 문장이 주제문을 뒷받침하는지 하나씩 확인하는 습관을 들이세요.",
+      },
+    ],
+    examples: [
+      { en: "One major advantage of public transport is that it reduces air pollution.", ko: "대중교통의 주요 장점 중 하나는 대기 오염을 줄인다는 것이다.", note: "주제 + 핵심 생각" },
+      { en: "Regular exercise improves not only physical health but also mental well-being.", ko: "규칙적인 운동은 신체 건강뿐 아니라 정신 건강도 개선한다.", note: "not only … but also" },
+      { en: "The main problem with fast fashion is that it creates huge amounts of waste.", ko: "패스트 패션의 주된 문제는 엄청난 양의 쓰레기를 만든다는 것이다.", note: "The main problem with X is that …" },
+      { en: "Another reason why people move to cities is the wider range of jobs.", ko: "사람들이 도시로 이주하는 또 다른 이유는 더 다양한 일자리다.", note: "Another reason why …" },
+      { en: "In addition to saving time, online shopping often saves money.", ko: "시간을 절약할 뿐 아니라, 온라인 쇼핑은 종종 돈도 절약해 준다.", note: "연결형 주제문" },
+      { en: "On the other hand, working from home can make people feel isolated.", ko: "반면에 재택근무는 사람들을 고립감에 빠뜨릴 수 있다.", note: "반대 관점 주제문" },
+    ],
+    mistakes: [
+      { wrong: "This paragraph is about pollution.", right: "Air pollution is one of the most serious problems facing large cities.", why: "'이 문단은 ~에 관한 것이다'가 아니라 주장을 담아야 합니다." },
+      { wrong: "Technology is important.", right: "Technology has made it easier for patients to see doctors online.", why: "너무 넓은 주제문은 한 문단으로 증명할 수 없습니다." },
+      { wrong: "Seoul has over 300 subway stations.", right: "Seoul's subway system makes it easy to live without a car.", why: "단순한 사실은 주제문이 아니라 뒷받침 근거입니다." },
+      { wrong: "For example, many people take the bus. Public transport is good.", right: "Public transport has many benefits. For example, …", why: "영어 문단은 주장(주제문)을 먼저, 예시를 뒤에 씁니다." },
+    ],
+    comparison: {
+      title: "약한 주제문 vs 강한 주제문",
+      headers: ["약함", "강함"],
+      rows: [
+        { a: "I will talk about cars.", b: "Cars cause most of the noise in city centres." },
+        { a: "Social media.", b: "Social media can spread false information very quickly." },
+        { a: "There are many problems.", b: "The biggest problem with the plan is its cost." },
+        { a: "Exercise is good and bad.", b: "Exercise is the cheapest way to reduce stress." },
+      ],
+      summary: "주제 + 핵심 생각 = 한 문단에서 증명할 수 있는 하나의 주장. 주장 먼저, 근거는 뒤에.",
+    },
+  },
+  {
+    id: "paragraph-cohesion",
+    level: "B2",
+    title: "Paragraph cohesion",
+    titleKo: "문단 응집성 (this + 요약 명사, 지시어, 동의어)",
+    concept:
+      "응집성(cohesion)은 문장과 문장이 자연스럽게 이어져서 글이 하나로 묶여 있는 느낌을 말합니다. 연결어(however, therefore)도 응집성을 만들지만, B2 수준의 좋은 글은 연결어만으로 흐름을 만들지 않습니다. 첫째, this, these, such 같은 지시어와 요약 명사를 씁니다: 'Prices have risen by 20%. This increase has hit poorer families hardest.' 여기서 This increase는 앞 문장 전체를 한 단어로 요약합니다. 둘째, 대명사(it, they, them)로 반복을 피합니다. 셋째, 같은 단어를 반복하는 대신 동의어나 상위어를 씁니다: cars → vehicles, the government → the authorities. 넷째, 앞 문장 끝에 나온 정보(이미 아는 정보)를 다음 문장 앞에 놓고 새 정보를 뒤에 놓는 '구정보 → 신정보' 순서를 지킵니다. 이 네 가지 장치를 쓰면 연결어를 줄이고도 훨씬 매끄럽고 세련된 문단을 쓸 수 있습니다.",
+    structure: {
+      formulas: [
+        "문장 1. This / These + 요약 명사 (problem, change, trend, approach) + 동사 …",
+        "문장 1. Such + 명사 + 동사 … (그러한 ~)",
+        "명사 반복 대신: 대명사(it, they) / 동의어(cars → vehicles)",
+        "구정보(앞 문장의 끝) → 신정보(새 내용)",
+      ],
+      parts: [
+        { label: "this / these + 요약 명사", ko: "앞 내용을 한 단어로 묶음" },
+        { label: "such + 명사", ko: "그러한 ~ (격식)" },
+        { label: "the former / the latter", ko: "전자 / 후자" },
+        { label: "동의어·상위어", ko: "반복 피하기 (bus → vehicle)" },
+      ],
+      wordOrder: "This 혼자 쓰기보다 This + 명사가 더 분명합니다: 'This is a problem.'보다 'This rise in prices is a problem.'이 무엇을 가리키는지 정확합니다.",
+    },
+    explanation: [
+      {
+        heading: "This / These + 요약 명사",
+        body:
+          "앞 문장의 내용 전체를 하나의 명사로 요약해서 다음 문장의 주어로 쓰는 방법은 영어 학술 글에서 가장 흔한 응집 장치입니다. 'Many young people are leaving rural areas. This trend has led to the closure of many village schools.' 'The government raised taxes and cut spending. These measures were deeply unpopular.' 자주 쓰는 요약 명사로는 problem, issue, trend, change, increase, decrease, decision, approach, situation, development, measure, view 등이 있습니다. 요약 명사를 고르는 과정에서 앞 문장의 성격(문제인지, 변화인지, 결정인지)을 정확히 판단하게 되므로 글의 논리도 더 분명해집니다.",
+      },
+      {
+        heading: "대명사와 지시어",
+        body:
+          "같은 명사를 계속 반복하면 글이 지루하고 유치하게 들립니다. 'Smartphones are useful. Smartphones help us communicate. Smartphones are also expensive.' 대신 'Smartphones are useful. They help us communicate, but they are also expensive.'라고 씁니다. 다만 대명사가 무엇을 가리키는지 분명해야 합니다. 앞에 명사가 두 개 이상 있으면 it이나 they가 어느 것을 가리키는지 헷갈릴 수 있으므로, 그럴 때는 the former(전자), the latter(후자)를 쓰거나 명사를 다시 씁니다: 'Both cars and bicycles are popular. The latter, however, cause no pollution.' 학술 글에서는 such(그러한)도 자주 씁니다: 'Such policies are rarely successful.'",
+      },
+      {
+        heading: "동의어와 상위어",
+        body:
+          "핵심 단어를 반복하지 않으려면 동의어(synonym)나 더 넓은 범주의 상위어(hypernym)를 씁니다. cars → vehicles, the government → the authorities / ministers, students → learners / young people, the study → the research / the report. 'Electric cars are becoming cheaper. As a result, these vehicles are now popular with families.' 다만 전문 용어나 핵심 개념은 동의어로 바꾸면 의미가 흐려질 수 있으므로 일관되게 유지하는 것이 좋습니다. 예를 들어 'climate change'를 문단마다 'weather problems'로 바꾸면 정확성이 떨어집니다. 의미가 정확히 같은 경우에만 바꾸세요.",
+      },
+      {
+        heading: "구정보 → 신정보",
+        body:
+          "영어 문장은 보통 독자가 이미 알고 있는 정보(구정보)로 시작해서 새로운 정보(신정보)로 끝납니다. 그리고 한 문장의 신정보가 다음 문장의 구정보가 되어 이어집니다. 'Many cities now have bike-sharing schemes. These schemes allow people to rent a bicycle for a few minutes using an app. The app also shows where the nearest bikes are.' 각 문장의 끝(schemes, an app)이 다음 문장의 시작(These schemes, The app)으로 연결되어 사슬처럼 이어집니다. 이 원리를 의식하면 수동태가 왜 필요한지도 이해됩니다: 구정보를 주어 자리에 놓기 위해 수동태를 쓰는 경우가 많기 때문입니다.",
+      },
+    ],
+    examples: [
+      { en: "House prices rose by 15% last year. This increase has made it harder for young people to buy a home.", ko: "작년에 집값이 15% 올랐다. 이 상승으로 젊은이들이 집을 사기가 더 어려워졌다.", note: "This + 요약 명사" },
+      { en: "Many factories have moved abroad. This trend has hit small towns hardest.", ko: "많은 공장이 해외로 이전했다. 이 추세는 작은 도시들에 가장 큰 타격을 주었다.", note: "This trend" },
+      { en: "The council closed two libraries and a swimming pool. These decisions angered local residents.", ko: "의회는 도서관 두 곳과 수영장 하나를 폐쇄했다. 이 결정들은 주민들을 화나게 했다.", note: "These decisions" },
+      { en: "Both trains and planes are fast. The former, however, produce far less carbon dioxide.", ko: "기차와 비행기 모두 빠르다. 그러나 전자는 이산화탄소를 훨씬 적게 배출한다.", note: "the former" },
+      { en: "Electric cars are getting cheaper. As a result, these vehicles are becoming popular with families.", ko: "전기차가 저렴해지고 있다. 그 결과 이 차량들은 가족들 사이에서 인기를 얻고 있다.", note: "동의어 vehicles" },
+      { en: "Such measures are unlikely to solve the problem.", ko: "그러한 조치들로는 문제를 해결하기 어려울 것이다.", note: "Such + 명사" },
+    ],
+    mistakes: [
+      { wrong: "Prices have risen. This is affecting families. This is a problem. This must stop.", right: "Prices have risen. This increase is affecting families and needs to be addressed.", why: "This만 반복하면 무엇을 가리키는지 흐려집니다. This + 명사로 분명히 하세요." },
+      { wrong: "Students need sleep. Students who don't sleep get worse marks. Students should go to bed early.", right: "Students need sleep. Those who don't sleep enough get worse marks, so they should go to bed earlier.", why: "같은 명사 반복 대신 대명사·지시어를 씁니다." },
+      { wrong: "These problem is serious.", right: "This problem is serious. / These problems are serious.", why: "this + 단수, these + 복수." },
+      { wrong: "Cars and bikes are popular. It is cheaper.", right: "Cars and bikes are popular. The latter are cheaper.", why: "명사가 두 개면 it이 무엇을 가리키는지 불분명합니다." },
+    ],
+    comparison: {
+      title: "응집 장치 정리",
+      headers: ["장치", "예"],
+      rows: [
+        { a: "This / These + 요약 명사", b: "This change / These measures / This trend" },
+        { a: "대명사·지시어", b: "it, they, the former, the latter, such" },
+        { a: "동의어·상위어", b: "cars → vehicles, study → research" },
+        { a: "구정보 → 신정보", b: "… bike-sharing schemes. These schemes …" },
+      ],
+      summary: "연결어만 늘리지 말고, This + 명사와 대명사, 동의어로 문장을 사슬처럼 잇습니다.",
+    },
+  },
+  {
+    id: "intros-conclusions",
+    level: "B2",
+    title: "Introductions and conclusions",
+    titleKo: "서론과 결론 쓰기 (hook, thesis statement, 요약)",
+    concept:
+      "영어 에세이의 서론과 결론에는 정해진 기능이 있습니다. 서론은 보통 세 단계로 구성됩니다. 첫째, 독자의 관심을 끄는 문장(hook)으로 시작합니다. 흥미로운 사실, 질문, 짧은 상황 묘사가 좋습니다. 둘째, 주제에 대한 배경(background)을 한두 문장으로 설명합니다. 셋째, 에세이 전체의 주장을 한 문장으로 밝히는 논지문(thesis statement)으로 마무리합니다: 'This essay will argue that cities should ban cars from their centres.' 결론도 세 단계입니다. 논지를 다른 말로 다시 말하고(restate), 본론의 핵심 근거를 간단히 요약하고(summarise), 마지막으로 독자가 생각해 볼 만한 한 문장(제안, 예측, 질문)으로 끝냅니다. 결론에는 새로운 근거나 예시를 넣지 않는 것이 원칙입니다. 이 구조를 지키면 채점자가 글의 논리를 쉽게 따라갈 수 있어 B2 쓰기 시험에서 안정적으로 점수를 받을 수 있습니다.",
+    structure: {
+      formulas: [
+        "서론: hook → background → thesis statement",
+        "Thesis: This essay will argue / examine / discuss …",
+        "결론: In conclusion, + 논지 재진술 → 핵심 근거 요약 → 마지막 생각",
+        "마지막 생각: If …, … / It is time … / Only then will …",
+      ],
+      parts: [
+        { label: "hook", ko: "관심을 끄는 첫 문장 (사실, 질문, 장면)" },
+        { label: "background", ko: "주제의 배경, 왜 중요한지" },
+        { label: "thesis statement", ko: "에세이 전체의 주장 (서론 마지막 문장)" },
+        { label: "final thought", ko: "제안, 예측, 질문으로 마무리" },
+      ],
+      wordOrder: "논지문은 서론의 마지막 문장에 둡니다. 결론의 첫 문장은 논지를 같은 단어가 아니라 다른 표현으로 다시 말합니다(paraphrase).",
+    },
+    explanation: [
+      {
+        heading: "hook: 첫 문장",
+        body:
+          "서론의 첫 문장은 독자가 계속 읽고 싶게 만들어야 합니다. 'In today's world, technology is very important.'처럼 누구나 쓸 수 있는 일반적인 문장은 효과가 약합니다. 대신 놀라운 사실(If you are reading this on a phone, you probably checked it within an hour of waking up.), 수사 의문문(How many hours a day do you spend looking at a screen?), 짧은 장면(It is 8 a.m., and the main road into the city is completely blocked.)으로 시작해 보세요. 단, 사실을 쓸 때는 정확해야 하며, 확인할 수 없는 통계를 지어내면 안 됩니다. 확실하지 않으면 '많은 사람들이', '대부분의 도시에서'처럼 일반적으로 표현하는 것이 안전합니다.",
+      },
+      {
+        heading: "배경과 논지문",
+        body:
+          "hook 다음에는 주제의 배경을 한두 문장으로 설명합니다. 왜 이 주제가 지금 중요한지, 사람들이 어떤 점에서 의견이 갈리는지를 보여 줍니다: 'In recent years, several European cities have experimented with car-free zones, and the idea is now being discussed around the world.' 그리고 서론의 마지막 문장이 논지문입니다. 논지문은 에세이의 '지도'와 같아서, 독자는 이 문장을 보고 에세이 전체의 방향을 예측합니다. 'This essay will argue that, despite some disadvantages, banning cars from city centres would greatly improve urban life.' 찬반 에세이라면 'This essay will examine both sides of the argument.'처럼 쓸 수도 있습니다.",
+      },
+      {
+        heading: "결론: 재진술과 요약",
+        body:
+          "결론은 In conclusion, To sum up, Overall 같은 표현으로 시작하고, 서론의 논지를 다른 말로 다시 말합니다. 같은 문장을 그대로 복사하면 성의 없어 보이므로 paraphrase 기술이 필요합니다: 서론 'banning cars would greatly improve urban life' → 결론 'removing cars from city centres would make cities healthier and more pleasant places to live'. 그다음 본론의 핵심 근거를 한 문장 정도로 요약합니다: 'Cleaner air, safer streets and a stronger local economy clearly outweigh the inconvenience to drivers.' 이때 본론에서 쓰지 않은 새로운 근거나 예시를 넣으면 안 됩니다. 결론은 정리하는 곳이지 새로운 논의를 시작하는 곳이 아닙니다.",
+      },
+      {
+        heading: "마지막 생각으로 끝내기",
+        body:
+          "결론의 마지막 문장은 독자의 기억에 남도록 씁니다. 몇 가지 방법이 있습니다. 제안: 'City councils should therefore start with small car-free zones and expand them gradually.' 예측: 'If more cities follow this example, our grandchildren may never know what a traffic jam is.' 수사 의문문: 'After all, aren't cities supposed to be built for people, not cars?' 반대로 'That is all I want to say.'나 'Thank you for reading.' 같은 문장은 에세이에서 쓰지 않습니다. 또 'I hope you agree with me.'처럼 독자에게 동의를 구하는 것도 피합니다. 자신감 있게, 그러나 과장 없이 끝내는 것이 좋은 결론입니다.",
+      },
+    ],
+    examples: [
+      { en: "How many hours a day do you spend looking at a screen?", ko: "당신은 하루에 몇 시간이나 화면을 보며 지내나요?", note: "hook: 질문" },
+      { en: "In recent years, the idea of a four-day working week has attracted a great deal of attention.", ko: "최근 몇 년 동안 주 4일 근무라는 아이디어가 큰 관심을 끌었다.", note: "background" },
+      { en: "This essay will argue that, despite some risks, the benefits of a shorter week are greater.", ko: "이 에세이는 몇 가지 위험에도 불구하고 근무일 단축의 이점이 더 크다고 주장할 것이다.", note: "thesis statement" },
+      { en: "In conclusion, a shorter working week would make employees healthier and more productive.", ko: "결론적으로 근무일 단축은 직원들을 더 건강하고 생산적으로 만들 것이다.", note: "재진술" },
+      { en: "Better health, higher productivity and happier families clearly outweigh the costs.", ko: "더 나은 건강, 더 높은 생산성, 더 행복한 가정이 비용보다 분명히 크다.", note: "요약" },
+      { en: "If companies are brave enough to try it, the five-day week may soon be a thing of the past.", ko: "기업들이 시도할 용기를 낸다면, 주 5일 근무는 곧 과거의 일이 될지도 모른다.", note: "마지막 생각: 예측" },
+    ],
+    mistakes: [
+      { wrong: "In this essay I will write about cars. Cars are good and bad.", right: "This essay will argue that cities should reduce the number of cars in their centres.", why: "논지문은 주제만이 아니라 분명한 주장을 담아야 합니다." },
+      { wrong: "In conclusion, another advantage is that cars are expensive to repair.", right: "In conclusion, the advantages of reducing car use clearly outweigh the disadvantages.", why: "결론에 새로운 근거를 넣지 않습니다." },
+      { wrong: "That's all. Thank you for reading.", right: "If more cities follow this example, our streets will become safer for everyone.", why: "에세이는 마지막 생각(제안·예측)으로 끝냅니다." },
+      { wrong: "In conclusion, I think I agree a little bit maybe.", right: "In conclusion, I firmly believe that …", why: "결론에서 입장이 흐려지면 안 됩니다." },
+    ],
+    comparison: {
+      title: "서론 vs 결론",
+      headers: ["서론", "결론"],
+      rows: [
+        { a: "hook (관심 끌기)", b: "In conclusion, + 논지 재진술" },
+        { a: "background (배경)", b: "핵심 근거 요약 (새 근거 ✗)" },
+        { a: "thesis statement (주장)", b: "마지막 생각 (제안·예측·질문)" },
+        { a: "This essay will argue that …", b: "… clearly outweigh … / If …, …" },
+      ],
+      summary: "서론은 일반 → 구체(논지), 결론은 구체(재진술) → 일반(마지막 생각). 결론에 새 근거 금지.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

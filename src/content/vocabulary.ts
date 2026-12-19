@@ -6516,5 +6516,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "강세는 VER: [칸트러버셜]. 명사 controversy.",
     usage: "사람들의 의견이 크게 갈리는 주제.",
   },
+  {
+    id: "analyse", word: "analyse", ko: "분석하다", ipa: "/ˈænəlaɪz/", pos: "verb", level: "B2",
+    examples: [
+      { en: "This essay will analyse the causes of the problem.", ko: "이 에세이는 그 문제의 원인을 분석할 것이다." },
+      { en: "Scientists analysed the data carefully.", ko: "과학자들은 데이터를 주의 깊게 분석했다." },
+    ],
+    synonyms: ["examine", "study", "investigate"], antonyms: [], collocations: ["analyse data", "analyse the results", "carefully analyse"],
+    mistake: "영국 analyse / 미국 analyze. 명사 analysis (복수 analyses).",
+    usage: "부분으로 나누어 자세히 살펴보는 것.",
+  },
+  {
+    id: "assess", word: "assess", ko: "평가하다", ipa: "/əˈses/", pos: "verb", level: "B2",
+    examples: [
+      { en: "It is difficult to assess the long-term effects.", ko: "장기적인 영향을 평가하기는 어렵다." },
+      { en: "Students are assessed on their coursework.", ko: "학생들은 과제로 평가받는다." },
+    ],
+    synonyms: ["evaluate", "judge", "measure"], antonyms: [], collocations: ["assess the impact", "assess the risk", "continuous assessment"],
+    mistake: "s 두 번씩: a-ss-e-ss. 명사 assessment.",
+    usage: "가치, 수준, 영향 등을 판단하는 것.",
+  },
+  {
+    id: "demonstrate", word: "demonstrate", ko: "입증하다, 보여 주다", ipa: "/ˈdemənstreɪt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "The study demonstrates that sleep improves memory.", ko: "그 연구는 수면이 기억력을 향상시킨다는 것을 입증한다." },
+      { en: "She demonstrated how the machine works.", ko: "그녀는 기계가 어떻게 작동하는지 시연했다." },
+    ],
+    synonyms: ["show", "prove", "illustrate"], antonyms: ["disprove"], collocations: ["clearly demonstrate", "demonstrate that", "demonstrate how"],
+    mistake: "시위하다(demonstrate against)의 뜻도 있습니다. 강세는 첫 음절 DEM.",
+    usage: "증거로 분명히 보여 줄 때.",
+  },
+  {
+    id: "indicate", word: "indicate", ko: "나타내다, 시사하다", ipa: "/ˈɪndɪkeɪt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Recent figures indicate a fall in unemployment.", ko: "최근 수치는 실업률 하락을 나타낸다." },
+      { en: "Research indicates that exercise reduces stress.", ko: "연구에 따르면 운동은 스트레스를 줄인다." },
+    ],
+    synonyms: ["suggest", "show", "point to"], antonyms: [], collocations: ["research indicates", "indicate a trend", "clearly indicate"],
+    mistake: "demonstrate보다 약한 증거: '~임을 시사한다'.",
+    usage: "명사 indication, indicator.",
+  },
+  {
+    id: "illustrate", word: "illustrate", ko: "(예를 들어) 설명하다", ipa: "/ˈɪləstreɪt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "This example illustrates the problem clearly.", ko: "이 예는 그 문제를 분명하게 보여 준다." },
+      { en: "To illustrate this point, consider the case of Seoul.", ko: "이 점을 설명하기 위해 서울의 경우를 생각해 보자." },
+    ],
+    synonyms: ["show", "demonstrate", "exemplify"], antonyms: [], collocations: ["illustrate a point", "to illustrate this", "clearly illustrate"],
+    mistake: "그림을 그리다(삽화)의 뜻도 있음. 강세는 첫 음절 IL.",
+    usage: "예시로 주장을 뒷받침할 때.",
+  },
+  {
+    id: "highlight", word: "highlight", ko: "강조하다, 부각하다", ipa: "/ˈhaɪlaɪt/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "The report highlights the need for more teachers.", ko: "그 보고서는 더 많은 교사의 필요성을 강조한다." },
+      { en: "The highlight of the trip was the boat tour.", ko: "여행의 하이라이트는 보트 투어였다." },
+    ],
+    synonyms: ["emphasise", "stress", "draw attention to"], antonyms: ["play down"], collocations: ["highlight the need", "highlight the importance", "highlight a problem"],
+    mistake: "highlight the need for + 명사.",
+    usage: "중요한 점에 주의를 끌 때.",
+  },
+  {
+    id: "data", word: "data", ko: "데이터, 자료", ipa: "/ˈdeɪtə/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The data shows a clear trend.", ko: "그 데이터는 분명한 추세를 보여 준다." },
+      { en: "We collected data from 500 students.", ko: "우리는 학생 500명으로부터 데이터를 수집했다." },
+    ],
+    synonyms: ["information", "figures", "statistics"], antonyms: [], collocations: ["collect data", "analyse data", "the latest data"],
+    mistake: "보통 불가산(the data shows). 학술 글에서는 복수(the data show)도 씁니다. a data ✗.",
+    usage: "[데이터] 또는 [다타].",
+  },
+  {
+    id: "statistics", word: "statistics", ko: "통계 (자료)", ipa: "/stəˈtɪstɪks/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Official statistics show that crime has fallen.", ko: "공식 통계에 따르면 범죄가 줄었다." },
+      { en: "One statistic surprised everyone.", ko: "통계 수치 하나가 모두를 놀라게 했다." },
+    ],
+    synonyms: ["figures", "data", "numbers"], antonyms: [], collocations: ["official statistics", "statistics show", "crime statistics"],
+    mistake: "수치들은 복수 statistics, 수치 하나는 a statistic. 강세는 TIS.",
+    usage: "통계학(학문)도 statistics (단수 취급).",
+  },
+  {
+    id: "survey", word: "survey", ko: "설문 조사; 조사하다", ipa: "/ˈsɜːveɪ/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "A recent survey found that most workers want flexible hours.", ko: "최근 설문 조사에 따르면 대부분의 직장인은 유연 근무를 원한다." },
+      { en: "We surveyed 200 customers.", ko: "우리는 고객 200명을 조사했다." },
+    ],
+    synonyms: ["poll", "questionnaire", "study"], antonyms: [], collocations: ["carry out a survey", "a survey found", "survey respondents"],
+    mistake: "명사 강세 SUR-vey, 동사 강세 sur-VEY.",
+    usage: "a survey of + 대상.",
+  },
+  {
+    id: "findings", word: "findings", ko: "(연구) 결과, 발견", ipa: "/ˈfaɪndɪŋz/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The findings suggest that the drug is safe.", ko: "연구 결과는 그 약이 안전하다는 것을 시사한다." },
+      { en: "The researchers published their findings last year.", ko: "연구자들은 작년에 연구 결과를 발표했다." },
+    ],
+    synonyms: ["results", "conclusions"], antonyms: [], collocations: ["the findings suggest", "publish findings", "key findings"],
+    mistake: "보통 복수형 findings로 씁니다.",
+    usage: "연구·조사로 알아낸 사실.",
+  },
+  {
+    id: "cite", word: "cite", ko: "인용하다, (예로) 들다", ipa: "/saɪt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Always cite your sources in an essay.", ko: "에세이에서는 항상 출처를 밝혀라." },
+      { en: "He cited the example of Finland.", ko: "그는 핀란드의 예를 들었다." },
+    ],
+    synonyms: ["quote", "refer to", "mention"], antonyms: [], collocations: ["cite a source", "cite an example", "widely cited"],
+    mistake: "site(장소), sight(시야)와 발음이 같습니다.",
+    usage: "명사 citation.",
+  },
+  {
+    id: "research", word: "research", ko: "연구; 연구하다", ipa: "/rɪˈsɜːtʃ/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "Research shows that reading to children helps their language.", ko: "연구에 따르면 아이들에게 책을 읽어 주면 언어 발달에 도움이 된다." },
+      { en: "She is doing research on climate change.", ko: "그녀는 기후 변화에 대해 연구하고 있다." },
+    ],
+    synonyms: ["study", "investigation"], antonyms: [], collocations: ["do / carry out research", "research shows", "research into / on"],
+    mistake: "불가산 명사: a research ✗, researches ✗ → a piece of research, studies.",
+    usage: "research on / into + 주제.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

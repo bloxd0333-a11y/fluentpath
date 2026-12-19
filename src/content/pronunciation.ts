@@ -1797,6 +1797,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "rebut", ipa: "/rɪˈbʌt/", ko: "반박하다" },
     ],
   },
+  {
+    id: "reading-aloud-formally",
+    level: "B2",
+    title: "Reading aloud formally",
+    titleKo: "격식 낭독 (숫자, 약어, 인용, 구두점 읽기)",
+    sounds: [
+      { symbol: "/pəˈsent/", label: "per cent: 강세는 둘째 음절 CENT" },
+      { symbol: "/ˌfɔː(r) ɪɡˈzɑːmpl/", label: "e.g. → 'for example'으로 읽음" },
+      { symbol: "/ðæt ɪz/", label: "i.e. → 'that is'로 읽음" },
+      { symbol: "/et ˈæl/", label: "et al. → [엣 앨] (그 외 저자)" },
+    ],
+    mouth:
+      "발표나 에세이를 소리 내어 읽을 때는 구두점이 쉼표의 길이를 알려 줍니다. 쉼표(,)에서는 짧게, 마침표(.)에서는 조금 길게, 문단이 바뀔 때는 가장 길게 멈춥니다. 숫자는 정확히 끊어 읽습니다: 2,500 → two thousand five hundred, 15% → fifteen per cent, 1999 → nineteen ninety-nine, 2015 → twenty fifteen. 강세 음절에서는 입을 분명하게 열고, 기능어는 약하게 처리하되 대화보다는 조금 더 또박또박 말합니다. 속도는 평소 대화보다 약간 느리게, 특히 숫자와 핵심 용어 앞에서는 속도를 줄입니다.",
+    voicing: "글에서 쓰는 약어는 읽을 때 풀어서 말합니다: e.g. → for example, i.e. → that is, etc. → et cetera [엣세터러], vs → versus, approx. → approximately, Dr → doctor. 괄호 안의 내용은 목소리를 살짝 낮추고 빠르게 읽어 '덧붙인 정보'임을 알립니다.",
+    koreanDifficulty:
+      "한국어 화자는 영어 글을 낭독할 때 단어마다 같은 길이로 끊어 읽거나, 반대로 쉼표를 무시하고 한 호흡에 읽어서 의미 단위가 무너지는 경우가 많습니다. 또 숫자를 읽을 때 thousand와 hundred의 순서, 연도 읽기(2015 = twenty fifteen, 2008 = two thousand and eight)에서 자주 실수합니다. per cent의 강세를 첫 음절에 두거나, e.g.를 [이지]처럼 글자 그대로 읽는 실수도 흔합니다. 낭독 전에 원고에 쉼표 표시(|)와 강세 표시를 미리 해 두면 크게 도움이 됩니다.",
+    stress: "숫자와 핵심어에 강세: FIFteen per CENT / NINEteen NINEty-NINE / a SIGnificant inCREASE. thirteen ↔ thirty: 13은 thir-TEEN(뒤 강세), 30은 THIR-ty(앞 강세).",
+    linking: "per_cent → [퍼센트], for_example → [포리그잼플], in_addition → [이너디션]. 숫자 사이는 이어 말하지 않고 분명하게: two | thousand | five hundred.",
+    intonation: "나열은 항목마다 올리고(↗) 마지막에서 내립니다(↘): cleaner air ↗, safer streets ↗ and a stronger economy ↘. 문단의 마지막 문장은 확실히 내려서 끝났음을 알립니다. 인용문은 살짝 높은 음으로 시작합니다.",
+    examples: [
+      { word: "15%", ipa: "/ˌfɪfˈtiːn pəˈsent/", ko: "15퍼센트" },
+      { word: "50%", ipa: "/ˈfɪfti pəˈsent/", ko: "50퍼센트" },
+      { word: "1999", ipa: "/ˌnaɪntiːn ˌnaɪnti ˈnaɪn/", ko: "1999년" },
+      { word: "2015", ipa: "/ˌtwenti fɪfˈtiːn/", ko: "2015년" },
+      { word: "2,500", ipa: "/tuː ˈθaʊznd faɪv ˈhʌndrəd/", ko: "2,500" },
+      { word: "e.g.", ipa: "/fər ɪɡˈzɑːmpl/", ko: "예를 들어 (for example)" },
+      { word: "i.e.", ipa: "/ðæt ˈɪz/", ko: "즉 (that is)" },
+      { word: "etc.", ipa: "/et ˈsetərə/", ko: "기타 등등" },
+      { word: "et al.", ipa: "/et ˈæl/", ko: "외 (공동 저자)" },
+      { word: "approximately", ipa: "/əˈprɒksɪmətli/", ko: "대략" },
+      { word: "analyse", ipa: "/ˈænəlaɪz/", ko: "분석하다" },
+      { word: "statistics", ipa: "/stəˈtɪstɪks/", ko: "통계" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
