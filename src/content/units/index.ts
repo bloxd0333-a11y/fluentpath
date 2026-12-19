@@ -31,5 +31,6 @@ import { c2u7 } from "./c2-u7";
 import { c2u8 } from "./c2-u8";
 import { c2u9 } from "./c2-u9";
 import { c2u10 } from "./c2-u10";
+import { c2u11 } from "./c2-u11";
 
-export const units: UnitContent[] = [b2u11, b2u12, b2u13, b2u14, b2u15, b2u16, c1u1, c1u2, c1u3, c1u4, c1u5, c1u6, c1u7, c1u8, c1u9, c1u10, c1u11, c1u12, c1u13, c1u14, c1u15, c1u16, c2u1, c2u2, c2u3, c2u4, c2u5, c2u6, c2u7, c2u8, c2u9, c2u10];
+export const units: UnitContent[] = [b2u11, b2u12, b2u13, b2u14, b2u15, b2u16, c1u1, c1u2, c1u3, c1u4, c1u5, c1u6, c1u7, c1u8, c1u9, c1u10, c1u11, c1u12, c1u13, c1u14, c1u15, c1u16, c2u1, c2u2, c2u3, c2u4, c2u5, c2u6, c2u7, c2u8, c2u9, c2u10, c2u11];
