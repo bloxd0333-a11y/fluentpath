@@ -6876,5 +6876,65 @@ export const vocabulary: VocabEntry[] = [
     mistake: "vacation(휴가)과 혼동하지 마세요.",
     usage: "형용사 vocational = 직업의 (vocational training).",
   },
+  {
+    id: "headline", word: "headline", ko: "(기사의) 헤드라인, 표제", ipa: "/ˈhedlaɪn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The story made headlines around the world.", ko: "그 이야기는 전 세계의 헤드라인을 장식했다." },
+      { en: "Don't judge an article by its headline.", ko: "헤드라인만 보고 기사를 판단하지 마라." },
+    ],
+    synonyms: ["title", "heading"], antonyms: [], collocations: ["make (the) headlines", "hit the headlines", "front-page headline"],
+    mistake: "make headlines = 크게 보도되다 (관사 없이 복수).",
+    usage: "헤드라인은 짧게 쓰기 위해 관사와 be동사를 자주 생략합니다.",
+  },
+  {
+    id: "coverage", word: "coverage", ko: "보도, 취재", ipa: "/ˈkʌvərɪdʒ/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The election received a lot of media coverage.", ko: "선거는 언론의 보도를 많이 받았다." },
+      { en: "The channel has live coverage of the match.", ko: "그 채널은 경기를 생중계한다." },
+    ],
+    synonyms: ["reporting", "news"], antonyms: [], collocations: ["media coverage", "live coverage", "extensive coverage"],
+    mistake: "불가산 명사: a coverage ✗. 동사 cover = 보도하다.",
+    usage: "보험의 '보장 범위', 휴대폰의 '수신 범위'라는 뜻도 있습니다.",
+  },
+  {
+    id: "bias", word: "bias", ko: "편향, 편견", ipa: "/ˈbaɪəs/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Some viewers accused the channel of political bias.", ko: "일부 시청자들은 그 채널이 정치적으로 편향되었다고 비난했다." },
+      { en: "Good journalists try to avoid bias.", ko: "좋은 기자는 편향을 피하려고 노력한다." },
+    ],
+    synonyms: ["prejudice", "partiality"], antonyms: ["neutrality", "objectivity"], collocations: ["political bias", "bias against / towards", "media bias"],
+    mistake: "형용사 biased = 편향된 (a biased report).",
+    usage: "bias against + 대상 (~에 불리한 편견).",
+  },
+  {
+    id: "breaking-news", word: "breaking news", ko: "속보", ipa: "/ˌbreɪkɪŋ ˈnjuːz/", pos: "noun", level: "B2",
+    examples: [
+      { en: "We interrupt this programme for some breaking news.", ko: "속보를 전해 드리기 위해 방송을 잠시 중단합니다." },
+      { en: "Breaking news often contains mistakes.", ko: "속보에는 종종 오류가 있다." },
+    ],
+    synonyms: ["latest news", "news flash"], antonyms: [], collocations: ["breaking news story", "breaking news alert"],
+    mistake: "news는 단수 취급, 불가산: a news ✗, a piece of news ✓.",
+    usage: "지금 막 일어나고 있는 사건의 보도.",
+  },
+  {
+    id: "tabloid", word: "tabloid", ko: "타블로이드 신문, 대중지", ipa: "/ˈtæblɔɪd/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The tabloids are full of celebrity gossip.", ko: "타블로이드 신문은 연예인 가십으로 가득하다." },
+      { en: "It was a typical tabloid headline.", ko: "전형적인 타블로이드식 헤드라인이었다." },
+    ],
+    synonyms: ["popular newspaper"], antonyms: ["broadsheet", "quality newspaper"], collocations: ["tabloid press", "tabloid journalism", "tabloid headline"],
+    mistake: "영국에서는 tabloid ↔ broadsheet(정론지)로 대비.",
+    usage: "작은 판형, 자극적인 헤드라인, 연예·스캔들 위주의 신문.",
+  },
+  {
+    id: "correspondent", word: "correspondent", ko: "특파원, (분야 담당) 기자", ipa: "/ˌkɒrəˈspɒndənt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Our Asia correspondent reports from Tokyo.", ko: "우리 아시아 특파원이 도쿄에서 전해 드립니다." },
+      { en: "She works as a science correspondent.", ko: "그녀는 과학 담당 기자로 일한다." },
+    ],
+    synonyms: ["reporter", "journalist"], antonyms: [], collocations: ["foreign correspondent", "political correspondent", "war correspondent"],
+    mistake: "철자 corre-spond-ent. 강세는 SPON.",
+    usage: "특정 지역이나 분야를 담당하는 기자.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
