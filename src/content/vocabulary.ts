@@ -5316,5 +5316,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "upgrade A to B: upgrade us to a better room.",
     usage: "소프트웨어 업그레이드에도 씁니다.",
   },
+  {
+    id: "schedule", word: "schedule", ko: "일정; 일정을 잡다", ipa: "/ˈskedʒuːl/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "My schedule is very busy this week.", ko: "이번 주 내 일정이 아주 바쁘다." },
+      { en: "The meeting is scheduled for 3 p.m.", ko: "회의는 오후 3시로 잡혀 있다." },
+    ],
+    synonyms: ["timetable", "plan"], antonyms: [], collocations: ["a busy schedule", "on schedule", "behind schedule", "be scheduled for …"],
+    mistake: "미국 [스케줄], 영국 [셰듈] 둘 다 맞습니다.",
+    usage: "on schedule = 예정대로, behind schedule = 예정보다 늦게.",
+  },
+  {
+    id: "postpone", word: "postpone", ko: "연기하다, 미루다", ipa: "/poʊstˈpoʊn/", pos: "verb", level: "B1",
+    examples: [
+      { en: "The match was postponed because of the rain.", ko: "비 때문에 경기가 연기되었다." },
+      { en: "Can we postpone the meeting until Friday?", ko: "회의를 금요일로 미룰 수 있을까요?" },
+    ],
+    synonyms: ["put off", "delay"], antonyms: ["bring forward"], collocations: ["postpone until / to …", "postpone a meeting"],
+    mistake: "postpone + -ing: postpone to go(✗) → postpone going.",
+    usage: "put off는 구어적인 같은 뜻.",
+  },
+  {
+    id: "cancel", word: "cancel", ko: "취소하다", ipa: "/ˈkænsəl/", pos: "verb", level: "B1",
+    examples: [
+      { en: "My flight was cancelled.", ko: "내 비행기가 결항되었다." },
+      { en: "I had to cancel my dentist appointment.", ko: "치과 예약을 취소해야 했다." },
+    ],
+    synonyms: ["call off"], antonyms: ["confirm", "book"], collocations: ["cancel a booking", "cancel an order", "be cancelled"],
+    mistake: "영국 cancelled, 미국 canceled.",
+    usage: "명사 cancellation.",
+  },
+  {
+    id: "confirm", word: "confirm", ko: "확인하다, 확정하다", ipa: "/kənˈfɜːrm/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Could you confirm the time of the meeting?", ko: "회의 시간을 확인해 주시겠어요?" },
+      { en: "I'm writing to confirm my booking.", ko: "예약을 확정하려고 메일 드립니다." },
+    ],
+    synonyms: ["check", "verify"], antonyms: ["cancel"], collocations: ["confirm a booking", "confirm the details", "confirm by email"],
+    mistake: "check는 '확인해 보다', confirm은 '맞다고 확정하다'.",
+    usage: "명사 confirmation (확인 메일 = confirmation email).",
+  },
+  {
+    id: "agenda", word: "agenda", ko: "안건, 의제", ipa: "/əˈdʒendə/", pos: "noun", level: "B1",
+    examples: [
+      { en: "What's on the agenda for today's meeting?", ko: "오늘 회의 안건은 뭐예요?" },
+      { en: "I'll send you the agenda before the meeting.", ko: "회의 전에 안건을 보내 드릴게요." },
+    ],
+    synonyms: ["schedule", "programme"], antonyms: [], collocations: ["on the agenda", "set the agenda", "the first item on the agenda"],
+    mistake: "'다이어리(일정표)'의 뜻이 아니라 회의 안건 목록.",
+    usage: "hidden agenda = 숨은 의도.",
+  },
+  {
+    id: "reschedule", word: "reschedule", ko: "일정을 다시 잡다", ipa: "/ˌriːˈskedʒuːl/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Could we reschedule our call for next week?", ko: "통화를 다음 주로 다시 잡을 수 있을까요?" },
+      { en: "The interview has been rescheduled to Monday.", ko: "면접이 월요일로 변경되었다." },
+    ],
+    synonyms: ["move", "change the date"], antonyms: [], collocations: ["reschedule a meeting", "reschedule for / to …"],
+    mistake: "re- = 다시. postpone(미루기)과 달리 앞당길 수도 있습니다.",
+    usage: "move the meeting to … 도 같은 의미로 자주 씁니다.",
+  },
+  {
+    id: "conference", word: "conference", ko: "학회, 회의", ipa: "/ˈkɑːnfərəns/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I'm going to a conference in Singapore next month.", ko: "다음 달 싱가포르 학회에 간다." },
+      { en: "She's giving a talk at the conference.", ko: "그녀는 그 학회에서 발표한다." },
+    ],
+    synonyms: ["convention", "meeting"], antonyms: [], collocations: ["attend a conference", "a conference call", "at a conference"],
+    mistake: "강세: CON-fer-ence.",
+    usage: "conference call = 전화(화상) 회의.",
+  },
+  {
+    id: "itinerary", word: "itinerary", ko: "여행 일정표", ipa: "/aɪˈtɪnəreri/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I've emailed you the itinerary for the business trip.", ko: "출장 일정표를 이메일로 보냈어요." },
+      { en: "Our itinerary includes three cities in five days.", ko: "우리 일정은 5일 동안 세 도시를 포함한다." },
+    ],
+    synonyms: ["travel plan", "schedule"], antonyms: [], collocations: ["a detailed itinerary", "travel itinerary"],
+    mistake: "발음: [아이티너레리], 강세는 둘째 음절.",
+    usage: "항공권 예약 확인서도 itinerary라고 부릅니다.",
+  },
+  {
+    id: "accommodation", word: "accommodation", ko: "숙소", ipa: "/əˌkɑːməˈdeɪʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The company will pay for your accommodation.", ko: "회사가 숙박비를 부담할 것이다." },
+      { en: "It's hard to find cheap accommodation in summer.", ko: "여름에는 싼 숙소를 찾기 어렵다." },
+    ],
+    synonyms: ["lodging", "place to stay"], antonyms: [], collocations: ["book accommodation", "cheap accommodation", "accommodation costs"],
+    mistake: "철자: c 두 개, m 두 개. 영국에서는 셀 수 없는 명사.",
+    usage: "미국에서는 accommodations(복수)도 씁니다.",
+  },
+  {
+    id: "client", word: "client", ko: "고객, 의뢰인", ipa: "/ˈklaɪənt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I'm meeting an important client on Thursday.", ko: "목요일에 중요한 고객을 만난다." },
+      { en: "Our clients are mostly small businesses.", ko: "우리 고객은 대부분 소규모 사업체다." },
+    ],
+    synonyms: ["customer"], antonyms: [], collocations: ["meet a client", "a new client", "client meeting"],
+    mistake: "customer는 가게 손님, client는 전문 서비스(법률, 디자인 등)의 고객.",
+    usage: "발음: [클라이언트].",
+  },
+  {
+    id: "business-trip", word: "business trip", ko: "출장", ipa: "/ˈbɪznəs ˌtrɪp/", pos: "noun", level: "B1",
+    examples: [
+      { en: "My dad is away on a business trip this week.", ko: "아빠는 이번 주에 출장 중이시다." },
+      { en: "I'm going on a business trip to Tokyo.", ko: "도쿄로 출장을 간다." },
+    ],
+    synonyms: ["work trip"], antonyms: ["holiday", "vacation"], collocations: ["go on a business trip", "be on a business trip"],
+    mistake: "'출장 가다'는 go on a business trip (go to a business trip ✗).",
+    usage: "travel for work도 같은 뜻.",
+  },
+  {
+    id: "jet-lag", word: "jet lag", ko: "시차증", ipa: "/ˈdʒet ˌlæɡ/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I always get terrible jet lag after flying to New York.", ko: "뉴욕에 갔다 오면 늘 시차 적응이 힘들다." },
+      { en: "It took me three days to get over the jet lag.", ko: "시차증을 극복하는 데 사흘이 걸렸다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["have / get jet lag", "get over jet lag", "jet-lagged"],
+    mistake: "셀 수 없는 명사: a jet lag(✗).",
+    usage: "형용사 jet-lagged = 시차로 피곤한.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

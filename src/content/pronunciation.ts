@@ -1457,6 +1457,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "No, not at all.", ipa: "/noʊ nɑːt ət ˈɔːl/", ko: "전혀요 (괜찮아요)" },
     ],
   },
+  {
+    id: "dates-times-stress",
+    level: "B1",
+    title: "Stress in dates and times",
+    titleKo: "날짜·시간 강세 (the THIRteenth of MAY)",
+    sounds: [
+      { symbol: "/ðə ˈθɜːrd əv/", label: "the third of: the와 of는 약하게 [더 써드 어브]" },
+      { symbol: "/ˌθɜːrˈtiːn/ vs /ˈθɜːrti/", label: "thirteen(뒤 강세) vs thirty(앞 강세)" },
+      { symbol: "/ˈhæf pæst/", label: "half past ten: past는 약하게" },
+      { symbol: "/ət/ /ɑn/", label: "at, on: 시간·날짜 앞 전치사는 약형" },
+    ],
+    mouth:
+      "날짜와 시간에서 숫자는 또렷하게, 전치사와 관사는 약하게 말합니다. thirteen은 둘째 음절 -teen을 길게 /tiːn/, thirty는 첫음절을 강하게 하고 -ty는 짧은 /ti/ 또는 미국식으로 [써디]처럼 됩니다. 서수의 th(/θ/)는 혀끝을 윗니 사이에 살짝 내밀고 바람을 내보내는 소리입니다: fifth, sixth, twelfth.",
+    voicing: "of는 약형에서 /əv/, 빠르면 /ə/까지 줄어듭니다: the fifth of June → [더 핍써 준]. at은 /ət/로, 뒤에 모음이 오면 t가 연음됩니다: at eight → [어테잇].",
+    koreanDifficulty:
+      "한국어 화자는 날짜를 말할 때 모든 단어를 같은 힘으로 말해서 핵심 숫자가 묻히거나, thirteen과 thirty를 구별하지 못해 회의 시간이 틀리는 실수가 생깁니다. 또 서수의 th 발음을 [쓰]나 [스]로 대체해 fifth를 [피프스]처럼 말하면 알아듣기 어렵습니다. 전화로 일정을 잡을 때는 숫자를 확인하는 습관이 필요합니다: 'Was that one-three or three-zero?'",
+    stress: "가장 중요한 정보에 가장 강한 강세: on the TWELFTH of MAY / at half past TEN. 정보를 정정할 때는 바뀐 부분만 강하게: Not Tuesday – THURSday! / Not thirTEEN – THIRty!",
+    linking: "at_eight → [어테잇], on_April → [어네이프릴], third_of → [써더브], half_past → [해프패스트], in_August → [이노거스트].",
+    intonation: "날짜·시간을 확인할 때는 끝을 올려 질문합니다: On the FIFteenth ↗? 일정을 안내할 때는 정보 단위마다 살짝 쉬고 마지막에 내립니다: The meeting is on MONday ↗ | at ten THIRty ↗ | in room FIVE ↘.",
+    examples: [
+      { word: "thirteen", ipa: "/ˌθɜːrˈtiːn/", ko: "13 (뒤 강세)" },
+      { word: "thirty", ipa: "/ˈθɜːrti/", ko: "30 (앞 강세)" },
+      { word: "the fifth of June", ipa: "/ðə ˈfɪfθ əv ˈdʒuːn/", ko: "6월 5일" },
+      { word: "the twelfth", ipa: "/ðə ˈtwelfθ/", ko: "12일" },
+      { word: "half past ten", ipa: "/ˈhæf pæst ˈten/", ko: "10시 반" },
+      { word: "quarter to nine", ipa: "/ˈkwɔːrtər tə ˈnaɪn/", ko: "9시 15분 전" },
+      { word: "at eight thirty", ipa: "/ət ˈeɪt ˈθɜːrti/", ko: "8시 30분에" },
+      { word: "on Thursday the third", ipa: "/ɑn ˈθɜːrzdeɪ ðə ˈθɜːrd/", ko: "3일 목요일에" },
+      { word: "The train leaves at 7:15.", ipa: "/ðə ˈtreɪn ˈliːvz ət ˌsevən fɪfˈtiːn/", ko: "기차는 7시 15분에 출발한다" },
+      { word: "I'm meeting him on the 14th.", ipa: "/aɪm ˈmiːtɪŋ ɪm ɑn ðə ˌfɔːrˈtiːnθ/", ko: "14일에 그를 만난다" },
+      { word: "Not Tuesday – Thursday!", ipa: "/nɑt ˈtuːzdeɪ ˈθɜːrzdeɪ/", ko: "화요일 말고 목요일! (정정 강세)" },
+      { word: "2026", ipa: "/ˌtwenti ˌtwenti ˈsɪks/", ko: "2026년 (twenty twenty-six)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

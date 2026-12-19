@@ -6260,6 +6260,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "Would you mind는 -ing / if I + 과거와 쓰고, 수락할 때는 No로 대답합니다.",
     },
   },
+  {
+    id: "present-tenses-future",
+    level: "B1",
+    title: "Present tenses for the future",
+    titleKo: "미래를 나타내는 현재시제 (일정표 vs 약속)",
+    concept:
+      "영어는 미래를 말할 때 will과 be going to 외에도 현재시제를 자주 씁니다. 현재진행형(be + -ing)은 이미 정해진 개인적인 약속이나 일정에 씁니다: I'm meeting the client on Friday.(금요일에 고객을 만나기로 되어 있다) 현재시제(동사원형/-s)는 시간표, 운행표, 공식 일정처럼 정해진 시간에 맞춰 일어나는 일에 씁니다: The train leaves at 7:15.(기차는 7시 15분에 출발한다) The conference starts on Monday. A2에서 배운 현재진행형 미래를 넘어, 이 단원에서는 개인 약속(진행형)과 공식 시간표(현재)를 구별하고, will·going to와 어떻게 다른지 비교합니다.",
+    structure: {
+      formulas: [
+        "개인 약속·일정: be + -ing (We're flying to Tokyo on Monday.)",
+        "시간표·공식 일정: 현재시제 (The flight leaves at 9:40.)",
+        "결정·의도: be going to (I'm going to ask for a raise.)",
+        "즉석 결정·예측: will (I'll call you back.)",
+      ],
+      parts: [
+        { label: "be + -ing", ko: "사람이 정한 약속 (상대·시간·장소가 정해짐)" },
+        { label: "현재시제", ko: "시간표, 프로그램, 운행 일정" },
+        { label: "시간 표현", ko: "tomorrow, on Friday, next week, at 3 p.m." },
+        { label: "질문", ko: "What are you doing this weekend? / What time does it start?" },
+      ],
+      wordOrder: "미래를 나타내는 현재시제에는 반드시 미래의 시간 표현이 함께 오거나 문맥상 미래임이 분명해야 합니다: I'm seeing Jisu tomorrow. / The shop opens at 10 tomorrow.",
+    },
+    explanation: [
+      {
+        heading: "약속은 현재진행형",
+        body:
+          "달력이나 다이어리에 적어 둔 일, 다른 사람과 이미 약속한 일은 현재진행형으로 말하는 것이 가장 자연스럽습니다. 'I'm having lunch with my boss tomorrow.' 'We're getting married in June.' 'What are you doing on Saturday?'(토요일에 뭐 해? = 약속 있어?) 이 질문에 'I will meet my friends'라고 대답하면 지금 막 결정한 것처럼 들립니다. 'I'm meeting some friends.'라고 해야 이미 정해진 계획으로 들립니다.",
+      },
+      {
+        heading: "시간표는 현재시제",
+        body:
+          "기차, 비행기, 버스 운행 시간, 수업 시간표, 영화 상영 시간, 회의나 행사의 공식 일정은 현재시제로 말합니다. 개인의 의지와 상관없이 정해진 시간에 일어나는 일이기 때문입니다. 'The film starts at 8:30.' 'My flight lands at 6 a.m.' 'The museum opens at 10 tomorrow.' 'When does the next bus leave?' 한국어 화자는 'The train will leave at 7'이라고 하기 쉬운데, 틀리지는 않지만 시간표를 말할 때는 현재시제가 훨씬 자연스럽습니다.",
+      },
+      {
+        heading: "going to와 will과의 차이",
+        body:
+          "be going to는 이미 마음먹은 의도에 초점이 있습니다: 'I'm going to learn Spanish next year.'(결심) 현재진행형은 날짜, 장소, 상대가 정해진 구체적인 약속에 초점이 있습니다: 'I'm starting a Spanish class on Monday.'(이미 등록함) will은 말하는 순간 결정한 일이나 예측, 제안, 약속에 씁니다: 'It's raining. I'll take an umbrella.' 실제로는 going to와 현재진행형이 겹치는 경우가 많지만, '구체적으로 정해졌는가'를 기준으로 고르면 됩니다.",
+      },
+      {
+        heading: "업무 일정에서 자주 쓰는 패턴",
+        body:
+          "업무 상황에서는 두 형태를 섞어서 일정을 설명합니다. 'I'm flying to Singapore on Tuesday. The conference starts on Wednesday at 9, and I'm meeting the client on Thursday. My flight back leaves at 6 p.m. on Friday.' 개인 일정(flying, meeting)은 진행형, 공식 일정(starts, leaves)은 현재시제입니다. 이렇게 구별해서 쓰면 일정 안내 메일이나 회의 조율에서 훨씬 전문적으로 들립니다.",
+      },
+    ],
+    examples: [
+      { en: "I'm meeting the client on Friday.", ko: "금요일에 고객을 만나기로 했다.", note: "개인 약속." },
+      { en: "The train leaves at 7:15 tomorrow morning.", ko: "기차는 내일 아침 7시 15분에 출발한다.", note: "시간표." },
+      { en: "What are you doing this weekend?", ko: "이번 주말에 뭐 해?", note: "약속을 묻는 질문." },
+      { en: "The conference starts on Monday and finishes on Wednesday.", ko: "학회는 월요일에 시작해서 수요일에 끝난다.", note: "공식 일정." },
+      { en: "We're flying to Jeju next Saturday.", ko: "우리는 다음 주 토요일에 제주로 간다.", note: "예약된 계획." },
+      { en: "What time does the meeting start?", ko: "회의가 몇 시에 시작해?", note: "일정 질문 = 현재시제." },
+    ],
+    mistakes: [
+      { wrong: "I meet my dentist tomorrow at 3.", right: "I'm seeing my dentist tomorrow at 3.", why: "개인 약속은 현재진행형." },
+      { wrong: "The flight is leaving at 9:40 according to the timetable.", right: "The flight leaves at 9:40.", why: "시간표는 현재시제가 자연스러움." },
+      { wrong: "What do you do tonight?", right: "What are you doing tonight?", why: "현재시제는 직업·습관을 묻는 질문이 됩니다." },
+      { wrong: "I will have dinner with Jin tonight. We booked a table last week.", right: "I'm having dinner with Jin tonight.", why: "이미 예약한 약속 → 현재진행형." },
+    ],
+    comparison: {
+      title: "미래 표현 고르기",
+      headers: ["형태", "언제 쓰나"],
+      rows: [
+        { a: "I'm meeting Jin at 6. (be + -ing)", b: "이미 정한 개인 약속" },
+        { a: "The film starts at 6. (현재)", b: "시간표, 공식 일정" },
+        { a: "I'm going to call him. / I'll call him.", b: "의도 / 즉석 결정" },
+      ],
+      summary: "약속은 진행형, 시간표는 현재형, 의도는 going to, 즉석 결정은 will입니다.",
+    },
+  },
+  {
+    id: "future-continuous-basics",
+    level: "B1",
+    title: "Future continuous basics",
+    titleKo: "미래진행형 기초 (will be -ing)",
+    concept:
+      "미래진행형(will be + -ing)은 미래의 특정 시점에 진행 중일 동작을 말합니다: This time tomorrow, I'll be flying to London.(내일 이맘때면 런던행 비행기 안에 있을 거야) 또 일정상 자연스럽게 일어날 일을 말하거나, 상대의 계획을 부드럽게 물을 때도 씁니다: Will you be using the car tonight?(오늘 밤에 차 쓸 거야? → 안 쓰면 내가 써도 될까 하는 뜻) 현재진행형이 '지금' 진행 중인 동작이라면, 미래진행형은 '미래의 그 순간'에 진행 중인 동작입니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + will be + -ing (I'll be working at 9 p.m.)",
+        "부정: 주어 + won't be + -ing (I won't be coming to the party.)",
+        "의문: Will + 주어 + be + -ing? (Will you be using the printer?)",
+        "시간 표현: this time tomorrow, at 8 p.m. tonight, next week",
+      ],
+      parts: [
+        { label: "will be", ko: "모든 주어에 동일" },
+        { label: "-ing", ko: "그 시점에 진행 중인 동작" },
+        { label: "this time tomorrow / next week", ko: "미래의 특정 시점" },
+        { label: "Will you be -ing?", ko: "상대 계획을 정중하게 묻기" },
+      ],
+      wordOrder: "축약형: I'll be, you'll be, won't be. 미래의 시점 표현은 문장 앞이나 끝에 둡니다: At 3 p.m. tomorrow, I'll be sitting in an interview.",
+    },
+    explanation: [
+      {
+        heading: "미래의 그 순간, 진행 중",
+        body:
+          "미래진행형은 미래의 어떤 순간을 사진처럼 상상하고, 그때 하고 있을 일을 말합니다. 'Don't call me at 3. I'll be driving.'(3시에는 전화하지 마. 운전 중일 거야) 'This time next week, we'll be lying on a beach in Bali.'(다음 주 이맘때면 발리 해변에 누워 있을 거야) 'At 8 p.m. I'll be having dinner with clients.' 한국어의 '~하고 있을 거야'에 해당합니다. 단순 미래 'I'll drive at 3'은 '3시에 운전을 시작하겠다'는 뜻이라 의미가 다릅니다.",
+      },
+      {
+        heading: "자연스러운 일정의 흐름",
+        body:
+          "미래진행형은 '특별히 결정한 것은 아니지만 일정상 자연스럽게 그렇게 될 일'을 말할 때도 씁니다. 'I'll be seeing Minho at work tomorrow, so I can give him the book.'(내일 회사에서 어차피 민호를 볼 테니 책을 전해 줄게) 'The plane will be landing in ten minutes.'(비행기는 10분 후에 착륙하겠습니다) 기내 방송이나 공지에서 자주 들을 수 있는 표현입니다.",
+      },
+      {
+        heading: "정중하게 계획 묻기",
+        body:
+          "Will you be + -ing?는 상대의 계획을 부드럽게 묻는 표현입니다. 'Will you be using the meeting room this afternoon?'(오후에 회의실 쓰실 건가요?) 이 질문은 '안 쓰시면 제가 써도 될까요?'라는 뜻을 담고 있어서, 'Will you use …?'보다 덜 직접적이고 상대를 압박하지 않습니다. 'Will you be joining us for dinner?'(저녁 식사 함께하실 건가요?)처럼 호텔이나 업무 상황에서도 자주 씁니다.",
+      },
+      {
+        heading: "상태 동사와 미래진행형",
+        body:
+          "다른 진행형처럼 know, like, believe, own 같은 상태 동사는 미래진행형으로 쓰지 않습니다. 'This time next year, I'll be knowing more English.'(✗) → 'I'll know more English.' 또 미래진행형은 동작이 '진행 중'이라는 그림이 있어야 하므로, 순간적으로 끝나는 동작(arrive, start)보다는 지속되는 동작(work, travel, study, wait)과 더 자연스럽게 어울립니다.",
+      },
+    ],
+    examples: [
+      { en: "This time tomorrow, I'll be flying to London.", ko: "내일 이맘때면 런던으로 가는 비행기 안에 있을 거야.", note: "미래의 순간." },
+      { en: "Don't call at 3. I'll be driving.", ko: "3시에 전화하지 마. 운전 중일 거야.", note: "그때 진행 중." },
+      { en: "Will you be using the car tonight?", ko: "오늘 밤 차 쓸 거야?", note: "정중한 계획 질문." },
+      { en: "We'll be landing in about twenty minutes.", ko: "약 20분 후 착륙하겠습니다.", note: "기내 방송." },
+      { en: "I won't be coming to the meeting tomorrow.", ko: "내일 회의에 못 갈 것 같아.", note: "부정." },
+      { en: "At 9 a.m. on Monday, she'll be giving a presentation.", ko: "월요일 오전 9시에 그녀는 발표하고 있을 것이다.", note: "특정 시점." },
+    ],
+    mistakes: [
+      { wrong: "This time tomorrow I will fly to Paris.", right: "This time tomorrow I'll be flying to Paris.", why: "그 순간 진행 중 → will be -ing." },
+      { wrong: "I'll be work late tonight.", right: "I'll be working late tonight.", why: "be 뒤에는 -ing." },
+      { wrong: "Will you be use the printer?", right: "Will you be using the printer?", why: "Will + 주어 + be + -ing." },
+      { wrong: "Next year I'll be knowing the answer.", right: "Next year I'll know the answer.", why: "상태 동사는 진행형 ✗." },
+    ],
+    comparison: {
+      title: "will vs will be -ing",
+      headers: ["will + 동사원형", "will be + -ing"],
+      rows: [
+        { a: "I'll call you at 8. (8시에 전화를 걸겠다)", b: "I'll be cooking at 8. (8시에는 요리하는 중)" },
+        { a: "Will you use the car? (직접적)", b: "Will you be using the car? (부드러움)" },
+        { a: "The plane will land soon.", b: "The plane will be landing shortly. (안내 방송)" },
+      ],
+      summary: "미래의 특정 순간에 진행 중인 동작, 또는 상대 계획을 부드럽게 물을 때 will be + -ing를 씁니다.",
+    },
+  },
+  {
+    id: "was-going-to",
+    level: "B1",
+    title: "Future in the past: was going to",
+    titleKo: "was going to (~하려고 했는데)",
+    concept:
+      "was / were going to + 동사원형은 과거에 계획하거나 의도했지만 실제로는 일어나지 않은 일을 말합니다: I was going to call you, but my phone died.(전화하려고 했는데 폰이 꺼졌어) 한국어의 '~하려고 했는데', '~할 생각이었는데'에 정확히 해당합니다. 계획이 바뀌었거나 취소되었을 때, 약속을 못 지킨 것을 사과할 때, 일정 변경을 설명할 때 매우 자주 씁니다. 보통 뒤에 but + 이유가 이어집니다.",
+    structure: {
+      formulas: [
+        "주어 + was / were going to + 동사원형, but …",
+        "I was going to + 동사원형 (I was going to email you.)",
+        "부정: wasn't going to (I wasn't going to come, but …)",
+        "비슷한 표현: was planning to / was thinking of -ing / was supposed to",
+      ],
+      parts: [
+        { label: "was / were", ko: "주어에 따라 (I/he/she → was, you/we/they → were)" },
+        { label: "going to + 동사원형", ko: "과거의 계획·의도" },
+        { label: "but + 이유", ko: "계획이 실현되지 않은 이유" },
+        { label: "was supposed to", ko: "하기로 되어 있었는데 (의무·약속)" },
+      ],
+      wordOrder: "대화에서는 but 이하를 생략하기도 합니다: 'Did you call her?' – 'I was going to …'(하려고 했는데…) 말끝을 흐리면 '아직 못 했다'는 뜻이 전달됩니다.",
+    },
+    explanation: [
+      {
+        heading: "실현되지 않은 계획",
+        body:
+          "was going to는 과거의 어떤 시점에 '앞으로 할 계획'이었던 일을 말합니다. 대부분 그 계획이 실현되지 않았다는 뉘앙스를 담습니다. 'We were going to have a picnic, but it rained.'(소풍 가려고 했는데 비가 왔다) 'I was going to buy that jacket, but it was sold out.' 한국어 화자는 이 상황에서 'I wanted to …'나 'I planned to …'를 쓰는 경우가 많은데, 둘 다 틀리지 않지만 원어민은 일상 대화에서 was going to를 훨씬 많이 씁니다.",
+      },
+      {
+        heading: "사과와 변명에 유용하다",
+        body:
+          "약속을 지키지 못했을 때 was going to는 '의도는 있었다'는 것을 보여 주어 부드러운 사과가 됩니다. 'Sorry, I was going to reply to your email, but I got really busy.'(답장하려고 했는데 너무 바빴어, 미안) 'I was going to tell you, I promise!'(말하려고 했어, 진짜야!) 이유를 덧붙이면 더 자연스럽습니다. 단, 너무 자주 쓰면 변명처럼 들릴 수 있습니다.",
+      },
+      {
+        heading: "일정 변경 설명하기",
+        body:
+          "업무에서는 원래 계획과 바뀐 계획을 설명할 때 was going to를 씁니다. 'The meeting was going to be on Monday, but we've moved it to Tuesday.'(회의는 월요일이었는데 화요일로 옮겼습니다) 'I was going to fly on Friday, but my flight was cancelled, so I'm leaving on Saturday instead.' 원래 계획(was going to) → 변화(but) → 새 계획(현재진행형 / will) 순서로 말하면 명확합니다.",
+      },
+      {
+        heading: "was supposed to와의 차이",
+        body:
+          "was supposed to는 '~하기로 되어 있었다'로, 규칙·약속·다른 사람의 기대 때문에 해야 했던 일을 말합니다. 'I was supposed to finish the report yesterday.'(어제 보고서를 끝냈어야 했는데) 'The train was supposed to arrive at 5.'(기차가 5시에 도착하기로 되어 있었다) was going to는 내 계획·의도, was supposed to는 정해진 일정·의무라는 차이가 있습니다. 둘 다 '실제로는 그렇게 되지 않았다'는 뉘앙스를 공유합니다.",
+      },
+    ],
+    examples: [
+      { en: "I was going to call you, but my phone died.", ko: "전화하려고 했는데 폰이 꺼졌어.", note: "실현되지 않은 계획." },
+      { en: "We were going to go camping, but it rained.", ko: "캠핑 가려고 했는데 비가 왔다.", note: "we → were." },
+      { en: "Sorry, I was going to reply, but I forgot.", ko: "미안, 답장하려고 했는데 잊어버렸어.", note: "사과." },
+      { en: "The meeting was going to be on Monday, but it's been moved.", ko: "회의는 월요일이었는데 옮겨졌어요.", note: "일정 변경." },
+      { en: "I wasn't going to come, but Jisu persuaded me.", ko: "안 오려고 했는데 지수가 설득했어.", note: "부정." },
+      { en: "The bus was supposed to come at 8.", ko: "버스가 8시에 오기로 되어 있었다.", note: "정해진 일정." },
+    ],
+    mistakes: [
+      { wrong: "I was going to called you.", right: "I was going to call you.", why: "going to 뒤에는 동사원형." },
+      { wrong: "They was going to come.", right: "They were going to come.", why: "they → were." },
+      { wrong: "I am going to call you yesterday, but I forgot.", right: "I was going to call you yesterday, but I forgot.", why: "과거의 계획 → was." },
+      { wrong: "I was going to the meeting, but I was sick. (참석하려 했다는 뜻으로)", right: "I was going to go to the meeting, but I was sick.", why: "계획의 의미는 going to + 동사원형 (go 필요)." },
+    ],
+    comparison: {
+      title: "was going to vs was supposed to",
+      headers: ["was going to (내 계획·의도)", "was supposed to (정해진 일·의무)"],
+      rows: [
+        { a: "I was going to cook, but I was too tired.", b: "I was supposed to cook, but I forgot. (내 차례였는데)" },
+        { a: "We were going to meet at 6.", b: "We were supposed to meet at 6. (약속 시간이었는데)" },
+        { a: "의도가 바뀜", b: "약속·규칙을 못 지킴" },
+      ],
+      summary: "둘 다 실현되지 않은 과거의 계획이지만, was going to는 의도, was supposed to는 의무·약속에 초점이 있습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
