@@ -133,7 +133,7 @@ export const c1u5: UnitContent = {
         {
           id: `${U}-l3-e2`, type: "speak", mode: "repeat", tags: ["pron:academic-word-stress", "speaking"],
           target: "The methodology was comprehensive and the analysis was coherent.",
-          feedback: fb("methoDOLogy, comPREHENsive, aNALysis, coHERent.", "the methoDOLogy was compreHENsive | and the aNALysis was coHERent", "-ology → 앞 음절.", "biOLogy", "생물학"),
+          feedback: fb("methoDOLogy, compreHENsive, aNALysis, coHERent.", "the methoDOLogy was compreHENsive | and the aNALysis was coHERent", "-ology → 앞 음절.", "biOLogy", "생물학"),
         },
         {
           id: `${U}-l3-e3`, type: "listen", mode: "choose", tags: ["pron:academic-word-stress", "listening"],
@@ -806,7 +806,7 @@ export const c1u5: UnitContent = {
       koreanDifficulty:
         "한국어 화자는 긴 단어의 모든 음절을 같은 세기로 발음하는 경향이 있어 hypothesis를 [하이포테시스]처럼 평평하게 읽습니다. 또 파생어에서 강세가 이동하는 것(PHOtograph → phoTOGraphy)을 놓쳐 원래 단어의 강세를 그대로 유지하기 쉽습니다. 접미사 규칙을 알면 처음 보는 학술 어휘도 강세를 예측할 수 있습니다.",
       stress:
-        "-ic, -ical, -ity, -tion, -sion, -ial, -ian은 바로 앞 음절에 강세: ecoNOMic, poLITical, possiBILity, deciSION, esSENtial. -ology, -ography, -onomy는 o 음절에: bIOLogy → biOLogy, geOGraphy, eCONomy. -ate로 끝나는 3음절 이상 동사는 끝에서 세 번째: DEMonstrate, ILlustrate. 명사·동사 쌍은 강세가 다를 수 있습니다: an ATtribute / to atTRIBute.",
+        "-ic, -ical, -ity, -tion, -sion, -ial, -ian은 바로 앞 음절에 강세: ecoNOMic, poLITical, possiBILity, deciSION, esSENtial. -ology, -ography, -onomy는 o 음절에: biOLogy, geOGraphy, eCONomy. -ate로 끝나는 3음절 이상 동사는 끝에서 세 번째: DEMonstrate, ILlustrate. 명사·동사 쌍은 강세가 다를 수 있습니다: an ATtribute / to atTRIBute.",
       linking:
         "empirical_evidence → [엠피리컬레비던스], academic_integrity → [아카데미킨테그리티], a_comprehensive_analysis → [어컴프리헨시버낼러시스]처럼 연결합니다.",
       intonation:
