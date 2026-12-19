@@ -4056,5 +4056,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "발음은 [이슈] /ˈɪʃuː/, '잇슈'처럼 끊지 않습니다.",
     usage: "problem보다 부드럽고 토론 주제를 말할 때 자주 씁니다: social issues.",
   },
+  {
+    id: "environment", word: "environment", ko: "환경", ipa: "/ɪnˈvaɪrənmənt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We need to protect the environment.", ko: "우리는 환경을 보호해야 한다." },
+      { en: "Plastic is bad for the environment.", ko: "플라스틱은 환경에 해롭다." },
+    ],
+    synonyms: ["nature"], antonyms: [], collocations: ["protect the environment", "harm the environment", "environmentally friendly"],
+    mistake: "자연환경을 말할 때는 보통 the environment (the 필요).",
+    usage: "형용사는 environmental: environmental problems.",
+  },
+  {
+    id: "recycle", word: "recycle", ko: "재활용하다", ipa: "/ˌriːˈsaɪkəl/", pos: "verb", level: "B1",
+    examples: [
+      { en: "We recycle paper, glass and cans.", ko: "우리는 종이, 유리, 캔을 재활용한다." },
+      { en: "This bottle is made from recycled plastic.", ko: "이 병은 재활용 플라스틱으로 만들어졌다." },
+    ],
+    synonyms: ["reuse"], antonyms: ["throw away"], collocations: ["recycle bottles", "recycled paper", "recycling bin"],
+    mistake: "'분리수거'는 recycling / sorting the rubbish라고 합니다.",
+    usage: "명사는 recycling: Recycling is easy here.",
+  },
+  {
+    id: "waste", word: "waste", ko: "쓰레기, 낭비; 낭비하다", ipa: "/weɪst/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "Restaurants produce a lot of food waste.", ko: "식당은 음식물 쓰레기를 많이 만든다." },
+      { en: "Don't waste water.", ko: "물을 낭비하지 마." },
+    ],
+    synonyms: ["rubbish", "trash", "garbage"], antonyms: ["save"], collocations: ["food waste", "a waste of time", "waste money", "reduce waste"],
+    mistake: "waist(허리)와 발음이 같습니다. 철자를 구별하세요.",
+    usage: "It's a waste of time. = 시간 낭비야.",
+  },
+  {
+    id: "plastic", word: "plastic", ko: "플라스틱", ipa: "/ˈplæstɪk/", pos: "noun / adjective", level: "B1",
+    examples: [
+      { en: "Many cafes don't use plastic straws anymore.", ko: "많은 카페가 더 이상 플라스틱 빨대를 쓰지 않는다." },
+      { en: "There's too much plastic in the ocean.", ko: "바다에 플라스틱이 너무 많다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["plastic bag", "single-use plastic", "plastic waste"],
+    mistake: "'비닐봉지'는 plastic bag입니다 (vinyl bag ✗).",
+    usage: "물질로서의 plastic은 셀 수 없는 명사: too much plastic.",
+  },
+  {
+    id: "climate", word: "climate", ko: "기후", ipa: "/ˈklaɪmət/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Climate change is a global problem.", ko: "기후 변화는 세계적인 문제다." },
+      { en: "Korea has a mild climate in spring.", ko: "한국은 봄에 온화한 기후다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["climate change", "a warm climate", "climate crisis"],
+    mistake: "weather는 하루하루의 날씨, climate는 장기적인 기후입니다.",
+    usage: "발음은 [클라이밋] /ˈklaɪmət/, '클라이메이트'가 아닙니다.",
+  },
+  {
+    id: "protect", word: "protect", ko: "보호하다", ipa: "/prəˈtekt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Sunscreen protects your skin.", ko: "선크림은 피부를 보호한다." },
+      { en: "We must protect endangered animals.", ko: "우리는 멸종 위기 동물을 보호해야 한다." },
+    ],
+    synonyms: ["save", "defend"], antonyms: ["harm", "damage"], collocations: ["protect from …", "protect the environment", "protected area"],
+    mistake: "'~로부터 보호하다'는 protect A from B입니다 (protect A of B ✗).",
+    usage: "명사는 protection: environmental protection.",
+  },
+  {
+    id: "cause", word: "cause", ko: "원인; 일으키다", ipa: "/kɔːz/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "Cars cause air pollution.", ko: "자동차는 대기 오염을 일으킨다." },
+      { en: "What was the cause of the fire?", ko: "화재의 원인은 무엇이었나요?" },
+    ],
+    synonyms: ["lead to", "reason"], antonyms: ["effect", "result"], collocations: ["cause problems", "the main cause of …", "cause damage"],
+    mistake: "because(때문에)와 철자·뜻을 혼동하지 마세요.",
+    usage: "cause A to do: The rain caused the river to flood.",
+  },
+  {
+    id: "effect", word: "effect", ko: "영향, 효과, 결과", ipa: "/ɪˈfekt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Plastic has a terrible effect on sea life.", ko: "플라스틱은 해양 생물에 끔찍한 영향을 준다." },
+      { en: "The medicine had no effect.", ko: "그 약은 효과가 없었다." },
+    ],
+    synonyms: ["result", "impact"], antonyms: ["cause"], collocations: ["have an effect on …", "side effects", "a positive/negative effect"],
+    mistake: "effect는 명사, affect는 동사: It affects us. / It has an effect on us.",
+    usage: "cause and effect = 원인과 결과.",
+  },
+  {
+    id: "affect", word: "affect", ko: "영향을 미치다", ipa: "/əˈfekt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Climate change affects everyone.", ko: "기후 변화는 모두에게 영향을 미친다." },
+      { en: "Lack of sleep affects your memory.", ko: "수면 부족은 기억력에 영향을 준다." },
+    ],
+    synonyms: ["influence", "impact"], antonyms: [], collocations: ["seriously affect", "be affected by …", "affect health"],
+    mistake: "affect 뒤에는 on을 쓰지 않습니다: affect the environment (affect on ✗).",
+    usage: "동사 affect = 명사구 have an effect on.",
+  },
+  {
+    id: "risk", word: "risk", ko: "위험, 위험 요소", ipa: "/rɪsk/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "Smoking increases the risk of cancer.", ko: "흡연은 암의 위험을 높인다." },
+      { en: "Don't take any risks.", ko: "위험을 감수하지 마." },
+    ],
+    synonyms: ["danger", "chance"], antonyms: ["safety"], collocations: ["take a risk", "at risk", "the risk of …", "high risk"],
+    mistake: "danger는 위험 자체, risk는 나쁜 일이 일어날 가능성에 가깝습니다.",
+    usage: "be at risk = 위험에 처해 있다: Many species are at risk.",
+  },
+  {
+    id: "prevent", word: "prevent", ko: "막다, 예방하다", ipa: "/prɪˈvent/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Washing your hands prevents illness.", ko: "손을 씻으면 질병을 예방한다." },
+      { en: "The wall prevents the river from flooding.", ko: "그 벽은 강이 범람하는 것을 막는다." },
+    ],
+    synonyms: ["stop", "avoid"], antonyms: ["cause", "allow"], collocations: ["prevent A from -ing", "prevent accidents", "prevent disease"],
+    mistake: "prevent A from -ing: prevent people from driving (prevent people to drive ✗).",
+    usage: "명사는 prevention: Prevention is better than cure.",
+  },
+  {
+    id: "result", word: "result", ko: "결과", ipa: "/rɪˈzʌlt/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "As a result, the air became cleaner.", ko: "그 결과 공기가 깨끗해졌다." },
+      { en: "The results of the test were good.", ko: "시험 결과가 좋았다." },
+    ],
+    synonyms: ["outcome", "consequence"], antonyms: ["cause"], collocations: ["as a result", "the result of …", "result in …"],
+    mistake: "result in은 '~을 낳다', result from은 '~에서 비롯되다'로 방향이 반대입니다.",
+    usage: "As a result, … 는 결과를 연결하는 격식 있는 표현입니다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -4121,6 +4121,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "한 문장 안에서 두 절을 이으면 although, 마침표로 나뉜 두 문장을 이으면 However, 입니다.",
     },
   },
+  {
+    id: "first-conditional",
+    level: "B1",
+    title: "First conditional: If it rains, we'll stay home.",
+    titleKo: "1차 조건문 (현실적인 미래 가정)",
+    concept:
+      "1차 조건문은 앞으로 실제로 일어날 수 있는 상황과 그 결과를 말할 때 씁니다: If we recycle more, we'll reduce waste.(우리가 재활용을 더 하면 쓰레기가 줄 것이다) If you don't hurry, you'll miss the train. 형태는 If + 현재시제, will + 동사원형입니다. 앞에서 배운 제로 조건문(If you heat ice, it melts)이 '항상 참인 사실'이라면, 1차 조건문은 '특정한 미래에 일어날 가능성이 있는 일'입니다. 핵심 규칙은 if절에 미래의 일이라도 will을 쓰지 않는다는 것입니다. 약속, 경고, 협상, 계획을 말할 때 매일 쓰는 가장 실용적인 조건문입니다.",
+    structure: {
+      formulas: [
+        "If + 주어 + 현재시제, 주어 + will + 동사원형",
+        "주어 + will + 동사원형 + if + 주어 + 현재시제",
+        "If + 현재시제, 명령문 (If you see him, tell him.)",
+        "If + 현재시제, can / may / might + 동사원형",
+      ],
+      parts: [
+        { label: "if절", ko: "조건: 현재시제 (will ✗)" },
+        { label: "주절", ko: "결과: will / won't + 동사원형" },
+        { label: "unless", ko: "= if … not" },
+        { label: "쉼표", ko: "if절이 앞에 오면 쉼표" },
+      ],
+      wordOrder: "if절이 앞에 오면 쉼표를 찍습니다: If it rains, we'll stay home. 뒤에 오면 쉼표가 필요 없습니다: We'll stay home if it rains. 대화에서는 축약형 I'll, you'll, it'll, won't를 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "현실적인 미래 가능성",
+        body:
+          "1차 조건문은 일어날 가능성이 충분한 일에 씁니다. 'If it's sunny tomorrow, we'll go to the beach.'는 내일 날씨가 맑을 수 있다는 현실적인 계획입니다. 'If I win the lottery …'처럼 거의 불가능한 일은 나중에 배울 2차 조건문(If I won …, I would …)으로 말하는 것이 자연스럽습니다. 따라서 1차와 2차 조건문의 선택은 말하는 사람이 그 일을 얼마나 현실적으로 보는지에 달려 있습니다.",
+      },
+      {
+        heading: "if절에는 will을 쓰지 않는다",
+        body:
+          "한국어로 '내일 비가 오면'은 미래의 일이니 'If it will rain tomorrow'라고 말하고 싶어집니다. 하지만 영어에서는 if절이 이미 미래 상황을 가정하고 있으므로 현재시제를 씁니다: 'If it rains tomorrow, …' will은 결과를 말하는 주절에만 씁니다. 이 규칙은 when, as soon as, before, after, until, unless로 시작하는 절에도 똑같이 적용됩니다. B1 시험에서 가장 자주 나오는 실수 중 하나입니다.",
+      },
+      {
+        heading: "약속, 경고, 협상",
+        body:
+          "1차 조건문은 실생활에서 기능이 분명합니다. 약속: 'If you help me, I'll buy you dinner.' 경고: 'If you touch that, you'll get burned.' 협상: 'If you lower the price, I'll buy two.' 위협이나 경고는 unless로도 자주 말합니다: 'Unless you leave now, you'll be late.' 상황에 맞게 억양을 바꾸면 같은 문장도 친절한 약속이 되거나 강한 경고가 됩니다.",
+      },
+      {
+        heading: "will 대신 다른 조동사",
+        body:
+          "결과가 확실하지 않으면 will 대신 may, might, could를 쓸 수 있습니다: 'If we don't act now, the problem might get worse.' 가능하다는 뜻이면 can: 'If you finish early, you can go home.' 지시나 조언이면 명령문이나 should: 'If you feel sick, see a doctor.' / 'If you're tired, you should rest.' 기본 틀(If + 현재시제)은 그대로 두고 결과 부분만 바꾸면 됩니다.",
+      },
+    ],
+    examples: [
+      { en: "If we recycle more, we'll reduce waste.", ko: "재활용을 더 하면 쓰레기가 줄 것이다.", note: "현실적인 결과." },
+      { en: "If it rains tomorrow, the festival will be cancelled.", ko: "내일 비가 오면 축제가 취소될 것이다.", note: "if절은 현재시제." },
+      { en: "You'll miss the bus if you don't hurry.", ko: "서두르지 않으면 버스를 놓칠 거야.", note: "if절이 뒤 = 쉼표 없음." },
+      { en: "If you help me, I'll buy you dinner.", ko: "도와주면 저녁 살게.", note: "약속." },
+      { en: "If we don't act now, it might be too late.", ko: "지금 행동하지 않으면 너무 늦을지도 모른다.", note: "will 대신 might." },
+      { en: "If you see Jisu, tell her to call me.", ko: "지수를 보면 나한테 전화하라고 해 줘.", note: "결과 = 명령문." },
+    ],
+    mistakes: [
+      { wrong: "If it will rain, we'll stay home.", right: "If it rains, we'll stay home.", why: "if절에는 will을 쓰지 않습니다." },
+      { wrong: "If you study hard, you pass the exam.", right: "If you study hard, you'll pass the exam.", why: "특정한 미래 결과에는 will이 필요합니다." },
+      { wrong: "If I will see her, I tell her.", right: "If I see her, I'll tell her.", why: "will의 위치가 반대입니다." },
+      { wrong: "If we don't hurry we'll be late.", right: "If we don't hurry, we'll be late.", why: "if절이 앞에 오면 쉼표." },
+    ],
+    comparison: {
+      title: "제로 조건문 vs 1차 조건문",
+      headers: ["제로 (항상 사실)", "1차 (특정한 미래)"],
+      rows: [
+        { a: "If you heat ice, it melts.", b: "If it's hot tomorrow, the ice cream will melt." },
+        { a: "If + 현재, 현재", b: "If + 현재, will + 동사" },
+        { a: "과학, 규칙, 습관", b: "계획, 약속, 경고" },
+      ],
+      summary: "늘 그런 일은 현재 + 현재, 앞으로 일어날 수 있는 한 번의 일은 현재 + will입니다.",
+    },
+  },
+  {
+    id: "future-time-clauses",
+    level: "B1",
+    title: "Future time clauses: when, as soon as, before, until",
+    titleKo: "미래 시간절 (when, as soon as, until)",
+    concept:
+      "미래의 일을 말하면서 '~하면, ~하자마자, ~하기 전에, ~할 때까지' 같은 시간 표현을 붙일 때도 if절과 같은 규칙이 적용됩니다. 시간 접속사(when, as soon as, before, after, until) 뒤에는 미래의 일이라도 현재시제를 씁니다: I'll call you as soon as I arrive.(도착하자마자 전화할게) We'll wait until the rain stops.(비가 그칠 때까지 기다릴 거야) 주절에는 will, be going to, 명령문을 씁니다. 한국어의 '도착하면, 끝나면'을 그대로 미래형으로 옮기는 실수를 막는 것이 이 단원의 목표입니다. 완료된 뒤를 강조하고 싶으면 현재완료를 쓸 수도 있습니다: I'll call you when I've finished.",
+    structure: {
+      formulas: [
+        "will + 동사, when + 현재시제 (I'll tell him when he arrives.)",
+        "As soon as + 현재시제, will + 동사 (As soon as I get home, I'll text you.)",
+        "명령문 + before / after + 현재시제 (Turn off the lights before you leave.)",
+        "will + 동사 + until + 현재시제 (I'll wait until you come.)",
+      ],
+      parts: [
+        { label: "when", ko: "~할 때, ~하면 (확실한 일)" },
+        { label: "as soon as", ko: "~하자마자" },
+        { label: "before / after", ko: "~하기 전에 / ~한 후에" },
+        { label: "until", ko: "~할 때까지" },
+      ],
+      wordOrder: "시간절은 앞이나 뒤에 올 수 있고, 앞에 오면 쉼표를 찍습니다. 시간절 안에는 will을 쓰지 않습니다: as soon as I will arrive (✗) → as soon as I arrive.",
+    },
+    explanation: [
+      {
+        heading: "시간절도 현재시제",
+        body:
+          "'I'll call you when I will get home.'은 한국어 '집에 도착하면 전화할게'를 그대로 옮긴 틀린 문장입니다. 영어에서는 when 뒤에 현재시제를 써서 'when I get home'이라고 합니다. 미래라는 정보는 주절의 will이 이미 전달하고 있기 때문입니다. as soon as, before, after, until, once도 마찬가지입니다. 'Wait here until I come back.', 'I'll start dinner after the guests arrive.'",
+      },
+      {
+        heading: "if와 when의 차이 복습",
+        body:
+          "미래 문장에서 if와 when의 차이는 확실성입니다. 'When I finish work, I'll call you.'는 일이 끝나는 것이 확실하다는 뜻입니다. 'If I finish work early, I'll call you.'는 일찍 끝날지 모른다는 뜻입니다. 두 경우 모두 절 안에는 현재시제를 씁니다. 실수로 if와 when을 바꾸면 '일이 끝날지 모르겠지만…'처럼 이상한 뉘앙스가 생길 수 있으니 주의하세요.",
+      },
+      {
+        heading: "as soon as와 until",
+        body:
+          "as soon as는 '~하자마자 곧바로'라는 뜻으로 when보다 빠르고 급한 느낌입니다: 'Text me as soon as you land.' until은 어떤 상태가 계속되다가 멈추는 시점을 말합니다: 'Stay inside until the storm passes.' until 뒤에는 긍정문을 씁니다. 'until the storm doesn't pass'(✗)처럼 부정을 넣지 않습니다. '~할 때까지 ~하지 않다'는 주절을 부정으로 만듭니다: 'I won't leave until you say sorry.'",
+      },
+      {
+        heading: "현재완료로 '다 끝낸 뒤'",
+        body:
+          "시간절에서 어떤 일이 완전히 끝난 뒤라는 점을 강조하고 싶으면 현재완료를 쓸 수 있습니다: 'I'll lend you the book when I've finished it.'(다 읽고 나면 빌려줄게) 'You can go out after you've done your homework.' 현재시제를 써도 뜻은 거의 같지만, 현재완료는 '완료'를 더 분명하게 보여 줍니다. 이것도 미래의 일이지만 will을 쓰지 않는다는 점은 같습니다.",
+      },
+    ],
+    examples: [
+      { en: "I'll call you as soon as I arrive.", ko: "도착하자마자 전화할게.", note: "as soon as + 현재." },
+      { en: "When the meeting finishes, we'll have lunch.", ko: "회의가 끝나면 점심 먹을 거야.", note: "확실한 일 = when." },
+      { en: "Turn off the lights before you leave.", ko: "나가기 전에 불을 꺼.", note: "명령문 + before." },
+      { en: "We'll wait here until the rain stops.", ko: "비가 그칠 때까지 여기서 기다릴 거야.", note: "until + 긍정문." },
+      { en: "I won't leave until you say sorry.", ko: "네가 사과할 때까지 안 갈 거야.", note: "~할 때까지 ~않다." },
+      { en: "I'll lend you the book when I've finished it.", ko: "다 읽으면 책 빌려줄게.", note: "완료 강조." },
+    ],
+    mistakes: [
+      { wrong: "I'll call you when I will get home.", right: "I'll call you when I get home.", why: "시간절에는 미래라도 현재시제." },
+      { wrong: "As soon as she will arrive, we'll start.", right: "As soon as she arrives, we'll start.", why: "as soon as 뒤에는 현재시제." },
+      { wrong: "Wait here until I don't come back.", right: "Wait here until I come back.", why: "until 뒤에는 긍정문." },
+      { wrong: "Before you will go, close the window.", right: "Before you go, close the window.", why: "before 뒤에도 현재시제." },
+    ],
+    comparison: {
+      title: "시간절 vs 주절",
+      headers: ["시간절 (현재시제)", "주절 (will / 명령문)"],
+      rows: [
+        { a: "when I get home", b: "I'll call you" },
+        { a: "as soon as it stops raining", b: "we'll go out" },
+        { a: "until you finish", b: "don't leave" },
+      ],
+      summary: "when, as soon as, before, after, until 뒤에는 현재시제, 미래는 주절에서만 표현합니다.",
+    },
+  },
+  {
+    id: "may-might",
+    level: "B1",
+    title: "may and might for possibility",
+    titleKo: "may와 might (가능성)",
+    concept:
+      "may와 might는 '~일지도 모른다, ~할 수도 있다'는 가능성을 나타냅니다: It might rain this afternoon.(오후에 비가 올지도 몰라) I may be late tonight.(오늘 밤 늦을 수도 있어) will이 '확실히 ~할 것이다'라면, may와 might는 '확실하지 않지만 가능성이 있다'는 뜻입니다. 두 단어의 차이는 아주 작아서 대부분의 경우 바꿔 써도 됩니다. 일반적으로 might가 조금 더 불확실하고 구어에서 더 자주 쓰이며, may는 조금 더 격식 있게 들립니다. 조동사이므로 뒤에 동사원형이 오고, 3인칭 단수에도 -s를 붙이지 않습니다. 환경 문제처럼 미래를 예측할 때 확신의 정도를 조절하는 데 꼭 필요합니다.",
+    structure: {
+      formulas: [
+        "주어 + may / might + 동사원형 (It might rain.)",
+        "주어 + may not / might not + 동사원형 (He might not come.)",
+        "If + 현재시제, 주어 + might + 동사원형",
+        "확신의 정도: will > probably will > may / might > probably won't > won't",
+      ],
+      parts: [
+        { label: "will", ko: "확실함 (100%)" },
+        { label: "may", ko: "가능성 있음 (약 50%), 조금 격식" },
+        { label: "might", ko: "가능성 있음 (50% 이하), 구어에서 흔함" },
+        { label: "may not / might not", ko: "~하지 않을지도 모른다" },
+      ],
+      wordOrder: "may / might 뒤에는 동사원형을 씁니다(She might comes ✗). 부정은 may not, might not이고 축약형 mayn't는 쓰지 않습니다. 의문문에서 가능성을 물을 때는 보통 'Do you think …?'를 씁니다: Do you think it'll rain?",
+    },
+    explanation: [
+      {
+        heading: "will과 may / might의 차이",
+        body:
+          "'It will rain tomorrow.'는 비가 온다고 확신하는 말입니다. 'It may rain tomorrow.'나 'It might rain tomorrow.'는 비가 올 가능성이 있지만 확실하지 않다는 말입니다. 일기 예보나 미래 예측에서 확신의 정도를 정확하게 표현하는 것이 중요합니다. 너무 확신하는 표현(will)만 쓰면 과장처럼 들리고, 반대로 모든 문장에 might를 쓰면 자신감 없게 들립니다. 증거가 얼마나 강한지에 따라 선택하세요.",
+      },
+      {
+        heading: "may와 might, 무엇이 다를까?",
+        body:
+          "현대 영어에서 가능성을 말할 때 may와 might는 거의 같은 뜻입니다. 'I may go.' = 'I might go.' 다만 might가 조금 더 약한 가능성을 나타내고, 일상 대화에서는 might를 더 자주 씁니다. may는 공식 발표나 글에서 자주 보입니다: 'Some flights may be delayed.' 또 may는 '~해도 된다'는 허락의 뜻도 있습니다: 'You may leave now.' 따라서 가능성을 말할 때 헷갈림을 피하고 싶으면 might가 더 안전합니다.",
+      },
+      {
+        heading: "부정과 형태",
+        body:
+          "may와 might는 조동사이므로 형태가 변하지 않습니다. 'She mights come'(✗), 'He may comes'(✗)가 아니라 'She might come', 'He may come'입니다. 부정은 not을 붙입니다: 'I might not have time.', 'It may not be true.' might not은 '~하지 않을지도 모른다'는 뜻이고, can't(~일 리가 없다)처럼 강한 부정이 아닙니다. 'He might not come.'은 '그는 안 올지도 몰라'입니다.",
+      },
+      {
+        heading: "조건문과 함께",
+        body:
+          "1차 조건문의 결과가 확실하지 않을 때 will 대신 might를 쓰면 더 정확합니다: 'If we don't reduce plastic, many sea animals might die.' 'If you leave now, you might catch the last bus.' 이렇게 하면 결과가 가능성일 뿐이라는 점을 보여 줄 수 있습니다. 환경, 건강, 경제처럼 미래가 불확실한 주제를 토론할 때 특히 유용합니다.",
+      },
+    ],
+    examples: [
+      { en: "It might rain this afternoon. Take an umbrella.", ko: "오후에 비가 올지도 몰라. 우산 가져가.", note: "구어체 might." },
+      { en: "Some trains may be delayed due to the snow.", ko: "눈 때문에 일부 열차가 지연될 수 있습니다.", note: "공식 안내 may." },
+      { en: "I might not come to the party. I'm really busy.", ko: "파티에 못 갈지도 몰라. 정말 바빠.", note: "might not." },
+      { en: "If we don't act now, some animals might disappear.", ko: "지금 행동하지 않으면 일부 동물이 사라질지도 모른다.", note: "조건문 + might." },
+      { en: "She may be at home. Try calling her.", ko: "그녀는 집에 있을지도 몰라. 전화해 봐.", note: "현재 가능성." },
+      { en: "We'll probably go, but we might change our plans.", ko: "아마 갈 텐데 계획이 바뀔 수도 있어.", note: "확신의 정도 조절." },
+    ],
+    mistakes: [
+      { wrong: "It mights rain tomorrow.", right: "It might rain tomorrow.", why: "조동사에는 -s를 붙이지 않습니다." },
+      { wrong: "She may comes later.", right: "She may come later.", why: "조동사 뒤에는 동사원형." },
+      { wrong: "Maybe it will might rain.", right: "It might rain. / Maybe it will rain.", why: "will과 might를 함께 쓰지 않습니다." },
+      { wrong: "I might to go to the gym.", right: "I might go to the gym.", why: "might 뒤에 to를 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "maybe vs may / might",
+      headers: ["maybe (부사, 문장 앞)", "may / might (조동사, 동사 앞)"],
+      rows: [
+        { a: "Maybe it will rain.", b: "It might rain." },
+        { a: "Maybe I'm wrong.", b: "I may be wrong." },
+        { a: "Maybe he won't come.", b: "He might not come." },
+      ],
+      summary: "maybe는 문장 앞에 오는 부사, may / might는 동사 앞에 오는 조동사입니다. 뜻은 비슷합니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

@@ -1117,6 +1117,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "That's exACTly my point.", ipa: "/ðæts ɪɡˈzæktli maɪ pɔɪnt/", ko: "바로 그게 내 요점이야" },
     ],
   },
+  {
+    id: "will-contractions",
+    level: "B1",
+    title: "Contractions: I'll, it'll, won't",
+    titleKo: "will 축약형 (I'll, it'll, won't)",
+    sounds: [
+      { symbol: "/aɪl/", label: "I'll: [아일] (aisle과 같은 소리)" },
+      { symbol: "/ˈɪtəl/", label: "it'll: [이를] (t가 [ㄹ]로)" },
+      { symbol: "/woʊnt/", label: "won't: [워운트] (want /wɑːnt/와 구별)" },
+      { symbol: "dark /l/", label: "-'ll의 어두운 l: 혀 뒤쪽을 올림" },
+    ],
+    mouth:
+      "축약형 -'ll은 혀끝을 윗잇몸에 대고 혀 뒤쪽을 살짝 들어 올리는 '어두운 l'입니다. 앞 모음 뒤에 바로 붙여 [아일], [유을], [위을]처럼 한 음절로 말합니다. won't는 입술을 둥글게 모아 [오우] 소리를 분명히 낸 뒤 /nt/로 끝납니다. want [완트]는 입을 크게 벌리는 /ɑː/라서 둘을 입 모양으로 구별할 수 있습니다.",
+    voicing: "-'ll의 /l/은 유성음이라 목이 울립니다. won't의 마지막 /t/는 거의 들리지 않거나 다음 단어와 붙습니다: won't be → [워운비]. it'll의 /t/는 모음 사이에서 [ㄹ]처럼 유성화됩니다.",
+    koreanDifficulty:
+      "한국어 화자는 'I will'을 축약하지 않고 또박또박 [아이 윌]이라고 말하는 경우가 많습니다. 틀린 것은 아니지만 대화에서 너무 딱딱하고 강조하는 것처럼 들립니다. 반대로 듣기에서는 [아일], [이를] 같은 축약형을 알아듣지 못해 '미래'라는 정보를 놓칩니다. 또 won't와 want를 구별하지 못해 I won't go(안 갈 거야)를 I want to go(가고 싶어)로 잘못 알아듣는 일이 흔합니다.",
+    stress: "축약형 -'ll은 강세가 없고 아주 약합니다. 문장의 강세는 동사와 내용어에 갑니다: I'll CALL you TOmorrow. 반면 won't는 부정이라 강세를 받는 경우가 많습니다: I WON'T forget. 의지를 강조하고 싶을 때만 축약하지 않고 I WILL을 강하게 말합니다: I WILL finish it!",
+    linking: "I'll_ask → [아일래스크], it'll_be → [이를비], you'll_love_it → [유을러빗], won't_it → [워운닛], we'll_eat → [위을릿].",
+    intonation: "조건문에서 if절은 살짝 올리고, will이 들어간 결과절은 내립니다: If you HELP me ↗ | I'll BUY you DINner ↘. 경고는 won't에서 강하게 내려 말합니다: If you don't HURry ↗ | you WON'T make it ↘.",
+    examples: [
+      { word: "I'll", ipa: "/aɪl/", ko: "나는 ~할 것이다" },
+      { word: "you'll", ipa: "/juːl/", ko: "너는 ~할 것이다" },
+      { word: "we'll", ipa: "/wiːl/", ko: "우리는 ~할 것이다" },
+      { word: "it'll", ipa: "/ˈɪtəl/", ko: "그것은 ~할 것이다" },
+      { word: "won't", ipa: "/woʊnt/", ko: "~하지 않을 것이다" },
+      { word: "want", ipa: "/wɑːnt/", ko: "원하다 (won't와 비교)" },
+      { word: "I'll call you later.", ipa: "/aɪl ˈkɔːl ju ˈleɪtər/", ko: "나중에 전화할게" },
+      { word: "It'll be fine.", ipa: "/ˈɪtəl bi ˈfaɪn/", ko: "괜찮을 거야" },
+      { word: "I won't forget.", ipa: "/aɪ ˈwoʊnt fərˈɡet/", ko: "잊지 않을게" },
+      { word: "If it rains, we'll stay home.", ipa: "/ɪf ɪt ˈreɪnz | wiːl ˈsteɪ ˈhoʊm/", ko: "비가 오면 집에 있을 거야" },
+      { word: "You'll love it.", ipa: "/juːl ˈlʌv ɪt/", ko: "너 그거 정말 좋아할 거야" },
+      { word: "That'll cost a lot.", ipa: "/ˈðætəl ˈkɔːst ə ˈlɑːt/", ko: "그거 돈 많이 들 거야" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
