@@ -5436,5 +5436,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "셀 수 없는 명사: a jet lag(✗).",
     usage: "형용사 jet-lagged = 시차로 피곤한.",
   },
+  {
+    id: "preference", word: "preference", ko: "선호, 더 좋아하는 것", ipa: "/ˈprefərəns/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Do you have a preference for a window or an aisle seat?", ko: "창가 좌석과 통로 좌석 중 선호하는 게 있으세요?" },
+      { en: "My preference is to live near the sea.", ko: "나는 바다 근처에 사는 게 더 좋다." },
+    ],
+    synonyms: ["choice", "liking"], antonyms: ["dislike"], collocations: ["have a preference for", "personal preference", "in order of preference"],
+    mistake: "동사 prefer는 뒤 강세 [프리퍼r], 명사 preference는 앞 강세 [프레퍼런스].",
+    usage: "No preference. = 아무거나 괜찮아요(특별히 선호하는 것 없음).",
+  },
+  {
+    id: "option", word: "option", ko: "선택지, 방법", ipa: "/ˈɑːpʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We have two options: rent or buy.", ko: "우리에게는 두 가지 선택지가 있다: 세를 살거나 사거나." },
+      { en: "Taking the train is the cheapest option.", ko: "기차를 타는 것이 가장 싼 방법이다." },
+    ],
+    synonyms: ["choice", "alternative"], antonyms: [], collocations: ["the best option", "have no option but to", "keep your options open"],
+    mistake: "have no option but to + 동사원형 = ~할 수밖에 없다.",
+    usage: "optional = 선택적인(필수가 아닌).",
+  },
+  {
+    id: "alternative", word: "alternative", ko: "대안; 대안이 되는", ipa: "/ɔːlˈtɜːrnətɪv/", pos: "noun / adjective", level: "B1",
+    examples: [
+      { en: "Is there an alternative to driving?", ko: "운전 말고 다른 방법이 있을까?" },
+      { en: "We need an alternative plan.", ko: "우리는 대안이 필요하다." },
+    ],
+    synonyms: ["option", "substitute"], antonyms: [], collocations: ["an alternative to", "the only alternative", "an alternative plan"],
+    mistake: "an alternative for ✗ → an alternative to.",
+    usage: "alternatively = 그 대신에, 또는 (문장 앞에서).",
+  },
+  {
+    id: "compromise", word: "compromise", ko: "타협; 타협하다", ipa: "/ˈkɑːmprəmaɪz/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "We reached a compromise: a flat halfway between our offices.", ko: "우리는 타협했다: 두 회사 중간쯤에 있는 집으로." },
+      { en: "You sometimes have to compromise.", ko: "때로는 타협해야 한다." },
+    ],
+    synonyms: ["agreement", "middle ground"], antonyms: ["disagreement"], collocations: ["reach a compromise", "make a compromise", "compromise on"],
+    mistake: "앞 강세 [캄프러마이즈]. compromise on (무엇에 대해) 타협하다.",
+    usage: "영어의 compromise는 긍정적인 '서로 양보'의 뜻이 강합니다.",
+  },
+  {
+    id: "suit", word: "suit", ko: "(~에게) 맞다, 편하다", ipa: "/suːt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Does Friday suit you?", ko: "금요일 괜찮으세요?" },
+      { en: "A small flat suits me fine.", ko: "작은 집이 나한테는 딱 맞아." },
+    ],
+    synonyms: ["be convenient for", "fit"], antonyms: [], collocations: ["suit someone", "suit your needs", "suit you down to the ground"],
+    mistake: "suit to you ✗ → suit you (전치사 없음).",
+    usage: "suitable = 적합한. 옷이 어울리다도 suit: That colour suits you.",
+  },
+  {
+    id: "choice", word: "choice", ko: "선택, 선택권", ipa: "/tʃɔɪs/", pos: "noun", level: "B1",
+    examples: [
+      { en: "It was a difficult choice.", ko: "어려운 선택이었다." },
+      { en: "There's a wide choice of flats in this area.", ko: "이 지역에는 고를 수 있는 집이 많다." },
+    ],
+    synonyms: ["option", "selection"], antonyms: [], collocations: ["make a choice", "have no choice", "a wide choice of", "by choice"],
+    mistake: "do a choice ✗ → make a choice.",
+    usage: "동사는 choose (choose – chose – chosen).",
+  },
+  {
+    id: "landlord", word: "landlord", ko: "집주인 (임대인)", ipa: "/ˈlændlɔːrd/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The landlord fixed the heating quickly.", ko: "집주인이 난방을 빨리 고쳐 줬다." },
+      { en: "I pay the rent to my landlord every month.", ko: "매달 집주인에게 월세를 낸다." },
+    ],
+    synonyms: ["owner", "landlady (여성)"], antonyms: ["tenant"], collocations: ["contact the landlord", "a good / bad landlord"],
+    mistake: "집주인을 house owner라고 하면 '집 소유자' 일반이 됩니다. 세입자 입장의 집주인은 landlord.",
+    usage: "여성 집주인은 landlady라고도 하지만 요즘은 landlord를 성별 구분 없이 씁니다.",
+  },
+  {
+    id: "tenant", word: "tenant", ko: "세입자", ipa: "/ˈtenənt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The previous tenant left the flat very clean.", ko: "이전 세입자가 집을 아주 깨끗하게 해 두고 나갔다." },
+      { en: "Tenants must give one month's notice.", ko: "세입자는 한 달 전에 통보해야 한다." },
+    ],
+    synonyms: ["renter"], antonyms: ["landlord"], collocations: ["the previous tenant", "a new tenant", "tenants' rights"],
+    mistake: "ten-ant [테넌트]. 앞 강세.",
+    usage: "give notice = (이사 나간다고) 통보하다.",
+  },
+  {
+    id: "deposit", word: "deposit", ko: "보증금, 계약금", ipa: "/dɪˈpɑːzɪt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "You need to pay a deposit of one month's rent.", ko: "월세 한 달 치를 보증금으로 내야 한다." },
+      { en: "We got our deposit back when we moved out.", ko: "이사 나갈 때 보증금을 돌려받았다." },
+    ],
+    synonyms: ["down payment"], antonyms: [], collocations: ["pay a deposit", "get your deposit back", "a security deposit"],
+    mistake: "가운데 강세 [디파짓]. 은행에 돈을 맡기다(동사)도 deposit.",
+    usage: "한국의 전세 보증금은 a large deposit (jeonse)처럼 설명합니다.",
+  },
+  {
+    id: "furnished", word: "furnished", ko: "가구가 갖춰진", ipa: "/ˈfɜːrnɪʃt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "The flat is fully furnished.", ko: "그 집은 가구가 완비되어 있다." },
+      { en: "An unfurnished flat is usually cheaper.", ko: "가구 없는 집이 보통 더 싸다." },
+    ],
+    synonyms: ["equipped"], antonyms: ["unfurnished", "empty"], collocations: ["fully furnished", "part-furnished", "a furnished flat"],
+    mistake: "-ed는 /t/ 발음 [퍼니쉬트].",
+    usage: "furniture(가구)는 셀 수 없는 명사: a piece of furniture.",
+  },
+  {
+    id: "spacious", word: "spacious", ko: "넓은, 널찍한", ipa: "/ˈspeɪʃəs/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "The living room is bright and spacious.", ko: "거실이 밝고 넓다." },
+      { en: "We need a more spacious kitchen.", ko: "우리는 더 넓은 부엌이 필요하다." },
+    ],
+    synonyms: ["roomy", "large"], antonyms: ["cramped", "small"], collocations: ["bright and spacious", "a spacious room"],
+    mistake: "wide는 폭이 넓은 것, 공간이 넓으면 spacious / big.",
+    usage: "부동산 광고에서 매우 자주 쓰입니다.",
+  },
+  {
+    id: "cramped", word: "cramped", ko: "비좁은", ipa: "/kræmpt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "Three of us lived in a cramped studio.", ko: "우리 셋은 비좁은 원룸에서 살았다." },
+      { en: "The office feels cramped with so many desks.", ko: "책상이 너무 많아서 사무실이 비좁게 느껴진다." },
+    ],
+    synonyms: ["crowded", "tight"], antonyms: ["spacious", "roomy"], collocations: ["cramped conditions", "a cramped room", "feel cramped"],
+    mistake: "narrow는 폭이 좁은 것. 공간이 답답하게 좁으면 cramped.",
+    usage: "small보다 '불편할 정도로 좁다'는 부정적인 느낌.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

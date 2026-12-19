@@ -6467,6 +6467,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "둘 다 실현되지 않은 과거의 계획이지만, was going to는 의도, was supposed to는 의무·약속에 초점이 있습니다.",
     },
   },
+  {
+    id: "both-either-neither",
+    level: "B1",
+    title: "both, either, neither",
+    titleKo: "both / either / neither (둘 다, 둘 중 하나, 둘 다 아닌)",
+    concept:
+      "두 가지를 비교하거나 고를 때 영어는 both, either, neither를 씁니다. both는 '둘 다(긍정)', either는 '둘 중 어느 하나' 또는 부정문에서 '둘 다 아닌', neither는 '둘 중 어느 것도 아닌'이라는 뜻입니다. 이 세 단어는 '둘'에 대해서만 씁니다. 셋 이상이면 all, any, none을 씁니다. 한국어로는 '둘 다 싫어'처럼 간단하게 말하지만, 영어에서는 both를 부정문에 쓰면 '둘 다 ~인 것은 아니다(부분 부정)'가 되어 의미가 달라지므로 주의해야 합니다. 이 단원에서는 집이나 직장처럼 두 가지 선택지를 비교할 때 이 표현들을 정확히 쓰는 법을 배웁니다.",
+    structure: {
+      formulas: [
+        "both + 복수 명사 / both of the + 복수 명사 / both A and B (동사는 복수)",
+        "either + 단수 명사 / either of the + 복수 명사 / either A or B",
+        "neither + 단수 명사 / neither of the + 복수 명사 / neither A nor B",
+        "부정문의 끝: not … either (I don't like either of them.)",
+      ],
+      parts: [
+        { label: "both", ko: "둘 다 (긍정)" },
+        { label: "either", ko: "둘 중 아무거나 / (부정문) 둘 다 아닌" },
+        { label: "neither", ko: "둘 중 어느 것도 아닌 (그 자체로 부정)" },
+        { label: "A and / or / nor B", ko: "두 대상을 짝으로 연결" },
+      ],
+      wordOrder: "neither는 이미 부정의 뜻이 있으므로 not과 함께 쓰지 않습니다: Neither of them is cheap. (O) / Neither of them isn't cheap. (X)",
+    },
+    explanation: [
+      {
+        heading: "both: 둘 다",
+        body:
+          "both는 두 대상 모두에 해당할 때 씁니다. 'Both flats are near the station.' 'Both of my sisters live in Seoul.' 'I like both of them.' 대명사 앞에는 반드시 of를 씁니다: both of us, both of them. both A and B는 주어로 쓰이면 동사가 복수입니다: 'Both the kitchen and the bathroom are new.' both는 일반동사 앞, be동사와 조동사 뒤에 올 수도 있습니다: 'They both work from home.' 'We are both tired.'",
+      },
+      {
+        heading: "either: 둘 중 하나, 아무거나",
+        body:
+          "either는 '둘 중 어느 쪽이든'이라는 뜻입니다. 'You can sit in either chair.' 'Either day is fine for me.' 'Is either of you free tomorrow?' 주로 선택지를 주거나 물을 때 씁니다. either A or B는 '둘 중 하나': 'We can either cook or order a pizza.' 부정문에서는 '둘 다 ~아니다': 'I don't like either of them.'(둘 다 싫어) 이 문장은 'I like neither of them.'과 같은 뜻이지만 일상 대화에서는 not … either가 더 자주 쓰입니다.",
+      },
+      {
+        heading: "neither: 둘 다 아닌",
+        body:
+          "neither는 그 자체로 부정입니다. 'Neither flat has a garden.'(두 집 모두 정원이 없다) 'Neither of my parents speaks English.' neither A nor B: 'Neither the bus nor the train goes there.' neither of + 복수 명사 뒤의 동사는 격식체에서는 단수를 쓰지만, 일상 대화에서는 복수도 흔히 들립니다: 'Neither of them is / are ready.' 시험이나 이메일에서는 단수를 쓰는 것이 안전합니다.",
+      },
+      {
+        heading: "자주 하는 혼동: both … not",
+        body:
+          "'Both of them aren't expensive.'는 '둘 다 비싼 것은 아니다(하나는 비쌀 수도 있다)'라는 애매한 문장이 됩니다. '둘 다 안 비싸다'라고 하려면 'Neither of them is expensive.'라고 말합니다. 또 셋 이상에는 쓰지 않습니다: 세 개의 집 중 아무것도 마음에 들지 않으면 'None of them'을 씁니다. 대답할 때는 짧게 'Both.' 'Either.' 'Neither.'라고만 해도 자연스럽습니다: 'Tea or coffee?' – 'Either is fine.'",
+      },
+    ],
+    examples: [
+      { en: "Both flats have two bedrooms.", ko: "두 집 모두 방이 두 개다.", note: "both + 복수 명사." },
+      { en: "I like both of them.", ko: "둘 다 마음에 들어.", note: "대명사 앞 of." },
+      { en: "You can choose either option.", ko: "어느 쪽 선택지든 고를 수 있어.", note: "either + 단수 명사." },
+      { en: "Neither of the jobs pays very well.", ko: "두 일 모두 보수가 그다지 좋지 않다.", note: "neither of + 복수 + 단수 동사." },
+      { en: "We can either stay here or move to Busan.", ko: "우리는 여기 머물거나 부산으로 이사할 수 있다.", note: "either A or B." },
+      { en: "I don't want either of them.", ko: "둘 다 원하지 않아.", note: "not … either = neither." },
+    ],
+    mistakes: [
+      { wrong: "Neither of them isn't cheap.", right: "Neither of them is cheap.", why: "neither는 이미 부정이라 not을 함께 쓰지 않습니다." },
+      { wrong: "Both of them aren't expensive. (둘 다 안 비싸다는 뜻으로)", right: "Neither of them is expensive.", why: "both + not은 부분 부정이 됩니다." },
+      { wrong: "Either flats are fine.", right: "Either flat is fine.", why: "either 뒤에는 단수 명사." },
+      { wrong: "Both of the three options are good.", right: "All three options are good.", why: "both는 둘에만 씁니다." },
+    ],
+    comparison: {
+      title: "둘과 셋 이상",
+      headers: ["둘", "셋 이상"],
+      rows: [
+        { a: "both (둘 다)", b: "all (모두)" },
+        { a: "either (어느 쪽이든)", b: "any (어느 것이든)" },
+        { a: "neither (둘 다 아닌)", b: "none (아무것도 아닌)" },
+      ],
+      summary: "두 개면 both / either / neither, 셋 이상이면 all / any / none을 씁니다.",
+    },
+  },
+  {
+    id: "so-neither-do-i",
+    level: "B1",
+    title: "So do I / Neither do I",
+    titleKo: "So do I / Neither do I (나도 그래 / 나도 안 그래)",
+    concept:
+      "상대의 말에 '나도 그래'라고 동의할 때 영어는 Me too 외에 So do I, Neither do I 같은 짧은 대답을 씁니다. 긍정문에 동의할 때는 So + 조동사 + 주어, 부정문에 동의할 때는 Neither + 조동사 + 주어를 씁니다. 핵심은 상대 문장에 쓰인 조동사(be, do, have, can, will 등)와 시제를 그대로 맞추는 것입니다. 한국어의 '나도'는 하나로 끝나지만, 영어에서는 'I'm tired.' → 'So am I.', 'I went home.' → 'So did I.'처럼 앞 문장에 따라 형태가 바뀝니다. 반대 의견은 'Oh, I don't.' 'Really? I do.'처럼 말합니다. 이 표현을 쓰면 대화가 훨씬 자연스럽고 원어민처럼 들립니다.",
+    structure: {
+      formulas: [
+        "긍정 동의: So + 조동사 + 주어 (I love it. → So do I.)",
+        "부정 동의: Neither / Nor + 조동사 + 주어 (I can't swim. → Neither can I.)",
+        "반대 의견: 주어 + 조동사 (+ not) (I like it. → I don't. / I don't like it. → I do.)",
+        "구어체: Me too. / Me neither.",
+      ],
+      parts: [
+        { label: "So", ko: "긍정 문장에 대한 동의" },
+        { label: "Neither / Nor", ko: "부정 문장에 대한 동의" },
+        { label: "조동사", ko: "상대 문장의 be / do / have / can / will … 과 시제를 그대로" },
+        { label: "주어", ko: "맨 뒤에 (도치)" },
+      ],
+      wordOrder: "So와 Neither 뒤에서는 조동사가 주어 앞에 옵니다(도치): So do I (O) / So I do (X: '정말 그렇다'는 다른 뜻).",
+    },
+    explanation: [
+      {
+        heading: "조동사 고르기",
+        body:
+          "상대 문장에 be동사가 있으면 be를, 조동사가 있으면 그 조동사를, 일반동사만 있으면 do / does / did를 씁니다. 'I'm hungry.' → 'So am I.' 'I can drive.' → 'So can I.' 'I've finished.' → 'So have I.' 'I live in Seoul.' → 'So do I.' 'I moved last year.' → 'So did I.' 'She likes cats.'에 '내 남동생도'라고 하려면 'So does my brother.'처럼 주어에 맞춰 does를 씁니다.",
+      },
+      {
+        heading: "부정에 동의할 때: Neither",
+        body:
+          "상대가 부정문을 말했을 때 '나도 안 그래'는 Neither를 씁니다. 'I don't like horror films.' → 'Neither do I.' 'I haven't seen it.' → 'Neither have I.' 'I wasn't there.' → 'Neither was I.' Neither 뒤의 조동사는 긍정형입니다: 'Neither don't I'(X). 영국 영어에서는 Nor do I도 같은 뜻으로 씁니다. 가장 흔한 실수는 부정문에 'So do I'나 'Me too'라고 대답하는 것입니다. 'I don't eat meat.' – 'Me too.'는 틀린 것은 아니지만 구어체이고, 더 정확하게는 'Me neither.' 또는 'Neither do I.'입니다.",
+      },
+      {
+        heading: "반대할 때",
+        body:
+          "상대와 다를 때는 So / Neither 없이 주어 + 조동사로 짧게 말합니다. 'I love spicy food.' → 'Really? I don't.' 'I can't cook.' → 'Oh, I can.' 'I didn't like the film.' → 'I did!' 이때 조동사에 강세를 둡니다: 'I DO.' 'I CAN.' 반대 의견 뒤에 이유를 짧게 덧붙이면 더 자연스럽습니다: 'I don't. It's too hot for me.'",
+      },
+      {
+        heading: "Me too / Me neither와의 차이",
+        body:
+          "Me too와 Me neither는 짧고 편한 구어체입니다. So do I / Neither do I는 조금 더 정확하고, 문법 시험이나 공식적인 자리에서도 자연스럽습니다. 또한 주어가 'I'가 아닐 때는 Me too를 쓸 수 없습니다: 'Tom likes jazz.' → 'So does Anna.' 친구와 대화할 때는 두 형태를 섞어 써도 됩니다.",
+      },
+    ],
+    examples: [
+      { en: "A: I'd prefer a quiet area. B: So would I.", ko: "A: 조용한 동네가 더 좋겠어. B: 나도.", note: "would → would." },
+      { en: "A: I don't like big cities. B: Neither do I.", ko: "A: 난 대도시가 싫어. B: 나도.", note: "부정 동의." },
+      { en: "A: I'm looking for a flat. B: So am I.", ko: "A: 집을 구하는 중이야. B: 나도.", note: "be동사." },
+      { en: "A: I've never lived alone. B: Neither have I.", ko: "A: 혼자 살아 본 적이 없어. B: 나도 없어.", note: "have." },
+      { en: "A: I moved here in 2020. B: So did my sister.", ko: "A: 난 2020년에 여기로 이사 왔어. B: 우리 언니도.", note: "주어가 I가 아님." },
+      { en: "A: I can't stand noise. B: Really? I can.", ko: "A: 소음은 못 참겠어. B: 그래? 난 괜찮은데.", note: "반대 의견." },
+    ],
+    mistakes: [
+      { wrong: "A: I'm tired. B: So do I.", right: "So am I.", why: "be동사 문장에는 be로 대답합니다." },
+      { wrong: "A: I don't drink coffee. B: So do I.", right: "Neither do I.", why: "부정문에 동의할 때는 Neither." },
+      { wrong: "A: I can't swim. B: Neither can't I.", right: "Neither can I.", why: "Neither 뒤 조동사는 긍정형." },
+      { wrong: "A: I went to Busan. B: So I did.", right: "So did I.", why: "So 뒤에서는 조동사가 주어 앞으로." },
+    ],
+    comparison: {
+      title: "나도 / 나는 아니야",
+      headers: ["상대의 말", "동의 / 반대"],
+      rows: [
+        { a: "I like it.", b: "So do I. / I don't." },
+        { a: "I don't like it.", b: "Neither do I. / I do." },
+        { a: "I'm ready. / I can't go.", b: "So am I. / Neither can I." },
+      ],
+      summary: "긍정에는 So, 부정에는 Neither, 반대할 때는 주어 + 조동사만 씁니다.",
+    },
+  },
+  {
+    id: "prefer-would-rather",
+    level: "B1",
+    title: "prefer and would rather",
+    titleKo: "prefer / would rather (~를 더 좋아하다, 차라리 ~하겠다)",
+    concept:
+      "두 가지 중 무엇을 더 좋아하는지 말할 때 영어는 prefer와 would rather를 씁니다. prefer는 일반적인 취향을 말할 때 주로 씁니다: 'I prefer tea to coffee.'(나는 커피보다 차를 좋아한다) would prefer와 would rather는 지금 이 상황에서의 선택을 말할 때 씁니다: 'I'd rather stay in tonight.'(오늘 밤은 그냥 집에 있을래) 세 표현은 뒤에 오는 형태가 모두 다르기 때문에 한국어 화자가 자주 헷갈립니다. prefer A to B, prefer -ing to -ing, would prefer to + 동사원형, would rather + 동사원형 (than + 동사원형)의 구조를 정확히 익히면 식당, 여행, 집 구하기처럼 선택해야 하는 모든 상황에서 자연스럽게 의견을 말할 수 있습니다.",
+    structure: {
+      formulas: [
+        "일반적 취향: prefer + 명사 / -ing + to + 명사 / -ing (I prefer walking to driving.)",
+        "지금의 선택: would prefer + to 부정사 (I'd prefer to stay here.)",
+        "지금의 선택: would rather + 동사원형 (+ than + 동사원형) (I'd rather walk than take the bus.)",
+        "부정: would rather not + 동사원형 (I'd rather not say.)",
+      ],
+      parts: [
+        { label: "prefer A to B", ko: "B보다 A를 더 좋아한다 (than ✗)" },
+        { label: "'d prefer to", ko: "would prefer의 축약, 뒤에 to + 원형" },
+        { label: "'d rather", ko: "would rather의 축약, 뒤에 동사원형 (to ✗)" },
+        { label: "than", ko: "would rather A than B에서만" },
+      ],
+      wordOrder: "would rather의 부정은 not을 rather 뒤에 둡니다: I'd rather not go. (O) / I wouldn't rather go. (X)",
+    },
+    explanation: [
+      {
+        heading: "prefer: 일반적인 취향",
+        body:
+          "prefer는 평소 무엇을 더 좋아하는지 말할 때 씁니다. 비교 대상 앞에는 than이 아니라 to를 씁니다: 'I prefer cats to dogs.' 'She prefers living in the city to living in the country.' 동사를 비교할 때는 양쪽 모두 -ing 형태입니다. 비교 대상 없이 'I prefer the second flat.'처럼 말해도 됩니다. 질문은 'Which do you prefer, the bus or the subway?'처럼 합니다.",
+      },
+      {
+        heading: "would prefer: 지금 이 상황에서",
+        body:
+          "would prefer(축약 'd prefer)는 특정 상황에서의 선택을 공손하게 말합니다. 뒤에는 명사나 to 부정사가 옵니다: 'I'd prefer a window seat.' 'I'd prefer to meet on Friday.' 'Would you prefer tea or coffee?' 손님에게 무엇을 원하는지 물을 때도 자주 씁니다. 'I'd prefer not to talk about it.'처럼 부정은 not to를 씁니다.",
+      },
+      {
+        heading: "would rather: 차라리 ~하겠다",
+        body:
+          "would rather(축약 'd rather)는 would prefer to와 뜻이 거의 같지만 뒤에 to 없이 동사원형이 옵니다: 'I'd rather walk.' 'I'd rather stay at home than go to the party.' 비교할 때는 than을 쓰고, than 뒤에도 동사원형이 옵니다. 부정은 'I'd rather not.'(별로 그러고 싶지 않아요)로, 정중하게 거절할 때 매우 유용합니다. 질문은 'Would you rather live in Seoul or Busan?'처럼 합니다.",
+      },
+      {
+        heading: "세 표현 비교하기",
+        body:
+          "같은 의미를 세 가지로 말할 수 있습니다. 'I prefer staying in to going out.'(평소 취향) 'I'd prefer to stay in tonight.'(오늘의 선택) 'I'd rather stay in tonight than go out.'(오늘의 선택, than 비교) 가장 흔한 실수는 would rather 뒤에 to를 붙이는 것('I'd rather to stay')과 prefer 뒤에 than을 쓰는 것('I prefer tea than coffee')입니다. 형태를 짝으로 외워 두세요: prefer … to, rather … than.",
+      },
+    ],
+    examples: [
+      { en: "I prefer quiet neighbourhoods to busy ones.", ko: "나는 번화한 동네보다 조용한 동네를 좋아한다.", note: "prefer A to B." },
+      { en: "She prefers cycling to driving.", ko: "그녀는 운전보다 자전거 타기를 좋아한다.", note: "-ing to -ing." },
+      { en: "I'd prefer to see the flat in the morning.", ko: "그 집은 오전에 보고 싶어요.", note: "would prefer to." },
+      { en: "I'd rather rent than buy right now.", ko: "지금은 사는 것보다 차라리 세를 사는 게 낫겠어.", note: "rather … than." },
+      { en: "Would you rather have a garden or a balcony?", ko: "정원과 발코니 중 뭐가 더 좋아?", note: "would rather 질문." },
+      { en: "I'd rather not live too far from work.", ko: "직장에서 너무 멀리 살고 싶지는 않아.", note: "would rather not." },
+    ],
+    mistakes: [
+      { wrong: "I prefer tea than coffee.", right: "I prefer tea to coffee.", why: "prefer A to B." },
+      { wrong: "I'd rather to take a taxi.", right: "I'd rather take a taxi.", why: "would rather 뒤에는 동사원형." },
+      { wrong: "I'd prefer stay here.", right: "I'd prefer to stay here.", why: "would prefer 뒤에는 to 부정사." },
+      { wrong: "I wouldn't rather go.", right: "I'd rather not go.", why: "부정은 rather not." },
+    ],
+    comparison: {
+      title: "선호 표현 정리",
+      headers: ["형태", "예시"],
+      rows: [
+        { a: "prefer A to B (평소)", b: "I prefer buses to trains." },
+        { a: "would prefer to + 원형 (지금)", b: "I'd prefer to go by bus." },
+        { a: "would rather + 원형 (than + 원형)", b: "I'd rather go by bus than walk." },
+      ],
+      summary: "prefer는 to와 짝, would rather는 than과 짝이며, would rather 뒤에는 to 없이 동사원형을 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

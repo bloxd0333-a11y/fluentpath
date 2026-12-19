@@ -1491,6 +1491,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "2026", ipa: "/ˌtwenti ˌtwenti ˈsɪks/", ko: "2026년 (twenty twenty-six)" },
     ],
   },
+  {
+    id: "either-neither",
+    level: "B1",
+    title: "either and neither",
+    titleKo: "either / neither 발음 ([이더]/[아이더])",
+    sounds: [
+      { symbol: "/ˈiːðər/", label: "either (미국식 주로): [이더r], ei = 긴 /iː/" },
+      { symbol: "/ˈaɪðə/", label: "either (영국식 주로): [아이더]" },
+      { symbol: "/ð/", label: "th 유성음: 혀끝을 이 사이에 두고 성대를 울림" },
+      { symbol: "/ˈboʊθ/", label: "both: 끝의 th는 무성음 /θ/" },
+    ],
+    mouth:
+      "either와 neither의 가운데 th는 유성음 /ð/입니다. 혀끝을 윗니와 아랫니 사이에 살짝 내밀고, 바람을 내보내면서 목을 울립니다. 한국어의 [ㄷ]처럼 혀를 잇몸에 붙이면 /d/ 소리가 되어 'ee-der'처럼 들립니다. both의 끝 th는 목을 울리지 않는 /θ/로, 혀를 이 사이에 둔 채 바람만 내보냅니다.",
+    voicing: "/ð/는 손을 목에 대면 떨림이 느껴져야 합니다. /θ/(both, think)는 떨림이 없습니다. either, neither, other, rather, together는 모두 유성 /ð/입니다.",
+    koreanDifficulty:
+      "한국어에는 th 소리가 없어서 /ð/를 [ㄷ]로, /θ/를 [ㅆ]로 바꾸기 쉽습니다. either를 [이더], both를 [보쓰]로 말하면 대부분 알아듣지만, rather를 [래더]로 말하면 ladder(사다리)처럼 들릴 수 있습니다. 또 /iː/와 /aɪ/ 두 발음이 모두 맞다는 것을 모르고 영화에서 다른 발음을 들으면 다른 단어라고 오해하기도 합니다. 둘 다 표준이므로 하나를 골라 일관되게 쓰면 됩니다.",
+    stress: "either, neither, rather, other는 모두 첫음절 강세입니다: EIther, NEIther, RAther. So do I / Neither do I에서는 마지막 주어에 강세: so do I ↘ / NEIther do I ↘. 반대 의견은 조동사에 강세: I DON'T. / I DO.",
+    linking: "either_of → [이더러브], neither_of them → [니더러브뎀], both_of → [보써브], rather_than → [래더댄]. of는 약하게 /əv/.",
+    intonation: "동의하는 짧은 대답은 내림조로 끝냅니다: So do I ↘. Neither do I ↘. 선택을 묻는 질문은 첫 선택지에서 올리고 마지막에서 내립니다: Would you rather have a garden ↗ or a balcony ↘?",
+    examples: [
+      { word: "either", ipa: "/ˈiːðər/, /ˈaɪðə/", ko: "둘 중 하나" },
+      { word: "neither", ipa: "/ˈniːðər/, /ˈnaɪðə/", ko: "둘 다 아닌" },
+      { word: "both", ipa: "/boʊθ/", ko: "둘 다 (무성 th)" },
+      { word: "rather", ipa: "/ˈræðər/", ko: "차라리" },
+      { word: "other", ipa: "/ˈʌðər/", ko: "다른" },
+      { word: "together", ipa: "/təˈɡeðər/", ko: "함께" },
+      { word: "either of them", ipa: "/ˈiːðər əv ðəm/", ko: "그 둘 중 하나" },
+      { word: "neither do I", ipa: "/ˈniːðər du ˈaɪ/", ko: "나도 안 그래" },
+      { word: "both of us", ipa: "/ˈboʊθ əv ʌs/", ko: "우리 둘 다" },
+      { word: "I'd rather not.", ipa: "/aɪd ˈræðər ˈnɑt/", ko: "별로 그러고 싶지 않아." },
+      { word: "Either is fine.", ipa: "/ˈiːðər ɪz ˈfaɪn/", ko: "아무거나 괜찮아." },
+      { word: "Neither flat has a garden.", ipa: "/ˈniːðər ˈflæt hæz ə ˈɡɑːrdən/", ko: "두 집 모두 정원이 없다." },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
