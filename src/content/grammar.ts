@@ -4604,6 +4604,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "얼마나 오래(기간)는 for, 언제부터(시점)는 since. 둘 다 현재완료와 함께 씁니다.",
     },
   },
+  {
+    id: "present-past-passive",
+    level: "B1",
+    title: "Present and past passive",
+    titleKo: "현재·과거 수동태 (is made / was built)",
+    concept:
+      "수동태는 '누가 했는지'보다 '무엇이 어떻게 되었는지'가 더 중요할 때 씁니다: Kimchi is made from cabbage.(김치는 배추로 만들어진다) This bridge was built in 1900.(이 다리는 1900년에 지어졌다) 형태는 be동사 + 과거분사(p.p.)이고, be동사로 시제를 나타냅니다. 현재 수동태는 am/is/are + p.p., 과거 수동태는 was/were + p.p.입니다. 능동태 문장의 목적어가 수동태의 주어가 됩니다: People speak English here. → English is spoken here. 뉴스, 과학, 제조 과정, 역사 설명처럼 객관적인 글에서 특히 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "현재: am / is / are + p.p. (Cars are made in this factory.)",
+        "과거: was / were + p.p. (The museum was opened in 1990.)",
+        "부정: is not / was not + p.p. (It wasn't finished.)",
+        "의문: Is / Was + 주어 + p.p.? (Where was it made?)",
+      ],
+      parts: [
+        { label: "be동사", ko: "시제와 수를 나타냄" },
+        { label: "과거분사 (p.p.)", ko: "동사의 3단 변화 마지막 형태" },
+        { label: "능동 목적어 → 수동 주어", ko: "They built it. → It was built." },
+        { label: "by + 행위자", ko: "필요할 때만" },
+      ],
+      wordOrder: "수동태의 주어는 동작을 받는 대상입니다. 과거분사는 규칙 동사는 -ed(made는 불규칙), 불규칙 동사는 따로 외워야 합니다: build-built-built, write-wrote-written, steal-stole-stolen, speak-spoke-spoken.",
+    },
+    explanation: [
+      {
+        heading: "능동태 vs 수동태",
+        body:
+          "능동태는 행동하는 사람이 주어입니다: 'Samsung makes these phones.' 수동태는 행동을 받는 대상이 주어입니다: 'These phones are made by Samsung.' 두 문장은 같은 사실을 말하지만 초점이 다릅니다. 휴대폰 자체에 대해 이야기하고 있다면 수동태가 자연스럽습니다. 한국어는 '만들어진다, 지어졌다' 같은 수동 표현이 영어만큼 많지 않아서, 한국어 화자는 영어에서도 능동태만 쓰거나 'They make it in China'처럼 막연한 주어를 넣는 경향이 있습니다.",
+      },
+      {
+        heading: "be동사가 시제를 정한다",
+        body:
+          "수동태에서 과거분사는 변하지 않고 be동사가 시제를 나타냅니다. 현재: 'Rice is grown in Asia.' 과거: 'The pyramids were built 4,500 years ago.' 주어가 단수이면 is/was, 복수이면 are/were를 씁니다. 가장 흔한 실수는 be동사를 빠뜨리는 것입니다: 'This book written in 1950.'(✗) → 'This book was written in 1950.' 또 과거분사 대신 과거형을 쓰는 실수도 많습니다: 'It was wrote'(✗) → 'It was written'.",
+      },
+      {
+        heading: "언제 수동태를 쓸까?",
+        body:
+          "수동태는 세 가지 경우에 특히 자연스럽습니다. 첫째, 행위자를 모르는 경우: 'My bike was stolen last night.'(누가 훔쳤는지 모름) 둘째, 행위자가 중요하지 않거나 뻔한 경우: 'The streets are cleaned every morning.'(청소부가 청소하는 것은 당연함) 셋째, 대상에 초점을 맞추고 싶은 경우: 'Hangeul was created in 1443.' 반대로 일상 대화에서 누가 했는지가 중요하면 능동태가 더 자연스럽습니다.",
+      },
+      {
+        heading: "자동사는 수동태가 없다",
+        body:
+          "목적어를 갖지 않는 동사(happen, arrive, die, rain, seem 등)는 수동태로 만들 수 없습니다. 'The accident was happened.'(✗) → 'The accident happened.' 'He was died in 1990.'(✗) → 'He died in 1990.' 한국어의 '일어났다, 돌아가셨다'를 수동처럼 느껴 be동사를 붙이는 실수가 흔합니다. 수동태로 바꾸기 전에 원래 동사에 목적어가 있는지 확인하세요.",
+      },
+    ],
+    examples: [
+      { en: "Kimchi is made from cabbage and red pepper.", ko: "김치는 배추와 고춧가루로 만들어진다.", note: "현재 수동태." },
+      { en: "English is spoken in many countries.", ko: "영어는 많은 나라에서 쓰인다.", note: "speak-spoke-spoken." },
+      { en: "This bridge was built in 1900.", ko: "이 다리는 1900년에 지어졌다.", note: "과거 수동태." },
+      { en: "My bike was stolen last night.", ko: "어젯밤 내 자전거를 도둑맞았다.", note: "행위자를 모름." },
+      { en: "The streets are cleaned every morning.", ko: "거리는 매일 아침 청소된다.", note: "행위자가 뻔함." },
+      { en: "Where were these photos taken?", ko: "이 사진들은 어디서 찍혔어?", note: "과거 수동태 의문문." },
+    ],
+    mistakes: [
+      { wrong: "This book written in 1950.", right: "This book was written in 1950.", why: "수동태에는 be동사가 필요합니다." },
+      { wrong: "The window was broke.", right: "The window was broken.", why: "과거형(broke)이 아니라 과거분사(broken)." },
+      { wrong: "The accident was happened at 9 p.m.", right: "The accident happened at 9 p.m.", why: "happen은 목적어가 없어 수동태가 없습니다." },
+      { wrong: "These cars is made in Ulsan.", right: "These cars are made in Ulsan.", why: "복수 주어에는 are." },
+    ],
+    comparison: {
+      title: "능동태 vs 수동태",
+      headers: ["능동태 (누가 했나)", "수동태 (무엇이 되었나)"],
+      rows: [
+        { a: "Workers build cars here.", b: "Cars are built here." },
+        { a: "Someone stole my wallet.", b: "My wallet was stolen." },
+        { a: "King Sejong created Hangeul.", b: "Hangeul was created by King Sejong." },
+      ],
+      summary: "행동하는 사람이 중요하면 능동태, 행동을 받는 대상이 중요하면 수동태(be + p.p.)입니다.",
+    },
+  },
+  {
+    id: "by-agent",
+    level: "B1",
+    title: "by + agent: when to use it",
+    titleKo: "by + 행위자 (언제 쓰고 언제 뺄까)",
+    concept:
+      "수동태 문장에서 누가 그 행동을 했는지 말하고 싶으면 by + 행위자를 붙입니다: Hamlet was written by Shakespeare.(햄릿은 셰익스피어가 썼다) 하지만 실제로 쓰이는 수동태 문장의 대부분은 by를 쓰지 않습니다. 행위자를 모르거나, 중요하지 않거나, 너무 뻔하기 때문입니다: My phone was stolen.(by someone은 쓸 필요 없음) The suspect was arrested.(by the police는 뻔함) by + 행위자는 그 정보가 새롭거나 중요할 때만 씁니다. 작가, 발명가, 감독, 건축가처럼 '누가 만들었는지'가 핵심인 경우가 대표적입니다.",
+    structure: {
+      formulas: [
+        "be + p.p. + by + 행위자 (The Mona Lisa was painted by da Vinci.)",
+        "be + p.p. (행위자 생략) (The road was closed.)",
+        "be + p.p. + with + 도구 (The door was opened with a key.)",
+        "be made of / from / in / by (재료 / 원료 / 장소 / 만든 사람)",
+      ],
+      parts: [
+        { label: "by + 사람·기관", ko: "누가 했는지 (중요할 때만)" },
+        { label: "with + 도구", ko: "무엇으로 했는지" },
+        { label: "생략", ko: "모르거나, 뻔하거나, 중요하지 않을 때" },
+        { label: "by someone / people", ko: "거의 쓰지 않음" },
+      ],
+      wordOrder: "by + 행위자는 보통 과거분사 뒤에 옵니다. 시간·장소 표현이 함께 있으면 보통 by구가 먼저 옵니다: It was built by the Romans in the 2nd century.",
+    },
+    explanation: [
+      {
+        heading: "by는 새로운 정보일 때",
+        body:
+          "영어 문장은 새로운 정보를 문장 끝에 두는 경향이 있습니다. 'This song was written by a 15-year-old girl.'에서 듣는 사람이 가장 놀랄 정보는 '15살 소녀'입니다. 그래서 by구가 문장 끝에서 강조됩니다. 'Who painted this?' 'It was painted by my grandfather.'처럼 누가 했는지를 묻고 답할 때도 by를 씁니다. 반대로 행위자가 이미 알려진 정보라면 굳이 말하지 않습니다.",
+      },
+      {
+        heading: "by를 생략하는 경우",
+        body:
+          "다음과 같은 경우에는 by를 쓰지 않는 것이 자연스럽습니다. 행위자를 모를 때: 'My car was damaged.' 행위자가 일반적인 사람들일 때: 'Rice is eaten all over Asia.'(by people ✗) 행위자가 뻔할 때: 'He was arrested.'(by the police는 당연함), 'The patient was operated on yesterday.'(by a doctor는 당연함) 'by someone', 'by people', 'by them'처럼 아무 정보도 없는 by구는 문장을 어색하게 만듭니다.",
+      },
+      {
+        heading: "by vs with",
+        body:
+          "by는 행동을 한 사람이나 기관을 나타내고, with는 사용한 도구나 재료를 나타냅니다. 'The letter was written by my sister.'(누가) / 'The letter was written with a fountain pen.'(무엇으로) 'The cake was decorated with strawberries.'(딸기로 장식됨) 'The window was broken by a ball.'처럼 무생물이 원인일 때는 by를 쓰기도 합니다. 도구를 '사용한' 느낌이면 with, 원인이면 by라고 생각하면 됩니다.",
+      },
+      {
+        heading: "made of, made from, made in, made by",
+        body:
+          "be made 뒤에는 여러 전치사가 올 수 있어 헷갈리기 쉽습니다. made of: 재료가 그대로 보임(made of glass). made from: 원료가 변형됨(made from grapes). made in: 장소(made in Korea). made by: 만든 사람이나 회사(made by hand, made by Hyundai). 제품을 소개하거나 과정을 설명할 때 이 네 가지를 정확히 구별하면 훨씬 자연스러운 영어가 됩니다.",
+      },
+    ],
+    examples: [
+      { en: "Hamlet was written by Shakespeare.", ko: "햄릿은 셰익스피어가 썼다.", note: "작가 = 중요한 정보." },
+      { en: "My wallet was stolen on the subway.", ko: "지하철에서 지갑을 도둑맞았다.", note: "행위자 모름 = by 생략." },
+      { en: "The thief was arrested this morning.", ko: "그 도둑은 오늘 아침 체포되었다.", note: "by the police는 뻔함." },
+      { en: "The door was opened with a credit card.", ko: "그 문은 신용카드로 열렸다.", note: "도구 = with." },
+      { en: "This bag is made of leather and made in Italy.", ko: "이 가방은 가죽으로 만들어졌고 이탈리아산이다.", note: "재료 of, 장소 in." },
+      { en: "These cookies were made by my daughter.", ko: "이 쿠키는 내 딸이 만들었다.", note: "만든 사람 = by." },
+    ],
+    mistakes: [
+      { wrong: "Rice is eaten by people in Asia.", right: "Rice is eaten in Asia.", why: "by people은 정보가 없어 생략합니다." },
+      { wrong: "The letter was written by a pen.", right: "The letter was written with a pen.", why: "도구는 with." },
+      { wrong: "This shirt is made from cotton by Vietnam.", right: "This shirt is made of cotton in Vietnam.", why: "장소는 in, 보이는 재료는 of." },
+      { wrong: "He was arrested from the police.", right: "He was arrested (by the police).", why: "행위자는 by. 보통은 생략합니다." },
+    ],
+    comparison: {
+      title: "by를 쓸까, 뺄까?",
+      headers: ["by + 행위자 (중요함)", "생략 (모름·뻔함·일반)"],
+      rows: [
+        { a: "It was designed by a famous architect.", b: "It was built in 1990." },
+        { a: "The song was sung by BTS.", b: "The song is played on the radio a lot." },
+        { a: "The cake was made by my mom.", b: "Cakes are sold here." },
+      ],
+      summary: "누가 했는지가 새롭고 중요하면 by, 아니면 생략합니다. 도구는 with입니다.",
+    },
+  },
+  {
+    id: "modal-passive",
+    level: "B1",
+    title: "Passive with modals: must be done, can be used",
+    titleKo: "조동사 수동태 (can be / must be / should be + p.p.)",
+    concept:
+      "조동사(can, must, should, will, might, have to) 뒤에 수동태를 쓸 때는 조동사 + be + 과거분사의 형태가 됩니다: This app can be used offline.(이 앱은 오프라인에서도 쓸 수 있다) Phones must be turned off during the exam.(시험 중에는 휴대폰을 꺼야 한다) The results will be announced tomorrow.(결과는 내일 발표될 것이다) 조동사 뒤에는 항상 동사원형이 오기 때문에 is, are, was가 아니라 원형 be를 씁니다. 규칙, 안내문, 설명서, 공지 사항에서 아주 자주 볼 수 있는 형태이며, 누가 해야 하는지보다 무엇이 되어야 하는지를 강조합니다.",
+    structure: {
+      formulas: [
+        "can / could + be + p.p. (It can be recycled.)",
+        "must / have to + be + p.p. (Tickets must be shown.)",
+        "should + be + p.p. (Plastic should be banned.)",
+        "will / might + be + p.p. (It will be finished soon.)",
+      ],
+      parts: [
+        { label: "조동사", ko: "가능, 의무, 조언, 미래" },
+        { label: "be (원형)", ko: "조동사 뒤라서 항상 be" },
+        { label: "과거분사", ko: "done, used, sent, made …" },
+        { label: "부정", ko: "can't / mustn't / shouldn't + be + p.p." },
+      ],
+      wordOrder: "조동사 + be + p.p.의 순서는 바뀌지 않습니다: must be done (must done ✗, must is done ✗). 부정은 조동사 뒤에 not: It must not be opened. 의문은 조동사가 앞으로: Can it be fixed?",
+    },
+    explanation: [
+      {
+        heading: "형태: 조동사 + be + p.p.",
+        body:
+          "능동태 'You must wear a helmet.'을 수동태로 바꾸면 'A helmet must be worn.'이 됩니다. 조동사 must는 그대로 두고, 그 뒤에 be + 과거분사(worn)를 붙입니다. 조동사 뒤에는 항상 원형이 오기 때문에 is나 are가 아니라 be입니다. 'It can is used'(✗), 'It must washed'(✗)처럼 be를 빠뜨리거나 바꾸는 실수가 흔합니다. have to도 같은 방식입니다: 'The form has to be signed.'",
+      },
+      {
+        heading: "규칙과 안내문",
+        body:
+          "공공장소의 안내문은 거의 조동사 수동태로 쓰여 있습니다. 'Bags must be left at the entrance.'(가방은 입구에 두어야 합니다) 'Food may not be eaten in the library.' 'This medicine should be taken after meals.' 이런 문장에서는 '누가' 해야 하는지(you, visitors)보다 '무엇이' 되어야 하는지가 중요하기 때문에 수동태가 자연스럽습니다. 시험에서도 안내문을 읽고 이해하는 문제로 자주 나옵니다.",
+      },
+      {
+        heading: "가능성과 미래",
+        body:
+          "can be + p.p.는 '~될 수 있다': 'Glass can be recycled many times.' 'This problem can't be solved easily.' will be + p.p.는 '~될 것이다': 'The new station will be opened next year.' might be + p.p.는 '~될지도 모른다': 'The game might be cancelled because of the rain.' 제품 설명, 뉴스, 계획을 말할 때 매우 유용합니다.",
+      },
+      {
+        heading: "should be + p.p.로 의견 말하기",
+        body:
+          "사회 문제에 대한 의견을 말할 때 should be + p.p.를 쓰면 객관적이고 격식 있게 들립니다. 'Smoking should be banned in all public places.' 'More money should be spent on education.' 'Young people should be given more chances.' '정부가 ~해야 한다'고 주어를 정하지 않고도 의견을 분명하게 전달할 수 있어서 B1 쓰기 시험의 의견 글에서 특히 좋은 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "This app can be used offline.", ko: "이 앱은 오프라인에서도 사용할 수 있다.", note: "can be + p.p." },
+      { en: "Phones must be turned off during the exam.", ko: "시험 중에는 휴대폰을 꺼야 한다.", note: "규칙." },
+      { en: "The results will be announced tomorrow.", ko: "결과는 내일 발표될 것이다.", note: "미래 수동." },
+      { en: "This medicine should be taken after meals.", ko: "이 약은 식후에 복용해야 한다.", note: "should be + p.p." },
+      { en: "The match might be cancelled because of the rain.", ko: "비 때문에 경기가 취소될지도 모른다.", note: "might be + p.p." },
+      { en: "More money should be spent on public transport.", ko: "대중교통에 더 많은 돈이 쓰여야 한다.", note: "의견 표현." },
+    ],
+    mistakes: [
+      { wrong: "The form must signed by a parent.", right: "The form must be signed by a parent.", why: "조동사 뒤 수동태에는 be가 필요합니다." },
+      { wrong: "It can is recycled.", right: "It can be recycled.", why: "조동사 뒤에는 원형 be." },
+      { wrong: "The work will be finish tomorrow.", right: "The work will be finished tomorrow.", why: "be 뒤에는 과거분사." },
+      { wrong: "Smoking should ban in parks.", right: "Smoking should be banned in parks.", why: "흡연은 금지'되는' 대상이므로 수동태." },
+    ],
+    comparison: {
+      title: "능동 vs 조동사 수동",
+      headers: ["능동태", "조동사 수동태"],
+      rows: [
+        { a: "You must show your ticket.", b: "Tickets must be shown." },
+        { a: "We can recycle glass.", b: "Glass can be recycled." },
+        { a: "They will open the station next year.", b: "The station will be opened next year." },
+      ],
+      summary: "조동사는 그대로, 그 뒤에 be + 과거분사. 규칙·안내·의견에서 자주 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

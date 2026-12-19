@@ -1185,6 +1185,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "The invention that changed my life | was the internet.", ipa: "/ði ɪnˈvenʃən ðət ˈtʃeɪndʒd maɪ ˈlaɪf | wəz ði ˈɪntərnet/", ko: "내 삶을 바꾼 발명은 인터넷이었다" },
     ],
   },
+  {
+    id: "participle-endings",
+    level: "B1",
+    title: "Past participle endings in the passive",
+    titleKo: "과거분사 어미와 수동태 리듬",
+    sounds: [
+      { symbol: "/t/ /d/ /ɪd/", label: "-ed 세 가지: washed /t/, cleaned /d/, painted /ɪd/" },
+      { symbol: "/ən/", label: "-en 어미는 약한 [은]: written, stolen, broken" },
+      { symbol: "/wəz/ /wər/", label: "was, were는 약형: [워즈] → [wəz]" },
+      { symbol: "be /bi/", label: "can be, must be의 be는 짧고 약하게" },
+    ],
+    mouth:
+      "-en 어미는 혀끝을 윗잇몸에 댄 채로 /n/을 내는 '음절 n'입니다. written은 [리튼]보다 [릿은]에 가깝게, t에서 혀를 떼지 않고 바로 코로 /n/을 냅니다. stolen, broken, spoken은 마지막 음절을 [은]처럼 아주 짧게 말합니다. -ed 어미는 앞 소리가 무성음이면 /t/(washed [와쉬트]), 유성음이면 /d/(cleaned [클린드]), t·d로 끝나면 /ɪd/(painted [페인티드])입니다.",
+    voicing: "-ed의 /t/와 /d/는 앞 소리의 유성·무성을 따라갑니다: stopped /t/, played /d/. 수동태의 was, were는 약형에서 모음이 /ə/로 줄어듭니다: It was made /ɪt wəz ˈmeɪd/.",
+    koreanDifficulty:
+      "한국어 화자는 -ed를 모두 [드]로, -en을 [은]이 아니라 [엔]으로 길게 발음하는 경향이 있습니다: washed를 [와쉬드], broken을 [브로켄]처럼 말하면 원어민에게 어색하게 들립니다. 또 수동태에서 was, be를 강하게 말해 [잇 워즈 메이드]처럼 모든 단어에 같은 힘을 주면 리듬이 무너집니다. 듣기에서는 약하게 발음된 was / were를 놓쳐 수동태인지 알아차리지 못하는 경우가 많습니다.",
+    stress: "수동태 문장에서는 be동사와 조동사가 약하고, 과거분사와 주어의 내용어에 강세가 옵니다: The BRIDGE was BUILT in nineteen HUNdred. / PHONES must be turned OFF. 행위자를 강조할 때는 by 뒤의 명사에 강세: It was written by SHAKEspeare.",
+    linking: "was_opened → [워조픈드], were_invented → [워린벤티드], can_be_used → [컨비유즈드], must_be_done → [머스비던] (t 탈락).",
+    intonation: "안내문 수동태는 마지막 내용어에서 분명하게 내립니다: Tickets must be SHOWN ↘. 의문문 Was it made in KOrea? ↗는 Yes/No 질문이라 올립니다.",
+    examples: [
+      { word: "washed", ipa: "/wɑːʃt/", ko: "씻긴 (/t/)" },
+      { word: "cleaned", ipa: "/kliːnd/", ko: "청소된 (/d/)" },
+      { word: "painted", ipa: "/ˈpeɪntɪd/", ko: "칠해진 (/ɪd/)" },
+      { word: "written", ipa: "/ˈrɪtən/", ko: "쓰인 (/ən/)" },
+      { word: "stolen", ipa: "/ˈstoʊlən/", ko: "도난당한" },
+      { word: "broken", ipa: "/ˈbroʊkən/", ko: "깨진, 고장 난" },
+      { word: "spoken", ipa: "/ˈspoʊkən/", ko: "말해지는, 쓰이는" },
+      { word: "It was made in Korea.", ipa: "/ɪt wəz ˈmeɪd ɪn kəˈriːə/", ko: "그건 한국에서 만들어졌다" },
+      { word: "My bike was stolen.", ipa: "/maɪ ˈbaɪk wəz ˈstoʊlən/", ko: "내 자전거를 도둑맞았다" },
+      { word: "The windows were cleaned.", ipa: "/ðə ˈwɪndoʊz wər ˈkliːnd/", ko: "창문이 청소되었다" },
+      { word: "It can be recycled.", ipa: "/ɪt kən bi ˌriːˈsaɪkəld/", ko: "그것은 재활용될 수 있다" },
+      { word: "English is spoken here.", ipa: "/ˈɪŋɡlɪʃ ɪz ˈspoʊkən hɪr/", ko: "여기서는 영어가 쓰인다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

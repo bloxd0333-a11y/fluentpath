@@ -4356,5 +4356,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "강세는 TURNing에: TURNing point.",
     usage: "인생 이야기, 성취 이야기에서 자주 씁니다.",
   },
+  {
+    id: "produce", word: "produce", ko: "생산하다", ipa: "/prəˈduːs/", pos: "verb", level: "B1",
+    examples: [
+      { en: "This factory produces 500 cars a day.", ko: "이 공장은 하루에 자동차 500대를 생산한다." },
+      { en: "Korea produces a lot of rice.", ko: "한국은 쌀을 많이 생산한다." },
+    ],
+    synonyms: ["make", "manufacture"], antonyms: ["consume"], collocations: ["produce goods", "produce electricity", "be produced in …"],
+    mistake: "명사 PROduce(농산물)는 강세가 첫 음절, 동사 proDUCE는 둘째 음절.",
+    usage: "명사 production(생산), product(제품).",
+  },
+  {
+    id: "product", word: "product", ko: "제품, 상품", ipa: "/ˈprɑːdʌkt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Our new product will be launched next month.", ko: "우리 신제품은 다음 달에 출시된다." },
+      { en: "These products are made from recycled materials.", ko: "이 제품들은 재활용 재료로 만들어졌다." },
+    ],
+    synonyms: ["goods", "item"], antonyms: [], collocations: ["a new product", "launch a product", "dairy products"],
+    mistake: "강세는 첫 음절: PROD-uct.",
+    usage: "dairy products = 유제품, beauty products = 미용 제품.",
+  },
+  {
+    id: "manufacture", word: "manufacture", ko: "(공장에서) 제조하다", ipa: "/ˌmænjəˈfæktʃər/", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "The company manufactures phone parts.", ko: "그 회사는 휴대폰 부품을 제조한다." },
+      { en: "Most toys are manufactured in Asia.", ko: "대부분의 장난감은 아시아에서 제조된다." },
+    ],
+    synonyms: ["produce", "make"], antonyms: [], collocations: ["be manufactured in …", "manufacturing industry", "manufacturer"],
+    mistake: "강세는 셋째 음절: man-u-FAC-ture.",
+    usage: "manufacturer = 제조업체.",
+  },
+  {
+    id: "export", word: "export", ko: "수출하다; 수출(품)", ipa: "/ɪkˈspɔːrt/ (v), /ˈekspɔːrt/ (n)", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "Korea exports cars and ships.", ko: "한국은 자동차와 배를 수출한다." },
+      { en: "Semiconductors are Korea's biggest export.", ko: "반도체는 한국의 최대 수출품이다." },
+    ],
+    synonyms: ["sell abroad"], antonyms: ["import"], collocations: ["export to …", "be exported to …", "a major export"],
+    mistake: "동사 exPORT, 명사 EXport: 강세 위치로 품사를 구별합니다.",
+    usage: "export A to B = A를 B로 수출하다.",
+  },
+  {
+    id: "import", word: "import", ko: "수입하다; 수입(품)", ipa: "/ɪmˈpɔːrt/ (v), /ˈɪmpɔːrt/ (n)", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "Korea imports most of its oil.", ko: "한국은 석유 대부분을 수입한다." },
+      { en: "These bananas are imported from the Philippines.", ko: "이 바나나는 필리핀에서 수입된다." },
+    ],
+    synonyms: ["buy from abroad"], antonyms: ["export"], collocations: ["import from …", "be imported from …", "imported goods"],
+    mistake: "동사 imPORT, 명사 IMport.",
+    usage: "import A from B = B에서 A를 수입하다.",
+  },
+  {
+    id: "assemble", word: "assemble", ko: "조립하다; 모이다", ipa: "/əˈsembəl/", pos: "verb", level: "B1",
+    examples: [
+      { en: "The cars are assembled by robots.", ko: "자동차는 로봇이 조립한다." },
+      { en: "It took me two hours to assemble the desk.", ko: "책상을 조립하는 데 두 시간 걸렸다." },
+    ],
+    synonyms: ["put together", "build"], antonyms: ["take apart"], collocations: ["assemble furniture", "be assembled in …", "assembly line"],
+    mistake: "일상 대화에서는 put together를 더 자주 씁니다.",
+    usage: "assembly line = 조립 라인.",
+  },
+  {
+    id: "steal", word: "steal", ko: "훔치다", ipa: "/stiːl/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Someone stole my bike last night.", ko: "어젯밤 누가 내 자전거를 훔쳐 갔다." },
+      { en: "My wallet was stolen on the bus.", ko: "버스에서 지갑을 도둑맞았다." },
+    ],
+    synonyms: ["take", "rob (사람·장소)"], antonyms: ["return"], collocations: ["steal money", "be stolen", "stolen car"],
+    mistake: "steal + 물건 / rob + 사람·장소: They stole my phone. / They robbed a bank.",
+    usage: "불규칙 동사: steal - stole - stolen.",
+  },
+  {
+    id: "arrest", word: "arrest", ko: "체포하다; 체포", ipa: "/əˈrest/", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "The police arrested two men.", ko: "경찰이 두 남자를 체포했다." },
+      { en: "He was arrested for drunk driving.", ko: "그는 음주 운전으로 체포되었다." },
+    ],
+    synonyms: ["catch", "detain"], antonyms: ["release"], collocations: ["be arrested for …", "under arrest", "make an arrest"],
+    mistake: "'~혐의로 체포되다'는 be arrested for + 명사/-ing.",
+    usage: "You're under arrest! = 당신을 체포합니다!",
+  },
+  {
+    id: "thief", word: "thief", ko: "도둑", ipa: "/θiːf/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The thief ran away with my bag.", ko: "도둑이 내 가방을 들고 도망갔다." },
+      { en: "Thieves broke into the shop last night.", ko: "어젯밤 도둑들이 가게에 침입했다." },
+    ],
+    synonyms: ["robber", "burglar (주거 침입)"], antonyms: [], collocations: ["a car thief", "catch a thief", "thieves"],
+    mistake: "복수형은 thieves (f → ves).",
+    usage: "th는 /θ/ [쓰]: thief [씨프].",
+  },
+  {
+    id: "robbery", word: "robbery", ko: "강도 (사건)", ipa: "/ˈrɑːbəri/", pos: "noun", level: "B1",
+    examples: [
+      { en: "There was a robbery at the bank yesterday.", ko: "어제 은행에서 강도 사건이 있었다." },
+      { en: "The robbery was caught on camera.", ko: "그 강도 사건은 카메라에 찍혔다." },
+    ],
+    synonyms: ["theft", "burglary"], antonyms: [], collocations: ["a bank robbery", "armed robbery", "commit a robbery"],
+    mistake: "rob(동사) → robber(사람) → robbery(사건).",
+    usage: "rob + 사람/장소: They robbed the bank.",
+  },
+  {
+    id: "suspect", word: "suspect", ko: "용의자; 의심하다", ipa: "/ˈsʌspekt/ (n), /səˈspekt/ (v)", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "The police are looking for a suspect.", ko: "경찰은 용의자를 찾고 있다." },
+      { en: "I suspect he's lying.", ko: "그가 거짓말을 하고 있다고 의심돼." },
+    ],
+    synonyms: ["accused"], antonyms: ["witness"], collocations: ["the main suspect", "suspect someone of …", "arrest a suspect"],
+    mistake: "명사 SUSpect, 동사 susPECT: 강세로 품사를 구별합니다.",
+    usage: "suspect A of B = A를 B 혐의로 의심하다.",
+  },
+  {
+    id: "victim", word: "victim", ko: "피해자, 희생자", ipa: "/ˈvɪktɪm/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The victim was taken to hospital.", ko: "피해자는 병원으로 옮겨졌다." },
+      { en: "Thousands were victims of the flood.", ko: "수천 명이 홍수의 피해자였다." },
+    ],
+    synonyms: ["casualty"], antonyms: ["attacker"], collocations: ["the victim of …", "crime victims", "fall victim to …"],
+    mistake: "발음은 [빅팀] /ˈvɪktɪm/.",
+    usage: "be the victim of a crime = 범죄의 피해자가 되다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
