@@ -41,7 +41,7 @@ function LessonInner() {
 
   if (!ready) return <Spinner />;
   if (!lesson)
-    return <Empty icon="BookOpen" title={tr("레슨을 찾을 수 없어요")} body={tr("주소가 올바른지 확인해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
+    return <Empty icon="BookOpen" doodle="clumsy" title={tr("레슨을 찾을 수 없어요")} body={tr("주소가 올바른지 확인해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
 
   const unit = unitById[lesson.unitId];
   const unlocked = isLessonUnlocked(state, lesson.id);
@@ -93,10 +93,10 @@ function LessonInner() {
   }
 
   if (!unlocked) {
-    return <Empty icon="BookOpen" title={tr("아직 잠긴 레슨이에요")} body={tr("같은 단원의 앞 레슨을 먼저 통과해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
+    return <Empty icon="BookOpen" doodle="sitting" title={tr("아직 잠긴 레슨이에요")} body={tr("같은 단원의 앞 레슨을 먼저 통과해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
   }
   if (lesson.kind === "exam" && currentHearts(state.hearts).count === 0) {
-    return <Empty icon="BookOpen" title={tr("하트가 없어요")} body={tr("단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다.")} action={<ButtonLink href="/session/review" className="mt-3">{tr("복습하고 하트 얻기")}</ButtonLink>} />;
+    return <Empty icon="BookOpen" doodle="laying" title={tr("하트가 없어요")} body={tr("단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다.")} action={<ButtonLink href="/session/review" className="mt-3">{tr("복습하고 하트 얻기")}</ButtonLink>} />;
   }
 
   const items: SessionItem[] = lesson.exercises.map((ex) => ({ ex }));

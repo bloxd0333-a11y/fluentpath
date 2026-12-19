@@ -11,6 +11,7 @@ import { cn } from "./ui";
 import { Onboarding } from "./Onboarding";
 import { LanguagePicker } from "./LanguagePicker";
 import { tr } from "@/lib/i18n";
+import { Coin } from "@/components/art";
 
 const NAV = [
   { href: "/", label: "학습", en: "Learn", icon: BookOpen },
@@ -58,7 +59,7 @@ function StreakReminder() {
       if (now.getHours() < 20 || state.streak.lastActive === today || localStorage.getItem(key) === today) return;
       if (state.streak.current === 0) return;
       localStorage.setItem(key, today);
-      new Notification("FluentPath 🔥", { body: tr("{n}일 연속 학습이 끊기기 전에 레슨 하나만 해 볼까요?", { n: state.streak.current }), icon: "/icon.svg" });
+      new Notification("FluentPath", { body: tr("{n}일 연속 학습이 끊기기 전에 레슨 하나만 해 볼까요?", { n: state.streak.current }), icon: "/icon.svg" });
     };
     check();
     const t = setInterval(check, 10 * 60 * 1000);
@@ -79,7 +80,7 @@ export function StatsBar({ compact = false }: { compact?: boolean }) {
         {streak.value}
       </Link>
       <Link href="/shop" className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-extrabold text-sky-600 hover:bg-[var(--surface-2)] dark:text-sky-300" title="Fish Coins">
-        <span aria-hidden>🐟</span>
+        <Coin size={20} className="text-current" />
         {state.coins}
       </Link>
       <Link

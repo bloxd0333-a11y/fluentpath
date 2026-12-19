@@ -78,7 +78,7 @@ export default function NotebookPage() {
           <div className="mt-6 text-center"><Button variant="ghost" onClick={() => setCards(false)}>{tr("목록으로")}</Button></div>
         </>
       ) : state.notebook.length === 0 ? (
-        <Empty icon="Library" title={tr("아직 저장된 단어가 없어요")} body={tr("어휘 레슨을 완료하면 단어와 예문이 여기에 쌓이고, 간격 반복으로 복습 일정이 잡혀요.")} action={<ButtonLink href="/" className="mt-3">{tr("레슨 하러 가기")}</ButtonLink>} />
+        <Empty icon="Library" doodle="sitting-reading" title={tr("아직 저장된 단어가 없어요")} body={tr("어휘 레슨을 완료하면 단어와 예문이 여기에 쌓이고, 간격 반복으로 복습 일정이 잡혀요.")} action={<ButtonLink href="/" className="mt-3">{tr("레슨 하러 가기")}</ButtonLink>} />
       ) : (
         <>
           <label className="mb-4 flex items-center gap-2 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-2">

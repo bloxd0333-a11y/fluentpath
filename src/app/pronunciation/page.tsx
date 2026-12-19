@@ -10,6 +10,7 @@ import { listenOnce, sttSupported } from "@/lib/speech";
 import { Card, Pill, SectionTitle, cn } from "@/components/ui";
 import { SpeakButton } from "@/components/lesson/Teaching";
 import { pick, tr } from "@/lib/i18n";
+import { IconText } from "@/components/art";
 
 const DRILLS = [
   { label: "문장 강세", text: "I didn't say she stole the money.", note: "강세를 두는 단어에 따라 뜻이 달라집니다. 'I'를 강조하면 '내가 말한 게 아니야', 'stole'을 강조하면 '훔친 게 아니라 빌렸다'는 뜻이 됩니다." },
@@ -68,7 +69,7 @@ export default function PronunciationLab() {
     <div className="mx-auto max-w-3xl">
       <Link href="/practice" className="mb-3 inline-flex items-center gap-1 font-bold text-[var(--muted)]"><ArrowLeft size={18} /> {tr("연습")}</Link>
       <h1 className="text-2xl font-black">{tr("발음 연구실")}</h1>
-      <p className="keep-all mb-6 text-[var(--muted)]">{tr("듣고(🔊), 천천히 듣고(🐢), 녹음해서 비교해 보세요. 비교는 브라우저 음성 인식이 알아들은 단어를 기준으로 하므로, 소리 하나하나의 정밀 평가가 아닌 '알아듣기 쉬운 발음인지'를 확인하는 용도입니다.")}</p>
+      <p className="keep-all mb-6 text-[var(--muted)]"><IconText text={tr("듣고(🔊), 천천히 듣고(🐢), 녹음해서 비교해 보세요. 비교는 브라우저 음성 인식이 알아들은 단어를 기준으로 하므로, 소리 하나하나의 정밀 평가가 아닌 '알아듣기 쉬운 발음인지'를 확인하는 용도입니다.")} /></p>
 
       <SectionTitle>{tr("소리별 레슨")}</SectionTitle>
       <div className="mb-8 grid gap-3 sm:grid-cols-3">

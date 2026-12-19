@@ -21,7 +21,7 @@ export default function LoginPage() {
   }, [session, router]);
 
   if (!cloud)
-    return <Empty icon="Users" title={tr("계정 서버가 아직 연결되지 않았어요")} body={tr("지금은 이 브라우저에 진도가 저장돼요. 서버가 연결되면 로그인해서 여러 기기에서 이어서 학습할 수 있어요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로")}</ButtonLink>} />;
+    return <Empty icon="Users" doodle="coffee" title={tr("계정 서버가 아직 연결되지 않았어요")} body={tr("지금은 이 브라우저에 진도가 저장돼요. 서버가 연결되면 로그인해서 여러 기기에서 이어서 학습할 수 있어요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로")}</ButtonLink>} />;
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();

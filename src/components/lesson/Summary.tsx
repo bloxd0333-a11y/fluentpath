@@ -10,6 +10,14 @@ import { lessonForTag, tagLabel } from "@/lib/tags";
 import { lessonById } from "@/content/courses";
 import { Button, ButtonLink, cn } from "@/components/ui";
 import { pick, tr } from "@/lib/i18n";
+import { Coin, Doodle, IconText } from "@/components/art";
+import { Fish, PartyPopper, Sparkles, Star } from "lucide-react";
+
+function Confetti({ i, size }: { i: number; size: number }) {
+  const colors = ["text-gold", "text-coral", "text-sky-500", "text-mint"];
+  const c = colors[i % 4];
+  return i % 3 === 0 ? <PartyPopper size={size} className={c} /> : i % 3 === 1 ? <Star size={size} className={`fill-current ${c}`} /> : <Sparkles size={size} className={`fill-current ${c}`} />;
+}
 
 function Celebration({ emoji }: { emoji: string }) {
   const pieces = useMemo(
@@ -20,7 +28,7 @@ function Celebration({ emoji }: { emoji: string }) {
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden>
       {pieces.map((p, i) => (
         <span key={i} className="absolute -top-10" style={{ left: `${p.left}%`, fontSize: p.size, animation: `fall ${p.dur}s ${p.delay}s ease-in forwards` }}>
-          {emoji === "🎉" ? ["🎉", "✨", "🎊", "⭐"][i % 4] : emoji}
+          {emoji === "🎉" ? <Confetti i={i} size={p.size} /> : emoji === "🐠" ? <Fish size={p.size} className={["text-sky-500", "text-sky-300", "text-coral"][i % 3]} /> : emoji === "🎆" ? <Sparkles size={p.size} className={["fill-gold text-amber-500", "fill-coral text-coral", "fill-sky-400 text-sky-500"][i % 3]} /> : emoji}
         </span>
       ))}
     </div>
@@ -61,7 +69,7 @@ export function SummaryScreen({
     <div className="relative flex min-h-dvh flex-col items-center justify-center py-10 text-center">
       {passed && <Celebration emoji={anim} />}
       <div className="relative z-10 w-full max-w-md">
-        <div className="animate-pop text-6xl">{passed ? (summary?.perfect ? "🏆" : "🎉") : "💪"}</div>
+        <Doodle name={passed ? (summary?.perfect ? "loving" : "jumping") : "meditating"} className="animate-pop mx-auto h-44 w-60" />
         <h1 className="mt-3 text-3xl font-black">{passed ? (summary?.perfect ? tr("완벽해요!") : tr("레슨 완료!")) : tr("조금만 더!")}</h1>
         <p className="mt-1 font-bold text-[var(--muted)]">{title}</p>
         {!passed && passAccuracy !== undefined && (
@@ -71,7 +79,7 @@ export function SummaryScreen({
         <div className="mt-6 grid grid-cols-3 gap-3">
           <Stat icon={<Zap size={18} />} label="XP" value={`+${summary?.xp ?? 0}`} color="bg-gold" />
           <Stat icon={<Target size={18} />} label={tr("정답률")} value={`${accuracy}%`} color={accuracy >= 80 ? "bg-mint" : "bg-coral"} />
-          <Stat icon={<span>🐟</span>} label={tr("코인")} value={`+${summary?.coins ?? 0}`} color="bg-sky-500" />
+          <Stat icon={<Coin size={14} className="text-white" />} label={tr("코인")} value={`+${summary?.coins ?? 0}`} color="bg-sky-500" />
         </div>
 
         {summary?.levelUp && (
@@ -87,11 +95,11 @@ export function SummaryScreen({
           return (
             <div key={id} className="animate-pop mt-3 flex items-center gap-3 rounded-2xl border-2 border-gold bg-amber-50 p-3 text-left dark:bg-amber-950/30">
               <Award className="shrink-0 text-gold" size={30} />
-              <div><p className="font-black">{tr("업적 달성")}: {pick(a.titleKo, a.title)}</p><p className="text-sm text-[var(--muted)]">{tr(a.description)} (+25 🐟)</p></div>
+              <div><p className="font-black">{tr("업적 달성")}: {pick(a.titleKo, a.title)}</p><p className="text-sm text-[var(--muted)]">{tr(a.description)} (+25 <Coin size={13} />)</p></div>
             </div>
           );
         })}
-        {summary?.notes.map((n) => <p key={n} className="mt-2 text-sm font-bold text-[var(--muted)]">{n}</p>)}
+        {summary?.notes.map((n) => <p key={n} className="mt-2 text-sm font-bold text-[var(--muted)]"><IconText size={14} text={n} /></p>)}
 
         {weak.length > 0 && (
           <div className="mt-5 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-4 text-left">

@@ -5,6 +5,7 @@ import type { GrammarTopic, PronunciationTopic, VocabEntry } from "@/content/typ
 import { speak } from "@/lib/speech";
 import { Card, Pill } from "@/components/ui";
 import { pick, tr } from "@/lib/i18n";
+import { IconText } from "@/components/art";
 
 export function SpeakButton({ text, slow = false, size = 18, label }: { text: string; slow?: boolean; size?: number; label?: string }) {
   return (
@@ -157,7 +158,7 @@ export function PronunciationGuide({ topic }: { topic: PronunciationTopic }) {
         </Section>
       ))}
       <Section letter="G" title={tr("발음 예시 {n}개", { n: topic.examples.length })}>
-        <p className="mb-3 text-sm text-[var(--muted)]">{tr("🔊를 눌러 듣고, 소리 내어 따라 해 보세요. 🐢는 천천히 듣기입니다.")}</p>
+        <p className="mb-3 text-sm text-[var(--muted)]"><IconText text={tr("🔊를 눌러 듣고, 소리 내어 따라 해 보세요. 🐢는 천천히 듣기입니다.")} /></p>
         <ul className="grid gap-2 sm:grid-cols-2">
           {topic.examples.map((e) => (
             <li key={e.word} className="flex items-center gap-2 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-3">
