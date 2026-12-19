@@ -1355,6 +1355,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Guess what she told me!", ipa: "/ɡes wʌt ʃi ˈtoʊld mi/", ko: "그녀가 나한테 뭐라고 했는지 알아?" },
     ],
   },
+  {
+    id: "id-contractions",
+    level: "B1",
+    title: "Contractions: I'd, you'd, we'd",
+    titleKo: "would 축약형 I'd [아이드]",
+    sounds: [
+      { symbol: "/aɪd/", label: "I'd: [아이드], 끝 d는 짧게" },
+      { symbol: "/jʊd/ /wiːd/ /ʃiːd/", label: "you'd, we'd, she'd: 짧은 /d/가 붙음" },
+      { symbol: "/ˈwʊdənt/", label: "wouldn't: [우든트], l은 소리 나지 않음" },
+      { symbol: "/wʊd/ → /wəd/", label: "would 약형: 질문 중간에서 [워드]" },
+    ],
+    mouth:
+      "I'd는 I의 이중모음 /aɪ/를 내고, 곧바로 혀끝을 윗잇몸에 붙여 짧은 /d/로 끝냅니다. 뒤에 자음이 오면 /d/를 거의 터뜨리지 않고 멈추기만 합니다: I'd go → [아이(드)고]. would의 l은 묵음이고, 모음은 입술을 살짝 둥글게 한 짧은 /ʊ/입니다. wouldn't는 d 뒤에서 혀를 떼지 않고 바로 코로 /n/을 냅니다: [우든트].",
+    voicing: "/d/는 유성음이라 앞의 모음과 부드럽게 이어집니다. 그러나 문장 속에서는 너무 짧아서 들리지 않는 경우가 많습니다. 그래서 I'd와 I(현재형)를 구별할 때는 뒤의 동사 형태(원형인지, 3인칭 -s인지)와 문맥도 함께 봐야 합니다.",
+    koreanDifficulty:
+      "한국어 화자는 I would를 축약하지 않고 또박또박 [아이 우드]라고 말하는 경우가 많아 대화가 딱딱하게 들립니다. 반대로 듣기에서는 I'd의 /d/가 너무 짧아 'I go'로 듣고 2차 조건문을 놓칩니다. 또 I'd는 I had의 축약이기도 해서 혼동되는데, 뒤에 동사원형이 오면 would(I'd go), 과거분사가 오면 had(I'd gone)입니다. would를 [월드]로 l을 발음하는 것도 흔한 실수입니다.",
+    stress: "I'd와 would는 보통 약하고, 뒤의 동사와 내용어에 강세가 옵니다: If I HAD more TIME, I'd TRAvel. 강하게 부정하거나 강조할 때만 would / wouldn't에 강세: I WOULDN'T do that!",
+    linking: "I'd_love → [아이들러브], I'd_ask → [아이대스크], you'd_be → [유드비], what_would_you → [왓우쥬], would_you → [우쥬], wouldn't_it → [우든팃].",
+    intonation: "상상하는 문장은 if절 끝에서 살짝 올렸다가 결과절 끝에서 내립니다: If I won the LOTtery ↗, I'd buy a HOUSE ↘. 가상 질문 What would you DO? ↘는 의문사 질문이라 끝을 내립니다.",
+    examples: [
+      { word: "I'd", ipa: "/aɪd/", ko: "I would [아이드]" },
+      { word: "you'd", ipa: "/jʊd/", ko: "you would" },
+      { word: "we'd", ipa: "/wiːd/", ko: "we would" },
+      { word: "she'd", ipa: "/ʃiːd/", ko: "she would" },
+      { word: "would", ipa: "/wʊd/", ko: "~할 텐데 (l 묵음)" },
+      { word: "wouldn't", ipa: "/ˈwʊdənt/", ko: "~하지 않을 텐데 [우든트]" },
+      { word: "I'd love to.", ipa: "/aɪd ˈlʌv tuː/", ko: "그러고 싶어" },
+      { word: "What would you do?", ipa: "/wʌt wʊdʒə ˈduː/", ko: "너라면 어떻게 할래?" },
+      { word: "If I were you, I'd go.", ipa: "/ɪf aɪ wər ˈjuː aɪd ˈɡoʊ/", ko: "내가 너라면 가겠어" },
+      { word: "I wouldn't worry.", ipa: "/aɪ ˈwʊdənt ˈwɜːri/", ko: "걱정 안 해도 돼" },
+      { word: "That would be great.", ipa: "/ðæt wəd bi ˈɡreɪt/", ko: "그러면 정말 좋겠다" },
+      { word: "I'd buy a house.", ipa: "/aɪd ˈbaɪ ə ˈhaʊs/", ko: "집을 살 텐데" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -5639,6 +5639,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "질문을 전달할 때는 '주어 + 동사' 어순으로 바꾸고, 의문사가 없으면 if / whether를 넣습니다.",
     },
   },
+  {
+    id: "second-conditional",
+    level: "B1",
+    title: "Second conditional",
+    titleKo: "2차 조건문 (If I had …, I would …)",
+    concept:
+      "2차 조건문은 현재나 미래에 사실이 아니거나 일어날 가능성이 거의 없는 일을 상상할 때 씁니다: If I won the lottery, I would travel around the world.(복권에 당첨된다면 세계 여행을 할 텐데) 형태는 If + 과거시제, would + 동사원형입니다. 여기서 과거시제는 과거의 시간을 뜻하는 것이 아니라 '현실과 거리가 멀다'는 신호입니다. 그래서 'If I had a car'는 '지금 차가 없지만, 있다면'이라는 의미입니다. 한국어의 '~라면 ~할 텐데'에 해당하며, 꿈, 상상, 조언, 정중한 거절 등 다양한 상황에서 쓰입니다.",
+    structure: {
+      formulas: [
+        "If + 주어 + 과거시제, 주어 + would + 동사원형",
+        "If I had more time, I would learn to cook.",
+        "순서 바꾸기: I would learn to cook if I had more time. (쉼표 없음)",
+        "would 대신: could (할 수 있을 텐데), might (할지도 모를 텐데)",
+      ],
+      parts: [
+        { label: "If + 과거시제", ko: "현재의 비현실 조건" },
+        { label: "would + 동사원형", ko: "상상한 결과" },
+        { label: "'d", ko: "would의 축약 (I'd, she'd)" },
+        { label: "could / might", ko: "가능성이나 능력을 상상" },
+      ],
+      wordOrder: "if절이 앞에 오면 쉼표를 찍고, 뒤에 오면 쉼표 없이 씁니다. would는 if절에 쓰지 않습니다: If I would have money(✗) → If I had money. 의문문: What would you do if you saw a ghost?",
+    },
+    explanation: [
+      {
+        heading: "과거시제 = 현실과의 거리",
+        body:
+          "2차 조건문의 if절은 과거형이지만 시간은 현재나 미래입니다. 'If I lived in Jeju, I would go to the beach every day.'는 '지금 제주에 살지 않지만, 산다면'이라는 뜻입니다. 영어는 과거시제를 써서 '이건 현실이 아니다'라는 거리감을 표현합니다. 한국어 화자는 '지금' 이야기를 하는데 왜 과거형을 쓰는지 헷갈려서 'If I have money, I would buy …'처럼 시제를 섞는 실수를 자주 합니다. if절은 과거, 결과절은 would로 짝을 맞추세요.",
+      },
+      {
+        heading: "if절에는 would를 쓰지 않는다",
+        body:
+          "가장 흔한 실수는 if절에도 would를 넣는 것입니다. 'If I would be rich, I would buy a house.'(✗) → 'If I were rich, I would buy a house.' 'If she would know, she would tell us.'(✗) → 'If she knew, she would tell us.' would는 결과절에만 씁니다. 반대로 결과절에 과거형만 쓰는 것도 틀립니다: 'If I had time, I helped you.'(✗) → 'I would help you.' 공식을 문장 덩어리로 여러 번 소리 내어 연습하면 자연스럽게 익힐 수 있습니다.",
+      },
+      {
+        heading: "could와 might로 뉘앙스 바꾸기",
+        body:
+          "결과절에 would 대신 could나 might를 쓸 수 있습니다. could는 '~할 수 있을 텐데'(능력·가능): 'If I had a car, I could drive you home.' might는 '~할지도 모를 텐데'(불확실): 'If you asked him nicely, he might say yes.' if절에 could를 쓰면 '~할 수 있다면'이 됩니다: 'If I could speak Japanese, I would work in Tokyo.' 이렇게 조동사를 바꾸면 상상의 확신 정도를 세밀하게 표현할 수 있습니다.",
+      },
+      {
+        heading: "질문과 대화에서 쓰기",
+        body:
+          "2차 조건문은 '만약 ~라면 어떻게 할래?' 같은 가상 질문에 아주 자주 쓰입니다. 'What would you do if you found a wallet in the street?' 'Where would you live if you could live anywhere?' 대답은 주로 would / I'd로 시작합니다: 'I'd take it to the police.' 'I'd probably live in Lisbon.' 대화에서는 결과절만 말하는 경우도 많습니다: 'I'd love that!'(그러면 정말 좋겠다) 'That would be great.'(그러면 좋겠어요)",
+      },
+    ],
+    examples: [
+      { en: "If I won the lottery, I would quit my job.", ko: "복권에 당첨된다면 일을 그만둘 텐데.", note: "비현실적인 상상." },
+      { en: "If I had more time, I'd learn to play the guitar.", ko: "시간이 더 있다면 기타를 배울 텐데.", note: "I'd = I would." },
+      { en: "What would you do if you saw a ghost?", ko: "유령을 본다면 어떻게 할 거야?", note: "가상 질문." },
+      { en: "If I had a car, I could drive you home.", ko: "차가 있다면 집까지 태워다 줄 수 있을 텐데.", note: "could = 할 수 있을 텐데." },
+      { en: "She would be happier if she lived near the sea.", ko: "그녀는 바닷가 근처에 산다면 더 행복할 텐데.", note: "if절이 뒤 = 쉼표 없음." },
+      { en: "If you asked him, he might help you.", ko: "네가 부탁하면 그가 도와줄지도 몰라.", note: "might = 불확실." },
+    ],
+    mistakes: [
+      { wrong: "If I would have money, I would buy a car.", right: "If I had money, I would buy a car.", why: "if절에 would ✗." },
+      { wrong: "If I have more time, I would travel.", right: "If I had more time, I would travel.", why: "2차 조건문의 if절은 과거시제." },
+      { wrong: "If I knew the answer, I told you.", right: "If I knew the answer, I would tell you.", why: "결과절은 would + 동사원형." },
+      { wrong: "I would buy a house, if I was rich.", right: "I would buy a house if I was rich.", why: "if절이 뒤에 오면 쉼표 없음." },
+    ],
+    comparison: {
+      title: "현실 vs 상상",
+      headers: ["현실 (현재시제)", "상상 (2차 조건문)"],
+      rows: [
+        { a: "I don't have a car.", b: "If I had a car, I would drive to work." },
+        { a: "I'm not rich.", b: "If I were rich, I would buy a house in Jeju." },
+        { a: "I can't speak French.", b: "If I could speak French, I'd move to Paris." },
+      ],
+      summary: "현실과 반대되는 현재·미래를 상상할 때 If + 과거, would + 동사원형을 씁니다.",
+    },
+  },
+  {
+    id: "if-i-were-you",
+    level: "B1",
+    title: "If I were you",
+    titleKo: "If I were you (내가 너라면)",
+    concept:
+      "If I were you, I would/I'd …는 '내가 너라면 ~할 거야'라는 뜻으로, 상대방에게 부드럽게 조언할 때 씁니다: If I were you, I'd talk to your manager.(내가 너라면 매니저랑 얘기해 볼 거야) 내가 상대방이 되는 것은 불가능하므로 2차 조건문을 씁니다. 여기서 주어가 I인데도 was가 아니라 were를 쓰는 것이 특징입니다. 2차 조건문에서는 모든 주어에 were를 쓸 수 있고, 특히 If I were you는 고정 표현이라 was보다 were가 훨씬 자연스럽습니다. You should …보다 부드럽고 공감하는 느낌을 줍니다.",
+    structure: {
+      formulas: [
+        "If I were you, I would / I'd + 동사원형",
+        "If I were you, I wouldn't + 동사원형 (하지 않을 거야)",
+        "줄여서: I'd … if I were you. / I wouldn't … if I were you.",
+        "If I were in your shoes / in your position = If I were you",
+      ],
+      parts: [
+        { label: "were", ko: "모든 주어에 가능 (특히 If I were you)" },
+        { label: "I'd", ko: "I would 축약, 대화에서 거의 항상" },
+        { label: "I wouldn't", ko: "부정 조언" },
+        { label: "in your shoes", ko: "네 입장이라면 (관용 표현)" },
+      ],
+      wordOrder: "대화에서는 if절을 뒤에 두거나 아예 생략하는 경우가 많습니다: I'd call her if I were you. / I wouldn't worry about it. 조언의 핵심(동사)을 먼저 말하면 더 자연스럽습니다.",
+    },
+    explanation: [
+      {
+        heading: "조언을 부드럽게 하는 방법",
+        body:
+          "You should …는 직접적인 조언이고, If I were you, I'd …는 '내가 네 입장이라면'이라고 공감하며 제안하는 느낌입니다. 'You should quit your job.'(그만둬야 해)보다 'If I were you, I'd look for another job.'(나라면 다른 일을 찾아볼 거야)이 훨씬 부드럽습니다. 특히 상대가 고민을 털어놓을 때, 상사나 어른에게 조심스럽게 의견을 말할 때 유용합니다. 결정은 상대에게 맡기면서 내 의견을 전하는 표현입니다.",
+      },
+      {
+        heading: "왜 was가 아니라 were인가?",
+        body:
+          "2차 조건문에서 be동사는 전통적으로 모든 주어에 were를 씁니다: If I were rich, If she were here, If it were possible. 현대 영어 대화에서는 'If I was rich'도 많이 쓰지만, 'If I were you'는 고정 표현이라 거의 항상 were를 씁니다. 시험이나 격식 있는 글에서는 were가 안전합니다. 'If I was you'라고 해도 의미는 통하지만 교육받은 화자에게는 어색하게 들릴 수 있습니다.",
+      },
+      {
+        heading: "부정 조언: I wouldn't …",
+        body:
+          "'하지 마'라고 부드럽게 말할 때는 I wouldn't …를 씁니다. 'If I were you, I wouldn't lend him any more money.'(나라면 그에게 더 이상 돈을 빌려주지 않을 거야) 'I wouldn't worry about it.'(나라면 그거 걱정 안 하겠어 = 걱정하지 마) 'I wouldn't eat that if I were you.'(나라면 그거 안 먹겠어) Don't …라는 명령보다 훨씬 공손하고 친근하게 들립니다.",
+      },
+      {
+        heading: "비슷한 조언 표현들",
+        body:
+          "같은 의미로 쓸 수 있는 표현을 함께 알아 두면 대화가 풍부해집니다. If I were in your shoes, I'd … (네 입장이라면), If I were in your position, I'd … (조금 더 격식), Why don't you …? (~하는 게 어때?), Have you thought about -ing? (~하는 거 생각해 봤어?), It might be a good idea to … (~하는 게 좋을지도 몰라). 상대와 상황에 따라 직접적인 should와 부드러운 If I were you를 골라 쓰세요.",
+      },
+    ],
+    examples: [
+      { en: "If I were you, I'd talk to your manager.", ko: "내가 너라면 매니저랑 얘기해 볼 거야.", note: "부드러운 조언." },
+      { en: "If I were you, I wouldn't buy that phone.", ko: "나라면 그 폰 안 살 거야.", note: "부정 조언." },
+      { en: "I'd see a doctor if I were you.", ko: "나라면 병원에 가 보겠어.", note: "if절을 뒤로." },
+      { en: "I wouldn't worry about it.", ko: "그거 걱정 안 해도 돼.", note: "if절 생략." },
+      { en: "If I were in your shoes, I'd take the job.", ko: "네 입장이라면 나는 그 일을 맡겠어.", note: "in your shoes." },
+      { en: "If she were here, she'd know what to do.", ko: "그녀가 여기 있다면 뭘 해야 할지 알 텐데.", note: "she + were." },
+    ],
+    mistakes: [
+      { wrong: "If I am you, I will call her.", right: "If I were you, I'd call her.", why: "불가능한 가정 → 2차 조건문." },
+      { wrong: "If I were you, I will apologize.", right: "If I were you, I would apologize.", why: "결과절은 would." },
+      { wrong: "If I were you, I don't go.", right: "If I were you, I wouldn't go.", why: "부정 조언은 wouldn't." },
+      { wrong: "If I would be you, I'd study more.", right: "If I were you, I'd study more.", why: "if절에 would ✗." },
+    ],
+    comparison: {
+      title: "should vs If I were you",
+      headers: ["You should … (직접적)", "If I were you, I'd … (부드러움)"],
+      rows: [
+        { a: "You should apologize.", b: "If I were you, I'd apologize." },
+        { a: "You shouldn't eat that.", b: "I wouldn't eat that if I were you." },
+        { a: "You should take a break.", b: "If I were in your shoes, I'd take a break." },
+      ],
+      summary: "should는 분명한 조언, If I were you는 공감하며 제안하는 부드러운 조언입니다.",
+    },
+  },
+  {
+    id: "first-vs-second",
+    level: "B1",
+    title: "First vs second conditional",
+    titleKo: "1차 조건문 vs 2차 조건문",
+    concept:
+      "1차 조건문(If + 현재, will)과 2차 조건문(If + 과거, would)의 차이는 '시간'이 아니라 '가능성'입니다. 둘 다 현재나 미래에 관한 이야기지만, 1차는 실제로 일어날 수 있는 일, 2차는 일어날 가능성이 낮거나 현실과 다른 일입니다: If it rains tomorrow, I'll stay home.(내일 비가 올 수도 있다) If it snowed in Busan, I'd build a snowman.(부산엔 눈이 거의 안 온다) 같은 상황도 말하는 사람이 가능성을 어떻게 보느냐에 따라 형태가 달라집니다.",
+    structure: {
+      formulas: [
+        "1차 (현실적 가능성): If + 현재, will + 동사원형",
+        "2차 (낮은 가능성·비현실): If + 과거, would + 동사원형",
+        "If I get the job, I'll buy a car. (면접을 봤고 붙을 수도 있음)",
+        "If I got the job, I'd buy a car. (붙을 가능성이 낮다고 생각함)",
+      ],
+      parts: [
+        { label: "1차: will", ko: "실제로 일어날 수 있음" },
+        { label: "2차: would", ko: "상상, 가능성 낮음, 현실과 반대" },
+        { label: "현재 / 과거", ko: "if절의 시제가 가능성을 표시" },
+        { label: "같은 상황", ko: "화자의 판단에 따라 선택" },
+      ],
+      wordOrder: "두 조건문 모두 if절이 앞이면 쉼표, 뒤면 쉼표 없음. 두 형태를 섞지 않습니다: If I have time, I would …(✗) / If I had time, I will …(✗).",
+    },
+    explanation: [
+      {
+        heading: "기준은 가능성",
+        body:
+          "많은 학생이 '1차는 미래, 2차는 현재'라고 외우지만, 정확한 기준은 가능성입니다. 'If I see Jin, I'll tell him.'은 진을 만날 가능성이 실제로 있을 때입니다. 'If I saw a tiger in the street, I'd run.'은 거리에서 호랑이를 볼 가능성이 거의 없기 때문에 2차입니다. 'If I lose my job, I'll look for another one.'(현실적 걱정) vs 'If I lost my job, I'd travel for a year.'(가볍게 상상) 같은 미래 이야기도 말하는 사람의 판단에 따라 둘 다 가능합니다.",
+      },
+      {
+        heading: "현실과 반대인 현재는 2차만",
+        body:
+          "지금의 사실과 반대되는 상황은 항상 2차 조건문입니다. 'I don't have a dog.' → 'If I had a dog, I'd walk it every day.' 'I'm not tall.' → 'If I were taller, I'd play basketball.' 이런 경우 1차 조건문(If I have a dog, I'll …)을 쓰면 '개가 생기면 ~하겠다'는 현실적인 계획처럼 들립니다. 이미 개를 키울 계획이 있다면 1차가 맞고, 단순한 상상이라면 2차가 맞습니다.",
+      },
+      {
+        heading: "같은 문장, 다른 느낌",
+        body:
+          "같은 내용도 조건문 종류에 따라 듣는 사람이 받는 인상이 달라집니다. 친구가 'If I pass the exam, I'll have a party.'라고 하면 자신감이 있다는 뜻이고, 'If I passed the exam, I'd have a party.'라고 하면 합격 가능성을 낮게 본다는 뜻입니다. 업무 상황에서 'If you send it today, we'll process it tomorrow.'는 실제 절차 안내이고, 'If you sent it today, we'd process it tomorrow.'는 좀 더 조심스럽고 공손한 제안처럼 들립니다.",
+      },
+      {
+        heading: "혼동하기 쉬운 실수",
+        body:
+          "두 조건문을 섞는 것이 가장 흔한 실수입니다. 'If I have money, I would buy it.'(✗) 'If I had money, I will buy it.'(✗) 조건절과 결과절의 짝을 맞추세요: 현재 + will, 과거 + would. 또 2차 조건문에서 if절의 과거시제를 보고 과거 이야기로 착각하지 마세요. 과거의 일을 상상할 때는 B2에서 배울 3차 조건문(If I had known, I would have …)을 씁니다.",
+      },
+    ],
+    examples: [
+      { en: "If it rains tomorrow, I'll stay home.", ko: "내일 비가 오면 집에 있을 거야.", note: "1차: 실제 가능성." },
+      { en: "If it snowed in Busan, I'd build a snowman.", ko: "부산에 눈이 온다면 눈사람을 만들 텐데.", note: "2차: 거의 불가능." },
+      { en: "If I get the job, I'll move to Seoul.", ko: "그 일자리를 얻으면 서울로 이사할 거야.", note: "1차: 자신 있음." },
+      { en: "If I got the job, I'd be amazed.", ko: "그 일자리를 얻는다면 깜짝 놀랄 거야.", note: "2차: 가능성 낮게 봄." },
+      { en: "If you study, you'll pass.", ko: "공부하면 합격할 거야.", note: "1차: 현실적 조언." },
+      { en: "If I were a bird, I'd fly to Jeju.", ko: "내가 새라면 제주로 날아갈 텐데.", note: "2차: 불가능." },
+    ],
+    mistakes: [
+      { wrong: "If I have money, I would buy a new laptop.", right: "If I had money, I would buy a new laptop. / If I have money, I'll buy a new laptop.", why: "현재 + will 또는 과거 + would로 짝 맞추기." },
+      { wrong: "If I was a bird, I will fly.", right: "If I were a bird, I would fly.", why: "불가능한 상상 = 2차 조건문." },
+      { wrong: "If it will rain, I'll stay home.", right: "If it rains, I'll stay home.", why: "1차 조건문의 if절에도 will ✗." },
+      { wrong: "If I lived in London last year, I would see you.", right: "(과거 상상은 3차 조건문: If I had lived …, I would have seen you.)", why: "2차 조건문은 현재·미래만." },
+    ],
+    comparison: {
+      title: "1차 vs 2차 조건문",
+      headers: ["1차: If + 현재, will", "2차: If + 과거, would"],
+      rows: [
+        { a: "If I have time, I'll call you. (시간이 날 수도 있음)", b: "If I had time, I'd call you. (시간이 없음)" },
+        { a: "If she comes, we'll start. (올 수도 있음)", b: "If she came, we'd be surprised. (안 올 것 같음)" },
+        { a: "현실적인 계획, 경고, 약속", b: "상상, 꿈, 부드러운 조언" },
+      ],
+      summary: "일어날 수 있으면 1차, 가능성이 낮거나 현실과 반대면 2차를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

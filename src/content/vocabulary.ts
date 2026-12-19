@@ -4956,5 +4956,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "'비밀을 지키다'는 keep a secret, '비밀을 말하다'는 tell a secret (say ✗).",
     usage: "It's a secret. = 비밀이야.",
   },
+  {
+    id: "lottery", word: "lottery", ko: "복권", ipa: "/ˈlɑːtəri/", pos: "noun", level: "B1",
+    examples: [
+      { en: "If I won the lottery, I'd buy my parents a house.", ko: "복권에 당첨된다면 부모님께 집을 사 드릴 텐데." },
+      { en: "He buys a lottery ticket every week.", ko: "그는 매주 복권을 산다." },
+    ],
+    synonyms: ["lotto"], antonyms: [], collocations: ["win the lottery", "a lottery ticket", "lottery winner"],
+    mistake: "'복권에 당첨되다'는 win the lottery (be won ✗, get the lottery ✗).",
+    usage: "the lottery 앞에 정관사 the.",
+  },
+  {
+    id: "fortune", word: "fortune", ko: "큰돈, 재산; 운", ipa: "/ˈfɔːrtʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "That watch must cost a fortune.", ko: "그 시계는 엄청 비싸겠다." },
+      { en: "She made a fortune selling cosmetics online.", ko: "그녀는 온라인으로 화장품을 팔아 큰돈을 벌었다." },
+    ],
+    synonyms: ["a lot of money", "wealth"], antonyms: [], collocations: ["make a fortune", "cost a fortune", "good fortune"],
+    mistake: "'큰돈을 벌다'는 make a fortune (earn a fortune도 가능).",
+    usage: "fortunate = 운이 좋은, fortunately = 다행히.",
+  },
+  {
+    id: "luxury", word: "luxury", ko: "사치, 호화로움", ipa: "/ˈlʌkʃəri/", pos: "noun / adjective", level: "B1",
+    examples: [
+      { en: "We stayed in a luxury hotel in Bali.", ko: "우리는 발리의 고급 호텔에 묵었다." },
+      { en: "Having a car is a luxury for students.", ko: "차가 있는 것은 학생에게 사치다." },
+    ],
+    synonyms: ["comfort", "extravagance"], antonyms: ["necessity"], collocations: ["luxury hotel", "luxury goods", "live in luxury"],
+    mistake: "형용사 luxurious [럭셔리어스] = 호화로운.",
+    usage: "한국어 '명품'은 luxury brands / designer goods.",
+  },
+  {
+    id: "millionaire", word: "millionaire", ko: "백만장자, 부자", ipa: "/ˌmɪljəˈner/", pos: "noun", level: "B1",
+    examples: [
+      { en: "If I were a millionaire, I'd give money to charity.", ko: "내가 백만장자라면 자선 단체에 기부할 텐데." },
+      { en: "He became a millionaire at thirty.", ko: "그는 서른에 백만장자가 되었다." },
+    ],
+    synonyms: ["rich person"], antonyms: [], collocations: ["become a millionaire", "a self-made millionaire"],
+    mistake: "강세는 마지막: mil-lion-AIRE.",
+    usage: "billionaire = 억만장자.",
+  },
+  {
+    id: "donate", word: "donate", ko: "기부하다", ipa: "/ˈdoʊneɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "She donates money to an animal shelter every month.", ko: "그녀는 매달 동물 보호소에 돈을 기부한다." },
+      { en: "You can donate your old clothes.", ko: "헌 옷을 기부할 수 있다." },
+    ],
+    synonyms: ["give"], antonyms: [], collocations: ["donate money to …", "donate blood", "donate clothes"],
+    mistake: "donate + 물건 + to + 단체: donate the charity money(✗) → donate money to the charity.",
+    usage: "명사 donation.",
+  },
+  {
+    id: "charity", word: "charity", ko: "자선 단체; 자선", ipa: "/ˈtʃærəti/", pos: "noun", level: "B1",
+    examples: [
+      { en: "He gives 10% of his salary to charity.", ko: "그는 월급의 10%를 자선 단체에 기부한다." },
+      { en: "We ran a marathon for charity.", ko: "우리는 자선 목적으로 마라톤을 뛰었다." },
+    ],
+    synonyms: ["foundation", "non-profit"], antonyms: [], collocations: ["give to charity", "a charity event", "for charity"],
+    mistake: "give to charity (관사 없이) = 기부하다.",
+    usage: "charity shop = 기부 물품을 파는 가게.",
+  },
+  {
+    id: "savings", word: "savings", ko: "저축, 모은 돈", ipa: "/ˈseɪvɪŋz/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I spent all my savings on the trip.", ko: "여행에 모아 둔 돈을 다 썼다." },
+      { en: "She opened a savings account.", ko: "그녀는 적금 계좌를 열었다." },
+    ],
+    synonyms: ["money saved"], antonyms: ["debt"], collocations: ["savings account", "spend your savings", "life savings"],
+    mistake: "'모은 돈'은 보통 복수형 savings.",
+    usage: "save money = 돈을 모으다.",
+  },
+  {
+    id: "loan", word: "loan", ko: "대출, 빌려준 돈", ipa: "/loʊn/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I took out a loan to buy a car.", ko: "차를 사려고 대출을 받았다." },
+      { en: "Student loans can take years to pay back.", ko: "학자금 대출은 갚는 데 몇 년이 걸릴 수 있다." },
+    ],
+    synonyms: ["credit"], antonyms: [], collocations: ["take out a loan", "pay back a loan", "student loan", "bank loan"],
+    mistake: "'대출받다'는 take out / get a loan.",
+    usage: "동사 lend(빌려주다)와 관련.",
+  },
+  {
+    id: "debt", word: "debt", ko: "빚", ipa: "/det/", pos: "noun", level: "B1",
+    examples: [
+      { en: "He's in debt after buying a new car.", ko: "그는 새 차를 사고 빚을 졌다." },
+      { en: "It took her five years to pay off her debts.", ko: "그녀가 빚을 다 갚는 데 5년이 걸렸다." },
+    ],
+    synonyms: ["money owed"], antonyms: ["savings"], collocations: ["be in debt", "get into debt", "pay off a debt"],
+    mistake: "b는 묵음: [데트].",
+    usage: "be in debt = 빚이 있다.",
+  },
+  {
+    id: "budget", word: "budget", ko: "예산", ipa: "/ˈbʌdʒɪt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "What's your budget for the trip?", ko: "여행 예산이 얼마야?" },
+      { en: "We're on a tight budget this month.", ko: "이번 달은 예산이 빠듯하다." },
+    ],
+    synonyms: ["spending plan"], antonyms: [], collocations: ["on a budget", "a tight budget", "over budget"],
+    mistake: "on a budget = 돈을 아껴 쓰는 중.",
+    usage: "budget airline = 저가 항공사.",
+  },
+  {
+    id: "invest", word: "invest", ko: "투자하다", ipa: "/ɪnˈvest/", pos: "verb", level: "B1",
+    examples: [
+      { en: "If I had more money, I'd invest in property.", ko: "돈이 더 있다면 부동산에 투자할 텐데." },
+      { en: "It's worth investing time in learning English.", ko: "영어 공부에 시간을 투자할 가치가 있다." },
+    ],
+    synonyms: ["put money into"], antonyms: [], collocations: ["invest in …", "invest money", "invest time"],
+    mistake: "invest in + 대상: invest to(✗).",
+    usage: "명사 investment, investor.",
+  },
+  {
+    id: "owe", word: "owe", ko: "빚지다, 갚아야 하다", ipa: "/oʊ/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I owe you 20,000 won for dinner.", ko: "저녁값 2만 원 너한테 줘야 해." },
+      { en: "I owe you one!", ko: "신세 졌어! (나중에 갚을게)" },
+    ],
+    synonyms: ["be in debt to"], antonyms: [], collocations: ["owe someone money", "I owe you one"],
+    mistake: "owe + 사람 + 돈: I owe 10,000 won to him = I owe him 10,000 won.",
+    usage: "I owe you one. = 고마워, 신세 졌다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
