@@ -1287,6 +1287,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I'm planning to go.", ipa: "/aɪm ˈplænɪŋ tə ˈɡoʊ/", ko: "갈 계획이다" },
     ],
   },
+  {
+    id: "deduction-stress",
+    level: "B1",
+    title: "Stress in deductions",
+    titleKo: "추측 문장의 강세 (MUST be / CAN'T be)",
+    sounds: [
+      { symbol: "/mʌst/ → /məs/", label: "must: 보통 약형 [머스], 확신을 강조하면 강형" },
+      { symbol: "/kænt/ /kɑːnt/", label: "can't: 항상 강하게, 모음을 길게 (미국 [캔트], 영국 [칸트])" },
+      { symbol: "/maɪt/", label: "might: 모음 /aɪ/를 분명히, 끝 t는 거의 삼킴" },
+      { symbol: "/ˈprɑːbəbli/", label: "probably: 구어에서 [프라블리]처럼 줄어듦" },
+    ],
+    mouth:
+      "can't는 부정의 의미를 전달해야 하므로 모음을 길고 분명하게 냅니다. 미국식은 입을 옆으로 크게 벌린 /æ/, 영국식은 입을 아래로 크게 벌린 /ɑː/입니다. 끝의 t는 혀끝을 윗잇몸에 대고 멈추기만 하고 터뜨리지 않는 경우가 많아서, can과 can't의 차이는 t보다 모음의 길이와 강세로 구별됩니다. must는 문장 중간에서 [머스]로 약해지고 t가 거의 사라집니다: must be → [머스비].",
+    voicing: "must be, might be, can't be에서 조동사의 끝 t는 뒤의 b와 만나 거의 탈락합니다. 대신 짧은 멈춤이 생깁니다: might be → [마잇비], can't be → [캔(ㅅ)비].",
+    koreanDifficulty:
+      "한국어 화자는 can과 can't를 모두 [캔]으로 발음해서 정반대 뜻으로 오해받는 경우가 많습니다. can은 약하게 [큰], can't는 강하고 길게 [캐앤트]로 차이를 크게 두어야 합니다. 또 추측 문장에서 모든 단어에 같은 힘을 주면 확신의 정도가 드러나지 않습니다. 영어에서는 확신을 강조하고 싶은 단어(MUST, CAN'T)에 강세를 실어서 '분명히'라는 느낌을 소리로 전합니다.",
+    stress: "보통은 내용어에 강세가 옵니다: She must be TIRED. 하지만 확신이나 반박을 강조할 때는 조동사에 강세를 둡니다: She MUST be tired – she worked twelve hours! / That CAN'T be true! 가능성을 망설이며 말할 때는 might를 길게 끌기도 합니다: It MIGHT be … I'm not sure.",
+    linking: "must_be → [머스비], must_have → [머스터브], might_be → [마잇비], can't_be → [캔비], it_must_be → [잇머스비].",
+    intonation: "확신하는 추측은 끝을 분명하게 내립니다: He must be at HOME ↘. 놀람이나 불신의 can't는 높게 시작해 크게 떨어집니다: That CAN'T be RIGHT! ↘ 망설이는 might 문장은 끝을 살짝 올려 여지를 남깁니다: It might be in the CAR ↗ …",
+    examples: [
+      { word: "must be", ipa: "/ˈməs bi/", ko: "틀림없이 ~이다 (약형)" },
+      { word: "can't be", ipa: "/ˈkænt bi/", ko: "~일 리 없다 (강형)" },
+      { word: "might be", ipa: "/ˈmaɪt bi/", ko: "~일지도 모른다" },
+      { word: "could be", ipa: "/ˈkʊd bi/", ko: "~일 수도 있다" },
+      { word: "probably", ipa: "/ˈprɑːbəbli/", ko: "아마" },
+      { word: "definitely", ipa: "/ˈdefɪnətli/", ko: "확실히" },
+      { word: "She must be tired.", ipa: "/ʃi məs bi ˈtaɪərd/", ko: "그녀는 분명 피곤할 거야" },
+      { word: "That can't be true!", ipa: "/ðæt ˈkænt bi ˈtruː/", ko: "그게 사실일 리 없어!" },
+      { word: "It might be in the car.", ipa: "/ɪt ˈmaɪt bi ɪn ðə ˈkɑːr/", ko: "차에 있을지도 몰라" },
+      { word: "He can come. / He can't come.", ipa: "/hi kən ˈkʌm/ /hi ˈkænt ˈkʌm/", ko: "올 수 있다 / 올 수 없다 (강세 대비)" },
+      { word: "It looks like rain.", ipa: "/ɪt ˈlʊks laɪk ˈreɪn/", ko: "비가 올 것 같다" },
+      { word: "He seems nice.", ipa: "/hi ˈsiːmz ˈnaɪs/", ko: "그 사람 괜찮은 것 같아" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

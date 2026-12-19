@@ -4716,5 +4716,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "concentrate on + 명사/-ing: concentrate to study(✗) → concentrate on studying.",
     usage: "명사 concentration.",
   },
+  {
+    id: "mystery", word: "mystery", ko: "미스터리, 수수께끼", ipa: "/ˈmɪstəri/", pos: "noun", level: "B1",
+    examples: [
+      { en: "How he escaped is still a mystery.", ko: "그가 어떻게 탈출했는지는 여전히 수수께끼다." },
+      { en: "I love reading mystery novels.", ko: "나는 추리 소설 읽는 걸 좋아한다." },
+    ],
+    synonyms: ["puzzle", "secret"], antonyms: [], collocations: ["solve a mystery", "a complete mystery", "mystery novel"],
+    mistake: "형용사 mysterious(신비한)와 구별: a mysterious man.",
+    usage: "It's a mystery to me. = 나는 도무지 모르겠어.",
+  },
+  {
+    id: "clue", word: "clue", ko: "단서, 실마리", ipa: "/kluː/", pos: "noun", level: "B1",
+    examples: [
+      { en: "The police found an important clue.", ko: "경찰은 중요한 단서를 찾았다." },
+      { en: "I have no clue what he means.", ko: "그가 무슨 뜻인지 전혀 모르겠다." },
+    ],
+    synonyms: ["hint", "sign"], antonyms: [], collocations: ["find a clue", "give someone a clue", "have no clue"],
+    mistake: "I have no clue. / I haven't got a clue. = 전혀 모르겠다 (구어).",
+    usage: "crossword clue = 십자말풀이 힌트.",
+  },
+  {
+    id: "evidence", word: "evidence", ko: "증거", ipa: "/ˈevɪdəns/", pos: "noun", level: "B1",
+    examples: [
+      { en: "There's no evidence that he took the money.", ko: "그가 돈을 가져갔다는 증거는 없다." },
+      { en: "The detective looked for evidence.", ko: "형사는 증거를 찾았다." },
+    ],
+    synonyms: ["proof"], antonyms: [], collocations: ["find evidence", "evidence of / for …", "strong evidence"],
+    mistake: "셀 수 없는 명사: an evidence / evidences(✗) → a piece of evidence.",
+    usage: "proof는 결정적 증거, evidence는 판단의 근거가 되는 자료.",
+  },
+  {
+    id: "disappear", word: "disappear", ko: "사라지다", ipa: "/ˌdɪsəˈpɪr/", pos: "verb", level: "B1",
+    examples: [
+      { en: "My cat disappeared three days ago.", ko: "우리 고양이가 사흘 전에 사라졌다." },
+      { en: "The painting disappeared from the museum.", ko: "그 그림이 박물관에서 사라졌다." },
+    ],
+    synonyms: ["vanish", "go missing"], antonyms: ["appear"], collocations: ["disappear without a trace", "suddenly disappear"],
+    mistake: "자동사라 수동태가 없습니다: was disappeared(✗) → disappeared.",
+    usage: "go missing = (사람·물건이) 없어지다.",
+  },
+  {
+    id: "solve", word: "solve", ko: "풀다, 해결하다", ipa: "/sɑːlv/", pos: "verb", level: "B1",
+    examples: [
+      { en: "The detective solved the case in two days.", ko: "형사는 이틀 만에 사건을 해결했다." },
+      { en: "Can you solve this puzzle?", ko: "이 퍼즐 풀 수 있어?" },
+    ],
+    synonyms: ["work out", "figure out"], antonyms: [], collocations: ["solve a problem", "solve a mystery", "solve a case"],
+    mistake: "'문제를 풀다'는 solve a problem / answer a question.",
+    usage: "명사 solution(해결책).",
+  },
+  {
+    id: "suspicious", word: "suspicious", ko: "수상한; 의심하는", ipa: "/səˈspɪʃəs/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "A suspicious man was standing outside.", ko: "수상한 남자가 밖에 서 있었다." },
+      { en: "My mum was suspicious of my story.", ko: "엄마는 내 이야기를 의심하셨다." },
+    ],
+    synonyms: ["strange", "doubtful"], antonyms: ["trusting"], collocations: ["suspicious behaviour", "be suspicious of …", "look suspicious"],
+    mistake: "be suspicious of + 대상: suspicious about도 가능하지만 of가 더 흔합니다.",
+    usage: "suspect(용의자; 의심하다)와 같은 어근.",
+  },
+  {
+    id: "beard", word: "beard", ko: "턱수염", ipa: "/bɪrd/", pos: "noun", level: "B1",
+    examples: [
+      { en: "He has a long grey beard.", ko: "그는 길고 희끗한 턱수염이 있다." },
+      { en: "My dad grew a beard last winter.", ko: "아빠는 지난겨울 수염을 길렀다." },
+    ],
+    synonyms: [], antonyms: ["clean-shaven"], collocations: ["grow a beard", "a long beard", "shave off a beard"],
+    mistake: "콧수염은 moustache (미국 mustache).",
+    usage: "발음 [비어드]. bird [버드]와 다릅니다.",
+  },
+  {
+    id: "bald", word: "bald", ko: "대머리의", ipa: "/bɔːld/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "My uncle went bald in his thirties.", ko: "삼촌은 30대에 대머리가 되었다." },
+      { en: "The suspect is bald and wears glasses.", ko: "용의자는 대머리에 안경을 썼다." },
+    ],
+    synonyms: ["hairless"], antonyms: ["hairy"], collocations: ["go bald", "a bald head", "be going bald"],
+    mistake: "'대머리가 되다'는 become bald보다 go bald.",
+    usage: "외모를 직접 말할 때는 조심스럽게: He doesn't have much hair.",
+  },
+  {
+    id: "curly", word: "curly", ko: "곱슬곱슬한", ipa: "/ˈkɜːrli/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "She has short, curly hair.", ko: "그녀는 짧은 곱슬머리다." },
+      { en: "My hair gets curly when it rains.", ko: "비가 오면 내 머리가 곱슬거린다." },
+    ],
+    synonyms: ["wavy"], antonyms: ["straight"], collocations: ["curly hair", "naturally curly"],
+    mistake: "머리 묘사 순서: 길이 → 모양 → 색: long curly black hair.",
+    usage: "wavy = 웨이브가 있는, straight = 생머리.",
+  },
+  {
+    id: "slim", word: "slim", ko: "날씬한", ipa: "/slɪm/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "He's tall and slim.", ko: "그는 키가 크고 날씬하다." },
+      { en: "She's slimmer than she used to be.", ko: "그녀는 예전보다 날씬해졌다." },
+    ],
+    synonyms: ["thin", "slender"], antonyms: ["overweight", "plump"], collocations: ["tall and slim", "a slim chance"],
+    mistake: "thin은 '너무 마른' 느낌일 수 있어 칭찬에는 slim이 좋습니다.",
+    usage: "a slim chance = 희박한 가능성.",
+  },
+  {
+    id: "pale", word: "pale", ko: "창백한; (색이) 옅은", ipa: "/peɪl/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "You look pale. Are you OK?", ko: "얼굴이 창백해. 괜찮아?" },
+      { en: "She was wearing a pale blue dress.", ko: "그녀는 연한 하늘색 원피스를 입고 있었다." },
+    ],
+    synonyms: ["white", "light"], antonyms: ["dark", "tanned"], collocations: ["look pale", "turn pale", "pale blue"],
+    mistake: "'안색이 안 좋다'는 You look pale.",
+    usage: "색 앞에서는 '옅은': pale pink, pale green.",
+  },
+  {
+    id: "middle-aged", word: "middle-aged", ko: "중년의", ipa: "/ˌmɪdəl ˈeɪdʒd/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "A middle-aged woman answered the door.", ko: "중년 여성이 문을 열어 주었다." },
+      { en: "He must be middle-aged, about fifty.", ko: "그는 중년이겠다, 50살쯤." },
+    ],
+    synonyms: ["in his / her forties"], antonyms: ["young", "elderly"], collocations: ["a middle-aged man", "middle-aged couple"],
+    mistake: "나이 묘사는 in his twenties / thirties처럼 말하면 더 구체적입니다.",
+    usage: "elderly = 연세 드신 (old보다 정중).",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

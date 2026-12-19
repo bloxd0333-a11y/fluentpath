@@ -5225,6 +5225,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "동작이 이미 일어났으면 -ing, 앞으로 할 일이나 목적이면 to입니다.",
     },
   },
+  {
+    id: "deduction-present",
+    level: "B1",
+    title: "must, might, can't for deduction (present)",
+    titleKo: "현재 추측: must / might / can't",
+    concept:
+      "must, might, can't는 '해야 한다, 해도 된다, 할 수 없다'라는 뜻 말고도, 증거를 보고 현재 상황을 추측할 때 씁니다. must be는 '분명히 ~일 것이다'(거의 확실), might be / may be / could be는 '~일지도 모른다'(가능성), can't be는 '~일 리가 없다'(불가능하다고 확신)입니다: The lights are off. They must be asleep.(불이 꺼져 있네. 분명 자고 있을 거야) He can't be hungry. He just ate.(그가 배고플 리 없어. 방금 먹었잖아) 추측의 강도는 내가 가진 증거가 얼마나 강한지에 따라 고릅니다.",
+    structure: {
+      formulas: [
+        "확실한 추측: must + 동사원형 (She must be tired.)",
+        "가능성: might / may / could + 동사원형 (It might be in the car.)",
+        "부정적 확신: can't / couldn't + 동사원형 (That can't be true.)",
+        "진행 중인 일: must / might / can't + be + -ing (He must be sleeping.)",
+      ],
+      parts: [
+        { label: "must", ko: "약 90% 확신 (증거가 강함)" },
+        { label: "might / may / could", ko: "약 50% 가능성" },
+        { label: "can't", ko: "불가능하다고 확신 (약 90% 확신의 부정)" },
+        { label: "be + -ing", ko: "지금 하고 있는 일을 추측" },
+      ],
+      wordOrder: "추측의 조동사 뒤에는 항상 동사원형이 옵니다. 상태는 be, 진행 중인 동작은 be + -ing를 씁니다: She must be at work. / She must be working. 부정 추측에 mustn't는 쓰지 않고 can't를 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "must = 증거가 있는 확신",
+        body:
+          "추측의 must는 '틀림없이 ~일 거야'라는 뜻으로, 눈앞의 증거를 근거로 논리적인 결론을 내릴 때 씁니다. 'You've been working all day. You must be exhausted.'(하루 종일 일했으니 틀림없이 녹초겠다) 'There's a queue outside. The food must be good.' 한국어의 '~겠다, ~인가 보다'에 가깝습니다. 의무의 must(You must wear a seatbelt)와 형태는 같지만, 주어가 사람의 의지로 바꿀 수 없는 상태(tired, rich, at home)이면 대부분 추측입니다.",
+      },
+      {
+        heading: "can't = 그럴 리가 없다",
+        body:
+          "must의 반대는 mustn't가 아니라 can't입니다. 'She can't be at home. Her car isn't here.'(집에 있을 리가 없어. 차가 없잖아) 'You can't be serious!'(설마 진심은 아니지!) 'That can't be right.'(그게 맞을 리 없어) 한국어 화자는 '~가 아닐 거야'를 'He mustn't be at home.'(✗)이라고 말하는 실수를 자주 합니다. mustn't는 '~하면 안 된다'는 금지라서 추측에 쓰면 의미가 이상해집니다.",
+      },
+      {
+        heading: "might, may, could = 가능성",
+        body:
+          "증거가 약하거나 여러 가능성이 있을 때는 might, may, could를 씁니다. 세 단어는 추측에서 의미 차이가 거의 없습니다. 'Where's Jin?' – 'He might be in the library, or he could be at the gym.' 부정은 might not / may not을 씁니다: 'She might not know about the meeting.'(회의에 대해 모를 수도 있어) could not은 can't처럼 '불가능'의 뜻이 되므로 가능성의 부정에는 쓰지 않습니다.",
+      },
+      {
+        heading: "진행 중인 일을 추측할 때",
+        body:
+          "지금 이 순간 하고 있는 일을 추측할 때는 조동사 + be + -ing를 씁니다. 'He isn't answering. He must be driving.'(전화를 안 받네. 운전 중인가 봐) 'They might be having lunch.' 'She can't be sleeping. I can hear music.' 'He must drive'라고 하면 '운전해야 한다'(의무)로 들리므로, 진행 중인 동작은 꼭 be -ing 형태로 추측하세요.",
+      },
+    ],
+    examples: [
+      { en: "You've been running for an hour. You must be tired.", ko: "한 시간이나 뛰었으니 분명 피곤하겠다.", note: "must = 확실한 추측." },
+      { en: "She can't be at home. Her car's gone.", ko: "그녀가 집에 있을 리 없어. 차가 없잖아.", note: "can't = 불가능." },
+      { en: "My keys might be in my other bag.", ko: "열쇠가 다른 가방에 있을지도 몰라.", note: "might = 가능성." },
+      { en: "He isn't answering. He must be driving.", ko: "전화를 안 받네. 운전 중인가 봐.", note: "must be + -ing." },
+      { en: "That can't be true!", ko: "그게 사실일 리가 없어!", note: "놀람의 can't." },
+      { en: "They may not know the way.", ko: "그들은 길을 모를 수도 있어.", note: "가능성의 부정." },
+    ],
+    mistakes: [
+      { wrong: "He mustn't be at home. The lights are off.", right: "He can't be at home. The lights are off.", why: "부정 추측은 can't." },
+      { wrong: "She must to be tired.", right: "She must be tired.", why: "조동사 뒤에 to ✗." },
+      { wrong: "He isn't answering. He must drive.", right: "He isn't answering. He must be driving.", why: "진행 중인 일은 be + -ing." },
+      { wrong: "It couldn't be in the car, I'm not sure.", right: "It might not be in the car, I'm not sure.", why: "불확실한 부정은 might not." },
+    ],
+    comparison: {
+      title: "추측의 강도",
+      headers: ["표현", "의미와 예문"],
+      rows: [
+        { a: "must be", b: "거의 확실: He must be rich. Look at his car!" },
+        { a: "might / may / could be", b: "가능성: He might be rich. I'm not sure." },
+        { a: "can't be", b: "불가능 확신: He can't be rich. He always borrows money." },
+      ],
+      summary: "증거가 강하면 must, 확신이 없으면 might, 그럴 리 없으면 can't를 씁니다.",
+    },
+  },
+  {
+    id: "certainty-degrees",
+    level: "B1",
+    title: "Degrees of certainty",
+    titleKo: "확신의 정도 (definitely, probably, perhaps)",
+    concept:
+      "조동사 말고도 영어에는 확신의 정도를 나타내는 부사와 표현이 많습니다. definitely / certainly(확실히), probably(아마), perhaps / maybe(어쩌면), probably not(아마 아닐 것), definitely not(절대 아님) 순서로 확신이 약해집니다: She'll probably be late.(아마 늦을 거야) 또 I'm sure (that) …, I doubt (that) …, There's a good chance (that) … 같은 표현도 자주 씁니다. 이 표현들을 must / might / can't와 섞어 쓰면 추측을 훨씬 정확하고 자연스럽게 전할 수 있습니다.",
+    structure: {
+      formulas: [
+        "확실: definitely / certainly / I'm sure (that) …",
+        "높은 가능성: probably / I think … / It's likely that …",
+        "중간: perhaps / maybe / possibly",
+        "낮은 가능성: probably not / I doubt (that) … / It's unlikely that …",
+      ],
+      parts: [
+        { label: "probably / definitely", ko: "조동사·be동사 뒤, 일반동사 앞" },
+        { label: "maybe / perhaps", ko: "주로 문장 맨 앞" },
+        { label: "I doubt (that)", ko: "~일 것 같지 않다 (부정의 의미)" },
+        { label: "likely / unlikely", ko: "It's likely that … / be likely to …" },
+      ],
+      wordOrder: "probably, definitely는 will, be동사 뒤, 일반동사 앞에 옵니다: She'll probably come. / He's definitely right. / I probably left it at home. 부정문에서는 won't 앞: He probably won't come. maybe와 perhaps는 보통 문장 맨 앞에 둡니다.",
+    },
+    explanation: [
+      {
+        heading: "확신의 사다리",
+        body:
+          "영어 화자는 추측할 때 확신의 정도를 세밀하게 표시합니다. 100%에 가까우면 definitely, 80% 정도면 probably, 50%면 maybe / perhaps / might, 20% 정도면 probably not / I doubt, 0%에 가까우면 definitely not / can't입니다. 'Will it rain tomorrow?'라는 질문에 'Definitely.', 'Probably.', 'Maybe.', 'Probably not.', 'Definitely not.'으로 대답하는 것만으로도 확신의 정도가 분명히 전달됩니다. 한국어의 '아마'를 모두 maybe로 번역하면 확신이 너무 약하게 들릴 수 있으니, 꽤 확실하면 probably를 쓰세요.",
+      },
+      {
+        heading: "probably와 definitely의 위치",
+        body:
+          "한국어 화자가 가장 많이 틀리는 부분은 부사의 위치입니다. 'He will come probably.'(✗)보다 'He will probably come.'이 자연스럽습니다. 규칙: be동사·조동사 뒤, 일반동사 앞. 'She's probably at work.' 'I'll definitely call you.' 'They probably know.' 부정문에서는 won't / isn't 앞에 옵니다: 'He probably won't agree.' 'It definitely isn't mine.' 이 순서는 always, never 같은 빈도부사와 같습니다.",
+      },
+      {
+        heading: "I doubt와 I'm sure",
+        body:
+          "I'm sure (that) …는 강한 확신입니다: 'I'm sure she'll love it.' 반대로 I doubt (that) …는 '~일 것 같지 않다'라는 부정적 추측입니다: 'I doubt he'll come.'(그가 올 것 같지 않아) 한국어 '의심하다'와 연결해 'I doubt he is a liar'를 '그가 거짓말쟁이라고 의심한다'로 해석하는 실수가 많지만, 실제 의미는 '그가 거짓말쟁이일 것 같지 않다'입니다. '~라고 의심하다(그럴 것 같다)'는 I suspect (that) …를 씁니다.",
+      },
+      {
+        heading: "likely / unlikely",
+        body:
+          "조금 더 격식 있게 가능성을 말할 때는 likely와 unlikely를 씁니다. 'It's likely to rain this afternoon.'(오후에 비가 올 가능성이 높다) 'Prices are unlikely to fall.'(가격이 떨어질 것 같지 않다) 'It's likely that …' 형태도 가능합니다. likely는 부사처럼 보이지만 형용사이므로 be동사와 함께 씁니다: 'He likely will come.'(미국 구어에서는 쓰이지만 일반적으로는) → 'He's likely to come.' 뉴스나 보고서에서 자주 보이는 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "She'll definitely be there. She promised.", ko: "그녀는 분명히 올 거야. 약속했거든.", note: "definitely = 확실." },
+      { en: "He's probably stuck in traffic.", ko: "그는 아마 차가 막혀서 꼼짝 못 하고 있을 거야.", note: "be동사 뒤 probably." },
+      { en: "Maybe she forgot about the meeting.", ko: "어쩌면 그녀가 회의를 잊었을지도 몰라.", note: "maybe는 문장 앞." },
+      { en: "It probably won't rain today.", ko: "오늘은 아마 비가 안 올 거야.", note: "부정문: probably won't." },
+      { en: "I doubt he knows the answer.", ko: "그가 답을 알 것 같지 않아.", note: "doubt = ~일 것 같지 않다." },
+      { en: "Prices are likely to rise next year.", ko: "내년에 물가가 오를 가능성이 높다.", note: "be likely to." },
+    ],
+    mistakes: [
+      { wrong: "He will come probably.", right: "He will probably come.", why: "probably는 조동사 뒤, 동사 앞." },
+      { wrong: "He won't probably come.", right: "He probably won't come.", why: "부정문에서는 won't 앞." },
+      { wrong: "I doubt that he is honest. (그가 정직하지 않을 거라고 의심한다는 뜻으로)", right: "I suspect that he isn't honest.", why: "doubt = ~일 것 같지 않다 / suspect = ~일 것 같다." },
+      { wrong: "Maybe he is probably at home.", right: "He's probably at home.", why: "maybe와 probably를 함께 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "maybe vs probably",
+      headers: ["maybe / perhaps (약 50%)", "probably (약 80%)"],
+      rows: [
+        { a: "Maybe it'll snow. (모르겠어)", b: "It'll probably snow. (거의 그럴 것 같아)" },
+        { a: "문장 맨 앞", b: "조동사·be동사 뒤, 일반동사 앞" },
+        { a: "Maybe he's right.", b: "He's probably right." },
+      ],
+      summary: "확신이 꽤 있으면 probably, 반반이면 maybe를 쓰세요. 위치도 다릅니다.",
+    },
+  },
+  {
+    id: "look-seem-appear",
+    level: "B1",
+    title: "look like, seem, appear",
+    titleKo: "look / look like / seem / appear (~처럼 보이다)",
+    concept:
+      "겉모습이나 인상을 근거로 추측할 때는 look, seem, appear를 씁니다. look + 형용사(She looks tired.), look like + 명사(He looks like a doctor.), look like / look as if + 문장(It looks like it's going to rain.)으로 형태가 나뉩니다. seem은 겉모습뿐 아니라 행동, 말투, 전체적인 느낌에서 받은 인상을 말합니다: He seems nice.(그 사람 괜찮은 것 같아) appear는 seem과 비슷하지만 더 격식 있고 뉴스나 보고서에서 많이 씁니다: The driver appears to have fallen asleep. 이 동사들은 '~인 것 같다'로 자신의 판단을 부드럽게 전달합니다.",
+    structure: {
+      formulas: [
+        "look + 형용사: You look tired.",
+        "look like + 명사: She looks like her mother. / It looks like a cat.",
+        "look like / look as if + 주어 + 동사: It looks like it's going to rain.",
+        "seem / appear + 형용사 / to + 동사원형: He seems happy. / She seems to know him.",
+      ],
+      parts: [
+        { label: "look", ko: "눈에 보이는 겉모습" },
+        { label: "look like", ko: "뒤에 명사 또는 문장" },
+        { label: "seem", ko: "전체적인 인상, 판단" },
+        { label: "appear", ko: "seem의 격식체" },
+      ],
+      wordOrder: "look, seem, appear는 연결동사라서 뒤에 부사가 아니라 형용사가 옵니다: You look happily(✗) → You look happy. 뒤에 명사가 오면 like가 필요합니다: He looks a teacher(✗) → He looks like a teacher.",
+    },
+    explanation: [
+      {
+        heading: "look vs look like",
+        body:
+          "look 뒤에는 형용사, look like 뒤에는 명사가 옵니다. 'You look tired.'(피곤해 보여) 'You look like a model.'(모델 같아) 한국어 '~처럼 보이다'를 그대로 옮기면 'You look like tired.'(✗)라고 말하기 쉬운데, 형용사 앞에는 like를 넣지 않습니다. 또 'look like'는 '닮다'라는 뜻도 있습니다: 'You look like your father.'(너 아빠 닮았다) 'What does she look like?'는 '그녀는 어떻게 생겼어?'라는 외모 질문입니다.",
+      },
+      {
+        heading: "look like + 문장: 상황 추측",
+        body:
+          "구어에서는 look like 뒤에 문장을 붙여 상황을 추측합니다. 'It looks like it's going to rain.'(비가 올 것 같아) 'Looks like we're lost.'(우리 길 잃은 것 같네) 'It looks like nobody's home.' 더 격식 있게는 look as if / look as though를 씁니다: 'It looks as if the meeting has been cancelled.' 이 표현은 must나 might처럼 증거(눈에 보이는 것)를 바탕으로 추측한다는 점에서 이 단원의 추측 표현과 함께 쓰기 좋습니다.",
+      },
+      {
+        heading: "seem: 겉모습 이상의 인상",
+        body:
+          "seem은 보이는 것뿐 아니라 들은 말, 행동, 분위기 등 여러 정보로 받은 인상을 말합니다. 'He seems nice.'(만나 보니 좋은 사람 같아) 'The plan seems a bit risky.' 'She seems to like you.'(그녀가 너를 좋아하는 것 같아) seem to + 동사원형 구조가 특히 유용합니다. 'It seems that …' 형태도 자주 씁니다: 'It seems that the shop is closed today.' 한국어의 '~인 것 같다'를 I think로만 표현하지 말고 seem을 써 보면 훨씬 자연스러운 영어가 됩니다.",
+      },
+      {
+        heading: "appear: 격식 있는 seem",
+        body:
+          "appear는 seem과 뜻이 거의 같지만 더 격식 있고 객관적인 느낌을 줍니다. 뉴스, 보고서, 공식 발표에서 자주 씁니다: 'The suspect appears to be in his thirties.'(용의자는 30대로 보인다) 'There appears to be a problem with your account.'(고객님 계정에 문제가 있는 것 같습니다) 일상 대화에서는 seem이나 look이 더 자연스럽습니다. appear에는 '나타나다'라는 뜻도 있으니 문맥으로 구별하세요: 'A man appeared at the door.'(한 남자가 문 앞에 나타났다)",
+      },
+    ],
+    examples: [
+      { en: "You look tired. Did you sleep well?", ko: "피곤해 보여. 잘 잤어?", note: "look + 형용사." },
+      { en: "He looks like a professional chef.", ko: "그는 전문 요리사 같아 보여.", note: "look like + 명사." },
+      { en: "It looks like it's going to snow.", ko: "눈이 올 것 같아.", note: "look like + 문장." },
+      { en: "Your new boss seems really friendly.", ko: "새 상사분 정말 친절한 것 같아.", note: "seem = 전체적인 인상." },
+      { en: "She seems to know everyone here.", ko: "그녀는 여기 있는 모두를 아는 것 같아.", note: "seem to + 동사원형." },
+      { en: "There appears to be a problem with the system.", ko: "시스템에 문제가 있는 것 같습니다.", note: "appear = 격식체." },
+    ],
+    mistakes: [
+      { wrong: "You look like tired.", right: "You look tired.", why: "형용사 앞에는 like ✗." },
+      { wrong: "He looks a teacher.", right: "He looks like a teacher.", why: "명사 앞에는 like가 필요." },
+      { wrong: "She looks happily.", right: "She looks happy.", why: "연결동사 뒤에는 형용사." },
+      { wrong: "He seems knowing the answer.", right: "He seems to know the answer.", why: "seem + to부정사." },
+    ],
+    comparison: {
+      title: "look vs seem",
+      headers: ["look (눈에 보이는 것)", "seem (전체적인 인상)"],
+      rows: [
+        { a: "She looks angry. (표정이)", b: "She seems angry. (말투·행동으로 보아)" },
+        { a: "It looks expensive. (겉보기에)", b: "It seems expensive for what it is. (판단해 보니)" },
+        { a: "look like + 명사 / 문장", b: "seem to + 동사원형 / seem like + 명사" },
+      ],
+      summary: "겉모습은 look, 여러 정보로 내린 판단은 seem, 격식 있는 글에서는 appear를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

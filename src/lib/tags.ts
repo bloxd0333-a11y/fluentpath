@@ -52,6 +52,7 @@ const LABELS: Record<string, string> = {
   "pron:participle-endings": "과거분사 어미",
   "pron:used-to-weak": "used to 발음",
   "pron:to-weak": "to 약형",
+  "pron:deduction-stress": "추측 강세",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
