@@ -1695,6 +1695,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I had it repaired.", ipa: "/aɪ ˈhæd ɪt rɪˈperd/", ko: "그것을 수리받았다." },
     ],
   },
+  {
+    id: "pausing-linkers",
+    level: "B2",
+    title: "Pausing at linkers",
+    titleKo: "연결어 끊어 읽기 (However, | Therefore, | whereas …)",
+    sounds: [
+      { symbol: "/haʊˈevə(r) |/", label: "However, | : 강세는 둘째 음절 ev, 뒤에 짧은 쉼" },
+      { symbol: "/ˈðeəfɔː(r) |/", label: "Therefore, | : 강세는 첫 음절 there" },
+      { symbol: "/| weərˈæz/", label: "| whereas: 앞에서 쉬고 둘째 음절 as에 강세" },
+      { symbol: "/dɪˈspaɪt/", label: "despite: 강세는 둘째 음절 spite" },
+    ],
+    mouth:
+      "문장 앞의 연결어(However, Therefore, Furthermore, As a result)는 하나의 독립된 의미 단위입니다. 연결어를 분명하게 말한 뒤, 쉼표 자리에서 아주 짧게(약 0.2~0.3초) 멈추고 다음 내용을 시작합니다. 강세 음절에서는 입을 크게 벌리고 소리를 길게 냅니다: how-EV-er에서 ev는 [에]로 분명하게, how와 er는 약하게 말합니다. whereas와 while처럼 문장 중간에 오는 연결어는 반대로 연결어 앞에서 잠깐 멈추고, 연결어를 다음 절과 붙여서 말합니다: 'City life is exciting, | whereas country life is calm.'",
+    voicing: "Furthermore → [퍼r더r모어r]: th는 혀끝을 이 사이에 두는 유성음 /ð/. Moreover → [모어r로우버r]: 강세는 o-ver의 o. Consequently → [칸시퀀틀리]: 강세는 첫 음절 CON. 끝 t는 거의 들리지 않습니다.",
+    koreanDifficulty:
+      "한국어 화자는 연결어를 앞뒤 단어와 같은 속도로 붙여 말해서, 듣는 사람이 논리의 방향(추가인지 대조인지 결과인지)을 놓치게 만드는 경우가 많습니다. 또 however를 [하우에버]처럼 첫 음절에 강세를 두거나, therefore를 [데어포어]처럼 두 음절을 똑같이 말하기도 합니다. 반대로 모든 연결어 뒤에서 너무 길게 멈추면 원고를 읽는 것처럼 들립니다. 핵심은 연결어의 강세 음절을 분명히 하고, 쉼표에서 짧고 일정하게 쉬는 것입니다.",
+    stress: "howEVer, THEREfore, furtherMORE, moreOVer, CONsequently, as a reSULT, neverTHELESS, whereAS, deSPITE, in adDItion. 연결어 다음 절에서는 새로운 정보를 담은 내용어에 다시 강세를 둡니다.",
+    linking: "as_a_result → [애저리절트], in_addition → [이너디션], despite_the → [디스파잇더]: t가 약해지며 다음 단어와 이어집니다. 단, 연결어와 쉼표 뒤의 첫 단어는 이어 말하지 않습니다.",
+    intonation: "문장 앞 연결어는 살짝 올리거나(However ↗ |) 평평하게 유지해 '아직 할 말이 남았다'는 신호를 줍니다. 대조를 강조할 때는 However를 낮게 시작해 올립니다. 문장 끝에서는 내립니다(↘). whereas 앞의 첫 절은 끝을 살짝 올려 비교가 이어진다는 것을 알립니다.",
+    examples: [
+      { word: "However, …", ipa: "/haʊˈevə(r)/", ko: "그러나" },
+      { word: "Therefore, …", ipa: "/ˈðeəfɔː(r)/", ko: "그러므로" },
+      { word: "Furthermore, …", ipa: "/ˌfɜːðəˈmɔː(r)/", ko: "게다가" },
+      { word: "Moreover, …", ipa: "/mɔːrˈəʊvə(r)/", ko: "더욱이" },
+      { word: "Consequently, …", ipa: "/ˈkɒnsɪkwəntli/", ko: "그 결과" },
+      { word: "Nevertheless, …", ipa: "/ˌnevəðəˈles/", ko: "그럼에도 불구하고" },
+      { word: "As a result, …", ipa: "/əz ə rɪˈzʌlt/", ko: "그 결과" },
+      { word: "In addition, …", ipa: "/ɪn əˈdɪʃn/", ko: "게다가" },
+      { word: "whereas", ipa: "/weərˈæz/", ko: "~인 반면" },
+      { word: "despite", ipa: "/dɪˈspaɪt/", ko: "~에도 불구하고" },
+      { word: "in spite of", ipa: "/ɪn ˈspaɪt əv/", ko: "~에도 불구하고" },
+      { word: "so as not to", ipa: "/səʊ əz ˈnɒt tə/", ko: "~하지 않기 위해" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

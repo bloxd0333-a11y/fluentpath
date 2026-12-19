@@ -7709,6 +7709,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "주어가 동작을 받을 때 to be + p.p. 또는 being + p.p.를 씁니다.",
     },
   },
+  {
+    id: "contrast-linkers",
+    level: "B2",
+    title: "Contrast: despite, in spite of, whereas",
+    titleKo: "대조 연결어 (despite, in spite of, although, whereas, while)",
+    concept:
+      "두 생각이 서로 반대되거나 예상과 다른 결과가 나올 때 대조 연결어를 씁니다. B1에서 although와 however를 배웠다면, B2에서는 despite / in spite of와 whereas / while을 정확하게 구별해야 합니다. 핵심은 연결어 뒤에 무엇이 오는가입니다. although, even though, whereas, while 뒤에는 주어와 동사가 있는 절이 오고, despite와 in spite of 뒤에는 명사, 대명사, 또는 동명사(-ing)가 옵니다. 또 의미도 두 종류로 나뉩니다. despite와 although는 '~에도 불구하고'라는 양보(예상 밖의 결과)를 나타내고, whereas와 while은 '반면에'라는 단순한 비교(두 대상의 차이)를 나타냅니다. 'Despite the rain, we went out.'(비가 왔는데도 나갔다)와 'My brother loves sport, whereas I prefer reading.'(형은 운동을 좋아하는 반면 나는 독서를 좋아한다)는 전혀 다른 관계입니다. 에세이와 토론에서 생각을 정교하게 연결하려면 이 차이를 꼭 알아야 합니다.",
+    structure: {
+      formulas: [
+        "Despite / In spite of + 명사 / -ing, 주절",
+        "Despite / In spite of + the fact that + 주어 + 동사, 주절",
+        "Although / Even though + 주어 + 동사, 주절",
+        "주절, whereas / while + 주어 + 동사 (두 대상 비교)",
+      ],
+      parts: [
+        { label: "despite / in spite of", ko: "~에도 불구하고 + 명사·동명사" },
+        { label: "although / even though", ko: "~이지만 + 절 (even though는 더 강조)" },
+        { label: "whereas / while", ko: "~인 반면 + 절 (두 대상의 대조)" },
+        { label: "the fact that", ko: "despite 뒤에 절을 쓰고 싶을 때 연결" },
+      ],
+      wordOrder: "despite는 전치사라서 바로 뒤에 절이 올 수 없습니다: Despite it was raining ✗ → Despite the rain ✓ / Despite the fact that it was raining ✓. despite of ✗ (of 없음), in spite of ✓ (of 필요).",
+    },
+    explanation: [
+      {
+        heading: "despite와 in spite of",
+        body:
+          "despite와 in spite of는 뜻이 같고, 둘 다 전치사입니다. 따라서 뒤에 명사(Despite the traffic), 대명사(in spite of this), 동명사(Despite feeling tired)가 옵니다. 가장 흔한 실수는 despite of라고 쓰는 것입니다. despite에는 of가 없고, in spite에는 of가 반드시 있습니다. 동명사를 쓸 때는 주절과 주어가 같아야 합니다: 'Despite studying hard, she failed the test.'(그녀가 공부했고, 그녀가 떨어졌다). 절을 쓰고 싶다면 the fact that을 넣습니다: 'Despite the fact that she studied hard, she failed.' 문장 앞에 오면 쉼표를 찍고, 문장 뒤에 오면 보통 쉼표가 필요 없습니다: 'We enjoyed the trip despite the bad weather.'",
+      },
+      {
+        heading: "although, even though, though",
+        body:
+          "although와 even though는 접속사라서 뒤에 '주어 + 동사'가 옵니다. 'Although it was expensive, we bought it.' even though는 although보다 대조를 더 강하게 표현합니다: 'Even though I'd told him three times, he forgot.'(세 번이나 말했는데도) though는 같은 뜻이지만 구어체이고, 문장 끝에 부사처럼 붙을 수도 있습니다: 'It was a good film. A bit long, though.' 한국어 화자는 '~지만'을 Although와 but에 동시에 넣는 실수를 자주 합니다. 'Although it was late, but we continued.' ✗ 둘 중 하나만 씁니다: 'Although it was late, we continued.' 또는 'It was late, but we continued.'",
+      },
+      {
+        heading: "whereas와 while: 두 대상 비교",
+        body:
+          "whereas와 while은 두 사람, 장소, 생각의 차이를 나란히 보여 줄 때 씁니다. 'Some people work best in the morning, whereas others are more productive at night.' 여기서는 예상 밖의 결과가 아니라 단순한 차이를 말합니다. while은 '~하는 동안'이라는 시간의 뜻도 있으므로, 대조의 뜻임을 분명히 하고 싶다면 격식 있는 글에서는 whereas가 더 안전합니다. whereas 절 앞에는 보통 쉼표를 찍습니다. 문장 맨 앞에 놓을 수도 있습니다: 'Whereas my parents grew up without the internet, my children can't imagine life without it.' 이 구조는 에세이에서 두 관점이나 두 시대를 비교할 때 아주 유용합니다.",
+      },
+      {
+        heading: "however, nevertheless와 비교",
+        body:
+          "however와 nevertheless는 접속사가 아니라 문장 부사입니다. 그래서 두 개의 문장을 이어 주지 못하고, 새로운 문장(또는 세미콜론 뒤)에서 씁니다. 'The plan was risky. However, it worked.' / 'The plan was risky; nevertheless, it worked.' nevertheless는 '그럼에도 불구하고'로, however보다 격식 있고 '앞의 내용에도 불구하고 결과는 이렇다'는 양보의 의미가 강합니다. 'The plan was risky, however it worked.'처럼 쉼표로만 연결하면 격식 있는 글에서는 틀린 것으로 봅니다. 정리하면, 절과 절을 이을 때는 although / whereas, 명사 앞에는 despite, 문장과 문장 사이에는 however / nevertheless를 씁니다.",
+      },
+    ],
+    examples: [
+      { en: "Despite the heavy traffic, we arrived on time.", ko: "교통 체증에도 불구하고 우리는 제시간에 도착했다.", note: "despite + 명사" },
+      { en: "In spite of feeling ill, she gave a brilliant speech.", ko: "몸이 안 좋았는데도 그녀는 훌륭한 연설을 했다.", note: "in spite of + -ing (주어 동일)" },
+      { en: "Despite the fact that he had no experience, he got the job.", ko: "경험이 없었는데도 그는 그 일자리를 얻었다.", note: "despite the fact that + 절" },
+      { en: "Even though I set two alarms, I overslept.", ko: "알람을 두 개나 맞췄는데도 늦잠을 잤다.", note: "even though = 강한 대조" },
+      { en: "City life is exciting, whereas country life is more relaxing.", ko: "도시 생활은 신나는 반면 시골 생활은 더 여유롭다.", note: "whereas = 두 대상 비교" },
+      { en: "While some students prefer online classes, others miss the classroom.", ko: "어떤 학생들은 온라인 수업을 선호하는 반면, 다른 학생들은 교실을 그리워한다.", note: "while = 반면에" },
+    ],
+    mistakes: [
+      { wrong: "Despite of the rain, we played football.", right: "Despite the rain, we played football. / In spite of the rain, …", why: "despite에는 of가 없습니다. in spite of에만 of가 있습니다." },
+      { wrong: "Despite it was cold, we went swimming.", right: "Although it was cold, we went swimming. / Despite the cold, …", why: "despite는 전치사라서 절을 바로 받을 수 없습니다." },
+      { wrong: "Although he was tired, but he kept working.", right: "Although he was tired, he kept working.", why: "although와 but을 한 문장에 함께 쓰지 않습니다." },
+      { wrong: "The plan was risky, however it worked.", right: "The plan was risky. However, it worked.", why: "however는 접속사가 아니므로 쉼표만으로 두 절을 이을 수 없습니다." },
+    ],
+    comparison: {
+      title: "대조 연결어 한눈에 보기",
+      headers: ["뒤에 절 (주어 + 동사)", "뒤에 명사 / -ing"],
+      rows: [
+        { a: "although / even though it rained", b: "despite / in spite of the rain" },
+        { a: "although she felt ill", b: "despite feeling ill" },
+        { a: "whereas / while others disagree", b: "unlike others (~와 달리)" },
+        { a: "However, … (새 문장)", b: "despite this / in spite of this" },
+      ],
+      summary: "절이면 although / whereas, 명사나 -ing면 despite / in spite of, 문장과 문장 사이는 However / Nevertheless.",
+    },
+  },
+  {
+    id: "purpose-clauses",
+    level: "B2",
+    title: "Purpose: so that, in order to, so as to",
+    titleKo: "목적 표현 (to, in order to, so as to, so that)",
+    concept:
+      "어떤 행동을 '왜' 하는지, 즉 목적을 말할 때 영어는 여러 가지 표현을 씁니다. 가장 간단한 것은 to 부정사입니다: 'I went to the shop to buy milk.' 조금 더 격식 있게, 또는 목적임을 분명히 하고 싶을 때는 in order to나 so as to를 씁니다. 목적을 부정할 때(~하지 않기 위해)는 not to 하나만 쓰는 것보다 in order not to 또는 so as not to가 자연스럽습니다. 주절과 목적절의 주어가 다르거나, 목적절에 can, could, will, would 같은 조동사가 필요할 때는 so that + 절을 씁니다: 'I'll speak slowly so that everyone can understand.' 한국어의 '~하기 위해', '~하도록', '~하지 않도록'을 상황에 맞게 골라 쓰는 것이 이 단원의 목표이며, 이 구조는 에세이에서 정책이나 해결책의 목적을 설명할 때 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "주절 + to / in order to / so as to + 동사원형",
+        "주절 + in order not to / so as not to + 동사원형",
+        "주절 + so that + 주어 + can / could / will / would + 동사원형",
+        "명사 + for + 명사 / -ing (물건의 용도)",
+      ],
+      parts: [
+        { label: "to + 원형", ko: "가장 일반적인 목적 (~하려고)" },
+        { label: "in order to / so as to", ko: "더 격식 있고 목적이 분명함" },
+        { label: "so that + can / will", ko: "현재·미래의 목적, 다른 주어 가능" },
+        { label: "so that + could / would", ko: "과거 문장의 목적" },
+      ],
+      wordOrder: "so that 뒤의 조동사는 주절의 시제를 따릅니다: I'm saving money so that I can travel. / I saved money so that I could travel. for + 동사원형은 목적을 나타내지 못합니다: I came here for study ✗ → to study ✓.",
+    },
+    explanation: [
+      {
+        heading: "to, in order to, so as to",
+        body:
+          "'I got up early to catch the first train.' 이 문장에서 to catch는 일찍 일어난 목적입니다. 같은 뜻을 'in order to catch'나 'so as to catch'로 말하면 더 격식 있고, 목적이라는 점이 분명해집니다. 그래서 보고서, 이메일, 에세이에서는 in order to가 자주 쓰입니다: 'The government raised taxes in order to reduce the deficit.' so as to는 in order to보다 약간 덜 쓰이지만 뜻은 같습니다. 문장 맨 앞에 목적을 놓고 싶다면 In order to를 쓰는 것이 자연스럽습니다: 'In order to apply, you must complete the online form.' to만 문장 앞에 쓰는 것도 가능하지만, in order to가 의미를 더 분명하게 해 줍니다.",
+      },
+      {
+        heading: "부정의 목적: in order not to, so as not to",
+        body:
+          "'~하지 않기 위해'라고 말할 때, 'I left early not to miss the bus.'는 어색하게 들립니다. 이때는 in order not to 또는 so as not to를 씁니다: 'I left early so as not to miss the bus.' 'He spoke quietly in order not to wake the baby.' not의 위치에 주의하세요. 'in order to not wake'도 구어에서 들리지만, 격식 있는 글에서는 in order not to가 표준입니다. 또 다른 방법은 so that + won't / wouldn't입니다: 'He spoke quietly so that he wouldn't wake the baby.' 이 두 가지 방법을 알면 부정의 목적을 자연스럽게 표현할 수 있습니다.",
+      },
+      {
+        heading: "so that + 절",
+        body:
+          "so that은 뒤에 주어와 동사가 오므로, 주절과 다른 주어를 쓸 수 있습니다: 'I'll send you the file so that you can check it.'(내가 보내고, 네가 확인한다) 또 can, will, could, would 같은 조동사를 넣어 가능성이나 미래를 표현합니다. 현재나 미래 문장에서는 can / will, 과거 문장에서는 could / would를 씁니다: 'She wrote the number down so that she wouldn't forget it.' 구어에서는 that을 생략하고 so만 쓰기도 합니다: 'Speak up so we can hear you.' 하지만 so만 쓰면 결과(그래서)와 헷갈릴 수 있으므로, 에세이에서는 so that을 끝까지 쓰는 것이 좋습니다.",
+      },
+      {
+        heading: "for + 명사 / -ing와 비교",
+        body:
+          "for 뒤에는 명사가 와서 목적을 나타낼 수 있습니다: 'I went to the shop for some milk.' 'We stopped for lunch.' 하지만 for 뒤에 동사원형을 쓸 수는 없습니다. 한국어 화자가 자주 하는 'I came to Seoul for study.' ✗ / 'for to study' ✗ 대신 'I came to Seoul to study.' 또는 'for my studies'라고 합니다. for + -ing는 사람의 행동 목적이 아니라 물건의 용도를 설명할 때 씁니다: 'This knife is for cutting bread.'(이 칼은 빵 자르는 용도다) 정리하면, 사람이 하는 행동의 목적은 to / in order to / so that, 물건의 기능은 for + -ing입니다.",
+      },
+    ],
+    examples: [
+      { en: "I'm learning English to get a better job.", ko: "나는 더 좋은 직장을 얻으려고 영어를 배우고 있다.", note: "to + 원형" },
+      { en: "In order to reduce traffic, the city built a new metro line.", ko: "교통량을 줄이기 위해 시는 새 지하철 노선을 만들었다.", note: "In order to = 격식" },
+      { en: "She whispered so as not to disturb the other passengers.", ko: "그녀는 다른 승객들을 방해하지 않으려고 속삭였다.", note: "so as not to = 부정의 목적" },
+      { en: "I'll explain it again so that everyone understands.", ko: "모두가 이해하도록 다시 설명할게요.", note: "so that + 다른 주어" },
+      { en: "We left early so that we could avoid the rush hour.", ko: "우리는 혼잡 시간을 피하려고 일찍 출발했다.", note: "과거 → could" },
+      { en: "This app is for tracking your spending.", ko: "이 앱은 지출을 기록하는 용도다.", note: "for + -ing = 용도" },
+    ],
+    mistakes: [
+      { wrong: "I came to Korea for study Korean.", right: "I came to Korea to study Korean.", why: "for 뒤에 동사원형을 쓸 수 없습니다. 목적은 to + 원형." },
+      { wrong: "I took notes so that I can remember it later.", right: "I took notes so that I could remember it later.", why: "과거 문장에서는 so that 뒤에 could / would." },
+      { wrong: "He left quietly to not wake anyone.", right: "He left quietly so as not to wake anyone. / … in order not to wake anyone.", why: "격식 있는 글에서는 not을 to 앞에 둡니다." },
+      { wrong: "I'll send it now so that you to check it.", right: "I'll send it now so that you can check it.", why: "so that 뒤에는 '주어 + 동사' 절이 옵니다." },
+    ],
+    comparison: {
+      title: "to / in order to vs so that",
+      headers: ["to / in order to / so as to", "so that"],
+      rows: [
+        { a: "뒤에 동사원형", b: "뒤에 주어 + 조동사 + 동사" },
+        { a: "주절과 같은 주어", b: "다른 주어도 가능 (so that you can)" },
+        { a: "in order not to / so as not to", b: "so that … won't / wouldn't" },
+        { a: "I left early to catch the train.", b: "I left early so that I could catch the train." },
+      ],
+      summary: "같은 주어 + 간단한 목적이면 to / in order to, 다른 주어나 can·could가 필요하면 so that.",
+    },
+  },
+  {
+    id: "addition-result-linkers",
+    level: "B2",
+    title: "Addition and result linkers",
+    titleKo: "추가·결과 연결어 (furthermore, moreover, therefore, as a result)",
+    concept:
+      "좋은 에세이나 발표는 생각과 생각 사이의 관계를 분명하게 보여 줍니다. '게다가'라고 정보를 더할 때는 in addition, furthermore, moreover, what's more, besides를 쓰고, '그 결과', '따라서'라고 결과를 말할 때는 therefore, consequently, as a result, thus, so를 씁니다. 이 단어들 대부분은 접속사가 아니라 문장 부사이므로, 문장 맨 앞에 쓰고 뒤에 쉼표를 찍는 것이 기본입니다: 'The rent is cheap. Furthermore, the flat is close to the station.' and나 so 같은 짧은 접속사만 반복하면 글이 단조롭고 어린아이처럼 들립니다. 반대로 Moreover와 Therefore를 문장마다 넣으면 딱딱하고 부자연스럽습니다. B2 수준에서는 격식(formal)과 구어(informal)를 구별하고, 의미 관계에 꼭 맞는 연결어를 골라 적절한 빈도로 쓰는 것이 중요합니다.",
+    structure: {
+      formulas: [
+        "문장 1. Furthermore / Moreover / In addition, 문장 2.",
+        "문장 1. Therefore / Consequently / As a result, 문장 2.",
+        "문장 1; therefore, 문장 2. (세미콜론)",
+        "주어 + therefore + 동사 … (문장 중간)",
+      ],
+      parts: [
+        { label: "in addition / furthermore / moreover", ko: "게다가 (격식, moreover가 가장 강함)" },
+        { label: "what's more / besides / also", ko: "게다가 (구어)" },
+        { label: "therefore / consequently / thus", ko: "따라서, 그 결과 (격식)" },
+        { label: "as a result (of)", ko: "그 결과 / ~의 결과로" },
+      ],
+      wordOrder: "therefore는 문장 중간에도 올 수 있습니다: 'The road was closed and we therefore took a different route.' as a result는 문장, as a result of는 명사를 받습니다: 'As a result of the storm, …'",
+    },
+    explanation: [
+      {
+        heading: "정보 추가: in addition, furthermore, moreover",
+        body:
+          "같은 방향의 이유나 장점을 하나 더 말할 때 씁니다. in addition은 가장 중립적이고, furthermore와 moreover는 더 격식 있습니다. moreover는 '게다가 더 중요한 것은'처럼 앞의 내용보다 더 강한 근거를 덧붙일 때 특히 잘 어울립니다. 'Remote work saves time. Moreover, it reduces pollution from commuting.' 구어에서는 what's more, besides, on top of that, also를 많이 씁니다. in addition to는 뒤에 명사나 -ing가 옵니다: 'In addition to saving time, remote work reduces costs.' 주의할 점은 이 연결어들이 '추가'만 표현한다는 것입니다. 반대 의견을 말할 때 Furthermore를 쓰면 논리가 무너집니다.",
+      },
+      {
+        heading: "결과: therefore, consequently, as a result",
+        body:
+          "앞 문장의 내용이 원인이고, 뒤 문장이 결과일 때 씁니다. 'Prices rose sharply. As a result, many people stopped eating out.' therefore는 논리적인 결론(그러므로)에 잘 어울리고, consequently와 as a result는 실제로 일어난 결과(그 결과)에 잘 어울립니다. thus는 매우 격식 있는 글에서 씁니다. 구어에서는 대부분 so를 씁니다: 'It was raining, so we stayed in.' so는 접속사라서 쉼표 뒤에 바로 절을 이을 수 있지만, therefore는 접속사가 아니므로 'It was raining, therefore we stayed in.'은 격식 있는 글에서 틀린 것으로 봅니다. 마침표나 세미콜론으로 나누어야 합니다.",
+      },
+      {
+        heading: "구두점과 위치",
+        body:
+          "대부분의 연결 부사는 문장 앞에서 쉼표와 함께 씁니다: 'However, …', 'Therefore, …', 'As a result, …'. 두 문장을 하나로 묶고 싶다면 세미콜론(;)을 쓰고 연결어 뒤에 쉼표를 찍습니다: 'The tickets sold out quickly; consequently, many fans were disappointed.' 문장 중간에 넣을 때는 쉼표 두 개로 감싸거나(The plan, therefore, was cancelled.) 동사 앞에 둡니다(We therefore decided to wait.). 한국어 화자는 연결어를 문장 앞에만 두는 경향이 있는데, 위치를 바꿔 주면 글이 더 세련되어 보입니다. 단, 한 문단에 같은 연결어를 두 번 이상 쓰지 않도록 주의하세요.",
+      },
+      {
+        heading: "격식의 정도와 과용 피하기",
+        body:
+          "연결어도 격식의 정도가 다릅니다. 친구와의 대화에서 'Moreover, the pizza was cold.'라고 하면 어색하게 들리고, 에세이에서 'Plus, the government should act.'라고 쓰면 너무 가볍게 들립니다. 대화: also, plus, what's more, so, that's why. 에세이: in addition, furthermore, moreover, therefore, consequently, as a result. 또한 모든 문장에 연결어를 넣을 필요는 없습니다. 영어 원어민의 좋은 글은 대명사(this, these), 반복되는 핵심어, 그리고 꼭 필요한 곳의 연결어로 흐름을 만듭니다. 한 문단에 연결어 두세 개 정도가 적당합니다.",
+      },
+    ],
+    examples: [
+      { en: "The course is cheap. Furthermore, it's taught by experts.", ko: "그 강좌는 저렴하다. 게다가 전문가들이 가르친다.", note: "furthermore = 정보 추가" },
+      { en: "Cycling is good for your health. Moreover, it doesn't pollute the air.", ko: "자전거 타기는 건강에 좋다. 게다가 공기를 오염시키지도 않는다.", note: "moreover = 더 강한 근거" },
+      { en: "In addition to the salary, the job offers free training.", ko: "급여 외에도 그 직장은 무료 교육을 제공한다.", note: "in addition to + 명사" },
+      { en: "The factory closed. As a result, hundreds of people lost their jobs.", ko: "공장이 문을 닫았다. 그 결과 수백 명이 일자리를 잃었다.", note: "as a result = 실제 결과" },
+      { en: "He has no experience; therefore, he is not suitable for the role.", ko: "그는 경험이 없다. 따라서 그 역할에 적합하지 않다.", note: "세미콜론 + therefore" },
+      { en: "The flight was cancelled, and we consequently missed the wedding.", ko: "비행기가 취소되었고, 그 결과 우리는 결혼식을 놓쳤다.", note: "문장 중간의 consequently" },
+    ],
+    mistakes: [
+      { wrong: "It was raining, therefore we stayed at home.", right: "It was raining. Therefore, we stayed at home. / It was raining, so we stayed at home.", why: "therefore는 접속사가 아니므로 쉼표만으로 두 절을 이을 수 없습니다." },
+      { wrong: "The rent is high. Moreover, the flat is very beautiful.", right: "The rent is high. However, the flat is very beautiful.", why: "moreover는 같은 방향의 정보를 더할 때만 씁니다. 반대 내용은 however." },
+      { wrong: "As a result the storm, the roads were closed.", right: "As a result of the storm, the roads were closed.", why: "명사 앞에는 as a result of." },
+      { wrong: "In addition to save money, it saves time.", right: "In addition to saving money, it saves time.", why: "in addition to의 to는 전치사이므로 뒤에 -ing가 옵니다." },
+    ],
+    comparison: {
+      title: "구어 vs 격식",
+      headers: ["구어 (말하기)", "격식 (에세이·보고서)"],
+      rows: [
+        { a: "also, plus, what's more", b: "in addition, furthermore, moreover" },
+        { a: "so, that's why", b: "therefore, consequently, as a result, thus" },
+        { a: "but, though", b: "however, nevertheless" },
+        { a: "because of that", b: "as a result of this / for this reason" },
+      ],
+      summary: "추가는 in addition / furthermore / moreover, 결과는 therefore / consequently / as a result. 대부분 문장 앞 + 쉼표.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

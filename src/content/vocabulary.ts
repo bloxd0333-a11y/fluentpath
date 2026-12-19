@@ -6156,5 +6156,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "가게 이름은 's를 붙여 the dry cleaner's.",
     usage: "the hairdresser's, the dentist's처럼 's = 가게/장소.",
   },
+  {
+    id: "nevertheless", word: "nevertheless", ko: "그럼에도 불구하고", ipa: "/ˌnevəðəˈles/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The task was difficult. Nevertheless, we finished on time.", ko: "그 일은 어려웠다. 그럼에도 불구하고 우리는 제시간에 끝냈다." },
+      { en: "It's an old car; nevertheless, it runs well.", ko: "오래된 차이지만 그래도 잘 달린다." },
+    ],
+    synonyms: ["nonetheless", "even so", "however"], antonyms: ["therefore"], collocations: ["but nevertheless", "nevertheless true"],
+    mistake: "접속사가 아니므로 쉼표만으로 두 절을 잇지 않습니다. 강세는 마지막 음절 LESS.",
+    usage: "앞 내용에도 불구하고 결과가 그렇다는 양보. however보다 격식 있음.",
+  },
+  {
+    id: "whereas", word: "whereas", ko: "~인 반면에", ipa: "/weərˈæz/", pos: "conjunction", level: "B2",
+    examples: [
+      { en: "I like coffee, whereas my wife prefers tea.", ko: "나는 커피를 좋아하는 반면 아내는 차를 더 좋아한다." },
+      { en: "Whereas cities are noisy, villages are peaceful.", ko: "도시는 시끄러운 반면 마을은 평화롭다." },
+    ],
+    synonyms: ["while", "on the other hand"], antonyms: ["similarly"], collocations: ["whereas others", "whereas in the past"],
+    mistake: "뒤에 절(주어 + 동사)이 옵니다. 강세는 둘째 음절 AS.",
+    usage: "두 대상의 차이를 비교할 때. 예상 밖의 결과(양보)에는 although.",
+  },
+  {
+    id: "furthermore", word: "furthermore", ko: "게다가, 더욱이", ipa: "/ˌfɜːðəˈmɔː(r)/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The hotel was clean. Furthermore, the staff were very friendly.", ko: "호텔은 깨끗했다. 게다가 직원들도 매우 친절했다." },
+      { en: "Furthermore, the plan would save money.", ko: "게다가 그 계획은 돈도 절약해 줄 것이다." },
+    ],
+    synonyms: ["moreover", "in addition", "what's more"], antonyms: ["however"], collocations: ["furthermore, it is", "and furthermore"],
+    mistake: "further more처럼 띄어 쓰지 않습니다.",
+    usage: "같은 방향의 정보를 추가. 에세이·보고서에 적합.",
+  },
+  {
+    id: "moreover", word: "moreover", ko: "더욱이, 게다가", ipa: "/mɔːrˈəʊvə(r)/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The drug is effective. Moreover, it has few side effects.", ko: "그 약은 효과가 있다. 더욱이 부작용도 거의 없다." },
+      { en: "He was late; moreover, he had forgotten the documents.", ko: "그는 늦었고, 게다가 서류까지 잊어버렸다." },
+    ],
+    synonyms: ["furthermore", "besides", "in addition"], antonyms: ["nevertheless"], collocations: ["moreover, it", "and moreover"],
+    mistake: "대화에서 쓰면 딱딱하게 들립니다. 강세는 O-ver.",
+    usage: "앞보다 더 강한 근거를 덧붙일 때. 매우 격식적.",
+  },
+  {
+    id: "consequently", word: "consequently", ko: "그 결과, 따라서", ipa: "/ˈkɒnsɪkwəntli/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "He didn't revise. Consequently, he failed the exam.", ko: "그는 복습하지 않았다. 그 결과 시험에 떨어졌다." },
+      { en: "Sales fell and the company was consequently forced to close.", ko: "매출이 떨어졌고, 그 결과 회사는 문을 닫을 수밖에 없었다." },
+    ],
+    synonyms: ["as a result", "therefore", "thus"], antonyms: ["nevertheless"], collocations: ["and consequently", "consequently, many"],
+    mistake: "consequence(결과, 명사)와 구별. 강세는 첫 음절 CON.",
+    usage: "실제로 일어난 결과를 말할 때. 격식.",
+  },
+  {
+    id: "therefore", word: "therefore", ko: "그러므로, 따라서", ipa: "/ˈðeəfɔː(r)/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The road is closed; therefore, we'll have to take the bus.", ko: "도로가 폐쇄되었다. 따라서 버스를 타야 한다." },
+      { en: "She is the most experienced and therefore the best choice.", ko: "그녀가 가장 경험이 많으므로 최선의 선택이다." },
+    ],
+    synonyms: ["thus", "consequently", "hence"], antonyms: ["however"], collocations: ["and therefore", "it therefore follows"],
+    mistake: "'…, therefore we left.' ✗ 마침표나 세미콜론으로 나눕니다.",
+    usage: "논리적인 결론. 구어에서는 so.",
+  },
+  {
+    id: "lead-to", word: "lead to", ko: "~로 이어지다, ~을 초래하다", ipa: "/ˈliːd tuː/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "Too much screen time can lead to sleep problems.", ko: "화면을 너무 오래 보면 수면 문제가 생길 수 있다." },
+      { en: "The discovery led to a new treatment.", ko: "그 발견은 새로운 치료법으로 이어졌다." },
+    ],
+    synonyms: ["cause", "result in", "bring about"], antonyms: ["prevent"], collocations: ["lead to problems", "lead directly to"],
+    mistake: "과거형은 led [레드]. lead to + 명사/-ing (lead to lose ✗ → lead to losing ✓).",
+    usage: "원인 → 결과의 순서. 결과 → 원인은 result from.",
+  },
+  {
+    id: "due-to", word: "due to", ko: "~때문에, ~로 인해", ipa: "/ˈdjuː tuː/", pos: "preposition", level: "B2",
+    examples: [
+      { en: "The match was cancelled due to bad weather.", ko: "악천후로 경기가 취소되었다." },
+      { en: "The delay was due to a technical problem.", ko: "지연은 기술적인 문제 때문이었다." },
+    ],
+    synonyms: ["because of", "owing to", "as a result of"], antonyms: ["despite"], collocations: ["due to the fact that", "largely due to"],
+    mistake: "due to 뒤에는 명사. 절은 because (due to it rained ✗).",
+    usage: "공지·뉴스·보고서에서 원인을 말할 때.",
+  },
+  {
+    id: "trigger", word: "trigger", ko: "촉발하다; 계기", ipa: "/ˈtrɪɡə(r)/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "The news triggered panic in the markets.", ko: "그 소식은 시장에 공황을 불러일으켰다." },
+      { en: "Stress can be a trigger for headaches.", ko: "스트레스는 두통의 계기가 될 수 있다." },
+    ],
+    synonyms: ["spark", "set off", "cause"], antonyms: ["stop", "prevent"], collocations: ["trigger a reaction", "trigger an alarm"],
+    mistake: "갑자기 어떤 반응이나 사건을 시작하게 할 때. 장기적인 원인에는 cause.",
+    usage: "원래 총의 방아쇠. 알레르기, 감정, 사건의 '방아쇠'.",
+  },
+  {
+    id: "impact", word: "impact", ko: "영향, 충격; 영향을 주다", ipa: "/ˈɪmpækt/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "Social media has a huge impact on young people.", ko: "소셜 미디어는 젊은이들에게 엄청난 영향을 준다." },
+      { en: "The new law will impact small businesses.", ko: "새 법은 소상공인들에게 영향을 줄 것이다." },
+    ],
+    synonyms: ["effect", "influence"], antonyms: [], collocations: ["have an impact on", "a positive / negative impact", "environmental impact"],
+    mistake: "have an impact on (to ✗). 명사 강세는 IM-pact.",
+    usage: "effect보다 강하고 큰 영향.",
+  },
+  {
+    id: "factor", word: "factor", ko: "요인, 요소", ipa: "/ˈfæktə(r)/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Price is an important factor when choosing a phone.", ko: "가격은 휴대폰을 고를 때 중요한 요인이다." },
+      { en: "Several factors contributed to the decision.", ko: "여러 요인이 그 결정에 영향을 미쳤다." },
+    ],
+    synonyms: ["element", "cause", "reason"], antonyms: [], collocations: ["a key factor", "risk factor", "a major factor in"],
+    mistake: "a factor in + 명사 (a factor of ✗ 원인의 뜻일 때).",
+    usage: "결과에 영향을 주는 여러 원인 중 하나.",
+  },
+  {
+    id: "contribute", word: "contribute", ko: "기여하다, ~의 한 원인이 되다", ipa: "/kənˈtrɪbjuːt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Smoking contributes to heart disease.", ko: "흡연은 심장병의 한 원인이 된다." },
+      { en: "Everyone contributed to the project.", ko: "모두가 그 프로젝트에 기여했다." },
+    ],
+    synonyms: ["add to", "play a part in"], antonyms: ["prevent"], collocations: ["contribute to", "contribute significantly"],
+    mistake: "contribute to + 명사/-ing. 강세는 둘째 음절 TRI.",
+    usage: "좋은 일(기여)과 나쁜 일(원인의 일부) 모두에 씁니다. 명사 contribution.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
