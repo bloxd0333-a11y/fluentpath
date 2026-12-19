@@ -1559,6 +1559,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I'm looking forward to it.", ipa: "/aɪm ˌlʊkɪŋ ˈfɔːrwərd tu ɪt/", ko: "그거 기대하고 있어." },
     ],
   },
+  {
+    id: "emotional-intonation",
+    level: "B1",
+    title: "Emotional intonation",
+    titleKo: "감정 억양 (후회·아쉬움·놀람)",
+    sounds: [
+      { symbol: "↘ (긴 하강)", label: "후회·실망: I WISH I'd known ↘ (천천히, 길게 내림)" },
+      { symbol: "↗↘ (올라갔다 내림)", label: "강한 감정: If ONly ↗↘ …!" },
+      { symbol: "/aɪd/", label: "I'd = I had / I would [아이드]" },
+      { symbol: "/ˈhædənt/", label: "hadn't [해든트]: 부정 후회에서 강하게" },
+    ],
+    mouth:
+      "감정을 표현할 때는 강세가 있는 단어의 모음을 평소보다 길게 늘이고, 음높이의 폭을 넓게 합니다. 'I WIIISH I'd known!'처럼 wish의 /ɪ/를 조금 늘이고, 마지막 단어에서 천천히 내려옵니다. 후회를 말할 때는 목소리를 약간 낮추고 속도를 늦추면 진심이 전달됩니다. 반대로 단조로운 억양으로 빠르게 말하면 감정이 없거나 비꼬는 것처럼 들릴 수 있습니다.",
+    voicing: "I'd known [아이드노운]에서 d와 k가 만나면 d는 거의 들리지 않습니다: [아이 노운]. 그래서 I'd known과 I known을 헷갈리기 쉬우니 문맥(wish 뒤 = had)으로 판단합니다. hadn't는 [해든]처럼 t가 약해지지만 부정 강세를 받습니다.",
+    koreanDifficulty:
+      "한국어는 감정을 주로 어미(~할걸, ~했더라면)와 표정으로 표현하고, 문장의 음높이 변화가 영어보다 좁습니다. 그래서 한국어 화자가 'I wish I had studied harder'를 평평한 억양으로 말하면 후회가 아니라 정보를 전달하는 것처럼 들립니다. 영어에서는 억양이 감정을 전달하는 핵심이므로, 강세 단어에서 음을 높게 올렸다가 천천히 내리는 연습이 필요합니다.",
+    stress: "바람·후회의 핵심 단어에 강세: I WISH I had more TIME. / If ONly I'd LIStened! / I wish I HADN'T said that. 대조되는 단어는 특히 강하게: I wish I'd gone to the BEACH, not the MOUNtains.",
+    linking: "wish_I'd → [위샤이드], if_only → [이포운리], had_I → [해다이], I'd_always → [아이돌웨이즈], wish_I_had → [위샤이해드].",
+    intonation: "후회: 끝을 길게 내림 ↘ (I wish I'd known ↘). 간절한 바람: 핵심어에서 높게 올렸다 내림 ↗↘ (If ONly you were HERE ↗↘!). 공감하는 반응: 낮은 하강 – Oh no ↘. That's a shame ↘.",
+    examples: [
+      { word: "I wish I'd known.", ko: "알았더라면 좋았을 텐데. (긴 하강)", ipa: "/aɪ ˈwɪʃ aɪd ˈnoʊn/" },
+      { word: "If only!", ko: "그랬으면 좋겠다! (↗↘)", ipa: "/ɪf ˈoʊnli/" },
+      { word: "I wish I hadn't said that.", ko: "그 말 하지 말걸.", ipa: "/aɪ ˈwɪʃ aɪ ˈhædənt ˈsed ðæt/" },
+      { word: "If only you were here.", ko: "네가 여기 있으면 좋을 텐데.", ipa: "/ɪf ˈoʊnli ju wər ˈhɪr/" },
+      { word: "What a shame!", ko: "정말 아쉽다!", ipa: "/ˌwɑt ə ˈʃeɪm/" },
+      { word: "That's a pity.", ko: "안됐다.", ipa: "/ðæts ə ˈpɪti/" },
+      { word: "I really regret it.", ko: "정말 후회돼.", ipa: "/aɪ ˈrɪəli rɪˈɡret ɪt/" },
+      { word: "Never mind.", ko: "괜찮아, 신경 쓰지 마.", ipa: "/ˌnevər ˈmaɪnd/" },
+      { word: "I wish I could!", ko: "그러고 싶은데 못 해!", ipa: "/aɪ ˈwɪʃ aɪ ˈkʊd/" },
+      { word: "Oh no!", ko: "어떡해! (낮은 하강)", ipa: "/oʊ ˈnoʊ/" },
+      { word: "If only I'd listened!", ko: "내가 들었더라면!", ipa: "/ɪf ˈoʊnli aɪd ˈlɪsənd/" },
+      { word: "I wish it were Friday.", ko: "금요일이면 좋겠다.", ipa: "/aɪ ˈwɪʃ ɪt wər ˈfraɪdeɪ/" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -6881,6 +6881,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "말하기와 친구 메시지에는 구동사, 보고서와 공지에는 한 단어 동사가 자연스럽습니다.",
     },
   },
+  {
+    id: "wish-past-simple",
+    level: "B1",
+    title: "I wish + past simple",
+    titleKo: "I wish + 과거형 (현재에 대한 아쉬움)",
+    concept:
+      "I wish + 과거형은 지금 현실과 다른 상황을 바랄 때 씁니다. 형태는 과거형이지만 뜻은 '현재'입니다. 'I wish I had a car.'는 '지금 차가 있으면 좋을 텐데(실제로는 없다)'라는 뜻입니다. 이것은 B1에서 배운 제2조건문(If I had a car, I would …)과 같은 원리로, 과거형을 써서 현실과의 거리를 표현합니다. be동사는 주어와 상관없이 were를 쓰는 것이 원칙이며(I wish I were taller), 일상 대화에서는 was도 흔히 씁니다. 한국어의 '~하면 좋을 텐데', '~라면 좋겠다'에 해당하지만, 한국어처럼 현재형을 쓰면 틀린 문장이 됩니다. 능력은 could, 다른 사람의 행동에 대한 불만은 would를 씁니다.",
+    structure: {
+      formulas: [
+        "I wish + 주어 + 과거형 (I wish I lived closer to work.)",
+        "I wish + 주어 + were (I wish it were Friday.)",
+        "I wish + 주어 + could + 동사원형 (I wish I could speak Spanish.)",
+        "I wish + 사람 + would + 동사원형 (불만: I wish you would stop talking.)",
+      ],
+      parts: [
+        { label: "I wish", ko: "~라면 좋을 텐데" },
+        { label: "과거형", ko: "지금의 현실과 반대되는 상황" },
+        { label: "were", ko: "be동사는 주어와 상관없이 were (구어체 was)" },
+        { label: "could / would", ko: "능력 / 다른 사람의 행동에 대한 바람·불만" },
+      ],
+      wordOrder: "현실은 반대입니다: I wish I had more time. = I don't have enough time. / I wish I didn't have to work today. = I have to work today.",
+    },
+    explanation: [
+      {
+        heading: "형태는 과거, 뜻은 현재",
+        body:
+          "'I wish I knew the answer.'는 과거에 대한 이야기가 아니라 '지금 답을 모른다'는 아쉬움입니다. 과거형은 현실과 거리가 있다는 신호입니다. 'I wish I lived by the sea.'(지금 바닷가에 살지 않는다) 'I wish my flat was bigger.'(지금 집이 작다) 'I wish I didn't have so much homework.'(지금 숙제가 많다) 부정은 didn't, wasn't / weren't를 씁니다.",
+      },
+      {
+        heading: "I wish I could: 능력",
+        body:
+          "지금 할 수 없는 일을 바랄 때는 could + 동사원형을 씁니다. 'I wish I could drive.' 'I wish I could come to your party, but I'm working.' 'I wish we could stay longer.' 'I wish I can …'은 틀린 형태입니다. 초대를 거절할 때 'I wish I could!'(그러고 싶은데 못 가요)라고 짧게 말하면 아주 자연스럽고 정중합니다.",
+      },
+      {
+        heading: "I wish you would: 불만과 부탁",
+        body:
+          "다른 사람의 행동이 바뀌기를 바랄 때는 would를 씁니다. 이 표현에는 짜증이나 불만이 담겨 있습니다. 'I wish you would listen to me.'(내 말 좀 들었으면 좋겠어) 'I wish it would stop raining.' 'I wish my neighbours wouldn't play loud music.' 단, 자기 자신에 대해서는 would를 쓰지 않습니다: 'I wish I would …'(X) → 'I wish I could …' 또는 'I wish I + 과거형'.",
+      },
+      {
+        heading: "hope와의 차이",
+        body:
+          "hope는 실제로 일어날 수 있는 일을 바랄 때, wish는 현실과 반대되는 상황을 바랄 때 씁니다. 'I hope you pass the exam.'(합격할 가능성이 있음) 'I wish I were better at maths.'(실제로는 못함) 'I hope it doesn't rain tomorrow.' vs 'I wish it weren't raining.'(지금 비가 온다) 한국어로는 둘 다 '바란다'로 번역되지만, 영어에서는 가능성에 따라 구별해야 합니다.",
+      },
+    ],
+    examples: [
+      { en: "I wish I had more free time.", ko: "자유 시간이 더 있으면 좋을 텐데.", note: "현실: 시간이 없음." },
+      { en: "I wish I lived closer to my parents.", ko: "부모님 가까이 살면 좋을 텐데.", note: "현실: 멀리 삶." },
+      { en: "I wish it were the weekend.", ko: "주말이면 좋겠다.", note: "be → were." },
+      { en: "I wish I could play the piano.", ko: "피아노를 칠 수 있으면 좋을 텐데.", note: "능력 = could." },
+      { en: "I wish you wouldn't leave your socks on the floor.", ko: "양말 좀 바닥에 두지 않았으면 좋겠어.", note: "불만 = would." },
+      { en: "I wish I didn't have to get up so early.", ko: "이렇게 일찍 안 일어나도 되면 좋을 텐데.", note: "부정 = didn't." },
+    ],
+    mistakes: [
+      { wrong: "I wish I have a bigger flat.", right: "I wish I had a bigger flat.", why: "현재의 바람이라도 과거형." },
+      { wrong: "I wish I can speak Chinese.", right: "I wish I could speak Chinese.", why: "can → could." },
+      { wrong: "I wish I would be taller.", right: "I wish I were taller.", why: "자기 자신에 대해 would ✗." },
+      { wrong: "I wish you pass your exam.", right: "I hope you pass your exam.", why: "가능한 일에는 hope." },
+    ],
+    comparison: {
+      title: "wish vs hope",
+      headers: ["표현", "뜻"],
+      rows: [
+        { a: "I hope I get the job.", b: "가능성 있음 (현재형)" },
+        { a: "I wish I had a job.", b: "현실과 반대 (과거형)" },
+        { a: "I wish you would call more.", b: "상대 행동에 대한 불만 (would)" },
+      ],
+      summary: "가능한 일은 hope + 현재형, 현실과 반대인 일은 wish + 과거형으로 말합니다.",
+    },
+  },
+  {
+    id: "if-only",
+    level: "B1",
+    title: "If only",
+    titleKo: "If only (~하기만 하면 좋을 텐데)",
+    concept:
+      "If only는 I wish보다 감정이 더 강한 표현으로, '~하기만 하면 좋을 텐데!', '~였더라면!'처럼 간절한 바람이나 깊은 후회를 나타냅니다. 문법은 I wish와 똑같습니다. 현재에 대한 바람은 If only + 과거형(If only I had more money!), 과거에 대한 후회는 If only + 과거완료(If only I had listened to you!), 다른 사람이나 상황이 바뀌기를 바랄 때는 If only + would(If only he would call!)를 씁니다. 주로 감탄문처럼 혼자 쓰이고 느낌표로 끝나는 경우가 많습니다. 또한 제2조건문의 if절처럼 뒤에 결과를 붙일 수도 있습니다: 'If only I had a car, I could visit you more often.' 노래 가사, 영화 대사, 일기에서 자주 볼 수 있는 표현입니다.",
+    structure: {
+      formulas: [
+        "현재에 대한 바람: If only + 주어 + 과거형 (If only I knew her number!)",
+        "과거에 대한 후회: If only + 주어 + had + 과거분사 (If only I had studied harder!)",
+        "변화를 바람: If only + 주어 + would + 동사원형 (If only it would stop raining!)",
+        "결과 추가: If only + 과거형, 주어 + could/would … (If only I lived nearer, I could see you every day.)",
+      ],
+      parts: [
+        { label: "If only", ko: "~하기만 하면 (강한 바람)" },
+        { label: "과거형", ko: "현재와 반대" },
+        { label: "had + p.p.", ko: "과거와 반대 (후회)" },
+        { label: "!", ko: "감탄문처럼 쓰이는 경우가 많음" },
+      ],
+      wordOrder: "If only는 문장 맨 앞에 옵니다. only의 위치를 바꾸면 뜻이 달라집니다: Only if … = ~한 경우에만 (조건).",
+    },
+    explanation: [
+      {
+        heading: "I wish보다 강한 감정",
+        body:
+          "'I wish I had more time.'(시간이 더 있으면 좋을 텐데)와 'If only I had more time!'(시간만 더 있었더라면!)은 뜻은 같지만 If only가 더 간절하고 감정적입니다. 실망, 답답함, 그리움을 표현할 때 씁니다. 'If only you were here!'(네가 여기 있다면 좋을 텐데!) 'If only I could see her again!' 일상 대화에서 자주 쓰지만 너무 자주 쓰면 과장되게 들릴 수 있습니다.",
+      },
+      {
+        heading: "과거에 대한 후회",
+        body:
+          "이미 일어난 일을 후회할 때는 If only + had + 과거분사를 씁니다. 'If only I had saved some money!'(돈을 좀 모아 뒀더라면!) 'If only we hadn't missed the train!'(기차를 놓치지 않았더라면!) 'If only I had told her the truth.' 이 형태는 이번 단원 마지막에 배울 I wish + 과거완료와 같은 구조입니다.",
+      },
+      {
+        heading: "If only … would",
+        body:
+          "다른 사람이나 상황이 바뀌기를 간절히 바랄 때 would를 씁니다. 'If only the bus would come!'(버스가 좀 왔으면!) 'If only my brother would help more at home!' 'If only it would stop raining!' 짜증이나 초조함이 함께 느껴지는 표현입니다. 자기 자신에 대해서는 would 대신 could나 과거형을 씁니다.",
+      },
+      {
+        heading: "Only if와 헷갈리지 않기",
+        body:
+          "If only(~하기만 하면 좋을 텐데)와 Only if(~한 경우에만)는 전혀 다른 뜻입니다. 'If only I had a car!'(차가 있으면 좋을 텐데!) vs 'You can borrow my car only if you drive carefully.'(조심히 운전하는 경우에만 차를 빌려줄 수 있어) Only if는 조건을 제한하는 표현이고, 후회나 바람의 뜻이 없습니다.",
+      },
+    ],
+    examples: [
+      { en: "If only I had more money!", ko: "돈만 더 있으면 좋을 텐데!", note: "현재." },
+      { en: "If only you were here.", ko: "네가 여기 있다면 좋을 텐데.", note: "were." },
+      { en: "If only I had listened to my parents!", ko: "부모님 말씀을 들었더라면!", note: "과거 후회." },
+      { en: "If only we hadn't sold the house.", ko: "그 집을 팔지 않았더라면.", note: "과거 부정." },
+      { en: "If only the rain would stop!", ko: "비가 좀 그쳤으면!", note: "would = 변화를 바람." },
+      { en: "If only I lived nearer, I could visit you every weekend.", ko: "더 가까이 살기만 하면 주말마다 너를 보러 갈 수 있을 텐데.", note: "결과 추가." },
+    ],
+    mistakes: [
+      { wrong: "If only I have a car!", right: "If only I had a car!", why: "현재 바람 → 과거형." },
+      { wrong: "If only I studied harder last year!", right: "If only I had studied harder last year!", why: "과거 후회 → 과거완료." },
+      { wrong: "If only I would be rich!", right: "If only I were rich!", why: "자기 자신에 대해 would ✗." },
+      { wrong: "Only if I had more time! (바람의 뜻으로)", right: "If only I had more time!", why: "Only if는 조건(~한 경우에만)." },
+    ],
+    comparison: {
+      title: "I wish vs If only",
+      headers: ["I wish", "If only"],
+      rows: [
+        { a: "I wish I knew.", b: "If only I knew!" },
+        { a: "I wish I had gone.", b: "If only I had gone!" },
+        { a: "보통의 아쉬움", b: "더 강하고 감정적인 바람·후회" },
+      ],
+      summary: "문법은 같고, If only가 더 강한 감정을 표현합니다.",
+    },
+  },
+  {
+    id: "wish-past-perfect",
+    level: "B1",
+    title: "I wish + past perfect",
+    titleKo: "I wish + 과거완료 (과거에 대한 후회)",
+    concept:
+      "I wish + had + 과거분사는 이미 일어난 일에 대한 후회를 말할 때 씁니다. 'I wish I had studied harder.'는 '더 열심히 공부했더라면 좋았을 텐데(실제로는 열심히 하지 않았다)'라는 뜻입니다. 과거는 바꿀 수 없기 때문에 이 표현은 항상 아쉬움과 후회를 담고 있습니다. 반대로 한 일을 후회할 때는 부정형 hadn't + 과거분사를 씁니다: 'I wish I hadn't eaten so much.'(그렇게 많이 먹지 말걸) 앞에서 배운 I wish + 과거형(현재에 대한 아쉬움)과 비교하면, 한 단계 더 과거로 가서 '과거완료 = 과거에 대한 후회'가 됩니다. 한국어의 '~할걸', '~하지 말걸', '~했더라면 좋았을 텐데'에 해당하며, 자기소개서나 인생 이야기, 조언을 할 때 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "과거에 하지 않은 일 후회: I wish + 주어 + had + p.p. (I wish I had taken the job.)",
+        "과거에 한 일 후회: I wish + 주어 + hadn't + p.p. (I wish I hadn't said that.)",
+        "능력 후회: I wish + 주어 + could have + p.p. (I wish I could have helped.)",
+        "구어체 축약: I wish I'd known. / I wish you'd told me.",
+      ],
+      parts: [
+        { label: "I wish", ko: "~했더라면 좋았을 텐데" },
+        { label: "had + p.p.", ko: "과거와 반대되는 상황" },
+        { label: "hadn't + p.p.", ko: "하지 말았어야 할 일" },
+        { label: "'d", ko: "had의 축약 (would와 구별: 뒤에 p.p.가 오면 had)" },
+      ],
+      wordOrder: "현실은 반대입니다: I wish I had gone to the party. = I didn't go. / I wish I hadn't bought it. = I bought it.",
+    },
+    explanation: [
+      {
+        heading: "현재 vs 과거에 대한 아쉬움",
+        body:
+          "I wish 뒤의 시제를 한 단계 뒤로 보냅니다. 현재의 아쉬움은 과거형: 'I wish I spoke French.'(지금 프랑스어를 못 한다) 과거의 후회는 과거완료: 'I wish I had learned French at school.'(학교에서 배우지 않았다) 두 문장을 함께 쓸 수도 있습니다: 'I wish I had learned French when I was young. Then I could speak it now.'",
+      },
+      {
+        heading: "하지 말걸: hadn't + p.p.",
+        body:
+          "이미 한 일을 후회할 때는 부정형을 씁니다. 'I wish I hadn't sent that message.'(그 메시지 보내지 말걸) 'I wish we hadn't moved to this town.' 'She wishes she hadn't quit her job.' 3인칭 주어일 때는 wishes가 되지만, 뒤의 had는 변하지 않습니다.",
+      },
+      {
+        heading: "'d = had? would?",
+        body:
+          "축약형 'd는 had와 would 둘 다 될 수 있습니다. 뒤에 과거분사가 오면 had입니다: 'I wish I'd known.'(= had known) 'I wish you'd told me earlier.'(= had told) 동사원형이 오면 would입니다: 'I wish you'd stop.'(= would stop) 듣기에서 'd 뒤의 동사 형태를 확인하면 뜻을 구별할 수 있습니다.",
+      },
+      {
+        heading: "should have와 비교",
+        body:
+          "후회는 'I should have + p.p.'로도 말할 수 있습니다. 'I wish I had saved money.' ≈ 'I should have saved money.' 두 표현은 비슷하지만, should have는 '그렇게 했어야 했다(내 잘못이다)'라는 판단에 초점이 있고, I wish는 '그랬다면 좋았을 텐데'라는 감정과 아쉬움에 초점이 있습니다. 그래서 다른 사람에게 조언하거나 잘못을 지적할 때는 'You should have asked me.'가 자연스럽고, 자신의 아쉬운 마음을 털어놓을 때는 'I wish I had asked her.'가 자연스럽습니다. should have는 B2에서 더 자세히 배웁니다.",
+      },
+    ],
+    examples: [
+      { en: "I wish I had studied harder at university.", ko: "대학 때 더 열심히 공부했더라면 좋았을 텐데.", note: "하지 않은 일." },
+      { en: "I wish I hadn't eaten so much.", ko: "그렇게 많이 먹지 말걸.", note: "한 일 후회." },
+      { en: "I wish you had told me earlier.", ko: "좀 더 일찍 말해 줬으면 좋았을 텐데.", note: "다른 사람." },
+      { en: "She wishes she hadn't sold her old car.", ko: "그녀는 예전 차를 팔지 말걸 하고 후회한다.", note: "3인칭 wishes." },
+      { en: "I wish I'd known about the party.", ko: "파티가 있는 줄 알았더라면 좋았을 텐데.", note: "'d = had." },
+      { en: "I wish I could have helped you.", ko: "내가 도와줄 수 있었더라면 좋았을 텐데.", note: "could have + p.p." },
+    ],
+    mistakes: [
+      { wrong: "I wish I studied harder last year.", right: "I wish I had studied harder last year.", why: "과거 후회 → 과거완료." },
+      { wrong: "I wish I didn't say that yesterday.", right: "I wish I hadn't said that yesterday.", why: "과거의 일 → hadn't + p.p." },
+      { wrong: "I wish I would have gone.", right: "I wish I had gone.", why: "wish 뒤에 would have ✗." },
+      { wrong: "I wish I had went to the concert.", right: "I wish I had gone to the concert.", why: "had + 과거분사 gone." },
+    ],
+    comparison: {
+      title: "I wish + 시제",
+      headers: ["형태", "뜻"],
+      rows: [
+        { a: "I wish I knew. (과거형)", b: "지금 모른다 → 현재의 아쉬움" },
+        { a: "I wish I had known. (과거완료)", b: "그때 몰랐다 → 과거의 후회" },
+        { a: "I wish you would call. (would)", b: "상대가 바뀌기를 바람" },
+      ],
+      summary: "현재에 대한 아쉬움은 과거형, 과거에 대한 후회는 과거완료를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

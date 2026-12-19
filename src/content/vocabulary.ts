@@ -5676,5 +5676,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "목적어는 맨 뒤: put up with it (put it up with ✗).",
     usage: "격식체에서는 tolerate.",
   },
+  {
+    id: "regret", word: "regret", ko: "후회하다; 후회", ipa: "/rɪˈɡret/", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "I regret not travelling more when I was young.", ko: "젊었을 때 여행을 더 많이 하지 않은 게 후회된다." },
+      { en: "My biggest regret is leaving university.", ko: "내 가장 큰 후회는 대학을 그만둔 것이다." },
+    ],
+    synonyms: ["be sorry about"], antonyms: ["be glad"], collocations: ["regret + -ing", "deeply regret", "have no regrets"],
+    mistake: "regret + -ing = 한 일을 후회하다. regret to tell you = 유감스럽게도 알려 드리다 (격식).",
+    usage: "No regrets! = 후회 없어!",
+  },
+  {
+    id: "opportunity", word: "opportunity", ko: "기회", ipa: "/ˌɑːpərˈtuːnəti/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I had the opportunity to study abroad, but I didn't take it.", ko: "유학 갈 기회가 있었지만 잡지 않았다." },
+      { en: "This job is a great opportunity.", ko: "이 일은 좋은 기회다." },
+    ],
+    synonyms: ["chance"], antonyms: [], collocations: ["take an opportunity", "miss an opportunity", "a golden opportunity", "the opportunity to + 동사"],
+    mistake: "강세는 셋째 음절: oppor-TU-nity.",
+    usage: "chance보다 조금 더 격식 있는 단어.",
+  },
+  {
+    id: "miss-out", word: "miss out (on)", ko: "(좋은 기회를) 놓치다", ipa: "/ˌmɪs ˈaʊt/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I missed out on a great job because I applied too late.", ko: "너무 늦게 지원해서 좋은 일자리를 놓쳤다." },
+      { en: "Come with us! You don't want to miss out.", ko: "같이 가자! 놓치면 아쉬울 거야." },
+    ],
+    synonyms: ["lose out", "miss"], antonyms: ["take advantage of"], collocations: ["miss out on sth", "feel like you're missing out"],
+    mistake: "miss out 뒤에 목적어가 오면 on: miss out on the fun.",
+    usage: "FOMO = fear of missing out (나만 놓칠까 봐 불안한 마음).",
+  },
+  {
+    id: "blame", word: "blame", ko: "탓하다, 책임을 돌리다", ipa: "/bleɪm/", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "Don't blame yourself. It wasn't your fault.", ko: "자책하지 마. 네 잘못이 아니었어." },
+      { en: "He blamed the traffic for being late.", ko: "그는 늦은 것을 교통 체증 탓으로 돌렸다." },
+    ],
+    synonyms: ["accuse", "hold responsible"], antonyms: ["forgive", "praise"], collocations: ["blame sb for sth", "blame yourself", "take the blame"],
+    mistake: "blame sb for sth / blame sth on sb. blame to ✗.",
+    usage: "I don't blame you. = 네가 그럴 만해 (이해한다).",
+  },
+  {
+    id: "forgive", word: "forgive", ko: "용서하다", ipa: "/fərˈɡɪv/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I'll never forgive myself for missing her wedding.", ko: "그녀의 결혼식에 못 간 나 자신을 절대 용서하지 못할 거야." },
+      { en: "Please forgive me. I didn't mean it.", ko: "용서해 줘. 일부러 그런 게 아니었어." },
+    ],
+    synonyms: ["pardon", "excuse"], antonyms: ["blame"], collocations: ["forgive sb for sth", "forgive and forget"],
+    mistake: "과거형 forgave, 과거분사 forgiven.",
+    usage: "Forgive me for asking, but … = 실례지만 … (정중한 질문).",
+  },
+  {
+    id: "look-back", word: "look back (on)", ko: "되돌아보다, 회상하다", ipa: "/ˌlʊk ˈbæk/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "When I look back on my school days, I feel happy.", ko: "학창 시절을 되돌아보면 행복해진다." },
+      { en: "Looking back, I should have chosen a different major.", ko: "돌이켜 보면 다른 전공을 골랐어야 했다." },
+    ],
+    synonyms: ["remember", "reflect on"], antonyms: ["look ahead", "look forward to"], collocations: ["look back on sth", "looking back, …", "never look back"],
+    mistake: "목적어가 있으면 look back on: look back on my life.",
+    usage: "I've never looked back. = (결정 후) 한 번도 후회한 적 없다.",
+  },
+  {
+    id: "emigrate", word: "emigrate", ko: "(다른 나라로) 이민 가다", ipa: "/ˈemɪɡreɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "My uncle emigrated to Canada in 1998.", ko: "삼촌은 1998년에 캐나다로 이민 갔다." },
+      { en: "They're thinking of emigrating to Australia.", ko: "그들은 호주로 이민 가는 것을 생각하고 있다." },
+    ],
+    synonyms: ["move abroad", "relocate"], antonyms: ["return home"], collocations: ["emigrate to", "emigrate from"],
+    mistake: "떠나는 입장 = emigrate, 들어오는 입장 = immigrate.",
+    usage: "명사 emigration, 사람 emigrant / immigrant.",
+  },
+  {
+    id: "career-change", word: "career change", ko: "직업(진로) 전환", ipa: "/kəˈrɪr ˌtʃeɪndʒ/", pos: "noun", level: "B1",
+    examples: [
+      { en: "At 40, she made a career change from banking to teaching.", ko: "40세에 그녀는 은행원에서 교사로 진로를 바꿨다." },
+      { en: "A career change can be scary but exciting.", ko: "직업을 바꾸는 것은 무섭지만 설레는 일일 수 있다." },
+    ],
+    synonyms: ["change of career"], antonyms: [], collocations: ["make a career change", "consider a career change"],
+    mistake: "career [커리어r]는 뒤 강세. carrier(운반하는 것)와 다릅니다.",
+    usage: "change careers = 직업을 바꾸다 (복수형 careers).",
+  },
+  {
+    id: "quit", word: "quit", ko: "그만두다", ipa: "/kwɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "He quit his job to start his own business.", ko: "그는 자기 사업을 시작하려고 일을 그만뒀다." },
+      { en: "I quit smoking five years ago.", ko: "나는 5년 전에 담배를 끊었다." },
+    ],
+    synonyms: ["leave", "give up", "resign"], antonyms: ["start", "continue"], collocations: ["quit your job", "quit smoking", "quit school"],
+    mistake: "과거형과 과거분사도 quit (quitted는 드묾). quit + -ing.",
+    usage: "격식 있는 '사직하다'는 resign.",
+  },
+  {
+    id: "retrain", word: "retrain", ko: "재교육을 받다, 새 기술을 배우다", ipa: "/ˌriːˈtreɪn/", pos: "verb", level: "B1",
+    examples: [
+      { en: "After the factory closed, he retrained as a nurse.", ko: "공장이 문을 닫은 후 그는 간호사가 되기 위해 다시 교육을 받았다." },
+      { en: "Many people retrain in their thirties.", ko: "많은 사람들이 30대에 새 직업 교육을 받는다." },
+    ],
+    synonyms: ["learn new skills", "requalify"], antonyms: [], collocations: ["retrain as a …", "retrain in sth"],
+    mistake: "retrain as + 직업: retrain as a programmer.",
+    usage: "명사 retraining = 재교육.",
+  },
+  {
+    id: "independent", word: "independent", ko: "독립적인, 자립한", ipa: "/ˌɪndɪˈpendənt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "Living alone made me more independent.", ko: "혼자 사는 것이 나를 더 독립적으로 만들었다." },
+      { en: "She became financially independent at 22.", ko: "그녀는 22살에 경제적으로 독립했다." },
+    ],
+    synonyms: ["self-sufficient"], antonyms: ["dependent"], collocations: ["financially independent", "become independent", "independent of sb"],
+    mistake: "independent of (from ✗가 흔한 실수이지만 from도 쓰임). 명사 independence.",
+    usage: "independent는 '혼자 할 수 있는'이라는 긍정적인 뜻.",
+  },
+  {
+    id: "mortgage", word: "mortgage", ko: "주택 담보 대출", ipa: "/ˈmɔːrɡɪdʒ/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We took out a mortgage to buy our first home.", ko: "첫 집을 사려고 주택 담보 대출을 받았다." },
+      { en: "It will take 25 years to pay off the mortgage.", ko: "대출을 다 갚는 데 25년이 걸릴 것이다." },
+    ],
+    synonyms: ["home loan"], antonyms: [], collocations: ["take out a mortgage", "pay off a mortgage", "mortgage payments"],
+    mistake: "t는 묵음 [모r기지].",
+    usage: "pay off = (빚을) 다 갚다.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
