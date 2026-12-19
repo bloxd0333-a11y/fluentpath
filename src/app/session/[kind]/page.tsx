@@ -50,7 +50,7 @@ export default function PracticeSessionPage() {
 
   if (!ready) return <Spinner />;
   if (items.length === 0)
-    return <div className="pt-20"><Empty icon="Sparkles" title={tr(TITLES[k].title)} body={tr(TITLES[k].empty)} action={<ButtonLink href="/practice" className="mt-4">{tr("연습 페이지로")}</ButtonLink>} /></div>;
+    return <div className="pt-20"><Empty icon="Sparkles" doodle="plant" title={tr(TITLES[k].title)} body={tr(TITLES[k].empty)} action={<ButtonLink href="/practice" className="mt-4">{tr("연습 페이지로")}</ButtonLink>} /></div>;
 
   return (
     <Session

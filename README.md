@@ -54,3 +54,10 @@ scripts/            Seed generator
 ```
 
 Rules live in pure functions (`progress.ts`, `gamification.ts`, `srs.ts`, `grading.ts`) and are unit-tested; React components only render and dispatch.
+
+## Art credits
+
+- Illustrations: [Open Doodles](https://www.opendoodles.com) by Pablo Stanley, CC0 1.0 (recoloured), in `src/assets/doodles/`.
+- Avatars: [Open Peeps](https://www.openpeeps.com) by Pablo Stanley, CC0 1.0, made with [DiceBear](https://www.dicebear.com), in `src/assets/avatars/`.
+- Icons: [Lucide](https://lucide.dev), ISC.
+- Still emoji, waiting for custom art: the animal avatars in the shop (cat, penguin, fox, owl, whale).

@@ -9,6 +9,7 @@ import { DEMOTE_BOTTOM, LEAGUE_KO, PROMOTE_TOP, weekKey } from "@/lib/gamificati
 import { shopItemById } from "@/lib/catalog";
 import { Button, ButtonLink, Card, Empty, Spinner, cn } from "@/components/ui";
 import { tr } from "@/lib/i18n";
+import { IconText, ItemArt } from "@/components/art";
 
 interface Row { user_id: string; display_name: string; avatar: string | null; xp: number; is_me: boolean }
 interface Board { league: number; rows: Row[]; friend_code: string | null; last_result: string | null }
@@ -80,6 +81,7 @@ export default function LeaderboardPage() {
         </Card>
         <Empty
           icon="Trophy"
+          doodle="unboxing"
           title={tr("리그와 친구 랭킹은 계정이 필요해요")}
           body={cloud ? tr("로그인하면 비슷한 학습자들과 주간 XP로 경쟁하고, 상위 5명은 다음 리그로 승급해요. 친구 코드로 친구 랭킹도 만들 수 있어요.") : tr("이 버전은 아직 계정 서버가 연결되지 않았어요. 서버가 연결되면 실제 학습자들과의 주간 리그가 열립니다. 가짜 순위는 보여 드리지 않아요.")}
           action={cloud ? <ButtonLink href="/login" className="mt-3">{tr("로그인 / 계정 만들기")}</ButtonLink> : undefined}
@@ -102,7 +104,7 @@ export default function LeaderboardPage() {
       </div>
       {board?.last_result && (
         <p className="animate-rise mb-4 rounded-2xl bg-[var(--surface-2)] p-3 text-center font-bold">
-          {board.last_result === "promoted" ? tr("🎉 지난주 결과: 승급했어요!") : board.last_result === "demoted" ? tr("지난주 결과: 강등되었어요. 이번 주에 다시 올라가 봐요!") : tr("지난주 결과: 리그를 유지했어요.")}
+          {board.last_result === "promoted" ? <IconText text={tr("🎉 지난주 결과: 승급했어요!")} /> : board.last_result === "demoted" ? tr("지난주 결과: 강등되었어요. 이번 주에 다시 올라가 봐요!") : tr("지난주 결과: 리그를 유지했어요.")}
         </p>
       )}
 
@@ -120,7 +122,7 @@ export default function LeaderboardPage() {
       {rows && (
         <Card className="overflow-hidden">
           {rows.length === 0 ? (
-            <Empty icon="Users" title={tab === "friends" ? tr("아직 친구가 없어요") : tr("이번 주 리그에 아직 아무도 없어요")} body={tab === "friends" ? tr("아래 친구 코드를 공유하거나, 친구의 코드를 입력하세요.") : tr("레슨을 완료해 XP를 얻으면 리그에 참가해요.")} />
+            <Empty icon="Users" doodle="dancing" title={tab === "friends" ? tr("아직 친구가 없어요") : tr("이번 주 리그에 아직 아무도 없어요")} body={tab === "friends" ? tr("아래 친구 코드를 공유하거나, 친구의 코드를 입력하세요.") : tr("레슨을 완료해 XP를 얻으면 리그에 참가해요.")} />
           ) : (
             <ol>
               {rows.map((r, i) => {
@@ -129,7 +131,7 @@ export default function LeaderboardPage() {
                 return (
                   <li key={r.user_id} className={cn("flex items-center gap-3 border-b border-[var(--border)] px-4 py-3 last:border-0", r.is_me && "bg-sky-50 dark:bg-navy-800")}>
                     <span className={cn("w-6 text-center font-black", i < 3 ? "text-gold" : "text-[var(--muted)]")}>{i + 1}</span>
-                    <span className="grid size-10 place-items-center rounded-full bg-[var(--surface-2)] text-2xl">{shopItemById[r.avatar ?? ""]?.value ?? "🐟"}</span>
+                    <span className="grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-[var(--surface-2)] text-2xl"><ItemArt item={shopItemById[r.avatar ?? ""]} size={r.avatar && r.avatar !== "avatar-fish" ? 24 : 40} seed={r.display_name} /></span>
                     <span className="min-w-0 flex-1 truncate font-extrabold">{r.display_name}{r.is_me && ` (${tr("나")})`}</span>
                     {promote && <ArrowUp size={16} className="text-mint" aria-label={tr("승급권")} />}
                     {demote && <ArrowDown size={16} className="text-coral" aria-label={tr("강등권")} />}

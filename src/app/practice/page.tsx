@@ -83,7 +83,7 @@ export default function PracticePage() {
         <Card className="p-5">
           <SectionTitle>{tr("다가오는 복습")}</SectionTitle>
           {Object.keys(state.srs).length === 0 ? (
-            <Empty icon="CalendarCheck" title={tr("아직 복습 일정이 없어요")} body={tr("레슨을 완료하면 학습한 단어와 틀린 문제가 1·3·7·14·30일 간격으로 다시 나타나요.")} />
+            <Empty icon="CalendarCheck" doodle="meditating" title={tr("아직 복습 일정이 없어요")} body={tr("레슨을 완료하면 학습한 단어와 틀린 문제가 1·3·7·14·30일 간격으로 다시 나타나요.")} />
           ) : (
             <ul className="grid gap-2">
               {buckets.map((b) => (

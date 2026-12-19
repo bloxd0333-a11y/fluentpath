@@ -7,6 +7,7 @@ import {
   RotateCcw, Sparkles, Sprout, Target, Trophy, Users, X, type LucideIcon,
 } from "lucide-react";
 import { tr } from "@/lib/i18n";
+import { Doodle, type DoodleName } from "../art";
 
 const ICONS: Record<string, LucideIcon> = {
   Award, BookOpen, BookOpenCheck, CalendarCheck, Flame, Footprints, GraduationCap, Library, Mic, Rocket, RotateCcw, Sparkles, Sprout, Target, Trophy, Users,
@@ -92,12 +93,16 @@ export function SectionTitle({ children, action }: { children: ReactNode; action
   );
 }
 
-export function Empty({ icon, title, body, action }: { icon: string; title: string; body: string; action?: ReactNode }) {
+export function Empty({ icon, doodle, title, body, action }: { icon: string; doodle?: DoodleName; title: string; body: string; action?: ReactNode }) {
   return (
     <div className="flex flex-col items-center gap-2 px-6 py-8 text-center">
-      <div className="grid size-14 place-items-center rounded-2xl bg-[var(--surface-2)] text-[var(--accent)]">
-        <Icon name={icon} size={28} />
-      </div>
+      {doodle ? (
+        <Doodle name={doodle} className="mb-2 h-36 w-48" />
+      ) : (
+        <div className="grid size-14 place-items-center rounded-2xl bg-[var(--surface-2)] text-[var(--accent)]">
+          <Icon name={icon} size={28} />
+        </div>
+      )}
       <p className="font-extrabold">{title}</p>
       <p className="keep-all max-w-sm text-sm text-[var(--muted)]">{body}</p>
       {action}

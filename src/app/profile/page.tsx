@@ -14,6 +14,7 @@ import type { CEFR } from "@/content/types";
 import { Button, Card, Icon, Modal, Progress, SectionTitle, Spinner, cn } from "@/components/ui";
 import { DayBars, PercentBars } from "@/components/profile/Charts";
 import { LANGUAGES, getLang, pick, tr, type Lang } from "@/lib/i18n";
+import { DEFAULT_AVATAR, ItemArt } from "@/components/art";
 
 const SKILLS: { id: "grammar" | "vocabulary" | "pronunciation" | "reading" | "listening" | "writing" | "speaking"; label: string }[] = [
   { id: "grammar", label: "문법" },
@@ -99,8 +100,8 @@ export default function ProfilePage() {
         <Card className="overflow-hidden">
           <div className="relative h-28" style={{ background: shopItemById[eq.background]?.value }}>
             <div className="absolute -bottom-10 left-5 grid size-20 place-items-center rounded-full border-4 border-[var(--surface)] bg-[var(--surface)] text-5xl">
-              {shopItemById[eq.avatar]?.value}
-              {eq.accessory && <span className="absolute -right-1 -top-2 text-3xl">{shopItemById[eq.accessory]?.value}</span>}
+              <span className="grid size-full place-items-center overflow-hidden rounded-full"><ItemArt item={shopItemById[eq.avatar]} size={eq.avatar === DEFAULT_AVATAR ? 72 : 44} seed={state.profile.displayName} /></span>
+              {eq.accessory && <span className="absolute -right-2 -top-3 grid size-10 place-items-center rounded-full bg-[var(--surface)] text-3xl shadow"><ItemArt item={shopItemById[eq.accessory]} size={26} /></span>}
             </div>
           </div>
           <div className="px-5 pb-5 pt-12">

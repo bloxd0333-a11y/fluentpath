@@ -13,6 +13,7 @@ import { ButtonLink, Card, Modal, Pill, Progress, SectionTitle, Spinner, cn } fr
 import { KIND_META, LessonIcon } from "@/components/learn/LessonIcon";
 import { useNow } from "@/components/AppShell";
 import { pick, tr } from "@/lib/i18n";
+import { IconText } from "@/components/art";
 
 function greeting(h: number) {
   if (h < 5) return tr("늦은 밤에도 열공 중이네요");
@@ -168,7 +169,7 @@ export default function LearnPage() {
             <p className="text-sm font-bold text-[var(--muted)]">{lv.into} / {lv.needed} XP</p>
           </div>
           <Progress value={lv.into} max={lv.needed} className="mt-2" label={tr("다음 레벨까지")} />
-          <p className="mt-2 text-sm text-[var(--muted)]">{tr("총")} ⭐ {state.xp.toLocaleString()} XP</p>
+          <p className="mt-2 text-sm text-[var(--muted)]">{tr("총")} <IconText text="⭐" /> {state.xp.toLocaleString()} XP</p>
         </Card>
         <Card className="p-4">
           <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">{state.daily.xp}/{state.profile.dailyGoalXp} XP</span>}>{tr("오늘의 목표")}</SectionTitle>
@@ -177,14 +178,14 @@ export default function LearnPage() {
             {quests.map((q) => (
               <li key={q.id}>
                 <div className="mb-1 flex items-center justify-between text-sm font-bold">
-                  <span className={cn(q.done && "text-mint")}>{q.done && "✓ "}{tr(q.label)}</span>
+                  <span className={cn(q.done && "text-mint")}>{q.done && <><IconText text="✓" /> </>}{tr(q.label)}</span>
                   <span className="text-[var(--muted)]">{q.progress}/{q.target}</span>
                 </div>
                 <Progress value={q.progress} max={q.target} color={q.done ? "var(--color-mint)" : "var(--accent)"} className="h-2.5" label={tr(q.label)} />
               </li>
             ))}
           </ul>
-          <p className="keep-all mt-3 text-xs text-[var(--muted)]">{tr("퀘스트마다 🐟10, 세 개 모두 완료하면 +50 XP와 🐟20을 더 받아요.")}</p>
+          <p className="keep-all mt-3 text-xs text-[var(--muted)]"><IconText size={13} text={tr("퀘스트마다 🐟10, 세 개 모두 완료하면 +50 XP와 🐟20을 더 받아요.")} /></p>
         </Card>
       </aside>
 

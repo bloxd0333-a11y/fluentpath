@@ -7,6 +7,7 @@ import { courses } from "@/content/courses";
 import type { CEFR } from "@/content/types";
 import { Button, cn } from "./ui";
 import { pick, tr } from "@/lib/i18n";
+import { Doodle } from "./art";
 
 const GOALS = [
   { xp: 30, label: "가볍게", desc: "하루 5분" },
@@ -36,7 +37,10 @@ export function Onboarding() {
 
         {step === 0 && (
           <div className="animate-rise flex flex-1 flex-col">
-            <img src="/icon.svg" alt="" className="mb-6 size-20" />
+            <div className="mb-6 flex items-end gap-4">
+              <img src="/icon.svg" alt="" className="size-16" />
+              <Doodle name="reading" className="h-32 w-40" />
+            </div>
             <h1 className="text-3xl font-black">{tr("FluentPath에 오신 것을 환영해요!")}</h1>
             <p className="keep-all mt-3 text-[var(--muted)]">
               {tr("문법·어휘·발음을 한국어로 자세히 이해하고, 매일 조금씩 꾸준히 실력을 쌓는 영어 학습 앱입니다.")}
