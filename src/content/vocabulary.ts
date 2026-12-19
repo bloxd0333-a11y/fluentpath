@@ -3936,5 +3936,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "exit의 발음은 [엑싯] 또는 [에그짓] 둘 다 씁니다.",
     usage: "안전 안내에서는 the nearest exit(가장 가까운 출구)라는 표현을 자주 씁니다.",
   },
+  {
+    id: "opinion", word: "opinion", ko: "의견", ipa: "/əˈpɪnjən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "In my opinion, the city needs more bike lanes.", ko: "내 생각에는 도시에 자전거 도로가 더 필요해." },
+      { en: "What's your opinion of the new rules?", ko: "새 규칙에 대한 네 의견은 뭐야?" },
+    ],
+    synonyms: ["view", "point of view"], antonyms: ["fact"], collocations: ["in my opinion", "a strong opinion", "change your opinion", "opinion of / on …"],
+    mistake: "'In my opinion, I think …'는 같은 말을 반복합니다. In my opinion, … 또는 I think … 하나만 쓰세요.",
+    usage: "의견을 물을 때: What's your opinion on …? / What do you think about …?",
+  },
+  {
+    id: "agree", word: "agree", ko: "동의하다", ipa: "/əˈɡriː/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I agree with you about the plan.", ko: "그 계획에 대해서는 네 말에 동의해." },
+      { en: "We all agreed to meet on Friday.", ko: "우리는 모두 금요일에 만나기로 합의했다." },
+    ],
+    synonyms: ["accept", "go along with"], antonyms: ["disagree"], collocations: ["agree with someone", "agree on/about something", "agree to do", "I totally agree"],
+    mistake: "agree는 동사입니다: I agree. (I am agree ✗)",
+    usage: "사람·의견에는 agree with, 주제에는 agree on/about, 제안에는 agree to.",
+  },
+  {
+    id: "disagree", word: "disagree", ko: "동의하지 않다, 반대하다", ipa: "/ˌdɪsəˈɡriː/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I'm afraid I disagree with that.", ko: "유감이지만 그 말에는 동의하지 않아요." },
+      { en: "My parents often disagree about money.", ko: "부모님은 돈 문제로 자주 의견이 갈린다." },
+    ],
+    synonyms: ["object", "differ"], antonyms: ["agree"], collocations: ["strongly disagree", "disagree with …", "I'm afraid I disagree"],
+    mistake: "I don't agree.도 맞지만, 정중하게는 I'm afraid I disagree. / I see your point, but …를 씁니다.",
+    usage: "명사는 disagreement: We had a disagreement.",
+  },
+  {
+    id: "point", word: "point", ko: "요점, 주장; 가리키다", ipa: "/pɔɪnt/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "That's a good point.", ko: "좋은 지적이야." },
+      { en: "I see your point, but I still disagree.", ko: "무슨 말인지 알겠지만 그래도 동의하지 않아." },
+    ],
+    synonyms: ["argument", "idea"], antonyms: [], collocations: ["a good point", "make a point", "I see your point", "the point is …"],
+    mistake: "'포인트'처럼 '핵심'의 뜻으로만 쓰지 않고, 상대의 주장을 인정할 때 자주 씁니다: Fair point.",
+    usage: "What's the point? = 그게 무슨 소용이야?",
+  },
+  {
+    id: "argue", word: "argue", ko: "주장하다; 말다툼하다", ipa: "/ˈɑːrɡjuː/", pos: "verb", level: "B1",
+    examples: [
+      { en: "Some people argue that social media is harmful.", ko: "어떤 사람들은 소셜 미디어가 해롭다고 주장한다." },
+      { en: "My brother and I argue about everything.", ko: "형과 나는 모든 것에 대해 말다툼한다." },
+    ],
+    synonyms: ["claim", "fight (말다툼)"], antonyms: ["agree"], collocations: ["argue that …", "argue with someone", "argue about …"],
+    mistake: "명사는 argument (e 빠짐): an argument (arguement ✗).",
+    usage: "글에서 argue that은 '논리적으로 주장하다', 대화에서 argue with는 '다투다'.",
+  },
+  {
+    id: "believe", word: "believe", ko: "믿다, (~라고) 생각하다", ipa: "/bɪˈliːv/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I strongly believe that education should be free.", ko: "나는 교육이 무료여야 한다고 강하게 믿는다." },
+      { en: "I can't believe it!", ko: "믿을 수가 없어!" },
+    ],
+    synonyms: ["think", "feel"], antonyms: ["doubt"], collocations: ["strongly believe", "believe that …", "believe in …"],
+    mistake: "believe in은 '존재나 가치를 믿다': I believe in you. / Do you believe in ghosts?",
+    usage: "I believe … 는 I think …보다 강하고 격식 있는 의견 표현입니다.",
+  },
+  {
+    id: "crime", word: "crime", ko: "범죄", ipa: "/kraɪm/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Crime has fallen in our neighborhood.", ko: "우리 동네의 범죄가 줄었다." },
+      { en: "Stealing is a crime.", ko: "훔치는 것은 범죄다." },
+    ],
+    synonyms: ["offense"], antonyms: [], collocations: ["commit a crime", "the crime rate", "fight crime", "a serious crime"],
+    mistake: "'범죄를 저지르다'는 commit a crime입니다 (do a crime ✗).",
+    usage: "범죄자는 criminal, 범죄율은 the crime rate.",
+  },
+  {
+    id: "unemployment", word: "unemployment", ko: "실업", ipa: "/ˌʌnɪmˈplɔɪmənt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Youth unemployment is a big problem.", ko: "청년 실업은 큰 문제다." },
+      { en: "Unemployment went up last year.", ko: "작년에 실업률이 올랐다." },
+    ],
+    synonyms: ["joblessness"], antonyms: ["employment"], collocations: ["youth unemployment", "high unemployment", "the unemployment rate"],
+    mistake: "셀 수 없는 명사: an unemployment ✗. 사람은 unemployed (형용사): He's unemployed.",
+    usage: "employ(고용하다) → employment(고용) → unemployment(실업).",
+  },
+  {
+    id: "homeless", word: "homeless", ko: "노숙자의, 집 없는", ipa: "/ˈhoʊmləs/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "The charity helps homeless people.", ko: "그 자선 단체는 노숙인을 돕는다." },
+      { en: "More families are becoming homeless.", ko: "집을 잃는 가족이 늘고 있다." },
+    ],
+    synonyms: ["without a home"], antonyms: [], collocations: ["homeless people", "the homeless", "homeless shelter"],
+    mistake: "형용사이므로 'a homeless'라고 하지 않고 a homeless person이라고 합니다.",
+    usage: "the homeless = 노숙인들 (집단). 요즘은 people experiencing homelessness라고도 합니다.",
+  },
+  {
+    id: "equality", word: "equality", ko: "평등", ipa: "/iˈkwɑːləti/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We believe in equality for everyone.", ko: "우리는 모두를 위한 평등을 믿는다." },
+      { en: "Gender equality is important at work.", ko: "직장에서 성평등은 중요하다." },
+    ],
+    synonyms: ["fairness"], antonyms: ["inequality"], collocations: ["gender equality", "equality of opportunity", "fight for equality"],
+    mistake: "강세는 둘째 음절: e-QUAL-i-ty. 형용사 EQUal과 강세 위치가 다릅니다.",
+    usage: "형용사는 equal: All people are equal.",
+  },
+  {
+    id: "solution", word: "solution", ko: "해결책", ipa: "/səˈluːʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We need to find a solution to this problem.", ko: "이 문제의 해결책을 찾아야 한다." },
+      { en: "Public transport is one solution to traffic.", ko: "대중교통은 교통 체증의 한 가지 해결책이다." },
+    ],
+    synonyms: ["answer", "fix"], antonyms: ["problem"], collocations: ["a solution to …", "find a solution", "a simple solution"],
+    mistake: "해결책의 대상 앞에는 to: a solution to the problem (for도 쓰지만 to가 기본).",
+    usage: "동사는 solve: solve a problem.",
+  },
+  {
+    id: "issue", word: "issue", ko: "문제, 쟁점", ipa: "/ˈɪʃuː/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Climate change is an important issue.", ko: "기후 변화는 중요한 쟁점이다." },
+      { en: "Do you have any issues with the plan?", ko: "그 계획에 문제가 있나요?" },
+    ],
+    synonyms: ["problem", "matter", "topic"], antonyms: [], collocations: ["a social issue", "an important issue", "deal with an issue"],
+    mistake: "발음은 [이슈] /ˈɪʃuː/, '잇슈'처럼 끊지 않습니다.",
+    usage: "problem보다 부드럽고 토론 주제를 말할 때 자주 씁니다: social issues.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -3914,6 +3914,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "unless = if … not. unless 뒤에는 긍정문을 씁니다.",
     },
   },
+  {
+    id: "giving-reasons",
+    level: "B1",
+    title: "Giving reasons: because, so, as, since",
+    titleKo: "이유와 결과 접속사 (because, so, as, since)",
+    concept:
+      "의견을 말할 때 이유가 없으면 설득력이 떨어집니다. 영어에서는 이유를 because, as, since로, 결과를 so로 연결합니다: I think public transport should be free because it reduces traffic.(교통량을 줄이기 때문에 대중교통은 무료여야 한다고 생각한다) Traffic is terrible, so more people should take the subway.(교통이 끔찍하니까 더 많은 사람이 지하철을 타야 한다) because 뒤에는 '이유', so 뒤에는 '결과'가 온다는 방향을 꼭 기억하세요. as와 since는 because와 비슷하지만 듣는 사람도 이미 알 만한 이유를 말할 때, 그리고 문장 앞에 둘 때 자주 씁니다: As it's raining, let's stay inside.",
+    structure: {
+      formulas: [
+        "결과 + because + 이유 (I stayed home because I was sick.)",
+        "이유 + , so + 결과 (I was sick, so I stayed home.)",
+        "As / Since + 이유, 결과 (As I was sick, I stayed home.)",
+        "Because + 이유, 결과 (Because I was sick, I stayed home.)",
+      ],
+      parts: [
+        { label: "because", ko: "~때문에 (새로운 이유, 가장 일반적)" },
+        { label: "so", ko: "그래서 (결과)" },
+        { label: "as / since", ko: "~이니까 (알려진 이유, 문장 앞에 자주)" },
+        { label: "쉼표", ko: "so 앞, 이유절이 앞에 올 때 뒤" },
+      ],
+      wordOrder: "because절은 문장 뒤에 오는 것이 가장 자연스럽고, 문장 앞에 오면 쉼표를 찍습니다. so는 항상 두 번째 절 앞에 오며 보통 앞에 쉼표를 찍습니다. 한 문장에 because와 so를 함께 쓰지 않습니다: Because it rained, so we stayed home. (✗)",
+    },
+    explanation: [
+      {
+        heading: "because는 이유, so는 결과",
+        body:
+          "두 접속사는 방향이 반대입니다. 'I'm tired because I worked late.'에서 because 뒤는 피곤한 '이유'입니다. 'I worked late, so I'm tired.'에서 so 뒤는 늦게까지 일한 '결과'입니다. 한국어로는 둘 다 '~해서'로 번역될 수 있어서 방향을 헷갈리기 쉽습니다. 문장을 만들기 전에 '원인 → 결과'의 순서를 먼저 정하세요. 원인을 먼저 말하면 so, 결과를 먼저 말하면 because입니다.",
+      },
+      {
+        heading: "because와 so를 함께 쓰지 않기",
+        body:
+          "한국어의 '~때문에, 그래서 …'를 그대로 옮겨 'Because the price is high, so people don't buy it.'이라고 말하는 실수가 아주 흔합니다. 영어에서는 한 문장에 접속사 하나만 씁니다. 'Because the price is high, people don't buy it.' 또는 'The price is high, so people don't buy it.' 중 하나를 고르세요. although와 but도 같은 규칙입니다. 접속사가 두 개 들어가면 원어민 귀에는 문장이 꼬여 들립니다.",
+      },
+      {
+        heading: "as와 since",
+        body:
+          "as와 since도 '~이니까, ~때문에'라는 뜻으로 쓸 수 있습니다. because보다 조금 더 격식 있고, 듣는 사람이 이미 아는 이유나 당연한 이유를 말할 때 어울립니다: 'As you know, prices have gone up.', 'Since everyone is here, let's start.' 보통 문장 앞에 둡니다. 다만 since는 '~이후로'(I've lived here since 2020)라는 뜻도 있고, as는 '~처럼, ~하면서'라는 뜻도 있으니 문맥으로 구별해야 합니다. 이유가 핵심 정보이고 새롭다면 because가 가장 안전합니다.",
+      },
+      {
+        heading: "의견 + 이유 패턴",
+        body:
+          "토론이나 에세이에서 가장 기본적인 구조는 '의견 + because + 이유'입니다: 'I think schools should start later because teenagers need more sleep.' 이유를 하나 더 덧붙일 때는 'Also, …'나 'Another reason is that …'을 씁니다. 결과를 강조하고 싶으면 'That's why …'(그래서 …인 거야)를 쓸 수 있습니다: 'Teenagers need more sleep. That's why schools should start later.' 이 패턴들을 익히면 B1 수준의 의견 말하기가 훨씬 자연스러워집니다.",
+      },
+    ],
+    examples: [
+      { en: "I think cities need more parks because people need green space.", ko: "사람들에게 녹지가 필요하기 때문에 도시에 공원이 더 필요하다고 생각해.", note: "의견 + because + 이유." },
+      { en: "The rent is too high, so many young people live with their parents.", ko: "월세가 너무 비싸서 많은 젊은이들이 부모님과 산다.", note: "이유, so + 결과." },
+      { en: "As it's a holiday, the banks are closed.", ko: "공휴일이라서 은행이 문을 닫았다.", note: "알려진 이유 + as." },
+      { en: "Since you're busy, I'll call you later.", ko: "바쁘니까 나중에 전화할게.", note: "since = ~이니까." },
+      { en: "Because the bus was late, I missed the meeting.", ko: "버스가 늦어서 회의를 놓쳤다.", note: "because절이 앞 = 쉼표." },
+      { en: "Teenagers need more sleep. That's why schools should start later.", ko: "십대에게는 잠이 더 필요하다. 그래서 학교가 더 늦게 시작해야 한다.", note: "That's why + 결과." },
+    ],
+    mistakes: [
+      { wrong: "Because it was raining, so we stayed home.", right: "Because it was raining, we stayed home.", why: "한 문장에 because와 so를 함께 쓰지 않습니다." },
+      { wrong: "I was tired, because I went to bed early.", right: "I was tired, so I went to bed early.", why: "일찍 잔 것은 결과이므로 so입니다." },
+      { wrong: "I like this city. Because it's safe.", right: "I like this city because it's safe.", why: "글에서 because절은 혼자 문장이 될 수 없습니다." },
+      { wrong: "So the tickets were expensive, we didn't go.", right: "The tickets were expensive, so we didn't go.", why: "so는 두 번째 절(결과) 앞에 옵니다." },
+    ],
+    comparison: {
+      title: "because vs so",
+      headers: ["because (+ 이유)", "so (+ 결과)"],
+      rows: [
+        { a: "I stayed home because I was sick.", b: "I was sick, so I stayed home." },
+        { a: "결과 → 이유 순서", b: "이유 → 결과 순서" },
+        { a: "Because …, 결과. (앞에 올 수 있음)", b: "항상 두 번째 절 앞" },
+      ],
+      summary: "원인을 먼저 말하면 so, 결과를 먼저 말하면 because. 둘을 한 문장에 같이 쓰지 않습니다.",
+    },
+  },
+  {
+    id: "because-vs-because-of",
+    level: "B1",
+    title: "because vs because of",
+    titleKo: "because와 because of",
+    concept:
+      "because와 because of는 둘 다 '~때문에'라는 뜻이지만 뒤에 오는 말의 종류가 다릅니다. because 뒤에는 주어와 동사가 있는 '절'이 옵니다: We stayed inside because it was raining. because of 뒤에는 '명사(구)'만 옵니다: We stayed inside because of the rain. 즉 because는 접속사, because of는 전치사처럼 쓰입니다. 한국어에서는 '비가 와서'와 '비 때문에'가 모두 자연스럽기 때문에 영어로 옮길 때 형태를 헷갈리기 쉽습니다. 뒤에 동사가 있는지 확인하는 습관이 가장 확실한 방법입니다. 격식 있는 글에서는 because of 대신 due to를 쓰기도 합니다.",
+    structure: {
+      formulas: [
+        "because + 주어 + 동사 (because the traffic was heavy)",
+        "because of + 명사(구) (because of the heavy traffic)",
+        "due to + 명사(구) (격식체: due to bad weather)",
+        "because of + 대명사/동명사 (because of him / because of working late)",
+      ],
+      parts: [
+        { label: "because", ko: "접속사: 뒤에 절" },
+        { label: "because of", ko: "전치사: 뒤에 명사" },
+        { label: "due to", ko: "because of의 격식체" },
+        { label: "확인법", ko: "뒤에 동사가 있으면 because" },
+      ],
+      wordOrder: "두 표현 모두 문장 뒤에 오는 것이 기본이며, 앞에 오면 쉼표를 찍습니다: Because of the strike, the trains are late.",
+    },
+    explanation: [
+      {
+        heading: "절이면 because, 명사면 because of",
+        body:
+          "'The flight was cancelled because the weather was bad.'에서 because 뒤에는 the weather(주어) + was(동사)가 있습니다. 같은 뜻을 명사구로 말하면 'because of the bad weather'가 됩니다. 이처럼 같은 정보를 두 가지 형태로 표현할 수 있으니, 문장을 바꿔 쓰는 연습을 하면 실력이 빨리 늡니다. 'because of the weather was bad'처럼 because of 뒤에 절을 붙이는 실수가 가장 흔합니다.",
+      },
+      {
+        heading: "형용사를 명사로 바꾸기",
+        body:
+          "because 문장을 because of로 바꾸려면 보통 '형용사 + 명사' 구조로 바꿔야 합니다. 'because it was noisy' → 'because of the noise', 'because he was ill' → 'because of his illness', 'because prices are high' → 'because of high prices'. 이 과정에서 명사형을 알아야 하므로 어휘 공부도 함께 됩니다: noisy → noise, ill → illness, dangerous → danger, late → delay.",
+      },
+      {
+        heading: "because of + 사람·대명사·동명사",
+        body:
+          "because of 뒤에는 사람이나 대명사도 올 수 있습니다: 'We were late because of you!'(너 때문에 늦었잖아!) 'I passed the exam because of my teacher.' 동사를 쓰고 싶으면 동명사(-ing)로 바꿉니다: 'I'm tired because of working late.' 다만 대화에서는 'because I worked late'처럼 절을 쓰는 것이 더 자연스러운 경우가 많습니다.",
+      },
+      {
+        heading: "due to와 thanks to",
+        body:
+          "공지나 뉴스 같은 격식 있는 글에서는 because of 대신 due to를 자주 씁니다: 'The train is delayed due to a technical problem.' 좋은 결과의 원인을 말할 때는 thanks to(~덕분에)를 씁니다: 'Thanks to your help, we finished early.' 나쁜 결과에 thanks to를 쓰면 비꼬는 느낌이 됩니다. 세 표현 모두 뒤에는 명사가 온다는 점이 같습니다.",
+      },
+    ],
+    examples: [
+      { en: "The game was cancelled because it was raining.", ko: "비가 와서 경기가 취소되었다.", note: "because + 절." },
+      { en: "The game was cancelled because of the rain.", ko: "비 때문에 경기가 취소되었다.", note: "because of + 명사." },
+      { en: "I couldn't sleep because of the noise.", ko: "소음 때문에 잠을 못 잤다.", note: "noisy → noise." },
+      { en: "We were late because of you!", ko: "너 때문에 늦었잖아!", note: "because of + 대명사." },
+      { en: "The train is delayed due to a technical problem.", ko: "기술적인 문제로 열차가 지연되고 있습니다.", note: "격식체 due to." },
+      { en: "Thanks to your help, we finished early.", ko: "네 도움 덕분에 일찍 끝냈어.", note: "좋은 결과 = thanks to." },
+    ],
+    mistakes: [
+      { wrong: "I stayed home because of I was sick.", right: "I stayed home because I was sick.", why: "뒤에 주어 + 동사가 있으면 because." },
+      { wrong: "The road is closed because the accident.", right: "The road is closed because of the accident.", why: "뒤에 명사만 있으면 because of." },
+      { wrong: "Because of the traffic was heavy, I was late.", right: "Because the traffic was heavy, I was late.", why: "절 앞에는 because." },
+      { wrong: "Thanks to the storm, our flight was cancelled.", right: "Because of the storm, our flight was cancelled.", why: "나쁜 결과에 thanks to를 쓰면 비꼬는 뜻이 됩니다." },
+    ],
+    comparison: {
+      title: "because vs because of",
+      headers: ["because + 절", "because of + 명사"],
+      rows: [
+        { a: "because it was noisy", b: "because of the noise" },
+        { a: "because he was ill", b: "because of his illness" },
+        { a: "because the weather was bad", b: "because of the bad weather" },
+      ],
+      summary: "뒤에 동사가 있으면 because, 명사만 있으면 because of입니다.",
+    },
+  },
+  {
+    id: "although-however",
+    level: "B1",
+    title: "although and however",
+    titleKo: "although와 however (대조)",
+    concept:
+      "although와 however는 둘 다 '~이지만, 그러나'라는 대조를 나타내지만 문장 안에서 쓰는 방법이 다릅니다. although는 접속사라서 두 절을 한 문장으로 연결합니다: Although the city is expensive, I love living here.(도시가 비싸지만 나는 여기 사는 게 좋다) however는 부사라서 두 문장을 따로 쓰고, 두 번째 문장 앞에서 연결합니다: The city is expensive. However, I love living here. 의견을 말할 때 반대쪽 의견을 인정하고 내 주장을 펼치는 데 꼭 필요한 표현입니다. but보다 조금 더 격식 있어서 에세이와 발표에서 특히 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "Although + 절, 주절 (Although it was cold, we went out.)",
+        "주절 + although + 절 (We went out although it was cold.)",
+        "문장. However, 문장. (It was cold. However, we went out.)",
+        "문장; however, 문장. (격식체)",
+      ],
+      parts: [
+        { label: "although", ko: "접속사: 한 문장 안에서 연결" },
+        { label: "however", ko: "부사: 두 문장을 연결, 뒤에 쉼표" },
+        { label: "though", ko: "although의 구어체" },
+        { label: "but", ko: "가장 일반적인 대조 접속사" },
+      ],
+      wordOrder: "although절은 문장 앞이나 뒤에 올 수 있고, 앞에 오면 쉼표를 찍습니다. however는 보통 새 문장의 맨 앞에 쓰고 뒤에 쉼표를 찍습니다. although와 but을 한 문장에 함께 쓰지 않습니다.",
+    },
+    explanation: [
+      {
+        heading: "although: 한 문장 안에서",
+        body:
+          "although는 '~이긴 하지만'이라는 뜻의 접속사입니다. 예상과 다른 결과를 말할 때 씁니다: 'Although he studied hard, he failed the test.'(열심히 공부했지만 시험에 떨어졌다) 공부했으면 합격할 것이라는 예상과 반대되는 결과입니다. although절이 앞에 오면 쉼표를 찍고, 뒤에 오면 보통 쉼표 없이 씁니다: 'He failed the test although he studied hard.' 구어에서는 though를 더 자주 씁니다.",
+      },
+      {
+        heading: "however: 두 문장 사이에서",
+        body:
+          "however는 앞 문장과 대조되는 새 문장을 시작할 때 씁니다. 'Online shopping is convenient. However, it can be bad for small shops.' however 뒤에는 쉼표를 찍습니다. however는 접속사가 아니므로 'Online shopping is convenient, however it can be bad …'처럼 쉼표 하나로 두 절을 잇는 것은 틀립니다. 한 문장으로 쓰고 싶으면 세미콜론(;)을 쓰거나 but을 씁니다.",
+      },
+      {
+        heading: "although + but ✗",
+        body:
+          "한국어의 '~이지만, 그러나'를 그대로 옮겨 'Although it was expensive, but I bought it.'이라고 쓰는 실수가 매우 흔합니다. although 자체에 '하지만'의 뜻이 있으므로 but을 또 쓰면 안 됩니다. 'Although it was expensive, I bought it.' 또는 'It was expensive, but I bought it.' 중 하나를 고르세요. because와 so를 함께 쓰지 않는 것과 같은 원리입니다.",
+      },
+      {
+        heading: "의견 글에서 양보하기",
+        body:
+          "좋은 의견 글은 반대 의견을 먼저 인정한 뒤 내 주장을 펼칩니다. 이것을 '양보'라고 합니다: 'Although some people say tourism damages the environment, I believe it helps the local economy.' 또는 'Some people say tourism damages the environment. However, I believe it helps the local economy.' 반대 의견을 인정하면 글이 공정하고 설득력 있게 들립니다. B1 쓰기와 말하기 시험에서 높은 점수를 받는 핵심 기술입니다.",
+      },
+    ],
+    examples: [
+      { en: "Although it was raining, we went for a walk.", ko: "비가 오고 있었지만 우리는 산책을 갔다.", note: "although절 앞 + 쉼표." },
+      { en: "I enjoyed the movie although it was very long.", ko: "아주 길었지만 그 영화가 재미있었다.", note: "although절 뒤." },
+      { en: "Cars are convenient. However, they cause pollution.", ko: "자동차는 편리하다. 그러나 오염을 일으킨다.", note: "However + 쉼표." },
+      { en: "Although some people disagree, I think it's a good idea.", ko: "동의하지 않는 사람도 있지만 나는 좋은 생각이라고 본다.", note: "양보 + 주장." },
+      { en: "The plan sounds good. However, it's too expensive.", ko: "그 계획은 좋아 보인다. 하지만 너무 비싸다.", note: "두 문장 대조." },
+      { en: "It was cheap, though.", ko: "그래도 싸긴 했어.", note: "구어체 though (문장 끝)." },
+    ],
+    mistakes: [
+      { wrong: "Although it was expensive, but I bought it.", right: "Although it was expensive, I bought it.", why: "although와 but을 함께 쓰지 않습니다." },
+      { wrong: "It's cheap, however it's slow.", right: "It's cheap. However, it's slow.", why: "however는 접속사가 아니므로 새 문장으로 시작합니다." },
+      { wrong: "However it was late, we kept working.", right: "Although it was late, we kept working.", why: "한 문장 안에서 절을 연결하는 것은 although입니다." },
+      { wrong: "Although I was tired I finished the report.", right: "Although I was tired, I finished the report.", why: "although절이 앞에 오면 쉼표를 찍습니다." },
+    ],
+    comparison: {
+      title: "although vs however",
+      headers: ["although (한 문장)", "however (두 문장)"],
+      rows: [
+        { a: "Although it's old, it works well.", b: "It's old. However, it works well." },
+        { a: "접속사, 절을 연결", b: "부사, 새 문장 앞 + 쉼표" },
+        { a: "although + but ✗", b: ", however + 절 ✗" },
+      ],
+      summary: "한 문장 안에서 두 절을 이으면 although, 마침표로 나뉜 두 문장을 이으면 However, 입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

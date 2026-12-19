@@ -1083,6 +1083,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Don't touch it unless you're sure ↘.", ipa: "/ˈdoʊnt ˈtʌtʃ ɪt ənˈles jʊr ˈʃʊr/", ko: "확실하지 않으면 만지지 마" },
     ],
   },
+  {
+    id: "emphasis-stress",
+    level: "B1",
+    title: "Stress for emphasis",
+    titleKo: "강조 강세 (의미를 바꾸는 강세)",
+    sounds: [
+      { symbol: "STRONG", label: "강조할 단어를 더 크게·길게·높게: I REALLY disagree." },
+      { symbol: "do / does", label: "긍정 강조: I DO think so. (정말 그렇게 생각해)" },
+      { symbol: "대조 강세", label: "대조되는 두 단어에 강세: I said BUS, not BOSS." },
+      { symbol: "약형 → 강형", label: "평소 약한 단어도 강조하면 강하게: I CAN do it." },
+    ],
+    mouth:
+      "강조하는 단어는 세 가지를 동시에 바꿉니다. 소리를 조금 더 크게, 모음을 더 길게, 음높이를 더 높게 합니다. 특히 모음을 길게 끄는 것이 중요합니다: I REAAALLY like it. 입을 크게 벌리고 턱을 내리면 자연스럽게 모음이 길어집니다. 강조 단어 앞에서 아주 짧게 멈추면 효과가 더 커집니다: It's … TERRIBLE.",
+    voicing: "강조는 유성·무성을 바꾸지 않습니다. 다만 평소 약형으로 말하던 기능어(do, can, was, have)는 강조할 때 완전한 모음으로 바뀝니다: I /kən/ swim → I /kæn/ swim! / I /də/ → I /duː/ think so.",
+    koreanDifficulty:
+      "한국어는 '정말', '진짜' 같은 단어를 추가하거나 문장 끝 어미(-거든, -잖아)로 강조합니다. 그래서 한국어 화자는 영어 문장의 모든 단어를 비슷한 높이로 말하고, 강조하고 싶을 때 very, really만 추가하는 경향이 있습니다. 영어 원어민은 같은 문장이라도 어느 단어에 강세를 두느냐로 뜻을 바꿉니다: I didn't say HE took it.(다른 사람이 가져갔다) / I didn't SAY he took it.(말은 안 했지만 그렇게 생각한다). 강세 위치가 틀리면 의도와 다른 뜻으로 들릴 수 있습니다.",
+    stress: "보통 문장의 마지막 내용어에 강세가 오지만, 대조하거나 반박할 때는 그 정보에 강세가 이동합니다: A: Do you like coffee? B: I like TEA. / A: You don't care. B: I DO care! 의견 말하기에서는 I STRONGly believe, I comPLETEly disagree처럼 강도를 나타내는 부사에 강세를 둡니다.",
+    linking: "강조 단어 앞뒤에서는 연음을 줄이고 살짝 끊어 말해 단어를 돋보이게 합니다: I … TOtally … agree. 나머지 약한 부분은 평소처럼 이어 말합니다: I_do_think_so → [아이 DOO 띵쏘].",
+    intonation: "강조 단어에서 음높이가 크게 올라갔다가 떨어집니다: I comPLETEly ↗↘ disagree. 반박할 때는 강조 단어에서 높게 시작해 떨어집니다: That's NOT ↘ true.",
+    examples: [
+      { word: "I REALLY disagree.", ipa: "/aɪ ˈrɪəli ˌdɪsəˈɡriː/", ko: "나는 정말 반대해" },
+      { word: "I DO think so.", ipa: "/aɪ ˈduː θɪŋk soʊ/", ko: "정말 그렇게 생각해" },
+      { word: "That's NOT true.", ipa: "/ðæts ˈnɑːt truː/", ko: "그건 사실이 아니야" },
+      { word: "I comPLETEly agree.", ipa: "/aɪ kəmˈpliːtli əˈɡriː/", ko: "전적으로 동의해" },
+      { word: "I STRONGly believe …", ipa: "/aɪ ˈstrɔːŋli bɪˈliːv/", ko: "나는 강하게 믿는다" },
+      { word: "I like TEA, not coffee.", ipa: "/aɪ laɪk ˈtiː nɑːt ˈkɔːfi/", ko: "커피 말고 차를 좋아해" },
+      { word: "SHE said it, not me.", ipa: "/ˈʃiː sed ɪt nɑːt ˈmiː/", ko: "그녀가 말했지, 내가 아니야" },
+      { word: "I CAN do it!", ipa: "/aɪ ˈkæn duː ɪt/", ko: "난 할 수 있어!" },
+      { word: "It's a GREAT idea.", ipa: "/ɪts ə ˈɡreɪt aɪˈdiːə/", ko: "정말 좋은 생각이야" },
+      { word: "I DID call you!", ipa: "/aɪ ˈdɪd kɔːl juː/", ko: "나 진짜 전화했어!" },
+      { word: "It's not ALWAYS bad.", ipa: "/ɪts nɑːt ˈɔːlweɪz bæd/", ko: "항상 나쁜 건 아니야" },
+      { word: "That's exACTly my point.", ipa: "/ðæts ɪɡˈzæktli maɪ pɔɪnt/", ko: "바로 그게 내 요점이야" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

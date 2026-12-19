@@ -46,6 +46,7 @@ const LABELS: Record<string, string> = {
   "pron:ly-adverb-stress": "-ly 부사 강세",
   "pron:phrasal-verb-linking": "구동사 연음과 강세",
   "pron:if-clause-intonation": "조건문 억양",
+  "pron:emphasis-stress": "강조 강세",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
