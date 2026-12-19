@@ -1,4 +1,5 @@
 import type { PronunciationTopic } from "./types";
+import { extraPron } from "./extra";
 
 export const pronunciationTopics: PronunciationTopic[] = [
   {
@@ -1937,6 +1938,7 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "headline", ipa: "/ˈhedlaɪn/", ko: "헤드라인" },
     ],
   },
+  ...extraPron,
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

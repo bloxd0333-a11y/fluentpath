@@ -102,6 +102,7 @@ export function tagLabel(tag: string): string {
   if (LABELS[tag]) return LABELS[tag];
   if (kind === "grammar" && grammarById[id]) return grammarById[id].titleKo;
   if (kind === "vocab" && vocabById[id]) return `단어: ${vocabById[id].word}`;
+  if (kind === "pron" && pronunciationById[id]) return pronunciationById[id].titleKo.split(" (")[0];
   return tag;
 }
 

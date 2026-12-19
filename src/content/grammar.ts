@@ -1,4 +1,5 @@
 import type { GrammarTopic } from "./types";
+import { extraGrammar } from "./extra";
 
 export const grammarTopics: GrammarTopic[] = [
   {
@@ -9165,6 +9166,7 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "둘 다 자신의 말로 쓰고, 뜻·숫자·이름은 바꾸지 않습니다.",
     },
   },
+  ...extraGrammar,
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
