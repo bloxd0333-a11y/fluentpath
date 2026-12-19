@@ -180,7 +180,7 @@ export const b1Unit5: Lesson[] = [
         target: "How is it made? Describe the first two steps.", promptKo: "First, … Then, … 순서어와 수동태로 처음 두 단계를 설명하세요.",
         requirements: [
           { pattern: "\\b(first|then|next|after that)\\b", label: "순서어" },
-          { pattern: "\\b(is|are) \\w+(ed|en|t)\\b", label: "현재 수동태 (is + p.p.)" },
+          { pattern: "\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b", label: "현재 수동태 (is + p.p.)" },
         ],
         feedback: fb("First, … is + p.p. Then, … are + p.p.", "First, the rice is cooked. Then, the vegetables are fried.", "수동태로 대상에 초점.", "First, the water is boiled.", "먼저 물을 끓인다."),
       },
@@ -188,7 +188,7 @@ export const b1Unit5: Lesson[] = [
         id: `${U}-l4-e4`, type: "speak", mode: "respond", tags: ["speaking", "grammar:modal-passive"],
         target: "Can it be made at home, or should it be bought?", promptKo: "can be / should be + p.p.로 집에서 만들 수 있는지 말하세요.",
         requirements: [
-          { pattern: "\\b(can|can't|cannot|should|shouldn't|must|could) be \\w+(ed|en|t|ght)\\b", label: "조동사 + be + p.p." },
+          { pattern: "\\b(can|can't|cannot|should|shouldn't|must|could) be (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b", label: "조동사 + be + p.p." },
         ],
         feedback: fb("조동사 + be + p.p.", "It can be made at home easily.", "can is made ✗.", "It should be eaten fresh.", "신선할 때 먹어야 한다."),
       },
@@ -414,7 +414,7 @@ export const b1Unit5: Lesson[] = [
         target: "Now you're the tour guide. Explain the steps of making chocolate in your own words.", promptKo: "들은 내용을 바탕으로 초콜릿 생산 과정을 순서어와 수동태로 세 단계 이상 설명하세요.",
         requirements: [
           { pattern: "\\b(first|then|next|after that|finally)\\b", label: "순서어" },
-          { pattern: "\\b(is|are) \\w+(ed|en|t)\\b[\\s\\S]*\\b(is|are) \\w+(ed|en|t)\\b", label: "현재 수동태 두 번 이상" },
+          { pattern: "\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b[\\s\\S]*\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b", label: "현재 수동태 두 번 이상" },
         ],
         feedback: fb("First, … are + p.p. Then, … is + p.p. Finally, …", "First, the beans are imported and roasted. Then, the chocolate is poured into moulds. Finally, the bars are packed.", "과정 = 현재 수동태.", "Then the bars are wrapped and sent to shops.", "그다음 바를 포장해서 가게로 보낸다."),
       },
@@ -447,8 +447,8 @@ export const b1Unit5: Lesson[] = [
         minWords: 75,
         requirements: [
           { pattern: "\\b(first|then|after that|next|finally)\\b", label: "순서어" },
-          { pattern: "\\b(is|are) \\w+(ed|en|t)\\b[\\s\\S]*\\b(is|are) \\w+(ed|en|t)\\b[\\s\\S]*\\b(is|are) \\w+(ed|en|t)\\b", label: "현재 수동태 세 번 이상" },
-          { pattern: "\\b(can|should|must|could|has to|have to) be \\w+(ed|en|t)\\b", label: "조동사 수동태" },
+          { pattern: "\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b[\\s\\S]*\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b[\\s\\S]*\\b(is|are) (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b", label: "현재 수동태 세 번 이상" },
+          { pattern: "\\b(can|should|must|could|has to|have to) be (\\w+(ed|en|t|ght)|made|sold|held|built|paid|kept|found|done|put|cut|sent|read|said)\\b", label: "조동사 수동태" },
           { pattern: "\\bmade (from|of|with)\\b", label: "made from / of" },
         ],
         sample: "Tofu is a healthy food that is made from soybeans. First, the soybeans are washed and soaked in water overnight. Then they are ground into a smooth paste with fresh water. After that, the paste is boiled and the liquid is separated from the solids. This liquid is called soy milk. Next, a special salt is added, and the milk slowly turns solid. Finally, the soft tofu is pressed into blocks. Fresh tofu should be kept in cold water and can be eaten within a few days.",
