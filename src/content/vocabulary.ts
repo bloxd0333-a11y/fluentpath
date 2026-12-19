@@ -4596,5 +4596,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "영국식 철자는 neighbourhood. 발음은 gh가 묵음: [네이버후드].",
     usage: "neighbor = 이웃 사람, neighborhood = 동네.",
   },
+  {
+    id: "ambition", word: "ambition", ko: "야망, 꿈, 포부", ipa: "/æmˈbɪʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "My ambition is to open my own café.", ko: "내 꿈은 내 카페를 여는 것이다." },
+      { en: "She has a lot of ambition.", ko: "그녀는 야망이 크다." },
+    ],
+    synonyms: ["dream", "goal", "aim"], antonyms: [], collocations: ["my ambition is to …", "achieve an ambition", "lifelong ambition"],
+    mistake: "My ambition is to + 동사원형: My ambition is become …(✗) → is to become.",
+    usage: "형용사 ambitious = 야심 찬. 한국어 '야망'보다 긍정적이고 일상적인 단어입니다.",
+  },
+  {
+    id: "succeed", word: "succeed", ko: "성공하다", ipa: "/səkˈsiːd/", pos: "verb", level: "B1",
+    examples: [
+      { en: "If you work hard, you'll succeed.", ko: "열심히 하면 성공할 거야." },
+      { en: "She succeeded in passing the exam.", ko: "그녀는 시험에 합격하는 데 성공했다." },
+    ],
+    synonyms: ["do well", "manage"], antonyms: ["fail"], collocations: ["succeed in -ing", "succeed in life"],
+    mistake: "succeed in + -ing: succeed to pass(✗) → succeed in passing.",
+    usage: "명사 success, 형용사 successful.",
+  },
+  {
+    id: "determined", word: "determined", ko: "단단히 결심한, 의지가 강한", ipa: "/dɪˈtɜːrmɪnd/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I'm determined to pass the test this time.", ko: "이번엔 꼭 시험에 합격할 거야." },
+      { en: "She's a very determined person.", ko: "그녀는 의지가 아주 강한 사람이다." },
+    ],
+    synonyms: ["focused", "committed"], antonyms: ["unsure", "hesitant"], collocations: ["be determined to do", "a determined effort"],
+    mistake: "be determined + to부정사: determined passing(✗).",
+    usage: "발음: [디터민드], -mined를 [마인드]로 읽지 않습니다.",
+  },
+  {
+    id: "effort", word: "effort", ko: "노력", ipa: "/ˈefərt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Learning a language takes a lot of effort.", ko: "언어를 배우는 데는 많은 노력이 든다." },
+      { en: "Thanks for making the effort to come.", ko: "와주려고 애써 줘서 고마워." },
+    ],
+    synonyms: ["hard work", "attempt"], antonyms: [], collocations: ["make an effort", "put effort into …", "a lot of effort"],
+    mistake: "'노력하다'는 do effort(✗)가 아니라 make an effort / try hard.",
+    usage: "put a lot of effort into + 명사/-ing = ~에 많은 노력을 쏟다.",
+  },
+  {
+    id: "give-up", word: "give up", ko: "포기하다, 그만두다", ipa: "/ˌɡɪv ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Don't give up! You're almost there.", ko: "포기하지 마! 거의 다 왔어." },
+      { en: "He gave up smoking last year.", ko: "그는 작년에 담배를 끊었다." },
+    ],
+    synonyms: ["quit", "stop"], antonyms: ["keep going", "continue"], collocations: ["give up -ing", "give up on someone", "never give up"],
+    mistake: "give up + -ing: give up to smoke(✗) → give up smoking.",
+    usage: "목적어가 대명사면 사이에: give it up.",
+  },
+  {
+    id: "attempt", word: "attempt", ko: "시도; 시도하다", ipa: "/əˈtempt/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "She passed the driving test on her first attempt.", ko: "그녀는 운전면허 시험에 한 번에 붙었다." },
+      { en: "He attempted to climb the mountain alone.", ko: "그는 혼자 그 산을 오르려고 시도했다." },
+    ],
+    synonyms: ["try", "go"], antonyms: [], collocations: ["first attempt", "make an attempt", "attempt to do"],
+    mistake: "동사 attempt는 to부정사와: attempt doing보다 attempt to do.",
+    usage: "try보다 격식 있는 단어. 대화에서는 have a go / try.",
+  },
+  {
+    id: "fluent", word: "fluent", ko: "유창한", ipa: "/ˈfluːənt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "She's fluent in three languages.", ko: "그녀는 3개 국어를 유창하게 한다." },
+      { en: "I want to speak fluent English.", ko: "영어를 유창하게 하고 싶다." },
+    ],
+    synonyms: ["good at", "articulate"], antonyms: ["basic"], collocations: ["fluent in English", "fluent English", "become fluent"],
+    mistake: "be fluent in + 언어: fluent at English(✗).",
+    usage: "부사 fluently, 명사 fluency.",
+  },
+  {
+    id: "memorize", word: "memorize", ko: "암기하다", ipa: "/ˈmeməraɪz/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I memorize ten new words every day.", ko: "매일 새 단어 10개를 외운다." },
+      { en: "Don't just memorize the rules. Use them.", ko: "규칙을 외우기만 하지 말고 써 봐." },
+    ],
+    synonyms: ["learn by heart"], antonyms: ["forget"], collocations: ["memorize words", "memorize a speech"],
+    mistake: "remember(기억하다)와 다릅니다. memorize = 일부러 외우다.",
+    usage: "영국식 철자 memorise. learn … by heart = 통째로 외우다.",
+  },
+  {
+    id: "revise", word: "revise", ko: "복습하다; 수정하다", ipa: "/rɪˈvaɪz/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I need to revise for my exam on Friday.", ko: "금요일 시험 때문에 복습해야 한다." },
+      { en: "Please revise your essay and send it again.", ko: "에세이를 수정해서 다시 보내 주세요." },
+    ],
+    synonyms: ["review", "study"], antonyms: [], collocations: ["revise for an exam", "revise a plan"],
+    mistake: "'시험공부하다'의 의미는 영국식입니다. 미국에서는 review / study for.",
+    usage: "명사 revision.",
+  },
+  {
+    id: "motivation", word: "motivation", ko: "동기, 의욕", ipa: "/ˌmoʊtɪˈveɪʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "My motivation for learning English is my job.", ko: "내가 영어를 배우는 동기는 일이다." },
+      { en: "I've lost my motivation recently.", ko: "요즘 의욕을 잃었다." },
+    ],
+    synonyms: ["drive", "reason"], antonyms: [], collocations: ["lack motivation", "lose motivation", "motivation to do"],
+    mistake: "발음: mo-ti-VA-tion, 강세는 셋째 음절.",
+    usage: "동사 motivate, 형용사 motivated (의욕이 넘치는).",
+  },
+  {
+    id: "progress", word: "progress", ko: "진전, 발전", ipa: "/ˈprɑːɡres/", pos: "noun", level: "B1",
+    examples: [
+      { en: "You've made great progress this month.", ko: "이번 달에 크게 발전했네요." },
+      { en: "My progress is slow, but I keep going.", ko: "진전은 느리지만 계속하고 있다." },
+    ],
+    synonyms: ["improvement", "development"], antonyms: [], collocations: ["make progress", "slow progress", "progress report"],
+    mistake: "셀 수 없는 명사: a progress / progresses(✗).",
+    usage: "동사 progress는 강세가 둘째 음절: pro-GRESS.",
+  },
+  {
+    id: "concentrate", word: "concentrate", ko: "집중하다", ipa: "/ˈkɑːnsəntreɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I can't concentrate with the TV on.", ko: "TV가 켜져 있으면 집중이 안 된다." },
+      { en: "Concentrate on one skill at a time.", ko: "한 번에 한 가지 기술에 집중해." },
+    ],
+    synonyms: ["focus", "pay attention"], antonyms: ["get distracted"], collocations: ["concentrate on …", "hard to concentrate"],
+    mistake: "concentrate on + 명사/-ing: concentrate to study(✗) → concentrate on studying.",
+    usage: "명사 concentration.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

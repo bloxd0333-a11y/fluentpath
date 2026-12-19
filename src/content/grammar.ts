@@ -5018,6 +5018,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "be나 get이 앞에 있으면 '익숙함'이고 뒤에 -ing가 옵니다. 앞에 아무것도 없으면 '예전 습관'이고 뒤에 동사원형이 옵니다.",
     },
   },
+  {
+    id: "verb-gerund",
+    level: "B1",
+    title: "Verb + -ing (gerund)",
+    titleKo: "동사 + 동명사 (enjoy doing, avoid doing)",
+    concept:
+      "영어에서 동사 뒤에 또 다른 동작이 올 때, 앞 동사에 따라 -ing(동명사)를 쓸지 to + 동사원형을 쓸지가 정해집니다. enjoy, finish, avoid, mind, keep, practise, suggest, consider, give up 같은 동사 뒤에는 반드시 -ing가 옵니다: I enjoy learning languages.(나는 언어 배우는 것을 즐긴다) I've finished writing my essay. 또한 전치사(in, at, about, of, for, without) 뒤에도 항상 -ing가 옵니다: I'm good at remembering names. 동명사는 '하는 것'이라는 명사처럼 쓰여 문장의 주어가 되기도 합니다: Speaking English every day is the best practice.",
+    structure: {
+      formulas: [
+        "동사 + -ing: enjoy / finish / avoid / mind / keep / practise / suggest / consider / give up + -ing",
+        "전치사 + -ing: good at / interested in / tired of / thank you for / without + -ing",
+        "주어 자리: -ing + 단수 동사 (Learning grammar is useful.)",
+        "부정: not + -ing (I regret not studying harder.)",
+      ],
+      parts: [
+        { label: "-ing (동명사)", ko: "'~하는 것'이라는 명사 역할" },
+        { label: "-ing를 쓰는 동사", ko: "이미 하고 있거나 경험한 일과 관련된 경우가 많음" },
+        { label: "전치사", ko: "뒤에는 동사원형이 올 수 없음" },
+        { label: "not", ko: "-ing 바로 앞에" },
+      ],
+      wordOrder: "동명사는 동사 바로 뒤에 옵니다: I keep forgetting new words. 목적어가 있으면 -ing 뒤에: I enjoy watching dramas. 부정은 not + -ing: Try to avoid not sleeping enough(✗ 이중 부정 주의) → Try to avoid staying up late.",
+    },
+    explanation: [
+      {
+        heading: "-ing를 쓰는 대표 동사",
+        body:
+          "-ing만 쓰는 동사는 외우는 것이 가장 빠릅니다. 자주 쓰는 순서대로: enjoy(즐기다), finish(끝내다), mind(꺼리다), avoid(피하다), keep(계속하다), practise(연습하다), suggest(제안하다), consider(고려하다), give up(포기하다), can't stand(못 참다), miss(그리워하다). 'I enjoy to watch movies.'(✗) → 'I enjoy watching movies.' 'He suggested to go out.'(✗) → 'He suggested going out.' 이 동사들은 대체로 '이미 하고 있는 일, 경험하는 일'과 관련된다는 공통점이 있어서, 의미로 연결해 기억하면 도움이 됩니다.",
+      },
+      {
+        heading: "전치사 뒤에는 무조건 -ing",
+        body:
+          "전치사 뒤에는 명사가 와야 하므로 동사를 쓰려면 -ing로 바꿉니다. 'I'm interested in learn Spanish.'(✗) → 'I'm interested in learning Spanish.' 'Thank you for help me.'(✗) → 'Thank you for helping me.' 'How about going to the café?', 'I'm tired of waiting.', 'She left without saying goodbye.'처럼 일상 표현에서 정말 자주 나옵니다. look forward to처럼 to가 전치사인 표현도 있으니 주의하세요: 'I look forward to hearing from you.'",
+      },
+      {
+        heading: "동명사를 주어로 쓰기",
+        body:
+          "'~하는 것은'을 영어로 말할 때 한국어 화자는 to부정사를 주어로 쓰는 경향이 있습니다: 'To learn English is hard.' 문법적으로 틀리지는 않지만 딱딱하고 어색하게 들립니다. 원어민은 보통 동명사를 주어로 씁니다: 'Learning English is hard.' 또는 It을 가주어로 씁니다: 'It's hard to learn English.' 동명사 주어는 단수 취급하므로 is, takes처럼 단수 동사를 씁니다: 'Reading books helps you relax.'",
+      },
+      {
+        heading: "자주 하는 실수와 요령",
+        body:
+          "한국어에는 이런 구별이 없어서 '동사 뒤에는 to'라고 습관적으로 쓰기 쉽습니다. 새로운 동사를 배울 때는 항상 '덩어리'로 외우세요: enjoy doing, avoid doing, finish doing. 또 mind는 의문문과 부정문에서 주로 쓰입니다: 'Do you mind waiting a minute?'(잠깐 기다려 주시겠어요?) 'I don't mind working late.'(늦게까지 일하는 거 괜찮아) 대답할 때 'No, I don't mind.'는 '괜찮다'는 뜻이라는 점도 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "I enjoy learning new languages.", ko: "나는 새로운 언어를 배우는 것을 즐긴다.", note: "enjoy + -ing." },
+      { en: "Have you finished writing your report?", ko: "보고서 다 썼어?", note: "finish + -ing." },
+      { en: "Try to avoid using your phone before bed.", ko: "자기 전에 휴대폰 사용을 피하도록 해.", note: "avoid + -ing." },
+      { en: "I keep forgetting new words.", ko: "새 단어를 자꾸 잊어버린다.", note: "keep + -ing = 계속, 자꾸." },
+      { en: "She's good at remembering names.", ko: "그녀는 이름을 잘 기억한다.", note: "전치사 at + -ing." },
+      { en: "Speaking every day is the best practice.", ko: "매일 말하는 것이 최고의 연습이다.", note: "동명사 주어 + 단수 동사." },
+    ],
+    mistakes: [
+      { wrong: "I enjoy to watch Korean dramas.", right: "I enjoy watching Korean dramas.", why: "enjoy 뒤에는 -ing만." },
+      { wrong: "I'm interested in learn Japanese.", right: "I'm interested in learning Japanese.", why: "전치사 뒤에는 -ing." },
+      { wrong: "He suggested to take a taxi.", right: "He suggested taking a taxi.", why: "suggest 뒤에는 -ing." },
+      { wrong: "Do you mind to open the window?", right: "Do you mind opening the window?", why: "mind 뒤에는 -ing." },
+    ],
+    comparison: {
+      title: "-ing만 쓰는 동사 vs to만 쓰는 동사",
+      headers: ["+ -ing", "+ to 동사원형"],
+      rows: [
+        { a: "enjoy, finish, avoid, mind", b: "want, decide, hope, plan" },
+        { a: "keep, practise, suggest, consider", b: "need, learn, agree, promise" },
+        { a: "give up, can't stand, miss", b: "manage, refuse, offer, afford" },
+      ],
+      summary: "앞 동사가 뒤의 형태를 결정합니다. 새 동사는 enjoy doing / decide to do처럼 덩어리로 외우세요.",
+    },
+  },
+  {
+    id: "verb-infinitive",
+    level: "B1",
+    title: "Verb + to-infinitive",
+    titleKo: "동사 + to부정사 (decide to do, hope to do)",
+    concept:
+      "want, decide, hope, plan, need, learn, agree, promise, manage, refuse, offer, afford, expect, would like 같은 동사 뒤에는 to + 동사원형이 옵니다: I've decided to learn Chinese.(중국어를 배우기로 결심했다) I hope to pass the exam. 이 동사들은 대체로 '아직 일어나지 않은 미래의 일, 목표, 의도'와 관련됩니다. 결심하고(decide), 바라고(hope), 계획하고(plan), 약속하는(promise) 것은 모두 앞으로 할 일이기 때문입니다. 또 형용사 뒤(It's easy to …, I'm happy to …)와 '~하기 위해서'라는 목적(I study hard to pass the test)에도 to부정사를 씁니다.",
+    structure: {
+      formulas: [
+        "동사 + to + 동사원형: want / decide / hope / plan / need / learn / agree / promise + to do",
+        "부정: 동사 + not to + 동사원형 (I decided not to go.)",
+        "형용사 + to: It's hard to …, I'm glad to …",
+        "목적: … to + 동사원형 = ~하기 위해 (I went to Canada to study.)",
+      ],
+      parts: [
+        { label: "to + 동사원형", ko: "미래의 행동·목표" },
+        { label: "not to", ko: "부정은 to 앞에 not" },
+        { label: "manage to", ko: "어렵게 해내다" },
+        { label: "would like to", ko: "want to의 정중한 표현" },
+      ],
+      wordOrder: "부정문에서 not의 위치에 주의하세요. 'I decided to not go'보다 'I decided not to go'가 표준입니다. 'I didn't decide to go'는 '가기로 결정하지 않았다'로 의미가 다릅니다.",
+    },
+    explanation: [
+      {
+        heading: "to부정사 = 앞으로 할 일",
+        body:
+          "to를 쓰는 동사들은 대부분 미래를 향합니다. 'I want to travel'(아직 안 감), 'I've decided to quit'(앞으로 그만둘 것), 'She promised to call'(앞으로 전화할 것). 반면 -ing를 쓰는 동사는 이미 하고 있거나 경험한 일과 관련된 경우가 많습니다: 'I enjoy traveling'(여행하면서 즐김), 'I finished cleaning'(이미 함). 이 '미래 vs 경험' 감각으로 모든 동사를 설명할 수는 없지만, 처음 보는 동사를 추측할 때 꽤 도움이 됩니다.",
+      },
+      {
+        heading: "자주 쓰는 to 동사들",
+        body:
+          "일상에서 가장 많이 쓰는 것: want, need, would like, hope, plan, decide, learn, try. 조금 더 수준 높은 것: manage to(간신히 해내다: 'I managed to finish on time'), afford to(~할 여유가 있다: 'I can't afford to buy a car'), refuse to(거절하다), offer to(해주겠다고 제안하다), agree to(동의하다), expect to(예상하다). manage to는 'succeed in -ing'와 뜻이 같지만 대화에서 훨씬 자주 쓰입니다.",
+      },
+      {
+        heading: "목적의 to: ~하기 위해서",
+        body:
+          "'~하기 위해서'를 for + 동사원형이나 for + -ing로 쓰는 실수가 매우 흔합니다. 'I went to the library for study.'(✗) 'I went to the library for studying.'(✗) → 'I went to the library to study.' 사람의 행동 목적은 to부정사로 씁니다. for 뒤에는 명사가 옵니다: 'I went to the library for a book.' 좀 더 격식 있게는 in order to를 씁니다: 'In order to improve, you need to practise.'",
+      },
+      {
+        heading: "동사 + 목적어 + to부정사",
+        body:
+          "want, ask, tell, advise, encourage, help 같은 동사는 '누구에게 ~하라고'를 말할 때 목적어 + to부정사 구조를 씁니다: 'My teacher encouraged me to read more.' 'I want you to be honest.' 한국어 식으로 'I want that you come.'(✗)이라고 쓰지 않도록 주의하세요. help는 to 없이도 씁니다: 'She helped me (to) study.' 이 구조를 익히면 조언이나 부탁을 훨씬 자연스럽게 전할 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "I've decided to learn Chinese.", ko: "중국어를 배우기로 결심했다.", note: "decide + to." },
+      { en: "I hope to study abroad next year.", ko: "내년에 유학 가기를 바란다.", note: "hope + to." },
+      { en: "She managed to pass the test.", ko: "그녀는 간신히 시험에 통과했다.", note: "manage to = 해내다." },
+      { en: "I can't afford to take a year off.", ko: "1년을 쉴 여유가 없다.", note: "afford + to." },
+      { en: "I went to Canada to improve my English.", ko: "영어를 늘리려고 캐나다에 갔다.", note: "목적의 to." },
+      { en: "My teacher encouraged me to keep a diary.", ko: "선생님은 내게 일기를 써 보라고 권하셨다.", note: "동사 + 목적어 + to." },
+    ],
+    mistakes: [
+      { wrong: "I decided learning French.", right: "I decided to learn French.", why: "decide 뒤에는 to." },
+      { wrong: "I went to the gym for exercise more.", right: "I went to the gym to exercise more.", why: "목적은 to + 동사원형." },
+      { wrong: "I want that you help me.", right: "I want you to help me.", why: "want + 목적어 + to." },
+      { wrong: "She promised not calling me late.", right: "She promised not to call me late.", why: "부정은 not to + 동사원형." },
+    ],
+    comparison: {
+      title: "to부정사 vs 동명사 (의미 감각)",
+      headers: ["to + 동사원형 (앞으로 할 일)", "-ing (이미 하고 있는 일)"],
+      rows: [
+        { a: "I want to learn guitar.", b: "I enjoy playing guitar." },
+        { a: "I decided to quit my job.", b: "I finished writing my report." },
+        { a: "I hope to see you soon.", b: "I miss seeing you every day." },
+      ],
+      summary: "목표·의도·결심은 to, 즐김·완료·회피·지속은 -ing가 오는 경우가 많습니다.",
+    },
+  },
+  {
+    id: "verbs-change-meaning",
+    level: "B1",
+    title: "stop, remember, try: -ing or to?",
+    titleKo: "의미가 바뀌는 동사 (stop / remember / forget / try)",
+    concept:
+      "몇몇 동사는 뒤에 -ing와 to를 모두 쓸 수 있지만 의미가 완전히 달라집니다. stop smoking은 '담배를 끊다', stop to smoke는 '담배를 피우려고 멈추다'입니다. remember locking the door는 '문을 잠근 것을 기억하다(과거)', remember to lock the door는 '문 잠그는 것을 잊지 않고 하다(미래)'입니다. 원리는 앞에서 배운 감각과 같습니다. -ing는 이미 일어난 일, to는 앞으로 할 일을 가리킵니다. 이 차이를 모르면 정반대의 뜻을 전할 수 있어 시험과 실제 대화 모두에서 중요합니다.",
+    structure: {
+      formulas: [
+        "stop + -ing = 하던 것을 그만두다 / stop + to = ~하려고 멈추다",
+        "remember / forget + -ing = (과거에) ~한 것을 기억하다 / 잊다",
+        "remember / forget + to = (앞으로) ~할 것을 기억하다 / 잊다",
+        "try + -ing = 시험 삼아 해 보다 / try + to = (어려운 것을) 하려고 애쓰다",
+      ],
+      parts: [
+        { label: "-ing", ko: "이미 했거나 하고 있던 일" },
+        { label: "to", ko: "앞으로 해야 할 일, 목적" },
+        { label: "try doing", ko: "해결책으로 한번 시도" },
+        { label: "try to do", ko: "어렵지만 노력" },
+      ],
+      wordOrder: "형태는 일반 동사 + -ing / to와 같습니다. 의미 차이는 시간의 방향으로 판단하세요: 동작이 동사보다 먼저 일어났으면 -ing, 나중에 일어날 일이면 to.",
+    },
+    explanation: [
+      {
+        heading: "stop: 그만두다 vs 멈춰서 ~하다",
+        body:
+          "'I stopped eating meat.'는 고기를 먹던 습관을 그만두었다는 뜻입니다. 'I stopped to eat.'는 하던 일(운전, 걷기 등)을 멈추고 무언가를 먹었다는 뜻입니다. 여기서 to는 목적('먹기 위해')을 나타냅니다. 'We stopped to take a photo.'(사진 찍으려고 멈췄다) 'Stop talking!'(그만 떠들어!) 한국어 화자가 '담배 끊었어'를 'I stopped to smoke.'라고 말하면 정반대로 '담배 피우려고 멈췄어'가 되니 주의하세요.",
+      },
+      {
+        heading: "remember / forget: 과거 vs 미래",
+        body:
+          "remember + -ing는 과거에 한 일을 지금 기억한다는 뜻입니다: 'I remember meeting her at a party.'(파티에서 그녀를 만났던 게 기억나) remember + to는 해야 할 일을 잊지 않고 한다는 뜻입니다: 'Remember to call your mum.'(엄마한테 전화하는 거 잊지 마) forget도 같습니다. 'I'll never forget seeing the ocean for the first time.'(처음 바다를 본 것을 잊지 못할 거야) 'I forgot to bring my umbrella.'(우산 가져오는 걸 잊었다) 일상에서는 remember to, forget to가 훨씬 자주 쓰입니다.",
+      },
+      {
+        heading: "try: 시험 삼아 vs 애써서",
+        body:
+          "try + to는 어려운 일을 하려고 노력한다는 뜻으로, 성공했는지는 불확실합니다: 'I tried to open the window, but it was stuck.'(열려고 했는데 안 열렸다) try + -ing는 문제를 해결하기 위해 한 가지 방법을 시험 삼아 해 본다는 뜻입니다: 'If you can't sleep, try drinking warm milk.'(따뜻한 우유를 한번 마셔 봐) 조언할 때는 try + -ing가 자연스럽고, 노력을 말할 때는 try to가 자연스럽습니다.",
+      },
+      {
+        heading: "의미가 거의 같은 동사도 있다",
+        body:
+          "like, love, hate, prefer, start, begin, continue는 -ing와 to를 모두 쓰며 의미 차이가 거의 없습니다: 'It started raining. = It started to rain.' 'I like cooking. = I like to cook.' (미국 영어에서는 like to가 조금 더 흔합니다.) 그러니 '의미가 바뀌는 동사'로 꼭 외워야 할 것은 stop, remember, forget, try, regret 정도입니다. 이 다섯 개만 확실히 구별해도 대부분의 상황에서 정확하게 말할 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "I stopped eating sugar last year.", ko: "작년에 설탕을 끊었다.", note: "stop + -ing = 그만두다." },
+      { en: "We stopped to buy some water.", ko: "우리는 물을 사려고 멈췄다.", note: "stop + to = ~하려고 멈추다." },
+      { en: "I remember meeting him in Busan.", ko: "부산에서 그를 만났던 게 기억난다.", note: "과거의 기억." },
+      { en: "Remember to lock the door.", ko: "문 잠그는 거 잊지 마.", note: "앞으로 할 일." },
+      { en: "I forgot to send the email.", ko: "이메일 보내는 걸 잊었다.", note: "해야 할 일을 잊음." },
+      { en: "Try turning it off and on again.", ko: "껐다가 다시 켜 봐.", note: "try + -ing = 시험 삼아." },
+    ],
+    mistakes: [
+      { wrong: "I stopped to smoke two years ago. (끊었다는 뜻으로)", right: "I stopped smoking two years ago.", why: "끊다 = stop + -ing." },
+      { wrong: "Don't forget calling me tomorrow.", right: "Don't forget to call me tomorrow.", why: "앞으로 할 일은 forget to." },
+      { wrong: "I remember to visit this place as a child.", right: "I remember visiting this place as a child.", why: "과거의 기억은 remember + -ing." },
+      { wrong: "If you have a headache, try to drink more water. (해결책 제안)", right: "If you have a headache, try drinking more water.", why: "시험 삼아 해 보라는 조언은 try + -ing." },
+    ],
+    comparison: {
+      title: "-ing vs to: 의미가 바뀌는 동사",
+      headers: ["+ -ing", "+ to"],
+      rows: [
+        { a: "stop smoking (끊다)", b: "stop to smoke (피우려고 멈추다)" },
+        { a: "remember meeting (만난 걸 기억)", b: "remember to meet (만나는 걸 잊지 않다)" },
+        { a: "try drinking tea (시험 삼아 마셔 보다)", b: "try to drink less (덜 마시려고 애쓰다)" },
+      ],
+      summary: "동작이 이미 일어났으면 -ing, 앞으로 할 일이나 목적이면 to입니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

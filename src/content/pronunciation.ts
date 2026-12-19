@@ -1253,6 +1253,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "We'd go swimming.", ipa: "/wiːd ɡoʊ ˈswɪmɪŋ/", ko: "우리는 수영하러 가곤 했다" },
     ],
   },
+  {
+    id: "to-weak",
+    level: "B1",
+    title: "Weak to /tə/",
+    titleKo: "to의 약형 [터]",
+    sounds: [
+      { symbol: "/tə/", label: "자음 앞의 to: [터] (want to go)" },
+      { symbol: "/tu/", label: "모음 앞의 to: 짧은 [투] (to eat)" },
+      { symbol: "/tuː/", label: "강형: 문장 끝이나 강조할 때만 (I want to.)" },
+      { symbol: "/ɾ/", label: "미국식: 모음 사이 t가 [ㄹ]처럼 (got to → [가러])" },
+    ],
+    mouth:
+      "약형 /tə/는 혀끝을 윗잇몸에 가볍게 댔다가 떼면서, 입을 거의 벌리지 않고 힘을 뺀 /ə/ 소리를 냅니다. 입술을 둥글게 내밀어 [투]라고 하지 않는 것이 핵심입니다. 앞 단어와 붙여서 한 덩어리로 말합니다: decided to → [디사이디터], need to → [니터]. 같은 t가 연달아 오면 한 번만 소리 냅니다: want to → [원터] (미국 구어에서는 wanna).",
+    voicing: "to의 t는 무성음입니다. 미국 영어에서 모음 사이에 오면 유성음처럼 약해져 [ㄹ]에 가깝게 들립니다: going to → [고잉터/고너], got to → [가러]. 영국 영어에서는 t가 더 분명하게 들립니다.",
+    koreanDifficulty:
+      "한국어 화자는 to를 항상 [투]로 또박또박 발음해서 문장이 끊기고 to에 강세가 가는 것처럼 들립니다. 'I decided TO learn'처럼 말하면 원어민에게는 어색한 리듬입니다. 또 듣기에서는 약형 [터]가 앞 단어에 묻혀서 'I decided learn'처럼 to를 못 듣고, 결국 쓰기에서도 to를 빠뜨리는 실수로 이어집니다. 동명사 -ing의 /ŋ/ 끝소리를 [잉그]로 늘이는 것도 흔한 실수입니다.",
+    stress: "to는 기능어라 강세가 없습니다. 강세는 앞뒤 내용어에: I deCIDED to LEARN CHInese. 단, 문장 끝에 동사 없이 to만 남으면 강형 /tuː/: 'Do you want to come?' 'I'd love to.'",
+    linking: "want_to → [원터], need_to → [니터], try_to → [트라이터], decided_to → [디사이디터], hope_to → [호프터], have_to → [해프터].",
+    intonation: "목표나 계획을 말하는 문장은 마지막 내용어에서 내립니다: I hope to study aBROAD ↘. 질문 Do you want to COME? ↗은 끝을 올립니다.",
+    examples: [
+      { word: "want to", ipa: "/ˈwɑːntə/", ko: "~하고 싶다 [원터]" },
+      { word: "need to", ipa: "/ˈniːtə/", ko: "~해야 한다 [니터]" },
+      { word: "decided to", ipa: "/dɪˈsaɪdɪd tə/", ko: "~하기로 결심했다" },
+      { word: "hope to", ipa: "/ˈhoʊp tə/", ko: "~하기를 바라다" },
+      { word: "try to", ipa: "/ˈtraɪ tə/", ko: "~하려고 애쓰다" },
+      { word: "to eat", ipa: "/tu ˈiːt/", ko: "모음 앞의 짧은 [투]" },
+      { word: "I'd love to.", ipa: "/aɪd ˈlʌv tuː/", ko: "그러고 싶어 (강형)" },
+      { word: "I want to learn Chinese.", ipa: "/aɪ ˈwɑːntə ˈlɜːrn tʃaɪˈniːz/", ko: "중국어를 배우고 싶다" },
+      { word: "I managed to finish.", ipa: "/aɪ ˈmænɪdʒd tə ˈfɪnɪʃ/", ko: "간신히 끝냈다" },
+      { word: "Remember to call me.", ipa: "/rɪˈmembər tə ˈkɔːl mi/", ko: "나한테 전화하는 거 잊지 마" },
+      { word: "I enjoy reading.", ipa: "/aɪ ɪnˈdʒɔɪ ˈriːdɪŋ/", ko: "독서를 즐긴다 (-ing의 /ŋ/)" },
+      { word: "I'm planning to go.", ipa: "/aɪm ˈplænɪŋ tə ˈɡoʊ/", ko: "갈 계획이다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
