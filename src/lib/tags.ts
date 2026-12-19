@@ -63,6 +63,7 @@ const LABELS: Record<string, string> = {
   "pron:emotional-intonation": "감정 억양",
   "pron:contracted-had": "had 축약",
   "pron:would-have-weak": "would have 약형",
+  "pron:formal-rhythm": "격식체 리듬",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

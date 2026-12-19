@@ -6036,5 +6036,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "by a chance ✗ → by chance.",
     usage: "by any chance = 혹시 (정중한 질문).",
   },
+  {
+    id: "allegedly", word: "allegedly", ko: "주장(혐의)에 따르면", ipa: "/əˈledʒɪdli/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The minister allegedly accepted bribes.", ko: "그 장관은 뇌물을 받은 혐의를 받고 있다." },
+      { en: "He was allegedly seen near the bank that night.", ko: "그는 그날 밤 은행 근처에서 목격되었다고 한다." },
+    ],
+    synonyms: ["supposedly", "reportedly"], antonyms: ["definitely", "certainly"], collocations: ["allegedly involved", "allegedly stole"],
+    mistake: "[얼레지들리]. 사실로 증명되지 않은 주장에 씁니다.",
+    usage: "명사 allegation = 혐의, 주장. 동사 allege.",
+  },
+  {
+    id: "reportedly", word: "reportedly", ko: "보도에 따르면, 전해진 바로는", ipa: "/rɪˈpɔːrtɪdli/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The singer is reportedly planning a world tour.", ko: "보도에 따르면 그 가수는 월드 투어를 계획하고 있다." },
+      { en: "The company has reportedly lost millions.", ko: "그 회사는 수백만 달러를 잃은 것으로 전해진다." },
+    ],
+    synonyms: ["allegedly", "apparently"], antonyms: ["officially"], collocations: ["reportedly planning", "reportedly worth"],
+    mistake: "report(보도하다) + -ed + -ly.",
+    usage: "뉴스에서 출처가 확인되지 않은 정보를 전할 때.",
+  },
+  {
+    id: "claim", word: "claim", ko: "주장하다; 주장", ipa: "/kleɪm/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "He claims that he was at home all evening.", ko: "그는 저녁 내내 집에 있었다고 주장한다." },
+      { en: "There is no evidence to support her claim.", ko: "그녀의 주장을 뒷받침할 증거가 없다." },
+    ],
+    synonyms: ["state", "assert", "allege"], antonyms: ["deny"], collocations: ["claim that", "claim to be", "make a claim", "support a claim"],
+    mistake: "한국어의 '클레임(불만)'과 다릅니다. 불만은 complaint.",
+    usage: "claim to be + 명사 = ~라고 자칭하다.",
+  },
+  {
+    id: "source", word: "source", ko: "출처, 정보원", ipa: "/sɔːrs/", pos: "noun", level: "B2",
+    examples: [
+      { en: "According to a reliable source, the deal is almost done.", ko: "믿을 만한 소식통에 따르면 거래가 거의 성사되었다." },
+      { en: "Always check your sources.", ko: "항상 출처를 확인해라." },
+    ],
+    synonyms: ["origin", "informant"], antonyms: [], collocations: ["a reliable source", "an anonymous source", "sources say", "the source of"],
+    mistake: "sauce(소스)와 철자·뜻이 다릅니다.",
+    usage: "sources close to … = ~와 가까운 소식통.",
+  },
+  {
+    id: "spokesperson", word: "spokesperson", ko: "대변인", ipa: "/ˈspoʊkspɜːrsən/", pos: "noun", level: "B2",
+    examples: [
+      { en: "A police spokesperson said the investigation was continuing.", ko: "경찰 대변인은 수사가 계속되고 있다고 말했다." },
+      { en: "The company's spokesperson refused to comment.", ko: "회사 대변인은 논평을 거부했다." },
+    ],
+    synonyms: ["representative", "spokesman / spokeswoman"], antonyms: [], collocations: ["a government spokesperson", "a spokesperson for"],
+    mistake: "spokesman / spokeswoman 대신 성별 중립적인 spokesperson을 많이 씁니다.",
+    usage: "refuse to comment / decline to comment = 논평을 거부하다.",
+  },
+  {
+    id: "according-to", word: "according to", ko: "~에 따르면", ipa: "/əˈkɔːrdɪŋ tu/", pos: "preposition", level: "B2",
+    examples: [
+      { en: "According to the weather forecast, it will snow tomorrow.", ko: "일기 예보에 따르면 내일 눈이 온다." },
+      { en: "According to police, the man was driving too fast.", ko: "경찰에 따르면 그 남자는 과속하고 있었다." },
+    ],
+    synonyms: ["as reported by", "in the words of"], antonyms: [], collocations: ["according to experts", "according to a study", "according to plan"],
+    mistake: "according to me ✗ → in my opinion. 자기 의견에는 쓰지 않습니다.",
+    usage: "according to plan = 계획대로.",
+  },
+  {
+    id: "repair", word: "repair", ko: "수리하다; 수리", ipa: "/rɪˈper/", pos: "verb / noun", level: "B2",
+    examples: [
+      { en: "I had my laptop repaired last week.", ko: "지난주에 노트북을 수리받았다." },
+      { en: "The road is closed for repairs.", ko: "그 도로는 보수 공사로 폐쇄되었다." },
+    ],
+    synonyms: ["fix", "mend"], antonyms: ["break", "damage"], collocations: ["have sth repaired", "beyond repair", "closed for repairs"],
+    mistake: "fix보다 조금 더 격식 있는 단어.",
+    usage: "beyond repair = 고칠 수 없을 정도로.",
+  },
+  {
+    id: "install", word: "install", ko: "설치하다", ipa: "/ɪnˈstɔːl/", pos: "verb", level: "B2",
+    examples: [
+      { en: "We're having a new boiler installed.", ko: "새 보일러를 설치할 예정이다." },
+      { en: "Install the latest update before you restart.", ko: "재시작하기 전에 최신 업데이트를 설치하세요." },
+    ],
+    synonyms: ["put in", "set up"], antonyms: ["remove", "uninstall"], collocations: ["install software", "have sth installed", "installation"],
+    mistake: "뒤 강세 [인스톨].",
+    usage: "명사 installation = 설치, 설치 미술.",
+  },
+  {
+    id: "deliver", word: "deliver", ko: "배달하다", ipa: "/dɪˈlɪvər/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Can you have the sofa delivered on Saturday?", ko: "소파를 토요일에 배달받을 수 있나요?" },
+      { en: "The parcel was delivered to the wrong address.", ko: "택배가 잘못된 주소로 배달되었다." },
+    ],
+    synonyms: ["bring", "drop off"], antonyms: ["collect", "pick up"], collocations: ["deliver a parcel", "free delivery", "deliver a speech"],
+    mistake: "명사는 delivery. deliver a speech = 연설하다.",
+    usage: "have sth delivered = 배달시키다.",
+  },
+  {
+    id: "plumber", word: "plumber", ko: "배관공", ipa: "/ˈplʌmər/", pos: "noun", level: "B2",
+    examples: [
+      { en: "We called a plumber to fix the leaking pipe.", ko: "새는 파이프를 고치려고 배관공을 불렀다." },
+      { en: "Good plumbers are hard to find.", ko: "좋은 배관공은 찾기 어렵다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["call a plumber", "an emergency plumber"],
+    mistake: "b는 묵음 [플러머r].",
+    usage: "plumbing = 배관 (시설).",
+  },
+  {
+    id: "mechanic", word: "mechanic", ko: "정비사", ipa: "/məˈkænɪk/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The mechanic said the brakes needed replacing.", ko: "정비사가 브레이크를 교체해야 한다고 했다." },
+      { en: "I take my car to the same mechanic every year.", ko: "나는 매년 같은 정비사에게 차를 맡긴다." },
+    ],
+    synonyms: ["technician"], antonyms: [], collocations: ["a car mechanic", "take sth to a mechanic"],
+    mistake: "ch는 [k] 소리: [머캐닉].",
+    usage: "mechanical = 기계적인.",
+  },
+  {
+    id: "dry-cleaner", word: "dry cleaner's", ko: "세탁소", ipa: "/ˌdraɪ ˈkliːnərz/", pos: "noun", level: "B2",
+    examples: [
+      { en: "I need to take my suit to the dry cleaner's.", ko: "양복을 세탁소에 맡겨야 한다." },
+      { en: "I'm having my coat dry-cleaned.", ko: "코트를 드라이클리닝 맡겼다." },
+    ],
+    synonyms: ["laundry"], antonyms: [], collocations: ["take sth to the dry cleaner's", "have sth dry-cleaned"],
+    mistake: "가게 이름은 's를 붙여 the dry cleaner's.",
+    usage: "the hairdresser's, the dentist's처럼 's = 가게/장소.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

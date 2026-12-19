@@ -1661,6 +1661,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I'd have come.", ipa: "/aɪd əv ˈkʌm/", ko: "나라면 왔을 거야. (I would have)" },
     ],
   },
+  {
+    id: "formal-rhythm",
+    level: "B2",
+    title: "Formal sentence rhythm",
+    titleKo: "격식체 리듬 (뉴스·보도 문장 읽기)",
+    sounds: [
+      { symbol: "/ɪt ɪz ˈsed ðət/", label: "it is SAID that: it, is, that은 약하게" },
+      { symbol: "/tə bi/", label: "to be [터비]: 수동 부정사의 약형" },
+      { symbol: "/tə həv bɪn/", label: "to have been [터허빈]: 세 단어가 한 덩어리" },
+      { symbol: "/bɪn/", label: "been은 약형 [빈], 강형 [빈ː]" },
+    ],
+    mouth:
+      "격식 있는 긴 문장은 의미 단위(chunk)로 나누어 읽습니다. 'The suspect | is believed | to have left the country | last night.' 각 덩어리 안에서 기능어(is, to, have, been, the)는 짧고 약하게, 내용어(suspect, believed, left, country)는 길고 분명하게 말합니다. 입을 크게 움직이는 것은 강세 음절뿐이고, 약형은 입을 거의 벌리지 않고 /ə/로 빠르게 지나갑니다.",
+    voicing: "to have been → /tə həv bɪn/ → 빠르면 /təv bɪn/ [터브빈]. is said → /ɪz ˈsed/ [이즈세드]: z와 s가 이어지며 z가 약해집니다. was reported → [워즈리포r티드].",
+    koreanDifficulty:
+      "한국어 화자는 긴 격식 문장을 읽을 때 모든 단어를 같은 길이로 읽어서 로봇처럼 들리거나, 어디서 끊어야 할지 몰라 의미 단위를 깨뜨립니다. 예를 들어 'is believed to' 중간에서 끊으면 듣는 사람이 구조를 이해하기 어렵습니다. 또 to have been을 [투 해브 빈]처럼 또박또박 말하면 문장이 늘어지고 강세가 흐려집니다. 영어는 강세 박자 언어(stress-timed)이므로 강세 사이의 시간을 비슷하게 유지하는 연습이 필요합니다.",
+    stress: "내용어에 강세: the SUSpect is beLIEVED to have LEFT the COUNtry. 숫자와 새로운 정보는 특히 강하게: over FIFty THOUsand PEOple are ESTimated to have atTENDed.",
+    linking: "is_expected → [이직스펙티드], to_have_been → [터브빈], it_is_said → [이티즈세드], has_been_arrested → [해즈빈어레스티드].",
+    intonation: "뉴스 문장은 의미 단위마다 살짝 올리고(↗) 문장 끝에서 확실히 내립니다(↘): The president ↗ | is expected to resign ↗ | later today ↘. 단위 사이에 짧은 쉼을 둡니다.",
+    examples: [
+      { word: "It is said that …", ipa: "/ɪt ɪz ˈsed ðət/", ko: "~라고 한다" },
+      { word: "is believed to be", ipa: "/ɪz bɪˈliːvd tə bi/", ko: "~인 것으로 여겨진다" },
+      { word: "is thought to have left", ipa: "/ɪz ˈθɔːt tə həv ˈleft/", ko: "떠난 것으로 생각된다" },
+      { word: "to have been built", ipa: "/tə həv bɪn ˈbɪlt/", ko: "지어진 것 (완료 수동)" },
+      { word: "is expected to resign", ipa: "/ɪz ɪkˈspektɪd tə rɪˈzaɪn/", ko: "사임할 것으로 예상된다" },
+      { word: "was reported", ipa: "/wəz rɪˈpɔːrtɪd/", ko: "보도되었다" },
+      { word: "has been arrested", ipa: "/həz bɪn əˈrestɪd/", ko: "체포되었다" },
+      { word: "are estimated", ipa: "/ər ˈestɪmeɪtɪd/", ko: "추정된다" },
+      { word: "allegedly", ipa: "/əˈledʒɪdli/", ko: "주장된 바에 따르면" },
+      { word: "reportedly", ipa: "/rɪˈpɔːrtɪdli/", ko: "보도에 따르면" },
+      { word: "according to", ipa: "/əˈkɔːrdɪŋ tu/", ko: "~에 따르면" },
+      { word: "I had it repaired.", ipa: "/aɪ ˈhæd ɪt rɪˈperd/", ko: "그것을 수리받았다." },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

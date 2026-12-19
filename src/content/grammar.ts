@@ -7502,6 +7502,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "감정은 wish / if only, 진지한 후회는 regret, 판단은 should have로 말합니다.",
     },
   },
+  {
+    id: "impersonal-passives",
+    level: "B2",
+    title: "Impersonal passives",
+    titleKo: "비인칭 수동태 (It is said that …, He is believed to …)",
+    concept:
+      "뉴스나 보고서에서는 정보의 출처가 분명하지 않거나, 말하는 사람이 사실이라고 확신하지 못할 때 비인칭 수동태를 씁니다. 'It is said that …'(~라고 한다), 'It is believed that …'(~라고 여겨진다), 'He is thought to be …'(그는 ~인 것으로 생각된다) 같은 표현입니다. 이렇게 말하면 누가 그렇게 말했는지 밝히지 않고, 정보와 거리를 둘 수 있어서 객관적이고 격식 있게 들립니다. 형태는 두 가지입니다. 첫째, It + be + p.p. + that절. 둘째, 주어 + be + p.p. + to 부정사. 두 번째 형태에서 과거의 일을 말할 때는 to have + p.p.를 씁니다: 'The thief is believed to have escaped through the window.' 한국어의 '~라고 한다', '~로 알려져 있다', '~로 추정된다'에 해당하며, 신문 기사와 학술 글을 읽고 쓰는 데 필수적인 B2 문법입니다.",
+    structure: {
+      formulas: [
+        "It + is/was + said/believed/thought/reported/expected + that + 절",
+        "주어 + is/was + said/believed/thought + to + 동사원형 (현재·미래)",
+        "주어 + is/was + said/believed/thought + to be + -ing (진행 중)",
+        "주어 + is/was + said/believed/thought + to have + p.p. (더 과거)",
+      ],
+      parts: [
+        { label: "It is said that", ko: "~라고 한다 (가장 일반적)" },
+        { label: "is believed / thought", ko: "~라고 여겨진다" },
+        { label: "is reported / alleged", ko: "~라고 보도된다 / 혐의를 받는다" },
+        { label: "to have + p.p.", ko: "보도 시점보다 이전의 일" },
+      ],
+      wordOrder: "시제는 두 단계로 확인합니다: 말하는 시점(is/was) + 사건의 시점(to + 원형 / to have + p.p.). 'He is said to have been a spy.'(지금 그렇게 말해지는데, 과거에 스파이였다)",
+    },
+    explanation: [
+      {
+        heading: "It is said that …",
+        body:
+          "가장 쉬운 형태는 It + 수동태 + that절입니다. 'It is said that the castle is haunted.'(그 성에 유령이 나온다고 한다) 'It is expected that prices will rise.' 'It was reported that three people had been injured.' 능동태로 바꾸면 'People say that …', 'Experts expect that …'이 됩니다. 비인칭 수동태는 people, experts, they 같은 막연한 주어를 숨기고 정보 자체에 초점을 둡니다.",
+      },
+      {
+        heading: "주어 + be said to …",
+        body:
+          "사람이나 사물을 주어로 시작할 수도 있습니다. 'The castle is said to be haunted.' 'The president is expected to resign.' 'She is thought to be the richest woman in Asia.' 이 형태는 뉴스 헤드라인과 기사에서 매우 자주 쓰입니다. 지금 진행 중인 일은 to be + -ing: 'The minister is believed to be considering the plan.'",
+      },
+      {
+        heading: "과거의 일: to have + p.p.",
+        body:
+          "보도하는 시점보다 사건이 먼저 일어났다면 to have + 과거분사를 씁니다. 'The robbers are thought to have left the country.'(지금 그렇게 생각되는데, 이미 떠났다) 'The painting is believed to have been stolen in 1990.'(수동의 완료형) 반면 'The robbers are thought to leave tomorrow.'는 미래의 계획입니다. 시점을 정확히 나누는 것이 핵심입니다.",
+      },
+      {
+        heading: "어떤 동사와 쓸까",
+        body:
+          "비인칭 수동태와 자주 쓰는 동사: say, believe, think, report, expect, know, consider, allege, claim, estimate, understand. 'He is known to be generous.' 'Over 1,000 people are estimated to have attended.' 'The suspect is alleged to have stolen £2 million.' 단, suggest나 propose는 이 형태로 쓰지 않습니다. 또 말하는 사람의 의견을 분명히 밝히고 싶을 때는 비인칭 수동태 대신 'I believe …'를 쓰세요.",
+      },
+    ],
+    examples: [
+      { en: "It is said that the old house is haunted.", ko: "그 오래된 집에는 유령이 나온다고 한다.", note: "It + 수동 + that." },
+      { en: "The castle is said to be over 800 years old.", ko: "그 성은 800년이 넘은 것으로 알려져 있다.", note: "주어 + be said to." },
+      { en: "It is expected that the new law will be passed next month.", ko: "새 법은 다음 달에 통과될 것으로 예상된다.", note: "미래." },
+      { en: "The president is expected to announce the decision today.", ko: "대통령은 오늘 결정을 발표할 것으로 예상된다.", note: "to + 원형." },
+      { en: "The thieves are believed to have escaped through the roof.", ko: "도둑들은 지붕을 통해 달아난 것으로 여겨진다.", note: "to have + p.p." },
+      { en: "Around 50,000 people are estimated to have attended the concert.", ko: "약 5만 명이 콘서트에 참석한 것으로 추정된다.", note: "estimate." },
+    ],
+    mistakes: [
+      { wrong: "It is said the castle to be haunted.", right: "It is said that the castle is haunted. / The castle is said to be haunted.", why: "두 형태를 섞지 마세요." },
+      { wrong: "He is believed to steal the money last year.", right: "He is believed to have stolen the money last year.", why: "과거의 일 → to have + p.p." },
+      { wrong: "It says that prices will rise. (보도 문장으로)", right: "It is said that prices will rise.", why: "비인칭 수동태는 is said." },
+      { wrong: "She is thought that she is a genius.", right: "She is thought to be a genius. / It is thought that she is a genius.", why: "주어 + be thought + to 부정사." },
+    ],
+    comparison: {
+      title: "같은 정보, 세 가지 방법",
+      headers: ["형태", "예시"],
+      rows: [
+        { a: "능동 (people)", b: "People believe that he left the country." },
+        { a: "It + 수동 + that", b: "It is believed that he left the country." },
+        { a: "주어 + 수동 + to have p.p.", b: "He is believed to have left the country." },
+      ],
+      summary: "출처를 밝히지 않고 객관적으로 전달할 때 It is said that … / 주어 + is said to …를 씁니다.",
+    },
+  },
+  {
+    id: "have-something-done",
+    level: "B2",
+    title: "have / get something done",
+    titleKo: "have / get + 목적어 + 과거분사 (남에게 시키다, 당하다)",
+    concept:
+      "have / get + 목적어 + 과거분사는 내가 직접 하지 않고 다른 사람(주로 전문가)에게 맡겨서 어떤 일을 하게 할 때 씁니다. 'I had my hair cut.'은 '내가 직접 머리를 잘랐다'가 아니라 '미용실에서 머리를 잘랐다'는 뜻입니다. 한국어로는 '머리를 잘랐다', '차를 고쳤다', '집에 페인트칠을 했다'처럼 내가 한 것처럼 말하지만, 영어에서 'I cut my hair'라고 하면 정말 스스로 잘랐다는 뜻이 되어 오해가 생깁니다. 그래서 서비스를 이용한 경우에는 반드시 have / get something done을 써야 합니다. 또한 이 구조는 원하지 않는 나쁜 일을 당했을 때도 씁니다: 'I had my wallet stolen.'(지갑을 도둑맞았다) get은 have보다 구어적이고 조금 더 '노력해서 해냈다'는 느낌이 있습니다.",
+    structure: {
+      formulas: [
+        "have + 목적어 + p.p. (I had my car repaired.)",
+        "get + 목적어 + p.p. (구어: I got my car repaired.)",
+        "모든 시제 가능: I'm having my kitchen painted. / I'll get it fixed.",
+        "나쁜 경험: have + 목적어 + p.p. (She had her phone stolen.)",
+      ],
+      parts: [
+        { label: "have / get", ko: "시제에 따라 변화 (had, am having, will get …)" },
+        { label: "목적어", ko: "서비스를 받는 대상 (my hair, the car …)" },
+        { label: "과거분사", ko: "그 대상에게 행해지는 일 (cut, repaired …)" },
+        { label: "by + 사람", ko: "누가 했는지 (필요할 때만)" },
+      ],
+      wordOrder: "목적어가 과거분사보다 먼저 옵니다: I had my hair cut. (O) / I had cut my hair. (X: 과거완료, 직접 자른 것)",
+    },
+    explanation: [
+      {
+        heading: "서비스를 이용할 때",
+        body:
+          "미용실, 수리점, 세탁소 등 전문가의 서비스를 이용할 때 씁니다. 'I need to have my eyes tested.'(시력 검사를 받아야 한다) 'We're having our kitchen redecorated.' 'Where do you get your nails done?' 'You should get your car serviced before the trip.' 누가 했는지 밝히려면 by를 씁니다: 'I had my portrait painted by a famous artist.'",
+      },
+      {
+        heading: "원하지 않는 일을 당했을 때",
+        body:
+          "같은 구조로 나쁜 경험을 말할 수 있습니다. 'He had his car broken into last night.'(지난밤 차가 털렸다) 'I had my bag stolen on the subway.' 'She had her flight cancelled.' 이때 주어는 일을 시킨 사람이 아니라 피해를 입은 사람입니다. 수동태 'My bag was stolen.'과 뜻은 비슷하지만, have something done은 피해자인 '나'를 주어로 해서 개인적인 경험을 강조합니다.",
+      },
+      {
+        heading: "have와 get의 차이",
+        body:
+          "대부분의 경우 have와 get은 바꿔 쓸 수 있습니다. get은 더 구어적입니다: 'I need to get my hair cut.' 또 get은 '해내다, 끝내다'는 느낌으로도 씁니다: 'Let's get this job done.'(이 일을 끝내자) 'I finally got my visa approved.' 격식 있는 글에서는 have를 쓰는 것이 안전합니다.",
+      },
+      {
+        heading: "시제와 형태",
+        body:
+          "have / get이 시제를 나타내고, 과거분사는 변하지 않습니다. 'I have my hair cut every month.'(습관) 'I'm having my hair cut tomorrow.'(예정) 'I've just had my hair cut.'(방금) 'I'm going to get my phone repaired.' 'You need to have it checked.' 의문문은 have를 일반동사로 취급해서 do를 씁니다: 'Where did you have your hair cut?' 'Have you had your eyes tested recently?'",
+      },
+    ],
+    examples: [
+      { en: "I had my hair cut yesterday.", ko: "어제 머리를 잘랐다. (미용실에서)", note: "서비스." },
+      { en: "We're having solar panels installed next week.", ko: "다음 주에 태양광 패널을 설치한다.", note: "예정." },
+      { en: "You should get your eyes tested.", ko: "시력 검사를 받아 보는 게 좋겠어.", note: "get = 구어." },
+      { en: "She had her bag stolen on the train.", ko: "그녀는 기차에서 가방을 도둑맞았다.", note: "나쁜 경험." },
+      { en: "Where did you get your nails done?", ko: "네일 어디서 했어?", note: "의문문." },
+      { en: "I need to have this document translated by Friday.", ko: "이 서류를 금요일까지 번역받아야 한다.", note: "need to." },
+    ],
+    mistakes: [
+      { wrong: "I cut my hair yesterday. (미용실에서 잘랐다는 뜻으로)", right: "I had my hair cut yesterday.", why: "직접 자른 것이 아니면 have something done." },
+      { wrong: "I had repaired my car.", right: "I had my car repaired.", why: "목적어가 과거분사 앞." },
+      { wrong: "I'm going to have my car repair.", right: "I'm going to have my car repaired.", why: "과거분사가 필요합니다." },
+      { wrong: "Where did you had your hair cut?", right: "Where did you have your hair cut?", why: "did 뒤에는 원형 have." },
+    ],
+    comparison: {
+      title: "직접 vs 남에게",
+      headers: ["문장", "뜻"],
+      rows: [
+        { a: "I cut my hair.", b: "내가 직접 잘랐다" },
+        { a: "I had my hair cut.", b: "미용사가 잘라 주었다" },
+        { a: "I had my phone stolen.", b: "휴대폰을 도둑맞았다" },
+      ],
+      summary: "전문가에게 맡기거나 피해를 당했을 때 have / get + 목적어 + 과거분사를 씁니다.",
+    },
+  },
+  {
+    id: "passive-infinitives-gerunds",
+    level: "B2",
+    title: "Passive infinitives and gerunds",
+    titleKo: "수동 부정사·수동 동명사 (to be done, being done)",
+    concept:
+      "to 부정사와 동명사(-ing)에도 수동형이 있습니다. 수동 부정사는 to be + 과거분사, 수동 동명사는 being + 과거분사입니다. 'I want to be told the truth.'(진실을 듣고 싶다 = 누군가 나에게 말해 주기를 원한다) 'I hate being interrupted.'(말이 끊기는 게 싫다 = 누군가 내 말을 끊는 것) 주어가 동작을 하는 것이 아니라 동작을 '받는' 입장일 때 씁니다. 한국어로는 '~받다', '~당하다', '~되다'로 옮겨집니다. 앞에 오는 동사가 to 부정사를 취하는지(want, expect, need, hope, would like) 동명사를 취하는지(enjoy, hate, avoid, remember, mind) 먼저 확인한 다음, 능동인지 수동인지 판단하면 됩니다. 이 형태는 자기소개서, 업무 이메일, 뉴스에서 자주 쓰이며, B2 수준의 자연스러운 문장을 만드는 데 꼭 필요합니다.",
+    structure: {
+      formulas: [
+        "수동 부정사: to be + p.p. (I need to be told. / The report has to be finished today.)",
+        "수동 동명사: being + p.p. (I don't like being photographed.)",
+        "완료 수동 부정사: to have been + p.p. (He is said to have been arrested.)",
+        "조동사 + be + p.p. (It must be done. / It can be fixed.)",
+      ],
+      parts: [
+        { label: "to be + p.p.", ko: "want, expect, hope, need, would like, ask … 뒤" },
+        { label: "being + p.p.", ko: "enjoy, hate, avoid, mind, remember, 전치사 뒤" },
+        { label: "need + -ing", ko: "영국 구어: The car needs washing (= needs to be washed)" },
+        { label: "주어", ko: "동작을 받는 쪽" },
+      ],
+      wordOrder: "전치사 뒤에는 항상 동명사: She's afraid of being left alone. / He left without being seen.",
+    },
+    explanation: [
+      {
+        heading: "to be + 과거분사",
+        body:
+          "to 부정사를 취하는 동사 뒤에서 주어가 동작을 받을 때 씁니다. 'Everyone wants to be loved.'(사랑받기를 원한다) 'The new hospital is expected to be opened next year.' 'I'd like to be informed of any changes.' 'This medicine needs to be kept in the fridge.' 능동과 비교해 보세요: 'I want to tell him.'(내가 말한다) vs 'I want to be told.'(누군가 나에게 말한다)",
+      },
+      {
+        heading: "being + 과거분사",
+        body:
+          "동명사를 취하는 동사나 전치사 뒤에서 수동의 뜻일 때 씁니다. 'I hate being kept waiting.'(기다리게 되는 게 싫다) 'She enjoys being praised.' 'He avoided being seen by the press.' 'I'm tired of being treated like a child.' 'After being questioned for hours, he was released.' 특히 감정을 나타내는 동사(love, hate, can't stand, don't mind)와 함께 자주 쓰입니다.",
+      },
+      {
+        heading: "need + -ing (영국식)",
+        body:
+          "영국 영어에서는 사물이 주어일 때 need + -ing가 수동의 뜻을 가집니다. 'The windows need cleaning.' = 'The windows need to be cleaned.' 'My shoes need repairing.' 이 형태는 수동 부정사와 뜻이 같으므로 둘 다 알아 두면 좋습니다. 단, need being cleaned는 틀린 형태입니다.",
+      },
+      {
+        heading: "완료 수동 부정사",
+        body:
+          "앞 단원에서 배운 비인칭 수동태와 함께 쓰는 to have been + p.p.는 과거에 동작을 받았던 일을 나타냅니다. 'The bridge is believed to have been built by the Romans.' 'He was lucky to have been chosen.' 'The documents seem to have been destroyed.' 문장이 길어 보이지만 구조는 '시점(is believed) + 이전의 수동(to have been built)'입니다.",
+      },
+    ],
+    examples: [
+      { en: "I don't want to be disturbed while I'm working.", ko: "일하는 동안 방해받고 싶지 않다.", note: "want + to be p.p." },
+      { en: "This form needs to be signed by your manager.", ko: "이 양식은 매니저의 서명을 받아야 한다.", note: "need + to be p.p." },
+      { en: "Nobody likes being criticised in public.", ko: "사람들 앞에서 비판받는 걸 좋아하는 사람은 없다.", note: "like + being p.p." },
+      { en: "She's afraid of being left behind.", ko: "그녀는 뒤처지는 것을 두려워한다.", note: "전치사 + being p.p." },
+      { en: "The car needs washing.", ko: "차를 세차해야 한다.", note: "need + -ing (영국식)." },
+      { en: "The temple is thought to have been built in the 8th century.", ko: "그 사원은 8세기에 지어진 것으로 여겨진다.", note: "완료 수동 부정사." },
+    ],
+    mistakes: [
+      { wrong: "I hate to interrupt when I'm talking. (말이 끊기는 게 싫다는 뜻으로)", right: "I hate being interrupted when I'm talking.", why: "내가 동작을 받으므로 수동 동명사." },
+      { wrong: "The report must to be finished today.", right: "The report must be finished today.", why: "조동사 뒤에는 to 없이 be + p.p." },
+      { wrong: "He avoided to be seen.", right: "He avoided being seen.", why: "avoid는 동명사를 취합니다." },
+      { wrong: "The windows need being cleaned.", right: "The windows need cleaning. / The windows need to be cleaned.", why: "need being p.p. ✗." },
+    ],
+    comparison: {
+      title: "능동 vs 수동 (부정사·동명사)",
+      headers: ["능동", "수동"],
+      rows: [
+        { a: "I want to invite them. (내가 초대)", b: "I want to be invited. (내가 초대받음)" },
+        { a: "I love helping people. (내가 도움)", b: "I love being helped. (내가 도움받음)" },
+        { a: "They seem to have built it.", b: "It seems to have been built." },
+      ],
+      summary: "주어가 동작을 받을 때 to be + p.p. 또는 being + p.p.를 씁니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
