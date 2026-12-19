@@ -1219,6 +1219,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "English is spoken here.", ipa: "/ˈɪŋɡlɪʃ ɪz ˈspoʊkən hɪr/", ko: "여기서는 영어가 쓰인다" },
     ],
   },
+  {
+    id: "used-to-weak",
+    level: "B1",
+    title: "used to /ˈjuːstə/",
+    titleKo: "used to 발음 [유스터]",
+    sounds: [
+      { symbol: "/ˈjuːstə/", label: "used to (예전엔): [유스터], d 소리 없음, s는 /s/" },
+      { symbol: "/juːzd/", label: "used (사용된): [유즈드], s는 /z/" },
+      { symbol: "/tə/", label: "to는 약형 [터]" },
+      { symbol: "/d/ (would)", label: "I'd, we'd: 끝의 /d/를 짧게" },
+    ],
+    mouth:
+      "used to의 s는 혀끝을 윗잇몸 가까이 두고 성대를 울리지 않는 /s/입니다. 이어지는 d와 t는 하나로 합쳐져 /st/만 남습니다. 그래서 [유즈드 투]가 아니라 [유스터]처럼 한 단어로 붙여 말합니다. to의 모음은 입을 거의 벌리지 않는 약한 /ə/입니다. 반대로 '사용된'이라는 뜻의 used(It was used for …)는 /z/로 성대를 울리고 끝의 /d/도 살아 있습니다.",
+    voicing: "used to의 s는 무성음 /s/, '사용하다' use의 s는 유성음 /z/입니다. be used to(익숙하다)도 무성음으로 [유스터]라고 발음합니다: I'm used to it /aɪm ˈjuːstə ɪt/.",
+    koreanDifficulty:
+      "한국어 화자는 철자대로 [유즈드 투]라고 또박또박 발음하는 경향이 있습니다. 그러면 '사용되었다'라는 의미의 used로 들리거나 리듬이 무너집니다. 또 didn't use to와 didn't used to는 실제 발음이 같기 때문에, 듣기만으로 철자를 판단하면 안 되고 문법 규칙(did 뒤에는 use)을 따로 기억해야 합니다. would의 축약형 I'd는 /d/가 아주 짧아서 듣기에서 놓치기 쉽습니다.",
+    stress: "used to 자체에는 강세가 약하게 오고, 뒤의 동사와 내용어에 강세가 옵니다: I USED to PLAY OUTside → 실제로는 i YOOS-tə PLAY out-SIDE. 대비를 강조할 때는 used에 강세를 줍니다: I USED to smoke (but I don't now).",
+    linking: "used_to_eat → [유스터릿] (미국식 t 플랩), used_to_be → [유스터비], I'd_often → [아이도픈], we'd_always → [위돌웨이즈].",
+    intonation: "추억을 말하는 문장은 마지막 내용어에서 부드럽게 내립니다: We used to go fishing every SUMmer ↘. 질문 Did you use to wear GLASSes? ↗는 Yes/No 질문이라 끝을 올립니다.",
+    examples: [
+      { word: "used to", ipa: "/ˈjuːstə/", ko: "예전엔 ~했다" },
+      { word: "use to (didn't use to)", ipa: "/ˈjuːstə/", ko: "used to와 같은 발음" },
+      { word: "used (사용된)", ipa: "/juːzd/", ko: "사용된 (/z/)" },
+      { word: "be used to", ipa: "/bi ˈjuːstə/", ko: "~에 익숙하다" },
+      { word: "I'd", ipa: "/aɪd/", ko: "I would 축약" },
+      { word: "we'd", ipa: "/wiːd/", ko: "we would 축약" },
+      { word: "I used to live here.", ipa: "/aɪ ˈjuːstə ˈlɪv hɪr/", ko: "예전에 여기 살았다" },
+      { word: "There used to be a park.", ipa: "/ðɛr ˈjuːstə bi ə ˈpɑːrk/", ko: "예전엔 공원이 있었다" },
+      { word: "Did you use to play?", ipa: "/dɪdʒə ˈjuːstə ˈpleɪ/", ko: "예전에 (그거) 했어?" },
+      { word: "I'm used to it.", ipa: "/aɪm ˈjuːstə ɪt/", ko: "난 그거에 익숙해" },
+      { word: "It was used for cooking.", ipa: "/ɪt wəz ˈjuːzd fər ˈkʊkɪŋ/", ko: "그건 요리에 사용되었다 (/z/)" },
+      { word: "We'd go swimming.", ipa: "/wiːd ɡoʊ ˈswɪmɪŋ/", ko: "우리는 수영하러 가곤 했다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

@@ -4476,5 +4476,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "발음은 [빅팀] /ˈvɪktɪm/.",
     usage: "be the victim of a crime = 범죄의 피해자가 되다.",
   },
+  {
+    id: "childhood", word: "childhood", ko: "어린 시절", ipa: "/ˈtʃaɪldhʊd/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I had a very happy childhood.", ko: "나는 아주 행복한 어린 시절을 보냈다." },
+      { en: "We have been friends since childhood.", ko: "우리는 어릴 때부터 친구였다." },
+    ],
+    synonyms: ["early years"], antonyms: ["adulthood"], collocations: ["a happy childhood", "childhood memories", "since childhood"],
+    mistake: "'어린 시절에'는 in my childhood보다 when I was a child / when I was little이 더 자연스럽습니다.",
+    usage: "childhood friend = 어릴 적 친구, childhood dream = 어릴 적 꿈.",
+  },
+  {
+    id: "naughty", word: "naughty", ko: "버릇없는, 장난이 심한", ipa: "/ˈnɔːti/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I was a naughty kid. I always broke things.", ko: "나는 말썽꾸러기였다. 늘 물건을 깨뜨렸다." },
+      { en: "Don't be naughty, or you won't get any dessert.", ko: "말썽 부리지 마, 안 그러면 디저트 없어." },
+    ],
+    synonyms: ["badly behaved", "mischievous"], antonyms: ["well-behaved", "good"], collocations: ["a naughty child", "naughty behaviour"],
+    mistake: "주로 아이에게 씁니다. 어른에게 쓰면 농담이거나 다른 뜻으로 들릴 수 있어요.",
+    usage: "발음: [노티], gh는 소리 나지 않습니다.",
+  },
+  {
+    id: "strict", word: "strict", ko: "엄격한, 엄한", ipa: "/strɪkt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "My parents were very strict about bedtime.", ko: "부모님은 잠자는 시간에 아주 엄하셨다." },
+      { en: "The school has strict rules.", ko: "그 학교는 규칙이 엄격하다." },
+    ],
+    synonyms: ["firm", "tough"], antonyms: ["easy-going", "relaxed"], collocations: ["strict parents", "strict rules", "be strict with someone", "be strict about something"],
+    mistake: "사람에게는 strict with, 일에는 strict about: strict with children / strict about homework.",
+    usage: "strictly = 엄격하게: Smoking is strictly prohibited.",
+  },
+  {
+    id: "tease", word: "tease", ko: "놀리다", ipa: "/tiːz/", pos: "verb", level: "B1",
+    examples: [
+      { en: "My older brother used to tease me about my glasses.", ko: "형은 내 안경 가지고 날 놀리곤 했다." },
+      { en: "Stop teasing your sister!", ko: "동생 그만 놀려!" },
+    ],
+    synonyms: ["make fun of", "joke about"], antonyms: ["compliment"], collocations: ["tease someone about something", "be teased at school"],
+    mistake: "'~을 가지고 놀리다'는 tease someone about …: He teased me about my accent.",
+    usage: "가벼운 장난부터 괴롭힘까지 다 쓰입니다. 심한 괴롭힘은 bully.",
+  },
+  {
+    id: "grow-up", word: "grow up", ko: "자라다, 성장하다", ipa: "/ˌɡroʊ ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I grew up in a small town near Daegu.", ko: "나는 대구 근처 작은 마을에서 자랐다." },
+      { en: "What do you want to be when you grow up?", ko: "커서 뭐가 되고 싶어?" },
+    ],
+    synonyms: ["be raised"], antonyms: [], collocations: ["grow up in …", "grow up together", "when I grow up"],
+    mistake: "목적어 없이 씁니다. '아이를 키우다'는 raise/bring up: My grandma raised me.",
+    usage: "grown-up = 어른(명사), Grow up! = 철 좀 들어!",
+  },
+  {
+    id: "memory", word: "memory", ko: "기억, 추억", ipa: "/ˈmeməri/", pos: "noun", level: "B1",
+    examples: [
+      { en: "I have wonderful memories of my school days.", ko: "학창 시절에 대한 멋진 추억이 있다." },
+      { en: "My earliest memory is of my grandmother's garden.", ko: "가장 어릴 적 기억은 할머니의 정원이다." },
+    ],
+    synonyms: ["recollection"], antonyms: [], collocations: ["happy memories", "a good memory", "my earliest memory", "bring back memories"],
+    mistake: "'추억을 만들다'는 make memories, '추억이 떠오르다'는 bring back memories.",
+    usage: "have a good / bad memory = 기억력이 좋다 / 나쁘다.",
+  },
+  {
+    id: "nowadays", word: "nowadays", ko: "요즘에는", ipa: "/ˈnaʊədeɪz/", pos: "adverb", level: "B1",
+    examples: [
+      { en: "Nowadays, most kids have a smartphone.", ko: "요즘에는 대부분의 아이들이 스마트폰을 가지고 있다." },
+      { en: "People don't write letters much nowadays.", ko: "요즘 사람들은 편지를 별로 쓰지 않는다." },
+    ],
+    synonyms: ["these days", "today"], antonyms: ["in the past", "in those days"], collocations: ["Nowadays, …", "… nowadays"],
+    mistake: "과거와 대비되는 현재를 말할 때 씁니다. 동사는 현재시제: Nowadays people work from home.",
+    usage: "these days와 같은 뜻이지만 nowadays가 조금 더 글에 어울립니다.",
+  },
+  {
+    id: "traditional", word: "traditional", ko: "전통적인", ipa: "/trəˈdɪʃənəl/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "We used to live in a traditional Korean house.", ko: "우리는 예전에 한옥에 살았다." },
+      { en: "Traditional markets are still popular in Seoul.", ko: "서울에서는 전통 시장이 여전히 인기 있다." },
+    ],
+    synonyms: ["old-fashioned", "classic"], antonyms: ["modern"], collocations: ["traditional food", "traditional values", "a traditional house"],
+    mistake: "강세는 둘째 음절: tra-DI-tion-al.",
+    usage: "명사 tradition = 전통: It's a family tradition.",
+  },
+  {
+    id: "generation", word: "generation", ko: "세대", ipa: "/ˌdʒenəˈreɪʃən/", pos: "noun", level: "B1",
+    examples: [
+      { en: "My parents' generation worked very hard.", ko: "우리 부모님 세대는 아주 열심히 일했다." },
+      { en: "The recipe has been passed down for three generations.", ko: "그 요리법은 3대째 전해져 내려왔다." },
+    ],
+    synonyms: ["age group"], antonyms: [], collocations: ["the younger generation", "the older generation", "for generations", "generation gap"],
+    mistake: "'MZ세대'처럼 말할 때는 Gen Z, millennials가 자연스럽습니다.",
+    usage: "generation gap = 세대 차이.",
+  },
+  {
+    id: "no-longer", word: "no longer", ko: "더 이상 ~하지 않다", ipa: "/noʊ ˈlɔːŋɡər/", pos: "adverb phrase", level: "B1",
+    examples: [
+      { en: "The old cinema is no longer open.", ko: "그 오래된 영화관은 더 이상 운영하지 않는다." },
+      { en: "I no longer live with my parents.", ko: "나는 더 이상 부모님과 함께 살지 않는다." },
+    ],
+    synonyms: ["not … any more"], antonyms: ["still"], collocations: ["no longer exist", "no longer available"],
+    mistake: "no longer는 이미 부정이므로 not과 함께 쓰지 않습니다: I don't no longer ✗.",
+    usage: "위치: 일반동사 앞, be동사 뒤. 대화에서는 not … any more가 더 흔합니다.",
+  },
+  {
+    id: "playground", word: "playground", ko: "놀이터, 운동장", ipa: "/ˈpleɪɡraʊnd/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We used to play in the playground until dinner.", ko: "우리는 저녁때까지 놀이터에서 놀곤 했다." },
+      { en: "The school playground was full of children.", ko: "학교 운동장은 아이들로 가득했다." },
+    ],
+    synonyms: ["play area"], antonyms: [], collocations: ["in the playground", "a school playground"],
+    mistake: "'놀이터에서'는 in the playground(영국) / on the playground(미국) 둘 다 씁니다.",
+    usage: "아파트 단지 놀이터도 playground.",
+  },
+  {
+    id: "neighborhood", word: "neighborhood", ko: "동네, 이웃", ipa: "/ˈneɪbərhʊd/", pos: "noun", level: "B1",
+    examples: [
+      { en: "Everyone in my neighborhood knew each other.", ko: "우리 동네 사람들은 서로 다 알았다." },
+      { en: "It's a quiet neighborhood with lots of trees.", ko: "나무가 많은 조용한 동네다." },
+    ],
+    synonyms: ["area", "community"], antonyms: [], collocations: ["in the neighborhood", "a safe neighborhood", "the neighborhood kids"],
+    mistake: "영국식 철자는 neighbourhood. 발음은 gh가 묵음: [네이버후드].",
+    usage: "neighbor = 이웃 사람, neighborhood = 동네.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

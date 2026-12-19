@@ -4811,6 +4811,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "조동사는 그대로, 그 뒤에 be + 과거분사. 규칙·안내·의견에서 자주 씁니다.",
     },
   },
+  {
+    id: "used-to",
+    level: "B1",
+    title: "used to for past habits and states",
+    titleKo: "used to (예전에는 ~했다)",
+    concept:
+      "used to + 동사원형은 '예전에는 ~했는데 지금은 아니다'라는 뜻으로, 과거에 반복된 습관이나 계속된 상태를 말할 때 씁니다: I used to play outside every day.(예전엔 매일 밖에서 놀았다) There used to be a cinema here.(여기에 예전엔 영화관이 있었다) 핵심은 '지금은 더 이상 그렇지 않다'는 대비입니다. 과거시제(I played)는 과거의 사실만 말하지만, used to는 과거와 현재가 달라졌다는 느낌을 함께 전합니다. 형태는 모든 주어에 똑같이 used to이고, 부정문과 의문문에서는 did가 시제를 가져가므로 use to가 됩니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + used to + 동사원형 (She used to live in Busan.)",
+        "부정: 주어 + didn't use to + 동사원형 (I didn't use to like coffee.)",
+        "의문: Did + 주어 + use to + 동사원형? (Did you use to wear glasses?)",
+        "상태: There used to be + 명사 (There used to be a park here.)",
+      ],
+      parts: [
+        { label: "used to", ko: "과거의 습관·상태 (지금은 아님)" },
+        { label: "didn't use to", ko: "did가 과거를 나타내므로 -d 없음" },
+        { label: "동사원형", ko: "to 뒤에는 항상 원형" },
+        { label: "any more / now", ko: "현재와의 대비를 자주 덧붙임" },
+      ],
+      wordOrder: "used to는 주어 바로 뒤, 동사원형 앞에 옵니다. 빈도부사는 보통 used to 앞에 둡니다: I never used to eat vegetables. 현재와 대비할 때는 '…, but now …' 또는 '… any more'를 자주 붙입니다.",
+    },
+    explanation: [
+      {
+        heading: "used to = 지금은 아닌 과거",
+        body:
+          "used to는 단순히 '과거에 했다'가 아니라 '예전에는 그랬는데 지금은 달라졌다'는 의미를 담습니다. 'I used to have long hair.'라고 하면 듣는 사람은 자동으로 '지금은 머리가 짧구나'라고 이해합니다. 그래서 어린 시절, 옛 동네, 바뀐 습관을 이야기할 때 아주 자연스럽습니다. 한국어의 '예전엔 ~하곤 했어', '어렸을 때는 ~였어'에 해당합니다. 지금도 계속하는 일에는 쓰지 않습니다: 'I used to live in Seoul and I still live there.'(✗)",
+      },
+      {
+        heading: "습관과 상태 모두 가능",
+        body:
+          "used to는 반복된 행동(습관)과 계속된 상태 둘 다에 쓸 수 있습니다. 습관: 'We used to go to the beach every summer.' 상태: 'My grandfather used to be a teacher.' 'I used to know all the words to that song.' be, have, know, like, live처럼 상태를 나타내는 동사와 함께 쓸 수 있다는 점이 would와 다른 중요한 차이입니다. 한 번만 일어난 일에는 쓰지 않습니다: 'I used to go to Japan in 2015.'(✗) → 'I went to Japan in 2015.'",
+      },
+      {
+        heading: "부정문과 의문문: use to",
+        body:
+          "부정문과 의문문에서는 did가 이미 과거를 나타내므로 used가 아니라 use를 씁니다: 'I didn't use to like kimchi.' 'Did you use to play the piano?' 한국어 화자는 'didn't used to'라고 쓰는 실수를 자주 하는데, 원어민도 말할 때 발음이 같아서 헷갈리지만 표준 문법에서는 use to가 맞습니다. 'I never used to …'도 아주 흔한 부정 표현입니다. 짧은 대답은 'Yes, I did. / No, I didn't.'로 합니다.",
+      },
+      {
+        heading: "과거시제와 무엇이 다를까?",
+        body:
+          "'I played tennis.'는 언제 한 번 했는지, 몇 년 동안 했는지 알려주지 않는 단순한 과거 사실입니다. 'I used to play tennis.'는 '한동안 꾸준히 했지만 지금은 안 한다'는 뜻이 분명합니다. 그래서 정확한 횟수나 기간이 나오면 과거시제를 씁니다: 'I played tennis for ten years.'(기간) 'I visited her three times.'(횟수) 반면 습관의 변화를 강조하고 싶을 때는 used to가 더 자연스럽습니다. 두 형태를 섞어서 '이야기를 시작할 때 used to, 구체적 사건은 과거시제'로 쓰는 것이 일반적입니다.",
+      },
+    ],
+    examples: [
+      { en: "I used to play outside until dark.", ko: "예전엔 어두워질 때까지 밖에서 놀았다.", note: "과거의 습관." },
+      { en: "There used to be a bookshop on this corner.", ko: "이 모퉁이에 예전엔 서점이 있었다.", note: "There used to be = 과거의 존재." },
+      { en: "My dad used to be very strict.", ko: "아빠는 예전엔 아주 엄하셨다.", note: "과거의 상태." },
+      { en: "I didn't use to like spicy food.", ko: "예전엔 매운 음식을 좋아하지 않았다.", note: "부정은 didn't use to." },
+      { en: "Did you use to wear glasses?", ko: "너 예전에 안경 썼었어?", note: "의문은 Did … use to?" },
+      { en: "We never used to have a car.", ko: "우리는 예전엔 차가 없었다.", note: "never used to도 자연스러움." },
+    ],
+    mistakes: [
+      { wrong: "I didn't used to like vegetables.", right: "I didn't use to like vegetables.", why: "did 뒤에는 원형 use." },
+      { wrong: "I use to play games every day when I was a kid.", right: "I used to play games every day when I was a kid.", why: "긍정문은 반드시 used (-d)." },
+      { wrong: "I used to went to the park.", right: "I used to go to the park.", why: "to 뒤에는 동사원형." },
+      { wrong: "I used to visit Jeju in 2019.", right: "I visited Jeju in 2019.", why: "한 번의 사건에는 과거시제." },
+    ],
+    comparison: {
+      title: "과거시제 vs used to",
+      headers: ["과거시제", "used to"],
+      rows: [
+        { a: "I lived in Busan for five years. (기간이 분명한 사실)", b: "I used to live in Busan. (지금은 아님)" },
+        { a: "I went to Japan in 2019. (한 번)", b: "I used to go to Japan every summer. (반복 습관)" },
+        { a: "He was shy at the party. (그때 한 번)", b: "He used to be shy. (예전 성격, 지금은 아님)" },
+      ],
+      summary: "한 번의 사건, 정확한 횟수·기간은 과거시제, '예전엔 그랬지만 지금은 아니다'는 used to입니다.",
+    },
+  },
+  {
+    id: "would-past-habits",
+    level: "B1",
+    title: "would for past habits",
+    titleKo: "과거 습관의 would (~하곤 했다)",
+    concept:
+      "would + 동사원형은 과거에 반복된 행동을 이야기처럼 생생하게 말할 때 씁니다: Every Sunday, my grandma would make dumplings.(일요일마다 할머니는 만두를 빚곤 하셨다) used to와 뜻이 비슷하지만 차이가 두 가지 있습니다. 첫째, would는 '행동'에만 쓰고 '상태'(be, have, live, know, like)에는 쓰지 않습니다. 둘째, would는 보통 이야기가 이미 과거라는 것이 분명할 때, 즉 used to나 when I was a child 같은 표현 뒤에 이어서 씁니다. 추억을 부드럽게, 조금 향수 어린 느낌으로 말할 때 자주 쓰입니다.",
+    structure: {
+      formulas: [
+        "주어 + would + 동사원형 (We would swim in the river.)",
+        "축약: I'd / we'd / she'd + 동사원형 (She'd sing to us.)",
+        "흔한 흐름: used to … 로 시작 → would …로 이어감",
+        "상태 동사에는 ✗: She would be shy (✗) → She used to be shy.",
+      ],
+      parts: [
+        { label: "would", ko: "과거의 반복 행동 (이야기체)" },
+        { label: "'d", ko: "말할 때는 축약형이 흔함" },
+        { label: "시간 표현", ko: "every summer, on Sundays, after school" },
+        { label: "상태 동사", ko: "be, have, live, know, like → used to만" },
+      ],
+      wordOrder: "would는 조동사이므로 주어 뒤, 동사원형 앞에 옵니다. 빈도부사는 would 뒤에 옵니다: She would often tell us stories. 시간 표현(Every summer, After school)은 문장 앞에 두어 장면을 먼저 설정하는 경우가 많습니다.",
+    },
+    explanation: [
+      {
+        heading: "would로 추억을 이야기하기",
+        body:
+          "원어민이 어린 시절을 이야기할 때 흔한 흐름은 이렇습니다: 'When I was little, we used to spend every summer at my grandparents' house. We would get up early and go fishing. My grandpa would tell us scary stories at night.' 처음에 used to나 when I was …로 '과거의 반복된 장면'이라는 틀을 만든 뒤, 이어지는 행동들은 would로 말합니다. 같은 used to를 계속 반복하는 것보다 훨씬 자연스럽고 이야기다운 느낌을 줍니다.",
+      },
+      {
+        heading: "상태 동사에는 would를 쓸 수 없다",
+        body:
+          "would는 반복된 '행동'에만 씁니다. be, have, live, know, like, love, believe처럼 상태를 나타내는 동사에는 쓸 수 없습니다. 'I would have long hair.'(✗)라고 하면 '머리가 길 텐데'라는 가정으로 들립니다. → 'I used to have long hair.' 'We would live in Daegu.'(✗) → 'We used to live in Daegu.' 판단 기준은 간단합니다. '그 일을 여러 번 했다'면 would가 가능하고, '그런 상태였다'면 used to만 가능합니다.",
+      },
+      {
+        heading: "would의 다른 뜻과 헷갈리지 않기",
+        body:
+          "would는 가정(If I were rich, I would …), 정중한 요청(Would you …?), 미래의 과거 등 여러 용법이 있습니다. 과거 습관의 would는 문맥에 과거의 시간 표현(when I was a kid, every summer, in those days)이 있어서 구별됩니다. 그래서 이야기의 첫 문장부터 would로 시작하면 듣는 사람이 가정문으로 오해할 수 있습니다. 'I would play soccer.'만 단독으로 말하면 '축구를 할 텐데'로 들리므로, 'When I was in elementary school, I would play soccer every day.'처럼 시간 틀을 먼저 주세요.",
+      },
+      {
+        heading: "used to vs would 정리",
+        body:
+          "행동의 반복은 둘 다 가능합니다: 'We used to / would play in the street.' 상태는 used to만 가능합니다: 'There used to be a market here.' 'He used to be my best friend.' 부정문은 used to 쪽이 훨씬 자연스럽습니다: 'I didn't use to …' 한 번만 일어난 일에는 둘 다 쓰지 않고 과거시제를 씁니다. 말할 때 would는 주로 'd로 줄여서 [아이드], [위드]처럼 약하게 발음됩니다.",
+      },
+    ],
+    examples: [
+      { en: "Every summer, we would swim in the river.", ko: "여름마다 우리는 강에서 수영하곤 했다.", note: "반복된 행동." },
+      { en: "My grandma would make dumplings on Sundays.", ko: "할머니는 일요일마다 만두를 빚곤 하셨다.", note: "추억의 장면." },
+      { en: "After school, I'd play computer games for hours.", ko: "방과 후엔 몇 시간씩 컴퓨터 게임을 하곤 했다.", note: "I'd = I would." },
+      { en: "She would often sing to us at night.", ko: "그녀는 밤에 자주 우리에게 노래를 불러주곤 했다.", note: "빈도부사는 would 뒤." },
+      { en: "We used to live near the sea, and we'd go fishing every weekend.", ko: "우리는 바닷가 근처에 살았고, 주말마다 낚시를 가곤 했다.", note: "상태는 used to, 행동은 would." },
+      { en: "My dad would always fall asleep in front of the TV.", ko: "아빠는 항상 TV 앞에서 잠드시곤 했다.", note: "always + would." },
+    ],
+    mistakes: [
+      { wrong: "I would have a dog when I was young.", right: "I used to have a dog when I was young.", why: "have(소유)는 상태 동사라 would ✗." },
+      { wrong: "We would live in a small apartment.", right: "We used to live in a small apartment.", why: "live는 상태 → used to." },
+      { wrong: "She would went to the market.", right: "She would go to the market.", why: "would 뒤에는 동사원형." },
+      { wrong: "I would break my arm in 2010.", right: "I broke my arm in 2010.", why: "한 번의 사건은 과거시제." },
+    ],
+    comparison: {
+      title: "used to vs would (과거 습관)",
+      headers: ["used to", "would"],
+      rows: [
+        { a: "행동 O: We used to play outside.", b: "행동 O: We would play outside." },
+        { a: "상태 O: I used to be shy.", b: "상태 ✗: I would be shy (가정의 뜻이 됨)" },
+        { a: "이야기 시작에 자연스러움", b: "이야기 중간, 장면 묘사에 자연스러움" },
+      ],
+      summary: "반복된 행동은 둘 다, 과거의 상태는 used to만 씁니다. would는 시간 틀이 정해진 뒤에 씁니다.",
+    },
+  },
+  {
+    id: "be-used-to",
+    level: "B1",
+    title: "be used to vs used to",
+    titleKo: "be used to / get used to (~에 익숙하다 / 익숙해지다)",
+    concept:
+      "be used to + 명사/-ing는 '~에 익숙하다'는 뜻으로, 현재·과거·미래 어느 시제에도 쓸 수 있습니다: I'm used to getting up early.(나는 일찍 일어나는 데 익숙하다) get used to + 명사/-ing는 '~에 익숙해지다'로, 변화의 과정을 말합니다: I'm getting used to the cold weather.(추운 날씨에 익숙해지고 있다) 겉모습은 used to와 비슷하지만 의미와 형태가 완전히 다릅니다. used to(예전엔 ~했다) 뒤에는 동사원형이 오지만, be/get used to의 to는 전치사이므로 뒤에 명사나 동명사(-ing)가 옵니다.",
+    structure: {
+      formulas: [
+        "be used to + 명사 / -ing = ~에 익숙하다 (I'm used to the noise.)",
+        "get used to + 명사 / -ing = ~에 익숙해지다 (You'll get used to it.)",
+        "부정: I'm not used to + -ing (I'm not used to driving on the left.)",
+        "비교: used to + 동사원형 = 예전엔 ~했다 (I used to drive.)",
+      ],
+      parts: [
+        { label: "be동사", ko: "시제를 나타냄 (am / was / will be)" },
+        { label: "get", ko: "익숙해지는 과정 (getting / got / will get)" },
+        { label: "to (전치사)", ko: "뒤에 명사·대명사·동명사" },
+        { label: "-ing", ko: "동사는 반드시 -ing 형태로" },
+      ],
+      wordOrder: "be used to와 get used to는 일반 동사구처럼 시제가 변합니다: I was used to … / I've got used to … / You'll get used to … 뒤에 동사가 올 때는 반드시 -ing: I'm used to living alone.",
+    },
+    explanation: [
+      {
+        heading: "세 가지 used to 구별하기",
+        body:
+          "영어에는 모양이 비슷한 세 표현이 있습니다. ① used to + 동사원형: 'I used to live alone.'(예전엔 혼자 살았다. 지금은 아님) ② be used to + -ing: 'I'm used to living alone.'(혼자 사는 데 익숙하다. 지금 상태) ③ get used to + -ing: 'I'm getting used to living alone.'(혼자 사는 데 익숙해지는 중이다) be동사나 get이 앞에 있는지, 뒤에 원형이 오는지 -ing가 오는지를 보면 바로 구별됩니다. 한국어 화자는 ②를 말하려다 'I used to live alone'이라고 해서 정반대의 의미를 전하는 실수를 자주 합니다.",
+      },
+      {
+        heading: "to는 전치사: -ing가 온다",
+        body:
+          "be used to와 get used to의 to는 to부정사가 아니라 전치사입니다. 그래서 뒤에 명사(the weather, spicy food), 대명사(it, him), 또는 동명사(working, driving)가 옵니다. 'I'm used to work late.'(✗) → 'I'm used to working late.' 'Look forward to', 'be interested in'처럼 전치사 뒤에 -ing가 오는 원리와 같습니다. 이 규칙만 기억하면 시험에서 자주 나오는 함정을 대부분 피할 수 있습니다.",
+      },
+      {
+        heading: "get used to: 새로운 환경에 적응할 때",
+        body:
+          "get used to는 처음엔 어색하거나 힘들었던 것이 점점 익숙해지는 과정을 말합니다. 해외 생활, 새 직장, 새 습관을 이야기할 때 아주 많이 씁니다: 'It took me a month to get used to the food.' 'Don't worry. You'll get used to it.'(걱정 마, 곧 익숙해질 거야) 이 마지막 문장은 위로할 때 원어민이 정말 자주 쓰는 표현입니다. 현재완료로 'I've got used to it.'(영국식) / 'I've gotten used to it.'(미국식)이라고 하면 '이제 익숙해졌다'는 뜻입니다.",
+      },
+      {
+        heading: "시제를 자유롭게 바꿀 수 있다",
+        body:
+          "used to(예전 습관)는 과거만 나타내지만, be used to와 get used to는 모든 시제에 쓸 수 있습니다. 과거: 'At first, I wasn't used to the cold.' 현재: 'Now I'm used to it.' 미래: 'You'll soon get used to the new system.' 현재진행: 'I'm still getting used to my new glasses.' 그래서 '처음엔 ~에 익숙하지 않았지만 이제는 익숙하다'처럼 변화의 이야기를 할 때 매우 유용한 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "I'm used to getting up at 6 a.m.", ko: "나는 새벽 6시에 일어나는 데 익숙하다.", note: "be used to + -ing." },
+      { en: "She isn't used to spicy food.", ko: "그녀는 매운 음식에 익숙하지 않다.", note: "be used to + 명사." },
+      { en: "Don't worry. You'll get used to it.", ko: "걱정 마. 곧 익숙해질 거야.", note: "위로할 때 자주 쓰는 표현." },
+      { en: "I'm still getting used to driving on the left.", ko: "아직 좌측 운전에 익숙해지는 중이다.", note: "get used to의 진행형." },
+      { en: "At first, he wasn't used to the noise.", ko: "처음엔 그는 소음에 익숙하지 않았다.", note: "과거 시제의 be used to." },
+      { en: "I used to live alone, so I'm used to cooking for myself.", ko: "예전에 혼자 살아서 혼자 요리하는 데 익숙하다.", note: "두 표현의 대비." },
+    ],
+    mistakes: [
+      { wrong: "I'm used to work late.", right: "I'm used to working late.", why: "be used to의 to는 전치사 → -ing." },
+      { wrong: "I used to living in Seoul now.", right: "I'm used to living in Seoul now.", why: "'익숙하다'는 be동사가 필요합니다." },
+      { wrong: "I can't get use to this weather.", right: "I can't get used to this weather.", why: "get used to에서 used는 -d가 있는 형태." },
+      { wrong: "I'm used to drive on the right.", right: "I'm used to driving on the right.", why: "전치사 to 뒤에 동사원형 ✗." },
+    ],
+    comparison: {
+      title: "used to vs be used to vs get used to",
+      headers: ["형태", "의미와 예문"],
+      rows: [
+        { a: "used to + 동사원형", b: "예전엔 ~했다 (지금은 아님): I used to drink coffee." },
+        { a: "be used to + 명사/-ing", b: "~에 익숙하다 (상태): I'm used to drinking coffee." },
+        { a: "get used to + 명사/-ing", b: "~에 익숙해지다 (과정): I'm getting used to drinking coffee." },
+      ],
+      summary: "be나 get이 앞에 있으면 '익숙함'이고 뒤에 -ing가 옵니다. 앞에 아무것도 없으면 '예전 습관'이고 뒤에 동사원형이 옵니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

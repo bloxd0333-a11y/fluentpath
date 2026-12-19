@@ -50,6 +50,7 @@ const LABELS: Record<string, string> = {
   "pron:will-contractions": "will 축약형",
   "pron:thought-groups": "긴 문장 끊어 읽기",
   "pron:participle-endings": "과거분사 어미",
+  "pron:used-to-weak": "used to 발음",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",
