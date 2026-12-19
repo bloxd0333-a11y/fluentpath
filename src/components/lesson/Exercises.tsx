@@ -8,6 +8,7 @@ import { checkRequirements, wordCount } from "@/lib/grading";
 import { listenOnce, speak, sttSupported } from "@/lib/speech";
 import { SpeakButton } from "./Teaching";
 import { cn } from "@/components/ui";
+import { tr } from "@/lib/i18n";
 
 const TITLES: Record<Exercise["type"], string> = {
   mcq: "알맞은 답을 고르세요",
@@ -23,6 +24,10 @@ const TITLES: Record<Exercise["type"], string> = {
 };
 
 export function exerciseTitle(ex: Exercise) {
+  return tr(exerciseTitleKo(ex));
+}
+
+function exerciseTitleKo(ex: Exercise) {
   if (ex.type === "translate") return ex.direction === "ko-en" ? "영어로 번역하세요" : "한국어로 번역하세요";
   if (ex.type === "speak") return ex.mode === "repeat" ? "듣고 따라 말해 보세요" : "질문에 영어로 답해 보세요";
   if (ex.type === "listen") return ex.mode === "type" ? "듣고 들리는 문장을 쓰세요" : "들리는 것을 고르세요";
@@ -118,14 +123,14 @@ function OrderAnswer({ ex, setResponse, locked }: { ex: Extract<Exercise, { type
   };
   return (
     <div>
-      <div className="mb-4 flex min-h-16 flex-wrap content-start gap-2 border-b-2 border-[var(--border)] pb-3" aria-label="만든 문장">
+      <div className="mb-4 flex min-h-16 flex-wrap content-start gap-2 border-b-2 border-[var(--border)] pb-3" aria-label={tr("만든 문장")}>
         {picked.map((i) => (
           <button key={i} disabled={locked} onClick={() => update(picked.filter((x) => x !== i))} className="animate-pop rounded-xl border-2 border-b-4 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold">
             {ex.words[i]}
           </button>
         ))}
       </div>
-      <div className="flex flex-wrap justify-center gap-2" aria-label="단어 목록">
+      <div className="flex flex-wrap justify-center gap-2" aria-label={tr("단어 목록")}>
         {bank.map(({ w, i }) => {
           const used = picked.includes(i);
           return (
@@ -146,10 +151,10 @@ function ListenButtons({ text }: { text: string }) {
   }, [text]);
   return (
     <div className="mb-5 flex items-center justify-center gap-3">
-      <button onClick={() => speak(text)} className="grid size-20 place-items-center rounded-3xl border-b-4 border-sky-700 bg-[var(--accent)] text-white active:translate-y-1 active:border-b-0" aria-label="다시 듣기">
+      <button onClick={() => speak(text)} className="grid size-20 place-items-center rounded-3xl border-b-4 border-sky-700 bg-[var(--accent)] text-white active:translate-y-1 active:border-b-0" aria-label={tr("다시 듣기")}>
         <Volume2 size={38} />
       </button>
-      <button onClick={() => speak(text, { slow: true })} className="grid size-14 place-items-center rounded-2xl border-b-4 border-sky-700 bg-sky-400 text-white active:translate-y-1 active:border-b-0" aria-label="천천히 듣기">
+      <button onClick={() => speak(text, { slow: true })} className="grid size-14 place-items-center rounded-2xl border-b-4 border-sky-700 bg-sky-400 text-white active:translate-y-1 active:border-b-0" aria-label={tr("천천히 듣기")}>
         <Turtle size={26} />
       </button>
     </div>
@@ -179,10 +184,10 @@ function SpeakAnswer({ ex, response, setResponse, locked }: { ex: Extract<Exerci
       stopRef.current = l.stop;
       const t = await l.promise;
       if (t.trim()) setResponse({ kind: "speech", transcript: t });
-      else setError("소리가 들리지 않았어요. 마이크 가까이에서 다시 말해 보세요.");
+      else setError(tr("소리가 들리지 않았어요. 마이크 가까이에서 다시 말해 보세요."));
     } catch (e) {
       const msg = (e as Error).message;
-      setError(msg === "not-allowed" || msg === "service-not-allowed" ? "마이크 권한이 거부되었어요. 브라우저 설정에서 마이크를 허용하거나, 아래에서 직접 입력하세요." : "음성 인식에 실패했어요. 다시 시도하거나 직접 입력하세요.");
+      setError(msg === "not-allowed" || msg === "service-not-allowed" ? tr("마이크 권한이 거부되었어요. 브라우저 설정에서 마이크를 허용하거나, 아래에서 직접 입력하세요.") : tr("음성 인식에 실패했어요. 다시 시도하거나 직접 입력하세요."));
     } finally {
       setListening(false);
     }
@@ -211,22 +216,22 @@ function SpeakAnswer({ ex, response, setResponse, locked }: { ex: Extract<Exerci
           disabled={locked}
           onClick={() => (listening ? stopRef.current() : start())}
           className={cn("grid size-24 place-items-center rounded-full border-b-[6px] text-white transition active:translate-y-1 active:border-b-2", listening ? "animate-pulse border-red-700 bg-coral" : "border-sky-700 bg-[var(--accent)]")}
-          aria-label={listening ? "녹음 중지" : "녹음 시작"}
+          aria-label={listening ? tr("녹음 중지") : tr("녹음 시작")}
         >
           {listening ? <Square size={34} className="fill-white" /> : <Mic size={40} />}
         </button>
       )}
-      {listening && <p className="text-sm font-bold text-[var(--muted)]">듣고 있어요… {interim && <span className="text-[var(--text)]">“{interim}”</span>}</p>}
-      {!listening && transcript && !typing && <p className="text-center"><span className="text-sm text-[var(--muted)]">인식된 문장</span><br /><span className="text-lg font-bold">“{transcript}”</span></p>}
+      {listening && <p className="text-sm font-bold text-[var(--muted)]">{tr("듣고 있어요…")} {interim && <span className="text-[var(--text)]">“{interim}”</span>}</p>}
+      {!listening && transcript && !typing && <p className="text-center"><span className="text-sm text-[var(--muted)]">{tr("인식된 문장")}</span><br /><span className="text-lg font-bold">“{transcript}”</span></p>}
       {error && <p className="keep-all text-center text-sm font-bold text-coral">{error}</p>}
-      {!supported && <p className="keep-all text-center text-sm text-[var(--muted)]">이 브라우저는 음성 인식을 지원하지 않아요 (Chrome, Edge, Safari 권장). 소리 내어 말한 뒤 같은 문장을 입력해 주세요.</p>}
+      {!supported && <p className="keep-all text-center text-sm text-[var(--muted)]">{tr("이 브라우저는 음성 인식을 지원하지 않아요 (Chrome, Edge, Safari 권장). 소리 내어 말한 뒤 같은 문장을 입력해 주세요.")}</p>}
 
       {(typing || !supported) && (
-        <TextAnswer value={response?.kind === "text" ? response.value : ""} onChange={(v) => setResponse(v ? { kind: "text", value: v } : null)} locked={locked} placeholder="말한 문장을 입력하세요" onEnter={() => {}} />
+        <TextAnswer value={response?.kind === "text" ? response.value : ""} onChange={(v) => setResponse(v ? { kind: "text", value: v } : null)} locked={locked} placeholder={tr("말한 문장을 입력하세요")} onEnter={() => {}} />
       )}
       {supported && !locked && (
         <button onClick={() => { setTyping(!typing); setResponse(null); }} className="flex items-center gap-1 text-sm font-bold text-[var(--muted)] hover:text-[var(--text)]">
-          <Keyboard size={16} /> {typing ? "마이크로 말하기" : "지금은 말할 수 없어요 · 입력하기"}
+          <Keyboard size={16} /> {typing ? tr("마이크로 말하기") : tr("지금은 말할 수 없어요 · 입력하기")}
         </button>
       )}
       {live && (
@@ -257,7 +262,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
       return (
         <div>
           <div className="mb-4 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-4">
-            <div className="mb-1 flex justify-end"><SpeakButton text={ex.passage} label="지문 듣기" /></div>
+            <div className="mb-1 flex justify-end"><SpeakButton text={ex.passage} label={tr("지문 듣기")} /></div>
             <p className="leading-8">{ex.passage}</p>
           </div>
           <p className="keep-all mb-3 text-lg font-black">{ex.question}</p>
@@ -273,8 +278,8 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
             <span className="mx-1 inline-block min-w-20 border-b-4 border-[var(--accent)] px-1 text-center text-[var(--accent)]">{text || "\u00a0"}</span>
             {after}
           </p>
-          {ex.hint && <p className="mb-3 text-sm text-[var(--muted)]">힌트: {ex.hint}</p>}
-          <TextAnswer value={text} onChange={setText} locked={locked} placeholder="빈칸에 들어갈 말" onEnter={onEnter} />
+          {ex.hint && <p className="mb-3 text-sm text-[var(--muted)]">{tr("힌트")}: {ex.hint}</p>}
+          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("빈칸에 들어갈 말")} onEnter={onEnter} />
         </div>
       );
     }
@@ -292,14 +297,14 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
             <p className="keep-all flex-1 text-xl font-black">{ex.source}</p>
             {ex.direction === "en-ko" && <SpeakButton text={ex.source} />}
           </div>
-          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={ex.direction === "ko-en" ? "영어로 입력" : "한국어로 입력"} onEnter={onEnter} lang={ex.direction === "ko-en" ? "en" : "ko"} />
+          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={ex.direction === "ko-en" ? tr("영어로 입력") : tr("한국어로 입력")} onEnter={onEnter} lang={ex.direction === "ko-en" ? "en" : "ko"} />
         </div>
       );
     case "correct":
       return (
         <div>
           <p className="mb-5 rounded-2xl border-2 border-dashed border-coral/60 p-4 text-xl font-black">{ex.sentence}</p>
-          <TextAnswer value={text} onChange={setText} locked={locked} placeholder="고친 문장 전체를 입력" onEnter={onEnter} />
+          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("고친 문장 전체를 입력")} onEnter={onEnter} />
         </div>
       );
     case "transform":
@@ -307,7 +312,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
         <div>
           <p className="keep-all mb-2 font-bold text-[var(--accent)]">{ex.instruction}</p>
           <p className="mb-5 rounded-2xl bg-[var(--surface-2)] p-4 text-xl font-black">{ex.source}</p>
-          <TextAnswer value={text} onChange={setText} locked={locked} placeholder="바꾼 문장을 입력" onEnter={onEnter} />
+          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("바꾼 문장을 입력")} onEnter={onEnter} />
         </div>
       );
     case "listen":
@@ -323,7 +328,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
               correctIndex={locked ? (ex.options ?? []).indexOf(ex.answers[0]) : undefined}
             />
           ) : (
-            <TextAnswer value={text} onChange={setText} locked={locked} placeholder="들은 문장을 입력" onEnter={onEnter} />
+            <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("들은 문장을 입력")} onEnter={onEnter} />
           )}
         </div>
       );
@@ -336,9 +341,9 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
         <div>
           <p className="text-lg font-black">{ex.prompt}</p>
           <p className="keep-all mb-4 text-[var(--muted)]">{ex.promptKo}</p>
-          <TextAnswer value={text} onChange={setText} locked={locked} placeholder="여기에 영어로 쓰세요" multiline onEnter={() => {}} />
+          <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("여기에 영어로 쓰세요")} multiline onEnter={() => {}} />
           <ul className="mt-3 grid gap-1 text-sm">
-            <li className={cn("flex items-center gap-1.5 font-bold", words >= ex.minWords ? "text-mint" : "text-[var(--muted)]")}>{words >= ex.minWords ? <Check size={16} /> : <X size={16} />} {ex.minWords}단어 이상 ({words})</li>
+            <li className={cn("flex items-center gap-1.5 font-bold", words >= ex.minWords ? "text-mint" : "text-[var(--muted)]")}>{words >= ex.minWords ? <Check size={16} /> : <X size={16} />} {tr("{n}단어 이상", { n: ex.minWords })} ({words})</li>
             {live.map((r) => (
               <li key={r.label} className={cn("flex items-center gap-1.5 font-bold", r.met ? "text-mint" : "text-[var(--muted)]")}>{r.met ? <Check size={16} /> : <X size={16} />} {r.label}</li>
             ))}

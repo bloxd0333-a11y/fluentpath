@@ -1,4 +1,5 @@
 import type { Exercise } from "@/content/types";
+import { tr } from "./i18n";
 
 const CONTRACTIONS: [RegExp, string][] = [
   [/\bi'm\b/g, "i am"],
@@ -129,7 +130,7 @@ export function grade(ex: Exercise, r: Response): GradeResult {
       if (r.kind !== "text") return { correct: false };
       const reqs = checkRequirements(r.value, ex.requirements);
       const words = wordCount(r.value);
-      reqs.unshift({ label: `${ex.minWords}단어 이상 (현재 ${words}단어)`, met: words >= ex.minWords });
+      reqs.unshift({ label: tr("{n}단어 이상 (현재 {w}단어)", { n: ex.minWords, w: words }), met: words >= ex.minWords });
       return { correct: reqs.every((q) => q.met), given: r.value, requirements: reqs };
     }
   }

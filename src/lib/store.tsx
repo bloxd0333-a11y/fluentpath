@@ -1,9 +1,10 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
 import { supabase, supabaseConfigured } from "./supabase";
 import { clearLocal, enqueue, loadLocal, loadRemote, pushRemote, saveLocal } from "./sync";
+import { setLang } from "./i18n";
 import { addStudyTime, initialState, rollover, type DbEvent, type ProgressState } from "./progress";
 
 export type SyncStatus = "local" | "saving" | "saved" | "offline" | "error";
@@ -96,7 +97,9 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         const remote = await loadRemote(sb, s.user.id);
         if (cancelled) return;
         if (remote) {
-          stateRef.current = rollover(remote);
+          const r = rollover(remote);
+          // The interface language is a device choice; keep it when the account has none.
+          stateRef.current = { ...r, profile: { ...r.profile, uiLang: r.profile.uiLang ?? stateRef.current.profile.uiLang } };
           setState(stateRef.current);
           saveLocal(stateRef.current);
         } else {
@@ -152,7 +155,8 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     await flush();
     await sb?.auth.signOut();
     clearLocal();
-    stateRef.current = initialState();
+    const fresh = initialState();
+    stateRef.current = { ...fresh, profile: { ...fresh.profile, uiLang: stateRef.current.profile.uiLang } };
     setState(stateRef.current);
   }, [flush]);
 
@@ -165,7 +169,13 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     () => ({ ready, state, getState, commit, update, session, cloud: supabaseConfigured, sync, signOut, resetProgress }),
     [ready, state, getState, commit, update, session, sync, signOut, resetProgress],
   );
-  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+  const lang = state.profile.uiLang ?? "ko";
+  setLang(lang);
+  return (
+    <Ctx.Provider value={value}>
+      <Fragment key={lang}>{children}</Fragment>
+    </Ctx.Provider>
+  );
 }
 
 export function useStore(): Store {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { tr } from "@/lib/i18n";
 
 /** Single-series vertical bars (e.g. XP per day). One hue, hover tooltip, table view. */
 export function DayBars({ data, unit, label }: { data: { key: string; label: string; value: number }[]; unit: string; label: string }) {
@@ -9,7 +10,7 @@ export function DayBars({ data, unit, label }: { data: { key: string; label: str
   const total = data.reduce((a, d) => a + d.value, 0);
   return (
     <figure>
-      <div className="relative flex h-36 items-end gap-2 border-b border-[var(--border)] px-1" role="img" aria-label={`${label}: 합계 ${total}${unit}`}>
+      <div className="relative flex h-36 items-end gap-2 border-b border-[var(--border)] px-1" role="img" aria-label={`${label}: ${tr("합계")} ${total}${unit}`}>
         {data.map((d, i) => (
           <div
             key={d.key}
@@ -33,10 +34,10 @@ export function DayBars({ data, unit, label }: { data: { key: string; label: str
         ))}
       </div>
       <div className="mt-1 flex gap-2 px-1">
-        {data.map((d) => <span key={d.key} className="flex-1 text-center text-xs font-bold text-[var(--muted)]">{d.label.slice(-1)}</span>)}
+        {data.map((d) => <span key={d.key} className="flex-1 text-center text-xs font-bold text-[var(--muted)]">{d.label.split(" ").pop()}</span>)}
       </div>
       <details className="mt-2 text-xs text-[var(--muted)]">
-        <summary className="cursor-pointer">표로 보기</summary>
+        <summary className="cursor-pointer">{tr("표로 보기")}</summary>
         <table className="mt-1 w-full">
           <tbody>{data.map((d) => <tr key={d.key}><td>{d.label}</td><td className="text-right">{d.value.toLocaleString()}{unit}</td></tr>)}</tbody>
         </table>
@@ -53,7 +54,7 @@ export function PercentBars({ rows }: { rows: { label: string; pct: number | nul
         <li key={r.label} title={r.detail}>
           <div className="mb-1 flex justify-between text-sm">
             <span className="font-bold">{r.label}</span>
-            <span className="text-[var(--muted)]">{r.pct === null ? "기록 없음" : `${r.pct}%`} · {r.detail}</span>
+            <span className="text-[var(--muted)]">{r.pct === null ? tr("기록 없음") : `${r.pct}%`} · {r.detail}</span>
           </div>
           <div className="h-2.5 w-full overflow-hidden rounded-full bg-[var(--surface-2)]">
             {r.pct !== null && <div className="h-full rounded-full" style={{ width: `${Math.max(r.pct, 2)}%`, background: "var(--accent)" }} />}

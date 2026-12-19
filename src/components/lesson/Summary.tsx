@@ -9,6 +9,7 @@ import { useStore } from "@/lib/store";
 import { lessonForTag, tagLabel } from "@/lib/tags";
 import { lessonById } from "@/content/courses";
 import { Button, ButtonLink, cn } from "@/components/ui";
+import { pick, tr } from "@/lib/i18n";
 
 function Celebration({ emoji }: { emoji: string }) {
   const pieces = useMemo(
@@ -61,32 +62,32 @@ export function SummaryScreen({
       {passed && <Celebration emoji={anim} />}
       <div className="relative z-10 w-full max-w-md">
         <div className="animate-pop text-6xl">{passed ? (summary?.perfect ? "🏆" : "🎉") : "💪"}</div>
-        <h1 className="mt-3 text-3xl font-black">{passed ? (summary?.perfect ? "완벽해요!" : "레슨 완료!") : "조금만 더!"}</h1>
+        <h1 className="mt-3 text-3xl font-black">{passed ? (summary?.perfect ? tr("완벽해요!") : tr("레슨 완료!")) : tr("조금만 더!")}</h1>
         <p className="mt-1 font-bold text-[var(--muted)]">{title}</p>
         {!passed && passAccuracy !== undefined && (
-          <p className="keep-all mt-2 text-sm">통과 기준은 정답률 {Math.round(passAccuracy * 100)}%예요. 틀린 문제는 복습 목록에 추가되었으니, 설명을 다시 보고 도전해 보세요.</p>
+          <p className="keep-all mt-2 text-sm">{tr("통과 기준은 정답률 {n}%예요. 틀린 문제는 복습 목록에 추가되었으니, 설명을 다시 보고 도전해 보세요.", { n: Math.round(passAccuracy * 100) })}</p>
         )}
 
         <div className="mt-6 grid grid-cols-3 gap-3">
           <Stat icon={<Zap size={18} />} label="XP" value={`+${summary?.xp ?? 0}`} color="bg-gold" />
-          <Stat icon={<Target size={18} />} label="정답률" value={`${accuracy}%`} color={accuracy >= 80 ? "bg-mint" : "bg-coral"} />
-          <Stat icon={<span>🐟</span>} label="코인" value={`+${summary?.coins ?? 0}`} color="bg-sky-500" />
+          <Stat icon={<Target size={18} />} label={tr("정답률")} value={`${accuracy}%`} color={accuracy >= 80 ? "bg-mint" : "bg-coral"} />
+          <Stat icon={<span>🐟</span>} label={tr("코인")} value={`+${summary?.coins ?? 0}`} color="bg-sky-500" />
         </div>
 
         {summary?.levelUp && (
           <div className="animate-pop mt-4 rounded-2xl bg-gradient-to-r from-sky-400 to-violet-500 p-4 font-black text-white">
-            <TrendingUp className="mx-auto" /> 레벨 업! 이제 레벨 {summary.levelUp}이에요
+            <TrendingUp className="mx-auto" /> {tr("레벨 업! 이제 레벨 {n}이에요", { n: summary.levelUp })}
           </div>
         )}
         {passed && summary && summary.streak > 0 && (
-          <p className="mt-4 flex items-center justify-center gap-1 font-black text-orange-500"><Flame className="fill-orange-400" /> {summary.streak}일 연속 학습{summary.streakMilestone ? " 달성!" : ""}</p>
+          <p className="mt-4 flex items-center justify-center gap-1 font-black text-orange-500"><Flame className="fill-orange-400" /> {tr("{n}일 연속 학습", { n: summary.streak })}{summary.streakMilestone ? ` ${tr("달성!")}` : ""}</p>
         )}
         {summary?.achievements.map((id) => {
           const a = ACHIEVEMENTS.find((x) => x.id === id)!;
           return (
             <div key={id} className="animate-pop mt-3 flex items-center gap-3 rounded-2xl border-2 border-gold bg-amber-50 p-3 text-left dark:bg-amber-950/30">
               <Award className="shrink-0 text-gold" size={30} />
-              <div><p className="font-black">업적 달성: {a.titleKo}</p><p className="text-sm text-[var(--muted)]">{a.description} (+25 🐟)</p></div>
+              <div><p className="font-black">{tr("업적 달성")}: {pick(a.titleKo, a.title)}</p><p className="text-sm text-[var(--muted)]">{tr(a.description)} (+25 🐟)</p></div>
             </div>
           );
         })}
@@ -94,23 +95,23 @@ export function SummaryScreen({
 
         {weak.length > 0 && (
           <div className="mt-5 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-4 text-left">
-            <p className="font-black">반복되는 실수를 발견했어요</p>
+            <p className="font-black">{tr("반복되는 실수를 발견했어요")}</p>
             {weak.map((w) => {
               const lid = lessonForTag(w.tag);
               return (
                 <div key={w.tag} className="mt-2 flex items-center justify-between gap-2 text-sm">
-                  <span className="keep-all"><b>{tagLabel(w.tag)}</b> · 누적 정답률 {Math.round(w.acc * 100)}%</span>
-                  {lid && <Link href={`/lesson/${lid}?study=1`} className="shrink-0 font-bold text-[var(--accent)] underline">{lessonById[lid].titleKo} 복습</Link>}
+                  <span className="keep-all"><b>{tagLabel(w.tag)}</b> · {tr("누적 정답률")} {Math.round(w.acc * 100)}%</span>
+                  {lid && <Link href={`/lesson/${lid}?study=1`} className="shrink-0 font-bold text-[var(--accent)] underline">{tr("{title} 복습", { title: pick(lessonById[lid].titleKo, lessonById[lid].title) })}</Link>}
                 </div>
               );
             })}
-            <Link href="/session/weak" className="mt-3 block font-bold text-[var(--accent)]">약점 집중 연습 →</Link>
+            <Link href="/session/weak" className="mt-3 block font-bold text-[var(--accent)]">{tr("약점 집중 연습")} →</Link>
           </div>
         )}
 
         <div className="mt-8 grid gap-2">
-          <ButtonLink href={continueHref}>계속하기</ButtonLink>
-          {onRetry && <Button variant="secondary" onClick={onRetry}>다시 하기</Button>}
+          <ButtonLink href={continueHref}>{tr("계속하기")}</ButtonLink>
+          {onRetry && <Button variant="secondary" onClick={onRetry}>{tr("다시 하기")}</Button>}
         </div>
       </div>
     </div>

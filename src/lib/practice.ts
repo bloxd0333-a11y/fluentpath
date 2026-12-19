@@ -3,6 +3,7 @@ import { lessons } from "@/content/courses";
 import { vocabById, vocabulary } from "@/content/vocabulary";
 import { dueItems } from "./srs";
 import { weakestTags, type ProgressState } from "./progress";
+import { tr } from "./i18n";
 
 const exerciseById: Record<string, Exercise> = Object.fromEntries(lessons.flatMap((l) => l.exercises.map((e) => [e.id, e])));
 const lessonOfExercise: Record<string, string> = Object.fromEntries(lessons.flatMap((l) => l.exercises.map((e) => [e.id, l.id])));
@@ -40,8 +41,8 @@ export function vocabExercise(v: VocabEntry, salt = ""): Exercise {
   const opts = [v, ...others].sort((a, b) => h(a.id + salt) - h(b.id + salt));
   return {
     id: `vocab-${v.id}-mcq`, type: "mcq", tags: [`vocab:${v.id}`], feedback: fb,
-    prompt: `What does “${v.word}” mean?`, promptKo: "알맞은 뜻을 고르세요.",
-    options: opts.map((o) => ({ text: o.ko, why: o.id === v.id ? "정답입니다." : `이것은 '${o.word}'의 뜻입니다.` })),
+    prompt: `What does “${v.word}” mean?`, promptKo: tr("알맞은 뜻을 고르세요."),
+    options: opts.map((o) => ({ text: o.ko, why: o.id === v.id ? tr("정답입니다.") : tr("이것은 '{word}'의 뜻입니다.", { word: o.word }) })),
     answer: opts.findIndex((o) => o.id === v.id),
   };
 }

@@ -8,6 +8,7 @@ import { completeReview, recordAnswer, reviewKey } from "@/lib/progress";
 import { ButtonLink, Empty, Spinner } from "@/components/ui";
 import { Session, type SessionItem } from "@/components/lesson/Session";
 import { SummaryScreen } from "@/components/lesson/Summary";
+import { tr } from "@/lib/i18n";
 
 const TITLES: Record<PracticeKind, { title: string; empty: string }> = {
   review: { title: "간격 반복 복습", empty: "지금 복습할 항목이 없어요. 레슨을 학습하면 1일·3일·7일·14일·30일 뒤에 다시 나타나요." },
@@ -49,7 +50,7 @@ export default function PracticeSessionPage() {
 
   if (!ready) return <Spinner />;
   if (items.length === 0)
-    return <div className="pt-20"><Empty icon="Sparkles" title={TITLES[k].title} body={TITLES[k].empty} action={<ButtonLink href="/practice" className="mt-4">연습 페이지로</ButtonLink>} /></div>;
+    return <div className="pt-20"><Empty icon="Sparkles" title={tr(TITLES[k].title)} body={tr(TITLES[k].empty)} action={<ButtonLink href="/practice" className="mt-4">{tr("연습 페이지로")}</ButtonLink>} /></div>;
 
   return (
     <Session
@@ -61,7 +62,7 @@ export default function PracticeSessionPage() {
       onExit={() => router.push("/practice")}
       onFinish={finish}
       renderSummary={(summary, tally) => (
-        <SummaryScreen summary={summary} tally={tally} title={TITLES[k].title} continueHref="/practice" onRetry={() => setRun((r) => r + 1)} />
+        <SummaryScreen summary={summary} tally={tally} title={tr(TITLES[k].title)} continueHref="/practice" onRetry={() => setRun((r) => r + 1)} />
       )}
     />
   );

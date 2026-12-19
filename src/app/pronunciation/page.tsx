@@ -9,6 +9,7 @@ import { speechScore } from "@/lib/grading";
 import { listenOnce, sttSupported } from "@/lib/speech";
 import { Card, Pill, SectionTitle, cn } from "@/components/ui";
 import { SpeakButton } from "@/components/lesson/Teaching";
+import { pick, tr } from "@/lib/i18n";
 
 const DRILLS = [
   { label: "문장 강세", text: "I didn't say she stole the money.", note: "강세를 두는 단어에 따라 뜻이 달라집니다. 'I'를 강조하면 '내가 말한 게 아니야', 'stole'을 강조하면 '훔친 게 아니라 빌렸다'는 뜻이 됩니다." },
@@ -27,7 +28,7 @@ function Recorder({ target }: { target: string }) {
   useEffect(() => setSupported(sttSupported()), []);
   const result = said !== null ? speechScore(said, target) : null;
   if (supported === null) return null;
-  if (!supported) return <p className="text-xs text-[var(--muted)]">이 브라우저는 음성 인식을 지원하지 않아요 (Chrome·Edge·Safari 권장).</p>;
+  if (!supported) return <p className="text-xs text-[var(--muted)]">{tr("이 브라우저는 음성 인식을 지원하지 않아요 (Chrome·Edge·Safari 권장).")}</p>;
   return (
     <div className="mt-2">
       <button
@@ -41,20 +42,20 @@ function Recorder({ target }: { target: string }) {
             stop.current = l.stop;
             setSaid(await l.promise);
           } catch {
-            setErr("마이크를 사용할 수 없어요. 브라우저의 마이크 권한을 확인하세요.");
+            setErr(tr("마이크를 사용할 수 없어요. 브라우저의 마이크 권한을 확인하세요."));
           } finally {
             setListening(false);
           }
         }}
         className={cn("inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-sm font-extrabold text-white", listening ? "animate-pulse bg-coral" : "bg-[var(--accent)]")}
       >
-        {listening ? <><Square size={14} className="fill-white" /> 멈추기</> : <><Mic size={16} /> 녹음하고 비교</>}
+        {listening ? <><Square size={14} className="fill-white" /> {tr("멈추기")}</> : <><Mic size={16} /> {tr("녹음하고 비교")}</>}
       </button>
       {err && <p className="mt-1 text-xs font-bold text-coral">{err}</p>}
       {result && (
         <p className="mt-2 text-sm">
-          인식: <b>“{said || "…"}”</b> · 일치율 <b className={result.score >= 0.75 ? "text-mint" : "text-coral"}>{Math.round(result.score * 100)}%</b>
-          {result.missed.length > 0 && <> · 다시: <span className="font-bold text-coral">{result.missed.join(", ")}</span></>}
+          {tr("인식")}: <b>“{said || "…"}”</b> · {tr("일치율")} <b className={result.score >= 0.75 ? "text-mint" : "text-coral"}>{Math.round(result.score * 100)}%</b>
+          {result.missed.length > 0 && <> · {tr("다시")}: <span className="font-bold text-coral">{result.missed.join(", ")}</span></>}
         </p>
       )}
     </div>
@@ -65,11 +66,11 @@ export default function PronunciationLab() {
   const [custom, setCustom] = useState("");
   return (
     <div className="mx-auto max-w-3xl">
-      <Link href="/practice" className="mb-3 inline-flex items-center gap-1 font-bold text-[var(--muted)]"><ArrowLeft size={18} /> 연습</Link>
-      <h1 className="text-2xl font-black">발음 연구실</h1>
-      <p className="keep-all mb-6 text-[var(--muted)]">듣고(🔊), 천천히 듣고(🐢), 녹음해서 비교해 보세요. 비교는 브라우저 음성 인식이 알아들은 단어를 기준으로 하므로, 소리 하나하나의 정밀 평가가 아닌 '알아듣기 쉬운 발음인지'를 확인하는 용도입니다.</p>
+      <Link href="/practice" className="mb-3 inline-flex items-center gap-1 font-bold text-[var(--muted)]"><ArrowLeft size={18} /> {tr("연습")}</Link>
+      <h1 className="text-2xl font-black">{tr("발음 연구실")}</h1>
+      <p className="keep-all mb-6 text-[var(--muted)]">{tr("듣고(🔊), 천천히 듣고(🐢), 녹음해서 비교해 보세요. 비교는 브라우저 음성 인식이 알아들은 단어를 기준으로 하므로, 소리 하나하나의 정밀 평가가 아닌 '알아듣기 쉬운 발음인지'를 확인하는 용도입니다.")}</p>
 
-      <SectionTitle>소리별 레슨</SectionTitle>
+      <SectionTitle>{tr("소리별 레슨")}</SectionTitle>
       <div className="mb-8 grid gap-3 sm:grid-cols-3">
         {pronunciationTopics.map((p) => {
           const l = lessons.find((x) => x.pronunciationId === p.id);
@@ -78,28 +79,28 @@ export default function PronunciationLab() {
               <Card className="h-full p-4 transition hover:border-[var(--accent)]">
                 <Pill className="bg-sky-100 text-sky-700 dark:bg-navy-800 dark:text-sky-300">{p.level}</Pill>
                 <p className="mt-2 font-mono text-xl font-black">{p.sounds.map((s) => s.symbol).join(" ")}</p>
-                <p className="font-bold">{p.titleKo}</p>
+                <p className="font-bold">{pick(p.titleKo, p.title)}</p>
               </Card>
             </Link>
           );
         })}
       </div>
 
-      <SectionTitle>강세 · 연음 · 억양</SectionTitle>
+      <SectionTitle>{tr("강세 · 연음 · 억양")}</SectionTitle>
       <div className="mb-8 flex flex-col gap-3">
         {DRILLS.map((d) => (
           <Card key={d.text} className="p-4">
-            <p className="text-xs font-extrabold uppercase text-[var(--accent)]">{d.label}</p>
+            <p className="text-xs font-extrabold uppercase text-[var(--accent)]">{tr(d.label)}</p>
             <div className="flex items-center gap-1"><p className="flex-1 text-lg font-black">{d.text}</p><SpeakButton text={d.text} /><SpeakButton text={d.text} slow /></div>
-            <p className="keep-all text-sm text-[var(--muted)]">{d.note}</p>
+            <p className="keep-all text-sm text-[var(--muted)]">{tr(d.note)}</p>
             <Recorder target={d.text} />
           </Card>
         ))}
       </div>
 
-      <SectionTitle>내가 원하는 문장 연습</SectionTitle>
+      <SectionTitle>{tr("내가 원하는 문장 연습")}</SectionTitle>
       <Card className="p-4">
-        <input value={custom} onChange={(e) => setCustom(e.target.value.slice(0, 200))} placeholder="연습할 영어 단어나 문장을 입력하세요" className="w-full rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold outline-none focus:border-[var(--accent)]" lang="en" />
+        <input value={custom} onChange={(e) => setCustom(e.target.value.slice(0, 200))} placeholder={tr("연습할 영어 단어나 문장을 입력하세요")} className="w-full rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold outline-none focus:border-[var(--accent)]" lang="en" />
         {custom.trim() && (
           <div className="mt-2">
             <div className="flex items-center gap-1"><p className="flex-1 font-bold">{custom}</p><SpeakButton text={custom} /><SpeakButton text={custom} slow /></div>

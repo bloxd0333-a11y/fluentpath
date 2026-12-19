@@ -15,6 +15,7 @@ import { GrammarExplanation, PronunciationGuide, VocabCard } from "@/components/
 import { Session, type SessionItem } from "@/components/lesson/Session";
 import { SummaryScreen } from "@/components/lesson/Summary";
 import { KIND_META } from "@/components/learn/LessonIcon";
+import { pick, tr } from "@/lib/i18n";
 
 function LessonInner() {
   const { id } = useParams<{ id: string }>();
@@ -40,7 +41,7 @@ function LessonInner() {
 
   if (!ready) return <Spinner />;
   if (!lesson)
-    return <Empty icon="BookOpen" title="레슨을 찾을 수 없어요" body="주소가 올바른지 확인해 주세요." action={<ButtonLink href="/" className="mt-3">학습으로 돌아가기</ButtonLink>} />;
+    return <Empty icon="BookOpen" title={tr("레슨을 찾을 수 없어요")} body={tr("주소가 올바른지 확인해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
 
   const unit = unitById[lesson.unitId];
   const unlocked = isLessonUnlocked(state, lesson.id);
@@ -52,8 +53,8 @@ function LessonInner() {
       {lesson.vocabIds && (
         <div className="flex flex-col gap-4">
           <div>
-            <h2 className="text-2xl font-black">{lesson.titleKo}</h2>
-            <p className="keep-all text-[var(--muted)]">단어를 따로 외우기보다, 예문과 자주 쓰는 표현(연어) 속에서 익혀 보세요. 학습한 단어는 단어장에 저장되어 간격 반복으로 다시 나옵니다.</p>
+            <h2 className="text-2xl font-black">{pick(lesson.titleKo, lesson.title)}</h2>
+            <p className="keep-all text-[var(--muted)]">{tr("단어를 따로 외우기보다, 예문과 자주 쓰는 표현(연어) 속에서 익혀 보세요. 학습한 단어는 단어장에 저장되어 간격 반복으로 다시 나옵니다.")}</p>
           </div>
           {lesson.vocabIds.map((v) => <VocabCard key={v} v={vocabById[v]} />)}
         </div>
@@ -65,10 +66,10 @@ function LessonInner() {
     const hearts = currentHearts(state.hearts).count;
     return (
       <div className="pb-32 pt-4">
-        <button onClick={() => router.back()} className="mb-4 flex items-center gap-1 font-bold text-[var(--muted)] hover:text-[var(--text)]"><ArrowLeft size={18} /> 뒤로</button>
-        <p className="mb-1 text-sm font-extrabold text-[var(--accent)]">{unit.level} · {unit.index}단원 · {KIND_META[lesson.kind].label}</p>
+        <button onClick={() => router.back()} className="mb-4 flex items-center gap-1 font-bold text-[var(--muted)] hover:text-[var(--text)]"><ArrowLeft size={18} /> {tr("뒤로")}</button>
+        <p className="mb-1 text-sm font-extrabold text-[var(--accent)]">{unit.level} · {tr("{n}단원", { n: unit.index })} · {tr(KIND_META[lesson.kind].label)}</p>
         <div className="mb-6 rounded-2xl bg-[var(--surface-2)] p-4">
-          <p className="text-sm font-extrabold">학습 목표</p>
+          <p className="text-sm font-extrabold">{tr("학습 목표")}</p>
           <p className="keep-all">{lesson.objective}</p>
         </div>
         {teaching}
@@ -76,14 +77,14 @@ function LessonInner() {
           <div className="mx-auto max-w-2xl px-4 py-4">
             {unlocked ? (
               lesson.kind === "exam" && hearts === 0 ? (
-                <p className="text-center font-bold text-berry"><Heart className="mr-1 inline" size={18} />하트가 없어요. 복습으로 하트를 얻은 뒤 시험을 볼 수 있어요.</p>
+                <p className="text-center font-bold text-berry"><Heart className="mr-1 inline" size={18} />{tr("하트가 없어요. 복습으로 하트를 얻은 뒤 시험을 볼 수 있어요.")}</p>
               ) : studyOnly ? (
-                <ButtonLink href={`/lesson/${lesson.id}`} className="w-full">연습 문제 풀기 ({lesson.exercises.length}문제)</ButtonLink>
+                <ButtonLink href={`/lesson/${lesson.id}`} className="w-full">{tr("연습 문제 풀기 ({n}문제)", { n: lesson.exercises.length })}</ButtonLink>
               ) : (
-                <Button className="w-full" onClick={() => setPhase("practice")}>연습 문제 풀기 ({lesson.exercises.length}문제)</Button>
+                <Button className="w-full" onClick={() => setPhase("practice")}>{tr("연습 문제 풀기 ({n}문제)", { n: lesson.exercises.length })}</Button>
               )
             ) : (
-              <p className="text-center text-sm font-bold text-[var(--muted)]"><Lock size={14} className="mr-1 inline" />설명은 언제든 읽을 수 있어요. 연습 문제는 앞 레슨을 통과하면 열립니다.</p>
+              <p className="text-center text-sm font-bold text-[var(--muted)]"><Lock size={14} className="mr-1 inline" />{tr("설명은 언제든 읽을 수 있어요. 연습 문제는 앞 레슨을 통과하면 열립니다.")}</p>
             )}
           </div>
         </div>
@@ -92,10 +93,10 @@ function LessonInner() {
   }
 
   if (!unlocked) {
-    return <Empty icon="BookOpen" title="아직 잠긴 레슨이에요" body="같은 단원의 앞 레슨을 먼저 통과해 주세요." action={<ButtonLink href="/" className="mt-3">학습으로 돌아가기</ButtonLink>} />;
+    return <Empty icon="BookOpen" title={tr("아직 잠긴 레슨이에요")} body={tr("같은 단원의 앞 레슨을 먼저 통과해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
   }
   if (lesson.kind === "exam" && currentHearts(state.hearts).count === 0) {
-    return <Empty icon="BookOpen" title="하트가 없어요" body="단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다." action={<ButtonLink href="/session/review" className="mt-3">복습하고 하트 얻기</ButtonLink>} />;
+    return <Empty icon="BookOpen" title={tr("하트가 없어요")} body={tr("단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다.")} action={<ButtonLink href="/session/review" className="mt-3">{tr("복습하고 하트 얻기")}</ButtonLink>} />;
   }
 
   const items: SessionItem[] = lesson.exercises.map((ex) => ({ ex }));
@@ -109,7 +110,7 @@ function LessonInner() {
       onExit={() => router.push("/")}
       onFinish={finish}
       renderSummary={(summary, tally) => (
-        <SummaryScreen summary={summary} tally={tally} title={lesson.titleKo} passAccuracy={lesson.passAccuracy} onRetry={() => setRun((r) => r + 1)} />
+        <SummaryScreen summary={summary} tally={tally} title={pick(lesson.titleKo, lesson.title)} passAccuracy={lesson.passAccuracy} onRetry={() => setRun((r) => r + 1)} />
       )}
     />
   );

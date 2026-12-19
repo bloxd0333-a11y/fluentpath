@@ -6,6 +6,7 @@ import {
   Award, BookOpen, BookOpenCheck, CalendarCheck, Circle, Flame, Footprints, GraduationCap, Library, Loader2, Mic, Rocket,
   RotateCcw, Sparkles, Sprout, Target, Trophy, Users, X, type LucideIcon,
 } from "lucide-react";
+import { tr } from "@/lib/i18n";
 
 const ICONS: Record<string, LucideIcon> = {
   Award, BookOpen, BookOpenCheck, CalendarCheck, Flame, Footprints, GraduationCap, Library, Mic, Rocket, RotateCcw, Sparkles, Sprout, Target, Trophy, Users,
@@ -104,7 +105,8 @@ export function Empty({ icon, title, body, action }: { icon: string; title: stri
   );
 }
 
-export function Spinner({ label = "불러오는 중…" }: { label?: string }) {
+export function Spinner({ label }: { label?: string }) {
+  label ??= tr("불러오는 중…");
   return (
     <div className="flex items-center justify-center gap-3 py-16 text-[var(--muted)]" role="status">
       <Loader2 className="animate-spin" />
@@ -120,7 +122,7 @@ export function Modal({ open, onClose, children, title }: { open: boolean; onClo
       <div className="animate-rise max-h-[90dvh] w-full overflow-y-auto rounded-t-3xl bg-[var(--surface)] p-6 sm:max-w-md sm:rounded-3xl" onClick={(e) => e.stopPropagation()}>
         <div className="mb-4 flex items-center justify-between">
           <h3 className="text-xl font-extrabold">{title}</h3>
-          <button onClick={onClose} className="rounded-xl p-2 text-[var(--muted)] hover:bg-[var(--surface-2)]" aria-label="닫기">
+          <button onClick={onClose} className="rounded-xl p-2 text-[var(--muted)] hover:bg-[var(--surface-2)]" aria-label={tr("닫기")}>
             <X size={20} />
           </button>
         </div>

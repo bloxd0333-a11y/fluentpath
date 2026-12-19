@@ -7,6 +7,7 @@ import { useStore } from "@/lib/store";
 import { weakestTags } from "@/lib/progress";
 import { tagLabel } from "@/lib/tags";
 import { Button, Card, Spinner, cn } from "@/components/ui";
+import { tr } from "@/lib/i18n";
 
 type Mode = "chat" | "analyze" | "writing";
 const MODES: { id: Mode; label: string; icon: typeof Bot; placeholder: string; intro: string }[] = [
@@ -99,7 +100,7 @@ function TutorInner() {
         setMsgs([...history, { role: "assistant", content: acc }]);
       }
     } catch (e) {
-      if ((e as Error).name !== "AbortError") setMsgs([...history, { role: "assistant", content: "⚠️ AI 튜터에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요." }]);
+      if ((e as Error).name !== "AbortError") setMsgs([...history, { role: "assistant", content: tr("⚠️ AI 튜터에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.") }]);
     } finally {
       setBusy(false);
       abort.current = null;
@@ -110,27 +111,27 @@ function TutorInner() {
 
   return (
     <div className="mx-auto flex max-w-3xl flex-col">
-      <h1 className="text-2xl font-black">AI 튜터</h1>
+      <h1 className="text-2xl font-black">{tr("AI 튜터")}</h1>
       <div className="my-4 flex gap-2 overflow-x-auto" role="tablist">
         {MODES.map((x) => (
           <button key={x.id} role="tab" aria-selected={mode === x.id} onClick={() => { setMode(x.id); setMsgs([]); }} className={cn("flex shrink-0 items-center gap-1.5 rounded-2xl border-2 px-4 py-2 font-extrabold", mode === x.id ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
-            <x.icon size={18} /> {x.label}
+            <x.icon size={18} /> {tr(x.label)}
           </button>
         ))}
       </div>
 
       {configured === false && (
         <Card className="mb-4 border-gold p-4">
-          <p className="font-black">AI 튜터가 아직 연결되지 않았어요</p>
+          <p className="font-black">{tr("AI 튜터가 아직 연결되지 않았어요")}</p>
           <p className="keep-all mt-1 text-sm text-[var(--muted)]">
-            이 기능은 서버에 Anthropic API 키(<code>ANTHROPIC_API_KEY</code>)가 설정되어야 작동합니다. 관리자가 배포 환경 변수에 키를 추가하면 바로 사용할 수 있어요. 그 전까지는 레슨의 한국어 설명과 해설을 이용해 주세요.
+            {tr("이 기능은 서버에 Anthropic API 키(ANTHROPIC_API_KEY)가 설정되어야 작동합니다. 관리자가 배포 환경 변수에 키를 추가하면 바로 사용할 수 있어요. 그 전까지는 레슨의 한국어 설명과 해설을 이용해 주세요.")}
           </p>
         </Card>
       )}
 
       <Card className="mb-4 p-4">
-        <p className="keep-all text-sm">{m.intro}</p>
-        <p className="keep-all mt-2 text-xs text-[var(--muted)]">AI 튜터는 확실하지 않은 내용은 확실하지 않다고 말하도록 설정되어 있지만, 실수할 수 있어요. 중요한 내용은 레슨 설명과 함께 확인하세요. 현재 수준 {state.profile.cefr}에 맞춰 답합니다.</p>
+        <p className="keep-all text-sm">{tr(m.intro)}</p>
+        <p className="keep-all mt-2 text-xs text-[var(--muted)]">{tr("AI 튜터는 확실하지 않은 내용은 확실하지 않다고 말하도록 설정되어 있지만, 실수할 수 있어요. 중요한 내용은 레슨 설명과 함께 확인하세요. 현재 수준 {level}에 맞춰 답합니다.", { level: state.profile.cefr })}</p>
       </Card>
 
       <div className="flex flex-col gap-3 pb-44">
@@ -138,7 +139,7 @@ function TutorInner() {
           <div key={i} className={cn("flex gap-2", msg.role === "user" && "flex-row-reverse")}>
             <span className={cn("grid size-8 shrink-0 place-items-center rounded-full", msg.role === "user" ? "bg-[var(--surface-2)]" : "bg-[var(--accent)] text-white")}>{msg.role === "user" ? <User size={16} /> : <Bot size={16} />}</span>
             <div className={cn("keep-all max-w-[85%] rounded-2xl px-4 py-3 leading-7", msg.role === "user" ? "whitespace-pre-wrap bg-[var(--accent)] text-white" : "border-2 border-[var(--border)] bg-[var(--surface)]")}>
-              {msg.role === "assistant" ? (msg.content ? <div dangerouslySetInnerHTML={{ __html: renderMarkdown(msg.content) }} /> : <span className="animate-pulse text-[var(--muted)]">생각 중…</span>) : msg.content}
+              {msg.role === "assistant" ? (msg.content ? <div dangerouslySetInnerHTML={{ __html: renderMarkdown(msg.content) }} /> : <span className="animate-pulse text-[var(--muted)]">{tr("생각 중…")}</span>) : msg.content}
             </div>
           </div>
         ))}
@@ -151,15 +152,15 @@ function TutorInner() {
             value={input}
             onChange={(e) => setInput(e.target.value.slice(0, 6000))}
             onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && mode !== "writing") { e.preventDefault(); send(); } }}
-            placeholder={m.placeholder}
+            placeholder={tr(m.placeholder)}
             rows={mode === "writing" ? 5 : 2}
             className="flex-1 resize-none rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-3 font-semibold outline-none focus:border-[var(--accent)]"
             disabled={configured === false}
           />
           {busy ? (
-            <Button variant="secondary" onClick={() => abort.current?.abort()} aria-label="중지"><Square size={18} /></Button>
+            <Button variant="secondary" onClick={() => abort.current?.abort()} aria-label={tr("중지")}><Square size={18} /></Button>
           ) : (
-            <Button onClick={send} disabled={!input.trim() || configured === false} aria-label="보내기"><Send size={18} /></Button>
+            <Button onClick={send} disabled={!input.trim() || configured === false} aria-label={tr("보내기")}><Send size={18} /></Button>
           )}
         </div>
       </div>

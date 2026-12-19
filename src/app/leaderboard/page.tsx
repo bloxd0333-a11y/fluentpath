@@ -8,6 +8,7 @@ import { supabase } from "@/lib/supabase";
 import { DEMOTE_BOTTOM, LEAGUE_KO, PROMOTE_TOP, weekKey } from "@/lib/gamification";
 import { shopItemById } from "@/lib/catalog";
 import { Button, ButtonLink, Card, Empty, Spinner, cn } from "@/components/ui";
+import { tr } from "@/lib/i18n";
 
 interface Row { user_id: string; display_name: string; avatar: string | null; xp: number; is_me: boolean }
 interface Board { league: number; rows: Row[]; friend_code: string | null; last_result: string | null }
@@ -21,7 +22,7 @@ function daysLeft() {
   const ms = end.getTime() - now.getTime();
   const d = Math.floor(ms / 86_400_000);
   const h = Math.floor((ms % 86_400_000) / 3_600_000);
-  return d > 0 ? `${d}일 ${h}시간` : `${h}시간`;
+  return d > 0 ? tr("{d}일 {h}시간", { d, h }) : tr("{h}시간", { h });
 }
 
 export default function LeaderboardPage() {
@@ -58,9 +59,9 @@ export default function LeaderboardPage() {
     const sb = supabase();
     if (!sb || !code.trim()) return;
     const r = await sb.rpc("add_friend", { code: code.trim().toUpperCase() });
-    if (r.error) setMsg(r.error.message.includes("not_found") ? "그 코드를 가진 학습자를 찾지 못했어요." : "친구를 추가하지 못했어요.");
+    if (r.error) setMsg(r.error.message.includes("not_found") ? tr("그 코드를 가진 학습자를 찾지 못했어요.") : tr("친구를 추가하지 못했어요."));
     else {
-      setMsg("친구를 추가했어요!");
+      setMsg(tr("친구를 추가했어요!"));
       setCode("");
       load();
     }
@@ -71,17 +72,17 @@ export default function LeaderboardPage() {
   if (!cloud || !session) {
     return (
       <div className="mx-auto max-w-2xl">
-        <h1 className="mb-4 text-2xl font-black">랭킹</h1>
+        <h1 className="mb-4 text-2xl font-black">{tr("랭킹")}</h1>
         <Card className="p-5">
-          <p className="text-sm font-bold text-[var(--muted)]">이번 주 내 XP</p>
+          <p className="text-sm font-bold text-[var(--muted)]">{tr("이번 주 내 XP")}</p>
           <p className="text-4xl font-black">{state.weekly.xp.toLocaleString()} XP</p>
-          <p className="mt-1 text-sm text-[var(--muted)]">주간 리그 종료까지 {daysLeft()}</p>
+          <p className="mt-1 text-sm text-[var(--muted)]">{tr("주간 리그 종료까지 {time}", { time: daysLeft() })}</p>
         </Card>
         <Empty
           icon="Trophy"
-          title="리그와 친구 랭킹은 계정이 필요해요"
-          body={cloud ? "로그인하면 비슷한 학습자들과 주간 XP로 경쟁하고, 상위 5명은 다음 리그로 승급해요. 친구 코드로 친구 랭킹도 만들 수 있어요." : "이 버전은 아직 계정 서버가 연결되지 않았어요. 서버가 연결되면 실제 학습자들과의 주간 리그가 열립니다. 가짜 순위는 보여 드리지 않아요."}
-          action={cloud ? <ButtonLink href="/login" className="mt-3">로그인 / 계정 만들기</ButtonLink> : undefined}
+          title={tr("리그와 친구 랭킹은 계정이 필요해요")}
+          body={cloud ? tr("로그인하면 비슷한 학습자들과 주간 XP로 경쟁하고, 상위 5명은 다음 리그로 승급해요. 친구 코드로 친구 랭킹도 만들 수 있어요.") : tr("이 버전은 아직 계정 서버가 연결되지 않았어요. 서버가 연결되면 실제 학습자들과의 주간 리그가 열립니다. 가짜 순위는 보여 드리지 않아요.")}
+          action={cloud ? <ButtonLink href="/login" className="mt-3">{tr("로그인 / 계정 만들기")}</ButtonLink> : undefined}
         />
       </div>
     );
@@ -95,31 +96,31 @@ export default function LeaderboardPage() {
       <div className="mb-5 flex items-center gap-4">
         <div className="grid size-16 place-items-center rounded-2xl text-white" style={{ background: LEAGUE_COLORS[league] }}><Shield size={34} className="fill-white/30" /></div>
         <div>
-          <h1 className="text-2xl font-black">{LEAGUE_KO[league]} 리그</h1>
-          <p className="text-sm text-[var(--muted)]">종료까지 {daysLeft()} · 상위 {PROMOTE_TOP}명 승급, 하위 {DEMOTE_BOTTOM}명 강등</p>
+          <h1 className="text-2xl font-black">{tr("{name} 리그", { name: tr(LEAGUE_KO[league]) })}</h1>
+          <p className="text-sm text-[var(--muted)]">{tr("종료까지 {time} · 상위 {up}명 승급, 하위 {down}명 강등", { time: daysLeft(), up: PROMOTE_TOP, down: DEMOTE_BOTTOM })}</p>
         </div>
       </div>
       {board?.last_result && (
         <p className="animate-rise mb-4 rounded-2xl bg-[var(--surface-2)] p-3 text-center font-bold">
-          {board.last_result === "promoted" ? "🎉 지난주 결과: 승급했어요!" : board.last_result === "demoted" ? "지난주 결과: 강등되었어요. 이번 주에 다시 올라가 봐요!" : "지난주 결과: 리그를 유지했어요."}
+          {board.last_result === "promoted" ? tr("🎉 지난주 결과: 승급했어요!") : board.last_result === "demoted" ? tr("지난주 결과: 강등되었어요. 이번 주에 다시 올라가 봐요!") : tr("지난주 결과: 리그를 유지했어요.")}
         </p>
       )}
 
       <div className="mb-4 flex gap-2">
         {(["league", "friends"] as const).map((t) => (
           <button key={t} onClick={() => setTab(t)} className={cn("flex-1 rounded-2xl border-2 py-2 font-extrabold", tab === t ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
-            {t === "league" ? "리그" : "친구"}
+            {t === "league" ? tr("리그") : tr("친구")}
           </button>
         ))}
       </div>
 
-      {error && <p className="mb-4 rounded-2xl bg-red-50 p-3 text-sm font-bold text-coral dark:bg-red-950/30">랭킹을 불러오지 못했어요: {error}</p>}
+      {error && <p className="mb-4 rounded-2xl bg-red-50 p-3 text-sm font-bold text-coral dark:bg-red-950/30">{tr("랭킹을 불러오지 못했어요")}: {error}</p>}
       {!rows && !error && <Spinner />}
 
       {rows && (
         <Card className="overflow-hidden">
           {rows.length === 0 ? (
-            <Empty icon="Users" title={tab === "friends" ? "아직 친구가 없어요" : "이번 주 리그에 아직 아무도 없어요"} body={tab === "friends" ? "아래 친구 코드를 공유하거나, 친구의 코드를 입력하세요." : "레슨을 완료해 XP를 얻으면 리그에 참가해요."} />
+            <Empty icon="Users" title={tab === "friends" ? tr("아직 친구가 없어요") : tr("이번 주 리그에 아직 아무도 없어요")} body={tab === "friends" ? tr("아래 친구 코드를 공유하거나, 친구의 코드를 입력하세요.") : tr("레슨을 완료해 XP를 얻으면 리그에 참가해요.")} />
           ) : (
             <ol>
               {rows.map((r, i) => {
@@ -129,9 +130,9 @@ export default function LeaderboardPage() {
                   <li key={r.user_id} className={cn("flex items-center gap-3 border-b border-[var(--border)] px-4 py-3 last:border-0", r.is_me && "bg-sky-50 dark:bg-navy-800")}>
                     <span className={cn("w-6 text-center font-black", i < 3 ? "text-gold" : "text-[var(--muted)]")}>{i + 1}</span>
                     <span className="grid size-10 place-items-center rounded-full bg-[var(--surface-2)] text-2xl">{shopItemById[r.avatar ?? ""]?.value ?? "🐟"}</span>
-                    <span className="min-w-0 flex-1 truncate font-extrabold">{r.display_name}{r.is_me && " (나)"}</span>
-                    {promote && <ArrowUp size={16} className="text-mint" aria-label="승급권" />}
-                    {demote && <ArrowDown size={16} className="text-coral" aria-label="강등권" />}
+                    <span className="min-w-0 flex-1 truncate font-extrabold">{r.display_name}{r.is_me && ` (${tr("나")})`}</span>
+                    {promote && <ArrowUp size={16} className="text-mint" aria-label={tr("승급권")} />}
+                    {demote && <ArrowDown size={16} className="text-coral" aria-label={tr("강등권")} />}
                     <span className="font-bold text-[var(--muted)]">{r.xp.toLocaleString()} XP</span>
                   </li>
                 );
@@ -143,17 +144,17 @@ export default function LeaderboardPage() {
 
       {tab === "friends" && (
         <Card className="mt-4 p-4">
-          <p className="flex items-center gap-2 font-extrabold"><Users size={18} /> 내 친구 코드</p>
+          <p className="flex items-center gap-2 font-extrabold"><Users size={18} /> {tr("내 친구 코드")}</p>
           <div className="mt-2 flex items-center gap-2">
             <code className="flex-1 rounded-xl bg-[var(--surface-2)] px-3 py-2 text-lg font-black tracking-widest">{board?.friend_code ?? "…"}</code>
-            <Button variant="secondary" className="!px-3 !py-2" onClick={() => board?.friend_code && navigator.clipboard.writeText(board.friend_code).then(() => setMsg("복사했어요."))} aria-label="복사"><Copy size={18} /></Button>
+            <Button variant="secondary" className="!px-3 !py-2" onClick={() => board?.friend_code && navigator.clipboard.writeText(board.friend_code).then(() => setMsg(tr("복사했어요.")))} aria-label={tr("복사")}><Copy size={18} /></Button>
           </div>
           <form className="mt-3 flex gap-2" onSubmit={(e) => { e.preventDefault(); addFriend(); }}>
-            <input value={code} onChange={(e) => setCode(e.target.value.slice(0, 12))} placeholder="친구 코드 입력" className="min-w-0 flex-1 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold uppercase" />
-            <Button className="!px-3 !py-2" disabled={!code.trim()}><UserPlus size={18} /> 추가</Button>
+            <input value={code} onChange={(e) => setCode(e.target.value.slice(0, 12))} placeholder={tr("친구 코드 입력")} className="min-w-0 flex-1 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold uppercase" />
+            <Button className="!px-3 !py-2" disabled={!code.trim()}><UserPlus size={18} /> {tr("추가")}</Button>
           </form>
           {msg && <p className="mt-2 text-sm font-bold text-[var(--muted)]">{msg}</p>}
-          <p className="keep-all mt-3 text-xs text-[var(--muted)]">프로필에서 ‘랭킹 비공개’를 켜면 리그에는 표시되지 않고 친구에게만 보여요. <Link href="/profile" className="underline">설정</Link></p>
+          <p className="keep-all mt-3 text-xs text-[var(--muted)]">{tr("프로필에서 ‘랭킹 비공개’를 켜면 리그에는 표시되지 않고 친구에게만 보여요.")} <Link href="/profile" className="underline">{tr("설정")}</Link></p>
         </Card>
       )}
     </div>

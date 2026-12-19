@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { Award, BookA, Clock, Flame, LogIn, LogOut, Pencil, Snowflake, Target, Trophy, Zap } from "lucide-react";
+import { Award, BookA, Clock, Flame, Languages, LogIn, LogOut, Pencil, Snowflake, Target, Trophy, Zap } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { ACHIEVEMENTS, shopItemById } from "@/lib/catalog";
 import { achievementStats, weakestTags } from "@/lib/progress";
@@ -13,6 +13,7 @@ import { courses, lessonById } from "@/content/courses";
 import type { CEFR } from "@/content/types";
 import { Button, Card, Icon, Modal, Progress, SectionTitle, Spinner, cn } from "@/components/ui";
 import { DayBars, PercentBars } from "@/components/profile/Charts";
+import { LANGUAGES, getLang, pick, tr, type Lang } from "@/lib/i18n";
 
 const SKILLS: { id: "grammar" | "vocabulary" | "pronunciation" | "reading" | "listening" | "writing" | "speaking"; label: string }[] = [
   { id: "grammar", label: "문법" },
@@ -28,13 +29,13 @@ function lastDays(n: number, end = new Date()) {
   return Array.from({ length: n }, (_, i) => {
     const d = new Date(end);
     d.setDate(d.getDate() - (n - 1 - i));
-    return { key: dayKey(d), label: `${d.getMonth() + 1}/${d.getDate()} ${"일월화수목금토"[d.getDay()]}` };
+    return { key: dayKey(d), label: `${d.getMonth() + 1}/${d.getDate()} ${new Intl.DateTimeFormat(getLang(), { weekday: "narrow" }).format(d)}` };
   });
 }
 
 function fmtMinutes(sec: number) {
   const m = Math.round(sec / 60);
-  return m >= 60 ? `${Math.floor(m / 60)}시간 ${m % 60}분` : `${m}분`;
+  return m >= 60 ? tr("{h}시간 {m}분", { h: Math.floor(m / 60), m: m % 60 }) : tr("{m}분", { m });
 }
 
 export default function ProfilePage() {
@@ -52,7 +53,7 @@ export default function ProfilePage() {
     const skill = SKILLS.map((s) => {
       let c = 0, t = 0;
       for (const [tag, v] of Object.entries(state.skills)) if (skillOfTag(tag) === s.id) { c += v.correct; t += v.total; }
-      return { label: s.label, pct: t ? Math.round((c / t) * 100) : null, detail: `${t}문제` };
+      return { label: tr(s.label), pct: t ? Math.round((c / t) * 100) : null, detail: tr("{n}문제", { n: t }) };
     });
     const totalAnswers = Object.values(state.activity).reduce((a, d) => ({ c: a.c + d.correct, t: a.t + d.total }), { c: 0, t: 0 });
     const totalSeconds = Object.values(state.activity).reduce((a, d) => a + d.seconds, 0);
@@ -84,12 +85,12 @@ export default function ProfilePage() {
 
   const toggleNotifications = async () => {
     if (state.profile.notifications) return setProfile({ notifications: false });
-    if (!("Notification" in window)) return setNotifMsg("이 브라우저는 알림을 지원하지 않아요.");
+    if (!("Notification" in window)) return setNotifMsg(tr("이 브라우저는 알림을 지원하지 않아요."));
     const p = await Notification.requestPermission();
     if (p === "granted") {
       setProfile({ notifications: true });
-      setNotifMsg("켜졌어요. 저녁 8시 이후 FluentPath를 열었을 때 오늘 학습하지 않았다면 알림을 보내요. (앱을 닫은 상태의 푸시 알림은 아직 지원하지 않아요.)");
-    } else setNotifMsg("알림 권한이 거부되었어요. 브라우저 설정에서 허용할 수 있어요.");
+      setNotifMsg(tr("켜졌어요. 저녁 8시 이후 FluentPath를 열었을 때 오늘 학습하지 않았다면 알림을 보내요. (앱을 닫은 상태의 푸시 알림은 아직 지원하지 않아요.)"));
+    } else setNotifMsg(tr("알림 권한이 거부되었어요. 브라우저 설정에서 허용할 수 있어요."));
   };
 
   return (
@@ -106,29 +107,29 @@ export default function ProfilePage() {
             {editing ? (
               <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); setProfile({ displayName: name.trim() || "Learner" }); setEditing(false); }}>
                 <input value={name} onChange={(e) => setName(e.target.value.slice(0, 24))} className="min-w-0 flex-1 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-1 font-bold" autoFocus />
-                <Button className="!px-3 !py-1">저장</Button>
+                <Button className="!px-3 !py-1">{tr("저장")}</Button>
               </form>
             ) : (
               <button onClick={() => setEditing(true)} className="flex items-center gap-2 text-2xl font-black">{state.profile.displayName} <Pencil size={16} className="text-[var(--muted)]" /></button>
             )}
-            <p className="text-sm text-[var(--muted)]">{session ? session.user.email : "게스트 · 이 기기에만 저장"}</p>
+            <p className="text-sm text-[var(--muted)]">{session ? session.user.email : tr("게스트 · 이 기기에만 저장")}</p>
             <div className="mt-3 flex items-center gap-2">
               <span className="rounded-xl bg-[var(--accent)] px-2.5 py-1 text-sm font-black text-white">{state.profile.cefr}</span>
-              <span className="font-extrabold">레벨 {lv.level}</span>
+              <span className="font-extrabold">{tr("레벨 {n}", { n: lv.level })}</span>
             </div>
-            <Progress value={lv.into} max={lv.needed} className="mt-2" label="다음 레벨까지" />
-            <p className="mt-1 text-xs text-[var(--muted)]">다음 레벨까지 {lv.needed - lv.into} XP</p>
+            <Progress value={lv.into} max={lv.needed} className="mt-2" label={tr("다음 레벨까지")} />
+            <p className="mt-1 text-xs text-[var(--muted)]">{tr("다음 레벨까지")} {lv.needed - lv.into} XP</p>
           </div>
         </Card>
 
         <div className="grid grid-cols-2 gap-3">
           {[
-            { icon: <Flame className="text-orange-500" />, v: streak.value, l: "현재 스트릭" },
-            { icon: <Zap className="text-gold" />, v: state.xp.toLocaleString(), l: "총 XP" },
-            { icon: <Trophy className="text-sky-500" />, v: lessonsDone, l: "완료한 레슨" },
-            { icon: <BookA className="text-mint" />, v: state.notebook.length, l: "학습한 단어" },
-            { icon: <Target className="text-coral" />, v: stats.accuracy === null ? "–" : `${stats.accuracy}%`, l: "전체 정답률" },
-            { icon: <Clock className="text-violet-500" />, v: fmtMinutes(stats.totalSeconds), l: "총 학습 시간" },
+            { icon: <Flame className="text-orange-500" />, v: streak.value, l: tr("현재 스트릭") },
+            { icon: <Zap className="text-gold" />, v: state.xp.toLocaleString(), l: tr("총 XP") },
+            { icon: <Trophy className="text-sky-500" />, v: lessonsDone, l: tr("완료한 레슨") },
+            { icon: <BookA className="text-mint" />, v: state.notebook.length, l: tr("학습한 단어") },
+            { icon: <Target className="text-coral" />, v: stats.accuracy === null ? "–" : `${stats.accuracy}%`, l: tr("전체 정답률") },
+            { icon: <Clock className="text-violet-500" />, v: fmtMinutes(stats.totalSeconds), l: tr("총 학습 시간") },
           ].map((s) => (
             <Card key={s.l} className="flex items-center gap-3 p-3">
               {s.icon}
@@ -136,42 +137,48 @@ export default function ProfilePage() {
             </Card>
           ))}
         </div>
-        <p className="flex items-center gap-1.5 text-sm text-[var(--muted)]"><Snowflake size={16} /> 스트릭 보호 {state.streak.freezes}개 · 최장 스트릭 {state.streak.longest}일</p>
+        <p className="flex items-center gap-1.5 text-sm text-[var(--muted)]"><Snowflake size={16} /> {tr("스트릭 보호 {n}개 · 최장 스트릭 {d}일", { n: state.streak.freezes, d: state.streak.longest })}</p>
 
         <Card className="p-5">
-          <SectionTitle>설정</SectionTitle>
+          <SectionTitle>{tr("설정")}</SectionTitle>
           <div className="flex flex-col gap-4 text-sm">
             <label className="flex items-center justify-between gap-3 font-bold">
-              화면 모드
+              <span className="flex items-center gap-1.5"><Languages size={16} /> {tr("앱 언어")}</span>
+              <select value={state.profile.uiLang ?? "ko"} onChange={(e) => setProfile({ uiLang: e.target.value as Lang })} className="rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-2 py-1">
+                {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.flag} {l.native}</option>)}
+              </select>
+            </label>
+            <label className="flex items-center justify-between gap-3 font-bold">
+              {tr("화면 모드")}
               <select value={state.profile.theme} onChange={(e) => setProfile({ theme: e.target.value as "light" })} className="rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-2 py-1">
-                <option value="system">시스템 설정</option><option value="light">라이트</option><option value="dark">다크</option>
+                <option value="system">{tr("시스템 설정")}</option><option value="light">{tr("라이트")}</option><option value="dark">{tr("다크")}</option>
               </select>
             </label>
             <label className="flex items-center justify-between gap-3 font-bold">
-              현재 레벨
+              {tr("현재 레벨")}
               <select value={state.profile.cefr} onChange={(e) => setProfile({ cefr: e.target.value as CEFR })} className="rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-2 py-1">
-                {courses.map((c) => <option key={c.level} value={c.level}>{c.level} {c.nameKo}</option>)}
+                {courses.map((c) => <option key={c.level} value={c.level}>{c.level} {pick(c.nameKo, c.name)}</option>)}
               </select>
             </label>
             <label className="flex items-center justify-between gap-3 font-bold">
-              하루 목표
+              {tr("하루 목표")}
               <select value={state.profile.dailyGoalXp} onChange={(e) => setProfile({ dailyGoalXp: Number(e.target.value) })} className="rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-2 py-1">
                 {[30, 50, 100, 150].map((x) => <option key={x} value={x}>{x} XP</option>)}
               </select>
             </label>
-            <Toggle label="도전 모드 (일반 레슨에서도 하트 사용)" on={state.profile.challengeMode} onChange={(v) => setProfile({ challengeMode: v })} />
-            <Toggle label="랭킹 비공개 (친구에게만 표시)" on={state.profile.leaderboardPrivate} onChange={(v) => setProfile({ leaderboardPrivate: v })} />
-            <Toggle label="스트릭 알림" on={state.profile.notifications} onChange={toggleNotifications} />
+            <Toggle label={tr("도전 모드 (일반 레슨에서도 하트 사용)")} on={state.profile.challengeMode} onChange={(v) => setProfile({ challengeMode: v })} />
+            <Toggle label={tr("랭킹 비공개 (친구에게만 표시)")} on={state.profile.leaderboardPrivate} onChange={(v) => setProfile({ leaderboardPrivate: v })} />
+            <Toggle label={tr("스트릭 알림")} on={state.profile.notifications} onChange={toggleNotifications} />
             {notifMsg && <p className="keep-all text-xs text-[var(--muted)]">{notifMsg}</p>}
             <div className="border-t border-[var(--border)] pt-4">
               {session ? (
-                <Button variant="secondary" className="w-full" onClick={signOut}><LogOut size={18} /> 로그아웃</Button>
+                <Button variant="secondary" className="w-full" onClick={signOut}><LogOut size={18} /> {tr("로그아웃")}</Button>
               ) : cloud ? (
-                <Link href="/login" className="flex w-full items-center justify-center gap-2 rounded-2xl bg-[var(--accent)] px-5 py-3 font-extrabold text-white"><LogIn size={18} /> 로그인 / 계정 만들기</Link>
+                <Link href="/login" className="flex w-full items-center justify-center gap-2 rounded-2xl bg-[var(--accent)] px-5 py-3 font-extrabold text-white"><LogIn size={18} /> {tr("로그인 / 계정 만들기")}</Link>
               ) : (
-                <p className="keep-all text-xs text-[var(--muted)]">이 버전은 계정 서버가 아직 연결되지 않아 진도가 이 브라우저에만 저장돼요.</p>
+                <p className="keep-all text-xs text-[var(--muted)]">{tr("이 버전은 계정 서버가 아직 연결되지 않아 진도가 이 브라우저에만 저장돼요.")}</p>
               )}
-              <button onClick={() => setConfirmReset(true)} className="mt-3 w-full text-xs font-bold text-coral underline">학습 기록 초기화</button>
+              <button onClick={() => setConfirmReset(true)} className="mt-3 w-full text-xs font-bold text-coral underline">{tr("학습 기록 초기화")}</button>
             </div>
           </div>
         </Card>
@@ -179,45 +186,45 @@ export default function ProfilePage() {
 
       <div className="flex min-w-0 flex-col gap-5">
         <Card className="p-5">
-          <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">이번 주 {stats.weekXp.toLocaleString()} XP</span>}>최근 7일 학습 (XP)</SectionTitle>
-          <DayBars data={stats.week.map((d) => ({ ...d, value: state.activity[d.key]?.xp ?? 0 }))} unit=" XP" label="최근 7일 XP" />
+          <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">{tr("이번 주")} {stats.weekXp.toLocaleString()} XP</span>}>{tr("최근 7일 학습 (XP)")}</SectionTitle>
+          <DayBars data={stats.week.map((d) => ({ ...d, value: state.activity[d.key]?.xp ?? 0 }))} unit=" XP" label={tr("최근 7일 XP")} />
         </Card>
 
         <Card className="p-5">
-          <SectionTitle>주간 리포트</SectionTitle>
+          <SectionTitle>{tr("주간 리포트")}</SectionTitle>
           <div className="grid grid-cols-3 gap-3 text-center">
-            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">XP</p><p className="text-xl font-black">{stats.weekXp} <span className="text-sm">{trend(stats.weekXp, stats.prevXp)}</span></p><p className="text-xs text-[var(--muted)]">지난주 {stats.prevXp}</p></div>
-            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">레슨</p><p className="text-xl font-black">{stats.weekLessons} <span className="text-sm">{trend(stats.weekLessons, stats.prevLessons)}</span></p><p className="text-xs text-[var(--muted)]">지난주 {stats.prevLessons}</p></div>
-            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">정답률</p><p className="text-xl font-black">{stats.weekAcc ?? "–"}{stats.weekAcc !== null && "%"} <span className="text-sm">{trend(stats.weekAcc, stats.prevAcc)}</span></p><p className="text-xs text-[var(--muted)]">지난주 {stats.prevAcc ?? "–"}{stats.prevAcc !== null && "%"}</p></div>
+            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">XP</p><p className="text-xl font-black">{stats.weekXp} <span className="text-sm">{trend(stats.weekXp, stats.prevXp)}</span></p><p className="text-xs text-[var(--muted)]">{tr("지난주")} {stats.prevXp}</p></div>
+            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">{tr("레슨")}</p><p className="text-xl font-black">{stats.weekLessons} <span className="text-sm">{trend(stats.weekLessons, stats.prevLessons)}</span></p><p className="text-xs text-[var(--muted)]">{tr("지난주")} {stats.prevLessons}</p></div>
+            <div className="rounded-2xl bg-[var(--surface-2)] p-3"><p className="text-xs font-bold text-[var(--muted)]">{tr("정답률")}</p><p className="text-xl font-black">{stats.weekAcc ?? "–"}{stats.weekAcc !== null && "%"} <span className="text-sm">{trend(stats.weekAcc, stats.prevAcc)}</span></p><p className="text-xs text-[var(--muted)]">{tr("지난주")} {stats.prevAcc ?? "–"}{stats.prevAcc !== null && "%"}</p></div>
           </div>
-          <p className="mt-3 text-sm">이번 주 학습 시간: <b>{fmtMinutes(stats.weekSeconds)}</b></p>
+          <p className="mt-3 text-sm">{tr("이번 주 학습 시간")}: <b>{fmtMinutes(stats.weekSeconds)}</b></p>
           {weak.length > 0 ? (
             <div className="mt-3 text-sm">
-              <p className="font-bold">아직 어려운 부분</p>
+              <p className="font-bold">{tr("아직 어려운 부분")}</p>
               <ul className="mt-1 list-disc pl-5">
                 {weak.map((w) => {
                   const lid = lessonForTag(w.tag);
-                  return <li key={w.tag}>{tagLabel(w.tag)} ({Math.round(w.accuracy * 100)}%){lid && <> → <Link className="font-bold text-[var(--accent)] underline" href={`/lesson/${lid}?study=1`}>{lessonById[lid].titleKo}</Link></>}</li>;
+                  return <li key={w.tag}>{tagLabel(w.tag)} ({Math.round(w.accuracy * 100)}%){lid && <> → <Link className="font-bold text-[var(--accent)] underline" href={`/lesson/${lid}?study=1`}>{pick(lessonById[lid].titleKo, lessonById[lid].title)}</Link></>}</li>;
                 })}
               </ul>
             </div>
           ) : (
-            <p className="keep-all mt-3 text-sm text-[var(--muted)]">문제를 더 풀면 약점과 다음에 공부할 레슨을 추천해 드려요.</p>
+            <p className="keep-all mt-3 text-sm text-[var(--muted)]">{tr("문제를 더 풀면 약점과 다음에 공부할 레슨을 추천해 드려요.")}</p>
           )}
         </Card>
 
         <Card className="p-5">
-          <SectionTitle>영역별 정답률</SectionTitle>
+          <SectionTitle>{tr("영역별 정답률")}</SectionTitle>
           <PercentBars rows={stats.skill} />
           <div className="mt-4 grid grid-cols-3 gap-3 text-center text-sm">
-            <div><p className="text-lg font-black">{stats.masteredGrammar}/{stats.grammarTopics}</p><p className="text-xs text-[var(--muted)]">숙달한 문법 항목</p></div>
-            <div><p className="text-lg font-black">{stats.pronLessons}</p><p className="text-xs text-[var(--muted)]">완료한 발음 레슨</p></div>
-            <div><p className="text-lg font-black">{stats.vocabMastered}</p><p className="text-xs text-[var(--muted)]">숙달한 단어</p></div>
+            <div><p className="text-lg font-black">{stats.masteredGrammar}/{stats.grammarTopics}</p><p className="text-xs text-[var(--muted)]">{tr("숙달한 문법 항목")}</p></div>
+            <div><p className="text-lg font-black">{stats.pronLessons}</p><p className="text-xs text-[var(--muted)]">{tr("완료한 발음 레슨")}</p></div>
+            <div><p className="text-lg font-black">{stats.vocabMastered}</p><p className="text-xs text-[var(--muted)]">{tr("숙달한 단어")}</p></div>
           </div>
         </Card>
 
         <Card className="p-5">
-          <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">{Object.keys(state.achievements).length}/{ACHIEVEMENTS.length}</span>}>업적</SectionTitle>
+          <SectionTitle action={<span className="text-sm font-bold text-[var(--muted)]">{Object.keys(state.achievements).length}/{ACHIEVEMENTS.length}</span>}>{tr("업적")}</SectionTitle>
           <ul className="grid gap-3 sm:grid-cols-2">
             {ACHIEVEMENTS.map((a) => {
               const got = !!state.achievements[a.id];
@@ -226,9 +233,9 @@ export default function ProfilePage() {
                 <li key={a.id} className={cn("flex items-center gap-3 rounded-2xl border-2 p-3", got ? "border-gold bg-amber-50 dark:bg-amber-950/20" : "border-[var(--border)]")}>
                   <span className={cn("grid size-11 shrink-0 place-items-center rounded-xl", got ? "bg-gold text-white" : "bg-[var(--surface-2)] text-[var(--muted)]")}><Icon name={a.icon} size={22} /></span>
                   <div className="min-w-0 flex-1">
-                    <p className="font-extrabold">{a.titleKo} <span className="text-xs font-bold text-[var(--muted)]">{a.title}</span></p>
-                    <p className="keep-all text-xs text-[var(--muted)]">{a.description}</p>
-                    {!got && <Progress value={v} max={a.target} className="mt-1 h-2" label={a.titleKo} />}
+                    <p className="font-extrabold">{pick(a.titleKo, a.title)} {pick(" ", "") && <span className="text-xs font-bold text-[var(--muted)]">{a.title}</span>}</p>
+                    <p className="keep-all text-xs text-[var(--muted)]">{tr(a.description)}</p>
+                    {!got && <Progress value={v} max={a.target} className="mt-1 h-2" label={pick(a.titleKo, a.title)} />}
                   </div>
                   {got && <Award className="text-gold" size={20} />}
                 </li>
@@ -238,11 +245,11 @@ export default function ProfilePage() {
         </Card>
       </div>
 
-      <Modal open={confirmReset} onClose={() => setConfirmReset(false)} title="학습 기록 초기화">
-        <p className="keep-all">XP, 코인, 스트릭, 레슨 기록, 단어장, 복습 일정이 모두 삭제돼요. 되돌릴 수 없습니다.</p>
+      <Modal open={confirmReset} onClose={() => setConfirmReset(false)} title={tr("학습 기록 초기화")}>
+        <p className="keep-all">{tr("XP, 코인, 스트릭, 레슨 기록, 단어장, 복습 일정이 모두 삭제돼요. 되돌릴 수 없습니다.")}</p>
         <div className="mt-4 grid grid-cols-2 gap-2">
-          <Button variant="secondary" onClick={() => setConfirmReset(false)}>취소</Button>
-          <Button variant="danger" onClick={() => { resetProgress(); setConfirmReset(false); }}>초기화</Button>
+          <Button variant="secondary" onClick={() => setConfirmReset(false)}>{tr("취소")}</Button>
+          <Button variant="danger" onClick={() => { resetProgress(); setConfirmReset(false); }}>{tr("초기화")}</Button>
         </div>
       </Modal>
     </div>

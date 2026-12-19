@@ -9,6 +9,7 @@ import {
 } from "./gamification";
 import { ACHIEVEMENTS, DEFAULT_OWNED, MAX_FREEZES, shopItemById, type AchievementStats } from "./catalog";
 import { newItem, review, type SrsItem } from "./srs";
+import { tr, type Lang } from "./i18n";
 
 export interface LessonRecord {
   attempts: number;
@@ -43,6 +44,8 @@ export interface ProgressState {
     leaderboardPrivate: boolean;
     /** Hearts are also used in normal lessons (exams always use them). */
     challengeMode: boolean;
+    /** Interface language; unset until the learner picks one on first start. */
+    uiLang?: Lang;
   };
   xp: number;
   coins: number;
@@ -146,14 +149,14 @@ function settleQuests(s: ProgressState, now: number, events: DbEvent[], notes: s
     if (q.done && !next.daily.claimed.includes(q.id)) {
       next = { ...next, coins: next.coins + COINS.quest, daily: { ...next.daily, claimed: [...next.daily.claimed, q.id] } };
       events.push({ table: "daily_quests", row: { day: next.daily.day, quest_id: q.id, completed_at: iso(now) } });
-      notes.push(`퀘스트 완료: ${q.label} (+${COINS.quest} 🐟)`);
+      notes.push(`${tr("퀘스트 완료")}: ${tr(q.label)} (+${COINS.quest} 🐟)`);
     }
   }
   const all = todaysQuests(next);
   if (all.every((q) => q.done) && !next.daily.goalBonus) {
     next = { ...next, daily: { ...next.daily, goalBonus: true }, coins: next.coins + COINS.allQuests };
     next = addXp(next, XP.dailyGoals, "daily-goals", now, events);
-    notes.push(`오늘의 목표 모두 달성! +${XP.dailyGoals} XP, +${COINS.allQuests} 🐟`);
+    notes.push(`${tr("오늘의 목표 모두 달성!")} +${XP.dailyGoals} XP, +${COINS.allQuests} 🐟`);
   }
   return next;
 }
@@ -305,11 +308,11 @@ export function completeLesson(
     };
     const st = touchStreak(s.streak, s.daily.day);
     s = { ...s, streak: st.streak };
-    if (st.usedFreezes) notes.push(`스트릭 보호 ${st.usedFreezes}개가 사용되어 연속 기록이 유지되었습니다.`);
+    if (st.usedFreezes) notes.push(tr("스트릭 보호 {n}개가 사용되어 연속 기록이 유지되었습니다.", { n: st.usedFreezes }));
     if (st.milestone) {
       streakMilestone = st.milestone;
       s = { ...s, coins: s.coins + COINS.streakMilestone };
-      notes.push(`${st.milestone}일 연속 학습 달성! +${COINS.streakMilestone} 🐟`);
+      notes.push(`${tr("{n}일 연속 학습 달성!", { n: st.milestone })} +${COINS.streakMilestone} 🐟`);
     }
     s = settleQuests(s, now, events, notes);
   }
@@ -338,7 +341,7 @@ export function completeReview(s0: ProgressState, tally: { correct: number; tota
   s = addXp(s, XP.revision, "revision", now, events);
   const heartsBefore = s.hearts.count;
   s = { ...s, coins: s.coins + COINS.revision, hearts: gainHearts(s.hearts, 1, now) };
-  if (s.hearts.count > heartsBefore) notes.push("복습으로 하트 1개를 회복했습니다.");
+  if (s.hearts.count > heartsBefore) notes.push(tr("복습으로 하트 1개를 회복했습니다."));
   s = {
     ...s,
     daily: { ...s.daily, reviews: s.daily.reviews + tally.total },
@@ -409,16 +412,16 @@ function unlockAchievements(s: ProgressState, now: number, events: DbEvent[]): {
 // ── Shop ──────────────────────────────────────────────────────────────────
 export function buyItem(s: ProgressState, itemId: string, now = Date.now()): Result & { error?: string } {
   const item = shopItemById[itemId];
-  if (!item) return { state: s, events: [], error: "존재하지 않는 아이템입니다." };
-  if (s.coins < item.price) return { state: s, events: [], error: "Fish Coins가 부족합니다." };
+  if (!item) return { state: s, events: [], error: tr("존재하지 않는 아이템입니다.") };
+  if (s.coins < item.price) return { state: s, events: [], error: tr("Fish Coins가 부족합니다.") };
   if (item.category === "powerup") {
-    if (s.streak.freezes >= MAX_FREEZES) return { state: s, events: [], error: `스트릭 보호는 최대 ${MAX_FREEZES}개까지 보유할 수 있습니다.` };
+    if (s.streak.freezes >= MAX_FREEZES) return { state: s, events: [], error: tr("스트릭 보호는 최대 {n}개까지 보유할 수 있습니다.", { n: MAX_FREEZES }) };
     return {
       state: { ...s, coins: s.coins - item.price, streak: { ...s.streak, freezes: s.streak.freezes + 1 } },
       events: [{ table: "purchases", row: { item_id: itemId, price: item.price, purchased_at: iso(now) } }],
     };
   }
-  if (s.inventory.owned.includes(itemId)) return { state: s, events: [], error: "이미 보유한 아이템입니다." };
+  if (s.inventory.owned.includes(itemId)) return { state: s, events: [], error: tr("이미 보유한 아이템입니다.") };
   return {
     state: { ...s, coins: s.coins - item.price, inventory: { ...s.inventory, owned: [...s.inventory.owned, itemId] } },
     events: [{ table: "purchases", row: { item_id: itemId, price: item.price, purchased_at: iso(now) } }],
