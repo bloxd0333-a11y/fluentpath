@@ -6936,5 +6936,65 @@ export const vocabulary: VocabEntry[] = [
     mistake: "철자 corre-spond-ent. 강세는 SPON.",
     usage: "특정 지역이나 분야를 담당하는 기자.",
   },
+  {
+    id: "go-viral", word: "go viral", ko: "(온라인에서) 급속히 퍼지다, 입소문이 나다", ipa: "/ˌɡəʊ ˈvaɪrəl/", pos: "phrase", level: "B2",
+    examples: [
+      { en: "Her video went viral and got ten million views in a week.", ko: "그녀의 영상은 급속히 퍼져 일주일 만에 조회수 천만을 기록했다." },
+      { en: "Nobody can predict which posts will go viral.", ko: "어떤 게시물이 입소문이 날지는 아무도 예측할 수 없다." },
+    ],
+    synonyms: ["spread quickly", "blow up (informal)"], antonyms: [], collocations: ["go viral overnight", "a viral video", "a viral post"],
+    mistake: "go viral (become viral보다 go viral이 일반적). 과거형 went viral.",
+    usage: "영상, 게시물, 사진이 소셜 미디어에서 빠르게 공유될 때.",
+  },
+  {
+    id: "follower", word: "follower", ko: "팔로워, 추종자", ipa: "/ˈfɒləʊə/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The chef has over two million followers on Instagram.", ko: "그 요리사는 인스타그램 팔로워가 2백만 명이 넘는다." },
+      { en: "She gained thousands of followers after the interview.", ko: "그녀는 인터뷰 후 수천 명의 팔로워를 얻었다." },
+    ],
+    synonyms: ["subscriber", "fan"], antonyms: [], collocations: ["gain followers", "lose followers", "have a million followers"],
+    mistake: "follower(사람) ≠ following(팔로우하는 사람들 전체, 지지층): She has a large following.",
+    usage: "소셜 미디어 계정을 구독하는 사람.",
+  },
+  {
+    id: "influencer", word: "influencer", ko: "인플루언서, 영향력 있는 사람", ipa: "/ˈɪnfluənsə/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Many brands pay influencers to promote their products.", ko: "많은 브랜드가 인플루언서에게 돈을 주고 제품을 홍보하게 한다." },
+      { en: "He became a fitness influencer during the pandemic.", ko: "그는 팬데믹 동안 피트니스 인플루언서가 되었다." },
+    ],
+    synonyms: ["content creator"], antonyms: [], collocations: ["a social media influencer", "a beauty influencer", "influencer marketing"],
+    mistake: "강세는 IN에: /ˈɪnfluənsə/ (in-FLU-en-cer ✗).",
+    usage: "소셜 미디어에서 많은 사람에게 영향을 주는 사람.",
+  },
+  {
+    id: "algorithm", word: "algorithm", ko: "알고리즘", ipa: "/ˈælɡərɪðəm/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The app's algorithm decides which videos you see first.", ko: "그 앱의 알고리즘이 어떤 영상을 먼저 볼지 결정한다." },
+      { en: "Algorithms tend to show us content we already agree with.", ko: "알고리즘은 우리가 이미 동의하는 콘텐츠를 보여 주는 경향이 있다." },
+    ],
+    synonyms: [], antonyms: [], collocations: ["a search algorithm", "the algorithm recommends", "change the algorithm"],
+    mistake: "철자: algorithm (-rithm, -rhythm ✗). 발음 끝은 /ðəm/.",
+    usage: "컴퓨터가 정보를 고르고 정렬하는 규칙.",
+  },
+  {
+    id: "misinformation", word: "misinformation", ko: "잘못된 정보, 오보", ipa: "/ˌmɪsɪnfəˈmeɪʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Misinformation about the vaccine spread quickly online.", ko: "백신에 관한 잘못된 정보가 온라인에서 빠르게 퍼졌다." },
+      { en: "The website has been criticised for spreading misinformation.", ko: "그 웹사이트는 잘못된 정보를 퍼뜨린다는 비판을 받아 왔다." },
+    ],
+    synonyms: ["false information"], antonyms: ["accurate information"], collocations: ["spread misinformation", "tackle misinformation", "a piece of misinformation"],
+    mistake: "불가산 명사: a misinformation ✗ → a piece of misinformation. disinformation = 의도적으로 퍼뜨린 거짓 정보.",
+    usage: "misinformation은 의도와 관계없이 틀린 정보, disinformation은 속이려는 의도가 있는 거짓 정보.",
+  },
+  {
+    id: "echo-chamber", word: "echo chamber", ko: "에코 체임버 (같은 의견만 되풀이되는 환경)", ipa: "/ˈekəʊ ˌtʃeɪmbə/", pos: "noun", level: "B2",
+    examples: [
+      { en: "If you only follow people who agree with you, you end up in an echo chamber.", ko: "자신과 의견이 같은 사람만 팔로우하면 결국 에코 체임버에 갇히게 된다." },
+      { en: "Online forums can become echo chambers.", ko: "온라인 포럼은 에코 체임버가 될 수 있다." },
+    ],
+    synonyms: ["filter bubble"], antonyms: [], collocations: ["live in an echo chamber", "break out of an echo chamber"],
+    mistake: "chamber의 ch는 /tʃ/: [체임버].",
+    usage: "자신의 생각과 같은 의견만 듣게 되어 생각이 더 굳어지는 상황.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

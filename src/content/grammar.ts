@@ -8969,6 +8969,202 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "had / were / should만 도치. 부정은 Had I not. 대화는 if, 이메일·연설·뉴스는 도치.",
     },
   },
+  {
+    id: "headline-grammar",
+    level: "B2",
+    title: "Headline grammar",
+    titleKo: "헤드라인 문법 (생략·시제·짧은 단어)",
+    concept:
+      "신문과 뉴스 사이트의 헤드라인(표제)은 좁은 공간에 최대한 많은 정보를 담아야 하므로 일반 문장과 다른 규칙을 따릅니다. 관사(a, the)와 be동사가 빠지고, 이미 일어난 일도 현재시제로 쓰며, 미래의 일은 to + 동사원형으로, 수동태는 be 없이 과거분사만으로 나타냅니다. 또 axe(삭감하다), bid(시도), probe(조사), vow(맹세하다), slam(혹평하다)처럼 짧고 강한 단어를 즐겨 씁니다. 헤드라인을 정확히 읽으려면 빠진 단어를 머릿속으로 되살려 완전한 문장으로 바꾸는 연습이 필요합니다.",
+    structure: {
+      formulas: [
+        "과거의 일 → 현재시제: Minister resigns = The minister has resigned.",
+        "미래의 일 → to + 원형: President to visit Seoul = The president is going to visit Seoul.",
+        "수동태 → 과거분사만: Three arrested = Three people have been arrested.",
+        "관사·be동사 생략: Storm hits coast = A storm has hit the coast.",
+      ],
+      parts: [
+        { label: "현재시제", ko: "방금 일어난 일 (has + p.p.의 의미)" },
+        { label: "to + 동사원형", ko: "예정된 미래 (is going to / will)" },
+        { label: "과거분사 단독", ko: "수동태 (has been / was + p.p.)" },
+        { label: "짧은 단어", ko: "axe, bid, probe, vow, slam, quit, clash" },
+      ],
+      wordOrder: "헤드라인의 어순 자체는 '주어 + 동사 + 목적어'로 일반 문장과 같지만, 관사·be동사·조동사가 빠지므로 명사가 여러 개 연달아 나올 수 있습니다(Teacher pay row = a row about teachers' pay). 이럴 때는 마지막 명사가 중심이고 앞의 명사들이 그것을 꾸밉니다.",
+    },
+    explanation: [
+      {
+        heading: "시제가 바뀌는 세 가지 규칙",
+        body:
+          "헤드라인에서 가장 헷갈리는 것은 시제입니다. 첫째, 이미 일어난 일도 현재시제로 씁니다. 'Prime Minister resigns'는 '총리가 사임한다'가 아니라 '총리가 (방금) 사임했다'라는 뜻입니다. 현재시제가 사건을 더 생생하고 새롭게 느끼게 하기 때문입니다. 둘째, 앞으로 일어날 예정인 일은 'to + 동사원형'으로 씁니다. 'Mayor to open new bridge'는 '시장이 새 다리를 개통할 예정이다'라는 뜻으로, is going to 또는 will의 의미입니다. 셋째, 수동태는 be동사 없이 과거분사만 씁니다. 'Two injured in crash'는 'Two people were injured in a crash.'입니다. 과거분사 단독 형태를 능동의 과거시제로 잘못 읽으면 뜻이 완전히 달라지므로 주의해야 합니다.",
+      },
+      {
+        heading: "생략되는 단어와 명사 덩어리",
+        body:
+          "헤드라인에서는 a, an, the 같은 관사와 is, are, has 같은 조동사, 그리고 종종 소유격까지 생략합니다. 'Storm hits east coast'는 'A storm has hit the east coast.'를 줄인 것입니다. 또 그 결과 명사가 여러 개 이어진 '명사 덩어리'가 자주 생깁니다. 'School lunch price rise'는 '학교 점심값 인상'이라는 뜻으로, 마지막 명사 rise가 중심이고 앞의 school lunch price가 그것을 꾸밉니다. 이런 헤드라인은 뒤에서부터 앞으로 거꾸로 읽으면 이해하기 쉽습니다. 콜론(:)은 '누가 말했다'를 나타내는 경우가 많습니다. 'Talks will continue: minister'는 '장관은 협상이 계속될 것이라고 말했다'라는 뜻입니다. 따옴표는 직접 인용이나 아직 확인되지 않은 주장을 나타냅니다.",
+      },
+      {
+        heading: "헤드라인 특유의 짧은 단어",
+        body:
+          "헤드라인 작성자는 짧고 극적인 단어를 좋아합니다. axe는 '(일자리·서비스를) 없애다', bid는 '시도', probe는 '조사', vow는 '맹세하다', slam은 '혹평하다', quit은 '그만두다', clash는 '충돌하다', row는 '논쟁'(발음 /raʊ/), boost는 '증가·활성화'를 뜻합니다. 예를 들어 'Firm to axe 200 jobs'는 'The company is going to cut 200 jobs.'이고, 'MPs slam plan'은 'Members of parliament strongly criticised the plan.'입니다. 이 단어들은 일상 대화에서는 덜 쓰이거나 다른 뜻으로 쓰이므로, 헤드라인에서 만나면 기사 본문의 더 일반적인 표현과 연결해 이해하는 것이 좋습니다. 한국어 신문 제목이 '~해', '~키로'처럼 줄여 쓰는 것과 비슷한 원리입니다.",
+      },
+    ],
+    examples: [
+      { en: "Minister resigns over expenses row", ko: "장관, 경비 논란으로 사임 (= The minister has resigned …)", note: "현재시제 = 이미 일어난 일" },
+      { en: "President to visit Seoul next week", ko: "대통령, 다음 주 서울 방문 예정", note: "to + 원형 = 미래" },
+      { en: "Two injured in motorway crash", ko: "고속도로 사고로 2명 부상 (= were injured)", note: "과거분사 = 수동태" },
+      { en: "Firm to axe 200 jobs", ko: "회사, 일자리 200개 감축 예정", note: "axe = 없애다" },
+      { en: "Police launch probe into data leak", ko: "경찰, 데이터 유출 조사 착수", note: "probe = 조사" },
+      { en: "City bid to host Games fails", ko: "도시의 경기 대회 유치 시도 실패", note: "bid = 시도" },
+    ],
+    mistakes: [
+      { wrong: "'Two injured' = Two people injured someone.", right: "'Two injured' = Two people were injured.", why: "헤드라인의 과거분사 단독은 수동태입니다." },
+      { wrong: "'Minister resigns' = The minister resigns every day.", right: "'Minister resigns' = The minister has (just) resigned.", why: "헤드라인의 현재시제는 방금 일어난 일을 나타냅니다." },
+      { wrong: "'Mayor to open bridge' = The mayor opened the bridge.", right: "'Mayor to open bridge' = The mayor is going to open the bridge.", why: "to + 원형은 미래 예정입니다." },
+      { wrong: "In an essay: 'Firm to axe jobs, which is bad.'", right: "In an essay: 'The company is planning to cut jobs, which is worrying.'", why: "헤드라인 문법은 제목에서만 씁니다. 본문과 에세이에서는 완전한 문장을 씁니다." },
+    ],
+    comparison: {
+      title: "헤드라인 vs 완전한 문장",
+      headers: ["헤드라인", "완전한 문장"],
+      rows: [
+        { a: "Minister resigns", b: "The minister has resigned." },
+        { a: "Mayor to open bridge", b: "The mayor is going to open the bridge." },
+        { a: "Three arrested after protest", b: "Three people were arrested after a protest." },
+        { a: "Firm to axe jobs", b: "The company is going to cut jobs." },
+      ],
+      summary: "현재시제 = 이미 일어남, to + 원형 = 예정, 과거분사 = 수동. 빠진 관사와 be동사를 되살려 읽으세요.",
+    },
+  },
+  {
+    id: "news-reporting-verbs",
+    level: "B2",
+    title: "Reporting verbs in news",
+    titleKo: "뉴스의 보도 동사 (claim, deny, confirm, urge …)",
+    concept:
+      "뉴스 기사는 사람들이 한 말을 끊임없이 전달합니다. 이때 said만 반복하지 않고 claim(주장하다), deny(부인하다), admit(인정하다), confirm(확인하다), reveal(밝히다), warn(경고하다), urge(촉구하다), allege(혐의를 제기하다) 같은 보도 동사를 씁니다. 이 동사들은 단순히 '말했다'가 아니라 말한 사람의 태도와 그 말이 얼마나 확실한지를 함께 전달합니다. 예를 들어 'The company claimed the product was safe.'는 회사가 그렇게 말했지만 기자는 그것이 사실인지 보증하지 않는다는 뉘앙스를 줍니다. 각 동사는 뒤에 오는 형태(that절, -ing, 목적어 + to부정사)가 정해져 있으므로 함께 외워야 합니다.",
+    structure: {
+      formulas: [
+        "claim / confirm / reveal / admit + that절: The company confirmed that 50 jobs would go.",
+        "deny / admit + -ing: He denied taking the money.",
+        "urge / warn / advise + 목적어 + to부정사: Police urged drivers to stay at home.",
+        "claim + to부정사: She claims to have seen the suspect.",
+      ],
+      parts: [
+        { label: "said / stated", ko: "중립적인 전달" },
+        { label: "claimed / alleged", ko: "주장 (사실인지 확인되지 않음)" },
+        { label: "confirmed / revealed", ko: "사실로 확인됨 / 새로 밝혀짐" },
+        { label: "denied / admitted", ko: "부인함 / 잘못을 인정함" },
+      ],
+      wordOrder: "보도 동사가 과거형일 때는 보통 시제를 한 단계 뒤로 옮깁니다(is → was, will → would). 단, 지금도 사실인 내용은 현재시제를 유지할 수 있습니다: Scientists warned that the ice is melting.",
+    },
+    explanation: [
+      {
+        heading: "동사가 전달하는 태도와 확실성",
+        body:
+          "같은 말을 전달하더라도 어떤 동사를 고르느냐에 따라 독자가 받는 인상이 크게 달라집니다. said와 stated는 중립적입니다. claimed는 '그렇게 주장했지만 사실인지는 모른다'는 거리를 두는 느낌을 주고, alleged는 범죄나 잘못에 대한 아직 증명되지 않은 혐의에 씁니다. 그래서 기사에서는 'the alleged attacker'(범인으로 지목된 사람)처럼 형용사 alleged를 써서 법적으로 조심합니다. 반대로 confirmed는 사실로 확인되었다는 뜻이고, revealed는 숨겨져 있던 정보가 처음 공개되었다는 뜻입니다. denied는 혐의나 주장을 부인하는 것이고, admitted는 잘못을 마지못해 인정하는 것입니다. 좋은 독자는 기자가 어떤 동사를 골랐는지 보고 그 정보가 얼마나 확실한지 판단합니다.",
+      },
+      {
+        heading: "동사 뒤의 형태",
+        body:
+          "보도 동사는 뒤에 오는 형태가 정해져 있습니다. claim, confirm, reveal, announce, insist는 that절을 씁니다: 'The minister insisted that the plan was fair.' deny와 admit은 that절 외에 -ing도 씁니다: 'He denied stealing the documents.' 'She admitted making a mistake.' urge, warn, advise, encourage, call on은 '목적어 + to부정사'를 씁니다: 'Doctors urged people to get vaccinated.' 'Police warned drivers not to travel.' 부정은 to 앞에 not을 붙입니다. claim은 to부정사도 쓸 수 있는데, 과거의 일을 주장할 때는 완료부정사(to have + p.p.)를 씁니다: 'He claims to have met the president.' 한국어 화자는 'deny to do'나 'urge that people to'처럼 형태를 섞는 실수를 자주 합니다.",
+      },
+      {
+        heading: "according to와 시제",
+        body:
+          "according to는 정보의 출처를 밝히는 가장 흔한 표현입니다: 'According to the police, the driver was not injured.' 그런데 according to 뒤에 자기 자신(me, my opinion)은 쓰지 않습니다. 자기 의견은 'In my opinion'이나 'I think'로 말합니다. 또 according to와 said를 한 문장에 겹쳐 쓰지 않습니다('According to the police, they said …' ✗). 보도 동사가 과거형이면 전달하는 내용의 시제를 보통 한 단계 과거로 옮깁니다: 'The company said it would close two factories.' 하지만 발표 내용이 지금도 사실이고 기사가 바로 보도하는 경우에는 현재시제를 그대로 두는 경우도 많습니다: 'The company says it will close two factories.' 뉴스에서는 says(현재형)를 써서 방금 나온 발언을 생생하게 전하기도 합니다.",
+      },
+    ],
+    examples: [
+      { en: "The company claimed that the product was completely safe.", ko: "회사는 그 제품이 완전히 안전하다고 주장했다.", note: "claim = 확인되지 않은 주장" },
+      { en: "The minister denied knowing about the payments.", ko: "장관은 그 돈에 대해 알고 있었다는 것을 부인했다.", note: "deny + -ing" },
+      { en: "Police urged drivers to avoid the area.", ko: "경찰은 운전자들에게 그 지역을 피하라고 촉구했다.", note: "urge + 목적어 + to" },
+      { en: "The report revealed that thousands of files had been lost.", ko: "그 보고서는 수천 개의 파일이 분실되었다는 사실을 밝혔다.", note: "reveal = 새로 밝힘" },
+      { en: "A spokesperson confirmed that the CEO would step down.", ko: "대변인은 CEO가 물러날 것이라고 확인했다.", note: "confirm = 사실 확인" },
+      { en: "According to the report, sales fell by 12%.", ko: "보고서에 따르면 매출이 12% 떨어졌다.", note: "according to = 출처" },
+    ],
+    mistakes: [
+      { wrong: "He denied to take the money.", right: "He denied taking the money.", why: "deny 뒤에는 -ing 또는 that절." },
+      { wrong: "Police urged that drivers to stay at home.", right: "Police urged drivers to stay at home.", why: "urge + 목적어 + to부정사." },
+      { wrong: "According to me, the plan is unfair.", right: "In my opinion, the plan is unfair.", why: "according to 뒤에 자신은 쓰지 않습니다." },
+      { wrong: "According to the police, they said the road was closed.", right: "According to the police, the road was closed.", why: "according to와 said를 겹치지 않습니다." },
+    ],
+    comparison: {
+      title: "보도 동사의 뉘앙스",
+      headers: ["동사", "뉘앙스와 형태"],
+      rows: [
+        { a: "said / stated", b: "중립 · that절" },
+        { a: "claimed / alleged", b: "확인 안 된 주장 · that절 / to부정사" },
+        { a: "confirmed / revealed", b: "사실 확인 / 새로 공개 · that절" },
+        { a: "denied / admitted", b: "부인 / 인정 · -ing 또는 that절" },
+        { a: "urged / warned", b: "촉구 / 경고 · 목적어 + to부정사" },
+      ],
+      summary: "동사로 확실성과 태도를 전달하고, 동사마다 뒤의 형태를 함께 외우세요.",
+    },
+  },
+  {
+    id: "summarising-paraphrasing",
+    level: "B2",
+    title: "Summarising and paraphrasing",
+    titleKo: "요약과 바꿔 쓰기",
+    concept:
+      "요약(summarising)은 긴 글의 핵심만 짧게 줄이는 것이고, 바꿔 쓰기(paraphrasing)는 같은 내용을 자신의 말로 다시 쓰는 것입니다. 두 기술 모두 시험의 요약 문제, 보고서, 이메일, 그리고 뉴스를 다른 사람에게 전할 때 꼭 필요합니다. 원문의 문장을 그대로 베끼면 요약도 바꿔 쓰기도 아닙니다. 핵심은 ① 동의어로 바꾸기, ② 품사 바꾸기(동사 → 명사), ③ 능동 ↔ 수동 바꾸기, ④ 문장 구조 바꾸기의 네 가지 방법을 조합해 뜻은 그대로 두고 표현을 바꾸는 것입니다. 요약에서는 여기에 더해 예시와 세부 내용을 빼고, 'The article argues that …' 같은 요약 표현으로 출처를 밝힙니다.",
+    structure: {
+      formulas: [
+        "동의어: The price rose sharply → The cost increased dramatically.",
+        "품사 바꾸기: Prices rose sharply → There was a sharp rise in prices.",
+        "태 바꾸기: Researchers surveyed 2,000 people → 2,000 people were surveyed.",
+        "요약 도입: The article argues / suggests / reports that …",
+      ],
+      parts: [
+        { label: "The article argues that …", ko: "글쓴이의 주장 요약" },
+        { label: "The writer suggests that …", ko: "조심스러운 제안 요약" },
+        { label: "According to the report, …", ko: "출처를 밝힌 사실" },
+        { label: "In short / Overall, …", ko: "전체 결론" },
+      ],
+      wordOrder: "요약문은 보통 '출처 + 보도 동사 + 핵심 주장'으로 시작하고, 주요 근거 한두 개를 덧붙인 뒤, 결론으로 끝냅니다. 원문의 순서를 그대로 따르지 않아도 됩니다. 중요한 것부터 씁니다.",
+    },
+    explanation: [
+      {
+        heading: "바꿔 쓰기의 네 가지 도구",
+        body:
+          "바꿔 쓰기에서 단어 몇 개만 동의어로 바꾸는 것은 충분하지 않습니다. 여러 방법을 함께 써야 자연스럽고 독창적인 문장이 됩니다. 첫째, 동의어를 씁니다: rise → increase, important → significant, show → indicate. 단, 동의어는 뜻과 격식이 정확히 맞아야 합니다. 둘째, 품사를 바꿉니다: 'Prices rose sharply' → 'There was a sharp rise in prices.' 동사를 명사로 바꾸면 글이 더 격식 있고 간결해집니다. 셋째, 능동과 수동을 바꿉니다: 'The government introduced the law in 2020.' → 'The law was introduced in 2020.' 넷째, 문장 구조를 바꿉니다: 'Although it was expensive, it sold well.' → 'It sold well despite its high price.' 고유명사, 숫자, 전문 용어(예: carbon dioxide)는 바꾸지 않고 그대로 씁니다.",
+      },
+      {
+        heading: "요약하는 순서",
+        body:
+          "좋은 요약은 다음 순서로 만듭니다. 1단계: 원문을 끝까지 읽고 '이 글이 결국 말하려는 것은 무엇인가?'를 한 문장으로 정리합니다. 2단계: 그 주장을 뒷받침하는 핵심 근거 두세 개를 고릅니다. 예시, 일화, 반복되는 설명, 인용문은 대부분 뺍니다. 3단계: 원문을 보지 않고 자신의 말로 씁니다. 원문을 보면서 쓰면 문장을 베끼기 쉽습니다. 4단계: 원문과 비교해 뜻이 바뀌지 않았는지, 자신의 의견을 넣지 않았는지 확인합니다. 요약에는 'I think' 같은 개인 의견을 넣지 않습니다. 요약의 길이는 보통 원문의 4분의 1에서 3분의 1 정도가 적당합니다. 원문에 나온 숫자나 이름을 바꾸면 사실이 틀리게 되므로 그대로 둡니다.",
+      },
+      {
+        heading: "요약에 쓰는 표현",
+        body:
+          "요약은 그것이 다른 사람의 생각이라는 것을 분명히 밝혀야 합니다. 그래서 'The article argues that …', 'The writer claims that …', 'According to the report, …', 'The author concludes that …' 같은 표현으로 시작합니다. 동사 선택은 원문의 태도를 반영해야 합니다. 원문이 강하게 주장하면 argues나 insists, 조심스럽게 제안하면 suggests, 사실을 보도하면 reports를 씁니다. 요약문 안에서는 보통 현재시제를 씁니다: 'The article argues …'(글은 지금도 그 주장을 하고 있으므로). 여러 근거를 연결할 때는 'It also points out that …', 'Furthermore, …', 'However, the writer admits that …'처럼 연결어를 씁니다. 마지막에는 'Overall, …'나 'In short, …'로 전체 결론을 정리합니다.",
+      },
+    ],
+    examples: [
+      { en: "Original: Prices rose sharply. → Paraphrase: There was a sharp increase in prices.", ko: "물가가 급격히 올랐다. → 물가가 급격히 상승했다.", note: "동사 → 명사 + 동의어" },
+      { en: "Original: Researchers asked 2,000 adults. → Paraphrase: 2,000 adults were surveyed.", ko: "연구자들이 성인 2,000명에게 물었다. → 성인 2,000명이 조사되었다.", note: "능동 → 수동" },
+      { en: "Original: Although it was expensive, it sold well. → Paraphrase: It sold well despite its high price.", ko: "비쌌지만 잘 팔렸다. → 높은 가격에도 잘 팔렸다.", note: "구조 바꾸기" },
+      { en: "The article argues that social media has changed how news is shared.", ko: "그 기사는 소셜 미디어가 뉴스가 공유되는 방식을 바꾸었다고 주장한다.", note: "요약 도입" },
+      { en: "According to the report, most readers get their news online.", ko: "보고서에 따르면 대부분의 독자는 온라인으로 뉴스를 접한다.", note: "출처 밝히기" },
+      { en: "Overall, the writer concludes that readers should check sources carefully.", ko: "전반적으로 글쓴이는 독자가 출처를 꼼꼼히 확인해야 한다고 결론 내린다.", note: "결론" },
+    ],
+    mistakes: [
+      { wrong: "Copying the original sentence and changing one word.", right: "Combining synonyms, word-form changes and new structure.", why: "한 단어만 바꾸면 바꿔 쓰기가 아니라 베끼기입니다." },
+      { wrong: "The article argues that I think social media is bad.", right: "The article argues that social media can spread false information.", why: "요약에는 자신의 의견을 넣지 않습니다." },
+      { wrong: "Original 2018 → Summary: 'a few years ago, about 2019'", right: "Original 2018 → Summary: 'in 2018'", why: "숫자와 고유명사는 바꾸지 않습니다." },
+      { wrong: "The article argued that … and it says …", right: "The article argues that … It also says …", why: "요약문 안에서 시제를 일관되게(보통 현재) 씁니다." },
+    ],
+    comparison: {
+      title: "요약 vs 바꿔 쓰기",
+      headers: ["요약 (summary)", "바꿔 쓰기 (paraphrase)"],
+      rows: [
+        { a: "핵심만 남기고 짧게 줄임", b: "길이는 원문과 비슷함" },
+        { a: "예시와 세부 내용을 뺌", b: "모든 내용을 유지함" },
+        { a: "글 전체를 대상으로 함", b: "보통 한두 문장을 대상으로 함" },
+        { a: "The article argues that …로 시작", b: "출처를 밝히고 표현만 바꿈" },
+      ],
+      summary: "둘 다 자신의 말로 쓰고, 뜻·숫자·이름은 바꾸지 않습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

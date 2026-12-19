@@ -1899,6 +1899,44 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "apprenticeship", ipa: "/əˈprentɪʃɪp/", ko: "견습 과정" },
     ],
   },
+  {
+    id: "newsreader-intonation",
+    level: "B2",
+    title: "News-reader intonation",
+    titleKo: "뉴스 앵커 억양 (정보 덩어리와 핵심어 강세)",
+    sounds: [
+      { symbol: "/ | /", label: "의미 단위(정보 덩어리)마다 짧게 끊어 읽기" },
+      { symbol: "/ˈ/", label: "새 정보(숫자·이름·핵심 사건)에 강한 강세" },
+      { symbol: "/↘/", label: "사실을 전할 때 문장 끝은 확실하게 내림" },
+      { symbol: "/↗ … ↘/", label: "목록은 마지막 항목 앞까지 올리고 마지막에서 내림" },
+    ],
+    mouth:
+      "뉴스 앵커의 말투는 빠르게 들리지만 사실은 아주 규칙적입니다. 한 문장을 '누가 | 무엇을 | 어디서 | 언제'처럼 정보 덩어리로 나누고, 덩어리 사이에 아주 짧게 쉽니다: 'Police in Busan | have arrested two men | after a robbery | at a jewellery shop ↘.' 각 덩어리 안에서는 가장 새로운 정보 하나에 강세를 둡니다(BUsan, ARrested, ROBbery, JEWellery). 입은 평소보다 조금 더 크게 벌리고, 자음(특히 단어 끝의 /t/, /d/, /s/)을 분명하게 발음해서 또렷하게 들리게 합니다. 속도는 일정하게 유지하되 숫자와 고유명사 앞에서는 아주 살짝 느려집니다.",
+    voicing:
+      "숫자를 읽을 때 -teen과 -ty를 분명히 구별합니다: fifTEEN /fɪfˈtiːn/ vs FIFty /ˈfɪfti/. 퍼센트는 'twelve per cent' /pə ˈsent/로, 연도는 'twenty twenty-four'처럼 두 자리씩 읽습니다. 약형 기능어(the /ðə/, of /əv/, to /tə/, and /ən/)는 아주 약하게 붙여 읽어야 내용어가 돋보입니다.",
+    koreanDifficulty:
+      "한국어 화자가 뉴스를 소리 내어 읽으면 모든 단어를 같은 세기로 또박또박 읽어서 어떤 정보가 중요한지 들리지 않는 경우가 많습니다. 또 쉼을 문장의 의미 단위가 아니라 숨이 찰 때 아무 곳에서나 넣거나, 문장 끝을 올려서 질문처럼 들리게 합니다. 앵커 억양의 핵심은 ① 정보 덩어리로 끊기, ② 덩어리마다 새 정보 하나에 강세, ③ 사실 문장의 끝은 확실하게 내리기입니다. 숫자와 이름은 듣는 사람이 놓치지 않도록 분명하게 말합니다.",
+    stress:
+      "새 정보에 강세를 두고, 이미 나온 정보는 약하게 말합니다: 'A fire broke out in a FACtory ↘. The factory was EMPty at the time ↘.' 두 번째 문장의 factory는 이미 나온 정보라 약해집니다. 대조할 때는 대조되는 단어에: 'Sales ROSE in Seoul | but FELL in Busan.'",
+    linking:
+      "broke_out → [브로카웃], at_the → [앳더], police_have → [폴리스해브] 대신 빠르게 [폴리서브], two_hundred_and_fifty → [투헌드러넌피프티]. 앵커는 연음을 하면서도 내용어의 자음은 분명히 발음합니다.",
+    intonation:
+      "사실을 전하는 평서문은 끝을 확실하게 내립니다(↘). 문장 중간의 정보 덩어리 끝은 살짝 올리거나 평평하게 유지해 '말이 이어진다'는 것을 알립니다. 목록은 'Seoul ↗, Busan ↗ and Daegu ↘'처럼 마지막 항목에서만 내립니다. 기사의 마지막 문장은 더 낮고 천천히 말해 끝났다는 것을 알립니다.",
+    examples: [
+      { word: "Good evening. Here is the news.", ipa: "/ɡʊd ˈiːvnɪŋ | ˈhɪər ɪz ðə ˈnjuːz/", ko: "안녕하십니까, 뉴스입니다." },
+      { word: "Police have arrested two men.", ipa: "/pəˈliːs əv əˈrestɪd ˈtuː ˈmen/", ko: "경찰이 남성 두 명을 체포했습니다." },
+      { word: "fifteen per cent", ipa: "/fɪfˈtiːn pə ˈsent/", ko: "15퍼센트" },
+      { word: "fifty per cent", ipa: "/ˈfɪfti pə ˈsent/", ko: "50퍼센트" },
+      { word: "according to officials", ipa: "/əˈkɔːdɪŋ tu əˈfɪʃlz/", ko: "관계자들에 따르면" },
+      { word: "breaking news", ipa: "/ˈbreɪkɪŋ ˈnjuːz/", ko: "속보" },
+      { word: "our correspondent", ipa: "/aʊə ˌkɒrəˈspɒndənt/", ko: "저희 특파원" },
+      { word: "the government", ipa: "/ðə ˈɡʌvənmənt/", ko: "정부" },
+      { word: "an investigation", ipa: "/ən ɪnˌvestɪˈɡeɪʃn/", ko: "조사" },
+      { word: "Seoul, Busan and Daegu", ipa: "/səʊl ↗ | buːˈsæn ↗ | ən ˈdeɪɡuː ↘/", ko: "서울, 부산, 대구 (목록 억양)" },
+      { word: "That's all from us tonight.", ipa: "/ðæts ˈɔːl frəm ʌs təˈnaɪt ↘/", ko: "오늘 밤 소식은 여기까지입니다." },
+      { word: "headline", ipa: "/ˈhedlaɪn/", ko: "헤드라인" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
