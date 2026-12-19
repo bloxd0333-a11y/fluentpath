@@ -5916,5 +5916,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "뒤 강세 [컬랩스].",
     usage: "회사나 경제의 붕괴에도 씁니다: the collapse of the bank.",
   },
+  {
+    id: "decision", word: "decision", ko: "결정", ipa: "/dɪˈsɪʒən/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Moving abroad was the best decision I've ever made.", ko: "외국으로 이사한 것은 내가 내린 최고의 결정이었다." },
+      { en: "We need to reach a decision by Friday.", ko: "금요일까지 결정을 내려야 한다." },
+    ],
+    synonyms: ["choice", "judgement"], antonyms: ["indecision"], collocations: ["make a decision", "a difficult decision", "reach a decision", "a snap decision"],
+    mistake: "do a decision ✗ → make a decision.",
+    usage: "decisive = 결단력 있는, 결정적인.",
+  },
+  {
+    id: "consequence", word: "consequence", ko: "결과, (특히 나쁜) 영향", ipa: "/ˈkɑːnsəkwens/", pos: "noun", level: "B2",
+    examples: [
+      { en: "He didn't think about the consequences of his actions.", ko: "그는 자기 행동의 결과를 생각하지 않았다." },
+      { en: "As a consequence, the company lost millions.", ko: "그 결과 회사는 수백만 달러를 잃었다." },
+    ],
+    synonyms: ["result", "effect", "outcome"], antonyms: ["cause"], collocations: ["face the consequences", "serious consequences", "as a consequence"],
+    mistake: "result보다 '좋지 않은 결과'의 느낌이 강합니다.",
+    usage: "consequently = 그 결과 (격식 연결어).",
+  },
+  {
+    id: "crossroads", word: "crossroads", ko: "갈림길, 기로", ipa: "/ˈkrɔːsroʊdz/", pos: "noun", level: "B2",
+    examples: [
+      { en: "At 30, I was at a crossroads in my career.", ko: "서른 살에 나는 경력의 기로에 서 있었다." },
+      { en: "Turn left at the crossroads.", ko: "교차로에서 왼쪽으로 도세요." },
+    ],
+    synonyms: ["turning point", "junction"], antonyms: [], collocations: ["at a crossroads", "reach a crossroads"],
+    mistake: "단수도 crossroads (s를 빼지 않음): a crossroads.",
+    usage: "비유적으로 인생의 중요한 선택 순간.",
+  },
+  {
+    id: "life-changing", word: "life-changing", ko: "인생을 바꾸는", ipa: "/ˈlaɪf ˌtʃeɪndʒɪŋ/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "Volunteering in Africa was a life-changing experience.", ko: "아프리카에서의 봉사는 인생을 바꾼 경험이었다." },
+      { en: "She received a life-changing amount of money.", ko: "그녀는 인생이 바뀔 만한 액수의 돈을 받았다." },
+    ],
+    synonyms: ["transformative", "momentous"], antonyms: ["trivial", "minor"], collocations: ["a life-changing experience", "a life-changing decision"],
+    mistake: "하이픈을 넣어 한 단어처럼 씁니다.",
+    usage: "life-saving = 생명을 구하는, life-threatening = 생명을 위협하는.",
+  },
+  {
+    id: "hindsight", word: "hindsight", ko: "(일이 지난 뒤의) 깨달음, 사후 판단", ipa: "/ˈhaɪndsaɪt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "With hindsight, I should have taken the job.", ko: "지나고 보니 그 일을 받아들였어야 했다." },
+      { en: "Hindsight is a wonderful thing.", ko: "지나고 나서야 다 보이는 법이지." },
+    ],
+    synonyms: ["looking back", "retrospect"], antonyms: ["foresight"], collocations: ["with hindsight", "in hindsight"],
+    mistake: "with / in hindsight = 지나고 보니 (관사 없음).",
+    usage: "should have와 함께 자주 쓰입니다.",
+  },
+  {
+    id: "reconsider", word: "reconsider", ko: "재고하다, 다시 생각하다", ipa: "/ˌriːkənˈsɪdər/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Please reconsider your decision.", ko: "결정을 다시 생각해 주세요." },
+      { en: "After talking to her parents, she reconsidered.", ko: "부모님과 이야기한 후 그녀는 생각을 바꿨다." },
+    ],
+    synonyms: ["rethink", "think again"], antonyms: ["confirm"], collocations: ["reconsider a decision", "reconsider your position"],
+    mistake: "re- + consider. 목적어 없이도 씁니다.",
+    usage: "격식 있는 요청에서 자주: We would ask you to reconsider.",
+  },
+  {
+    id: "luck", word: "luck", ko: "운, 행운", ipa: "/lʌk/", pos: "noun", level: "B2",
+    examples: [
+      { en: "It was pure luck that we found the hotel.", ko: "우리가 그 호텔을 찾은 건 순전히 운이었다." },
+      { en: "Good luck with your interview!", ko: "면접 잘 봐!" },
+    ],
+    synonyms: ["fortune", "chance"], antonyms: ["bad luck", "misfortune"], collocations: ["pure luck", "bad luck", "have luck", "a stroke of luck", "push your luck"],
+    mistake: "luck은 셀 수 없는 명사: a luck ✗.",
+    usage: "push your luck = 운을 너무 믿고 무리하다.",
+  },
+  {
+    id: "fate", word: "fate", ko: "운명", ipa: "/feɪt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "It must have been fate that we sat next to each other.", ko: "우리가 옆자리에 앉은 건 운명이었음에 틀림없다." },
+      { en: "Nobody knows what fate has in store.", ko: "운명이 무엇을 준비해 두었는지 아무도 모른다." },
+    ],
+    synonyms: ["destiny"], antonyms: ["chance", "free will"], collocations: ["a twist of fate", "tempt fate", "seal sb's fate"],
+    mistake: "fate는 보통 관사 없이 씁니다: It was fate.",
+    usage: "tempt fate = 괜히 불운을 부르는 행동을 하다.",
+  },
+  {
+    id: "coincidence", word: "coincidence", ko: "우연의 일치", ipa: "/koʊˈɪnsɪdəns/", pos: "noun", level: "B2",
+    examples: [
+      { en: "What a coincidence! I was just thinking about you.", ko: "정말 우연이다! 방금 네 생각하고 있었는데." },
+      { en: "By coincidence, we were on the same flight.", ko: "우연히도 우리는 같은 비행기에 탔다." },
+    ],
+    synonyms: ["chance", "fluke"], antonyms: ["plan", "design"], collocations: ["what a coincidence", "by coincidence", "pure coincidence"],
+    mistake: "강세 co-IN-cidence [코인시던스].",
+    usage: "It's no coincidence that … = ~은 우연이 아니다.",
+  },
+  {
+    id: "fortunate", word: "fortunate", ko: "운이 좋은, 다행인", ipa: "/ˈfɔːrtʃənət/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "We were fortunate to find a seat on the last train.", ko: "운 좋게도 막차에서 자리를 찾았다." },
+      { en: "Fortunately, nobody was hurt.", ko: "다행히 아무도 다치지 않았다." },
+    ],
+    synonyms: ["lucky"], antonyms: ["unfortunate", "unlucky"], collocations: ["be fortunate to", "fortunate enough to", "the less fortunate"],
+    mistake: "lucky보다 조금 더 격식 있는 표현.",
+    usage: "the less fortunate = 형편이 어려운 사람들.",
+  },
+  {
+    id: "narrowly", word: "narrowly", ko: "간신히, 아슬아슬하게", ipa: "/ˈnæroʊli/", pos: "adverb", level: "B2",
+    examples: [
+      { en: "The cyclist narrowly avoided the bus.", ko: "자전거 탄 사람이 아슬아슬하게 버스를 피했다." },
+      { en: "Our team narrowly lost the final.", ko: "우리 팀은 결승에서 아깝게 졌다." },
+    ],
+    synonyms: ["just", "barely"], antonyms: ["easily", "comfortably"], collocations: ["narrowly avoid", "narrowly escape", "narrowly miss", "narrowly win / lose"],
+    mistake: "narrow(좁은)에서 온 말이지만 '아슬아슬하게'의 뜻.",
+    usage: "a narrow escape = 구사일생.",
+  },
+  {
+    id: "by-chance", word: "by chance", ko: "우연히", ipa: "/baɪ ˈtʃæns/", pos: "phrase", level: "B2",
+    examples: [
+      { en: "I met my best friend by chance on a train.", ko: "나는 기차에서 우연히 가장 친한 친구를 만났다." },
+      { en: "Do you, by any chance, have a pen?", ko: "혹시 펜 있으세요?" },
+    ],
+    synonyms: ["by accident", "accidentally", "by coincidence"], antonyms: ["on purpose", "deliberately"], collocations: ["by pure chance", "by any chance"],
+    mistake: "by a chance ✗ → by chance.",
+    usage: "by any chance = 혹시 (정중한 질문).",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

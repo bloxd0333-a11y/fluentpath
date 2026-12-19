@@ -1627,6 +1627,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "By the time we'd arrived …", ipa: "/baɪ ðə ˈtaɪm wiːd əˈraɪvd/", ko: "우리가 도착했을 때쯤 …" },
     ],
   },
+  {
+    id: "would-have-weak",
+    level: "B2",
+    title: "would have /wʊdəv/",
+    titleKo: "would have 약형 ([우더브], [슈더브], [쿠더브])",
+    sounds: [
+      { symbol: "/ˈwʊdəv/", label: "would have → would've [우더브]" },
+      { symbol: "/ˈʃʊdəv/ /ˈkʊdəv/", label: "should've [슈더브], could've [쿠더브]" },
+      { symbol: "/ˈwʊdənt əv/", label: "wouldn't have [우든어브]" },
+      { symbol: "/ˈwʊdə/", label: "아주 빠르면 would've → [우더] (v까지 약해짐)" },
+    ],
+    mouth:
+      "would have에서 have는 h가 사라지고 모음이 /ə/로 약해져 /əv/가 됩니다. would의 /d/와 연결되어 [우더브]처럼 한 단어로 들립니다. v는 윗니를 아랫입술에 살짝 대고 목을 울리는 소리인데, 빠른 대화에서는 거의 들리지 않을 정도로 약해지기도 합니다. 강세는 뒤에 오는 과거분사에 둡니다: i would've HELPED.",
+    voicing: "/d/ + /ə/ 연음: would_have → [우더브], could_have → [쿠더브]. 뒤에 자음이 오면 v가 약해집니다: could've been → [쿠더빈], should've told → [슈더톨드].",
+    koreanDifficulty:
+      "한국어 화자는 would have를 [우드 해브]로 또박또박 말해서 리듬이 끊기고, 반대로 듣기에서는 [우더브]를 would로만 알아들어 시제를 놓치기 쉽습니다. 'I would help'와 'I would've helped'는 뜻이 완전히 다르므로(현재 가정 vs 과거 가정), 과거분사(helped, gone, been)를 단서로 have를 알아차려야 합니다. 원어민이 should of라고 잘못 쓰는 이유도 이 약형 발음 때문입니다.",
+    stress: "조동사 + have는 약하게, 과거분사에 강세: you SHOULD've TOLD me (비판할 때는 should도 강조). 부정 wouldn't / couldn't / shouldn't는 강세를 받습니다: i WOULDn't have GONE.",
+    linking: "would_have_been → [우더빈], could_have_died → [쿠더브다이드], should_have_asked → [슈더배스트], if_I'd_known → [이파이드노운].",
+    intonation: "후회는 끝을 내림 ↘: I should've LISTened ↘. 놀람·비판은 높게 시작: You could've been KILLED ↗↘!",
+    examples: [
+      { word: "would have", ipa: "/ˈwʊdəv/", ko: "~했을 텐데 [우더브]" },
+      { word: "should have", ipa: "/ˈʃʊdəv/", ko: "~했어야 했는데 [슈더브]" },
+      { word: "could have", ipa: "/ˈkʊdəv/", ko: "~할 수도 있었는데 [쿠더브]" },
+      { word: "wouldn't have", ipa: "/ˈwʊdənt əv/", ko: "~하지 않았을 텐데 [우든어브]" },
+      { word: "I would've helped.", ipa: "/aɪ ˈwʊdəv ˈhelpt/", ko: "도와줬을 텐데." },
+      { word: "You should've told me.", ipa: "/ju ˈʃʊdəv ˈtoʊld mi/", ko: "나한테 말했어야지." },
+      { word: "We could've won.", ipa: "/wi ˈkʊdəv ˈwʌn/", ko: "이길 수도 있었는데." },
+      { word: "It would've been fun.", ipa: "/ɪt ˈwʊdəv bɪn ˈfʌn/", ko: "재미있었을 텐데." },
+      { word: "If I'd known …", ipa: "/ɪf aɪd ˈnoʊn/", ko: "알았더라면 …" },
+      { word: "You could've been hurt!", ipa: "/ju ˈkʊdəv bɪn ˈhɜːrt/", ko: "다칠 수도 있었어!" },
+      { word: "I shouldn't have said that.", ipa: "/aɪ ˈʃʊdənt əv ˈsed ðæt/", ko: "그 말 하지 말았어야 했는데." },
+      { word: "I'd have come.", ipa: "/aɪd əv ˈkʌm/", ko: "나라면 왔을 거야. (I would have)" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

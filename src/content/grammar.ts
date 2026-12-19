@@ -7295,6 +7295,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "배경은 진행형, 사건은 과거형, 그 이전 이야기는 과거완료로 말합니다.",
     },
   },
+  {
+    id: "third-conditional",
+    level: "B2",
+    title: "Third conditional",
+    titleKo: "3차 조건문 (If + had p.p., would have p.p.)",
+    concept:
+      "3차 조건문은 과거에 실제로 일어난 일과 반대되는 상황을 상상할 때 씁니다. 'If I had left earlier, I would have caught the train.'은 '더 일찍 나왔더라면 기차를 탔을 텐데(실제로는 늦게 나와서 놓쳤다)'라는 뜻입니다. if절에는 과거완료(had + 과거분사), 주절에는 would have + 과거분사를 씁니다. 과거는 바꿀 수 없기 때문에 3차 조건문은 주로 후회, 안도, 비판, 상상을 표현합니다. B1에서 배운 2차 조건문(If I had …, I would …)이 현재의 비현실을 말한다면, 3차 조건문은 한 단계 더 과거로 가서 과거의 비현실을 말합니다. 한국어의 '~했더라면 ~했을 텐데'에 해당하며, 인생의 전환점이나 아슬아슬했던 순간을 이야기할 때 꼭 필요한 문법입니다.",
+    structure: {
+      formulas: [
+        "If + 주어 + had + p.p., 주어 + would have + p.p.",
+        "가능성: could have + p.p. / 불확실: might have + p.p.",
+        "부정: If I hadn't …, I wouldn't have …",
+        "순서 바꾸기: 주어 + would have + p.p. + if + had + p.p. (쉼표 없음)",
+      ],
+      parts: [
+        { label: "if절", ko: "had + 과거분사 (과거 사실의 반대)" },
+        { label: "주절", ko: "would / could / might have + 과거분사" },
+        { label: "축약", ko: "I'd have, wouldn't have → [우든어브]" },
+        { label: "현실", ko: "실제로 일어난 일은 반대" },
+      ],
+      wordOrder: "if절에 would를 쓰지 않습니다: If I had known (O) / If I would have known (X). 축약 If I'd known에서 'd = had입니다.",
+    },
+    explanation: [
+      {
+        heading: "과거 사실의 반대를 상상하기",
+        body:
+          "3차 조건문은 항상 실제 과거와 반대입니다. 'If you had told me, I would have helped you.'(실제: 말하지 않았고, 돕지 못했다) 'If it hadn't rained, we would have gone to the beach.'(실제: 비가 와서 못 갔다) 문장을 해석할 때 긍정은 부정으로, 부정은 긍정으로 뒤집으면 실제 상황이 됩니다. 이 원리를 이해하면 독해와 듣기에서 사실 관계를 정확히 파악할 수 있습니다.",
+      },
+      {
+        heading: "would, could, might have",
+        body:
+          "주절의 조동사로 확신의 정도를 조절합니다. would have는 '분명 ~했을 것이다': 'If I had studied, I would have passed.' could have는 '~할 수 있었을 것이다(능력·가능성)': 'If I had had more money, I could have bought it.' might have는 '어쩌면 ~했을지도 모른다': 'If we had asked, they might have said yes.' 결과에 얼마나 확신하는지에 따라 골라 쓰세요.",
+      },
+      {
+        heading: "후회, 안도, 비판",
+        body:
+          "3차 조건문은 감정과 함께 쓰이는 경우가 많습니다. 후회: 'If I hadn't said that, we would still be friends.'(이 문장은 혼합 조건문) 'If I had listened to my mum, I wouldn't have made that mistake.' 안도: 'If the doctor hadn't come so quickly, he would have died.' 비판: 'If you had checked the address, we wouldn't have got lost!' 억양으로 감정을 함께 전달합니다.",
+      },
+      {
+        heading: "자주 하는 실수",
+        body:
+          "가장 흔한 실수는 if절에 would have를 쓰는 것입니다: 'If I would have known'(X) → 'If I had known'. 미국 구어에서 들리기도 하지만 표준 문법에서는 틀립니다. 또 had + 과거분사에서 과거형을 쓰는 실수('If I had went')와, 주절에서 have를 빼먹는 실수('I would helped')도 많습니다. 발음에서는 would have가 [우더브]처럼 약해지므로 듣기에서 놓치지 않도록 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "If I had left five minutes earlier, I would have caught the train.", ko: "5분만 일찍 나왔더라면 기차를 탔을 텐데.", note: "실제: 놓침." },
+      { en: "If she hadn't missed the bus, she wouldn't have met her husband.", ko: "그녀가 버스를 놓치지 않았더라면 남편을 만나지 못했을 것이다.", note: "운명적인 순간." },
+      { en: "We could have won if we had played better in the first half.", ko: "전반전에 더 잘했더라면 이길 수 있었을 텐데.", note: "could have." },
+      { en: "If you had asked me, I might have helped.", ko: "나한테 물어봤다면 도와줬을지도 몰라.", note: "might have." },
+      { en: "If the firefighters hadn't arrived so quickly, the whole building would have burned down.", ko: "소방관들이 그렇게 빨리 오지 않았다면 건물 전체가 타 버렸을 것이다.", note: "안도." },
+      { en: "Would you have accepted the job if they had offered you more money?", ko: "돈을 더 준다고 했다면 그 일을 받아들였을 거야?", note: "의문문." },
+    ],
+    mistakes: [
+      { wrong: "If I would have known, I would have come.", right: "If I had known, I would have come.", why: "if절에는 had + p.p." },
+      { wrong: "If I had went to the party, I would have seen her.", right: "If I had gone to the party, I would have seen her.", why: "had + 과거분사 gone." },
+      { wrong: "If you had told me, I would helped you.", right: "If you had told me, I would have helped you.", why: "would have + p.p." },
+      { wrong: "If I studied harder, I would have passed the exam last year.", right: "If I had studied harder, I would have passed the exam last year.", why: "과거의 가정 → 과거완료." },
+    ],
+    comparison: {
+      title: "2차 vs 3차 조건문",
+      headers: ["형태", "시간"],
+      rows: [
+        { a: "If I had time, I would help. (2차)", b: "현재·미래의 비현실" },
+        { a: "If I had had time, I would have helped. (3차)", b: "과거의 비현실" },
+        { a: "If I'd known (= had known)", b: "if절의 'd는 had" },
+      ],
+      summary: "과거에 일어난 일의 반대를 상상할 때 If + had p.p., would have p.p.를 씁니다.",
+    },
+  },
+  {
+    id: "should-could-have",
+    level: "B2",
+    title: "should have / could have",
+    titleKo: "should have / could have (했어야 했는데 / 할 수도 있었는데)",
+    concept:
+      "should have + 과거분사와 could have + 과거분사는 과거에 대한 판단과 아쉬움을 표현합니다. should have는 '~했어야 했다(그런데 안 했다)'는 후회나 비판을, shouldn't have는 '~하지 말았어야 했다(그런데 했다)'를 뜻합니다. could have는 '~할 수도 있었다(가능성이 있었지만 하지 않았다)'는 뜻으로, 놓친 기회나 다행히 피한 위험을 말할 때 씁니다. 이 표현들은 3차 조건문의 if절 없이도 과거의 비현실을 말할 수 있게 해 주기 때문에 일상 대화에서 매우 자주 쓰입니다. 'You should have told me!'(나한테 말했어야지!) 'You could have been killed!'(너 죽을 수도 있었어!) 발음에서는 have가 /əv/로 약해져 [슈더브], [쿠더브]처럼 들리므로, 듣기와 말하기 모두 연습이 필요합니다.",
+    structure: {
+      formulas: [
+        "후회·비판: should have + p.p. (I should have checked the date.)",
+        "하지 말았어야: shouldn't have + p.p. (You shouldn't have shouted.)",
+        "놓친 가능성: could have + p.p. (We could have taken a taxi.)",
+        "피한 위험·비판: could have + p.p. (You could have hurt yourself! / You could have called!)",
+      ],
+      parts: [
+        { label: "should have", ko: "옳은 일을 하지 않았다" },
+        { label: "shouldn't have", ko: "잘못된 일을 했다" },
+        { label: "could have", ko: "가능했지만 일어나지 않았다" },
+        { label: "couldn't have", ko: "불가능했다 (I couldn't have done it without you.)" },
+      ],
+      wordOrder: "have는 항상 원형이며 주어와 상관없이 같습니다: She should have (O) / She should has (X).",
+    },
+    explanation: [
+      {
+        heading: "should have: 했어야 했는데",
+        body:
+          "should have는 과거의 잘못된 선택에 대한 후회나 비판입니다. 'I should have brought an umbrella.'(우산을 가져왔어야 했는데) 'You should have asked for help.' 'We should have booked earlier – now it's fully booked.' 부정은 반대로 이미 한 일을 후회합니다: 'I shouldn't have eaten so much.' 'He shouldn't have lied to her.' 자기 자신에게 쓰면 후회, 상대에게 쓰면 비판이나 조언이 됩니다.",
+      },
+      {
+        heading: "could have: 할 수도 있었는데",
+        body:
+          "could have는 과거에 가능했던 선택이나 결과를 말합니다. 'We could have gone by train, but we drove.'(기차로 갈 수도 있었는데 운전했다) 'She could have become a professional singer.' 다행히 일어나지 않은 위험을 말할 때도 씁니다: 'That was dangerous! You could have been hurt.' 또 짜증 섞인 비판으로도 쓰입니다: 'You could have told me you weren't coming!'(안 온다고 말해 줄 수도 있었잖아!)",
+      },
+      {
+        heading: "couldn't have: 불가능했다",
+        body:
+          "couldn't have + p.p.는 과거에 불가능했던 일을 말합니다. 'I couldn't have finished the project without your help.'(네 도움 없이는 끝낼 수 없었을 거야) 감사 표현에서 아주 자주 쓰입니다. 또 강한 추측 '~했을 리가 없다'의 뜻도 있습니다: 'She couldn't have seen me – I was hiding.' 이 추측 용법은 B2 후반에서 must have와 함께 더 자세히 배웁니다.",
+      },
+      {
+        heading: "3차 조건문과의 관계",
+        body:
+          "should have와 could have는 if절이 생략된 3차 조건문처럼 생각할 수 있습니다. 'We could have won (if we had played better).' 'You should have told me (and then I would have helped).' 대화에서는 if절 없이 짧게 말하는 경우가 훨씬 많습니다. 발음은 should've [슈더브], could've [쿠더브], shouldn't have [슈든어브]로 약해집니다. 글로 쓸 때 'should of'라고 쓰는 것은 원어민도 하는 철자 실수이니 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "I should have checked the weather before we left.", ko: "출발하기 전에 날씨를 확인했어야 했는데.", note: "후회." },
+      { en: "You shouldn't have spent so much money on me.", ko: "나한테 그렇게 많은 돈을 쓰지 말았어야지. (고마움)", note: "선물 받을 때도 씀." },
+      { en: "We could have taken the train, but we decided to drive.", ko: "기차를 탈 수도 있었지만 운전하기로 했다.", note: "다른 선택지." },
+      { en: "Be careful! You could have fallen off the ladder.", ko: "조심해! 사다리에서 떨어질 수도 있었어.", note: "피한 위험." },
+      { en: "You could have told me you'd be late!", ko: "늦는다고 말해 줄 수도 있었잖아!", note: "짜증 섞인 비판." },
+      { en: "I couldn't have done it without you.", ko: "너 없이는 해낼 수 없었을 거야.", note: "감사." },
+    ],
+    mistakes: [
+      { wrong: "I should have went to bed earlier.", right: "I should have gone to bed earlier.", why: "have + 과거분사." },
+      { wrong: "You should of called me.", right: "You should have called me.", why: "should've의 발음을 of로 잘못 씀." },
+      { wrong: "She should has told him.", right: "She should have told him.", why: "조동사 뒤에는 항상 have." },
+      { wrong: "I must have studied more. (했어야 했다는 뜻으로)", right: "I should have studied more.", why: "must have는 강한 추측(~했음에 틀림없다)." },
+    ],
+    comparison: {
+      title: "과거에 대한 조동사",
+      headers: ["표현", "뜻"],
+      rows: [
+        { a: "should have + p.p.", b: "했어야 했는데 (안 했다)" },
+        { a: "could have + p.p.", b: "할 수도 있었는데 (안 했다/안 일어났다)" },
+        { a: "would have + p.p.", b: "(조건이 맞았다면) 했을 것이다" },
+      ],
+      summary: "should have는 후회·비판, could have는 놓친 가능성이나 피한 위험을 말합니다.",
+    },
+  },
+  {
+    id: "past-regret-expressions",
+    level: "B2",
+    title: "Regret with wish + past perfect",
+    titleKo: "과거 후회 표현 (wish, if only, regret, should have)",
+    concept:
+      "B1에서 I wish + 과거완료로 과거에 대한 후회를 말하는 법을 배웠습니다. B2에서는 같은 후회를 다양한 표현으로 말하며 뉘앙스를 조절하는 법을 배웁니다. I wish I had …(아쉬움), If only I had …(강한 감정), I regret + -ing(격식 있고 진지한 후회), I should have …(판단과 자기 비판), It's a pity / shame (that) …(유감), 그리고 3차 조건문(If I had …, I would have …)으로 결과까지 함께 말할 수 있습니다. 예를 들어 '대학 때 유학을 가지 않은 것'에 대해 'I wish I had studied abroad.' 'I regret not studying abroad.' 'I should have studied abroad.' 'If I had studied abroad, my English would be better now.'처럼 여러 방식으로 말할 수 있습니다. 상황과 듣는 사람에 따라 적절한 표현을 고르면 말과 글이 훨씬 세련되어집니다.",
+    structure: {
+      formulas: [
+        "I wish / If only + 주어 + had (not) + p.p.",
+        "I regret + (not) -ing / I regret that + 주어 + 과거형",
+        "주어 + should (not) have + p.p.",
+        "It's a pity / shame (that) + 주어 + 과거형 / had p.p.",
+      ],
+      parts: [
+        { label: "wish / if only", ko: "아쉬움, 감정" },
+        { label: "regret", ko: "진지하고 격식 있는 후회" },
+        { label: "should have", ko: "판단, 자기 비판" },
+        { label: "It's a pity", ko: "상황에 대한 유감" },
+      ],
+      wordOrder: "regret의 부정은 not을 -ing 앞에 둡니다: I regret not going (O) / I don't regret going (= 간 것을 후회하지 않는다, 다른 뜻).",
+    },
+    explanation: [
+      {
+        heading: "wish와 if only: 감정의 강도",
+        body:
+          "I wish I had …는 일반적인 아쉬움, If only I had …!는 더 강하고 감정적인 후회입니다. 'I wish I had taken more photos.' 'If only I had taken more photos of my grandfather!' 다른 사람의 행동에 대해서도 씁니다: 'I wish you had told me.' 문법은 같고 감정의 강도만 다릅니다.",
+      },
+      {
+        heading: "regret: 진지한 후회",
+        body:
+          "regret는 wish보다 진지하고 격식 있는 느낌입니다. 뒤에 -ing나 that절이 옵니다: 'I regret leaving my job so quickly.' 'I regret that I didn't spend more time with my parents.' regret 뒤에서는 과거완료 대신 -ing나 과거형을 씁니다. 'I don't regret anything.'(아무것도 후회하지 않는다) 'My only regret is …'(나의 유일한 후회는 …) 같은 명사 표현도 자주 쓰입니다.",
+      },
+      {
+        heading: "should have vs wish",
+        body:
+          "should have는 '그게 옳은 선택이었다'는 판단이고, wish는 '그랬다면 좋았을 텐데'라는 감정입니다. 'I should have saved more money.'(내 판단 실수) 'I wish I had saved more money.'(아쉬운 마음) 다른 사람에게 쓸 때 should have는 비판이 될 수 있으므로 조심하세요: 'You should have told me.'는 'I wish you had told me.'보다 더 직접적으로 들립니다.",
+      },
+      {
+        heading: "결과까지 말하기",
+        body:
+          "후회와 그 결과를 함께 말하려면 3차 조건문이나 혼합 조건문을 씁니다. 'If I had studied harder, I would have got into a better university.'(과거 결과) 'If I had learned to drive, I wouldn't need to take the bus now.'(현재 결과 – 혼합 조건문) 또한 유감을 나타내는 It's a pity / It's a shame도 유용합니다: 'It's a pity we didn't meet earlier.' 'It's a shame you couldn't come.'",
+      },
+    ],
+    examples: [
+      { en: "I wish I had spent more time with my grandparents.", ko: "조부모님과 더 많은 시간을 보냈더라면 좋았을 텐데.", note: "아쉬움." },
+      { en: "If only I hadn't sent that email!", ko: "그 이메일만 보내지 않았더라면!", note: "강한 감정." },
+      { en: "I regret not learning to play an instrument.", ko: "악기를 배우지 않은 것이 후회된다.", note: "regret not + -ing." },
+      { en: "He regrets that he didn't apologise sooner.", ko: "그는 더 빨리 사과하지 않은 것을 후회한다.", note: "regret that + 과거형." },
+      { en: "We should have booked the tickets months ago.", ko: "몇 달 전에 표를 예매했어야 했는데.", note: "판단." },
+      { en: "It's a shame we didn't keep in touch.", ko: "우리가 연락을 이어 가지 못한 게 아쉽다.", note: "유감." },
+    ],
+    mistakes: [
+      { wrong: "I regret to not go to university.", right: "I regret not going to university.", why: "regret not + -ing." },
+      { wrong: "I wish I would have studied harder.", right: "I wish I had studied harder.", why: "wish 뒤에 would have ✗." },
+      { wrong: "I regret that I hadn't called her.", right: "I regret that I didn't call her. / I regret not calling her.", why: "regret 뒤에는 보통 과거형이나 -ing." },
+      { wrong: "If only I didn't eat that fish yesterday!", right: "If only I hadn't eaten that fish yesterday!", why: "과거 후회 → 과거완료." },
+    ],
+    comparison: {
+      title: "같은 후회, 다른 표현",
+      headers: ["표현", "느낌"],
+      rows: [
+        { a: "I wish I had gone.", b: "아쉬움" },
+        { a: "I regret not going.", b: "진지함, 격식" },
+        { a: "I should have gone.", b: "판단, 자기 비판" },
+      ],
+      summary: "감정은 wish / if only, 진지한 후회는 regret, 판단은 should have로 말합니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
