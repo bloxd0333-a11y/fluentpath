@@ -6396,5 +6396,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "동사 innovate, 형용사 innovative.",
     usage: "새로운 방법·아이디어·제품의 도입.",
   },
+  {
+    id: "motion", word: "motion", ko: "(토론의) 안건, 동의", ipa: "/ˈməʊʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The motion for today's debate is 'Exams should be abolished.'", ko: "오늘 토론의 안건은 '시험을 폐지해야 한다'이다." },
+      { en: "Most of the audience voted against the motion.", ko: "청중 대부분이 그 안건에 반대표를 던졌다." },
+    ],
+    synonyms: ["proposal", "proposition"], antonyms: [], collocations: ["propose a motion", "vote for / against the motion", "the motion is carried"],
+    mistake: "일반적인 '움직임'의 뜻도 있으므로 문맥으로 구별합니다.",
+    usage: "공식 토론·회의에서 찬반 투표에 부치는 제안.",
+  },
+  {
+    id: "counterargument", word: "counterargument", ko: "반론", ipa: "/ˈkaʊntərˌɑːɡjumənt/", pos: "noun", level: "B2",
+    examples: [
+      { en: "A good essay considers the main counterarguments.", ko: "좋은 에세이는 주요 반론들을 고려한다." },
+      { en: "She had a strong counterargument ready.", ko: "그녀는 강력한 반론을 준비해 두었다." },
+    ],
+    synonyms: ["objection", "rebuttal"], antonyms: ["supporting argument"], collocations: ["consider counterarguments", "a strong counterargument"],
+    mistake: "argument의 철자: arguement ✗ → argument ✓.",
+    usage: "counter- = 반대의. counterattack(반격).",
+  },
+  {
+    id: "valid", word: "valid", ko: "타당한; 유효한", ipa: "/ˈvælɪd/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "That's a valid point.", ko: "그건 타당한 지적이에요." },
+      { en: "Your ticket is valid for one month.", ko: "티켓은 한 달간 유효합니다." },
+    ],
+    synonyms: ["reasonable", "sound", "legitimate"], antonyms: ["invalid", "weak"], collocations: ["a valid point", "a valid argument", "valid reason"],
+    mistake: "[밸리드]. 강세는 첫 음절.",
+    usage: "논리적으로 타당하거나 법적·공식적으로 유효함.",
+  },
+  {
+    id: "concede", word: "concede", ko: "(마지못해) 인정하다", ipa: "/kənˈsiːd/", pos: "verb", level: "B2",
+    examples: [
+      { en: "He conceded that he had made a mistake.", ko: "그는 실수했다는 것을 인정했다." },
+      { en: "I'll concede that point, but not the rest.", ko: "그 점은 인정하겠지만 나머지는 아니에요." },
+    ],
+    synonyms: ["admit", "accept", "grant"], antonyms: ["deny", "dispute"], collocations: ["concede that", "concede defeat", "concede a point"],
+    mistake: "명사 concession = 양보.",
+    usage: "토론·경쟁에서 상대의 주장이나 패배를 인정할 때.",
+  },
+  {
+    id: "rebut", word: "rebut", ko: "반박하다", ipa: "/rɪˈbʌt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "She rebutted every point her opponent made.", ko: "그녀는 상대가 한 모든 주장을 반박했다." },
+      { en: "The minister rebutted the claims.", ko: "장관은 그 주장들을 반박했다." },
+    ],
+    synonyms: ["refute", "counter", "disprove"], antonyms: ["support", "accept"], collocations: ["rebut a claim", "rebut an argument"],
+    mistake: "과거형 rebutted (t 두 개). 명사 rebuttal.",
+    usage: "증거와 논리로 상대 주장이 틀렸음을 보일 때.",
+  },
+  {
+    id: "point-of-view", word: "point of view", ko: "관점, 견해", ipa: "/ˌpɔɪnt əv ˈvjuː/", pos: "noun", level: "B2",
+    examples: [
+      { en: "From an economic point of view, the plan makes sense.", ko: "경제적 관점에서 보면 그 계획은 일리가 있다." },
+      { en: "I understand your point of view.", ko: "당신의 관점을 이해합니다." },
+    ],
+    synonyms: ["viewpoint", "perspective", "opinion"], antonyms: [], collocations: ["from my point of view", "from a … point of view", "see someone's point of view"],
+    mistake: "'In my point of view' ✗ → 'From my point of view' / 'In my view'.",
+    usage: "from + 관점. 복수 points of view.",
+  },
+  {
+    id: "ethical", word: "ethical", ko: "윤리적인", ipa: "/ˈeθɪkl/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "Is it ethical to test medicines on animals?", ko: "동물에게 약을 실험하는 것이 윤리적인가?" },
+      { en: "More shoppers want to buy from ethical companies.", ko: "점점 더 많은 소비자가 윤리적인 기업에서 사고 싶어 한다." },
+    ],
+    synonyms: ["moral", "right", "fair"], antonyms: ["unethical", "immoral"], collocations: ["ethical issues", "ethical behaviour", "ethical question"],
+    mistake: "명사 ethics(윤리, 복수형으로 씀).",
+    usage: "직업·사회의 옳고 그름의 기준에 관해.",
+  },
+  {
+    id: "moral", word: "moral", ko: "도덕적인; 교훈", ipa: "/ˈmɒrəl/", pos: "adjective / noun", level: "B2",
+    examples: [
+      { en: "We have a moral duty to help refugees.", ko: "우리에게는 난민을 도울 도덕적 의무가 있다." },
+      { en: "The moral of the story is: be honest.", ko: "그 이야기의 교훈은 '정직하라'이다." },
+    ],
+    synonyms: ["ethical", "good", "right"], antonyms: ["immoral"], collocations: ["moral duty", "moral values", "the moral of the story"],
+    mistake: "morale [머랠](사기, 의욕)과 구별.",
+    usage: "개인의 양심·가치관에 관한 옳고 그름.",
+  },
+  {
+    id: "dilemma", word: "dilemma", ko: "딜레마, 진퇴양난", ipa: "/dɪˈlemə/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Doctors often face difficult moral dilemmas.", ko: "의사들은 종종 어려운 도덕적 딜레마에 직면한다." },
+      { en: "I'm in a dilemma about whether to accept the job.", ko: "그 일을 받아들일지 말지 딜레마에 빠져 있다." },
+    ],
+    synonyms: ["difficult choice", "predicament"], antonyms: [], collocations: ["face a dilemma", "a moral dilemma", "be in a dilemma"],
+    mistake: "철자 m 두 개: dilemma.",
+    usage: "둘 다 만족스럽지 않은 선택지 사이의 고민.",
+  },
+  {
+    id: "justify", word: "justify", ko: "정당화하다", ipa: "/ˈdʒʌstɪfaɪ/", pos: "verb", level: "B2",
+    examples: [
+      { en: "How can you justify spending so much money?", ko: "그렇게 많은 돈을 쓰는 것을 어떻게 정당화할 수 있나요?" },
+      { en: "Nothing can justify violence.", ko: "어떤 것도 폭력을 정당화할 수 없다." },
+    ],
+    synonyms: ["defend", "explain", "excuse"], antonyms: [], collocations: ["justify a decision", "justify + -ing", "fully justified"],
+    mistake: "justify + -ing (justify to spend ✗).",
+    usage: "명사 justification, 형용사 justified.",
+  },
+  {
+    id: "consent", word: "consent", ko: "동의(하다)", ipa: "/kənˈsent/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "Photos can't be used without the person's consent.", ko: "사진은 본인의 동의 없이 사용할 수 없다." },
+      { en: "Her parents consented to the marriage.", ko: "그녀의 부모님은 결혼에 동의했다." },
+    ],
+    synonyms: ["permission", "agreement"], antonyms: ["refusal"], collocations: ["without consent", "give consent", "consent to"],
+    mistake: "consent to + 명사. 강세는 SENT.",
+    usage: "공식적인 허락·동의. 의료·법률·개인정보에서 자주.",
+  },
+  {
+    id: "controversial", word: "controversial", ko: "논란이 많은", ipa: "/ˌkɒntrəˈvɜːʃl/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "Animal testing is a controversial issue.", ko: "동물 실험은 논란이 많은 문제이다." },
+      { en: "The decision proved highly controversial.", ko: "그 결정은 매우 논란이 많은 것으로 드러났다." },
+    ],
+    synonyms: ["debatable", "contentious"], antonyms: ["uncontroversial", "accepted"], collocations: ["a controversial issue", "highly controversial", "controversial decision"],
+    mistake: "강세는 VER: [칸트러버셜]. 명사 controversy.",
+    usage: "사람들의 의견이 크게 갈리는 주제.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -8129,6 +8129,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "곧 = about to, 일정 = due to, 직전 = on the verge of, 공식 발표 = be to.",
     },
   },
+  {
+    id: "concession-adverbs",
+    level: "B2",
+    title: "Concession: admittedly, granted",
+    titleKo: "양보 표현 (admittedly, granted, it's true that … but)",
+    concept:
+      "토론에서 좋은 화자는 상대의 의견을 무조건 부정하지 않습니다. 먼저 상대 주장의 옳은 부분을 인정하고(양보), 그 다음에 자신의 주장으로 돌아옵니다. 이것을 영어로 concession(양보)이라고 합니다. 'Admittedly, exams are stressful. However, they are the fairest way to compare students.'(물론 시험은 스트레스를 준다. 하지만 학생들을 비교하는 가장 공정한 방법이다) 대표적인 양보 표현은 admittedly, granted (that), it's true that, of course, I accept that, while I agree that, there's no doubt that 등이며, 그 뒤에는 거의 항상 but, however, nevertheless, even so 같은 반전 표현이 따라옵니다. 이 '인정 + 반전' 구조를 쓰면 공정하고 설득력 있는 사람처럼 들리고, 상대의 반론을 미리 막을 수 있습니다. B2 말하기와 쓰기 시험의 토론, 에세이 과제에서 높은 점수를 받는 핵심 전략입니다.",
+    structure: {
+      formulas: [
+        "Admittedly, + 인정. However / But + 주장.",
+        "Granted, + 인정, but + 주장. / Granted that + 절, …",
+        "It's true that + 절, but + 주장.",
+        "While I accept / agree that + 절, I still think + 주장.",
+      ],
+      parts: [
+        { label: "Admittedly", ko: "물론, 인정하건대 (격식)" },
+        { label: "Granted (that)", ko: "그건 그렇다 치고, 인정하지만" },
+        { label: "It's true that … but", ko: "~인 것은 사실이지만" },
+        { label: "Even so / That said", ko: "그렇다 하더라도 (반전)" },
+      ],
+      wordOrder: "양보 표현은 보통 문장 앞에 오고 쉼표를 찍습니다: Admittedly, … / Granted, … 양보 부분이 끝나면 반드시 반전(but / however / even so)으로 자신의 주장을 이어야 합니다. 반전이 없으면 상대 의견에 완전히 동의한 것처럼 들립니다.",
+    },
+    explanation: [
+      {
+        heading: "admittedly: 상대의 옳은 점 인정",
+        body:
+          "admittedly는 '물론, 인정하건대'라는 뜻으로, 자신의 주장에 불리한 사실을 솔직하게 인정할 때 씁니다. 'Admittedly, the new system is more expensive. However, it will save money in the long term.' 이렇게 말하면 듣는 사람은 화자가 반대 측의 논리를 이해하고 있다고 느끼므로, 그 뒤의 주장을 더 신뢰하게 됩니다. admittedly는 문장 중간에도 올 수 있습니다: 'The plan is, admittedly, a little risky, but it's our best option.' 이 단어는 말하기보다 글과 격식 있는 토론에서 더 자주 쓰이며, 발음은 [어드미티들리], 강세는 둘째 음절 MIT에 둡니다.",
+      },
+      {
+        heading: "granted: 그건 인정하지만",
+        body:
+          "granted는 상대가 방금 한 말을 인정할 때 대화와 토론에서 자주 씁니다. 'Granted, he's very experienced, but he doesn't listen to anyone.' granted that + 절로 쓸 수도 있습니다: 'Granted that the tickets are expensive, the experience is still worth it.' 상대의 말에 짧게 반응할 때는 'Granted. But …' 또는 'OK, I'll grant you that, but …'(그건 인정할게, 하지만)이라고 합니다. take something for granted(~을 당연하게 여기다)와는 다른 용법이므로 혼동하지 마세요. 토론에서 granted를 쓰면 상대를 존중하면서도 대화의 주도권을 되찾을 수 있습니다.",
+      },
+      {
+        heading: "It's true that … / While I accept that …",
+        body:
+          "더 긴 양보 구조로는 It's true that + 절, but …과 While I accept / agree that + 절, …이 있습니다. 'It's true that social media can spread false information, but it also helps people stay informed.' 'While I accept that exams are stressful, I don't think we should abolish them.' while이 이끄는 절은 쉼표 뒤의 주절에서 자신의 주장을 말합니다. 이때 주절에 but을 또 넣으면 안 됩니다: 'While I agree, but …' ✗. 또 of course도 양보에 자주 쓰입니다: 'Of course, nobody likes paying taxes. But without them, there would be no hospitals.' 이런 구조들을 번갈아 쓰면 글이 단조롭지 않습니다.",
+      },
+      {
+        heading: "반전 표현: however, even so, that said",
+        body:
+          "양보 다음에는 반드시 반전이 와야 합니다. 가장 일반적인 것은 but과 however이고, even so(그렇다 하더라도), that said / having said that(그렇긴 하지만), nevertheless(그럼에도)도 자주 씁니다. 'Admittedly, the city is expensive. Even so, I'd rather live there than in the countryside.' 'The film is too long. That said, the acting is brilliant.' 반대로 양보 없이 반전만 반복하면 공격적으로 들리고, 양보만 하고 반전이 없으면 자신의 입장이 사라집니다. '인정 한 문장 + 반전 + 근거'의 균형을 지키는 것이 B2 토론의 핵심입니다.",
+      },
+    ],
+    examples: [
+      { en: "Admittedly, exams are stressful. However, they motivate students to study.", ko: "물론 시험은 스트레스를 준다. 하지만 학생들이 공부하도록 동기를 준다.", note: "Admittedly + However" },
+      { en: "Granted, the hotel was cheap, but the rooms were dirty.", ko: "호텔이 싼 건 인정하지만, 방이 더러웠다.", note: "Granted, … but" },
+      { en: "It's true that cars are convenient, but they pollute the air.", ko: "자동차가 편리한 것은 사실이지만, 공기를 오염시킨다.", note: "It's true that … but" },
+      { en: "While I accept that the plan is risky, I still think it's worth trying.", ko: "계획이 위험하다는 것은 인정하지만, 그래도 시도할 가치가 있다고 생각한다.", note: "While I accept that …" },
+      { en: "OK, I'll grant you that. But it doesn't change my mind.", ko: "좋아요, 그건 인정할게요. 하지만 제 생각은 바뀌지 않아요.", note: "I'll grant you that" },
+      { en: "The film is too long. That said, the acting is brilliant.", ko: "영화가 너무 길다. 그렇긴 하지만 연기는 훌륭하다.", note: "That said = 반전" },
+    ],
+    mistakes: [
+      { wrong: "While I agree that it's useful, but it's too expensive.", right: "While I agree that it's useful, it's too expensive.", why: "while 절 뒤의 주절에 but을 또 쓰지 않습니다." },
+      { wrong: "Admittedly, exams are stressful.", right: "Admittedly, exams are stressful. However, they are necessary.", why: "양보 뒤에 반전이 없으면 상대 의견에 동의하는 것처럼 들립니다." },
+      { wrong: "Admitted, he is clever, but he is lazy.", right: "Admittedly, he is clever, but he is lazy. / Granted, he is clever, …", why: "부사는 admittedly. admitted는 과거분사입니다." },
+      { wrong: "It's true what cars are useful, but …", right: "It's true that cars are useful, but …", why: "It's true that + 절." },
+    ],
+    comparison: {
+      title: "양보 + 반전 짝 맞추기",
+      headers: ["양보 (인정)", "반전 (내 주장)"],
+      rows: [
+        { a: "Admittedly, …", b: "However, … / But …" },
+        { a: "Granted, …", b: "but … / even so, …" },
+        { a: "It's true that …", b: "but … / that said, …" },
+        { a: "While I accept that …,", b: "I still think … (but 없이)" },
+      ],
+      summary: "인정 한 번 + 반전 한 번 + 근거. 양보만 하면 입장이 사라지고, 반전만 하면 공격적으로 들립니다.",
+    },
+  },
+  {
+    id: "softening-disagreement",
+    level: "B2",
+    title: "Softening disagreement",
+    titleKo: "반대 의견 부드럽게 말하기 (I'm not sure that …, I see your point, but …)",
+    concept:
+      "영어권 토론과 회의에서는 상대의 의견에 반대할 때 직접적으로 'You're wrong.'이나 'I disagree.'라고만 말하면 무례하거나 공격적으로 들릴 수 있습니다. 대신 여러 가지 완곡 장치(softener)를 써서 반대 의견을 부드럽게 전합니다. 첫째, 상대의 의견을 먼저 인정합니다: 'I see your point, but …', 'That's a fair point, but …'. 둘째, 확신을 낮추는 표현을 씁니다: 'I'm not sure that's true.', 'I'm not convinced.', 'I'm afraid I don't quite agree.' 셋째, would, might, could 같은 조동사로 말을 부드럽게 만듭니다: 'I would argue that …', 'It might be better to …'. 넷째, 부정 의문문으로 제안합니다: 'Isn't it possible that …?', 'Wouldn't it be better to …?' 이런 표현들은 상대와의 관계를 지키면서도 자신의 입장을 분명히 할 수 있게 해 주며, 회의, 토론, 이메일 등 실제 업무 상황에서 매우 중요합니다.",
+    structure: {
+      formulas: [
+        "I see your point / That's a fair point, but + 주장",
+        "I'm not sure (that) + 절 / I'm not convinced (that) + 절",
+        "I'm afraid I (don't quite / can't) agree (with …)",
+        "Isn't it possible that …? / Wouldn't it be better to …?",
+      ],
+      parts: [
+        { label: "인정 표현", ko: "I see what you mean / That's a fair point" },
+        { label: "확신 낮추기", ko: "I'm not sure / I'm not convinced / I doubt" },
+        { label: "부드러운 조동사", ko: "would argue / might / could" },
+        { label: "quite, entirely, really", ko: "I don't quite / entirely agree (완전히 동의하지는 않음)" },
+      ],
+      wordOrder: "quite, entirely, completely는 부정어 뒤에 놓아 반대의 강도를 낮춥니다: I don't entirely agree. (일부는 동의함) 반대로 I completely disagree는 매우 강한 반대입니다.",
+    },
+    explanation: [
+      {
+        heading: "먼저 인정하고, 그다음 반대",
+        body:
+          "가장 기본적인 전략은 상대의 의견을 짧게 인정한 뒤 but으로 자신의 의견을 말하는 것입니다. 'I see your point, but I think the cost is too high.' 'That's a fair point. However, we also need to think about safety.' 'I know what you mean, but …'은 대화에서, 'I take your point, but …'은 회의에서 자주 쓰입니다. 이런 표현은 실제로 상대에게 동의한다는 뜻이 아니라, 상대의 말을 들었고 존중한다는 신호입니다. 한국어의 '말씀하신 건 이해하지만'과 비슷한 기능을 하므로, 반대 의견을 말하기 전에 습관적으로 붙이는 연습을 하면 좋습니다.",
+      },
+      {
+        heading: "확신을 낮추는 표현",
+        body:
+          "'You're wrong.' 대신 'I'm not sure that's right.', 'I'm not convinced that it would work.', 'I'm not so sure about that.'이라고 말하면 같은 반대 의견이 훨씬 부드럽게 들립니다. I'm afraid는 '유감스럽지만'이라는 뜻으로, 'I'm afraid I don't agree.'라고 하면 정중한 반대가 됩니다. quite나 entirely를 부정문에 넣으면 '완전히 동의하지는 않는다', 즉 부분적으로는 동의한다는 뜻이 되어 반대가 더 약해집니다: 'I don't entirely agree with you.' 'I'm not quite sure about that.' 반대로 강하게 반대하고 싶다면 'I completely disagree.' 또는 'I couldn't disagree more.'를 씁니다.",
+      },
+      {
+        heading: "would, might, could로 부드럽게",
+        body:
+          "조동사의 과거형은 영어에서 말을 부드럽게 만드는 대표적인 장치입니다. 'I think we should …' 대신 'I would suggest that we …', 'It might be better to …', 'We could perhaps …'라고 하면 제안이 덜 강압적으로 들립니다. 토론에서 자신의 주장을 펼칠 때도 'I would argue that …'(~라고 주장하고 싶습니다)이 'I argue that …'보다 자연스럽습니다. 또 seem, appear, tend to를 쓰면 단정을 피할 수 있습니다: 'This approach seems to cause more problems.' 'People tend to forget that …' 이런 표현들은 특히 상사나 고객처럼 조심해야 하는 상대에게 유용합니다.",
+      },
+      {
+        heading: "부정 의문문으로 의견 제시",
+        body:
+          "Isn't it …?, Wouldn't it …?, Don't you think …? 같은 부정 의문문은 상대에게 생각해 볼 기회를 주는 형태로 자신의 의견을 제시합니다. 'Isn't it possible that the data is wrong?'(데이터가 틀렸을 가능성은 없을까요?) 'Wouldn't it be better to wait until next month?' 'Don't you think it's a bit too risky?' 이 질문들은 실제로 답을 묻는다기보다, '저는 ~라고 생각합니다'라는 뜻을 부드럽게 전합니다. 다음 단원에서 배울 수사 의문문과 비슷하지만, 여기서는 상대를 설득하고 대화를 이어가는 기능이 중심입니다. 억양은 끝을 내리면 의견 제시, 올리면 진짜 질문처럼 들립니다.",
+      },
+    ],
+    examples: [
+      { en: "I see your point, but I think it's too expensive.", ko: "말씀하신 건 이해하지만, 너무 비싸다고 생각해요.", note: "인정 + 반대" },
+      { en: "I'm not convinced that this plan will work.", ko: "이 계획이 효과가 있을지 확신이 서지 않네요.", note: "확신 낮추기" },
+      { en: "I'm afraid I don't entirely agree with you.", ko: "죄송하지만 전적으로 동의하지는 않아요.", note: "I'm afraid + not entirely" },
+      { en: "I would argue that the problem is the price, not the quality.", ko: "저는 문제가 품질이 아니라 가격이라고 주장하고 싶어요.", note: "I would argue" },
+      { en: "Wouldn't it be better to ask the customers first?", ko: "먼저 고객들에게 물어보는 게 낫지 않을까요?", note: "부정 의문문 제안" },
+      { en: "That's a fair point. However, we also need to consider safety.", ko: "타당한 지적이에요. 하지만 안전도 고려해야 해요.", note: "That's a fair point" },
+    ],
+    mistakes: [
+      { wrong: "You are wrong. It won't work.", right: "I'm not sure that's right. I don't think it will work.", why: "직접적인 'You are wrong'은 공격적으로 들립니다." },
+      { wrong: "I am not agree with you.", right: "I don't agree with you. / I'm afraid I disagree.", why: "agree는 동사이므로 don't agree. 'be agree' ✗." },
+      { wrong: "I don't agree completely with you, I agree a little.", right: "I don't entirely agree with you.", why: "부분 동의는 not entirely / not quite로 간단히 표현합니다." },
+      { wrong: "Isn't it better wait until Monday?", right: "Wouldn't it be better to wait until Monday?", why: "Wouldn't it be better + to 부정사." },
+    ],
+    comparison: {
+      title: "직접적 vs 부드러운 반대",
+      headers: ["직접적 (강함)", "부드러움 (B2 권장)"],
+      rows: [
+        { a: "You're wrong.", b: "I'm not sure that's quite right." },
+        { a: "I disagree.", b: "I'm afraid I don't entirely agree." },
+        { a: "We should wait.", b: "Wouldn't it be better to wait?" },
+        { a: "That won't work.", b: "I'm not convinced that would work." },
+      ],
+      summary: "인정 → 확신 낮추기 → would / might → 부정 의문문. 강한 반대가 필요할 때만 I completely disagree.",
+    },
+  },
+  {
+    id: "rhetorical-questions",
+    level: "B2",
+    title: "Rhetorical questions",
+    titleKo: "수사 의문문 (Who wouldn't …? Isn't it time …?)",
+    concept:
+      "수사 의문문(rhetorical question)은 대답을 기대하지 않고, 듣는 사람의 생각을 이끌거나 자신의 주장을 강조하기 위해 던지는 질문입니다. 'Who doesn't want to live in a cleaner city?'(더 깨끗한 도시에 살고 싶지 않은 사람이 누가 있을까요?)라는 질문의 답은 분명히 '아무도 없다'이므로, 결국 '모두가 원한다'는 주장을 강하게 표현한 것입니다. 연설, 토론, 광고, 칼럼, 에세이의 도입부에서 청중의 관심을 끌고 공감을 얻기 위해 자주 쓰입니다. 대표적인 형태는 Who doesn't / wouldn't …?, Why should …?, What's the point of …?, Isn't it time (that) …?, Do we really want …?, How can we …? 등입니다. 다만 너무 자주 쓰면 과장되거나 감정적으로 들리므로, 글이나 발표 한 편에 한두 번, 가장 중요한 순간에 쓰는 것이 효과적입니다.",
+    structure: {
+      formulas: [
+        "Who doesn't / wouldn't + 동사? (= 모두가 ~한다)",
+        "Why should + 주어 + 동사? (= ~할 이유가 없다)",
+        "Isn't it time (that) + 주어 + 과거시제? / Isn't it time to + 원형?",
+        "What's the point of + -ing? / Do we really want + 명사 / to …?",
+      ],
+      parts: [
+        { label: "Who doesn't …?", ko: "누가 ~하지 않겠는가 (모두 그렇다)" },
+        { label: "Why should …?", ko: "왜 ~해야 하는가 (그럴 필요 없다)" },
+        { label: "Isn't it time …?", ko: "이제 ~할 때가 되지 않았는가" },
+        { label: "What's the point of …?", ko: "~하는 게 무슨 소용인가" },
+      ],
+      wordOrder: "Isn't it time 뒤에 절이 오면 과거시제를 씁니다(가정의 의미): Isn't it time we changed the rules? (we change ✗가 아니라 we changed). to 부정사도 가능: Isn't it time to change the rules?",
+    },
+    explanation: [
+      {
+        heading: "주장을 강조하는 질문",
+        body:
+          "수사 의문문은 형태는 질문이지만 기능은 강한 주장입니다. 'Who doesn't love a holiday?' = Everyone loves a holiday. 'Why should students pay for something that should be free?' = Students shouldn't pay. 'Do we really want our children to grow up without nature?' = We don't want that. 긍정 질문은 부정의 주장을, 부정 질문은 긍정의 주장을 담는 경우가 많다는 점을 기억하세요. 이렇게 질문 형태로 말하면 듣는 사람이 스스로 답을 떠올리면서 화자의 결론에 함께 도달하게 되므로, 단순한 평서문보다 설득력이 커집니다.",
+      },
+      {
+        heading: "Isn't it time …?과 What's the point of …?",
+        body:
+          "Isn't it time (that) …?은 '이제 ~해야 할 때가 되지 않았나요?'라는 뜻으로, 변화를 촉구할 때 씁니다. 뒤에 절이 오면 과거시제를 씁니다: 'Isn't it time we stopped using plastic bags?' to 부정사도 가능합니다: 'Isn't it time to rethink our exam system?' What's the point of + -ing?는 '~하는 게 무슨 소용이 있나요?'라는 뜻으로, 어떤 행동이 의미가 없다고 주장할 때 씁니다: 'What's the point of memorising facts that you can find online in seconds?' 두 표현 모두 칼럼, 연설, 토론의 결론 부분에서 특히 효과적입니다.",
+      },
+      {
+        heading: "에세이와 발표에서의 사용",
+        body:
+          "에세이의 첫 문장을 수사 의문문으로 시작하면 독자의 관심을 끌 수 있습니다: 'How many hours a day do you spend looking at a screen?' 발표에서는 청중에게 질문을 던진 뒤 잠깐 멈추고, 바로 자신이 답을 제시하는 방식도 자주 씁니다: 'So, what can we do about it? The answer is simpler than you think.' 다만 학술적인 에세이에서는 수사 의문문을 너무 많이 쓰면 감정적이고 비논리적으로 보일 수 있습니다. 도입부나 결론에서 한 번 정도 쓰고, 본론에서는 근거와 예시로 주장을 뒷받침하는 것이 좋습니다.",
+      },
+      {
+        heading: "억양과 질문 태그",
+        body:
+          "수사 의문문은 대답을 기대하지 않으므로 보통 문장 끝을 내립니다(↘). 'Who doesn't want to be happy? ↘' 끝을 올리면(↗) 진짜 질문처럼 들려서 상대가 대답하려고 할 수 있습니다. 비슷한 기능으로 부가 의문문(question tag)을 끝을 내려 말하면 '그렇잖아요'라는 확인과 동의 요청이 됩니다: 'It's a ridiculous idea, isn't it? ↘' 또 'Surely …'로 시작하는 문장은 '설마 ~는 아니겠죠, 분명히 ~겠죠'라는 강한 확신이나 놀라움을 나타냅니다: 'Surely nobody believes that!' 이런 장치들을 조합하면 토론에서 훨씬 생생하게 말할 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "Who doesn't want to live in a cleaner city?", ko: "더 깨끗한 도시에 살고 싶지 않은 사람이 누가 있겠어요?", note: "= 모두가 원한다" },
+      { en: "Why should young people pay for older generations' mistakes?", ko: "왜 젊은 세대가 윗세대의 실수에 대한 대가를 치러야 하나요?", note: "= 그럴 이유가 없다" },
+      { en: "Isn't it time we changed the way we teach maths?", ko: "이제 수학을 가르치는 방식을 바꿀 때가 되지 않았나요?", note: "Isn't it time + 과거시제" },
+      { en: "What's the point of buying a car if you never drive it?", ko: "운전도 안 하는데 차를 사는 게 무슨 소용이에요?", note: "What's the point of + -ing" },
+      { en: "Do we really want our children to spend all day indoors?", ko: "우리는 정말로 아이들이 하루 종일 실내에서 지내기를 원하나요?", note: "= 원하지 않는다" },
+      { en: "Surely nobody believes that story!", ko: "설마 그 이야기를 믿는 사람은 없겠죠!", note: "Surely = 강한 확신" },
+    ],
+    mistakes: [
+      { wrong: "Isn't it time we change the rules?", right: "Isn't it time we changed the rules? / Isn't it time to change the rules?", why: "Isn't it time + 주어 뒤에는 과거시제를 씁니다." },
+      { wrong: "What's the point to buy it?", right: "What's the point of buying it?", why: "What's the point of + -ing." },
+      { wrong: "Who don't want to be rich?", right: "Who doesn't want to be rich?", why: "who가 주어이면 단수 취급: doesn't." },
+      { wrong: "Why should we to pay more?", right: "Why should we pay more?", why: "should 뒤에는 동사원형." },
+    ],
+    comparison: {
+      title: "질문 형태 vs 숨은 주장",
+      headers: ["수사 의문문", "실제 주장"],
+      rows: [
+        { a: "Who doesn't like chocolate?", b: "Everyone likes chocolate." },
+        { a: "Why should I apologise?", b: "I shouldn't apologise." },
+        { a: "Isn't it time we acted?", b: "We should act now." },
+        { a: "What's the point of arguing?", b: "Arguing is useless." },
+      ],
+      summary: "답이 정해진 질문으로 주장을 강조. 끝을 내려 말하고, 한 편에 한두 번만.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

@@ -1763,6 +1763,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "inevitable", ipa: "/ɪnˈevɪtəbl/", ko: "불가피한" },
     ],
   },
+  {
+    id: "debate-contrastive-stress",
+    level: "B2",
+    title: "Contrastive stress in debates",
+    titleKo: "토론 대조 강세 (YOU think …, but I …)",
+    sounds: [
+      { symbol: "/ˈjuː/", label: "대조되는 대명사 YOU는 강형 [유ː]" },
+      { symbol: "/ˈdʌz/", label: "강조 조동사 DOES [더즈]: It DOES matter." },
+      { symbol: "/ˈnɒt/", label: "축약하지 않은 NOT으로 강조" },
+      { symbol: "/↘↗/", label: "대조 항목에서 떨어졌다 오르는 억양" },
+    ],
+    mouth:
+      "토론에서는 서로 대조되는 두 단어에 강한 강세를 둡니다. 'It's not the COST that worries me, it's the RISK.' 강세를 받는 단어는 평소보다 더 길고, 더 크고, 음높이가 크게 움직입니다. 강세 음절에서는 입을 크게 벌리고 모음을 길게 늘입니다: COST [카아스트], RISK [리이스크]. 반대로 그 사이의 단어들(that worries me, it's the)은 빠르고 약하게 지나갑니다. 상대의 말을 반박할 때는 평소 약하게 말하는 대명사나 조동사도 강하게 말할 수 있습니다: 'YOU might think so, but I DON'T.' / 'It DOES make a difference.'",
+    voicing: "강조할 때는 축약을 풀어서 말합니다: It's not → It is NOT, doesn't → does NOT, I'd → I WOULD. 축약을 풀면 소리가 길어지고 단어 하나하나가 분명해져서 강한 반대나 확신이 전달됩니다.",
+    koreanDifficulty:
+      "한국어는 강세 대신 '은/는'이나 '~가 아니라 ~다' 같은 조사와 어미로 대조를 표현하기 때문에, 한국어 화자는 영어에서 대조 단어를 강조하지 않고 모든 단어를 비슷하게 말하는 경향이 있습니다. 그러면 'I didn't say HE took it'(그가 가져갔다고는 안 했다)와 'I didn't say he TOOK it'(가져갔다고는 안 했다)의 차이가 전달되지 않습니다. 또 강조를 위해 목소리 전체를 크게 하는 경우가 많은데, 영어에서는 문장 전체가 아니라 대조되는 단어 하나만 두드러지게 해야 합니다.",
+    stress: "대조 쌍에 강세: not the COST but the RISK / not TOMORROW, TODAY / YOUR idea vs MY idea. 반박의 조동사: I DO agree, but … / It WILL work. / That's NOT what I said.",
+    linking: "강조 단어 앞뒤에서는 이어 말하기를 줄이고 짧게 끊습니다: it's | NOT | the COST. 강세가 없는 부분은 평소처럼 연결: that_worries_me → [댓워리즈미].",
+    intonation: "대조의 첫 항목은 떨어졌다 오르는 억양(↘↗)으로 '아직 끝나지 않았다'는 신호를 주고, 둘째 항목은 크게 내려서(↘) 결론을 냅니다: It's not the COST ↘↗ | it's the RISK ↘. 반박할 때는 강조 단어에서 음높이를 높게 시작해 떨어뜨립니다.",
+    examples: [
+      { word: "It's not the COST, it's the RISK.", ipa: "/ɪts ˈnɒt ðə ˈkɒst | ɪts ðə ˈrɪsk/", ko: "문제는 비용이 아니라 위험이다." },
+      { word: "YOU might think so, but I DON'T.", ipa: "/ˈjuː maɪt ˈθɪŋk səʊ | bət ˈaɪ ˈdəʊnt/", ko: "당신은 그렇게 생각할지 몰라도 나는 아니다." },
+      { word: "It DOES matter.", ipa: "/ɪt ˈdʌz ˈmætə(r)/", ko: "그건 정말 중요하다." },
+      { word: "I DID listen.", ipa: "/aɪ ˈdɪd ˈlɪsn/", ko: "나 분명히 들었어." },
+      { word: "That's NOT what I said.", ipa: "/ðæts ˈnɒt wɒt aɪ ˈsed/", ko: "내가 한 말은 그게 아니야." },
+      { word: "not TODAY, TOMORROW", ipa: "/ˈnɒt təˈdeɪ | təˈmɒrəʊ/", ko: "오늘이 아니라 내일" },
+      { word: "admittedly", ipa: "/ədˈmɪtɪdli/", ko: "물론, 인정하건대" },
+      { word: "granted", ipa: "/ˈɡrɑːntɪd/", ko: "그건 인정하지만" },
+      { word: "controversial", ipa: "/ˌkɒntrəˈvɜːʃl/", ko: "논란이 많은" },
+      { word: "dilemma", ipa: "/dɪˈlemə/", ko: "딜레마" },
+      { word: "counterargument", ipa: "/ˈkaʊntərˌɑːɡjumənt/", ko: "반론" },
+      { word: "rebut", ipa: "/rɪˈbʌt/", ko: "반박하다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
