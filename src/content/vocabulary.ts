@@ -4836,5 +4836,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "나이 묘사는 in his twenties / thirties처럼 말하면 더 구체적입니다.",
     usage: "elderly = 연세 드신 (old보다 정중).",
   },
+  {
+    id: "mention", word: "mention", ko: "언급하다", ipa: "/ˈmenʃən/", pos: "verb", level: "B1",
+    examples: [
+      { en: "She mentioned that she was moving to Busan.", ko: "그녀는 부산으로 이사 간다고 언급했다." },
+      { en: "Did he mention the meeting?", ko: "그가 회의 얘기를 했어?" },
+    ],
+    synonyms: ["bring up", "refer to"], antonyms: [], collocations: ["mention something to someone", "as I mentioned", "Don't mention it."],
+    mistake: "mention about(✗): mention + 목적어 바로. He mentioned the plan.",
+    usage: "Don't mention it. = 천만에요 (감사에 대한 대답).",
+  },
+  {
+    id: "complain", word: "complain", ko: "불평하다", ipa: "/kəmˈpleɪn/", pos: "verb", level: "B1",
+    examples: [
+      { en: "He always complains about the food.", ko: "그는 늘 음식에 대해 불평한다." },
+      { en: "She complained that the room was too cold.", ko: "그녀는 방이 너무 춥다고 불평했다." },
+    ],
+    synonyms: ["moan", "grumble"], antonyms: ["praise"], collocations: ["complain about …", "complain to someone", "complain that …"],
+    mistake: "complain about + 대상, complain to + 사람: complain to the manager about the noise.",
+    usage: "명사 complaint (불만, 항의).",
+  },
+  {
+    id: "admit", word: "admit", ko: "인정하다, 시인하다", ipa: "/ədˈmɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "He admitted that he had made a mistake.", ko: "그는 실수했다고 인정했다." },
+      { en: "I have to admit, the film was good.", ko: "인정할 수밖에 없네, 그 영화 좋았어." },
+    ],
+    synonyms: ["confess", "accept"], antonyms: ["deny"], collocations: ["admit a mistake", "admit (that) …", "admit -ing"],
+    mistake: "admit + -ing / that절: admit to steal(✗) → admit stealing.",
+    usage: "be admitted to hospital = 입원하다.",
+  },
+  {
+    id: "announce", word: "announce", ko: "발표하다, 알리다", ipa: "/əˈnaʊns/", pos: "verb", level: "B1",
+    examples: [
+      { en: "The company announced that it would open a new store.", ko: "회사는 새 매장을 열겠다고 발표했다." },
+      { en: "They announced their engagement on Instagram.", ko: "그들은 인스타그램에 약혼을 알렸다." },
+    ],
+    synonyms: ["declare", "make public"], antonyms: ["keep secret"], collocations: ["announce a decision", "announce (that) …"],
+    mistake: "announce to + 사람: announce us(✗) → announce to us.",
+    usage: "명사 announcement (공지, 안내 방송).",
+  },
+  {
+    id: "deny", word: "deny", ko: "부인하다", ipa: "/dɪˈnaɪ/", pos: "verb", level: "B1",
+    examples: [
+      { en: "He denied taking the money.", ko: "그는 돈을 가져간 것을 부인했다." },
+      { en: "She denied that she had lied.", ko: "그녀는 거짓말했다는 것을 부인했다." },
+    ],
+    synonyms: ["reject"], antonyms: ["admit"], collocations: ["deny -ing", "deny (that) …", "strongly deny"],
+    mistake: "deny + -ing: deny to take(✗) → deny taking.",
+    usage: "과거형 denied, 명사 denial.",
+  },
+  {
+    id: "whisper", word: "whisper", ko: "속삭이다", ipa: "/ˈwɪspər/", pos: "verb", level: "B1",
+    examples: [
+      { en: "She whispered something in my ear.", ko: "그녀가 내 귀에 무언가를 속삭였다." },
+      { en: "\"Be quiet,\" he whispered.", ko: "\"조용히 해,\" 그가 속삭였다." },
+    ],
+    synonyms: ["murmur"], antonyms: ["shout"], collocations: ["whisper to someone", "whisper in someone's ear", "in a whisper"],
+    mistake: "wh의 h는 거의 소리 나지 않습니다: [위스퍼].",
+    usage: "직접화법에서 said 대신 쓰면 장면이 생생해집니다.",
+  },
+  {
+    id: "rumour", word: "rumour (rumor)", ko: "소문", ipa: "/ˈruːmər/", pos: "noun", level: "B1",
+    examples: [
+      { en: "There's a rumour that the boss is leaving.", ko: "사장님이 떠난다는 소문이 있다." },
+      { en: "Don't believe every rumour you hear.", ko: "듣는 소문을 다 믿지 마." },
+    ],
+    synonyms: ["gossip", "story"], antonyms: ["fact"], collocations: ["spread a rumour", "a rumour that …", "Rumour has it that …"],
+    mistake: "미국식 철자 rumor. '소문을 퍼뜨리다'는 spread a rumour.",
+    usage: "Rumour has it (that) … = 소문에 의하면 ….",
+  },
+  {
+    id: "gossip", word: "gossip", ko: "험담, 남 이야기; 수다 떨다", ipa: "/ˈɡɑːsɪp/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "They love to gossip about celebrities.", ko: "그들은 연예인 이야기를 하는 걸 좋아한다." },
+      { en: "Have you heard the latest gossip?", ko: "최신 소문 들었어?" },
+    ],
+    synonyms: ["chat", "rumour"], antonyms: [], collocations: ["office gossip", "gossip about someone", "the latest gossip"],
+    mistake: "명사로는 셀 수 없음: a gossip(✗, '수다쟁이'라는 뜻이 됨) → some gossip.",
+    usage: "한국어 '가십'보다 범위가 넓어 친구 얘기에도 씁니다.",
+  },
+  {
+    id: "apparently", word: "apparently", ko: "듣자 하니, 보아하니", ipa: "/əˈpærəntli/", pos: "adverb", level: "B1",
+    examples: [
+      { en: "Apparently, they're getting married in June.", ko: "듣자 하니 그들 6월에 결혼한대." },
+      { en: "He's apparently very rich.", ko: "그는 꽤 부자라던데." },
+    ],
+    synonyms: ["I heard that", "it seems"], antonyms: [], collocations: ["Apparently, …"],
+    mistake: "'분명히'(clearly)가 아니라 '(들은 바로는) ~라던데'라는 뜻입니다.",
+    usage: "소식이나 소문을 전할 때 문장 맨 앞에 자주 씁니다.",
+  },
+  {
+    id: "engaged", word: "engaged", ko: "약혼한", ipa: "/ɪnˈɡeɪdʒd/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "My sister just got engaged!", ko: "우리 언니가 방금 약혼했어!" },
+      { en: "They've been engaged for two years.", ko: "그들은 약혼한 지 2년 됐다." },
+    ],
+    synonyms: [], antonyms: ["single"], collocations: ["get engaged", "be engaged to someone", "engagement ring"],
+    mistake: "be engaged to + 사람: engaged with(✗).",
+    usage: "명사 engagement (약혼). 전화가 '통화 중'이라는 뜻도 있습니다(영국).",
+  },
+  {
+    id: "split-up", word: "split up", ko: "헤어지다", ipa: "/ˌsplɪt ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Did you hear? Jin and Mina split up.", ko: "들었어? 진이랑 미나 헤어졌대." },
+      { en: "The band split up in 2015.", ko: "그 밴드는 2015년에 해체했다." },
+    ],
+    synonyms: ["break up"], antonyms: ["get together"], collocations: ["split up with someone"],
+    mistake: "과거형도 split (split - split - split).",
+    usage: "break up과 거의 같은 뜻. 밴드 해체에도 씁니다.",
+  },
+  {
+    id: "secret", word: "secret", ko: "비밀; 비밀의", ipa: "/ˈsiːkrət/", pos: "noun / adjective", level: "B1",
+    examples: [
+      { en: "Can you keep a secret?", ko: "비밀 지킬 수 있어?" },
+      { en: "She told me a secret about her family.", ko: "그녀가 가족에 관한 비밀을 말해 줬다." },
+    ],
+    synonyms: ["private matter"], antonyms: ["public"], collocations: ["keep a secret", "tell someone a secret", "in secret"],
+    mistake: "'비밀을 지키다'는 keep a secret, '비밀을 말하다'는 tell a secret (say ✗).",
+    usage: "It's a secret. = 비밀이야.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

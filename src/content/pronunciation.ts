@@ -1321,6 +1321,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "He seems nice.", ipa: "/hi ˈsiːmz ˈnaɪs/", ko: "그 사람 괜찮은 것 같아" },
     ],
   },
+  {
+    id: "reported-intonation",
+    level: "B1",
+    title: "Intonation in reported speech",
+    titleKo: "전달 억양 (그대로 인용 vs 내 말로 전달)",
+    sounds: [
+      { symbol: "↘ (statement)", label: "간접 질문은 평서문처럼 끝을 내림: She asked where I LIVED ↘" },
+      { symbol: "↗ (yes/no)", label: "직접 Yes/No 질문만 끝을 올림: Are you OK? ↗" },
+      { symbol: "/ðət/", label: "said that의 that은 약형 [댓] → [ðət]" },
+      { symbol: "/sed/ /toʊld/", label: "said [세드], told [톨드]: 끝 d를 짧게" },
+    ],
+    mouth:
+      "said는 [세이드]가 아니라 짧은 모음의 [세드] /sed/입니다. told의 o는 입술을 둥글게 하는 이중모음 /oʊ/이고, 끝의 l은 혀끝을 윗잇몸에 댄 어두운 L입니다. that절의 that은 혀끝을 윗니 뒤에 가볍게 대는 /ð/ 다음 힘을 뺀 /ə/로 [ðət]처럼 아주 약하게 냅니다. 대화에서는 아예 생략하는 경우가 많습니다.",
+    voicing: "said의 끝 /d/는 유성음이지만 뒤에 she, he가 오면 거의 들리지 않습니다: said she → [세쉬]. asked는 /æskt/로 끝이 무성음 /t/입니다: asked if → [애스크티프].",
+    koreanDifficulty:
+      "한국어 화자는 간접 질문을 전할 때도 원래 질문처럼 끝을 올리는 경향이 있습니다: 'She asked if I was OK ↗?' 그러면 듣는 사람은 내가 질문하는 것으로 오해합니다. 간접 질문은 평서문이므로 끝을 내려야 합니다. 또 said를 [세이드]로 길게 발음하거나 asked를 [애스크드]로 음절을 늘리는 것도 흔한 실수입니다. 직접 인용을 할 때는 원래 말한 사람의 억양을 살짝 흉내 내면 자연스럽습니다.",
+    stress: "전달 문장에서는 전달 동사(said, told)보다 전달하는 내용의 핵심어에 강세가 옵니다: She said she was GOing to BUsan. 누가 말했는지가 중요할 때는 주어에 강세: JIN told me, not Mina.",
+    linking: "said_that → [세댓], told_me → [톨미], asked_if → [애스크티프], asked_her → [애스크터], said_he_was → [세디워즈].",
+    intonation: "간접 질문은 평서문 억양: He asked where the STAtion was ↘. 직접 인용은 원래 억양을 살림: He said, \"Where's the STAtion?\" ↘ / She said, \"Are you OK?\" ↗ 놀라운 소식을 전할 때는 핵심 단어를 높게 시작합니다: She said she's getting MARried!",
+    examples: [
+      { word: "said", ipa: "/sed/", ko: "말했다 [세드]" },
+      { word: "told", ipa: "/toʊld/", ko: "말했다 (사람에게)" },
+      { word: "asked", ipa: "/æskt/", ko: "물었다 [애스크트]" },
+      { word: "explained", ipa: "/ɪkˈspleɪnd/", ko: "설명했다" },
+      { word: "whether", ipa: "/ˈweðər/", ko: "~인지 아닌지" },
+      { word: "She said that she was tired.", ipa: "/ʃi ˈsed ðət ʃi wəz ˈtaɪərd/", ko: "그녀는 피곤하다고 했다" },
+      { word: "He told me to wait.", ipa: "/hi ˈtoʊld mi tə ˈweɪt/", ko: "그는 나에게 기다리라고 했다" },
+      { word: "She asked if I was OK.", ipa: "/ʃi ˈæskt ɪf aɪ wəz oʊˈkeɪ/", ko: "그녀는 내가 괜찮은지 물었다 (끝을 내림)" },
+      { word: "He asked where I lived.", ipa: "/hi ˈæskt wer aɪ ˈlɪvd/", ko: "그는 내가 어디 사는지 물었다" },
+      { word: "Are you OK?", ipa: "/ɑːr ju oʊˈkeɪ/", ko: "괜찮아? (직접 질문, 끝을 올림)" },
+      { word: "Apparently, they split up.", ipa: "/əˈpærəntli ðeɪ ˌsplɪt ˈʌp/", ko: "듣자 하니 그들이 헤어졌대" },
+      { word: "Guess what she told me!", ipa: "/ɡes wʌt ʃi ˈtoʊld mi/", ko: "그녀가 나한테 뭐라고 했는지 알아?" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

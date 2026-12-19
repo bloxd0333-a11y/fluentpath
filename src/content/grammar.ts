@@ -5432,6 +5432,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "겉모습은 look, 여러 정보로 내린 판단은 seem, 격식 있는 글에서는 appear를 씁니다.",
     },
   },
+  {
+    id: "reported-statements",
+    level: "B1",
+    title: "Reported statements",
+    titleKo: "간접화법 평서문 (He said that …)",
+    concept:
+      "다른 사람이 한 말을 그대로 따옴표로 옮기는 것을 직접화법(\"I'm tired,\" she said.), 내 말로 바꿔 전달하는 것을 간접화법(She said (that) she was tired.)이라고 합니다. 간접화법에서는 세 가지가 바뀝니다. 첫째, 시제가 한 단계 과거로 갑니다(am → was, will → would, can → could). 둘째, 대명사가 전달하는 사람 입장으로 바뀝니다(I → she, my → her). 셋째, 시간과 장소 표현이 바뀝니다(tomorrow → the next day, here → there). 한국어의 '~라고 했어'에 해당하지만, 영어는 시제까지 맞춰 바꾼다는 점이 가장 큰 차이입니다.",
+    structure: {
+      formulas: [
+        "주어 + said (that) + 주어 + 동사(한 시제 과거로)",
+        "현재 → 과거: \"I'm busy.\" → He said he was busy.",
+        "현재완료 / 과거 → 과거완료: \"I've finished.\" → She said she had finished.",
+        "will → would, can → could: \"I'll call.\" → He said he would call.",
+      ],
+      parts: [
+        { label: "said (that)", ko: "that은 생략 가능 (구어에서 흔함)" },
+        { label: "시제 후퇴", ko: "현재 → 과거, 과거 → 과거완료" },
+        { label: "대명사 변화", ko: "I / my → he / his, she / her" },
+        { label: "시간·장소", ko: "today → that day, tomorrow → the next day, here → there" },
+      ],
+      wordOrder: "간접화법은 평서문 어순(주어 + 동사)을 씁니다. 따옴표와 쉼표는 사라집니다. that은 대화에서 자주 생략합니다: She said she was tired.",
+    },
+    explanation: [
+      {
+        heading: "시제를 한 단계 뒤로",
+        body:
+          "전달하는 시점(said)이 과거이므로, 원래 말의 시제도 한 단계 과거로 옮기는 것이 기본입니다. 'I live in Busan.' → He said he lived in Busan. 'I'm watching TV.' → She said she was watching TV. 'I've lost my keys.' → He said he had lost his keys. 'I'll be late.' → She said she would be late. 'I can swim.' → He said he could swim. 한국어에서는 '부산에 산다고 했어'처럼 시제를 그대로 두기 때문에, 한국어 화자는 'He said he lives in Busan'처럼 시제를 바꾸지 않는 경우가 많습니다.",
+      },
+      {
+        heading: "시제를 바꾸지 않아도 될 때",
+        body:
+          "말한 내용이 지금도 여전히 사실이면 시제를 바꾸지 않아도 됩니다. 'She said she lives in Busan.'(지금도 부산에 산다) 'He told me the earth goes around the sun.'(항상 사실) 또 방금 들은 말을 바로 전할 때도 현재시제를 많이 씁니다: 'Mum says dinner's ready!' 'The weather forecast says it'll rain.' 시험에서는 시제 후퇴가 기본이지만, 실제 대화에서는 '지금도 사실인가?'를 기준으로 자연스럽게 선택합니다.",
+      },
+      {
+        heading: "대명사와 시간 표현 바꾸기",
+        body:
+          "말한 사람과 전달하는 사람이 다르므로 대명사가 바뀝니다. 민수가 \"I love my job.\"이라고 했다면 → 'Minsu said he loved his job.' 또 말한 날과 전달하는 날이 다르면 시간 표현도 바뀝니다: today → that day, tomorrow → the next day / the following day, yesterday → the day before, next week → the following week, here → there, this → that. 단, 같은 날 바로 전하는 경우에는 tomorrow를 그대로 써도 됩니다.",
+      },
+      {
+        heading: "전달 동사 고르기",
+        body:
+          "said가 가장 기본이지만, 내용에 맞는 동사를 쓰면 훨씬 생생해집니다. explained(설명했다), mentioned(언급했다), complained(불평했다), admitted(인정했다), announced(발표했다), promised(약속했다), replied(대답했다). 'He admitted (that) he had made a mistake.' 'She complained that the room was too cold.' 이 동사들도 모두 that절을 이끌며, said와 같은 시제 규칙을 따릅니다.",
+      },
+    ],
+    examples: [
+      { en: "\"I'm tired.\" → She said she was tired.", ko: "그녀는 피곤하다고 했다.", note: "현재 → 과거." },
+      { en: "\"I've finished.\" → He said he had finished.", ko: "그는 다 끝냈다고 했다.", note: "현재완료 → 과거완료." },
+      { en: "\"I'll call you tomorrow.\" → She said she would call me the next day.", ko: "그녀는 다음 날 나에게 전화하겠다고 했다.", note: "will → would, tomorrow → the next day." },
+      { en: "\"I can't come.\" → He said he couldn't come.", ko: "그는 올 수 없다고 했다.", note: "can → could." },
+      { en: "He admitted that he had broken the window.", ko: "그는 창문을 깼다고 인정했다.", note: "전달 동사 admit." },
+      { en: "Mum says dinner's ready.", ko: "엄마가 저녁 준비됐대.", note: "방금 들은 말은 현재시제도 가능." },
+    ],
+    mistakes: [
+      { wrong: "She said me that she was busy.", right: "She told me that she was busy.", why: "said 뒤에 바로 사람 목적어 ✗ (say vs tell)." },
+      { wrong: "He said that \"he was tired\".", right: "He said that he was tired.", why: "간접화법에는 따옴표를 쓰지 않습니다." },
+      { wrong: "She said she will come tomorrow. (지난주에 한 말)", right: "She said she would come the next day.", why: "시제와 시간 표현을 바꿉니다." },
+      { wrong: "Jin said I was hungry. (진이 'I'm hungry'라고 함)", right: "Jin said he was hungry.", why: "대명사를 전달자 입장으로." },
+    ],
+    comparison: {
+      title: "직접화법 vs 간접화법",
+      headers: ["직접화법", "간접화법"],
+      rows: [
+        { a: "\"I work here,\" he said.", b: "He said (that) he worked there." },
+        { a: "\"I'm leaving tomorrow,\" she said.", b: "She said she was leaving the next day." },
+        { a: "\"We'll help,\" they said.", b: "They said they would help." },
+      ],
+      summary: "간접화법은 따옴표를 없애고, 시제를 한 단계 과거로, 대명사와 시간·장소 표현을 전달자 기준으로 바꿉니다.",
+    },
+  },
+  {
+    id: "say-tell",
+    level: "B1",
+    title: "say vs tell",
+    titleKo: "say와 tell의 차이",
+    concept:
+      "say와 tell은 둘 다 '말하다'이지만 구조가 다릅니다. tell은 반드시 '누구에게'(사람 목적어)가 바로 뒤에 옵니다: She told me (that) she was busy. say는 사람 목적어 없이 쓰거나, 사람을 넣고 싶으면 to를 씁니다: She said (that) she was busy. / She said to me that … 'She said me …'(✗)와 'She told that …'(✗)은 한국어 화자가 가장 많이 하는 실수입니다. 또 tell은 tell a story, tell the truth, tell a lie, tell a joke처럼 정해진 표현과 '~하라고 말하다'(tell someone to do)에도 씁니다.",
+    structure: {
+      formulas: [
+        "say (that) + 문장: He said (that) he was hungry.",
+        "say something to someone: She said hello to me.",
+        "tell + 사람 + (that) + 문장: He told me (that) he was hungry.",
+        "tell + 사람 + to + 동사원형: She told me to wait.",
+      ],
+      parts: [
+        { label: "say", ko: "말의 내용에 초점, 사람은 to로" },
+        { label: "tell", ko: "듣는 사람이 바로 뒤에 (told me)" },
+        { label: "tell + to부정사", ko: "명령·부탁 전달" },
+        { label: "고정 표현", ko: "tell the truth / a lie / a story / a joke" },
+      ],
+      wordOrder: "tell 뒤에는 '사람 → 내용' 순서입니다: tell me the answer, tell her that … say 뒤에는 바로 내용이 옵니다: say that …, say something. 'Say me'는 틀린 표현이고, 'Tell me'가 맞습니다.",
+    },
+    explanation: [
+      {
+        heading: "tell 뒤에는 사람이 온다",
+        body:
+          "tell을 쓸 때는 항상 '누구에게'가 바로 뒤에 와야 합니다. 'He told me the news.' 'Did you tell your parents?' 'Tell me about your trip.' 사람 없이 'He told that he was sick.'(✗)이라고 하면 문법적으로 틀립니다. 반대로 say는 사람을 바로 뒤에 둘 수 없어서 'He said me …'(✗)는 틀리고 'He said (to me) that …'이 맞습니다. 간단한 요령: told 뒤에 me/him/her/them이 보이는지 확인하세요.",
+      },
+      {
+        heading: "tell someone to do: 명령과 부탁",
+        body:
+          "누군가 시킨 일이나 부탁한 일을 전할 때는 tell / ask + 사람 + to + 동사원형을 씁니다. 'The doctor told me to rest.'(의사가 쉬라고 했어) 'My boss told us not to be late.'(상사가 늦지 말라고 했어) 'She asked me to close the door.'(그녀가 문을 닫아 달라고 했어) 부정은 not to입니다. 'She said me to wait.'(✗)처럼 say로 명령을 전하지 않도록 주의하세요.",
+      },
+      {
+        heading: "say와 tell의 고정 표현",
+        body:
+          "일부 표현은 짝이 정해져 있어서 통째로 외우는 것이 좋습니다. say: say hello / goodbye, say sorry, say thank you, say yes / no, say something / nothing, say a word. tell: tell the truth, tell a lie, tell a story, tell a joke, tell the time, tell the difference. 'Don't say a lie.'(✗) → 'Don't tell a lie.' 'He told goodbye.'(✗) → 'He said goodbye.' 한국어로는 모두 '말하다'라서 섞어 쓰기 쉽습니다.",
+      },
+      {
+        heading: "직접화법에서는 say가 기본",
+        body:
+          "따옴표를 쓰는 직접화법에서는 주로 say를 씁니다: '\"I'm sorry,\" he said.' '\"Where are you?\" she said.' tell은 직접화법에서 거의 쓰지 않습니다. 또 '~라고 쓰여 있다'도 say를 씁니다: 'The sign says \"No parking.\"' 'What does the message say?'(메시지에 뭐라고 쓰여 있어?) 이 용법은 일상에서 매우 자주 쓰이니 함께 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "She said she was busy.", ko: "그녀는 바쁘다고 했다.", note: "say + 내용." },
+      { en: "She told me she was busy.", ko: "그녀는 나에게 바쁘다고 했다.", note: "tell + 사람 + 내용." },
+      { en: "The doctor told me to get some rest.", ko: "의사가 나에게 좀 쉬라고 했다.", note: "tell + 사람 + to." },
+      { en: "He said goodbye and left.", ko: "그는 작별 인사를 하고 떠났다.", note: "say goodbye." },
+      { en: "Always tell the truth.", ko: "항상 진실을 말해라.", note: "tell the truth." },
+      { en: "What does the sign say?", ko: "표지판에 뭐라고 쓰여 있어?", note: "say = ~라고 쓰여 있다." },
+    ],
+    mistakes: [
+      { wrong: "He said me the answer.", right: "He told me the answer.", why: "사람 목적어는 tell." },
+      { wrong: "She told that she was hungry.", right: "She said that she was hungry. / She told me that she was hungry.", why: "tell 뒤에는 사람이 필요합니다." },
+      { wrong: "My mum said me to clean my room.", right: "My mum told me to clean my room.", why: "명령 전달은 tell + 사람 + to." },
+      { wrong: "Don't say lies.", right: "Don't tell lies.", why: "tell a lie / tell lies." },
+    ],
+    comparison: {
+      title: "say vs tell",
+      headers: ["say", "tell"],
+      rows: [
+        { a: "He said (that) he was late.", b: "He told me (that) he was late." },
+        { a: "say hello / sorry / goodbye", b: "tell the truth / a lie / a story" },
+        { a: "say something to someone", b: "tell someone to do something" },
+      ],
+      summary: "듣는 사람이 바로 뒤에 오면 tell, 말의 내용이 바로 오면 say입니다.",
+    },
+  },
+  {
+    id: "reported-questions",
+    level: "B1",
+    title: "Reported questions",
+    titleKo: "간접화법 의문문 (She asked if …)",
+    concept:
+      "질문을 전달할 때는 asked를 쓰고, 질문 어순(동사 + 주어)을 평서문 어순(주어 + 동사)으로 바꿉니다. 의문사가 있는 질문은 asked + 의문사 + 주어 + 동사: \"Where do you live?\" → She asked where I lived. Yes/No 질문은 asked + if / whether + 주어 + 동사: \"Are you OK?\" → He asked if I was OK. 이때 do / does / did는 사라지고 물음표도 쓰지 않습니다. 시제 후퇴와 대명사 변화는 평서문과 같은 규칙을 따릅니다. 한국어 화자는 'She asked where did I live'처럼 질문 어순을 그대로 두는 실수를 가장 많이 합니다.",
+    structure: {
+      formulas: [
+        "의문사 질문: asked (+ 사람) + 의문사 + 주어 + 동사 (He asked me what I wanted.)",
+        "Yes/No 질문: asked (+ 사람) + if / whether + 주어 + 동사 (She asked if I was ready.)",
+        "do / does / did 삭제: \"Do you like it?\" → He asked if I liked it.",
+        "물음표 없음, 시제 한 단계 과거로",
+      ],
+      parts: [
+        { label: "asked", ko: "질문 전달 동사 (wanted to know, wondered)" },
+        { label: "의문사 / if / whether", ko: "질문의 종류에 따라" },
+        { label: "주어 + 동사", ko: "평서문 어순으로" },
+        { label: "시제 후퇴", ko: "평서문과 같은 규칙" },
+      ],
+      wordOrder: "핵심은 '주어가 먼저, 동사가 나중'입니다: asked where she was (✓) / asked where was she (✗). 의문사가 주어인 경우는 순서가 그대로입니다: \"Who called?\" → He asked who had called.",
+    },
+    explanation: [
+      {
+        heading: "질문 어순을 평서문 어순으로",
+        body:
+          "직접 질문은 'Where do you work?'처럼 조동사가 주어 앞에 옵니다. 하지만 전달할 때는 더 이상 질문이 아니라 문장의 일부이므로, 평서문 어순으로 바꿉니다: 'He asked me where I worked.' 'What time is it?' → 'She asked what time it was.' 'Why are you crying?' → 'He asked why I was crying.' 'Where is the station?' → 'She asked where the station was.' 이 원리는 다음 단원의 간접 의문문(Could you tell me where the station is?)과 같으니 함께 연습하면 좋습니다.",
+      },
+      {
+        heading: "Yes/No 질문은 if / whether",
+        body:
+          "의문사가 없는 질문은 if나 whether를 넣어 전달합니다. 'Do you speak English?' → 'He asked if I spoke English.' 'Have you finished?' → 'She asked whether I had finished.' 'Can you help me?' → 'He asked if I could help him.' whether는 조금 더 격식 있고, 'whether or not'처럼 두 가지 가능성을 강조할 때도 씁니다. 대화에서는 if가 훨씬 흔합니다. if를 빠뜨리고 'She asked I was OK'(✗)라고 하지 않도록 주의하세요.",
+      },
+      {
+        heading: "do / does / did는 사라진다",
+        body:
+          "직접 질문의 do, does, did는 질문을 만들기 위한 장치일 뿐이라, 평서문 어순으로 바꾸면 필요 없어집니다. 대신 시제는 본동사에 표시합니다. 'Where did you go?' → 'She asked where I had gone.' 'Does he like coffee?' → 'She asked if he liked coffee.' 'What do you want?' → 'He asked what I wanted.' 'He asked what did I want'(✗)는 한국어 화자에게 아주 흔한 실수이니 특히 신경 쓰세요.",
+      },
+      {
+        heading: "다양한 전달 동사",
+        body:
+          "asked 외에도 질문을 전할 때 쓰는 표현이 있습니다. wanted to know: 'The teacher wanted to know why I was late.' wondered: 'I wondered if she was angry.'(그녀가 화났는지 궁금했다) enquired / inquired는 격식 있는 표현으로 업무 메일에 씁니다. 또 명령이나 부탁은 asked + 사람 + to부정사로 전합니다: 'Can you open the window?' → 'She asked me to open the window.' 질문인지 부탁인지에 따라 구조가 달라진다는 점도 기억하세요.",
+      },
+    ],
+    examples: [
+      { en: "\"Where do you live?\" → She asked me where I lived.", ko: "그녀는 내가 어디 사는지 물었다.", note: "의문사 + 주어 + 동사." },
+      { en: "\"Are you OK?\" → He asked if I was OK.", ko: "그는 내가 괜찮은지 물었다.", note: "Yes/No → if." },
+      { en: "\"What did you buy?\" → She asked what I had bought.", ko: "그녀는 내가 뭘 샀는지 물었다.", note: "did 삭제, 과거 → 과거완료." },
+      { en: "\"Can you drive?\" → He asked whether I could drive.", ko: "그는 내가 운전할 수 있는지 물었다.", note: "whether = if (격식)." },
+      { en: "The teacher wanted to know why I was late.", ko: "선생님은 내가 왜 늦었는지 알고 싶어 하셨다.", note: "wanted to know." },
+      { en: "\"Can you help me?\" → She asked me to help her.", ko: "그녀는 나에게 도와 달라고 했다.", note: "부탁 = asked + 사람 + to." },
+    ],
+    mistakes: [
+      { wrong: "She asked where did I live.", right: "She asked where I lived.", why: "평서문 어순, did 삭제." },
+      { wrong: "He asked me was I tired.", right: "He asked me if I was tired.", why: "Yes/No 질문은 if / whether." },
+      { wrong: "She asked what time is it?", right: "She asked what time it was.", why: "평서문 어순 + 시제 후퇴 + 물음표 없음." },
+      { wrong: "He asked me that where I worked.", right: "He asked me where I worked.", why: "의문사 앞에 that ✗." },
+    ],
+    comparison: {
+      title: "직접 질문 vs 간접 질문",
+      headers: ["직접 질문", "간접 질문 (전달)"],
+      rows: [
+        { a: "\"Where is the bank?\"", b: "He asked where the bank was." },
+        { a: "\"Do you like sushi?\"", b: "She asked if I liked sushi." },
+        { a: "\"Why did you leave?\"", b: "They asked why I had left." },
+      ],
+      summary: "질문을 전달할 때는 '주어 + 동사' 어순으로 바꾸고, 의문사가 없으면 if / whether를 넣습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
