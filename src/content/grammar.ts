@@ -6674,6 +6674,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "prefer는 to와 짝, would rather는 than과 짝이며, would rather 뒤에는 to 없이 동사원형을 씁니다.",
     },
   },
+  {
+    id: "phrasal-verb-word-order",
+    level: "B1",
+    title: "Phrasal verb word order",
+    titleKo: "구동사의 어순 (분리형 vs 비분리형)",
+    concept:
+      "구동사(phrasal verb)는 동사 + 불변화사(up, out, off, after 등)가 합쳐져 새로운 뜻을 만드는 표현입니다. A2에서는 turn on, put on처럼 목적어를 가운데 넣을 수 있는 분리형 구동사를 배웠습니다. B1에서는 한 걸음 더 나아가, 어떤 구동사는 목적어를 가운데에 넣을 수 있고(pick up the kids / pick the kids up), 어떤 구동사는 절대 분리할 수 없으며(look after the kids, look the kids after ✗), 어떤 구동사는 목적어를 아예 갖지 않는다(wake up, get up)는 것을 구별합니다. 특히 목적어가 it, them 같은 대명사일 때는 분리형 구동사의 가운데에 반드시 넣어야 하므로, 동사마다 유형을 함께 외우는 것이 중요합니다.",
+    structure: {
+      formulas: [
+        "분리형 + 명사: pick up the kids / pick the kids up (둘 다 가능)",
+        "분리형 + 대명사: pick them up (O) / pick up them (X)",
+        "비분리형: look after the kids / look after them (항상 붙여서)",
+        "자동사형: wake up, get up, eat out (목적어 없음)",
+      ],
+      parts: [
+        { label: "동사", ko: "pick, look, sort, run, wake …" },
+        { label: "불변화사", ko: "up, out, off, after, into …" },
+        { label: "목적어", ko: "명사(위치 자유) / 대명사(분리형이면 가운데)" },
+        { label: "유형", ko: "사전의 sth 위치로 확인: pick sth up = 분리형, look after sb = 비분리형" },
+      ],
+      wordOrder: "분리형 구동사의 목적어가 대명사이면 반드시 동사와 불변화사 사이: Turn it off. / Sort it out. / Drop me off here.",
+    },
+    explanation: [
+      {
+        heading: "분리형: 목적어가 가운데 또는 뒤",
+        body:
+          "분리형 구동사는 명사 목적어를 가운데나 뒤에 둘 수 있습니다: 'I'll pick up the kids at 4.' = 'I'll pick the kids up at 4.' 'Can you sort out the problem?' = 'Can you sort the problem out?' 하지만 대명사 목적어는 반드시 가운데에 둡니다: 'I'll pick them up.' 'Can you sort it out?' 'pick up them'이나 'sort out it'은 틀린 문장입니다. 대표적인 분리형: pick up, drop off, sort out, tidy up, put off, turn down, throw away, fill in, ask out.",
+      },
+      {
+        heading: "비분리형: 항상 붙어 다니는 구동사",
+        body:
+          "어떤 구동사는 동사와 전치사가 한 덩어리라서 목적어를 가운데 넣을 수 없습니다: 'She looks after her grandmother.' 'She looks after her.'(O) 'She looks her after.'(X) 'I ran into an old friend.' 'I ran into him.'(O) 대표적인 비분리형: look after, look for, run into, get over, come across, take after. 이런 동사의 불변화사는 사실상 전치사 역할을 하기 때문에 목적어가 항상 뒤에 옵니다.",
+      },
+      {
+        heading: "목적어가 없는 구동사",
+        body:
+          "일부 구동사는 목적어 없이 혼자 쓰입니다: 'I woke up at six.' 'We ate out last night.' 'The car broke down.' 'My parents grew up in Daegu.' 이런 동사 뒤에 목적어를 바로 붙이면 틀립니다. 다만 wake up은 '다른 사람을 깨우다'라는 분리형으로도 쓰입니다: 'Wake me up at seven.' 같은 구동사가 두 유형으로 쓰이는 경우도 있으니, 예문과 함께 익히세요.",
+      },
+      {
+        heading: "어떻게 구별할까?",
+        body:
+          "좋은 사전은 'pick sb/sth up'처럼 목적어 위치를 가운데에 표시하면 분리형, 'look after sb'처럼 뒤에 표시하면 비분리형입니다. 공부할 때도 구동사를 'pick sth up', 'look after sb' 형태로 적어 두면 어순 실수를 줄일 수 있습니다. 확실하지 않을 때는 명사 목적어를 뒤에 두는 것이 가장 안전합니다. 단, 대명사일 때는 반드시 유형을 확인하세요.",
+      },
+    ],
+    examples: [
+      { en: "Can you pick the kids up from school?", ko: "애들 학교에서 데려올 수 있어?", note: "분리형 + 명사." },
+      { en: "I'll pick them up at four.", ko: "4시에 애들 데리러 갈게.", note: "대명사는 가운데." },
+      { en: "Who looks after your dog when you travel?", ko: "여행 갈 때 강아지는 누가 돌봐?", note: "비분리형." },
+      { en: "This form is wrong. Could you fill it in again?", ko: "이 양식이 잘못됐어요. 다시 작성해 주시겠어요?", note: "fill sth in." },
+      { en: "I ran into my old teacher at the supermarket.", ko: "슈퍼에서 옛날 선생님을 우연히 만났다.", note: "run into sb." },
+      { en: "The car broke down on the motorway.", ko: "고속도로에서 차가 고장 났다.", note: "목적어 없음." },
+    ],
+    mistakes: [
+      { wrong: "I'll pick up them later.", right: "I'll pick them up later.", why: "분리형의 대명사 목적어는 가운데." },
+      { wrong: "She looks her mother after.", right: "She looks after her mother.", why: "look after는 비분리형." },
+      { wrong: "Please turn off it.", right: "Please turn it off.", why: "대명사는 가운데." },
+      { wrong: "I woke up my alarm at 6.", right: "My alarm woke me up at 6. / I woke up at 6.", why: "자동사 wake up 뒤에 목적어를 바로 붙일 수 없습니다." },
+    ],
+    comparison: {
+      title: "구동사 유형 세 가지",
+      headers: ["유형", "예시"],
+      rows: [
+        { a: "분리형 (sth 가운데 가능)", b: "pick it up, sort it out, drop me off" },
+        { a: "비분리형 (항상 붙임)", b: "look after it, run into him, get over it" },
+        { a: "목적어 없음", b: "wake up, eat out, break down" },
+      ],
+      summary: "분리형은 대명사를 가운데에, 비분리형은 항상 뒤에 두고, 자동사형은 목적어를 갖지 않습니다.",
+    },
+  },
+  {
+    id: "three-part-phrasal-verbs",
+    level: "B1",
+    title: "Three-part phrasal verbs",
+    titleKo: "세 단어 구동사 (get on with, look forward to)",
+    concept:
+      "어떤 구동사는 동사 + 부사 + 전치사, 세 단어로 이루어집니다: get on with(~와 잘 지내다), look forward to(~을 기대하다), put up with(~을 참다), run out of(~이 다 떨어지다), catch up with(~을 따라잡다). 이 구동사들은 세 단어가 하나의 동사처럼 움직이기 때문에 목적어를 중간에 넣을 수 없고, 항상 맨 뒤에 둡니다. 특히 look forward to의 to는 전치사이므로 뒤에 동사가 올 때 -ing 형태를 씁니다. 한국어 화자가 'I look forward to see you'라고 자주 실수하는 것도 이 때문입니다. 일상 대화와 이메일에서 매우 자주 쓰이므로 덩어리로 익혀 두면 표현력이 크게 좋아집니다.",
+    structure: {
+      formulas: [
+        "동사 + 부사 + 전치사 + 목적어 (I get on with my flatmates.)",
+        "대명사도 맨 뒤: I can't put up with it. (put it up with ✗)",
+        "look forward to + 명사 / -ing (I'm looking forward to seeing you.)",
+        "목적어 없이 쓰려면 앞 두 단어만: We get on well. / We ran out.",
+      ],
+      parts: [
+        { label: "동사", ko: "get, put, look, run, catch, come …" },
+        { label: "부사", ko: "on, up, forward, out …" },
+        { label: "전치사", ko: "with, to, of …" },
+        { label: "목적어", ko: "항상 맨 뒤" },
+      ],
+      wordOrder: "세 단어 구동사는 분리하지 않습니다: We've run out of milk. (O) / We've run out milk of. (X)",
+    },
+    explanation: [
+      {
+        heading: "자주 쓰는 세 단어 구동사",
+        body:
+          "get on with sb: ~와 잘 지내다 ('I get on well with my boss.') / put up with sb/sth: 참다, 견디다 ('I can't put up with the noise.') / run out of sth: ~이 다 떨어지다 ('We've run out of coffee.') / look forward to sth: ~을 기대하다 ('I'm looking forward to the holiday.') / catch up with sb: 따라잡다, 근황을 나누다 ('Let's catch up with Jina next week.') / come up with sth: (생각을) 떠올리다 ('She came up with a great idea.') / get rid of sth: 없애다 ('We need to get rid of this old sofa.')",
+      },
+      {
+        heading: "목적어는 항상 맨 뒤",
+        body:
+          "세 단어 구동사는 대명사 목적어도 맨 뒤에 둡니다. 'I can't put up with him.' 'We've run out of it.' 'I'm looking forward to it.' 두 단어 분리형 구동사처럼 'put him up with'라고 하면 안 됩니다. 목적어가 없을 때는 보통 마지막 전치사를 빼고 말합니다: 'Do you and your sister get on?' 'Sorry, we've run out.'",
+      },
+      {
+        heading: "look forward to + -ing",
+        body:
+          "look forward to의 to는 to 부정사가 아니라 전치사입니다. 그래서 뒤에 동사가 오면 -ing 형태입니다: 'I'm looking forward to meeting you.' 'We look forward to hearing from you.'(격식 이메일의 맺음말) 'I look forward to see you'는 매우 흔한 실수입니다. 같은 원리로 be used to + -ing, get used to + -ing도 to가 전치사입니다.",
+      },
+      {
+        heading: "일상 vs 격식",
+        body:
+          "세 단어 구동사는 대부분 일상적인 표현입니다. 격식 있는 글에서는 한 단어 동사로 바꾸는 경우가 많습니다: put up with → tolerate, run out of → use up / exhaust, come up with → suggest / think of, get rid of → remove. 하지만 look forward to는 격식 이메일에서도 그대로 쓰는 예외입니다. 친구와 대화할 때는 세 단어 구동사를 쓰면 훨씬 자연스럽게 들립니다.",
+      },
+    ],
+    examples: [
+      { en: "I get on really well with my flatmates.", ko: "나는 룸메이트들과 정말 잘 지낸다.", note: "get on with." },
+      { en: "We've run out of milk again.", ko: "우유가 또 다 떨어졌어.", note: "run out of." },
+      { en: "I can't put up with his loud music any more.", ko: "그의 시끄러운 음악을 더는 못 참겠어.", note: "put up with." },
+      { en: "I'm looking forward to seeing you on Saturday.", ko: "토요일에 만나길 기대하고 있어.", note: "to + -ing." },
+      { en: "She came up with a great solution.", ko: "그녀가 좋은 해결책을 떠올렸다.", note: "come up with." },
+      { en: "We need to get rid of all this old furniture.", ko: "이 오래된 가구를 다 없애야 해.", note: "get rid of." },
+    ],
+    mistakes: [
+      { wrong: "I look forward to see you.", right: "I look forward to seeing you.", why: "to는 전치사 → -ing." },
+      { wrong: "We've run out milk.", right: "We've run out of milk.", why: "of를 빠뜨리지 마세요." },
+      { wrong: "I can't put him up with.", right: "I can't put up with him.", why: "세 단어 구동사의 목적어는 맨 뒤." },
+      { wrong: "I get on with well my boss.", right: "I get on well with my boss.", why: "well은 get on과 with 사이에." },
+    ],
+    comparison: {
+      title: "두 단어 vs 세 단어",
+      headers: ["두 단어", "세 단어"],
+      rows: [
+        { a: "We get on. (목적어 없음)", b: "I get on with Mina." },
+        { a: "We've run out.", b: "We've run out of sugar." },
+        { a: "Catch up! (따라와)", b: "Catch up with the others." },
+      ],
+      summary: "목적어가 있으면 세 단어를 모두 쓰고, 목적어는 항상 맨 뒤에 둡니다.",
+    },
+  },
+  {
+    id: "phrasal-vs-one-word",
+    level: "B1",
+    title: "Phrasal verbs vs one-word verbs",
+    titleKo: "구동사 vs 한 단어 동사 (일상체와 격식체)",
+    concept:
+      "영어에는 같은 뜻을 구동사와 한 단어 동사로 모두 말할 수 있는 경우가 많습니다: find out = discover, put off = postpone, look into = investigate, set up = establish. 구동사는 대부분 일상 대화, 친구와의 메시지, 비격식 이메일에서 자연스럽고, 라틴어에서 온 한 단어 동사는 공문, 보고서, 뉴스, 격식 이메일에서 더 자주 쓰입니다. 한국어 화자는 교과서에서 한 단어 동사를 먼저 배우기 때문에 친구에게 'I will postpone our dinner'처럼 지나치게 딱딱하게 말하는 경우가 많습니다. 반대로 회사 보고서에 'We'll sort it out'이라고 쓰면 너무 가볍게 들립니다. 상황에 맞게 두 가지를 바꿔 쓰는 능력이 B1 수준의 핵심입니다.",
+    structure: {
+      formulas: [
+        "일상: find out / put off / turn down / go up / come back",
+        "격식: discover / postpone / reject / increase / return",
+        "같은 문장, 다른 느낌: We put off the meeting. ↔ The meeting was postponed.",
+        "격식체에서도 그대로 쓰는 구동사: look forward to, carry out, set up",
+      ],
+      parts: [
+        { label: "구동사", ko: "일상 대화, 문자, 친구 이메일" },
+        { label: "한 단어 동사", ko: "보고서, 공지, 뉴스, 격식 이메일" },
+        { label: "문맥", ko: "누구에게, 어떤 매체로 말하는가" },
+        { label: "예외", ko: "격식체에서도 자연스러운 구동사가 있음" },
+      ],
+      wordOrder: "한 단어 동사로 바꾸면 목적어 어순 문제가 사라집니다: Could you turn it down? → Could you reduce the volume?",
+    },
+    explanation: [
+      {
+        heading: "자주 짝을 이루는 표현",
+        body:
+          "find out = discover(알아내다), put off = postpone(연기하다), turn down = reject / refuse(거절하다), go up = increase(오르다), go down = decrease(내리다), come back = return(돌아오다), look into = investigate(조사하다), set up = establish(설립하다), get in touch with = contact(연락하다), carry on = continue(계속하다), leave out = omit(빼다). 짝으로 묶어서 익히면 말하기와 쓰기 모두에서 표현의 폭이 넓어집니다.",
+      },
+      {
+        heading: "친구에게는 구동사",
+        body:
+          "일상 대화에서 한 단어 동사만 쓰면 지나치게 딱딱하거나 사무적으로 들립니다. 친구에게 'Prices have increased'보다 'Prices have gone up'이, 'I discovered that she was moving'보다 'I found out she was moving'이 훨씬 자연스럽습니다. 'Let's postpone dinner'도 틀리지 않지만, 'Let's put off dinner'나 'Can we make it another day?'가 더 친근합니다.",
+      },
+      {
+        heading: "공식적인 글에는 한 단어 동사",
+        body:
+          "보고서, 회사 공지, 고객에게 보내는 이메일에서는 한 단어 동사가 더 전문적으로 보입니다. 'We are investigating the problem.'(We're looking into it.보다 공식적) 'The event has been postponed.' 'Your application has been rejected.' 다만 격식 이메일이라도 'I look forward to hearing from you.'처럼 굳어진 구동사는 그대로 씁니다.",
+      },
+      {
+        heading: "뜻이 하나가 아닌 구동사",
+        body:
+          "구동사는 뜻이 여러 개인 경우가 많아서 한 단어 동사로 바꿀 때 문맥을 확인해야 합니다. turn down은 '거절하다(reject)'와 '소리를 줄이다(lower)' 두 뜻이 있습니다: 'She turned down the job.' = rejected / 'Turn down the TV.' = lower the volume. pick up도 '데리러 가다(collect)', '줍다', '(언어를) 익히다(learn)' 등 여러 뜻이 있습니다. 문장 전체의 의미를 보고 알맞은 동사를 고르세요.",
+      },
+    ],
+    examples: [
+      { en: "I found out that the shop was closing. / We discovered a problem.", ko: "그 가게가 문을 닫는다는 걸 알게 됐다. / 문제를 발견했다.", note: "find out ↔ discover." },
+      { en: "They put off the wedding. / The wedding has been postponed.", ko: "그들은 결혼식을 미뤘다. / 결혼식이 연기되었다.", note: "put off ↔ postpone." },
+      { en: "She turned down the offer. / Her offer was rejected.", ko: "그녀는 제안을 거절했다. / 그녀의 제안이 거절되었다.", note: "turn down ↔ reject." },
+      { en: "Rents have gone up again. / Rents have increased by 5%.", ko: "월세가 또 올랐다. / 월세가 5% 인상되었다.", note: "go up ↔ increase." },
+      { en: "We're looking into it. / The company is investigating the complaint.", ko: "알아보는 중이에요. / 회사는 불만 사항을 조사 중이다.", note: "look into ↔ investigate." },
+      { en: "I'll get in touch with you soon. / Please contact us.", ko: "곧 연락할게. / 저희에게 연락 주세요.", note: "get in touch with ↔ contact." },
+    ],
+    mistakes: [
+      { wrong: "(친구에게) I will postpone our dinner because I'm sick.", right: "Can we put off dinner? I'm not feeling well.", why: "친구에게는 구동사가 자연스럽습니다." },
+      { wrong: "(보고서) The price went up a lot, so we sorted it out.", right: "The price increased significantly, so we resolved the issue.", why: "보고서는 한 단어 동사가 적절합니다." },
+      { wrong: "We will investigate into the problem.", right: "We will investigate the problem. / We'll look into the problem.", why: "investigate 뒤에 into ✗." },
+      { wrong: "Please return back the book.", right: "Please return the book. / Please give the book back.", why: "return에 이미 back의 뜻이 있습니다." },
+    ],
+    comparison: {
+      title: "같은 뜻, 다른 느낌",
+      headers: ["일상 (구동사)", "격식 (한 단어)"],
+      rows: [
+        { a: "find out", b: "discover" },
+        { a: "put off", b: "postpone" },
+        { a: "go up / go down", b: "increase / decrease" },
+      ],
+      summary: "말하기와 친구 메시지에는 구동사, 보고서와 공지에는 한 단어 동사가 자연스럽습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

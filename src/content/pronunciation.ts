@@ -1525,6 +1525,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "Neither flat has a garden.", ipa: "/ˈniːðər ˈflæt hæz ə ˈɡɑːrdən/", ko: "두 집 모두 정원이 없다." },
     ],
   },
+  {
+    id: "particle-stress",
+    level: "B1",
+    title: "Stress on the particle",
+    titleKo: "구동사 강세 (불변화사에 강세: pick it UP)",
+    sounds: [
+      { symbol: "/ˌpɪk ɪt ˈʌp/", label: "pick it UP: 불변화사 up에 강세" },
+      { symbol: "/ˌlʊk ˈæftər/", label: "look AFter: 비분리형은 전치사 첫음절에도 강세가 옴" },
+      { symbol: "/ɪt/ /ðəm/", label: "대명사 it, them은 약하게 [잇] [덤]" },
+      { symbol: "/ˈpɪkʌp/", label: "명사 pickup은 앞 강세: a PICKup" },
+    ],
+    mouth:
+      "구동사는 보통 동사보다 불변화사(up, out, off, down)를 더 강하고 길게 말합니다. 'Turn it OFF.' 'Sort it OUT.' 동사는 짧게, 가운데 대명사 it/them은 아주 약하게, 마지막 불변화사는 입을 크게 벌려 분명히 말합니다. up은 /ʌ/로 입을 자연스럽게 벌린 [어], out은 /aʊ/로 [아우], off는 /ɔːf/로 입술을 둥글게 한 [오프]입니다.",
+    voicing: "동사 끝 자음과 불변화사 첫 모음은 이어서 발음합니다: pick_up [피컵], turn_off [터r노프], get_on [게론], give_up [기법]. 가운데 대명사가 있으면 세 단어가 한 덩어리처럼: pick_it_up [피키럽], turn_it_off [터r니로프].",
+    koreanDifficulty:
+      "한국어 화자는 동사에 힘을 주고 up, out을 약하게 흘리는 경향이 있어서, 'Pick it up'이 'Pick it'처럼 들리거나 어떤 구동사인지 알아듣기 어려워집니다. 구동사의 뜻은 불변화사가 결정하는 경우가 많으므로(turn on / turn off) 불변화사를 분명히 말하는 것이 의사소통에 중요합니다. 또 명사형(a breakdown, a pickup)과 동사형(break DOWN, pick UP)의 강세가 반대라는 점도 자주 놓칩니다.",
+    stress: "동사형: 불변화사 강세 – break DOWN, set UP, check IN, work OUT. 명사형: 앞 강세 – a BREAKdown, a SETup, CHECK-in, a WORKout. 세 단어 구동사는 가운데 부사에 강세: get ON with, put UP with, look FORward to, run OUT of.",
+    linking: "work_out → [워r카웃], check_in → [체킨], run_out_of → [러나우러브], put_up_with → [푸러뷥], look_after → [루캐프터r].",
+    intonation: "부탁이나 지시는 불변화사에서 내립니다: Could you turn it DOWN ↘, please? 대조할 때는 불변화사를 특히 강하게: Not turn it ON – turn it OFF!",
+    examples: [
+      { word: "pick it up", ipa: "/ˌpɪk ɪt ˈʌp/", ko: "그거 주워 / 데리러 가" },
+      { word: "turn it off", ipa: "/ˌtɜːrn ɪt ˈɔːf/", ko: "그거 꺼" },
+      { word: "sort it out", ipa: "/ˌsɔːrt ɪt ˈaʊt/", ko: "그거 해결해" },
+      { word: "wake up", ipa: "/ˌweɪk ˈʌp/", ko: "일어나다" },
+      { word: "drop me off", ipa: "/ˌdrɑːp mi ˈɔːf/", ko: "나 내려 줘" },
+      { word: "break down (v.)", ipa: "/ˌbreɪk ˈdaʊn/", ko: "고장 나다" },
+      { word: "a breakdown (n.)", ipa: "/ˈbreɪkdaʊn/", ko: "고장 (명사, 앞 강세)" },
+      { word: "work out (v.)", ipa: "/ˌwɜːrk ˈaʊt/", ko: "운동하다" },
+      { word: "a workout (n.)", ipa: "/ˈwɜːrkaʊt/", ko: "운동 (명사, 앞 강세)" },
+      { word: "run out of", ipa: "/ˌrʌn ˈaʊt əv/", ko: "~이 다 떨어지다" },
+      { word: "get on with", ipa: "/ˌɡet ˈɑːn wɪð/", ko: "~와 잘 지내다" },
+      { word: "I'm looking forward to it.", ipa: "/aɪm ˌlʊkɪŋ ˈfɔːrwərd tu ɪt/", ko: "그거 기대하고 있어." },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

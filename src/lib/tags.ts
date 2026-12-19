@@ -59,6 +59,7 @@ const LABELS: Record<string, string> = {
   "pron:fall-rise-tone": "정중한 억양",
   "pron:dates-times-stress": "날짜·시간 강세",
   "pron:either-neither": "either / neither 발음",
+  "pron:particle-stress": "구동사 강세",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

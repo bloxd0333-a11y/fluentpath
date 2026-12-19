@@ -5556,5 +5556,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "narrow는 폭이 좁은 것. 공간이 답답하게 좁으면 cramped.",
     usage: "small보다 '불편할 정도로 좁다'는 부정적인 느낌.",
   },
+  {
+    id: "wake-up", word: "wake up", ko: "잠에서 깨다; (남을) 깨우다", ipa: "/ˌweɪk ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I usually wake up before my alarm goes off.", ko: "나는 보통 알람이 울리기 전에 깬다." },
+      { en: "Could you wake me up at seven?", ko: "7시에 나 좀 깨워 줄래?" },
+    ],
+    synonyms: ["wake", "awake"], antonyms: ["fall asleep"], collocations: ["wake up early", "wake sb up", "wake up to (소리·소식)"],
+    mistake: "wake up은 잠에서 깨는 것, get up은 침대에서 일어나는 것입니다.",
+    usage: "과거형 woke up, 과거분사 woken up.",
+  },
+  {
+    id: "sort-out", word: "sort out", ko: "해결하다, 정리하다", ipa: "/ˌsɔːrt ˈaʊt/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Don't worry, I'll sort it out.", ko: "걱정 마, 내가 해결할게." },
+      { en: "I need to sort out my wardrobe this weekend.", ko: "이번 주말에 옷장을 정리해야 해." },
+    ],
+    synonyms: ["solve", "fix", "organize"], antonyms: ["mess up"], collocations: ["sort out a problem", "get sth sorted (out)"],
+    mistake: "대명사는 가운데: sort it out (sort out it ✗).",
+    usage: "영국 영어에서 특히 자주 씁니다. 'Sorted!' = 해결됐다!",
+  },
+  {
+    id: "run-out-of", word: "run out of", ko: "~이 다 떨어지다, 바닥나다", ipa: "/ˌrʌn ˈaʊt əv/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "We've run out of milk.", ko: "우유가 다 떨어졌어." },
+      { en: "My phone ran out of battery.", ko: "폰 배터리가 다 됐다." },
+    ],
+    synonyms: ["use up", "be out of"], antonyms: ["stock up on"], collocations: ["run out of time", "run out of money", "run out of ideas"],
+    mistake: "of를 빼먹지 마세요: run out milk ✗.",
+    usage: "목적어 없이: The milk has run out. (주어가 떨어진 물건)",
+  },
+  {
+    id: "tidy-up", word: "tidy up", ko: "정돈하다, 치우다", ipa: "/ˌtaɪdi ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Please tidy up your room before the guests arrive.", ko: "손님 오기 전에 방 좀 치워." },
+      { en: "It took an hour to tidy up after the party.", ko: "파티 후에 정리하는 데 한 시간 걸렸다." },
+    ],
+    synonyms: ["clean up", "clear up"], antonyms: ["mess up"], collocations: ["tidy up the house", "tidy up after sb"],
+    mistake: "clean은 먼지를 닦는 것, tidy는 물건을 제자리에 두는 것.",
+    usage: "형용사 tidy = 깔끔한, untidy = 지저분한.",
+  },
+  {
+    id: "pick-up", word: "pick up", ko: "데리러 가다; 줍다; (물건을) 찾아오다", ipa: "/ˌpɪk ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I pick up my son from school at three.", ko: "나는 3시에 아들을 학교에서 데려온다." },
+      { en: "Can you pick up some bread on your way home?", ko: "집에 오는 길에 빵 좀 사 올 수 있어?" },
+    ],
+    synonyms: ["collect", "fetch"], antonyms: ["drop off"], collocations: ["pick sb up from", "pick up a parcel", "pick up the phone"],
+    mistake: "대명사는 가운데: pick them up.",
+    usage: "pick up a language = 언어를 (자연스럽게) 익히다.",
+  },
+  {
+    id: "drop-off", word: "drop off", ko: "(차로) 내려 주다, 갖다 놓다", ipa: "/ˌdrɑːp ˈɔːf/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Can you drop me off at the station?", ko: "역에 나 좀 내려 줄래?" },
+      { en: "I dropped off the documents at the office.", ko: "서류를 사무실에 갖다 놓았다." },
+    ],
+    synonyms: ["leave", "deliver"], antonyms: ["pick up"], collocations: ["drop sb off at", "drop off a parcel"],
+    mistake: "drop off는 목적어 없이 '깜빡 잠들다'라는 뜻도 있습니다.",
+    usage: "pick up ↔ drop off는 짝으로 익히세요.",
+  },
+  {
+    id: "get-on-with", word: "get on with", ko: "~와 잘 지내다", ipa: "/ˌɡet ˈɑːn wɪð/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I get on well with my flatmates.", ko: "나는 룸메이트들과 잘 지낸다." },
+      { en: "Do you get on with your boss?", ko: "상사랑 잘 지내?" },
+    ],
+    synonyms: ["get along with"], antonyms: ["fall out with"], collocations: ["get on well with", "get on badly with"],
+    mistake: "well의 위치: get on well with (get on with well ✗).",
+    usage: "get on with + 일 = (하던 일을) 계속하다: Let's get on with the meeting.",
+  },
+  {
+    id: "fall-out", word: "fall out (with)", ko: "(~와) 싸우다, 사이가 틀어지다", ipa: "/ˌfɔːl ˈaʊt/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I fell out with my best friend over money.", ko: "돈 문제로 가장 친한 친구와 사이가 틀어졌다." },
+      { en: "They fell out last year and haven't spoken since.", ko: "그들은 작년에 싸우고 그 후로 말을 안 한다." },
+    ],
+    synonyms: ["argue", "quarrel"], antonyms: ["make up", "get on with"], collocations: ["fall out with sb", "fall out over sth"],
+    mistake: "과거형 fell out. 명사 a falling-out = 불화.",
+    usage: "단순한 말다툼보다 관계가 나빠진 상태를 뜻합니다.",
+  },
+  {
+    id: "make-up", word: "make up", ko: "화해하다", ipa: "/ˌmeɪk ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "They argued, but they made up the next day.", ko: "그들은 싸웠지만 다음 날 화해했다." },
+      { en: "Have you made up with your sister yet?", ko: "언니랑 아직 화해 안 했어?" },
+    ],
+    synonyms: ["reconcile", "make peace"], antonyms: ["fall out"], collocations: ["make up with sb", "kiss and make up"],
+    mistake: "make up은 '지어내다(make up a story)', 명사 make-up은 '화장'이라는 뜻도 있습니다.",
+    usage: "fall out ↔ make up을 짝으로 익히세요.",
+  },
+  {
+    id: "look-after", word: "look after", ko: "돌보다", ipa: "/ˌlʊk ˈæftər/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "My mum looks after my kids on Fridays.", ko: "금요일에는 엄마가 아이들을 봐 주신다." },
+      { en: "Look after yourself!", ko: "몸 잘 챙겨!" },
+    ],
+    synonyms: ["take care of", "care for"], antonyms: ["neglect"], collocations: ["look after a child", "look after yourself", "look after sth for sb"],
+    mistake: "비분리형: look after her (look her after ✗).",
+    usage: "미국 영어는 take care of를 더 자주 씁니다.",
+  },
+  {
+    id: "ask-out", word: "ask out", ko: "데이트 신청하다", ipa: "/ˌæsk ˈaʊt/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "He finally asked her out after six months.", ko: "그는 여섯 달 만에 드디어 그녀에게 데이트 신청을 했다." },
+      { en: "Are you going to ask him out?", ko: "그에게 데이트 신청할 거야?" },
+    ],
+    synonyms: ["invite out"], antonyms: [], collocations: ["ask sb out", "ask sb out for dinner"],
+    mistake: "대명사는 가운데: ask her out (ask out her ✗).",
+    usage: "go out with sb = ~와 사귀다.",
+  },
+  {
+    id: "put-up-with", word: "put up with", ko: "참다, 견디다", ipa: "/ˌpʊt ˈʌp wɪð/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "I can't put up with the noise any more.", ko: "더는 소음을 못 참겠어." },
+      { en: "How do you put up with him?", ko: "넌 그 사람을 어떻게 참아?" },
+    ],
+    synonyms: ["tolerate", "stand"], antonyms: ["complain about"], collocations: ["put up with noise", "can't put up with"],
+    mistake: "목적어는 맨 뒤: put up with it (put it up with ✗).",
+    usage: "격식체에서는 tolerate.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));
