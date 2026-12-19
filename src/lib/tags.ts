@@ -55,6 +55,7 @@ const LABELS: Record<string, string> = {
   "pron:deduction-stress": "추측 강세",
   "pron:reported-intonation": "전달 억양",
   "pron:id-contractions": "I'd 축약",
+  "pron:been-weak": "been 약형",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

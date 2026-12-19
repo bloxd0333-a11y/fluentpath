@@ -5846,6 +5846,213 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "일어날 수 있으면 1차, 가능성이 낮거나 현실과 반대면 2차를 씁니다.",
     },
   },
+  {
+    id: "pp-continuous",
+    level: "B1",
+    title: "Present perfect continuous",
+    titleKo: "현재완료진행형 (have been -ing)",
+    concept:
+      "현재완료진행형(have / has been + -ing)은 과거에 시작해서 지금까지 계속되고 있는 동작, 또는 방금 전까지 계속되어 그 흔적이 지금 보이는 동작을 말할 때 씁니다: I've been learning English for three years.(3년째 영어를 배우고 있다) You look tired. Have you been running?(피곤해 보여. 뛰고 있었어?) 한국어의 '~해 오고 있다, ~하던 중이었다'에 해당합니다. 현재완료(have + p.p.)가 결과나 경험에 초점을 둔다면, 현재완료진행형은 동작이 얼마나 오래, 계속해서 이어졌는지에 초점을 둡니다.",
+    structure: {
+      formulas: [
+        "긍정: 주어 + have / has been + -ing (She has been working all day.)",
+        "부정: 주어 + haven't / hasn't been + -ing (I haven't been sleeping well.)",
+        "의문: Have / Has + 주어 + been + -ing? (Have you been waiting long?)",
+        "기간: for + 기간 / since + 시작 시점 (for two hours, since 9 a.m.)",
+      ],
+      parts: [
+        { label: "have / has", ko: "주어에 따라 (he/she/it → has)" },
+        { label: "been", ko: "항상 been (변하지 않음)" },
+        { label: "-ing", ko: "계속되는 동작" },
+        { label: "for / since", ko: "얼마나 오래 / 언제부터" },
+      ],
+      wordOrder: "축약형이 대화에서 일반적입니다: I've been, she's been, we've been. 의문문은 Have / Has를 앞으로: Has it been raining? 기간 표현은 문장 끝에 둡니다: I've been studying since 8 a.m.",
+    },
+    explanation: [
+      {
+        heading: "지금까지 계속되는 동작",
+        body:
+          "현재완료진행형의 첫 번째 쓰임은 과거에 시작해 지금도 계속되는 동작입니다. 'I've been waiting for you for an hour!'(한 시간째 너를 기다리고 있어!) 'She's been living in London since 2020.' 'We've been working on this project all week.' 한국어 화자는 이런 상황에서 현재진행형을 써서 'I'm waiting for an hour'(✗)라고 하는 실수를 자주 합니다. 영어에서는 '얼마나 오래'를 말하는 순간(for / since / all day) 현재완료(진행)형이 필요합니다.",
+      },
+      {
+        heading: "방금까지 하던 일의 흔적",
+        body:
+          "두 번째 쓰임은 동작이 방금 끝났거나 잠시 멈췄지만 그 결과나 흔적이 지금 보일 때입니다. 'Your eyes are red. Have you been crying?'(눈이 빨개. 울었어?) 'I'm sweaty because I've been running.'(뛰어서 땀이 나) 'The ground is wet. It's been raining.'(땅이 젖었어. 비가 왔나 봐) 이때는 기간 표현 없이도 씁니다. 지금 보이는 증거를 보고 직전의 계속된 동작을 설명한다는 점이 핵심입니다.",
+      },
+      {
+        heading: "상태 동사에는 쓰지 않는다",
+        body:
+          "know, like, love, want, believe, own, belong 같은 상태 동사는 진행형을 쓰지 않으므로 현재완료진행형도 쓰지 않습니다. 이런 동사로 '얼마나 오래'를 말할 때는 현재완료를 씁니다. 'I've been knowing him for ten years.'(✗) → 'I've known him for ten years.' 'She's been having a car since May.'(✗) → 'She's had a car since May.' live, work, study처럼 동작과 상태 중간의 동사는 두 형태 모두 가능하며 의미 차이가 거의 없습니다.",
+      },
+      {
+        heading: "근황을 말할 때 유용하다",
+        body:
+          "오랜만에 만난 친구에게 근황을 말할 때 현재완료진행형이 아주 자주 쓰입니다. 'What have you been doing lately?'(요즘 뭐 하고 지냈어?) 'I've been working a lot, and I've been going to the gym.' 'I've been meaning to call you.'(전화하려고 계속 마음먹고 있었어) 이렇게 최근 한동안 계속해 온 일을 말할 때 lately, recently, these days와 함께 씁니다. 근황 이메일이나 메시지에서도 빠지지 않는 표현입니다.",
+      },
+    ],
+    examples: [
+      { en: "I've been learning English for three years.", ko: "3년째 영어를 배우고 있다.", note: "지금도 계속." },
+      { en: "She's been working here since 2021.", ko: "그녀는 2021년부터 여기서 일하고 있다.", note: "since + 시작 시점." },
+      { en: "You look tired. Have you been running?", ko: "피곤해 보여. 뛰고 있었어?", note: "흔적 → 직전 동작." },
+      { en: "It's been raining all morning.", ko: "아침 내내 비가 오고 있다.", note: "all morning = 계속." },
+      { en: "I haven't been sleeping well lately.", ko: "요즘 잠을 잘 못 자고 있다.", note: "부정 + lately." },
+      { en: "What have you been doing recently?", ko: "요즘 뭐 하고 지냈어?", note: "근황 질문." },
+    ],
+    mistakes: [
+      { wrong: "I'm waiting here for 30 minutes.", right: "I've been waiting here for 30 minutes.", why: "기간과 함께 → 현재완료진행형." },
+      { wrong: "She has been work all day.", right: "She has been working all day.", why: "been 뒤에는 -ing." },
+      { wrong: "I've been knowing him since school.", right: "I've known him since school.", why: "상태 동사는 현재완료." },
+      { wrong: "He have been studying for hours.", right: "He has been studying for hours.", why: "3인칭 단수는 has." },
+    ],
+    comparison: {
+      title: "현재진행형 vs 현재완료진행형",
+      headers: ["현재진행형 (지금 이 순간)", "현재완료진행형 (과거부터 지금까지)"],
+      rows: [
+        { a: "I'm waiting for the bus.", b: "I've been waiting for the bus for 20 minutes." },
+        { a: "It's raining.", b: "It's been raining since this morning." },
+        { a: "She's studying in the library.", b: "She's been studying all afternoon." },
+      ],
+      summary: "지금 하고 있는 동작이 '얼마나 오래' 이어졌는지 말하는 순간 have been + -ing가 필요합니다.",
+    },
+  },
+  {
+    id: "pp-simple-vs-continuous",
+    level: "B1",
+    title: "Present perfect simple vs continuous",
+    titleKo: "현재완료 vs 현재완료진행형",
+    concept:
+      "현재완료(have + p.p.)와 현재완료진행형(have been + -ing)은 둘 다 과거와 현재를 잇지만 초점이 다릅니다. 현재완료는 결과, 완성, 횟수, 양에 초점을 둡니다: I've written three emails.(이메일 세 통을 썼다, 결과) 현재완료진행형은 동작 자체, 지속 시간, 아직 끝나지 않음에 초점을 둡니다: I've been writing emails all morning.(아침 내내 이메일을 쓰고 있었다, 과정) 그래서 '몇 개, 몇 번'이 나오면 현재완료, '얼마나 오래'가 나오면 현재완료진행형이 자연스러운 경우가 많습니다.",
+    structure: {
+      formulas: [
+        "결과·완성: have + p.p. (I've painted the room. → 다 칠했다)",
+        "과정·지속: have been + -ing (I've been painting the room. → 칠하는 중이었다)",
+        "횟수·양: have + p.p. (She's read five books this month.)",
+        "시간의 길이: have been + -ing (She's been reading for two hours.)",
+      ],
+      parts: [
+        { label: "How many / How much", ko: "→ 현재완료" },
+        { label: "How long", ko: "→ 현재완료진행형 (상태 동사는 현재완료)" },
+        { label: "끝난 결과", ko: "→ 현재완료" },
+        { label: "아직 진행 중 / 흔적", ko: "→ 현재완료진행형" },
+      ],
+      wordOrder: "두 형태 모두 for / since와 쓸 수 있습니다. 숫자로 양을 말할 때는 현재완료진행형을 쓰지 않습니다: I've been drinking three cups of coffee(✗) → I've drunk three cups of coffee.",
+    },
+    explanation: [
+      {
+        heading: "결과 vs 과정",
+        body:
+          "같은 동사라도 무엇을 강조하느냐에 따라 형태가 달라집니다. 'I've painted the kitchen.'은 페인트칠이 끝났고 부엌이 새로 칠해졌다는 결과를 말합니다. 'I've been painting the kitchen.'은 한동안 칠하는 일을 해 왔다는 과정을 말하며, 아직 끝나지 않았을 수도 있고 옷에 페인트가 묻은 이유를 설명할 수도 있습니다. 'Why are your hands blue?' – 'I've been painting.'(과정) / 'Do you like the kitchen?' – 'Yes, I've painted it blue.'(결과)",
+      },
+      {
+        heading: "숫자가 나오면 현재완료",
+        body:
+          "몇 개, 몇 번, 얼마만큼처럼 양을 말할 때는 현재완료를 씁니다. 'I've written three reports today.'(✓) 'I've been writing three reports.'(✗) 'She's visited Japan five times.'(✓) 반면 시간의 길이는 현재완료진행형이 자연스럽습니다: 'I've been writing reports all day.' 'She's been travelling for two months.' 한 문장 안에서 두 형태를 함께 쓸 수도 있습니다: 'I've been studying all morning, and I've finished two chapters.'",
+      },
+      {
+        heading: "끝났는가, 계속되는가",
+        body:
+          "현재완료는 동작이 완료되었음을 나타낼 수 있지만, 현재완료진행형은 동작이 아직 계속되거나 막 멈췄음을 나타냅니다. 'I've read your book.'(다 읽었다) vs 'I've been reading your book.'(읽는 중이다, 아직 다 못 읽음) 'Someone has eaten my cake!'(케이크가 없어졌다) vs 'Someone has been eating my cake!'(케이크가 조금 줄었다) 이 차이는 동화나 일상 대화에서 자주 드러나니 문맥으로 익히세요.",
+      },
+      {
+        heading: "둘 다 가능한 경우",
+        body:
+          "live, work, study, teach처럼 오랫동안 지속되는 동사는 for / since와 함께 쓸 때 두 형태 모두 자연스럽고 의미 차이가 거의 없습니다. 'I've lived here for ten years.' = 'I've been living here for ten years.' 다만 현재완료진행형이 조금 더 '일시적'인 느낌을 줄 수 있습니다: 'I've been living with my parents since I lost my job.'(잠시 함께 사는 중) 상태 동사(know, like, have)는 항상 현재완료만 씁니다.",
+      },
+    ],
+    examples: [
+      { en: "I've painted the living room. Do you like it?", ko: "거실을 다 칠했어. 마음에 들어?", note: "결과." },
+      { en: "I've been painting all day, so I'm exhausted.", ko: "하루 종일 페인트칠을 해서 녹초야.", note: "과정·지속." },
+      { en: "She's read five books this month.", ko: "그녀는 이번 달에 책 다섯 권을 읽었다.", note: "양 → 현재완료." },
+      { en: "She's been reading for two hours.", ko: "그녀는 두 시간째 책을 읽고 있다.", note: "시간 → 진행형." },
+      { en: "Someone has been using my laptop.", ko: "누가 내 노트북을 쓰고 있었어.", note: "흔적." },
+      { en: "I've known Hana for fifteen years.", ko: "하나를 안 지 15년 됐다.", note: "상태 동사 → 현재완료." },
+    ],
+    mistakes: [
+      { wrong: "I've been drinking four cups of coffee today.", right: "I've drunk four cups of coffee today.", why: "양(four cups) → 현재완료." },
+      { wrong: "Look! I've been finishing my homework!", right: "Look! I've finished my homework!", why: "완성된 결과 → 현재완료." },
+      { wrong: "I've had this headache since I've been waking up.", right: "I've had this headache since I woke up.", why: "since 뒤의 시작 시점은 과거시제." },
+      { wrong: "How many hours have you been sleeping last night?", right: "How many hours did you sleep last night?", why: "끝난 과거 시점(last night)은 과거시제." },
+    ],
+    comparison: {
+      title: "현재완료 vs 현재완료진행형",
+      headers: ["have + p.p. (결과·횟수)", "have been + -ing (과정·지속)"],
+      rows: [
+        { a: "I've cleaned the house. (깨끗해졌다)", b: "I've been cleaning. (그래서 피곤하다)" },
+        { a: "He's run three marathons.", b: "He's been running for an hour." },
+        { a: "We've finished the project.", b: "We've been working on the project for months." },
+      ],
+      summary: "'몇 개·다 했다'는 현재완료, '얼마나 오래·하는 중'은 현재완료진행형입니다.",
+    },
+  },
+  {
+    id: "how-long-questions",
+    level: "B1",
+    title: "How long …?",
+    titleKo: "How long 질문 (얼마나 오래 ~했어?)",
+    concept:
+      "How long으로 기간을 물을 때는 동작이 지금도 계속되는지, 이미 끝났는지에 따라 시제가 달라집니다. 지금도 계속되는 일: How long have you been learning English?(영어 배운 지 얼마나 됐어?) 상태 동사: How long have you known each other?(서로 안 지 얼마나 됐어?) 이미 끝난 과거의 일: How long did you live in Japan?(일본에 얼마나 살았어? 지금은 안 삶) 미래의 일: How long will you stay?(얼마나 머물 거야?) 대답은 for + 기간, since + 시작 시점으로 합니다.",
+    structure: {
+      formulas: [
+        "계속 중: How long have / has + 주어 + been + -ing?",
+        "상태 동사: How long have / has + 주어 + p.p.? (known, had, been)",
+        "끝난 과거: How long did + 주어 + 동사원형?",
+        "대답: for + 기간 (for six months) / since + 시점 (since March)",
+      ],
+      parts: [
+        { label: "How long have you been …?", ko: "지금도 하고 있는 일" },
+        { label: "How long have you had / known …?", ko: "지금도 계속되는 상태" },
+        { label: "How long did you …?", ko: "이미 끝난 일" },
+        { label: "It's been + 기간 + since …", ko: "~한 지 …가 됐다" },
+      ],
+      wordOrder: "질문 어순: How long + have + 주어 + been + -ing? 대답은 짧게 'For two years.' 'Since 2022.' 또는 'About three months.'로 할 수 있습니다. It's been two years since we met. = We met two years ago.",
+    },
+    explanation: [
+      {
+        heading: "한국어 '~한 지 얼마나 됐어?'",
+        body:
+          "한국어의 '영어 배운 지 얼마나 됐어?'는 지금도 배우고 있다는 뜻이므로 영어로는 'How long have you been learning English?'입니다. 한국어 화자는 이를 'How long did you learn English?'(✗, 지금은 안 배운다는 뜻이 됨)나 'How long are you learning English?'(✗)로 말하는 실수를 자주 합니다. 지금도 계속된다면 have been -ing, 끝난 일이라면 did를 쓴다는 기준을 기억하세요.",
+      },
+      {
+        heading: "상태 동사와 How long",
+        body:
+          "know, have, be처럼 상태를 나타내는 동사는 진행형을 쓰지 않으므로 현재완료로 묻습니다. 'How long have you known Minho?'(민호를 안 지 얼마나 됐어?) 'How long have you had that bag?'(그 가방 산 지 얼마나 됐어?) 'How long have you been married?'(결혼한 지 얼마나 됐어요?) 특히 married, here, in Korea와 함께 쓰는 have been은 매우 자주 쓰는 질문입니다: 'How long have you been in Korea?'",
+      },
+      {
+        heading: "for와 since로 대답하기",
+        body:
+          "for 뒤에는 기간(얼마 동안), since 뒤에는 시작 시점(언제부터)이 옵니다. for: for ten minutes, for three years, for ages, for a long time. since: since Monday, since 2019, since I was a child, since I moved here. 'since three years'(✗)는 흔한 실수입니다. since 뒤에 문장이 오면 과거시제를 씁니다: 'I've been playing the piano since I was seven.' 대답할 때는 'For about two years.'처럼 짧게 말해도 자연스럽습니다.",
+      },
+      {
+        heading: "It's been … since: 오랜만이야",
+        body:
+          "'~한 지 …가 됐다'는 It's been + 기간 + since + 과거시제로도 말합니다. 'It's been ages since I saw you!'(너 본 지 진짜 오래됐다!) 'It's been three years since we graduated.'(졸업한 지 3년 됐어) 'How long has it been since you last went home?'(마지막으로 집에 간 지 얼마나 됐어?) 이 표현은 오랜만에 만난 친구와의 대화, 근황 이메일의 첫 문장으로 아주 자연스럽습니다.",
+      },
+    ],
+    examples: [
+      { en: "How long have you been learning English?", ko: "영어 배운 지 얼마나 됐어?", note: "지금도 배우는 중." },
+      { en: "How long have you known each other?", ko: "서로 안 지 얼마나 됐어요?", note: "상태 동사 know." },
+      { en: "How long did you live in Japan?", ko: "일본에 얼마나 살았어?", note: "끝난 일 → did." },
+      { en: "I've been working here since March.", ko: "3월부터 여기서 일하고 있다.", note: "since + 시점." },
+      { en: "We've been waiting for over an hour.", ko: "한 시간 넘게 기다리고 있다.", note: "for + 기간." },
+      { en: "It's been ages since I saw you!", ko: "너 본 지 진짜 오래됐다!", note: "It's been … since." },
+    ],
+    mistakes: [
+      { wrong: "How long are you living in Seoul?", right: "How long have you been living in Seoul?", why: "지금까지의 기간 → 현재완료(진행)형." },
+      { wrong: "How long did you know him? (지금도 아는 사이)", right: "How long have you known him?", why: "지금도 계속되는 상태 → 현재완료." },
+      { wrong: "I've been studying here since three months.", right: "I've been studying here for three months.", why: "기간 앞에는 for." },
+      { wrong: "It's been two years since I have seen her.", right: "It's been two years since I saw her.", why: "since 뒤는 과거시제." },
+    ],
+    comparison: {
+      title: "How long 질문의 시제",
+      headers: ["질문", "의미"],
+      rows: [
+        { a: "How long have you been studying here?", b: "지금도 공부 중 → 지금까지 얼마나" },
+        { a: "How long did you study there?", b: "이미 끝남 → 그때 얼마 동안" },
+        { a: "How long will you study here?", b: "앞으로 얼마 동안" },
+      ],
+      summary: "지금도 계속되면 have (been), 끝났으면 did, 앞으로면 will로 묻습니다.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

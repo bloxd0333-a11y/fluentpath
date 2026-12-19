@@ -5076,5 +5076,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "owe + 사람 + 돈: I owe 10,000 won to him = I owe him 10,000 won.",
     usage: "I owe you one. = 고마워, 신세 졌다.",
   },
+  {
+    id: "project", word: "project", ko: "프로젝트, 과제", ipa: "/ˈprɑːdʒekt/", pos: "noun", level: "B1",
+    examples: [
+      { en: "We've been working on this project since January.", ko: "우리는 1월부터 이 프로젝트를 하고 있다." },
+      { en: "My school project is about recycling.", ko: "내 학교 과제는 재활용에 관한 것이다." },
+    ],
+    synonyms: ["task", "assignment"], antonyms: [], collocations: ["work on a project", "a group project", "start / finish a project"],
+    mistake: "'프로젝트를 하다'는 do a project보다 work on a project가 자연스럽습니다.",
+    usage: "강세: PRO-ject (명사).",
+  },
+  {
+    id: "task", word: "task", ko: "일, 업무, 과제", ipa: "/tæsk/", pos: "noun", level: "B1",
+    examples: [
+      { en: "My first task every morning is checking emails.", ko: "매일 아침 첫 업무는 이메일 확인이다." },
+      { en: "Cleaning the garage was a difficult task.", ko: "차고 청소는 힘든 일이었다." },
+    ],
+    synonyms: ["job", "duty"], antonyms: [], collocations: ["a difficult task", "complete a task", "daily tasks"],
+    mistake: "'일을 하다'는 do a task / complete a task.",
+    usage: "to-do list의 항목 하나하나가 task.",
+  },
+  {
+    id: "complete", word: "complete", ko: "완료하다; 완전한", ipa: "/kəmˈpliːt/", pos: "verb / adjective", level: "B1",
+    examples: [
+      { en: "We've completed half of the work.", ko: "우리는 일의 절반을 끝냈다." },
+      { en: "The new library will be completed next year.", ko: "새 도서관은 내년에 완공될 것이다." },
+    ],
+    synonyms: ["finish"], antonyms: ["start", "incomplete"], collocations: ["complete a task", "complete a form", "a complete surprise"],
+    mistake: "finish보다 격식 있음. 서류를 '작성하다'도 complete a form.",
+    usage: "형용사: a complete waste of time (완전한 시간 낭비).",
+  },
+  {
+    id: "renovate", word: "renovate", ko: "개조하다, 리모델링하다", ipa: "/ˈrenəveɪt/", pos: "verb", level: "B1",
+    examples: [
+      { en: "We've been renovating our kitchen for weeks.", ko: "우리는 몇 주째 부엌을 리모델링하고 있다." },
+      { en: "The old station was renovated last year.", ko: "그 오래된 역은 작년에 보수되었다." },
+    ],
+    synonyms: ["redo", "do up"], antonyms: [], collocations: ["renovate a house", "be renovated"],
+    mistake: "한국어 '리모델링'은 영어로 renovate / remodel.",
+    usage: "명사 renovation.",
+  },
+  {
+    id: "volunteer", word: "volunteer", ko: "자원봉사자; 자원봉사하다", ipa: "/ˌvɑːlənˈtɪr/", pos: "noun / verb", level: "B1",
+    examples: [
+      { en: "She's been volunteering at an animal shelter.", ko: "그녀는 동물 보호소에서 봉사하고 있다." },
+      { en: "We need more volunteers for the festival.", ko: "축제에 자원봉사자가 더 필요하다." },
+    ],
+    synonyms: ["helper"], antonyms: [], collocations: ["volunteer at / for …", "volunteer work", "volunteer to do"],
+    mistake: "강세는 마지막: vol-un-TEER.",
+    usage: "volunteer to do = 자진해서 ~하다.",
+  },
+  {
+    id: "organize", word: "organize", ko: "준비하다, 정리하다", ipa: "/ˈɔːrɡənaɪz/", pos: "verb", level: "B1",
+    examples: [
+      { en: "I've been organizing a surprise party for my mum.", ko: "엄마를 위한 깜짝 파티를 준비하고 있다." },
+      { en: "You need to organize your desk.", ko: "책상 정리 좀 해야겠다." },
+    ],
+    synonyms: ["arrange", "plan"], antonyms: ["mess up"], collocations: ["organize an event", "well organized", "get organized"],
+    mistake: "영국식 철자 organise.",
+    usage: "organized = 정리를 잘하는, 체계적인.",
+  },
+  {
+    id: "exhausted", word: "exhausted", ko: "기진맥진한", ipa: "/ɪɡˈzɔːstɪd/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I've been working all night, so I'm exhausted.", ko: "밤새 일해서 녹초가 됐다." },
+      { en: "The players looked exhausted after the match.", ko: "선수들은 경기 후 지쳐 보였다." },
+    ],
+    synonyms: ["very tired", "worn out"], antonyms: ["energetic", "refreshed"], collocations: ["completely exhausted", "feel exhausted"],
+    mistake: "exhausted 자체가 '매우' 피곤하므로 very exhausted보다 completely / absolutely exhausted.",
+    usage: "exhausting = (일이) 사람을 지치게 하는.",
+  },
+  {
+    id: "worn-out", word: "worn out", ko: "지친; 닳은", ipa: "/ˌwɔːrn ˈaʊt/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I'm worn out after moving house.", ko: "이사하고 나서 완전히 지쳤다." },
+      { en: "These shoes are worn out.", ko: "이 신발은 다 닳았다." },
+    ],
+    synonyms: ["exhausted", "tired out"], antonyms: ["fresh"], collocations: ["feel worn out", "worn-out shoes"],
+    mistake: "명사 앞에서는 하이픈: worn-out shoes.",
+    usage: "사람에게도 물건에도 씁니다.",
+  },
+  {
+    id: "stressed", word: "stressed", ko: "스트레스를 받는", ipa: "/strest/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I've been feeling stressed about my exams.", ko: "시험 때문에 스트레스를 받고 있다." },
+      { en: "Don't get stressed. We have time.", ko: "스트레스 받지 마. 시간 있어." },
+    ],
+    synonyms: ["anxious", "under pressure"], antonyms: ["relaxed", "calm"], collocations: ["stressed about …", "stressed out", "get stressed"],
+    mistake: "'스트레스 받다'는 I'm stressed (I get stress ✗).",
+    usage: "stressful = (일이) 스트레스를 주는.",
+  },
+  {
+    id: "struggle", word: "struggle", ko: "애쓰다, 고전하다", ipa: "/ˈstrʌɡəl/", pos: "verb / noun", level: "B1",
+    examples: [
+      { en: "I've been struggling to wake up early.", ko: "일찍 일어나는 게 힘들다." },
+      { en: "She struggled with maths at school.", ko: "그녀는 학교에서 수학 때문에 고생했다." },
+    ],
+    synonyms: ["find it hard", "have difficulty"], antonyms: ["find it easy"], collocations: ["struggle to do", "struggle with …", "a real struggle"],
+    mistake: "struggle to + 동사원형 / struggle with + 명사.",
+    usage: "It's a struggle. = 힘든 일이야.",
+  },
+  {
+    id: "energetic", word: "energetic", ko: "활기찬", ipa: "/ˌenərˈdʒetɪk/", pos: "adjective", level: "B1",
+    examples: [
+      { en: "I feel more energetic since I started running.", ko: "달리기를 시작한 후로 더 활기차다." },
+      { en: "Kids are so energetic!", ko: "아이들은 정말 에너지가 넘친다!" },
+    ],
+    synonyms: ["lively", "active"], antonyms: ["tired", "lazy"], collocations: ["feel energetic", "an energetic person"],
+    mistake: "강세: en-er-GET-ic. [에너지틱]이 아니라 [에너제틱].",
+    usage: "명사 energy [에너지].",
+  },
+  {
+    id: "catch-up", word: "catch up", ko: "(밀린 것을) 따라잡다; 근황을 나누다", ipa: "/ˌkætʃ ˈʌp/", pos: "phrasal verb", level: "B1",
+    examples: [
+      { en: "Let's meet for coffee and catch up!", ko: "커피 마시면서 근황 얘기하자!" },
+      { en: "I need to catch up on my emails.", ko: "밀린 이메일을 처리해야 한다." },
+    ],
+    synonyms: ["get up to date"], antonyms: ["fall behind"], collocations: ["catch up with someone", "catch up on work / sleep"],
+    mistake: "catch up with + 사람 / catch up on + 일.",
+    usage: "a catch-up = 근황 나누는 만남 (명사).",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

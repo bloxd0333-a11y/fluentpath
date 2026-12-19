@@ -1389,6 +1389,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "I'd buy a house.", ipa: "/aɪd ˈbaɪ ə ˈhaʊs/", ko: "집을 살 텐데" },
     ],
   },
+  {
+    id: "been-weak",
+    level: "B1",
+    title: "Weak been /bɪn/",
+    titleKo: "been 약형 [빈]",
+    sounds: [
+      { symbol: "/bɪn/", label: "약형 been: 짧은 [빈] (미국·영국 대화)" },
+      { symbol: "/biːn/", label: "강형 been: 긴 [비인] (영국식 강조, 문장 끝)" },
+      { symbol: "/v/", label: "I've, we've, you've: 끝의 /v/를 살짝" },
+      { symbol: "/z/", label: "she's been, it's been: 's는 /z/ 또는 /s/" },
+    ],
+    mouth:
+      "약형 been은 입술을 붙였다 떼는 /b/ 다음 아주 짧고 힘 뺀 /ɪ/, 그리고 혀끝을 윗잇몸에 붙인 /n/입니다. 길게 [비-인]이라고 하지 않습니다. I've의 /v/는 윗니를 아랫입술에 가볍게 대고 성대를 울리는 소리인데, 뒤에 been의 /b/가 바로 오면 입술 위치가 비슷해서 거의 하나로 붙습니다: I've been → [아이브빈] → [아이빈]처럼 들립니다.",
+    voicing: "/v/, /b/, /n/ 모두 유성음이라 I've been은 끊기지 않고 부드럽게 이어집니다. She's been의 's는 뒤의 유성음 /b/ 때문에 /z/로 납니다: [쉬즈빈].",
+    koreanDifficulty:
+      "한국어 화자는 have를 축약하지 않고 'I have been'을 또박또박 [아이 해브 비인]이라고 말해서 문장이 무겁고 느리게 들립니다. 원어민의 빠른 말에서는 I've been이 [아이빈]처럼 줄어들어 듣기에서 have를 놓치고 'I been working'으로 잘못 알아듣는 경우가 많습니다. 쓰기에서 have를 빠뜨리는 실수도 여기서 생깁니다. 또 been과 bean(콩)의 모음 길이 차이에 주의하세요.",
+    stress: "have와 been은 약하고, -ing 동사와 기간 표현에 강세가 옵니다: I've been WAITing for an HOUR! 짜증이나 놀람을 표현할 때는 기간을 특히 강조합니다: I've been waiting for TWO HOURS! 의문문에서는 How LONG에 강세: How LONG have you been LEARNing?",
+    linking: "I've_been → [아이빈], we've_been → [위빈], she's_been → [쉬즈빈], it's_been → [잇츠빈], been_eating → [비니팅], been_on → [비논].",
+    intonation: "How long 질문은 의문사 질문이라 끝을 내립니다: How long have you been WAITing ↘? Yes/No 질문은 올립니다: Have you been CRYing ↗? 불평은 끝에서 크게 내립니다: I've been waiting for AGES ↘!",
+    examples: [
+      { word: "been", ipa: "/bɪn/", ko: "약형 [빈]" },
+      { word: "I've been", ipa: "/aɪv bɪn/", ko: "[아이빈]" },
+      { word: "she's been", ipa: "/ʃiːz bɪn/", ko: "[쉬즈빈]" },
+      { word: "it's been", ipa: "/ɪts bɪn/", ko: "[잇츠빈]" },
+      { word: "have you been", ipa: "/həv jə bɪn/", ko: "[해뷰빈]" },
+      { word: "bean", ipa: "/biːn/", ko: "콩 (긴 모음, been과 비교)" },
+      { word: "I've been waiting.", ipa: "/aɪv bɪn ˈweɪtɪŋ/", ko: "기다리고 있었어" },
+      { word: "It's been raining all day.", ipa: "/ɪts bɪn ˈreɪnɪŋ ɔːl ˈdeɪ/", ko: "하루 종일 비가 오고 있다" },
+      { word: "How long have you been here?", ipa: "/haʊ ˈlɔːŋ həv jə bɪn ˈhɪr/", ko: "여기 온 지 얼마나 됐어?" },
+      { word: "Have you been crying?", ipa: "/həv jə bɪn ˈkraɪɪŋ/", ko: "울었어?" },
+      { word: "It's been ages!", ipa: "/ɪts bɪn ˈeɪdʒɪz/", ko: "진짜 오랜만이다!" },
+      { word: "We've been working hard.", ipa: "/wiːv bɪn ˈwɜːrkɪŋ ˈhɑːrd/", ko: "우리는 열심히 일하고 있다" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
