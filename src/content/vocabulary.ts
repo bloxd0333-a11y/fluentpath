@@ -6276,5 +6276,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "contribute to + 명사/-ing. 강세는 둘째 음절 TRI.",
     usage: "좋은 일(기여)과 나쁜 일(원인의 일부) 모두에 씁니다. 명사 contribution.",
   },
+  {
+    id: "trend", word: "trend", ko: "추세, 경향, 유행", ipa: "/trend/", pos: "noun", level: "B2",
+    examples: [
+      { en: "There is a growing trend towards working from home.", ko: "재택근무를 향한 추세가 커지고 있다." },
+      { en: "Experts expect this trend to continue.", ko: "전문가들은 이 추세가 계속될 것으로 예상한다." },
+    ],
+    synonyms: ["tendency", "movement"], antonyms: [], collocations: ["a growing trend", "a trend towards", "the latest trends"],
+    mistake: "a trend towards / in + 명사 (a trend to ✗ 보다 towards가 자연스러움).",
+    usage: "사회·경제의 변화 방향 또는 패션의 유행. 형용사 trendy = 유행하는.",
+  },
+  {
+    id: "forecast", word: "forecast", ko: "예측(하다), 예보", ipa: "/ˈfɔːkɑːst/", pos: "noun / verb", level: "B2",
+    examples: [
+      { en: "The weather forecast says it will rain tomorrow.", ko: "일기 예보에 따르면 내일 비가 온다." },
+      { en: "Economists forecast slow growth next year.", ko: "경제학자들은 내년에 성장이 둔화될 것으로 예측한다." },
+    ],
+    synonyms: ["prediction", "predict"], antonyms: [], collocations: ["weather forecast", "sales forecast", "forecast growth"],
+    mistake: "과거형도 forecast (forecasted도 쓰지만 forecast가 일반적).",
+    usage: "자료에 근거한 전문적 예측. 일상적 추측은 guess.",
+  },
+  {
+    id: "inevitable", word: "inevitable", ko: "불가피한, 피할 수 없는", ipa: "/ɪnˈevɪtəbl/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "Some job losses are inevitable.", ko: "일부 일자리 감소는 불가피하다." },
+      { en: "It was inevitable that prices would rise.", ko: "가격이 오르는 것은 피할 수 없었다." },
+    ],
+    synonyms: ["unavoidable", "certain"], antonyms: ["avoidable", "unlikely"], collocations: ["almost inevitable", "the inevitable result", "it is inevitable that"],
+    mistake: "강세는 둘째 음절 NEV: [이네비터블].",
+    usage: "부사 inevitably = 필연적으로.",
+  },
+  {
+    id: "emerge", word: "emerge", ko: "나타나다, 생겨나다", ipa: "/ɪˈmɜːdʒ/", pos: "verb", level: "B2",
+    examples: [
+      { en: "New jobs will emerge as technology changes.", ko: "기술이 변하면서 새로운 일자리가 생겨날 것이다." },
+      { en: "It later emerged that he had lied.", ko: "나중에 그가 거짓말을 했다는 사실이 드러났다." },
+    ],
+    synonyms: ["appear", "arise", "develop"], antonyms: ["disappear", "vanish"], collocations: ["emerge from", "new trends emerge", "it emerged that"],
+    mistake: "emergency(비상)와 혼동하지 마세요.",
+    usage: "형용사 emerging = 신흥의 (emerging markets).",
+  },
+  {
+    id: "foresee", word: "foresee", ko: "예견하다", ipa: "/fɔːˈsiː/", pos: "verb", level: "B2",
+    examples: [
+      { en: "Nobody could have foreseen the pandemic.", ko: "아무도 그 팬데믹을 예견할 수 없었을 것이다." },
+      { en: "I don't foresee any problems.", ko: "문제가 생길 것 같지 않다." },
+    ],
+    synonyms: ["predict", "anticipate"], antonyms: [], collocations: ["foresee problems", "in the foreseeable future"],
+    mistake: "foresee – foresaw – foreseen.",
+    usage: "in the foreseeable future = 가까운 장래에.",
+  },
+  {
+    id: "long-term", word: "long-term", ko: "장기적인", ipa: "/ˌlɒŋ ˈtɜːm/", pos: "adjective", level: "B2",
+    examples: [
+      { en: "We need a long-term solution, not a quick fix.", ko: "임시방편이 아니라 장기적인 해결책이 필요하다." },
+      { en: "In the long term, the plan will save money.", ko: "장기적으로 그 계획은 돈을 절약해 줄 것이다." },
+    ],
+    synonyms: ["lasting", "permanent"], antonyms: ["short-term"], collocations: ["long-term effects", "long-term plan", "in the long term"],
+    mistake: "명사 앞에서는 하이픈: a long-term plan. 부사구는 in the long term.",
+    usage: "short-term(단기적인)과 짝.",
+  },
+  {
+    id: "automation", word: "automation", ko: "자동화", ipa: "/ˌɔːtəˈmeɪʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Automation has replaced many factory jobs.", ko: "자동화는 많은 공장 일자리를 대체했다." },
+      { en: "Some tasks are easy to automate.", ko: "어떤 업무는 자동화하기 쉽다." },
+    ],
+    synonyms: ["mechanisation"], antonyms: ["manual work"], collocations: ["office automation", "the rise of automation"],
+    mistake: "동사 automate, 형용사 automatic / automated.",
+    usage: "기계·컴퓨터가 사람의 일을 대신하는 것.",
+  },
+  {
+    id: "artificial-intelligence", word: "artificial intelligence (AI)", ko: "인공지능", ipa: "/ˌɑːtɪˌfɪʃl ɪnˈtelɪdʒəns/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Artificial intelligence is changing the way we work.", ko: "인공지능은 우리가 일하는 방식을 바꾸고 있다." },
+      { en: "Many apps now use AI to recommend content.", ko: "이제 많은 앱이 AI로 콘텐츠를 추천한다." },
+    ],
+    synonyms: ["AI", "machine intelligence"], antonyms: ["human intelligence"], collocations: ["AI tools", "advances in AI", "powered by AI"],
+    mistake: "AI는 [에이아이]로 읽습니다. 관사 없이 쓰는 경우가 많습니다.",
+    usage: "artificial = 인공의. artificial sweetener = 인공 감미료.",
+  },
+  {
+    id: "privacy", word: "privacy", ko: "사생활, 개인 정보 보호", ipa: "/ˈprɪvəsi/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Many people worry about their privacy online.", ko: "많은 사람들이 온라인 사생활을 걱정한다." },
+      { en: "Please respect my privacy.", ko: "제 사생활을 존중해 주세요." },
+    ],
+    synonyms: ["confidentiality"], antonyms: ["publicity", "exposure"], collocations: ["invasion of privacy", "privacy settings", "data privacy"],
+    mistake: "영국 [프리버시], 미국 [프라이버시] 모두 가능.",
+    usage: "형용사 private = 사적인.",
+  },
+  {
+    id: "surveillance", word: "surveillance", ko: "감시", ipa: "/sɜːˈveɪləns/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The city has increased surveillance with more cameras.", ko: "그 도시는 카메라를 늘려 감시를 강화했다." },
+      { en: "The suspect was under surveillance for weeks.", ko: "용의자는 몇 주 동안 감시를 받았다." },
+    ],
+    synonyms: ["monitoring", "observation"], antonyms: ["privacy"], collocations: ["under surveillance", "surveillance cameras", "mass surveillance"],
+    mistake: "철자 주의: surveillance (l 두 개). 강세는 VEIL.",
+    usage: "범죄 예방이나 정부·기업의 감시.",
+  },
+  {
+    id: "digital-divide", word: "digital divide", ko: "정보 격차", ipa: "/ˌdɪdʒɪtl dɪˈvaɪd/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The digital divide makes it harder for some students to study online.", ko: "정보 격차 때문에 일부 학생들은 온라인 공부가 더 어렵다." },
+      { en: "We need to close the digital divide between young and old.", ko: "젊은 세대와 노년층 사이의 정보 격차를 줄여야 한다." },
+    ],
+    synonyms: ["technology gap"], antonyms: [], collocations: ["bridge the digital divide", "close the digital divide"],
+    mistake: "divide는 여기서 명사(격차, 분열).",
+    usage: "기술에 접근할 수 있는 사람과 없는 사람 사이의 차이.",
+  },
+  {
+    id: "innovation", word: "innovation", ko: "혁신", ipa: "/ˌɪnəˈveɪʃn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The company is famous for innovation.", ko: "그 회사는 혁신으로 유명하다." },
+      { en: "Recent innovations in medicine have saved many lives.", ko: "최근 의학의 혁신은 많은 생명을 구했다." },
+    ],
+    synonyms: ["invention", "new idea"], antonyms: ["tradition"], collocations: ["technological innovation", "encourage innovation"],
+    mistake: "동사 innovate, 형용사 innovative.",
+    usage: "새로운 방법·아이디어·제품의 도입.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

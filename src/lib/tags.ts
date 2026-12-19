@@ -65,6 +65,7 @@ const LABELS: Record<string, string> = {
   "pron:would-have-weak": "would have 약형",
   "pron:formal-rhythm": "격식체 리듬",
   "pron:pausing-linkers": "연결어 끊어 읽기",
+  "pron:will-have-contraction": "will have 축약",
   "grammar:demonstratives": "this·that·these·those",
   "grammar:how-much-many": "How much / How many",
   "grammar:ing-spelling": "-ing 철자 규칙",

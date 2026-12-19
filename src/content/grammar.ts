@@ -7919,6 +7919,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "추가는 in addition / furthermore / moreover, 결과는 therefore / consequently / as a result. 대부분 문장 앞 + 쉼표.",
     },
   },
+  {
+    id: "future-continuous-predictions",
+    level: "B2",
+    title: "Future continuous for predictions",
+    titleKo: "미래진행형 심화 (예측·추세·추측의 will be -ing)",
+    concept:
+      "B1에서 미래진행형(will be + -ing)을 '미래의 특정 시점에 진행 중인 동작'으로 배웠습니다. B2에서는 이 형태를 더 넓게 씁니다. 첫째, 미래 사회의 추세와 장기적인 변화를 예측할 때 씁니다: 'In twenty years, most people will be driving electric cars.' 이때 will drive보다 will be driving이 '그때가 되면 그런 생활이 일상적으로 이어지고 있을 것'이라는 느낌을 줍니다. 둘째, 지금 이 순간 다른 사람이 하고 있을 일을 추측할 때 씁니다: 'Don't call him now. He'll be having dinner.'(지금 저녁 먹고 있을 거야) 셋째, 계획하지 않았지만 일상적인 흐름에 따라 자연스럽게 일어날 일을 말할 때 씁니다: 'I'll be seeing Mina at work tomorrow, so I can give it to her.' 넷째, still과 함께 '그때도 여전히 ~하고 있을 것'을 말합니다. 미래를 주제로 한 에세이, 발표, 예측 보고서에서 아주 자주 쓰이는 형태입니다.",
+    structure: {
+      formulas: [
+        "주어 + will be + -ing (미래의 진행·추세)",
+        "주어 + will still be + -ing (여전히 ~하고 있을 것)",
+        "주어 + will / must be + -ing (지금 하고 있을 것이라는 추측)",
+        "주어 + may / might / could be + -ing (가능성 있는 미래)",
+      ],
+      parts: [
+        { label: "this time next year / in 20 years", ko: "미래의 특정 시점" },
+        { label: "will be -ing", ko: "그때 진행 중·일상화된 상태" },
+        { label: "will still be -ing", ko: "그때에도 계속되고 있을 것" },
+        { label: "he'll be -ing (now)", ko: "현재에 대한 추측" },
+      ],
+      wordOrder: "부사는 will과 be 사이에 둡니다: we will probably be living / we will still be using / we won't even be driving. probably는 부정문에서 won't 앞에: we probably won't be using cash.",
+    },
+    explanation: [
+      {
+        heading: "추세와 장기 예측",
+        body:
+          "미래 사회를 예측할 때 will + 동사원형은 한 번의 사건이나 단순한 사실을, will be + -ing는 그 시점에 계속되고 있는 생활 방식이나 추세를 말합니다. 'By 2050, more people will be living in cities than ever before.' 'In ten years, we'll probably be paying for everything with our phones.' 이렇게 말하면 듣는 사람은 그 시점의 모습을 하나의 장면처럼 상상하게 됩니다. 확신의 정도는 부사와 조동사로 조절합니다: will definitely be, will probably be, may well be, might be, probably won't be. 예측 보고서나 에세이에서는 확신이 없는 내용을 단정하지 않도록 이런 표현을 함께 쓰는 것이 중요합니다.",
+      },
+      {
+        heading: "현재에 대한 추측",
+        body:
+          "미래진행형은 '지금 이 순간 다른 사람이 하고 있을 일'을 추측할 때도 씁니다. 형태는 미래지만 뜻은 현재입니다. 'It's 7 o'clock. Dad will be cooking dinner now.'(지금쯤 아빠가 저녁을 하고 계실 거야) 'Don't phone Jisoo – she'll be sleeping. It's 3 a.m. in London.' 이 용법은 must be -ing와 비슷하지만, will be -ing는 상대방의 일정이나 습관을 알고 있어서 꽤 확신할 때 자연스럽습니다. 한국어의 '~하고 있을 거야'에 정확히 해당하므로, '지금쯤'이라는 말과 함께 쓰는 연습을 하면 금방 익숙해집니다.",
+      },
+      {
+        heading: "자연스러운 흐름 vs 의지",
+        body:
+          "'I'll see Mina tomorrow.'는 '내가 만나겠다'는 의지나 결정처럼 들릴 수 있습니다. 반면 'I'll be seeing Mina tomorrow.'는 '어차피 내일 만나게 될 것(같은 회사에 다니니까)'이라는 뜻으로, 특별한 결정 없이 자연스럽게 일어날 일을 말합니다. 그래서 상대에게 부탁을 들어줄 때 부담 없이 쓸 수 있습니다: 'I'll be passing the post office anyway, so I can post it for you.' 공항이나 기내 안내 방송에서도 같은 이유로 자주 들립니다: 'We'll be landing in about twenty minutes.' 정해진 흐름에 따라 일어날 일이라는 느낌을 주기 때문입니다.",
+      },
+      {
+        heading: "will still be -ing와 미래완료와의 비교",
+        body:
+          "still을 넣으면 '그때에도 여전히 진행 중일 것'을 강조합니다: 'In 2040, I'll still be paying off my mortgage.' 'Will people still be reading paper books in fifty years?' 이것은 같은 단원에서 배울 미래완료(will have + p.p.)와 대조됩니다. 미래완료는 그 시점까지 '이미 끝났을 것'을 말합니다: 'By 2040, I'll have paid off my mortgage.'(2040년쯤이면 다 갚았을 것이다) 두 문장의 차이는 동작이 그 시점에 계속되는가, 이미 끝났는가입니다. 예측 보고서를 쓸 때는 두 형태를 섞어 쓰면 훨씬 풍부한 그림을 보여 줄 수 있습니다.",
+      },
+    ],
+    examples: [
+      { en: "In twenty years, most people will be working from home at least part of the week.", ko: "20년 후에는 대부분의 사람들이 적어도 일주일의 일부는 재택근무를 하고 있을 것이다.", note: "장기 추세" },
+      { en: "We probably won't be using cash at all by then.", ko: "그때쯤이면 우리는 아마 현금을 전혀 쓰지 않고 있을 것이다.", note: "probably won't be -ing" },
+      { en: "Don't call her now – she'll be putting the kids to bed.", ko: "지금 전화하지 마. 애들 재우고 있을 거야.", note: "현재에 대한 추측" },
+      { en: "I'll be passing the bank anyway, so I can pay it in for you.", ko: "어차피 은행 앞을 지나갈 거니까 내가 대신 입금해 줄게.", note: "자연스러운 흐름" },
+      { en: "Will people still be watching TV in 2050?", ko: "2050년에도 사람들이 여전히 TV를 보고 있을까?", note: "still" },
+      { en: "Ladies and gentlemen, we'll be landing in about twenty minutes.", ko: "승객 여러분, 약 20분 후에 착륙하겠습니다.", note: "정해진 흐름 (안내 방송)" },
+    ],
+    mistakes: [
+      { wrong: "In the future, people will living on Mars.", right: "In the future, people will be living on Mars.", why: "미래진행형은 will + be + -ing. be를 빠뜨리지 마세요." },
+      { wrong: "We will be probably using robots.", right: "We will probably be using robots.", why: "probably는 will과 be 사이에 둡니다." },
+      { wrong: "Don't call him. He is sleeping, I guess, now maybe.", right: "Don't call him – he'll be sleeping now.", why: "현재에 대한 확신 있는 추측은 will be -ing로 간단히." },
+      { wrong: "By 2040, I'll be finishing paying my loan.", right: "By 2040, I'll have paid off my loan.", why: "그 시점까지 '이미 끝난' 일은 미래완료로 씁니다." },
+    ],
+    comparison: {
+      title: "will do vs will be doing",
+      headers: ["will + 원형", "will be + -ing"],
+      rows: [
+        { a: "한 번의 사건·결정: I'll call you tonight.", b: "그 시점 진행 중: I'll be driving at 8, so text me." },
+        { a: "의지: I'll see him tomorrow (and tell him).", b: "자연스러운 흐름: I'll be seeing him tomorrow anyway." },
+        { a: "단순 예측: Robots will replace some jobs.", b: "일상화된 모습: Robots will be doing many jobs." },
+        { a: "미래의 사실", b: "현재 추측: He'll be having lunch now." },
+      ],
+      summary: "그 시점의 '장면'이나 계속되는 상태, 또는 '지금쯤 ~하고 있을 것'에는 will be -ing.",
+    },
+  },
+  {
+    id: "future-perfect",
+    level: "B2",
+    title: "Future perfect",
+    titleKo: "미래완료 (will have + p.p., will have been -ing)",
+    concept:
+      "미래완료(will have + 과거분사)는 미래의 어느 시점을 기준으로, 그때까지 이미 끝나 있을 일을 말합니다. 'By 2030, the new airport will have opened.'(2030년쯤이면 새 공항이 이미 문을 열었을 것이다) 핵심은 기준 시점입니다. 그래서 미래완료는 거의 항상 by + 시점(by Friday, by the end of the year, by 2050) 또는 by the time + 현재시제 절과 함께 쓰입니다. 미래완료진행형(will have been + -ing)은 그 시점까지 어떤 일이 얼마나 오래 계속되어 왔을지를 강조합니다: 'Next June, I'll have been working here for ten years.' 현재완료가 '지금까지'를 기준으로 한다면, 미래완료는 '미래의 그때까지'를 기준으로 합니다. 목표, 마감, 장기 계획, 미래 예측을 말할 때 B2 수준에서 꼭 필요한 시제입니다.",
+    structure: {
+      formulas: [
+        "주어 + will have + p.p. + by + 시점",
+        "By the time + 주어 + 현재시제, 주어 + will have + p.p.",
+        "주어 + will have been + -ing + for + 기간 (+ by / next …)",
+        "부정: 주어 + won't have + p.p. / 의문: Will + 주어 + have + p.p.?",
+      ],
+      parts: [
+        { label: "by + 시점", ko: "~까지는 (그 이전에 끝남)" },
+        { label: "by the time + 현재시제", ko: "~할 때쯤이면 (will 쓰지 않음)" },
+        { label: "will have + p.p.", ko: "~했을 것이다 (완료)" },
+        { label: "will have been -ing", ko: "~해 오고 있을 것이다 (기간 강조)" },
+      ],
+      wordOrder: "by the time 절에는 will을 쓰지 않습니다: By the time you arrive ✓ (By the time you will arrive ✗). 부사는 will과 have 사이: will probably have finished, will already have left.",
+    },
+    explanation: [
+      {
+        heading: "by + 시점: 그때까지 끝나 있을 일",
+        body:
+          "'I'll finish the report on Friday.'는 금요일에 끝낸다는 뜻이지만, 'I'll have finished the report by Friday.'는 금요일 또는 그 전에 이미 끝나 있을 것이라는 뜻입니다. by는 '~까지(는)'로 마감을 나타내고, until은 '~까지 계속'을 나타내므로 미래완료와는 by를 씁니다. 'By the end of this year, I'll have saved enough money for a car.' 'Scientists say that by 2050, many glaciers will have disappeared.' 이처럼 목표, 마감, 장기적인 예측에서 미래완료가 자주 쓰입니다. 부정형 won't have + p.p.는 '그때까지 아직 끝나지 않았을 것'이라는 뜻입니다: 'I won't have finished by six.'",
+      },
+      {
+        heading: "by the time + 현재시제",
+        body:
+          "'~할 때쯤이면'이라고 말할 때 by the time을 씁니다. 시간 부사절이므로 미래의 일이라도 현재시제를 씁니다. 'By the time you get home, I'll have cooked dinner.'(네가 집에 올 때쯤이면 저녁을 다 해 놓았을 거야) 'By the time the film starts, we'll have missed the trailers.' 한국어 화자가 가장 자주 하는 실수는 by the time 뒤에 will을 넣는 것입니다. 'By the time you will arrive' ✗ when, before, after, until, as soon as와 마찬가지로 시간 접속사 뒤에서는 현재시제가 미래를 대신한다는 규칙을 기억하세요.",
+      },
+      {
+        heading: "미래완료진행형: 기간 강조",
+        body:
+          "미래완료진행형(will have been + -ing)은 미래의 어느 시점까지 어떤 일이 얼마나 오래 계속되어 왔을지를 말합니다. 'In September, we'll have been living in this flat for five years.' 'By the time the plane lands, we'll have been travelling for almost 24 hours.' 기간을 나타내는 for + 기간과 함께 쓰는 것이 보통이며, 피곤함이나 지루함처럼 그 기간의 결과를 강조할 때 자주 쓰입니다. 단, know, own, believe 같은 상태 동사는 진행형으로 쓰지 않으므로 미래완료를 씁니다: 'Next year, I'll have known her for twenty years.'",
+      },
+      {
+        heading: "미래완료로 하는 추측",
+        body:
+          "미래완료는 과거에 이미 일어났을 것이라는 추측에도 쓰입니다. 'It's eight o'clock. The guests will have arrived by now.'(손님들이 이제쯤 도착했을 거야) 'Don't worry, she'll have seen your message.' 이것은 미래진행형의 '지금쯤 ~하고 있을 거야'와 짝을 이룹니다. will be -ing는 지금 진행 중인 일에 대한 추측, will have + p.p.는 이미 끝났을 일에 대한 추측입니다. 또 must have + p.p.(~했음이 틀림없다)와 비슷하지만, will have + p.p.는 일정이나 습관을 근거로 한 자신감 있는 추측이라는 느낌이 강합니다.",
+      },
+    ],
+    examples: [
+      { en: "By 2030, the new metro line will have opened.", ko: "2030년까지는 새 지하철 노선이 개통되었을 것이다.", note: "by + 시점" },
+      { en: "By the time you get here, we'll have finished eating.", ko: "네가 여기 도착할 때쯤이면 우리는 식사를 다 마쳤을 거야.", note: "by the time + 현재시제" },
+      { en: "I won't have finished the report by Friday.", ko: "금요일까지 보고서를 다 끝내지 못할 거야.", note: "부정형" },
+      { en: "Next month, I'll have been working here for ten years.", ko: "다음 달이면 여기서 일한 지 10년이 된다.", note: "미래완료진행형" },
+      { en: "By the end of the course, you will have learned over 2,000 words.", ko: "과정이 끝날 때쯤이면 2,000개가 넘는 단어를 배웠을 것이다.", note: "목표" },
+      { en: "It's nine o'clock – the shops will have closed by now.", ko: "9시야. 지금쯤이면 가게들이 문을 닫았을 거야.", note: "과거에 대한 추측" },
+    ],
+    mistakes: [
+      { wrong: "By the time you will arrive, I'll have left.", right: "By the time you arrive, I'll have left.", why: "시간 부사절(by the time)에서는 미래 대신 현재시제를 씁니다." },
+      { wrong: "I'll have finished it until Friday.", right: "I'll have finished it by Friday.", why: "마감(~까지는)은 by. until은 계속을 나타냅니다." },
+      { wrong: "By next year, I will finish my degree.", right: "By next year, I will have finished my degree.", why: "by + 시점으로 '그때까지 끝나 있을 것'을 말할 때는 미래완료." },
+      { wrong: "In June, I'll have been knowing him for ten years.", right: "In June, I'll have known him for ten years.", why: "know는 상태 동사라서 진행형으로 쓰지 않습니다." },
+    ],
+    comparison: {
+      title: "미래진행형 vs 미래완료",
+      headers: ["will be + -ing", "will have + p.p."],
+      rows: [
+        { a: "그 시점에 진행 중", b: "그 시점까지 이미 끝남" },
+        { a: "At 9 p.m., I'll be watching the match.", b: "By 9 p.m., the match will have finished." },
+        { a: "In 2040, I'll still be paying my mortgage.", b: "By 2040, I'll have paid off my mortgage." },
+        { a: "지금 추측: He'll be working now.", b: "지금 추측: He'll have left by now." },
+      ],
+      summary: "그때 '하는 중'이면 will be -ing, 그때까지 '다 한 상태'면 will have + p.p. (by와 함께).",
+    },
+  },
+  {
+    id: "be-about-to-due-to",
+    level: "B2",
+    title: "be about to, be due to",
+    titleKo: "가까운 미래와 예정 (be about to, be due to, be on the point of, be to)",
+    concept:
+      "will과 be going to 외에도 영어에는 미래를 더 정확하게 표현하는 구조가 있습니다. be about to + 동사원형은 '막 ~하려는 참이다'라는 뜻으로, 바로 몇 초나 몇 분 뒤에 일어날 일을 말합니다: 'Hurry up – the train is about to leave!' be due to + 동사원형은 '~할 예정이다'라는 뜻으로, 시간표나 일정으로 정해진 일을 말합니다: 'The new museum is due to open next spring.' be on the point of / on the verge of + -ing는 '막 ~하기 직전이다'로 about to보다 극적이고 격식 있는 느낌입니다. 마지막으로 be to + 동사원형은 공식적인 계획이나 지시를 나타내며 뉴스 헤드라인과 공지문에서 자주 보입니다: 'The president is to visit Japan next week.' 이 표현들을 알면 뉴스, 공지, 일정 안내를 정확하게 이해하고, 자신의 말과 글도 더 정밀하게 만들 수 있습니다.",
+    structure: {
+      formulas: [
+        "주어 + be about to + 동사원형 (막 ~하려는 참)",
+        "주어 + be due to + 동사원형 / be due + 시간 (예정)",
+        "주어 + be on the point of / on the verge of + -ing (직전)",
+        "주어 + be to + 동사원형 (공식 계획, 뉴스)",
+      ],
+      parts: [
+        { label: "be about to", ko: "아주 가까운 미래 (시간 표현과 함께 쓰지 않음)" },
+        { label: "be due to / be due at", ko: "일정·시간표상 예정" },
+        { label: "on the point of / verge of", ko: "~하기 직전 (극적인 순간)" },
+        { label: "be to", ko: "공식 발표된 계획 (격식)" },
+      ],
+      wordOrder: "과거형으로 쓰면 '~하려던 참이었는데(실제로는 일어나지 않음)'의 뜻이 됩니다: I was about to call you when you rang. / The plane was due to land at 6, but it was delayed.",
+    },
+    explanation: [
+      {
+        heading: "be about to: 막 ~하려는 참",
+        body:
+          "be about to는 아주 가까운 미래, 보통 몇 초나 몇 분 안에 일어날 일을 말합니다. 'Quick, turn on the TV – the match is about to start!' 'I'm about to go into a meeting. Can I call you back?' 이미 아주 가깝다는 뜻을 담고 있으므로 soon이나 tomorrow 같은 시간 표현과 함께 쓰지 않습니다: 'The shop is about to close tomorrow.' ✗ just를 넣으면 더 임박한 느낌이 됩니다: 'I was just about to say the same thing!' 과거형 was about to는 '막 ~하려던 참이었다'는 뜻으로, 그 순간 다른 일이 끼어들었을 때 자주 씁니다: 'I was about to leave when it started to rain.'",
+      },
+      {
+        heading: "be due to: 일정상 예정",
+        body:
+          "be due to + 동사원형은 시간표, 계약, 공식 일정 등으로 정해진 일을 말합니다. 'The train is due to arrive at 10:45.' 'The report is due to be published next month.' 동사 없이 be due + 시간 표현만 쓸 수도 있습니다: 'The next bus is due in five minutes.' 'My essay is due on Friday.'(에세이 마감이 금요일이다) 'The baby is due in March.'(출산 예정일이 3월이다) 앞 단원에서 배운 due to + 명사(~때문에)와는 전혀 다른 용법이므로 문맥으로 구별합니다: 'The delay was due to snow.'(원인) vs 'The flight is due to land at six.'(예정)",
+      },
+      {
+        heading: "be on the point of / on the verge of + -ing",
+        body:
+          "이 표현들은 '막 ~하기 직전'이라는 뜻으로, be about to보다 극적이고 격식 있는 느낌을 줍니다. 뒤에는 동명사(-ing)나 명사가 옵니다: 'She was on the point of giving up when she finally got a job offer.' 'The company is on the verge of collapse.' 'Scientists are on the verge of a breakthrough.' 특히 on the verge of는 tears(눈물), collapse(붕괴), extinction(멸종), success(성공) 같은 명사와 잘 어울립니다: 'Many species are on the verge of extinction.' to + 동사원형을 쓰지 않는다는 점에 주의하세요: 'on the point of to leave' ✗.",
+      },
+      {
+        heading: "be to: 공식 계획과 뉴스",
+        body:
+          "be to + 동사원형은 공식적으로 발표된 계획이나 결정을 말하며, 뉴스와 공지문에서 자주 보입니다. 'The Prime Minister is to visit Seoul next week.' 'Two hundred jobs are to be cut.' 헤드라인에서는 be동사를 생략하고 to만 쓰기도 합니다: 'PRESIDENT TO VISIT JAPAN'. 또 규칙이나 지시를 나타낼 때도 씁니다: 'All students are to wear their ID cards.'(모든 학생은 학생증을 착용해야 한다) 'You are not to leave this room.' 일상 대화에서는 거의 쓰지 않으므로, 읽기와 듣기에서 의미를 정확히 이해하는 것이 우선입니다.",
+      },
+    ],
+    examples: [
+      { en: "Hurry up! The film is about to start.", ko: "서둘러! 영화가 곧 시작해.", note: "be about to" },
+      { en: "I was just about to call you when you rang.", ko: "막 너한테 전화하려던 참인데 네가 전화했어.", note: "was about to" },
+      { en: "The new stadium is due to open next spring.", ko: "새 경기장은 내년 봄에 개장할 예정이다.", note: "be due to" },
+      { en: "The next train is due in ten minutes.", ko: "다음 기차는 10분 후에 도착 예정이다.", note: "be due + 시간" },
+      { en: "Many species are on the verge of extinction.", ko: "많은 종이 멸종 직전에 있다.", note: "on the verge of + 명사" },
+      { en: "The president is to visit three countries next month.", ko: "대통령은 다음 달 세 나라를 방문할 예정이다.", note: "be to (뉴스)" },
+    ],
+    mistakes: [
+      { wrong: "The shop is about to close tomorrow.", right: "The shop is going to close tomorrow. / The shop is about to close.", why: "be about to는 이미 아주 가까운 미래이므로 tomorrow 같은 시간 표현과 쓰지 않습니다." },
+      { wrong: "The train is due arriving at six.", right: "The train is due to arrive at six. / The train is due at six.", why: "be due to + 동사원형, 또는 be due + 시간." },
+      { wrong: "She was on the point to leave.", right: "She was on the point of leaving.", why: "on the point of + -ing." },
+      { wrong: "I'm about to finishing.", right: "I'm about to finish.", why: "about to의 to는 부정사이므로 동사원형." },
+    ],
+    comparison: {
+      title: "가까운 미래 표현 비교",
+      headers: ["표현", "느낌과 쓰임"],
+      rows: [
+        { a: "be about to + 원형", b: "몇 초·몇 분 뒤, 일상 대화" },
+        { a: "be due to + 원형 / be due at", b: "시간표·마감·공식 일정" },
+        { a: "be on the point / verge of + -ing", b: "극적인 직전 상황, 격식" },
+        { a: "be to + 원형", b: "공식 계획·지시, 뉴스" },
+      ],
+      summary: "곧 = about to, 일정 = due to, 직전 = on the verge of, 공식 발표 = be to.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));

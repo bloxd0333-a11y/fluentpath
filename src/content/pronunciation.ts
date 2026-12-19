@@ -1729,6 +1729,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "so as not to", ipa: "/səʊ əz ˈnɒt tə/", ko: "~하지 않기 위해" },
     ],
   },
+  {
+    id: "will-have-contraction",
+    level: "B2",
+    title: "Contracted 'will have'",
+    titleKo: "will have 축약 ([윌러브], I'll have → [아일러브])",
+    sounds: [
+      { symbol: "/əv/", label: "have의 약형 [어브]: will have → /wɪl əv/" },
+      { symbol: "/aɪl əv/", label: "I'll have [아일러브]" },
+      { symbol: "/ˈwəʊnt əv/", label: "won't have [워운터브]" },
+      { symbol: "/l/", label: "어두운 L: 혀끝을 윗잇몸에 대고 혀 뒤쪽을 낮춤" },
+    ],
+    mouth:
+      "미래완료 will have + p.p.에서 have는 거의 항상 약형 /əv/로 발음됩니다. 입을 거의 벌리지 않고 [어]를 짧게 낸 뒤, 윗니를 아랫입술에 살짝 대고 /v/를 냅니다. 앞 단어의 끝 /l/이나 /t/와 이어져서 will have는 [윌러브], I'll have는 [아일러브], won't have는 [워운터브]처럼 들립니다. 주어 + will도 축약되어 I'll /aɪl/, we'll /wiːl/, they'll /ðeɪl/이 됩니다. 이때 /l/은 어두운 L로, 혀끝은 윗잇몸에 대고 혀 뒤쪽을 낮추어 [을]처럼 둔탁하게 냅니다.",
+    voicing: "/v/는 유성음이므로 성대가 울려야 합니다. 뒤에 자음으로 시작하는 과거분사가 오면 /v/가 아주 약해집니다: will have finished → [윌러피니쉬트]. 미래진행형 will be도 약해져서 I'll be → [알비], we'll be → [윌비]처럼 들립니다.",
+    koreanDifficulty:
+      "한국어 화자는 will have를 [윌 해브]처럼 두 단어로 또박또박 발음하는 경우가 많아서, 문장의 리듬이 깨지고 듣기에서도 축약형을 알아듣지 못합니다. 특히 [아일러브]를 들으면 I love로 착각하기 쉽습니다. 또 어두운 L을 [ㄹ]로만 처리해서 I'll이 [아이]처럼 들리거나, we'll이 we와 구별되지 않는 문제도 있습니다. 문장 속에서 강세는 과거분사(FINished, LEFT)에 두고, will have는 짧게 붙여서 지나가는 연습이 필요합니다.",
+    stress: "강세는 과거분사와 시간 표현에: by FRIday I'll have FINished. 부정 won't에는 강세: I WON'T have FINished. 미래진행형에서는 -ing 동사에: this time next YEAR we'll be LIVing in SPAIN.",
+    linking: "I'll_have → [아일러브], we'll_have_left → [윌러브레프트], will_have_been → [윌러빈], won't_have → [워운터브]. by_the_time → [바이더타임].",
+    intonation: "by + 시점이 문장 앞에 오면 그 부분을 살짝 올린 뒤(By the end of the year ↗) 주절에서 내립니다(I'll have saved enough ↘). 확신이 없는 예측은 끝을 살짝 올리거나 probably를 길게 늘입니다.",
+    examples: [
+      { word: "I'll have finished", ipa: "/aɪl əv ˈfɪnɪʃt/", ko: "다 끝냈을 것이다" },
+      { word: "will have left", ipa: "/wɪl əv ˈleft/", ko: "떠났을 것이다" },
+      { word: "won't have arrived", ipa: "/ˈwəʊnt əv əˈraɪvd/", ko: "도착하지 않았을 것이다" },
+      { word: "we'll have been living", ipa: "/wiːl əv bɪn ˈlɪvɪŋ/", ko: "살아 왔을 것이다" },
+      { word: "they'll have gone", ipa: "/ðeɪl əv ˈɡɒn/", ko: "가 버렸을 것이다" },
+      { word: "I'll be working", ipa: "/aɪl bi ˈwɜːkɪŋ/", ko: "일하고 있을 것이다" },
+      { word: "we'll be living", ipa: "/wiːl bi ˈlɪvɪŋ/", ko: "살고 있을 것이다" },
+      { word: "by the time", ipa: "/baɪ ðə ˈtaɪm/", ko: "~할 때쯤이면" },
+      { word: "about to", ipa: "/əˈbaʊt tə/", ko: "막 ~하려는" },
+      { word: "due to", ipa: "/ˈdjuː tə/", ko: "~할 예정인" },
+      { word: "automation", ipa: "/ˌɔːtəˈmeɪʃn/", ko: "자동화" },
+      { word: "inevitable", ipa: "/ɪnˈevɪtəbl/", ko: "불가피한" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));
