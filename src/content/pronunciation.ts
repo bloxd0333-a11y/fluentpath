@@ -1831,6 +1831,40 @@ export const pronunciationTopics: PronunciationTopic[] = [
       { word: "statistics", ipa: "/stəˈtɪstɪks/", ko: "통계" },
     ],
   },
+  {
+    id: "phrasal-noun-stress",
+    level: "B2",
+    title: "Phrasal verb stress at work",
+    titleKo: "구동사 명사 강세 (set UP ↔ SETup)",
+    sounds: [
+      { symbol: "/ˌset ˈʌp/", label: "동사 set UP: 불변화사에 강세" },
+      { symbol: "/ˈsetʌp/", label: "명사 SETup: 첫 부분에 강세" },
+      { symbol: "/ˈbreɪkdaʊn/", label: "명사 BREAKdown" },
+      { symbol: "/ˈfɒləʊ ʌp/", label: "명사·형용사 FOLLow-up" },
+    ],
+    mouth:
+      "같은 구동사라도 동사로 쓰일 때와 명사로 쓰일 때 강세 위치가 다릅니다. 동사로 쓰일 때는 불변화사(up, down, out, off)를 길고 높게 말합니다: 'We need to set UP a meeting.' 명사로 쓰일 때는 첫 부분(동사 부분)을 길고 높게 말하고, 불변화사는 짧고 약하게 말합니다: 'The SETup took an hour.' 강세 음절에서는 입을 크게 벌리고 모음을 분명하게 냅니다: BREAK [브레이크]를 크게, down [다운]은 작게. 회의에서 'follow-up'을 명사로 말할 때 [팔로우업]의 FOL에 힘을 주는 연습을 하세요.",
+    voicing: "동사형은 불변화사의 모음이 강형으로 나옵니다: up /ʌp/, out /aʊt/, off /ɒf/. 명사형에서는 불변화사의 모음도 대부분 그대로지만 짧고 낮게 발음됩니다. 자음 + 모음 연결: set_up [세럽], check_in [체킨], take_over [테이코우버].",
+    koreanDifficulty:
+      "한국어에는 단어 강세가 없기 때문에, 한국어 화자는 setup과 set up을 똑같이 [셋업]으로 발음하는 경우가 많습니다. 그러면 듣는 사람은 'We need a new setup'(새로운 설정·구성)과 'We need to set up'(설치해야 한다)을 강세로 구별할 수 없어 문맥에만 의존하게 됩니다. 또 회의 중에 'Let's follow UP'과 'a FOLLow-up'을 바꿔 말하면 어색하게 들립니다. 동사인지 명사인지 먼저 판단하고, 강세 위치를 정하는 습관을 들이세요.",
+    stress: "동사: break DOWN, set UP, take OVER, turn OUT, cut BACK, check IN, work OUT. 명사: BREAKdown, SETup, TAKEover, TURNout, CUTback, CHECK-in, WORKout. 불변화사가 앞에 오는 명사도 첫 부분: OUTcome, INput, OUTbreak, OUTlook.",
+    linking: "동사형은 앞 단어와 불변화사가 이어집니다: set_it_up [세리럽], call_it_off [콜리로프]. 명사형은 하나의 단어처럼: breakdown [브레익다운], turnout [턴아웃].",
+    intonation: "회의에서 새 정보인 명사(a setback, the outcome)에 문장의 핵심 강세가 옵니다: We've had a SETback ↘. 동사구는 문장 끝 불변화사에서 음높이가 내려갑니다: The meeting's been called OFF ↘.",
+    examples: [
+      { word: "set up (v) / setup (n)", ipa: "/ˌset ˈʌp/ · /ˈsetʌp/", ko: "설치하다 / 설정, 구성" },
+      { word: "break down (v) / breakdown (n)", ipa: "/ˌbreɪk ˈdaʊn/ · /ˈbreɪkdaʊn/", ko: "고장 나다 / 고장, 세부 내역" },
+      { word: "follow up (v) / follow-up (n)", ipa: "/ˌfɒləʊ ˈʌp/ · /ˈfɒləʊ ʌp/", ko: "후속 조치하다 / 후속 조치" },
+      { word: "take over (v) / takeover (n)", ipa: "/ˌteɪk ˈəʊvə(r)/ · /ˈteɪkəʊvə(r)/", ko: "인수하다 / 인수" },
+      { word: "turn out (v) / turnout (n)", ipa: "/ˌtɜːn ˈaʊt/ · /ˈtɜːnaʊt/", ko: "참석하다 / 참석자 수" },
+      { word: "cut back (v) / cutback (n)", ipa: "/ˌkʌt ˈbæk/ · /ˈkʌtbæk/", ko: "줄이다 / 삭감" },
+      { word: "set back (v) / setback (n)", ipa: "/ˌset ˈbæk/ · /ˈsetbæk/", ko: "지연시키다 / 차질" },
+      { word: "check in (v) / check-in (n)", ipa: "/ˌtʃek ˈɪn/ · /ˈtʃek ɪn/", ko: "체크인하다 / 체크인" },
+      { word: "outcome", ipa: "/ˈaʊtkʌm/", ko: "결과" },
+      { word: "input", ipa: "/ˈɪnpʊt/", ko: "의견, 투입" },
+      { word: "deliverable", ipa: "/dɪˈlɪvərəbl/", ko: "산출물" },
+      { word: "milestone", ipa: "/ˈmaɪlstəʊn/", ko: "중요한 단계" },
+    ],
+  },
 ];
 
 export const pronunciationById = Object.fromEntries(pronunciationTopics.map((p) => [p.id, p]));

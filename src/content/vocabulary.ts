@@ -6636,5 +6636,125 @@ export const vocabulary: VocabEntry[] = [
     mistake: "불가산 명사: a research ✗, researches ✗ → a piece of research, studies.",
     usage: "research on / into + 주제.",
   },
+  {
+    id: "carry-out", word: "carry out", ko: "실시하다, 수행하다", ipa: "/ˌkæri ˈaʊt/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "We carried out a survey of our customers.", ko: "우리는 고객 설문 조사를 실시했다." },
+      { en: "The tests were carried out in the lab.", ko: "실험은 연구실에서 수행되었다." },
+    ],
+    synonyms: ["conduct", "perform", "do"], antonyms: [], collocations: ["carry out a survey", "carry out research", "carry out a plan"],
+    mistake: "수동태에서도 out을 빠뜨리지 않습니다: was carried out.",
+    usage: "조사, 연구, 계획, 지시 등을 실행할 때. 격식 문서에도 OK.",
+  },
+  {
+    id: "draw-up", word: "draw up", ko: "(문서를) 작성하다", ipa: "/ˌdrɔː ˈʌp/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "Our lawyer will draw up the contract.", ko: "우리 변호사가 계약서를 작성할 것이다." },
+      { en: "Can you draw up a list of tasks?", ko: "업무 목록을 작성해 줄 수 있나요?" },
+    ],
+    synonyms: ["prepare", "write", "draft"], antonyms: [], collocations: ["draw up a contract", "draw up a plan", "draw up a list"],
+    mistake: "draw – drew – drawn: has been drawn up.",
+    usage: "계약서, 계획서, 목록 등 공식 문서를 준비할 때.",
+  },
+  {
+    id: "follow-up", word: "follow up", ko: "후속 조치하다; 후속 조치", ipa: "/ˌfɒləʊ ˈʌp/", pos: "phrasal verb / noun", level: "B2",
+    examples: [
+      { en: "I'll follow up with the client tomorrow.", ko: "내일 고객에게 후속 연락을 할게요." },
+      { en: "Please send a follow-up email.", ko: "후속 이메일을 보내 주세요." },
+    ],
+    synonyms: ["check on", "pursue"], antonyms: ["ignore"], collocations: ["follow up on", "follow up with someone", "a follow-up meeting"],
+    mistake: "동사는 띄어 쓰기(follow up), 명사·형용사는 하이픈(follow-up).",
+    usage: "follow up on + 일 / follow up with + 사람.",
+  },
+  {
+    id: "take-on", word: "take on", ko: "(일을) 맡다; 고용하다", ipa: "/ˌteɪk ˈɒn/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "I can't take on any more work this week.", ko: "이번 주에는 일을 더 맡을 수 없어요." },
+      { en: "The company is taking on new staff.", ko: "그 회사는 신입 직원을 채용하고 있다." },
+    ],
+    synonyms: ["accept", "hire", "employ"], antonyms: ["turn down", "let go"], collocations: ["take on responsibility", "take on staff", "take on a project"],
+    mistake: "대명사는 가운데: take it on (take on it ✗).",
+    usage: "책임, 업무, 직원 등을 받아들일 때.",
+  },
+  {
+    id: "put-forward", word: "put forward", ko: "(의견·안을) 제안하다", ipa: "/ˌpʊt ˈfɔːwəd/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "She put forward a plan to cut costs.", ko: "그녀는 비용 절감안을 제안했다." },
+      { en: "Several ideas were put forward at the meeting.", ko: "회의에서 여러 아이디어가 제안되었다." },
+    ],
+    synonyms: ["propose", "suggest", "submit"], antonyms: ["withdraw"], collocations: ["put forward a proposal", "put forward an idea", "put forward a theory"],
+    mistake: "bring forward(일정을 앞당기다)와 구별.",
+    usage: "회의·공식 토론에서 제안을 내놓을 때.",
+  },
+  {
+    id: "step-down", word: "step down", ko: "(직책에서) 물러나다, 사임하다", ipa: "/ˌstep ˈdaʊn/", pos: "phrasal verb", level: "B2",
+    examples: [
+      { en: "The CEO stepped down after ten years.", ko: "CEO는 10년 만에 물러났다." },
+      { en: "She will step down as chair next month.", ko: "그녀는 다음 달에 의장직에서 물러날 것이다." },
+    ],
+    synonyms: ["resign", "quit", "leave"], antonyms: ["take over", "be appointed"], collocations: ["step down as", "step down from"],
+    mistake: "step down as + 직책 (step down from the role도 가능).",
+    usage: "높은 직책에서 자발적으로 물러날 때. 뉴스에서 자주.",
+  },
+  {
+    id: "milestone", word: "milestone", ko: "중요한 단계, 이정표", ipa: "/ˈmaɪlstəʊn/", pos: "noun", level: "B2",
+    examples: [
+      { en: "Finishing the prototype was an important milestone.", ko: "시제품 완성은 중요한 단계였다." },
+      { en: "We reached our first milestone ahead of schedule.", ko: "우리는 첫 번째 단계를 일정보다 앞서 달성했다." },
+    ],
+    synonyms: ["landmark", "key stage"], antonyms: [], collocations: ["reach a milestone", "a major milestone", "project milestones"],
+    mistake: "원래 도로의 거리 표지석. 비유적으로 중요한 지점.",
+    usage: "프로젝트 일정의 핵심 단계.",
+  },
+  {
+    id: "deliverable", word: "deliverable", ko: "산출물, 결과물", ipa: "/dɪˈlɪvərəbl/", pos: "noun", level: "B2",
+    examples: [
+      { en: "The main deliverable is a working app.", ko: "주요 산출물은 작동하는 앱이다." },
+      { en: "Each team has its own deliverables.", ko: "각 팀에는 각자의 산출물이 있다." },
+    ],
+    synonyms: ["output", "result", "product"], antonyms: [], collocations: ["project deliverables", "key deliverables"],
+    mistake: "주로 복수 deliverables로 씁니다. 강세는 LIV.",
+    usage: "프로젝트에서 고객에게 전달해야 하는 결과물.",
+  },
+  {
+    id: "behind-schedule", word: "behind schedule", ko: "일정보다 늦은", ipa: "/bɪˌhaɪnd ˈʃedjuːl/", pos: "phrase", level: "B2",
+    examples: [
+      { en: "The project is two weeks behind schedule.", ko: "프로젝트가 일정보다 2주 늦어졌다." },
+      { en: "We're running behind schedule.", ko: "우리는 일정보다 늦게 진행되고 있다." },
+    ],
+    synonyms: ["late", "delayed"], antonyms: ["ahead of schedule", "on schedule"], collocations: ["fall behind schedule", "run behind schedule"],
+    mistake: "schedule [셰쥴](영) / [스케쥴](미).",
+    usage: "ahead of schedule = 일정보다 빠른, on schedule = 예정대로.",
+  },
+  {
+    id: "on-track", word: "on track", ko: "순조롭게 진행 중인", ipa: "/ˌɒn ˈtræk/", pos: "phrase", level: "B2",
+    examples: [
+      { en: "We're on track to finish by June.", ko: "우리는 6월까지 끝낼 수 있도록 순조롭게 진행 중이다." },
+      { en: "The budget is back on track.", ko: "예산이 다시 정상 궤도에 올랐다." },
+    ],
+    synonyms: ["on schedule", "on course"], antonyms: ["off track", "behind schedule"], collocations: ["on track to + 원형", "back on track", "keep on track"],
+    mistake: "on track to + 동사원형 / on track for + 명사.",
+    usage: "목표를 향해 계획대로 가고 있을 때.",
+  },
+  {
+    id: "prioritise", word: "prioritise", ko: "우선순위를 정하다", ipa: "/praɪˈɒrətaɪz/", pos: "verb", level: "B2",
+    examples: [
+      { en: "You need to prioritise your tasks.", ko: "업무의 우선순위를 정해야 한다." },
+      { en: "We're prioritising customer safety.", ko: "우리는 고객 안전을 최우선으로 하고 있다." },
+    ],
+    synonyms: ["put first", "focus on"], antonyms: ["neglect"], collocations: ["prioritise tasks", "prioritise safety"],
+    mistake: "영국 prioritise / 미국 prioritize. 명사 priority.",
+    usage: "a top priority = 최우선 순위.",
+  },
+  {
+    id: "allocate", word: "allocate", ko: "할당하다, 배정하다", ipa: "/ˈæləkeɪt/", pos: "verb", level: "B2",
+    examples: [
+      { en: "We allocated two people to the project.", ko: "우리는 그 프로젝트에 두 명을 배정했다." },
+      { en: "More money has been allocated to marketing.", ko: "마케팅에 더 많은 예산이 배정되었다." },
+    ],
+    synonyms: ["assign", "give", "distribute"], antonyms: [], collocations: ["allocate resources", "allocate a budget", "allocate time"],
+    mistake: "allocate A to B. 강세는 첫 음절 AL.",
+    usage: "명사 allocation.",
+  },
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

@@ -8549,6 +8549,216 @@ export const grammarTopics: GrammarTopic[] = [
       summary: "서론은 일반 → 구체(논지), 결론은 구체(재진술) → 일반(마지막 생각). 결론에 새 근거 금지.",
     },
   },
+  {
+    id: "phrasal-verbs-formal",
+    level: "B2",
+    title: "Phrasal verbs in formal contexts",
+    titleKo: "업무·격식 상황의 구동사 (carry out, draw up, put forward)",
+    concept:
+      "'구동사는 비격식적이니 보고서에서는 쓰지 말라'는 말을 들어 본 적이 있을 것입니다. 하지만 이것은 절반만 맞습니다. get on with, put up with, mess up처럼 구어적인 구동사는 공식 문서에 어울리지 않지만, 업무와 공식 문서에서 표준으로 쓰이는 구동사도 많습니다. carry out(실시하다), draw up(작성하다), set up(설립하다), put forward(제안하다), take on(맡다, 고용하다), point out(지적하다), bring forward(앞당기다), call off(취소하다), step down(사임하다), follow up(후속 조치하다) 등은 회의록, 보고서, 뉴스 기사에서도 자연스럽게 쓰입니다. 오히려 이런 구동사를 억지로 한 단어 동사로 바꾸면 어색해지는 경우도 있습니다. B2 수준에서는 이런 '업무용 구동사'의 뜻뿐만 아니라, 수동태로 쓰는 법(The survey was carried out …), 긴 목적어의 위치(draw up a detailed plan for …), 그리고 명사형(follow-up, set-up)까지 익혀야 합니다.",
+    structure: {
+      formulas: [
+        "주어 + carry out / draw up / set up + 목적어 (능동)",
+        "목적어 + be + carried out / drawn up / called off (수동)",
+        "동사 + 불변화사 + 긴 목적어: draw up a detailed plan for the project",
+        "동사 + 대명사 + 불변화사: draw it up / call it off",
+      ],
+      parts: [
+        { label: "carry out", ko: "(조사·계획을) 실시하다" },
+        { label: "draw up", ko: "(계약서·계획을) 작성하다" },
+        { label: "put forward", ko: "(의견·안을) 제안하다" },
+        { label: "bring forward / call off", ko: "(일정을) 앞당기다 / 취소하다" },
+      ],
+      wordOrder: "목적어가 길면 불변화사 뒤에 둡니다: put forward a proposal to reduce costs (put a proposal to reduce costs forward ✗). 대명사 목적어는 동사와 불변화사 사이: put it forward ✓, put forward it ✗.",
+    },
+    explanation: [
+      {
+        heading: "업무에서 표준인 구동사",
+        body:
+          "업무 영어에서 자주 쓰이는 구동사는 대부분 격식 있는 문서에도 그대로 쓸 수 있습니다. 'The company carried out a customer survey.'(회사는 고객 설문 조사를 실시했다) 'Our lawyer will draw up the contract.'(변호사가 계약서를 작성할 것이다) 'She put forward a proposal to cut costs.'(그녀는 비용 절감안을 제안했다) 'The CEO stepped down after ten years.'(CEO는 10년 만에 사임했다) 이 동사들을 한 단어로 바꾸면 conduct, prepare, propose, resign처럼 더 딱딱한 표현이 되는데, 어느 쪽도 틀리지 않습니다. 회의, 이메일, 보고서에서는 이런 구동사가 오히려 자연스럽고 명확하게 들립니다.",
+      },
+      {
+        heading: "수동태로 쓰기",
+        body:
+          "보고서와 회의록에서는 누가 했는지보다 무엇이 일어났는지가 중요하므로, 업무용 구동사를 수동태로 자주 씁니다. 이때 불변화사(out, up, off)를 빠뜨리지 않는 것이 중요합니다. 'The survey was carried out in March.' 'A new plan has been drawn up.' 'The meeting was called off because of the strike.' 'The deadline has been brought forward to Friday.' 한국어 화자는 'The survey was carried in March.'처럼 out을 빠뜨리는 실수를 자주 하는데, 그러면 '운반되었다'라는 전혀 다른 뜻이 됩니다. 구동사는 동사와 불변화사가 하나의 단어라고 생각하고, 수동태에서도 함께 움직인다는 것을 기억하세요.",
+      },
+      {
+        heading: "목적어의 위치",
+        body:
+          "분리 가능한 구동사는 목적어를 중간에 넣을 수도, 뒤에 놓을 수도 있습니다: draw the contract up / draw up the contract. 하지만 업무 문서에서는 목적어가 긴 경우가 많아서, 이때는 불변화사 뒤에 두는 것이 자연스럽습니다. 'We need to draw up a detailed plan for the next six months.' 목적어가 대명사라면 반드시 중간에 넣습니다: 'Can you draw it up by Monday?' 'They called it off.' 'call off it'이나 'draw up it'은 틀린 표현입니다. take on처럼 '고용하다'와 '맡다'의 두 가지 뜻이 있는 구동사도 같은 규칙을 따릅니다: 'We're taking on three new staff.' / 'I can't take it on right now.'",
+      },
+      {
+        heading: "피해야 할 구어적 구동사",
+        body:
+          "모든 구동사가 업무 문서에 어울리는 것은 아닙니다. mess up(망치다), screw up(완전히 망치다), get on with(잘 지내다), put up with(참다), chill out(진정하다), hang out(어울리다) 같은 표현은 동료와의 대화에서는 괜찮지만, 보고서나 고객 이메일에서는 너무 가볍게 들립니다. 이런 경우에는 make a mistake, work well with, tolerate, relax 같은 표현으로 바꿉니다. 어떤 구동사가 격식에 맞는지 확실하지 않다면, 뉴스 기사나 공식 보고서에서 그 표현이 쓰이는지 확인해 보세요. 이 단원의 6과에서는 보고서에서 구동사를 한 단어 동사로 바꾸는 방법을 더 자세히 배웁니다.",
+      },
+    ],
+    examples: [
+      { en: "The company carried out a survey of 500 customers.", ko: "회사는 고객 500명을 대상으로 설문 조사를 실시했다.", note: "carry out = 실시하다" },
+      { en: "Our lawyer has drawn up a new contract.", ko: "우리 변호사가 새 계약서를 작성했다.", note: "draw up = 작성하다" },
+      { en: "She put forward a proposal to reduce travel costs.", ko: "그녀는 출장비 절감안을 제안했다.", note: "put forward + 긴 목적어" },
+      { en: "The meeting has been brought forward to Tuesday.", ko: "회의가 화요일로 앞당겨졌다.", note: "bring forward (수동)" },
+      { en: "The launch was called off at the last minute.", ko: "출시가 마지막 순간에 취소되었다.", note: "call off (수동)" },
+      { en: "We're taking on two new developers next month.", ko: "우리는 다음 달에 개발자 두 명을 새로 채용한다.", note: "take on = 고용하다" },
+    ],
+    mistakes: [
+      { wrong: "The survey was carried in March.", right: "The survey was carried out in March.", why: "수동태에서도 불변화사 out을 빠뜨리지 않습니다." },
+      { wrong: "Can you draw up it by Friday?", right: "Can you draw it up by Friday?", why: "대명사 목적어는 동사와 불변화사 사이에." },
+      { wrong: "She put a proposal to cut costs and improve quality forward.", right: "She put forward a proposal to cut costs and improve quality.", why: "긴 목적어는 불변화사 뒤에 둡니다." },
+      { wrong: "The team messed up the presentation, so the client was unhappy. (보고서)", right: "The presentation did not go well, so the client was dissatisfied.", why: "mess up은 구어적이라 공식 보고서에 어울리지 않습니다." },
+    ],
+    comparison: {
+      title: "업무 문서에 괜찮은 구동사 vs 피할 구동사",
+      headers: ["괜찮음 (업무 표준)", "피하기 (구어적)"],
+      rows: [
+        { a: "carry out, draw up, set up", b: "mess up, screw up" },
+        { a: "put forward, point out", b: "come up with something crazy" },
+        { a: "bring forward, call off", b: "chill out, hang out" },
+        { a: "take on, step down, follow up", b: "put up with, get on with" },
+      ],
+      summary: "업무용 구동사는 보고서에도 OK. 수동태에서 불변화사 유지, 대명사는 가운데, 긴 목적어는 뒤.",
+    },
+  },
+  {
+    id: "formal-verb-replacements",
+    level: "B2",
+    title: "Replacing phrasal verbs in writing",
+    titleKo: "보고서에서 구동사 바꾸기 (deal with → address, get rid of → eliminate)",
+    concept:
+      "B1에서 find out → discover, put off → postpone처럼 기본적인 구동사와 한 단어 동사의 짝을 배웠습니다. B2에서는 보고서, 제안서, 공식 이메일을 쓸 때 더 다양한 구동사를 격식 있는 동사로 바꾸는 법을 익힙니다. 예를 들어 deal with → address / handle, get rid of → eliminate / remove, come up with → devise / propose, bring about → cause / bring, look at → examine, go over → review, figure out → determine, back up → support, cut down on → reduce, take into account → consider입니다. 핵심은 단어만 바꾸는 것이 아니라 문장 전체의 격식을 맞추는 것입니다. 'We need to get rid of these old systems.' → 'These outdated systems should be eliminated.'처럼, 격식 동사로 바꾸면서 수동태나 명사구(the elimination of …)를 함께 쓰면 훨씬 전문적인 문장이 됩니다. 반대로 동료와의 채팅이나 회의 중 대화에서는 구동사가 더 자연스럽다는 점도 함께 기억하세요.",
+    structure: {
+      formulas: [
+        "구어: We need to deal with the problem. → 격식: The problem needs to be addressed.",
+        "구어: get rid of + 명사 → 격식: eliminate / remove + 명사",
+        "구어: come up with + 아이디어 → 격식: devise / propose / develop",
+        "명사화: cut down on costs → a reduction in costs",
+      ],
+      parts: [
+        { label: "deal with → address", ko: "(문제를) 다루다, 해결하다" },
+        { label: "look at / go over → examine / review", ko: "살펴보다, 검토하다" },
+        { label: "figure out → determine", ko: "알아내다, 결정하다" },
+        { label: "back up → support", ko: "뒷받침하다" },
+      ],
+      wordOrder: "격식 동사 중 다수는 타동사라서 전치사 없이 바로 목적어를 받습니다: address the issue (address to ✗), discuss the plan (discuss about ✗), examine the data.",
+    },
+    explanation: [
+      {
+        heading: "자주 바꾸는 구동사 짝",
+        body:
+          "보고서에서 자주 바꾸는 짝을 의미별로 정리하면 다음과 같습니다. 문제 해결: deal with → address, handle / sort out → resolve. 제거와 감소: get rid of → eliminate, remove / cut down on → reduce / cut back on → reduce, limit. 생각과 조사: come up with → devise, propose / look into → investigate / look at → examine, analyse / go over → review / figure out → determine, establish. 원인과 지지: bring about → cause, lead to / back up → support. 고려: take into account → consider. 'We'll look into why sales went down.' → 'We will investigate the reasons for the decline in sales.' 이렇게 바꾸면 같은 내용이 훨씬 공식적으로 들립니다.",
+      },
+      {
+        heading: "수동태와 함께 쓰기",
+        body:
+          "격식 있는 문서에서는 행동한 사람보다 행동 자체가 중요할 때가 많아서, 격식 동사를 수동태로 자주 씁니다. 'We dealt with all the complaints quickly.' → 'All complaints were addressed promptly.' 'Someone needs to go over the figures again.' → 'The figures need to be reviewed again.' 'They came up with a new plan.' → 'A new plan has been devised.' 이렇게 쓰면 주어(we, they, someone)를 밝히지 않아도 되므로 문장이 간결하고 객관적으로 들립니다. 다만 모든 문장을 수동태로 쓰면 오히려 읽기 어려워지므로, 책임 소재를 밝혀야 할 때는 능동태를 씁니다: 'The IT team will review the system.'",
+      },
+      {
+        heading: "명사화 (nominalisation)",
+        body:
+          "격식 있는 글의 또 다른 특징은 동사를 명사로 바꾸는 것입니다. 'Costs went down by 10%.' → 'There was a 10% reduction in costs.' 'We need to cut down on waste.' → 'A reduction in waste is required.' 'The new manager brought about big changes.' → 'The arrival of the new manager led to significant changes.' 명사화를 하면 한 문장에 더 많은 정보를 담을 수 있고, 학술적이고 전문적인 느낌을 줍니다. 자주 쓰는 명사형으로는 reduction, increase, decline, improvement, investigation, review, removal, elimination, consideration 등이 있습니다. 하지만 지나치게 쓰면 문장이 무겁고 이해하기 어려워지므로 균형이 필요합니다.",
+      },
+      {
+        heading: "전치사 실수 주의",
+        body:
+          "구동사를 격식 동사로 바꿀 때 가장 흔한 실수는 원래 구동사의 전치사를 그대로 남기는 것입니다. deal with → address이지만 'address with the issue'가 아니라 'address the issue'입니다. 마찬가지로 talk about → discuss는 'discuss about' ✗, look at → examine은 'examine at' ✗, get rid of → eliminate는 'eliminate of' ✗입니다. 반대로 consider는 take into account의 뜻이지만 into를 쓰지 않습니다: 'We must consider the cost.' 한국어 '~에 대해 논의하다'에 끌려 discuss about을 쓰는 실수는 특히 많으니 주의하세요.",
+      },
+    ],
+    examples: [
+      { en: "All customer complaints were addressed within 48 hours.", ko: "모든 고객 불만은 48시간 이내에 처리되었다.", note: "deal with → address (수동)" },
+      { en: "The team devised a new system for tracking orders.", ko: "팀은 주문 추적을 위한 새로운 시스템을 고안했다.", note: "come up with → devise" },
+      { en: "We need to eliminate unnecessary meetings.", ko: "불필요한 회의를 없애야 한다.", note: "get rid of → eliminate" },
+      { en: "The figures will be reviewed at the end of the month.", ko: "수치는 월말에 검토될 것이다.", note: "go over → review" },
+      { en: "The report examines the causes of staff turnover.", ko: "보고서는 직원 이직의 원인을 검토한다.", note: "look at → examine" },
+      { en: "There has been a significant reduction in energy costs.", ko: "에너지 비용이 크게 감소했다.", note: "명사화: cut down → reduction" },
+    ],
+    mistakes: [
+      { wrong: "We will discuss about the budget tomorrow.", right: "We will discuss the budget tomorrow.", why: "discuss는 타동사라서 about을 쓰지 않습니다." },
+      { wrong: "The issue was addressed with quickly.", right: "The issue was addressed quickly.", why: "deal with의 with를 address에 남기지 않습니다." },
+      { wrong: "We need to eliminate of old files.", right: "We need to eliminate old files. / get rid of old files.", why: "eliminate 뒤에는 of가 없습니다." },
+      { wrong: "Management came up with to reduce costs.", right: "Management proposed reducing costs. / came up with a plan to reduce costs.", why: "come up with + 명사. 동사로 바꿀 때는 propose + -ing / a plan." },
+    ],
+    comparison: {
+      title: "구동사 → 격식 동사",
+      headers: ["구동사 (대화·채팅)", "격식 동사 (보고서·제안서)"],
+      rows: [
+        { a: "deal with / sort out", b: "address / resolve" },
+        { a: "get rid of / cut down on", b: "eliminate / reduce" },
+        { a: "come up with / look into", b: "devise / investigate" },
+        { a: "go over / figure out / back up", b: "review / determine / support" },
+      ],
+      summary: "보고서에서는 격식 동사 + 수동태 + 명사화. 남은 전치사를 지우는 것을 잊지 마세요.",
+    },
+  },
+  {
+    id: "phrasal-nouns",
+    level: "B2",
+    title: "Nouns from phrasal verbs",
+    titleKo: "구동사에서 온 명사 (breakdown, setback, follow-up, turnout)",
+    concept:
+      "영어에는 구동사에서 만들어진 명사가 많고, 업무와 뉴스에서 특히 자주 쓰입니다. 동사 break down(고장 나다, 결렬되다)에서 명사 breakdown(고장, 결렬, 분석 내역)이, set back(지연시키다)에서 setback(차질)이, turn out(참석하다)에서 turnout(참석자 수, 투표율)이 나옵니다. 형태는 두 가지입니다. 동사 + 불변화사 순서를 그대로 붙이는 형태(breakdown, setback, takeover, follow-up, workout)와, 불변화사가 앞으로 오는 형태(outcome ← come out, input ← put in, outbreak ← break out, upkeep ← keep up)입니다. 철자는 붙여 쓰거나(breakdown) 하이픈을 쓰거나(follow-up, check-in) 하며, 사전에서 확인하는 것이 안전합니다. 발음에서도 중요한 차이가 있습니다. 동사는 불변화사에 강세가 오지만(break DOWN), 명사는 첫 부분에 강세가 옵니다(BREAKdown). 이런 명사를 쓰면 업무 이메일과 보고서를 간결하고 자연스럽게 쓸 수 있습니다.",
+    structure: {
+      formulas: [
+        "동사 + 불변화사 → 명사: break down → a breakdown",
+        "불변화사 + 동사 → 명사: come out → the outcome / put in → input",
+        "a + 명사 + in / of: a breakdown in talks / a breakdown of costs",
+        "강세: 동사 set UP ↔ 명사 SETup",
+      ],
+      parts: [
+        { label: "breakdown", ko: "고장, (협상) 결렬, 세부 내역" },
+        { label: "setback", ko: "차질, 좌절" },
+        { label: "turnout", ko: "참석자 수, 투표율" },
+        { label: "follow-up / outcome / input", ko: "후속 조치 / 결과 / 의견·투입" },
+      ],
+      wordOrder: "명사형은 한 단어(breakdown) 또는 하이픈(follow-up)으로 쓰고, 동사형은 띄어 씁니다: We need to follow up (동사) / a follow-up meeting (명사·형용사). 'We need to follow-up' ✗.",
+    },
+    explanation: [
+      {
+        heading: "동사 + 불변화사형 명사",
+        body:
+          "가장 흔한 형태는 동사와 불변화사를 그대로 붙인 것입니다. 'The car had a breakdown on the motorway.'(차가 고속도로에서 고장 났다) 'Losing our biggest client was a major setback.'(가장 큰 고객을 잃은 것은 큰 차질이었다) 'There was a high turnout at the meeting.'(회의 참석률이 높았다) 'The company is facing a takeover bid.'(회사가 인수 제안을 받고 있다) 'We need a follow-up meeting next week.'(다음 주에 후속 회의가 필요하다) 'The government announced cutbacks in spending.'(정부가 지출 삭감을 발표했다) 이 명사들은 동사의 뜻을 그대로 이어받으므로, 구동사를 알고 있다면 명사의 뜻도 쉽게 추측할 수 있습니다.",
+      },
+      {
+        heading: "불변화사 + 동사형 명사",
+        body:
+          "일부 명사는 불변화사가 앞으로 옵니다. come out(결과가 나오다) → outcome(결과), put in(넣다) → input(의견, 투입), break out(발생하다) → outbreak(발생, 발발), look out(지켜보다) → outlook(전망), keep up(유지하다) → upkeep(유지비)처럼 만들어집니다. 'What was the outcome of the meeting?' 'We'd welcome your input on the proposal.' 'There has been an outbreak of flu in the office.' 'The economic outlook is uncertain.' 이 형태들은 앞의 형태보다 격식 있게 들리며, 보고서와 뉴스에서 특히 자주 쓰입니다.",
+      },
+      {
+        heading: "같은 명사, 다른 뜻",
+        body:
+          "일부 명사는 문맥에 따라 뜻이 여러 가지입니다. breakdown은 기계의 고장(a breakdown on the motorway), 관계나 협상의 결렬(a breakdown in talks), 정신적 붕괴(a nervous breakdown), 그리고 비용이나 자료의 세부 내역(a breakdown of the costs)을 뜻합니다. 업무에서는 마지막 뜻이 특히 중요합니다: 'Could you send me a breakdown of the budget?'(예산 세부 내역을 보내 주시겠어요?) 마찬가지로 check-in은 호텔·공항의 체크인이지만, 업무에서는 짧은 진행 상황 확인 회의를 뜻하기도 합니다: 'Let's have a quick check-in on Monday.' 문맥을 보고 뜻을 판단하는 연습이 필요합니다.",
+      },
+      {
+        heading: "강세와 철자",
+        body:
+          "동사와 명사는 강세로 구별됩니다. 동사는 불변화사에 강세: 'The car broke DOWN.' 'We'll follow UP next week.' 명사는 첫 부분에 강세: 'We had a BREAKdown.' 'Send a FOLLow-up email.' 이 차이를 지키지 않으면 듣는 사람이 동사인지 명사인지 헷갈릴 수 있습니다. 철자도 주의해야 합니다. 명사는 붙여 쓰거나 하이픈을 쓰지만, 동사는 반드시 띄어 씁니다: 'I need to set up a meeting.'(동사) / 'The set-up took an hour.'(명사) 영국과 미국의 표기가 다른 경우도 있으므로(setup / set-up), 하나의 문서 안에서 일관되게 쓰는 것이 중요합니다.",
+      },
+    ],
+    examples: [
+      { en: "Losing the contract was a major setback for the team.", ko: "계약을 잃은 것은 팀에게 큰 차질이었다.", note: "setback" },
+      { en: "Could you send me a breakdown of the costs?", ko: "비용 세부 내역을 보내 주시겠어요?", note: "breakdown = 세부 내역" },
+      { en: "There was a record turnout for the staff survey.", ko: "직원 설문 조사 참여율이 사상 최고였다.", note: "turnout" },
+      { en: "I'll send a follow-up email after the meeting.", ko: "회의 후에 후속 이메일을 보낼게요.", note: "follow-up (명사·형용사)" },
+      { en: "What was the outcome of the negotiations?", ko: "협상 결과는 어떻게 되었나요?", note: "outcome ← come out" },
+      { en: "We would welcome your input on the new design.", ko: "새 디자인에 대한 의견을 주시면 감사하겠습니다.", note: "input ← put in" },
+    ],
+    mistakes: [
+      { wrong: "We need to follow-up with the client.", right: "We need to follow up with the client.", why: "동사는 띄어 씁니다. follow-up은 명사·형용사." },
+      { wrong: "There was a big break down in the talks.", right: "There was a big breakdown in the talks.", why: "명사는 한 단어 breakdown." },
+      { wrong: "The out come of the meeting was positive.", right: "The outcome of the meeting was positive.", why: "outcome은 한 단어입니다." },
+      { wrong: "We had a set back last month.", right: "We had a setback last month.", why: "명사 setback은 붙여 씁니다." },
+    ],
+    comparison: {
+      title: "동사 vs 명사",
+      headers: ["동사 (띄어 쓰기, 뒤 강세)", "명사 (붙이기, 앞 강세)"],
+      rows: [
+        { a: "The car broke DOWN.", b: "We had a BREAKdown." },
+        { a: "We'll follow UP next week.", b: "a FOLLow-up meeting" },
+        { a: "Many people turned OUT.", b: "a high TURNout" },
+        { a: "The results came OUT.", b: "the OUTcome" },
+      ],
+      summary: "구동사를 알면 명사 뜻도 추측 가능. 명사는 붙여 쓰거나 하이픈, 강세는 앞.",
+    },
+  },
 ];
 
 export const grammarById = Object.fromEntries(grammarTopics.map((g) => [g.id, g]));
