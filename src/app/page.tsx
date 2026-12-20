@@ -46,21 +46,25 @@ export default function LearnPage() {
         </div>
 
         {next && (
-          <Card className="animate-rise mb-6 overflow-hidden">
-            <div className="flex flex-col gap-4 bg-gradient-to-br from-sky-400 to-sky-600 p-5 text-white sm:flex-row sm:items-center">
-              <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-white/20">
-                <LessonIcon kind={next.kind} size={34} />
+          <Card className="animate-rise mb-8 overflow-hidden">
+            <div className="@container bg-gradient-to-br from-sky-400 to-sky-600 p-6 text-white sm:p-7">
+              <div className="flex flex-col gap-5 @3xl:flex-row @3xl:items-center @3xl:gap-8">
+                <div className="flex min-w-0 flex-1 flex-col gap-4 @lg:flex-row @lg:items-start @lg:gap-5">
+                  <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-white/20">
+                    <LessonIcon kind={next.kind} size={30} />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <p className="text-sm font-bold opacity-90">
+                      {tr("이어서 학습")} · {unitById[next.unitId].level} · {tr("{n}단원", { n: unitById[next.unitId].index })} · {tr(KIND_META[next.kind].label)}
+                    </p>
+                    <p className="mt-1 text-xl font-black leading-snug">{pick(next.titleKo, next.title)}</p>
+                    <p className="keep-all mt-2 max-w-prose text-sm leading-relaxed opacity-90">{next.objective}</p>
+                  </div>
+                </div>
+                <ButtonLink href={`/lesson/${next.id}`} variant="secondary" className="shrink-0 self-start !border-white/0 !text-sky-600 @3xl:self-center">
+                  {tr("시작하기")} <ChevronRight size={18} />
+                </ButtonLink>
               </div>
-              <div className="min-w-0 flex-1">
-                <p className="text-sm font-bold opacity-90">
-                  {tr("이어서 학습")} · {unitById[next.unitId].level} · {tr("{n}단원", { n: unitById[next.unitId].index })} · {tr(KIND_META[next.kind].label)}
-                </p>
-                <p className="text-xl font-black">{pick(next.titleKo, next.title)}</p>
-                <p className="keep-all mt-1 text-sm opacity-90">{next.objective}</p>
-              </div>
-              <ButtonLink href={`/lesson/${next.id}`} variant="secondary" className="shrink-0 !border-white/0 !text-sky-600">
-                {tr("시작하기")} <ChevronRight size={18} />
-              </ButtonLink>
             </div>
           </Card>
         )}
@@ -72,25 +76,28 @@ export default function LearnPage() {
           </Link>
         )}
 
-        <div className="mb-4 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label={tr("CEFR 레벨")}>
-          {courses.map((c) => (
-            <button
-              key={c.level}
-              role="tab"
-              aria-selected={level === c.level}
-              onClick={() => setLevel(c.level)}
-              className={cn(
-                "shrink-0 rounded-2xl border-2 px-4 py-2 font-extrabold transition",
-                level === c.level ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:bg-[var(--surface-2)]",
-              )}
-            >
-              {c.level} <span className="hidden font-bold sm:inline">{pick(c.nameKo, c.name)}</span>
-            </button>
-          ))}
+        <div className="@container mb-4">
+          <div className="grid grid-cols-3 gap-2 @2xl:grid-cols-6" role="tablist" aria-label={tr("CEFR 레벨")}>
+            {courses.map((c) => (
+              <button
+                key={c.level}
+                role="tab"
+                aria-selected={level === c.level}
+                onClick={() => setLevel(c.level)}
+                className={cn(
+                  "flex min-w-0 flex-col items-center rounded-2xl border-2 px-2 py-2 transition",
+                  level === c.level ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)] hover:bg-[var(--surface-2)]",
+                )}
+              >
+                <span className="text-base font-black">{c.level}</span>
+                <span className="w-full truncate text-xs font-bold opacity-90">{pick(c.nameKo, c.name)}</span>
+              </button>
+            ))}
+          </div>
         </div>
 
-        <p className="keep-all mb-3 text-sm font-bold text-[var(--muted)]">
-          {tr("전체 커리큘럼 {total}개 레슨 중 {done}개 작성 완료", { total: PLANNED_TOTAL.toLocaleString(), done: AUTHORED_TOTAL })} · {tr("이 레벨")} {course.units.reduce((n, u) => n + u.lessonIds.length, 0)}/{course.units.reduce((n, u) => n + u.planned.length, 0)}
+        <p className="keep-all mb-4 text-sm font-bold text-[var(--muted)]">
+          {tr("전체 커리큘럼 {total}개 레슨 중 {done}개 작성 완료", { total: PLANNED_TOTAL.toLocaleString(), done: AUTHORED_TOTAL.toLocaleString() })} · {tr("이 레벨")} {course.units.reduce((n, u) => n + u.lessonIds.length, 0)}/{course.units.reduce((n, u) => n + u.planned.length, 0)}
         </p>
         <div className="flex flex-col gap-5">
           {course.units.map((u) => {
