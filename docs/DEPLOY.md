@@ -8,7 +8,7 @@ FluentPath can go online in two ways. Both install to a phone's home screen as a
 | Lessons, XP, streaks, shop, practice | Yes | Yes |
 | Works offline after first visit | Pages you have opened | Whole app |
 | AI tutor | Yes, with `ANTHROPIC_API_KEY` | No (shows "not connected") |
-| Sign-in and cloud sync | Yes, with Supabase keys | No (progress stays on the device) |
+| Sign-in and cloud sync | Yes, with Supabase keys | Yes, with Supabase keys (`.env.production`) |
 | Hosting | Vercel (free Hobby plan is enough) | Any static host: Vercel, Netlify, Cloudflare Pages, GitHub Pages |
 
 ## Option A: full app on Vercel (recommended)

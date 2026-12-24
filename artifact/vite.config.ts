@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
@@ -44,6 +44,8 @@ const PWA_FILES = ["sw.js", "icon-192.png", "icon-512.png", "icon-maskable-512.p
 
 export default defineConfig(({ mode }) => {
   const web = mode === "web";
+  // Accounts work on the website only: the claude.ai artifact cannot reach other servers.
+  const env: Record<string, string> = web ? loadEnv("production", r(".."), "NEXT_PUBLIC_") : {};
   return {
   root: r("."),
   base: "./",
@@ -69,7 +71,10 @@ export default defineConfig(({ mode }) => {
       { find: /^@\//, replacement: r("../src/") + "/" },
     ],
   },
-  define: { "process.env": "{}", __FP_WEB__: JSON.stringify(web) },
+  define: {
+    "process.env.NEXT_PUBLIC_SUPABASE_URL": JSON.stringify(env.NEXT_PUBLIC_SUPABASE_URL ?? ""),
+    "process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY": JSON.stringify(env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? ""),
+    "process.env": "{}", __FP_WEB__: JSON.stringify(web) },
   build: { outDir: r(web ? "../dist-web" : "../dist-artifact"), emptyOutDir: true, assetsInlineLimit: 0, chunkSizeWarningLimit: 4000 },
   };
 });

@@ -33,7 +33,7 @@ export default function LoginPage() {
         const { error } = await sb.auth.signInWithPassword({ email, password });
         if (error) throw error;
       } else {
-        const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: `${location.origin}/profile` } });
+        const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: new URL("./", location.href).href } });
         if (error) throw error;
         if (!data.session) setMsg({ ok: true, text: tr("확인 메일을 보냈어요. 메일의 링크를 누르면 가입이 완료됩니다. 지금까지의 게스트 진도는 첫 로그인 때 계정으로 옮겨져요.") });
       }

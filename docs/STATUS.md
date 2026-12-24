@@ -28,7 +28,8 @@ Last updated: 2026-12-18 (second batch: A2 Units 5–16, 330 lessons written)
 | Published link | `npm run build:artifact` builds a single-page version (hash routes, same code, `artifact/`) that runs as a claude.ai artifact. Progress is saved in the browser. AI tutor, sign-in, leagues and microphone input are unavailable there; speaking exercises fall back to typing | every page opened headlessly in the built version, plus a headless play-through of all 200 patch lessons in order: 200/200 passed, 0 correct answers rejected, no console errors. Second batch: website build, A1 + A2 U1–U7 (230 lessons) and A2 U8–U16 (94 lessons) played through, 0 rejected, no console errors |
 
 ## Built but not yet verified live
-- **Supabase sign-in, cloud sync, leagues, friends:** code and SQL are done and the SQL was tested locally, but there is no Supabase project connected yet. Needs a project, then a live test.
+- **Supabase sign-in, cloud sync, leagues, friends (2026-12-24, branch `accounts-sync`, not live yet):** tested end to end on a local copy of the server (Postgres, Supabase Auth, PostgREST) with the website build in three browsers: sign-up, guest progress kept, two devices merged, friends, leagues, promotion, access rules. The online Supabase project `fluentpath` (`cazfgttimtkrxzgbcust`, Seoul, free plan) exists but is empty. Left: apply `supabase/migrations/0001` and `0002` there, turn off "Confirm email" (or set up an email provider), repeat the test online, then publish.
+- Sync works by three-way merge (`src/lib/merge.ts`), so devices add to each other's progress instead of overwriting it. The app reads lessons from its own code, so `supabase/seed.sql` is not needed for accounts.
 - **AI tutor:** route and UI are done; needs `ANTHROPIC_API_KEY` on the server. Without it the page explains what is missing.
 - **Speech recognition:** works in Chrome/Edge/Safari; Firefox falls back to typing. Scoring compares recognised words, not individual phonemes.
 

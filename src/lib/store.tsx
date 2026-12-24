@@ -3,7 +3,7 @@
 import { Fragment, createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
 import { supabase, supabaseConfigured } from "./supabase";
-import { clearLocal, enqueue, loadLocal, loadRemote, pushRemote, saveLocal } from "./sync";
+import { clearLocal, enqueue, loadLink, loadLocal, saveLocal, syncAccount, type AccountLink } from "./sync";
 import { setLang } from "./i18n";
 import { addStudyTime, initialState, rollover, type DbEvent, type ProgressState } from "./progress";
 
@@ -35,23 +35,58 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const sessionRef = useRef<Session | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const flush = useCallback(async () => {
-    const sb = supabase();
-    const user = sessionRef.current?.user;
-    if (!sb || !user) return;
-    if (typeof navigator !== "undefined" && !navigator.onLine) {
-      setSync("offline");
-      return;
-    }
-    setSync("saving");
-    try {
-      await pushRemote(sb, user.id, stateRef.current);
-      setSync("saved");
-    } catch (e) {
-      console.error("FluentPath sync failed", e);
-      setSync("error");
-    }
+  const linkRef = useRef<AccountLink | null>(null);
+  const running = useRef<Promise<boolean> | null>(null);
+  const again = useRef(false);
+
+  const put = useCallback((next: ProgressState, link: AccountLink | null) => {
+    linkRef.current = link;
+    saveLocal(next, link);
+    if (next === stateRef.current) return;
+    stateRef.current = next;
+    setState(next);
   }, []);
+
+  /** Sync with the account; one run at a time. Resolves to whether everything is saved. */
+  const flush = useCallback((): Promise<boolean> => {
+    if (running.current) {
+      again.current = true;
+      return running.current;
+    }
+    const run = async (): Promise<boolean> => {
+      const sb = supabase();
+      if (!sb || !sessionRef.current || !linkRef.current) return false;
+      if (!navigator.onLine) {
+        setSync("offline");
+        return false;
+      }
+      setSync("saving");
+      try {
+        do {
+          again.current = false;
+          await syncAccount(sb, {
+            get: () => {
+              const link = linkRef.current;
+              if (!link || link.userId !== sessionRef.current?.user.id) throw new Error("signed_out");
+              return { state: stateRef.current, link };
+            },
+            set: put,
+          });
+        } while (again.current);
+        setSync("saved");
+        return true;
+      } catch (e) {
+        if (!sessionRef.current) return false;
+        console.error("FluentPath sync failed", e);
+        setSync("error");
+        return false;
+      }
+    };
+    running.current = run().finally(() => {
+      running.current = null;
+    });
+    return running.current;
+  }, [put]);
 
   const schedule = useCallback(() => {
     if (!sessionRef.current) return;
@@ -61,15 +96,12 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
 
   const apply = useCallback(
     (next: ProgressState, events: DbEvent[]) => {
-      stateRef.current = next;
-      setState(next);
-      saveLocal(next);
-      if (sessionRef.current) {
-        enqueue(events);
-        schedule();
-      }
+      put(next, linkRef.current);
+      // Also while a session has expired: the events are sent at the next sign-in.
+      if (linkRef.current) enqueue(events);
+      schedule();
     },
-    [schedule],
+    [put, schedule],
   );
 
   // Initial load: local first (instant), then the account's cloud copy if signed in.
@@ -77,6 +109,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     const local = loadLocal();
     if (local) {
+      linkRef.current = loadLink();
       stateRef.current = rollover(local);
       setState(stateRef.current);
     }
@@ -92,40 +125,35 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         setSync("local");
         return;
       }
-      try {
-        setSync("saving");
-        const remote = await loadRemote(sb, s.user.id);
-        if (cancelled) return;
-        if (remote) {
-          const r = rollover(remote);
-          // The interface language is a device choice; keep it when the account has none.
-          stateRef.current = { ...r, profile: { ...r.profile, uiLang: r.profile.uiLang ?? stateRef.current.profile.uiLang } };
-          setState(stateRef.current);
-          saveLocal(stateRef.current);
-        } else {
-          // First sign-in on this account: keep guest progress and upload it.
-          await pushRemote(sb, s.user.id, stateRef.current);
-        }
-        setSync("saved");
-      } catch (e) {
-        console.error("FluentPath load failed", e);
-        setSync("error");
+      if (linkRef.current && linkRef.current.userId !== s.user.id) {
+        // This device still holds another account's progress: never mix the two.
+        clearLocal();
+        const fresh = initialState();
+        put({ ...fresh, profile: { ...fresh.profile, uiLang: stateRef.current.profile.uiLang } }, null);
       }
+      put(stateRef.current, linkRef.current ?? { userId: s.user.id, base: null, inflight: null });
+      await flush();
     };
     sb.auth.getSession().then(async ({ data }) => {
+      if (cancelled) return;
       await adopt(data.session);
       if (!cancelled) setReady(true);
     });
     const { data: sub } = sb.auth.onAuthStateChange((event, s) => {
-      if (event === "SIGNED_IN" && s?.user.id !== sessionRef.current?.user.id) adopt(s);
-      if (event === "SIGNED_OUT") adopt(null);
       if (event === "TOKEN_REFRESHED") sessionRef.current = s;
+      // Outside the callback: supabase-js holds its auth lock while it runs.
+      if (event === "SIGNED_IN" && s?.user.id !== sessionRef.current?.user.id) setTimeout(() => !cancelled && adopt(s));
+      if (event === "SIGNED_OUT") setTimeout(() => !cancelled && adopt(null));
     });
+    // Pick up what other devices did when the learner comes back to this one.
+    const visible = () => document.visibilityState === "visible" && flush();
+    document.addEventListener("visibilitychange", visible);
     return () => {
       cancelled = true;
       sub.subscription.unsubscribe();
+      document.removeEventListener("visibilitychange", visible);
     };
-  }, []);
+  }, [flush, put]);
 
   // Study time: count seconds while the tab is visible, saved once a minute.
   useEffect(() => {
@@ -152,10 +180,14 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const signOut = useCallback(async () => {
     const sb = supabase();
     if (timer.current) clearTimeout(timer.current);
-    await flush();
-    await sb?.auth.signOut();
+    const saved = await flush();
+    await sb?.auth.signOut({ scope: "local" });
+    sessionRef.current = null;
+    // Unsaved progress stays on this device, tied to the account, until its next sign-in.
+    if (!saved) return;
     clearLocal();
     const fresh = initialState();
+    linkRef.current = null;
     stateRef.current = { ...fresh, profile: { ...fresh.profile, uiLang: stateRef.current.profile.uiLang } };
     setState(stateRef.current);
   }, [flush]);
