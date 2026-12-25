@@ -2,15 +2,16 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { BookOpen, CheckCircle2, Heart, Lightbulb, Flag, X, XCircle, Sparkles, Bot } from "lucide-react";
+import { BookOpen, Heart, Lightbulb, Flag, X, Bot } from "lucide-react";
 import type { Exercise } from "@/content/types";
 import { correctAnswerText, grade, type GradeResult, type Response } from "@/lib/grading";
 import { recordAnswer, type AnswerMode, type LessonSummary } from "@/lib/progress";
 import { currentHearts } from "@/lib/gamification";
 import { useStore } from "@/lib/store";
-import { Button, Progress, cn } from "@/components/ui";
+import { Button, cn } from "@/components/ui";
 import { ExerciseView, canSubmit, exerciseTitle } from "./Exercises";
 import { SpeakButton } from "./Teaching";
+import { PenRing, PenSlash } from "@/components/pen";
 import { tr } from "@/lib/i18n";
 
 export interface SessionItem {
@@ -37,15 +38,15 @@ function FeedbackPanel({ ex, result, onContinue }: { ex: Exercise; result: Grade
     btn.current?.focus();
   }, []);
   return (
-    <div className={cn("animate-rise fixed inset-x-0 bottom-0 z-40 max-h-[70dvh] overflow-y-auto border-t-2 pb-[env(safe-area-inset-bottom)]", ok ? "border-mint/40 bg-emerald-50 dark:bg-[#0b2b2a]" : "border-coral/40 bg-red-50 dark:bg-[#2e1620]")} role="status" aria-live="polite">
+    <div className={cn("animate-rise fixed inset-x-0 bottom-0 z-40 max-h-[70dvh] overflow-y-auto border-t pb-[env(safe-area-inset-bottom)]", ok ? "border-mint bg-[var(--right-bg)]" : "border-coral bg-[var(--wrong-bg)]")} role="status" aria-live="polite">
       <div className="mx-auto max-w-2xl px-4 py-4">
-        <div className={cn("flex items-center gap-2 text-xl font-black", ok ? "text-emerald-700 dark:text-emerald-300" : "text-red-700 dark:text-red-300")}>
-          {ok ? <CheckCircle2 size={28} /> : <XCircle size={28} />}
+        <div className={cn("flex items-center gap-3 font-display text-2xl font-bold", ok ? "text-mint" : "text-coral")}>
+          {ok ? <PenRing className="size-8" /> : <PenSlash className="size-8" />}
           {ok ? (result.skipped ? tr("건너뜀") : tr("정답이에요!")) : result.skipped ? tr("건너뛰었어요") : tr("아쉬워요")}
         </div>
 
         {!ok && answer && ex.type !== "write" && ex.type !== "speak" && (
-          <p className="mt-2 font-bold">{tr("정답")}: <span className="text-emerald-700 dark:text-emerald-300">{answer}</span></p>
+          <p className="mt-2 font-bold">{tr("정답")}: <span className="font-study text-lg text-mint">{answer}</span></p>
         )}
         {!ok && ex.type === "speak" && ex.mode === "repeat" && result.speech && (
           <p className="mt-2 text-sm font-bold">
@@ -53,34 +54,34 @@ function FeedbackPanel({ ex, result, onContinue }: { ex: Exercise; result: Grade
           </p>
         )}
         {ok && ex.type === "speak" && ex.mode === "repeat" && result.speech && <p className="mt-1 text-sm font-bold">{tr("일치율")} {Math.round(result.speech.score * 100)}%</p>}
-        {result.note && <p className="keep-all mt-2 rounded-xl bg-white/60 p-3 text-sm dark:bg-black/20"><b>{tr("내 답이 틀린 이유")}:</b> {result.note}</p>}
+        {result.note && <p className="keep-all mt-2 rounded-xl bg-[var(--surface)] p-3 text-sm "><b>{tr("내 답이 틀린 이유")}:</b> {result.note}</p>}
         {result.requirements && (
           <ul className="mt-2 grid gap-0.5 text-sm">
-            {result.requirements.map((r) => <li key={r.label} className={cn("font-bold", r.met ? "text-emerald-700 dark:text-emerald-300" : "text-red-700 dark:text-red-300")}>{r.met ? "✓" : "✗"} {r.label}</li>)}
+            {result.requirements.map((r) => <li key={r.label} className={cn("font-bold", r.met ? "text-mint" : "text-coral")}>{r.met ? "○" : "╱"} {r.label}</li>)}
           </ul>
         )}
 
         <div className="mt-3 grid gap-2 text-sm">
           <p className="keep-all"><b>{tr("해설")}</b> · {ex.feedback.explain}</p>
-          <p className="keep-all"><b>{tr("규칙")}</b> · <span className="font-mono">{ex.feedback.rule}</span></p>
+          <p className="keep-all"><b>{tr("규칙")}</b> · <span className="font-study">{ex.feedback.rule}</span></p>
           {(ex.type === "mcq" || ex.type === "read") && (
-            <details className="rounded-xl bg-white/60 p-2 dark:bg-black/20">
+            <details className="rounded-xl bg-[var(--surface)] p-2 ">
               <summary className="cursor-pointer font-bold">{tr("선택지별 설명")}</summary>
               <ul className="mt-1 grid gap-1">
-                {ex.options.map((o, i) => <li key={i} className="keep-all"><b className={i === ex.answer ? "text-emerald-700 dark:text-emerald-300" : ""}>{o.text}</b> — {o.why}</li>)}
+                {ex.options.map((o, i) => <li key={i} className="keep-all"><b className={i === ex.answer ? "text-mint" : ""}>{o.text}</b> — {o.why}</li>)}
               </ul>
             </details>
           )}
           <p className="keep-all flex gap-1.5"><Lightbulb size={16} className="mt-0.5 shrink-0 text-gold" /><span><b>{tr("다음엔 이렇게")}</b> · {ex.feedback.tip}</span></p>
-          <div className="flex items-start gap-2 rounded-xl bg-white/60 p-3 dark:bg-black/20">
-            <div className="flex-1"><p className="font-bold">{ex.feedback.extra.en}</p><p className="text-[var(--muted)]">{ex.feedback.extra.ko}</p></div>
+          <div className="flex items-start gap-2 rounded-xl bg-[var(--surface)] p-3 ">
+            <div className="flex-1"><p className="font-study text-base">{ex.feedback.extra.en}</p><p className="text-[var(--muted)]">{ex.feedback.extra.ko}</p></div>
             <SpeakButton text={ex.feedback.extra.en} />
           </div>
           {ex.type === "write" && (
-            <div className="rounded-xl bg-white/60 p-3 dark:bg-black/20">
+            <div className="rounded-xl bg-[var(--surface)] p-3 ">
               <p className="font-bold">{tr("모범 답안")}</p>
               <p className="mt-1 leading-7">{ex.sample}</p>
-              <p className="keep-all mt-2 text-xs text-[var(--muted)]">{tr("자동 점검은 핵심 조건만 확인합니다. 문법·자연스러움까지 자세한 첨삭은 AI 쓰기 첨삭을 이용하세요.")} <Link href="/tutor?mode=writing" className="font-bold text-[var(--accent)] underline">{tr("AI 쓰기 첨삭")} →</Link></p>
+              <p className="keep-all mt-2 text-xs text-[var(--muted)]">{tr("자동 점검은 핵심 조건만 확인합니다. 문법·자연스러움까지 자세한 첨삭은 AI 쓰기 첨삭을 이용하세요.")} <Link href="/tutor?mode=writing" className="font-bold text-[var(--accent-ink)] underline">{tr("AI 쓰기 첨삭")} →</Link></p>
             </div>
           )}
         </div>
@@ -172,17 +173,19 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
     <div className="flex min-h-dvh flex-col pb-40 pt-4">
       <div className="mb-6 flex items-center gap-3">
         <button onClick={() => (tally.total > 0 ? setConfirmExit(true) : onExit())} className="rounded-xl p-2 text-[var(--muted)] hover:bg-[var(--surface-2)]" aria-label={tr("나가기")}><X /></button>
-        <Progress value={progress} max={firstPassTotal} className="h-4" label={tr("진행도")} />
+        <div className="flex h-2.5 flex-1 gap-[3px]" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={firstPassTotal} aria-label={tr("진행도")}>
+          {items.map((it, i) => <span key={it.ex.id + i} className={cn("flex-1 rounded-[1px] transition-colors", i < progress ? "bg-[var(--accent)]" : "bg-[color-mix(in_oklab,var(--border)_55%,transparent)]")} />)}
+        </div>
         {useHearts ? (
           <span className="flex items-center gap-1 font-black text-berry"><Heart className="fill-berry" size={22} />{hearts}</span>
         ) : (
-          <span className="whitespace-nowrap rounded-xl bg-[var(--surface-2)] px-2 py-1 text-xs font-bold text-[var(--muted)]" title={tr("이 모드에서는 하트가 줄지 않아요")}>{tr("하트 없음")}</span>
+          <span className="whitespace-nowrap text-xs text-[var(--muted)]" title={tr("이 모드에서는 하트가 줄지 않아요")}>{tr("하트 없음")}</span>
         )}
       </div>
 
       <div key={`${item.ex.id}-${idx}`} className="animate-rise flex-1">
-        {isRetry && <p className="mb-2 flex items-center gap-1 text-sm font-extrabold text-coral"><Sparkles size={16} /> {tr("앞에서 틀린 문제예요. 다시 도전!")}</p>}
-        <h2 className="mb-4 text-sm font-extrabold uppercase tracking-wide text-[var(--muted)]">{exerciseTitle(item.ex)}</h2>
+        {isRetry && <p className="mb-2 flex items-center gap-1 text-sm font-extrabold text-coral">{tr("앞에서 틀린 문제예요. 다시 도전!")}</p>}
+        <h2 className="mb-5 text-lg font-bold">{exerciseTitle(item.ex)}</h2>
         <ExerciseView ex={item.ex} response={response} setResponse={setResponse} locked={!!result} onEnter={check} />
       </div>
 
@@ -200,7 +203,7 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
 
       {outOfHearts && result && (
         <div className="fixed inset-x-0 top-16 z-50 mx-auto max-w-md px-4">
-          <div className="animate-pop rounded-2xl border-2 border-berry/40 bg-[var(--surface)] p-4 text-center shadow-xl">
+          <div className="animate-pop rounded-xl border border-berry/40 bg-[var(--surface)] p-4 text-center shadow-xl">
             <Heart size={28} className="mx-auto text-berry" />
             <p className="mt-1 font-black">{tr("하트를 모두 사용했어요")}</p>
             <p className="keep-all text-sm text-[var(--muted)]">{tr("이 해설을 확인한 뒤 시험이 종료됩니다. 복습을 하면 하트를 얻을 수 있고, 30분마다 1개씩 자동으로 회복돼요.")}</p>
@@ -210,8 +213,8 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
 
       {confirmExit && (
         <div className="fixed inset-0 z-50 grid place-items-end bg-navy-950/60 sm:place-items-center" onClick={() => setConfirmExit(false)}>
-          <div className="animate-rise w-full rounded-t-3xl bg-[var(--surface)] p-6 text-center sm:max-w-sm sm:rounded-3xl" onClick={(e) => e.stopPropagation()}>
-            <Flag className="mx-auto text-[var(--accent)]" size={32} />
+          <div className="animate-rise w-full rounded-t-2xl bg-[var(--surface)] p-6 text-center sm:max-w-sm sm:rounded-2xl" onClick={(e) => e.stopPropagation()}>
+            <Flag className="mx-auto text-[var(--accent-ink)]" size={32} />
             <p className="mt-2 text-lg font-black">{tr("정말 그만둘까요?")}</p>
             <p className="keep-all mt-1 text-sm text-[var(--muted)]">{tr("지금 나가면 이번 레슨은 완료되지 않아요. 지금까지 푼 문제의 기록과 복습 항목은 저장됩니다.")}</p>
             <div className="mt-5 grid gap-2">
@@ -226,11 +229,11 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
 }
 
 export function StudyLink({ href }: { href: string }) {
-  return <Link href={href} className="inline-flex items-center gap-1 text-sm font-bold text-[var(--accent)]"><BookOpen size={16} /> {tr("설명 다시 보기")}</Link>;
+  return <Link href={href} className="inline-flex items-center gap-1 text-sm font-bold text-[var(--accent-ink)]"><BookOpen size={16} /> {tr("설명 다시 보기")}</Link>;
 }
 
 export function TutorLink({ q }: { q: string }) {
-  return <Link href={`/tutor?q=${encodeURIComponent(q)}`} className="inline-flex items-center gap-1 text-sm font-bold text-[var(--accent)]"><Bot size={16} /> {tr("AI 튜터에게 물어보기")}</Link>;
+  return <Link href={`/tutor?q=${encodeURIComponent(q)}`} className="inline-flex items-center gap-1 text-sm font-bold text-[var(--accent-ink)]"><Bot size={16} /> {tr("AI 튜터에게 물어보기")}</Link>;
 }
 
 export function useStableItems(factory: () => SessionItem[], deps: unknown[]) {

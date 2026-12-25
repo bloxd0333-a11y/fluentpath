@@ -7,7 +7,7 @@ import { courses } from "@/content/courses";
 import type { CEFR } from "@/content/types";
 import { Button, cn } from "./ui";
 import { pick, tr } from "@/lib/i18n";
-import { Doodle } from "./art";
+import { DoodleArt } from "./art";
 
 const GOALS = [
   { xp: 30, label: "가볍게", desc: "하루 5분" },
@@ -31,15 +31,14 @@ export function Onboarding() {
       <div className="mx-auto flex min-h-dvh max-w-lg flex-col px-6 py-10">
         <div className="mb-8 flex gap-2" aria-hidden>
           {[0, 1, 2].map((i) => (
-            <div key={i} className={cn("h-2 flex-1 rounded-full", i <= step ? "bg-[var(--accent)]" : "bg-[var(--surface-2)]")} />
+            <div key={i} className={cn("h-1.5 flex-1 rounded-[1px]", i <= step ? "bg-[var(--accent)]" : "bg-[var(--border)]")} />
           ))}
         </div>
 
         {step === 0 && (
           <div className="animate-rise flex flex-1 flex-col">
-            <div className="mb-6 flex items-end gap-4">
-              <img src="/icon.svg" alt="" className="size-16" />
-              <Doodle name="reading" className="h-32 w-40" />
+            <div className="panel mb-7 flex h-52 items-end justify-center overflow-hidden rounded-[var(--radius-card)]">
+              <DoodleArt name="reading-side" className="-mb-8 h-60" />
             </div>
             <h1 className="text-3xl font-black">{tr("FluentPath에 오신 것을 환영해요!")}</h1>
             <p className="keep-all mt-3 text-[var(--muted)]">
@@ -51,12 +50,12 @@ export function Onboarding() {
               value={name}
               onChange={(e) => setName(e.target.value.slice(0, 24))}
               placeholder={tr("이름 또는 닉네임")}
-              className="mt-2 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-lg font-bold outline-none focus:border-[var(--accent)]"
+              className="mt-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-lg font-bold outline-none focus:border-[var(--accent)]"
               autoFocus
             />
             {cloud && !session && (
               <p className="keep-all mt-4 text-sm text-[var(--muted)]">
-                {tr("이미 계정이 있나요?")} <Link href="/login" onClick={finish} className="font-bold text-[var(--accent)] underline">{tr("로그인")}</Link> {tr("하면 다른 기기의 진도를 불러옵니다.")}
+                {tr("이미 계정이 있나요?")} <Link href="/login" onClick={finish} className="font-bold text-[var(--accent-ink)] underline">{tr("로그인")}</Link> {tr("하면 다른 기기의 진도를 불러옵니다.")}
               </p>
             )}
             <div className="flex-1" />
@@ -74,11 +73,11 @@ export function Onboarding() {
                   key={c.level}
                   onClick={() => setLevel(c.level)}
                   className={cn(
-                    "flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left transition",
-                    level === c.level ? "border-[var(--accent)] bg-sky-50 dark:bg-navy-800" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
+                    "flex items-center gap-4 rounded-xl border px-4 py-3 text-left transition",
+                    level === c.level ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
                   )}
                 >
-                  <span className="grid size-12 place-items-center rounded-xl bg-[var(--accent)] text-lg font-black text-white">{c.level}</span>
+                  <span className="w-12 shrink-0 font-display text-2xl font-bold text-[var(--accent-ink)]">{c.level}</span>
                   <span>
                     <span className="block font-extrabold">{pick(`${c.nameKo} · ${c.name}`, c.name)}</span>
                     <span className="keep-all block text-sm text-[var(--muted)]">{tr(c.description)}</span>
@@ -101,8 +100,8 @@ export function Onboarding() {
                   key={g.xp}
                   onClick={() => setGoal(g.xp)}
                   className={cn(
-                    "rounded-2xl border-2 p-4 text-left transition",
-                    goal === g.xp ? "border-[var(--accent)] bg-sky-50 dark:bg-navy-800" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
+                    "rounded-xl border p-4 text-left transition",
+                    goal === g.xp ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
                   )}
                 >
                   <span className="block text-lg font-black">{tr(g.label)}</span>

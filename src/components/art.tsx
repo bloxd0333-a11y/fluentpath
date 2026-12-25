@@ -14,6 +14,8 @@ import laying from "@/assets/doodles/laying.svg";
 import loving from "@/assets/doodles/loving.svg";
 import meditating from "@/assets/doodles/meditating.svg";
 import plant from "@/assets/doodles/plant.svg";
+import readingSide from "@/assets/doodles/reading-side.svg";
+import running from "@/assets/doodles/running.svg";
 import reading from "@/assets/doodles/reading.svg";
 import sittingReading from "@/assets/doodles/sitting-reading.svg";
 import sitting from "@/assets/doodles/sitting.svg";
@@ -37,14 +39,18 @@ type Asset = string | { src: string };
 const url = (a: Asset) => (typeof a === "string" ? a : a.src);
 
 const DOODLES = {
-  clumsy, coffee, dancing, jumping, laying, loving, meditating, plant, reading, "sitting-reading": sittingReading, sitting, unboxing,
+  clumsy, coffee, dancing, jumping, laying, loving, meditating, plant, reading, "reading-side": readingSide, running, "sitting-reading": sittingReading, sitting, unboxing,
 } satisfies Record<string, Asset>;
+/** The bare drawing, for panels that are light in both themes. */
+export function DoodleArt({ name, className }: { name: DoodleName; className?: string }) {
+  return <img src={url(DOODLES[name])} alt="" className={className} draggable={false} />;
+}
 export type DoodleName = keyof typeof DOODLES;
 
-/** A hand-drawn illustration on a light bubble, so the navy ink also reads in dark mode. */
+/** A hand-drawn illustration, straight on the page. Dark mode puts it on a light sheet so the navy ink reads. */
 export function Doodle({ name, className }: { name: DoodleName; className?: string }) {
   return (
-    <div className={cn("rounded-[2rem] bg-sky-50 p-3 dark:bg-sky-100", className)}>
+    <div className={cn("dark:rounded-xl dark:bg-[#dcecf9] dark:p-3", className)}>
       <img src={url(DOODLES[name])} alt="" className="h-full w-full object-contain" draggable={false} />
     </div>
   );
@@ -61,7 +67,7 @@ export function PeepAvatar({ seed, className, size }: { seed: string; className?
 
 /** Fish Coin icon (replaces the 🐟 emoji). */
 export function Coin({ size = 16, className }: { size?: number; className?: string }) {
-  return <Fish size={size} strokeWidth={2.5} className={cn("inline-block shrink-0 align-[-0.15em]", !className?.includes("text-") && "text-sky-500", className)} aria-label="Fish Coins" />;
+  return <Fish size={size} strokeWidth={2.5} className={cn("inline-block shrink-0 align-[-0.15em]", !className?.includes("text-") && "text-[var(--accent-ink)]", className)} aria-label="Fish Coins" />;
 }
 
 // Translated strings still carry these emoji (they are part of every language's text);
@@ -88,13 +94,13 @@ export function IconText({ text, size = 16 }: { text: string; size?: number }) {
 // Shop items drawn with icons. The animal avatars keep their emoji until
 // custom art is made for them.
 const ITEM_ICONS: Record<string, { icon: LucideIcon; className: string }> = {
-  "streak-freeze": { icon: Snowflake, className: "text-sky-400" },
-  "acc-glasses": { icon: Glasses, className: "text-navy-800 dark:text-sky-100" },
-  "acc-cap": { icon: GraduationCap, className: "text-navy-800 dark:text-sky-100" },
-  "acc-crown": { icon: Crown, className: "fill-gold text-amber-600" },
+  "streak-freeze": { icon: Snowflake, className: "text-[var(--accent-ink)]" },
+  "acc-glasses": { icon: Glasses, className: "text-[var(--text)]" },
+  "acc-cap": { icon: GraduationCap, className: "text-[var(--text)]" },
+  "acc-crown": { icon: Crown, className: "fill-gold text-[var(--text)]" },
   "anim-confetti": { icon: PartyPopper, className: "text-gold" },
-  "anim-fireworks": { icon: Sparkles, className: "fill-gold text-amber-500" },
-  "anim-fish": { icon: Fish, className: "text-sky-500" },
+  "anim-fireworks": { icon: Sparkles, className: "fill-gold text-[var(--text)]" },
+  "anim-fish": { icon: Fish, className: "text-[var(--accent-ink)]" },
 };
 
 export const DEFAULT_AVATAR = "avatar-fish";

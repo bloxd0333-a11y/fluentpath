@@ -1,9 +1,9 @@
 "use client";
 
-import { AlertTriangle, ArrowLeftRight, Lightbulb, Volume2, Turtle, ListChecks, Sigma } from "lucide-react";
+import { Volume2, Turtle } from "lucide-react";
 import type { GrammarTopic, PronunciationTopic, VocabEntry } from "@/content/types";
 import { speak } from "@/lib/speech";
-import { Card, Pill } from "@/components/ui";
+import { Card } from "@/components/ui";
 import { pick, tr } from "@/lib/i18n";
 import { IconText } from "@/components/art";
 
@@ -12,7 +12,7 @@ export function SpeakButton({ text, slow = false, size = 18, label }: { text: st
     <button
       type="button"
       onClick={() => speak(text, { slow })}
-      className="inline-flex shrink-0 items-center gap-1 rounded-xl p-1.5 text-[var(--accent)] hover:bg-[var(--surface-2)]"
+      className="inline-flex shrink-0 items-center gap-1 rounded-xl p-1.5 text-[var(--accent-ink)] hover:bg-[var(--surface-2)]"
       aria-label={label ?? `${slow ? tr("천천히 듣기") : tr("듣기")}: ${text}`}
       title={slow ? tr("천천히 듣기") : tr("듣기")}
     >
@@ -21,12 +21,12 @@ export function SpeakButton({ text, slow = false, size = 18, label }: { text: st
   );
 }
 
-function Section({ letter, title, icon, children }: { letter: string; title: string; icon?: React.ReactNode; children: React.ReactNode }) {
+function Section({ letter, title, children }: { letter: string; title: string; children: React.ReactNode }) {
   return (
-    <section className="animate-rise">
-      <h3 className="mb-2 flex items-center gap-2 text-lg font-black">
-        <span className="grid size-7 place-items-center rounded-lg bg-[var(--accent)] text-sm text-white">{letter}</span>
-        {title} {icon}
+    <section className="border-t border-[var(--text)] pt-4">
+      <h3 className="mb-3 flex items-baseline gap-3 text-xl font-bold">
+        <span className="text-[var(--accent-ink)]">{letter}</span>
+        {title}
       </h3>
       {children}
     </section>
@@ -35,27 +35,27 @@ function Section({ letter, title, icon, children }: { letter: string; title: str
 
 export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
   return (
-    <div className="flex flex-col gap-7">
+    <div className="flex flex-col gap-9">
       <div>
-        <Pill className="bg-sky-100 text-sky-700 dark:bg-navy-800 dark:text-sky-300">{topic.level} {tr("문법")}</Pill>
-        <h2 className="mt-2 text-2xl font-black">{pick(topic.titleKo, topic.title)}</h2>
-        <p className="font-bold text-[var(--muted)]">{pick(topic.title, topic.titleKo)}</p>
+        <p className="text-sm text-[var(--muted)]">{topic.level} {tr("문법")}</p>
+        <h2 className="mt-1 text-3xl font-bold">{pick(topic.titleKo, topic.title)}</h2>
+        <p className={pick("four-line mt-2 text-xl", "text-[var(--muted)]")}>{pick(topic.title, topic.titleKo)}</p>
       </div>
 
       <Section letter="A" title={tr("개념 소개")}>
         <p className="keep-all leading-8">{topic.concept}</p>
       </Section>
 
-      <Section letter="B" title={tr("문장 구조")} icon={<Sigma size={18} className="text-[var(--muted)]" />}>
+      <Section letter="B" title={tr("문장 구조")}>
         <div className="flex flex-col gap-2">
           {topic.structure.formulas.map((f) => (
-            <code key={f} className="keep-all rounded-xl bg-navy-900 px-4 py-2.5 font-mono text-sm font-bold text-sky-200">{f}</code>
+            <code key={f} className="keep-all rounded-xl bg-[var(--accent-soft)] px-4 py-3 font-study text-lg">{f}</code>
           ))}
         </div>
         <ul className="mt-3 grid gap-2 sm:grid-cols-3">
           {topic.structure.parts.map((p) => (
-            <li key={p.label} className="rounded-xl bg-[var(--surface-2)] p-3 text-sm">
-              <p className="font-extrabold">{p.label}</p>
+            <li key={p.label} className="border-t border-[var(--border)] pt-2 text-sm">
+              <p className="font-bold">{p.label}</p>
               <p className="keep-all text-[var(--muted)]">{p.ko}</p>
             </li>
           ))}
@@ -67,7 +67,7 @@ export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
         <div className="prose-ko flex flex-col gap-4">
           {topic.explanation.map((s) => (
             <div key={s.heading}>
-              <h4 className="mb-1 font-extrabold text-[var(--accent)]">{s.heading}</h4>
+              <h4 className="mb-1 font-bold"><span className="marker">{s.heading}</span></h4>
               <p>{s.body}</p>
             </div>
           ))}
@@ -75,39 +75,40 @@ export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
       </Section>
 
       <Section letter="D" title={tr("예문")}>
-        <ul className="flex flex-col gap-3">
-          {topic.examples.map((e) => (
-            <li key={e.en}>
-              <Card className="p-4">
-                <div className="flex items-start gap-2">
-                  <p className="flex-1 text-lg font-bold">{e.en}</p>
+        <ol className="-mt-2">
+          {topic.examples.map((e, i) => (
+            <li key={e.en} className="grid grid-cols-[1.75rem_1fr] border-b border-[var(--border)] py-4 last:border-0">
+              <span className="pt-0.5 font-study text-[var(--muted)]">{i + 1}</span>
+              <div>
+                <div className="flex items-start gap-1">
+                  <p className="flex-1 font-study text-xl">{e.en}</p>
                   <SpeakButton text={e.en} />
                   <SpeakButton text={e.en} slow />
                 </div>
-                <p className="text-[var(--muted)]">{e.ko}</p>
-                <p className="keep-all mt-2 flex gap-1.5 text-sm"><Lightbulb size={16} className="mt-0.5 shrink-0 text-gold" />{e.note}</p>
-              </Card>
+                <p>{e.ko}</p>
+                <p className="keep-all mt-1.5 text-sm text-[var(--muted)]">{e.note}</p>
+              </div>
             </li>
           ))}
-        </ul>
+        </ol>
       </Section>
 
-      <Section letter="E" title={tr("자주 하는 실수")} icon={<AlertTriangle size={18} className="text-coral" />}>
+      <Section letter="E" title={tr("자주 하는 실수")}>
         <ul className="flex flex-col gap-2">
           {topic.mistakes.map((m) => (
-            <li key={m.wrong} className="rounded-2xl border-2 border-[var(--border)] p-3">
-              <p className="font-bold text-coral line-through decoration-2">✗ {m.wrong}</p>
-              <p className="font-bold text-mint">✓ {m.right}</p>
+            <li key={m.wrong} className="border-b border-[var(--border)] pb-3 last:border-0">
+              <p className="font-study text-lg text-[var(--muted)] line-through decoration-[var(--pen)] decoration-2">{m.wrong}</p>
+              <p className="font-study text-lg text-coral">{m.right}</p>
               <p className="keep-all mt-1 text-sm text-[var(--muted)]">{m.why}</p>
             </li>
           ))}
         </ul>
       </Section>
 
-      <Section letter="F" title={`${tr("비교")}: ${topic.comparison.title}`} icon={<ArrowLeftRight size={18} className="text-[var(--muted)]" />}>
-        <div className="overflow-x-auto rounded-2xl border-2 border-[var(--border)]">
+      <Section letter="F" title={`${tr("비교")}: ${topic.comparison.title}`}>
+        <div className="overflow-x-auto border-y border-[var(--border)]">
           <table className="w-full text-left text-sm">
-            <thead className="bg-[var(--surface-2)]">
+            <thead className="border-b border-[var(--text)]">
               <tr>{topic.comparison.headers.map((h) => <th key={h} className="p-3 font-extrabold">{h}</th>)}</tr>
             </thead>
             <tbody>
@@ -123,7 +124,7 @@ export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
         <p className="keep-all mt-3 text-sm leading-7">{topic.comparison.summary}</p>
       </Section>
 
-      <Section letter="G" title={tr("이해도 확인")} icon={<ListChecks size={18} className="text-[var(--muted)]" />}>
+      <Section letter="G" title={tr("이해도 확인")}>
         <p className="keep-all text-sm text-[var(--muted)]">{tr("다음 단계의 연습 문제가 이 문법을 다양한 방식(빈칸, 오류 수정, 문장 바꾸기, 번역 등)으로 확인합니다. 각 문제 뒤에 자세한 해설이 나옵니다.")}</p>
       </Section>
     </div>
@@ -140,14 +141,14 @@ export function PronunciationGuide({ topic }: { topic: PronunciationTopic }) {
     ["억양", topic.intonation],
   ];
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-9">
       <div>
-        <Pill className="bg-sky-100 text-sky-700 dark:bg-navy-800 dark:text-sky-300">{topic.level} {tr("발음")}</Pill>
-        <h2 className="mt-2 text-2xl font-black">{pick(topic.titleKo, topic.title)}</h2>
+        <p className="text-sm text-[var(--muted)]">{topic.level} {tr("발음")}</p>
+        <h2 className="mt-1 text-3xl font-bold">{pick(topic.titleKo, topic.title)}</h2>
         <div className="mt-3 flex flex-wrap gap-2">
           {topic.sounds.map((s) => (
-            <span key={s.symbol} className="rounded-2xl bg-navy-900 px-4 py-2 font-mono text-lg font-black text-sky-200">
-              {s.symbol} <span className="font-sans text-sm font-bold text-sky-100/70">{s.label}</span>
+            <span key={s.symbol} className="rounded-xl border border-[var(--text)] px-4 py-2 font-study text-2xl">
+              {s.symbol} <span className="font-sans text-sm text-[var(--muted)]">{s.label}</span>
             </span>
           ))}
         </div>
@@ -159,12 +160,12 @@ export function PronunciationGuide({ topic }: { topic: PronunciationTopic }) {
       ))}
       <Section letter="G" title={tr("발음 예시 {n}개", { n: topic.examples.length })}>
         <p className="mb-3 text-sm text-[var(--muted)]"><IconText text={tr("🔊를 눌러 듣고, 소리 내어 따라 해 보세요. 🐢는 천천히 듣기입니다.")} /></p>
-        <ul className="grid gap-2 sm:grid-cols-2">
+        <ul className="grid gap-x-8 sm:grid-cols-2">
           {topic.examples.map((e) => (
-            <li key={e.word} className="flex items-center gap-2 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-3">
+            <li key={e.word} className="flex items-center gap-2 border-b border-[var(--border)] py-3">
               <div className="min-w-0 flex-1">
-                <p className="text-lg font-black">{e.word}</p>
-                <p className="text-sm text-[var(--muted)]"><span className="font-mono">{e.ipa}</span> · {e.ko}</p>
+                <p className="font-study text-xl">{e.word}</p>
+                <p className="text-sm text-[var(--muted)]"><span className="font-study">{e.ipa}</span> · {e.ko}</p>
               </div>
               <SpeakButton text={e.word} />
               <SpeakButton text={e.word} slow />
@@ -181,17 +182,17 @@ export function VocabCard({ v }: { v: VocabEntry }) {
     <Card className="p-5">
       <div className="flex items-start gap-2">
         <div className="flex-1">
-          <p className="text-2xl font-black">{v.word}</p>
-          <p className="text-sm text-[var(--muted)]"><span className="font-mono">{v.ipa}</span> · {v.pos} · {v.level}</p>
+          <p className="four-line text-3xl">{v.word}</p>
+          <p className="mt-2 text-sm text-[var(--muted)]"><span className="font-study text-base">{v.ipa}</span> · {v.pos} · {v.level}</p>
         </div>
         <SpeakButton text={v.word} size={22} />
         <SpeakButton text={v.word} slow size={22} />
       </div>
-      <p className="mt-2 text-lg font-extrabold text-[var(--accent)]">{v.ko}</p>
+      <p className="mt-2 text-xl font-bold"><span className="marker">{v.ko}</span></p>
       <ul className="mt-3 flex flex-col gap-2">
         {v.examples.map((e) => (
-          <li key={e.en} className="rounded-xl bg-[var(--surface-2)] p-3">
-            <div className="flex items-start gap-1"><p className="flex-1 font-bold">{e.en}</p><SpeakButton text={e.en} size={16} /></div>
+          <li key={e.en} className="border-t border-[var(--border)] pt-2.5">
+            <div className="flex items-start gap-1"><p className="flex-1 font-study text-lg">{e.en}</p><SpeakButton text={e.en} size={16} /></div>
             <p className="text-sm text-[var(--muted)]">{e.ko}</p>
           </li>
         ))}
@@ -206,7 +207,7 @@ export function VocabCard({ v }: { v: VocabEntry }) {
         )}
         <div><dt className="font-extrabold">{tr("실제 사용")}</dt><dd className="keep-all text-[var(--muted)]">{v.usage}</dd></div>
         {v.register && <div><dt className="font-extrabold">{tr("격식 / 비격식")}</dt><dd className="keep-all text-[var(--muted)]">{v.register}</dd></div>}
-        {v.mistake && <div className="rounded-xl border-2 border-coral/30 p-2"><dt className="font-extrabold text-coral">{tr("주의할 실수")}</dt><dd className="keep-all">{v.mistake}</dd></div>}
+        {v.mistake && <div className="border-t border-[var(--border)] pt-2"><dt className="font-extrabold text-coral">{tr("주의할 실수")}</dt><dd className="keep-all">{v.mistake}</dd></div>}
       </dl>
     </Card>
   );

@@ -73,12 +73,12 @@ export default function LeaderboardPage() {
   if (!cloud || !session) {
     return (
       <div className="mx-auto max-w-2xl">
-        <h1 className="mb-4 text-2xl font-black">{tr("랭킹")}</h1>
-        <Card className="p-5">
-          <p className="text-sm font-bold text-[var(--muted)]">{tr("이번 주 내 XP")}</p>
-          <p className="text-4xl font-black">{state.weekly.xp.toLocaleString()} XP</p>
+        <h1 className="mb-4 text-3xl font-bold">{tr("랭킹")}</h1>
+        <section className="border-y border-[var(--text)] py-5">
+          <p className="text-sm text-[var(--muted)]">{tr("이번 주 내 XP")}</p>
+          <p className="font-display text-5xl font-bold tabular-nums">{state.weekly.xp.toLocaleString()} XP</p>
           <p className="mt-1 text-sm text-[var(--muted)]">{tr("주간 리그 종료까지 {time}", { time: daysLeft() })}</p>
-        </Card>
+        </section>
         <Empty
           icon="Trophy"
           doodle="unboxing"
@@ -96,9 +96,9 @@ export default function LeaderboardPage() {
   return (
     <div className="mx-auto max-w-2xl">
       <div className="mb-5 flex items-center gap-4">
-        <div className="grid size-16 place-items-center rounded-2xl text-white" style={{ background: LEAGUE_COLORS[league] }}><Shield size={34} className="fill-white/30" /></div>
+        <div className="grid size-16 place-items-center " style={{ color: LEAGUE_COLORS[league] }}><Shield size={56} strokeWidth={1.5} className="fill-current stroke-[var(--text)]" /></div>
         <div>
-          <h1 className="text-2xl font-black">{tr("{name} 리그", { name: tr(LEAGUE_KO[league]) })}</h1>
+          <h1 className="text-3xl font-bold">{tr("{name} 리그", { name: tr(LEAGUE_KO[league]) })}</h1>
           <p className="text-sm text-[var(--muted)]">{tr("종료까지 {time} · 상위 {up}명 승급, 하위 {down}명 강등", { time: daysLeft(), up: PROMOTE_TOP, down: DEMOTE_BOTTOM })}</p>
         </div>
       </div>
@@ -110,13 +110,13 @@ export default function LeaderboardPage() {
 
       <div className="mb-4 flex gap-2">
         {(["league", "friends"] as const).map((t) => (
-          <button key={t} onClick={() => setTab(t)} className={cn("flex-1 rounded-2xl border-2 py-2 font-extrabold", tab === t ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
+          <button key={t} onClick={() => setTab(t)} className={cn("flex-1 rounded-xl border py-2 font-extrabold", tab === t ? "border-[var(--accent)] bg-[var(--accent)] text-[var(--on-accent)]" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
             {t === "league" ? tr("리그") : tr("친구")}
           </button>
         ))}
       </div>
 
-      {error && <p className="mb-4 rounded-2xl bg-red-50 p-3 text-sm font-bold text-coral dark:bg-red-950/30">{tr("랭킹을 불러오지 못했어요")}: {error}</p>}
+      {error && <p className="mb-4 rounded-2xl bg-[var(--wrong-bg)] p-3 text-sm font-bold text-coral ">{tr("랭킹을 불러오지 못했어요")}: {error}</p>}
       {!rows && !error && <Spinner />}
 
       {rows && (
@@ -129,8 +129,8 @@ export default function LeaderboardPage() {
                 const promote = tab === "league" && i < PROMOTE_TOP && league < LEAGUE_KO.length - 1 && r.xp > 0;
                 const demote = tab === "league" && rows.length > PROMOTE_TOP + DEMOTE_BOTTOM && i >= rows.length - DEMOTE_BOTTOM && league > 0;
                 return (
-                  <li key={r.user_id} className={cn("flex items-center gap-3 border-b border-[var(--border)] px-4 py-3 last:border-0", r.is_me && "bg-sky-50 dark:bg-navy-800")}>
-                    <span className={cn("w-6 text-center font-black", i < 3 ? "text-gold" : "text-[var(--muted)]")}>{i + 1}</span>
+                  <li key={r.user_id} className={cn("flex items-center gap-3 border-b border-[var(--border)] px-4 py-3 last:border-0", r.is_me && "bg-[var(--accent-soft)]")}>
+                    <span className={cn("w-6 text-center font-display text-xl font-bold", i < 3 ? "text-coral" : "text-[var(--muted)]")}>{i + 1}</span>
                     <span className="grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-[var(--surface-2)] text-2xl"><ItemArt item={shopItemById[r.avatar ?? ""]} size={r.avatar && r.avatar !== "avatar-fish" ? 24 : 40} seed={r.display_name} /></span>
                     <span className="min-w-0 flex-1 truncate font-extrabold">{r.display_name}{r.is_me && ` (${tr("나")})`}</span>
                     {promote && <ArrowUp size={16} className="text-mint" aria-label={tr("승급권")} />}
@@ -152,7 +152,7 @@ export default function LeaderboardPage() {
             <Button variant="secondary" className="!px-3 !py-2" onClick={() => board?.friend_code && navigator.clipboard.writeText(board.friend_code).then(() => setMsg(tr("복사했어요.")))} aria-label={tr("복사")}><Copy size={18} /></Button>
           </div>
           <form className="mt-3 flex gap-2" onSubmit={(e) => { e.preventDefault(); addFriend(); }}>
-            <input value={code} onChange={(e) => setCode(e.target.value.slice(0, 12))} placeholder={tr("친구 코드 입력")} className="min-w-0 flex-1 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold uppercase" />
+            <input value={code} onChange={(e) => setCode(e.target.value.slice(0, 12))} placeholder={tr("친구 코드 입력")} className="min-w-0 flex-1 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold uppercase" />
             <Button className="!px-3 !py-2" disabled={!code.trim()}><UserPlus size={18} /> {tr("추가")}</Button>
           </form>
           {msg && <p className="mt-2 text-sm font-bold text-[var(--muted)]">{msg}</p>}
