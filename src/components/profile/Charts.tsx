@@ -22,11 +22,11 @@ export function DayBars({ data, unit, label }: { data: { key: string; label: str
             tabIndex={0}
           >
             <div
-              className="w-full max-w-7 rounded-t-[4px] transition-[height] duration-500"
+              className="w-full max-w-7 rounded-t-[2px] transition-[height] duration-500"
               style={{ height: `${(d.value / max) * 100}%`, minHeight: d.value ? 3 : 0, background: "var(--accent)", opacity: hover === null || hover === i ? 1 : 0.45 }}
             />
             {hover === i && (
-              <div className="pointer-events-none absolute -top-9 z-10 whitespace-nowrap rounded-lg bg-navy-900 px-2 py-1 text-xs font-bold text-white shadow">
+              <div className="pointer-events-none absolute -top-9 z-10 whitespace-nowrap rounded-lg bg-[var(--text)] px-2 py-1 text-xs font-bold text-[var(--bg)]">
                 {d.label} · {d.value.toLocaleString()}{unit}
               </div>
             )}
@@ -56,8 +56,8 @@ export function PercentBars({ rows }: { rows: { label: string; pct: number | nul
             <span className="font-bold">{r.label}</span>
             <span className="text-[var(--muted)]">{r.pct === null ? tr("기록 없음") : `${r.pct}%`} · {r.detail}</span>
           </div>
-          <div className="h-2.5 w-full overflow-hidden rounded-full bg-[var(--surface-2)]">
-            {r.pct !== null && <div className="h-full rounded-full" style={{ width: `${Math.max(r.pct, 2)}%`, background: "var(--accent)" }} />}
+          <div className="h-2 w-full overflow-hidden rounded-[2px] bg-[color-mix(in_oklab,var(--border)_55%,transparent)]">
+            {r.pct !== null && <div className="h-full rounded-[2px]" style={{ width: `${Math.max(r.pct, 2)}%`, background: "var(--accent)" }} />}
           </div>
         </li>
       ))}

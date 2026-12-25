@@ -28,13 +28,13 @@ function Flashcards({ ids, onDone }: { ids: string[]; onDone: () => void }) {
       <button onClick={() => setFlipped(!flipped)} className="block w-full [perspective:1000px]" aria-label={tr("카드 뒤집기")}>
         <div className={cn("relative h-72 transition-transform duration-500 [transform-style:preserve-3d]", flipped && "[transform:rotateY(180deg)]")}>
           <Card className="absolute inset-0 flex flex-col items-center justify-center p-6 [backface-visibility:hidden]">
-            <p className="text-4xl font-black">{v.word}</p>
-            <p className="mt-2 font-mono text-[var(--muted)]">{v.ipa}</p>
+            <p className="four-line w-full text-center text-4xl">{v.word}</p>
+            <p className="mt-2 font-study text-[var(--muted)]">{v.ipa}</p>
             <p className="mt-6 text-sm text-[var(--muted)]">{tr("눌러서 뜻 확인")}</p>
           </Card>
           <Card className="absolute inset-0 flex flex-col items-center justify-center p-6 [backface-visibility:hidden] [transform:rotateY(180deg)]">
-            <p className="text-2xl font-black text-[var(--accent)]">{v.ko}</p>
-            <p className="mt-3 text-center font-bold">{v.examples[0].en}</p>
+            <p className="text-3xl font-bold text-[var(--accent-ink)]">{v.ko}</p>
+            <p className="mt-3 text-center font-study text-lg">{v.examples[0].en}</p>
             <p className="text-center text-sm text-[var(--muted)]">{v.examples[0].ko}</p>
           </Card>
         </div>
@@ -66,7 +66,7 @@ export default function NotebookPage() {
       <Link href="/practice" className="mb-3 inline-flex items-center gap-1 font-bold text-[var(--muted)]"><ArrowLeft size={18} /> {tr("연습")}</Link>
       <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-black">{tr("단어장")}</h1>
+          <h1 className="text-3xl font-bold">{tr("단어장")}</h1>
           <p className="text-[var(--muted)]">{tr("어휘 레슨에서 학습한 단어가 자동으로 저장돼요. {n}개", { n: state.notebook.length })}</p>
         </div>
         {state.notebook.length > 0 && !cards && <Button onClick={() => setCards(true)}><RotateCcw size={18} /> {tr("플래시카드")}</Button>}
@@ -81,11 +81,11 @@ export default function NotebookPage() {
         <Empty icon="Library" doodle="sitting-reading" title={tr("아직 저장된 단어가 없어요")} body={tr("어휘 레슨을 완료하면 단어와 예문이 여기에 쌓이고, 간격 반복으로 복습 일정이 잡혀요.")} action={<ButtonLink href="/" className="mt-3">{tr("레슨 하러 가기")}</ButtonLink>} />
       ) : (
         <>
-          <label className="mb-4 flex items-center gap-2 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-2">
+          <label className="mb-4 flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-2">
             <Search size={18} className="text-[var(--muted)]" />
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("단어 또는 뜻 검색")} className="flex-1 bg-transparent py-1 font-bold outline-none" />
           </label>
-          <ul className="flex flex-col gap-2">
+          <ul className="border-t border-[var(--text)]">
             {list.map((v) => {
               const item = state.srs[`vocab:${v.id}`];
               const days = item ? INTERVAL_DAYS[item.stage] : 0;
@@ -94,9 +94,9 @@ export default function NotebookPage() {
                   {open === v.id ? (
                     <div onClick={() => setOpen(null)}><VocabCard v={v} /></div>
                   ) : (
-                    <button onClick={() => setOpen(v.id)} className="flex w-full items-center gap-3 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-left hover:bg-[var(--surface-2)]">
-                      <span className="min-w-0 flex-1"><b>{v.word}</b> <span className="text-[var(--muted)]">· {v.ko}</span></span>
-                      {item && <Pill className={item.stage >= 4 ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300" : "bg-[var(--surface-2)] text-[var(--muted)]"}>{item.stage >= 4 ? tr("숙달") : tr("{n}일 간격", { n: days })}</Pill>}
+                    <button onClick={() => setOpen(v.id)} className="flex w-full items-center gap-3 border-b border-[var(--border)] px-1 py-3 text-left hover:bg-[var(--surface-2)]">
+                      <span className="min-w-0 flex-1"><span className="font-study text-xl">{v.word}</span> <span className="ml-2 text-[var(--muted)]">{v.ko}</span></span>
+                      {item && <Pill className={item.stage >= 4 ? "bg-[var(--right-bg)] text-mint" : "bg-[var(--surface-2)] text-[var(--muted)]"}>{item.stage >= 4 ? tr("숙달") : tr("{n}일 간격", { n: days })}</Pill>}
                     </button>
                   )}
                 </li>

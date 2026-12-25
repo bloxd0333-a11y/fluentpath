@@ -7,7 +7,7 @@ import { pronunciationTopics } from "@/content/pronunciation";
 import { lessons } from "@/content/courses";
 import { speechScore } from "@/lib/grading";
 import { listenOnce, sttSupported } from "@/lib/speech";
-import { Card, Pill, SectionTitle, cn } from "@/components/ui";
+import { Card, SectionTitle, cn } from "@/components/ui";
 import { SpeakButton } from "@/components/lesson/Teaching";
 import { pick, tr } from "@/lib/i18n";
 import { IconText } from "@/components/art";
@@ -48,9 +48,9 @@ function Recorder({ target }: { target: string }) {
             setListening(false);
           }
         }}
-        className={cn("inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-sm font-extrabold text-white", listening ? "animate-pulse bg-coral" : "bg-[var(--accent)]")}
+        className={cn("inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-sm font-bold", listening ? "animate-pulse bg-coral text-[var(--surface)]" : "bg-[var(--accent)] text-[var(--on-accent)]")}
       >
-        {listening ? <><Square size={14} className="fill-white" /> {tr("멈추기")}</> : <><Mic size={16} /> {tr("녹음하고 비교")}</>}
+        {listening ? <><Square size={14} className="fill-current" /> {tr("멈추기")}</> : <><Mic size={16} /> {tr("녹음하고 비교")}</>}
       </button>
       {err && <p className="mt-1 text-xs font-bold text-coral">{err}</p>}
       {result && (
@@ -68,31 +68,33 @@ export default function PronunciationLab() {
   return (
     <div className="mx-auto max-w-3xl">
       <Link href="/practice" className="mb-3 inline-flex items-center gap-1 font-bold text-[var(--muted)]"><ArrowLeft size={18} /> {tr("연습")}</Link>
-      <h1 className="text-2xl font-black">{tr("발음 연구실")}</h1>
+      <h1 className="text-3xl font-bold">{tr("발음 연구실")}</h1>
       <p className="keep-all mb-6 text-[var(--muted)]"><IconText text={tr("듣고(🔊), 천천히 듣고(🐢), 녹음해서 비교해 보세요. 비교는 브라우저 음성 인식이 알아들은 단어를 기준으로 하므로, 소리 하나하나의 정밀 평가가 아닌 '알아듣기 쉬운 발음인지'를 확인하는 용도입니다.")} /></p>
 
       <SectionTitle>{tr("소리별 레슨")}</SectionTitle>
-      <div className="mb-8 grid gap-3 sm:grid-cols-3">
+      <ul className="mb-10 grid gap-x-10 border-t border-[var(--text)] sm:grid-cols-2">
         {pronunciationTopics.map((p) => {
           const l = lessons.find((x) => x.pronunciationId === p.id);
           return (
-            <Link key={p.id} href={l ? `/lesson/${l.id}?study=1` : "#"}>
-              <Card className="h-full p-4 transition hover:border-[var(--accent)]">
-                <Pill className="bg-sky-100 text-sky-700 dark:bg-navy-800 dark:text-sky-300">{p.level}</Pill>
-                <p className="mt-2 font-mono text-xl font-black">{p.sounds.map((s) => s.symbol).join(" ")}</p>
-                <p className="font-bold">{pick(p.titleKo, p.title)}</p>
-              </Card>
-            </Link>
+            <li key={p.id} className="border-b border-[var(--border)]">
+              <Link href={l ? `/lesson/${l.id}?study=1` : "#"} className="group flex h-full items-baseline gap-4 py-3">
+                <span className="min-w-0 flex-1">
+                  <span className="block font-study text-2xl leading-snug">{p.sounds.map((s) => s.symbol).join("  ")}</span>
+                  <span className="keep-all underline-offset-4 group-hover:underline">{pick(p.titleKo, p.title)}</span>
+                </span>
+                <span className="text-sm text-[var(--muted)]">{p.level}</span>
+              </Link>
+            </li>
           );
         })}
-      </div>
+      </ul>
 
       <SectionTitle>{tr("강세 · 연음 · 억양")}</SectionTitle>
       <div className="mb-8 flex flex-col gap-3">
         {DRILLS.map((d) => (
           <Card key={d.text} className="p-4">
-            <p className="text-xs font-extrabold uppercase text-[var(--accent)]">{tr(d.label)}</p>
-            <div className="flex items-center gap-1"><p className="flex-1 text-lg font-black">{d.text}</p><SpeakButton text={d.text} /><SpeakButton text={d.text} slow /></div>
+            <p className="text-sm font-bold">{tr(d.label)}</p>
+            <div className="flex items-center gap-1"><p className="flex-1 font-study text-xl">{d.text}</p><SpeakButton text={d.text} /><SpeakButton text={d.text} slow /></div>
             <p className="keep-all text-sm text-[var(--muted)]">{tr(d.note)}</p>
             <Recorder target={d.text} />
           </Card>
@@ -101,7 +103,7 @@ export default function PronunciationLab() {
 
       <SectionTitle>{tr("내가 원하는 문장 연습")}</SectionTitle>
       <Card className="p-4">
-        <input value={custom} onChange={(e) => setCustom(e.target.value.slice(0, 200))} placeholder={tr("연습할 영어 단어나 문장을 입력하세요")} className="w-full rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold outline-none focus:border-[var(--accent)]" lang="en" />
+        <input value={custom} onChange={(e) => setCustom(e.target.value.slice(0, 200))} placeholder={tr("연습할 영어 단어나 문장을 입력하세요")} className="w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold outline-none focus:border-[var(--accent)]" lang="en" />
         {custom.trim() && (
           <div className="mt-2">
             <div className="flex items-center gap-1"><p className="flex-1 font-bold">{custom}</p><SpeakButton text={custom} /><SpeakButton text={custom} slow /></div>

@@ -23,9 +23,9 @@ const SLOT: Record<Exclude<ShopCategory, "powerup">, keyof ProgressState["invent
 };
 
 function Preview({ item, seed }: { item: ShopItem; seed: string }) {
-  if (item.category === "background") return <div className="h-16 w-full rounded-xl" style={{ background: item.value }} />;
-  if (item.category === "theme") return <div className="flex h-16 w-full items-center justify-center gap-2 rounded-xl bg-[var(--surface-2)]">{[0, 1, 2].map((i) => <span key={i} className="size-8 rounded-full border-b-4 border-black/20" style={{ background: item.value }} />)}</div>;
-  return <div className="grid h-16 w-full place-items-center rounded-xl bg-[var(--surface-2)] text-4xl"><ItemArt item={item} size={48} seed={seed} /></div>;
+  if (item.category === "background") return <div className="h-24 w-full rounded-xl" style={{ background: item.value }} />;
+  if (item.category === "theme") return <div className="flex h-24 w-full overflow-hidden rounded-xl">{[100, 60, 30].map((o) => <span key={o} className="flex-1" style={{ background: item.value, opacity: o / 100 }} />)}</div>;
+  return <div className="grid h-24 w-full place-items-center rounded-xl bg-[var(--surface-2)] text-4xl"><ItemArt item={item} size={60} seed={seed} /></div>;
 }
 
 export default function ShopPage() {
@@ -47,42 +47,42 @@ export default function ShopPage() {
 
   return (
     <div className="mx-auto max-w-4xl">
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+      <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-black">{tr("상점")}</h1>
+          <h1 className="text-3xl font-bold">{tr("상점")}</h1>
           <p className="keep-all text-[var(--muted)]">{tr("Fish Coins는 레슨·퀘스트·업적으로 모아요. 학습 콘텐츠는 모두 무료이며, 상점 아이템은 꾸미기와 스트릭 보호만 제공합니다.")}</p>
         </div>
-        <div className="rounded-2xl bg-sky-100 px-4 py-2 text-xl font-black text-sky-700 dark:bg-navy-800 dark:text-sky-200"><span className="flex items-center gap-1.5"><Coin size={22} /> {state.coins}</span></div>
+        <div className="font-display text-2xl font-bold tabular-nums"><span className="flex items-center gap-1.5"><Coin size={22} /> {state.coins}</span></div>
       </div>
       {msg && <p role="status" className="animate-rise mb-4 rounded-2xl bg-[var(--surface-2)] p-3 text-center font-bold">{msg}</p>}
 
       {CATS.map((c) => (
         <section key={c.id} className="mb-8">
-          <h2 className="mb-3 text-lg font-black">{tr(c.label)}</h2>
+          <h2 className="mb-3 border-t border-[var(--text)] pt-3 text-xl font-bold">{tr(c.label)}</h2>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {SHOP_ITEMS.filter((i) => i.category === c.id).map((item) => {
               const owned = item.category !== "powerup" && state.inventory.owned.includes(item.id);
               const slot = item.category !== "powerup" ? SLOT[item.category] : null;
               const equipped = slot ? state.inventory.equipped[slot] === item.id : false;
               return (
-                <Card key={item.id} className={cn("flex flex-col gap-2 p-3", equipped && "border-[var(--accent)]")}>
+                <Card key={item.id} className={cn("flex flex-col gap-2 p-3", equipped && "border-[var(--text)]")}>
                   <Preview item={item} seed={state.profile.displayName} />
                   <p className="font-extrabold">{item.id === DEFAULT_AVATAR ? tr("기본 아바타") : tr(item.nameKo)}</p>
                   <p className="keep-all flex-1 text-xs text-[var(--muted)]">{item.id === DEFAULT_AVATAR ? "" : tr(item.description)}</p>
                   {item.category === "powerup" ? (
                     <>
                       <p className="text-xs font-bold">{tr("보유")} {state.streak.freezes}/{MAX_FREEZES}</p>
-                      <Button className="!py-2 text-sm" disabled={state.streak.freezes >= MAX_FREEZES || state.coins < item.price} onClick={() => setConfirm(item)}><span className="flex items-center justify-center gap-1"><Coin className="text-current" /> {item.price}</span></Button>
+                      <Button variant="secondary" className="!py-2 text-sm" disabled={state.streak.freezes >= MAX_FREEZES || state.coins < item.price} onClick={() => setConfirm(item)}><span className="flex items-center justify-center gap-1"><Coin className="text-current" /> {item.price}</span></Button>
                     </>
                   ) : equipped ? (
-                    <div className="flex items-center justify-center gap-1 rounded-2xl bg-[var(--surface-2)] py-2 text-sm font-extrabold text-[var(--accent)]">
+                    <div className="flex items-center justify-center gap-1 rounded-2xl bg-[var(--surface-2)] py-2 text-sm font-extrabold text-[var(--accent-ink)]">
                       <Check size={16} /> {tr("사용 중")}
                       {item.category === "accessory" && <button className="ml-2 text-xs text-[var(--muted)] underline" onClick={() => update((s) => equipItem(s, null, "accessory"))}>{tr("해제")}</button>}
                     </div>
                   ) : owned ? (
                     <Button variant="secondary" className="!py-2 text-sm" onClick={() => update((s) => equipItem(s, item.id, slot!))}>{tr("사용하기")}</Button>
                   ) : (
-                    <Button className="!py-2 text-sm" disabled={state.coins < item.price} onClick={() => setConfirm(item)}><span className="flex items-center justify-center gap-1"><Coin className="text-current" /> {item.price}</span></Button>
+                    <Button variant="secondary" className="!py-2 text-sm" disabled={state.coins < item.price} onClick={() => setConfirm(item)}><span className="flex items-center justify-center gap-1"><Coin className="text-current" /> {item.price}</span></Button>
                   )}
                 </Card>
               );

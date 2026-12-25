@@ -38,7 +38,7 @@ function renderMarkdown(md: string): string {
       out.push(`<div class='my-2 overflow-x-auto rounded-xl border border-[var(--border)]'><table class='w-full text-sm'><thead class='bg-[var(--surface-2)]'><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`);
       continue;
     }
-    if (/^#{1,3} /.test(l)) out.push(`<h4 class='mt-3 mb-1 font-black text-[var(--accent)]'>${inline(l.replace(/^#+ /, ""))}</h4>`);
+    if (/^#{1,3} /.test(l)) out.push(`<h4 class='mt-3 mb-1 font-black text-[var(--accent-ink)]'>${inline(l.replace(/^#+ /, ""))}</h4>`);
     else if (/^\s*[-*] /.test(l)) out.push(`<li class='ml-5 list-disc'>${inline(l.replace(/^\s*[-*] /, ""))}</li>`);
     else if (/^\s*\d+\. /.test(l)) out.push(`<li class='ml-5 list-decimal'>${inline(l.replace(/^\s*\d+\. /, ""))}</li>`);
     else if (l.trim() === "") out.push("<div class='h-2'></div>");
@@ -111,10 +111,10 @@ function TutorInner() {
 
   return (
     <div className="mx-auto flex max-w-3xl flex-col">
-      <h1 className="text-2xl font-black">{tr("AI 튜터")}</h1>
+      <h1 className="text-3xl font-bold">{tr("AI 튜터")}</h1>
       <div className="my-4 flex gap-2 overflow-x-auto" role="tablist">
         {MODES.map((x) => (
-          <button key={x.id} role="tab" aria-selected={mode === x.id} onClick={() => { setMode(x.id); setMsgs([]); }} className={cn("flex shrink-0 items-center gap-1.5 rounded-2xl border-2 px-4 py-2 font-extrabold", mode === x.id ? "border-[var(--accent)] bg-[var(--accent)] text-white" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
+          <button key={x.id} role="tab" aria-selected={mode === x.id} onClick={() => { setMode(x.id); setMsgs([]); }} className={cn("flex shrink-0 items-center gap-1.5 rounded-xl border px-4 py-2 font-extrabold", mode === x.id ? "border-[var(--accent)] bg-[var(--accent)] text-[var(--on-accent)]" : "border-[var(--border)] bg-[var(--surface)] text-[var(--muted)]")}>
             <x.icon size={18} /> {tr(x.label)}
           </button>
         ))}
@@ -137,8 +137,8 @@ function TutorInner() {
       <div className="flex flex-col gap-3 pb-44">
         {msgs.map((msg, i) => (
           <div key={i} className={cn("flex gap-2", msg.role === "user" && "flex-row-reverse")}>
-            <span className={cn("grid size-8 shrink-0 place-items-center rounded-full", msg.role === "user" ? "bg-[var(--surface-2)]" : "bg-[var(--accent)] text-white")}>{msg.role === "user" ? <User size={16} /> : <Bot size={16} />}</span>
-            <div className={cn("keep-all max-w-[85%] rounded-2xl px-4 py-3 leading-7", msg.role === "user" ? "whitespace-pre-wrap bg-[var(--accent)] text-white" : "border-2 border-[var(--border)] bg-[var(--surface)]")}>
+            <span className={cn("grid size-8 shrink-0 place-items-center rounded-full", msg.role === "user" ? "bg-[var(--surface-2)]" : "bg-[var(--accent)] text-[var(--on-accent)]")}>{msg.role === "user" ? <User size={16} /> : <Bot size={16} />}</span>
+            <div className={cn("keep-all max-w-[85%] rounded-2xl px-4 py-3 leading-7", msg.role === "user" ? "whitespace-pre-wrap bg-[var(--accent)] text-[var(--on-accent)]" : "border-2 border-[var(--border)] bg-[var(--surface)]")}>
               {msg.role === "assistant" ? (msg.content ? <div dangerouslySetInnerHTML={{ __html: renderMarkdown(msg.content) }} /> : <span className="animate-pulse text-[var(--muted)]">{tr("생각 중…")}</span>) : msg.content}
             </div>
           </div>
@@ -154,7 +154,7 @@ function TutorInner() {
             onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && mode !== "writing") { e.preventDefault(); send(); } }}
             placeholder={tr(m.placeholder)}
             rows={mode === "writing" ? 5 : 2}
-            className="flex-1 resize-none rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-3 font-semibold outline-none focus:border-[var(--accent)]"
+            className="flex-1 resize-none rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 font-semibold outline-none focus:border-[var(--accent)]"
             disabled={configured === false}
           />
           {busy ? (

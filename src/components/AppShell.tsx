@@ -33,7 +33,7 @@ export function useNow(intervalMs = 30_000) {
 function ThemeSync() {
   const { state } = useStore();
   const theme = state.profile.theme;
-  const accent = shopItemById[state.inventory.equipped.theme]?.value ?? "#2f9ced";
+  const accent = shopItemById[state.inventory.equipped.theme]?.value ?? "#38a8f5";
   useEffect(() => {
     const mq = matchMedia("(prefers-color-scheme: dark)");
     const apply = () => document.documentElement.classList.toggle("dark", theme === "dark" || (theme === "system" && mq.matches));
@@ -75,20 +75,20 @@ export function StatsBar({ compact = false }: { compact?: boolean }) {
   const streak = displayStreak(state.streak, dayKey(new Date(now)));
   return (
     <div className={cn("flex items-center gap-1 sm:gap-2", compact && "text-sm")}>
-      <Link href="/profile" className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-extrabold text-orange-500 hover:bg-[var(--surface-2)]" title={streak.atRisk ? tr("오늘 학습하지 않으면 스트릭이 끊길 수 있어요") : tr("연속 학습일")}>
-        <Flame size={20} className={cn(streak.value > 0 ? "fill-orange-400" : "opacity-40", streak.atRisk && "animate-pulse")} />
+      <Link href="/profile" className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-bold hover:bg-[var(--surface-2)]" title={streak.atRisk ? tr("오늘 학습하지 않으면 스트릭이 끊길 수 있어요") : tr("연속 학습일")}>
+        <Flame size={20} className={cn(streak.value > 0 ? "fill-[#f58a3c] text-[#d96414]" : "text-[var(--muted)]", streak.atRisk && "animate-pulse")} />
         {streak.value}
       </Link>
-      <Link href="/shop" className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-extrabold text-sky-600 hover:bg-[var(--surface-2)] dark:text-sky-300" title="Fish Coins">
-        <Coin size={20} className="text-current" />
+      <Link href="/shop" className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-bold hover:bg-[var(--surface-2)]" title="Fish Coins">
+        <Coin size={20} className="text-[var(--accent-ink)]" />
         {state.coins}
       </Link>
       <Link
         href="/practice"
-        className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-extrabold text-berry hover:bg-[var(--surface-2)]"
+        className="flex items-center gap-1 rounded-xl px-2 py-1.5 font-bold hover:bg-[var(--surface-2)]"
         title={hearts.nextInMs ? tr("다음 하트까지 {n}분", { n: Math.ceil(hearts.nextInMs / 60000) }) : tr("하트 가득")}
       >
-        <Heart size={20} className="fill-berry" />
+        <Heart size={20} className="fill-berry text-berry" />
         {hearts.count}
       </Link>
       {cloud && (
@@ -124,8 +124,8 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="mx-auto flex min-h-dvh max-w-6xl">
         {/* Desktop / tablet sidebar */}
         <aside className="sticky top-0 hidden h-dvh w-60 shrink-0 flex-col border-r border-[var(--border)] px-4 py-6 md:flex">
-          <Link href="/" className="mb-8 flex items-center gap-2 px-3 text-2xl font-black tracking-tight text-[var(--accent)]">
-            <img src="/icon.svg" alt="" className="size-9" /> FluentPath
+          <Link href="/" className="mb-10 flex items-center gap-2.5 px-3 font-display text-[1.6rem] font-bold tracking-tight">
+            <img src="/icon.svg" alt="" className="size-8" /> FluentPath
           </Link>
           <nav className="flex flex-col gap-1" aria-label={tr("주요 메뉴")}>
             {NAV.map((n) => (
@@ -133,29 +133,29 @@ export function AppShell({ children }: { children: ReactNode }) {
                 key={n.href}
                 href={n.href}
                 className={cn(
-                  "flex items-center gap-3 rounded-2xl border-2 px-4 py-3 font-extrabold uppercase tracking-wide transition",
-                  active(n.href) ? "border-sky-300 bg-sky-100 text-sky-600 dark:border-sky-600 dark:bg-navy-800 dark:text-sky-300" : "border-transparent text-[var(--muted)] hover:bg-[var(--surface-2)]",
+                  "flex items-center gap-3 rounded-xl px-3 py-2.5 text-[1.05rem]",
+                  active(n.href) ? "font-bold" : "text-[var(--muted)] hover:text-[var(--text)]",
                 )}
               >
-                <n.icon size={22} /> {tr(n.label)}
+                <n.icon size={22} /> <span className={cn(active(n.href) && "marker")}>{tr(n.label)}</span>
               </Link>
             ))}
             <Link
               href="/tutor"
               className={cn(
-                "mt-3 flex items-center gap-3 rounded-2xl border-2 px-4 py-3 font-extrabold tracking-wide transition",
-                active("/tutor") ? "border-sky-300 bg-sky-100 text-sky-600 dark:border-sky-600 dark:bg-navy-800 dark:text-sky-300" : "border-transparent text-[var(--muted)] hover:bg-[var(--surface-2)]",
+                "mt-3 flex items-center gap-3 rounded-xl px-3 py-2.5 text-[1.05rem]",
+                active("/tutor") ? "font-bold" : "text-[var(--muted)] hover:text-[var(--text)]",
               )}
             >
-              <MessageCircleQuestion size={22} /> {tr("AI 튜터")}
+              <MessageCircleQuestion size={22} /> <span className={cn(active("/tutor") && "marker")}>{tr("AI 튜터")}</span>
             </Link>
           </nav>
         </aside>
 
         <div className="flex min-w-0 flex-1 flex-col">
-          <header className="sticky top-0 z-30 flex items-center justify-between border-b border-[var(--border)] bg-[var(--bg)]/90 px-4 py-2 backdrop-blur md:justify-end md:px-8">
-            <Link href="/" className="flex items-center gap-2 text-xl font-black text-[var(--accent)] md:hidden">
-              <img src="/icon.svg" alt="" className="size-8" /> FluentPath
+          <header className="sticky top-0 z-30 flex items-center justify-between border-b border-[var(--border)] bg-[var(--bg)] px-4 py-2 md:justify-end md:px-8">
+            <Link href="/" className="flex items-center gap-2 font-display text-xl font-bold tracking-tight md:hidden">
+              <img src="/icon.svg" alt="" className="size-7" /> FluentPath
             </Link>
             <StatsBar />
           </header>
@@ -167,8 +167,8 @@ export function AppShell({ children }: { children: ReactNode }) {
       <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border)] bg-[var(--surface)] pb-[env(safe-area-inset-bottom)] md:hidden" aria-label={tr("주요 메뉴")}>
         <div className="mx-auto grid max-w-lg grid-cols-5">
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} className={cn("flex flex-col items-center gap-0.5 py-2 text-[11px] font-extrabold", active(n.href) ? "text-[var(--accent)]" : "text-[var(--muted)]")} aria-current={active(n.href) ? "page" : undefined}>
-              <span className={cn("grid h-8 w-12 place-items-center rounded-xl transition", active(n.href) && "bg-sky-100 dark:bg-navy-800")}>
+            <Link key={n.href} href={n.href} className={cn("flex flex-col items-center gap-0.5 py-2 text-xs", active(n.href) ? "font-bold" : "text-[var(--muted)]")} aria-current={active(n.href) ? "page" : undefined}>
+              <span className={cn("grid h-8 w-12 place-items-center rounded-xl", active(n.href) && "bg-[var(--panel)] text-[var(--panel-ink)]")}>
                 <n.icon size={22} />
               </span>
               {tr(n.label)}

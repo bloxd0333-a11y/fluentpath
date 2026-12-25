@@ -21,8 +21,8 @@ const MANIFEST = {
   display: "standalone",
   orientation: "portrait",
   categories: ["education"],
-  background_color: "#f4f9ff",
-  theme_color: "#2f9ced",
+  background_color: "#ffffff",
+  theme_color: "#38a8f5",
   lang: "ko",
   icons: [
     { src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
@@ -35,7 +35,7 @@ const MANIFEST = {
 const PWA_HEAD = `
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <meta name="theme-color" content="#2f9ced" />
+    <meta name="theme-color" content="#38a8f5" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="FluentPath" />`;

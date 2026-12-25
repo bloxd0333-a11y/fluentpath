@@ -67,9 +67,9 @@ function LessonInner() {
     return (
       <div className="pb-32 pt-4">
         <button onClick={() => router.back()} className="mb-4 flex items-center gap-1 font-bold text-[var(--muted)] hover:text-[var(--text)]"><ArrowLeft size={18} /> {tr("뒤로")}</button>
-        <p className="mb-1 text-sm font-extrabold text-[var(--accent)]">{unit.level} · {tr("{n}단원", { n: unit.index })} · {tr(KIND_META[lesson.kind].label)}</p>
-        <div className="mb-6 rounded-2xl bg-[var(--surface-2)] p-4">
-          <p className="text-sm font-extrabold">{tr("학습 목표")}</p>
+        <p className="mb-1 text-sm text-[var(--muted)]">{unit.level} · {tr("{n}단원", { n: unit.index })} · {tr(KIND_META[lesson.kind].label)}</p>
+        <div className="mb-8">
+          <p className="text-sm font-bold">{tr("학습 목표")}</p>
           <p className="keep-all">{lesson.objective}</p>
         </div>
         {teaching}

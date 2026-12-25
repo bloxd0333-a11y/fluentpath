@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Nunito, Noto_Sans_KR } from "next/font/google";
+import { Andika, Hahmlet, IBM_Plex_Sans_KR } from "next/font/google";
 import "./globals.css";
 import { ProgressProvider } from "@/lib/store";
 import { AppShell } from "@/components/AppShell";
 import { PwaRegister } from "@/components/PwaRegister";
 
-const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", weight: ["400", "600", "700", "800", "900"] });
-const notoKr = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-noto-kr", weight: ["400", "500", "700", "900"], preload: false });
+const plexKr = IBM_Plex_Sans_KR({ subsets: ["latin"], variable: "--font-plex-kr", weight: ["400", "600", "700"], preload: false });
+const hahmlet = Hahmlet({ subsets: ["latin"], variable: "--font-hahmlet", preload: false });
+const andika = Andika({ subsets: ["latin", "latin-ext"], variable: "--font-andika", weight: ["400", "700"] });
 
 export const metadata: Metadata = {
   title: "FluentPath — 한국어로 깊이 있게 배우는 영어",
@@ -17,8 +18,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f9ff" },
-    { media: "(prefers-color-scheme: dark)", color: "#071526" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1a30" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -29,7 +30,7 @@ const themeScript = `try{var s=JSON.parse(localStorage.getItem('fluentpath:progr
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko" className={`${nunito.variable} ${notoKr.variable}`} suppressHydrationWarning>
+    <html lang="ko" className={`${plexKr.variable} ${hahmlet.variable} ${andika.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

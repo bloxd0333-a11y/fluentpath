@@ -8,6 +8,7 @@ import { checkRequirements, wordCount } from "@/lib/grading";
 import { listenOnce, speak, sttSupported } from "@/lib/speech";
 import { SpeakButton } from "./Teaching";
 import { cn } from "@/components/ui";
+import { PenRing, PenSlash } from "@/components/pen";
 import { tr } from "@/lib/i18n";
 
 const TITLES: Record<Exercise["type"], string> = {
@@ -52,7 +53,7 @@ interface Props {
 
 function Options({ items, selected, onSelect, locked, correctIndex }: { items: string[]; selected: number | null; onSelect: (i: number) => void; locked: boolean; correctIndex?: number }) {
   return (
-    <div className="grid gap-2.5" role="radiogroup">
+    <div className="grid gap-2" role="radiogroup">
       {items.map((t, i) => {
         const isSel = selected === i;
         const showRight = locked && correctIndex === i;
@@ -65,14 +66,17 @@ function Options({ items, selected, onSelect, locked, correctIndex }: { items: s
             disabled={locked}
             onClick={() => onSelect(i)}
             className={cn(
-              "flex items-center gap-3 rounded-2xl border-2 border-b-4 px-4 py-3 text-left font-bold transition",
-              showRight ? "border-mint bg-emerald-50 text-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200" :
-                showWrong ? "animate-shake border-coral bg-red-50 text-red-800 dark:bg-red-950/40 dark:text-red-200" :
-                  isSel ? "border-[var(--accent)] bg-sky-50 dark:bg-navy-800" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
+              "flex items-center gap-3 rounded-2xl border px-3.5 py-3 text-left text-lg transition-colors",
+              showRight ? "border-mint bg-[var(--right-bg)]" :
+                showWrong ? "animate-shake border-coral bg-[var(--wrong-bg)]" :
+                  isSel ? "border-[var(--accent)] bg-[var(--accent-soft)]" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]",
             )}
           >
-            <span className={cn("grid size-7 shrink-0 place-items-center rounded-lg border-2 text-xs", isSel ? "border-[var(--accent)] text-[var(--accent)]" : "border-[var(--border)] text-[var(--muted)]")}>{i + 1}</span>
-            <span className="keep-all">{t}</span>
+            <span className="relative grid size-7 shrink-0 place-items-center">
+              <span className={cn("font-study", isSel || showRight ? "font-bold" : "text-[var(--muted)]")}>{i + 1}</span>
+              {showRight ? <PenRing className="absolute inset-0 size-7 text-mint" /> : showWrong ? <PenSlash className="absolute inset-0 size-7 text-coral" /> : null}
+            </span>
+            <span className="keep-all font-study">{t}</span>
           </button>
         );
       })}
@@ -81,13 +85,15 @@ function Options({ items, selected, onSelect, locked, correctIndex }: { items: s
 }
 
 function TextAnswer({ value, onChange, locked, placeholder, multiline, onEnter, lang = "en" }: { value: string; onChange: (v: string) => void; locked: boolean; placeholder: string; multiline?: boolean; onEnter: () => void; lang?: string }) {
-  const cls = "w-full rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-lg font-bold outline-none transition focus:border-[var(--accent)] disabled:opacity-80";
+  const cls = "w-full bg-[var(--surface)] px-2 text-2xl outline-none placeholder:font-sans placeholder:text-base placeholder:text-[var(--muted)]";
+  // English is written on four-line ruled paper; Korean on a plain line.
+  const paper = lang === "en" ? "four-line" : "rounded-xl border border-[var(--border)] px-4 py-3 !text-lg focus:border-[var(--accent)]";
   if (multiline)
-    return <textarea lang={lang} className={cn(cls, "min-h-36 resize-y font-semibold")} value={value} disabled={locked} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} spellCheck={false} autoCapitalize="sentences" />;
+    return <textarea lang={lang} className={cn(cls, paper, "block min-h-44 resize-y !bg-local !text-xl")} value={value} disabled={locked} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} spellCheck={false} autoCapitalize="sentences" />;
   return (
     <input
       lang={lang}
-      className={cls}
+      className={cn(cls, paper, lang === "en" && "h-[2em] border-l-2 border-[var(--accent)]")}
       value={value}
       disabled={locked}
       onChange={(e) => onChange(e.target.value)}
@@ -123,18 +129,18 @@ function OrderAnswer({ ex, setResponse, locked }: { ex: Extract<Exercise, { type
   };
   return (
     <div>
-      <div className="mb-4 flex min-h-16 flex-wrap content-start gap-2 border-b-2 border-[var(--border)] pb-3" aria-label={tr("만든 문장")}>
+      <div className="four-line mb-6 flex min-h-[4em] flex-wrap content-start gap-x-2 text-2xl" aria-label={tr("만든 문장")}>
         {picked.map((i) => (
-          <button key={i} disabled={locked} onClick={() => update(picked.filter((x) => x !== i))} className="animate-pop rounded-xl border-2 border-b-4 border-[var(--border)] bg-[var(--surface)] px-3 py-2 font-bold">
+          <button key={i} disabled={locked} onClick={() => update(picked.filter((x) => x !== i))} className="animate-pop h-[2em] rounded-[3px] px-1 hover:line-through">
             {ex.words[i]}
           </button>
         ))}
       </div>
-      <div className="flex flex-wrap justify-center gap-2" aria-label={tr("단어 목록")}>
+      <div className="flex flex-wrap gap-2" aria-label={tr("단어 목록")}>
         {bank.map(({ w, i }) => {
           const used = picked.includes(i);
           return (
-            <button key={i} disabled={used || locked} onClick={() => update([...picked, i])} className={cn("rounded-xl border-2 border-b-4 px-3 py-2 font-bold transition", used ? "border-transparent bg-[var(--surface-2)] text-transparent" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]")}>
+            <button key={i} disabled={used || locked} onClick={() => update([...picked, i])} className={cn("rounded-xl border px-3.5 py-2 font-study text-lg transition-colors", used ? "border-transparent bg-[var(--surface-2)] text-transparent" : "border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]")}>
               {w}
             </button>
           );
@@ -150,11 +156,11 @@ function ListenButtons({ text }: { text: string }) {
     return () => clearTimeout(t);
   }, [text]);
   return (
-    <div className="mb-5 flex items-center justify-center gap-3">
-      <button onClick={() => speak(text)} className="grid size-20 place-items-center rounded-3xl border-b-4 border-sky-700 bg-[var(--accent)] text-white active:translate-y-1 active:border-b-0" aria-label={tr("다시 듣기")}>
+    <div className="mb-6 flex items-center gap-3">
+      <button onClick={() => speak(text)} className="grid size-20 place-items-center rounded-full bg-[var(--accent)] text-[var(--on-accent)]" aria-label={tr("다시 듣기")}>
         <Volume2 size={38} />
       </button>
-      <button onClick={() => speak(text, { slow: true })} className="grid size-14 place-items-center rounded-2xl border-b-4 border-sky-700 bg-sky-400 text-white active:translate-y-1 active:border-b-0" aria-label={tr("천천히 듣기")}>
+      <button onClick={() => speak(text, { slow: true })} className="grid size-14 place-items-center rounded-full border border-[var(--text)]" aria-label={tr("천천히 듣기")}>
         <Turtle size={26} />
       </button>
     </div>
@@ -200,13 +206,13 @@ function SpeakAnswer({ ex, response, setResponse, locked }: { ex: Extract<Exerci
     <div className="flex flex-col items-center gap-4">
       {ex.mode === "repeat" ? (
         <div className="flex w-full items-center gap-2 rounded-2xl bg-[var(--surface-2)] p-4">
-          <p className="flex-1 text-2xl font-black">{ex.target}</p>
+          <p className="flex-1 font-study text-2xl">{ex.target}</p>
           <SpeakButton text={ex.target} size={24} />
           <SpeakButton text={ex.target} slow size={24} />
         </div>
       ) : (
         <div className="w-full rounded-2xl bg-[var(--surface-2)] p-4">
-          <div className="flex items-start gap-2"><p className="flex-1 text-lg font-black">{ex.target}</p><SpeakButton text={ex.target} /></div>
+          <div className="flex items-start gap-2"><p className="flex-1 font-study text-xl">{ex.target}</p><SpeakButton text={ex.target} /></div>
           {ex.promptKo && <p className="keep-all text-sm text-[var(--muted)]">{ex.promptKo}</p>}
         </div>
       )}
@@ -215,10 +221,10 @@ function SpeakAnswer({ ex, response, setResponse, locked }: { ex: Extract<Exerci
         <button
           disabled={locked}
           onClick={() => (listening ? stopRef.current() : start())}
-          className={cn("grid size-24 place-items-center rounded-full border-b-[6px] text-white transition active:translate-y-1 active:border-b-2", listening ? "animate-pulse border-red-700 bg-coral" : "border-sky-700 bg-[var(--accent)]")}
+          className={cn("grid size-24 place-items-center rounded-full", listening ? "animate-pulse bg-coral text-[var(--surface)]" : "bg-[var(--accent)] text-[var(--on-accent)]")}
           aria-label={listening ? tr("녹음 중지") : tr("녹음 시작")}
         >
-          {listening ? <Square size={34} className="fill-white" /> : <Mic size={40} />}
+          {listening ? <Square size={34} className="fill-current" /> : <Mic size={40} />}
         </button>
       )}
       {listening && <p className="text-sm font-bold text-[var(--muted)]">{tr("듣고 있어요…")} {interim && <span className="text-[var(--text)]">“{interim}”</span>}</p>}
@@ -252,7 +258,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
     case "mcq":
       return (
         <div>
-          <p className="keep-all mb-1 text-xl font-black">{ex.prompt}</p>
+          <p className="keep-all mb-1 font-study text-2xl leading-snug">{ex.prompt}</p>
           {ex.promptKo && <p className="keep-all mb-4 text-[var(--muted)]">{ex.promptKo}</p>}
           {!ex.promptKo && <div className="mb-4" />}
           <Options items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
@@ -261,9 +267,9 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
     case "read":
       return (
         <div>
-          <div className="mb-4 rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-4">
+          <div className="mb-6 border-y border-[var(--text)] py-4">
             <div className="mb-1 flex justify-end"><SpeakButton text={ex.passage} label={tr("지문 듣기")} /></div>
-            <p className="leading-8">{ex.passage}</p>
+            <p className="font-study text-lg leading-8">{ex.passage}</p>
           </div>
           <p className="keep-all mb-3 text-lg font-black">{ex.question}</p>
           <Options items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
@@ -273,9 +279,9 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
       const [before, after] = ex.sentence.split("___");
       return (
         <div>
-          <p className="mb-5 text-2xl font-black leading-relaxed">
+          <p className="mb-6 font-study text-2xl leading-relaxed">
             {before}
-            <span className="mx-1 inline-block min-w-20 border-b-4 border-[var(--accent)] px-1 text-center text-[var(--accent)]">{text || "\u00a0"}</span>
+            <span className="mx-1 inline-block min-w-20 border-b-2 border-[var(--text)] px-1 text-center font-bold text-[var(--accent-ink)]">{text || "\u00a0"}</span>
             {after}
           </p>
           {ex.hint && <p className="mb-3 text-sm text-[var(--muted)]">{tr("힌트")}: {ex.hint}</p>}
@@ -286,15 +292,15 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
     case "order":
       return (
         <div>
-          <p className="keep-all mb-5 rounded-2xl bg-[var(--surface-2)] p-4 text-lg font-bold">{ex.ko}</p>
+          <p className="keep-all mb-6 text-xl font-bold">{ex.ko}</p>
           <OrderAnswer ex={ex} setResponse={setResponse} locked={locked} />
         </div>
       );
     case "translate":
       return (
         <div>
-          <div className="mb-5 flex items-start gap-2 rounded-2xl bg-[var(--surface-2)] p-4">
-            <p className="keep-all flex-1 text-xl font-black">{ex.source}</p>
+          <div className="mb-6 flex items-start gap-2">
+            <p className={cn("keep-all flex-1 text-xl", ex.direction === "en-ko" ? "font-study" : "font-bold")}>{ex.source}</p>
             {ex.direction === "en-ko" && <SpeakButton text={ex.source} />}
           </div>
           <TextAnswer value={text} onChange={setText} locked={locked} placeholder={ex.direction === "ko-en" ? tr("영어로 입력") : tr("한국어로 입력")} onEnter={onEnter} lang={ex.direction === "ko-en" ? "en" : "ko"} />
@@ -303,15 +309,15 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
     case "correct":
       return (
         <div>
-          <p className="mb-5 rounded-2xl border-2 border-dashed border-coral/60 p-4 text-xl font-black">{ex.sentence}</p>
+          <p className="mb-6 font-study text-2xl leading-relaxed underline decoration-[var(--pen)] decoration-wavy decoration-1 underline-offset-8">{ex.sentence}</p>
           <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("고친 문장 전체를 입력")} onEnter={onEnter} />
         </div>
       );
     case "transform":
       return (
         <div>
-          <p className="keep-all mb-2 font-bold text-[var(--accent)]">{ex.instruction}</p>
-          <p className="mb-5 rounded-2xl bg-[var(--surface-2)] p-4 text-xl font-black">{ex.source}</p>
+          <p className="keep-all mb-2 font-bold text-[var(--accent-ink)]">{ex.instruction}</p>
+          <p className="mb-6 font-study text-2xl">{ex.source}</p>
           <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("바꾼 문장을 입력")} onEnter={onEnter} />
         </div>
       );
@@ -339,7 +345,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
       const words = wordCount(text);
       return (
         <div>
-          <p className="text-lg font-black">{ex.prompt}</p>
+          <p className="font-study text-xl">{ex.prompt}</p>
           <p className="keep-all mb-4 text-[var(--muted)]">{ex.promptKo}</p>
           <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("여기에 영어로 쓰세요")} multiline onEnter={() => {}} />
           <ul className="mt-3 grid gap-1 text-sm">
