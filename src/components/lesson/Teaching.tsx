@@ -1,7 +1,7 @@
 "use client";
 
 import { Volume2, Turtle } from "lucide-react";
-import type { GrammarTopic, PronunciationTopic, VocabEntry } from "@/content/types";
+import type { GrammarTopic, LessonGuide, PronunciationTopic, VocabEntry } from "@/content/types";
 import { speak } from "@/lib/speech";
 import { Card } from "@/components/ui";
 import { pick, tr } from "@/lib/i18n";
@@ -30,6 +30,37 @@ function Section({ letter, title, children }: { letter: string; title: string; c
       </h3>
       {children}
     </section>
+  );
+}
+
+/** Study page of an extra-course lesson: what to know, then the phrases to use. */
+export function GuideView({ guide }: { guide: LessonGuide }) {
+  return (
+    <div className="flex flex-col gap-9">
+      <div className="prose-ko flex flex-col gap-5">
+        {guide.points.map((p) => (
+          <div key={p.heading}>
+            <h3 className="mb-1 text-lg font-bold"><span className="marker">{p.heading}</span></h3>
+            <p className="keep-all">{p.body}</p>
+          </div>
+        ))}
+      </div>
+      <section className="border-t border-[var(--text)] pt-4">
+        <h3 className="text-xl font-bold">{tr("핵심 표현")}</h3>
+        <ul>
+          {guide.phrases.map((e) => (
+            <li key={e.en} className="border-b border-[var(--border)] py-3 last:border-0">
+              <div className="flex items-start gap-1">
+                <p className="flex-1 font-study text-xl">{e.en}</p>
+                <SpeakButton text={e.en} />
+                <SpeakButton text={e.en} slow />
+              </div>
+              <p className="keep-all text-[var(--muted)]">{e.ko}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
   );
 }
 

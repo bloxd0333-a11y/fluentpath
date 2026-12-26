@@ -4,7 +4,7 @@
 // Query strings stay in memory, keyed by hash.
 import { useSyncExternalStore } from "react";
 
-const DYNAMIC = ["lesson", "session"] as const;
+const DYNAMIC = ["lesson", "session", "courses"] as const;
 const searchByHash = new Map<string, string>();
 const listeners = new Set<() => void>();
 

@@ -1,5 +1,7 @@
 import type { CEFR, Course, Lesson, Unit } from "./types";
 import { extraLessons } from "./extra";
+import { extraCourses, extraCourseLessons } from "./extra-courses";
+import type { ExtraCourse } from "./extra-courses/build";
 import { blueprint, plannedById, PLANNED_TOTAL } from "./blueprint";
 import { a1Unit1 } from "./lessons/a1-unit1";
 import { a1Unit2 } from "./lessons/a1-unit2";
@@ -63,7 +65,10 @@ import { b2Unit8 } from "./lessons/b2-unit8";
 import { b2Unit9 } from "./lessons/b2-unit9";
 import { b2Unit10 } from "./lessons/b2-unit10";
 
-export const lessons: Lesson[] = [...a1Unit1, ...a1Unit1More, ...a1Unit2, ...a1Unit2More, ...a1Unit3, ...a1Unit4, ...a1Unit5, ...a1Unit6, ...a1Unit7, ...a1Unit8, ...a1Unit9, ...a1Unit10, ...a1Unit11, ...a1Unit12, ...a1Unit13, ...a1Unit14, ...a1Unit15, ...a1Unit16, ...a2Unit1, ...a2Unit2, ...a2Unit3, ...a2Unit4, ...a2Unit5, ...a2Unit6, ...a2Unit7, ...a2Unit8, ...a2Unit9, ...a2Unit10, ...a2Unit11, ...a2Unit12, ...a2Unit13, ...a2Unit14, ...a2Unit15, ...a2Unit16, ...b1Unit1, ...b1Unit2, ...b1Unit3, ...b1Unit4, ...b1Unit4More, ...b1Unit5, ...b1Unit6, ...b1Unit7, ...b1Unit8, ...b1Unit9, ...b1Unit10, ...b1Unit11, ...b1Unit12, ...b1Unit13, ...b1Unit14, ...b1Unit15, ...b1Unit16, ...b2Unit1, ...b2Unit2, ...b2Unit3, ...b2Unit4, ...b2Unit5, ...b2Unit6, ...b2Unit7, ...b2Unit8, ...b2Unit9, ...b2Unit10, ...extraLessons];
+/** The A1–C2 curriculum. */
+export const coreLessons: Lesson[] = [...a1Unit1, ...a1Unit1More, ...a1Unit2, ...a1Unit2More, ...a1Unit3, ...a1Unit4, ...a1Unit5, ...a1Unit6, ...a1Unit7, ...a1Unit8, ...a1Unit9, ...a1Unit10, ...a1Unit11, ...a1Unit12, ...a1Unit13, ...a1Unit14, ...a1Unit15, ...a1Unit16, ...a2Unit1, ...a2Unit2, ...a2Unit3, ...a2Unit4, ...a2Unit5, ...a2Unit6, ...a2Unit7, ...a2Unit8, ...a2Unit9, ...a2Unit10, ...a2Unit11, ...a2Unit12, ...a2Unit13, ...a2Unit14, ...a2Unit15, ...a2Unit16, ...b1Unit1, ...b1Unit2, ...b1Unit3, ...b1Unit4, ...b1Unit4More, ...b1Unit5, ...b1Unit6, ...b1Unit7, ...b1Unit8, ...b1Unit9, ...b1Unit10, ...b1Unit11, ...b1Unit12, ...b1Unit13, ...b1Unit14, ...b1Unit15, ...b1Unit16, ...b2Unit1, ...b2Unit2, ...b2Unit3, ...b2Unit4, ...b2Unit5, ...b2Unit6, ...b2Unit7, ...b2Unit8, ...b2Unit9, ...b2Unit10, ...extraLessons];
+/** Every playable lesson: the curriculum plus the extra courses. */
+export const lessons: Lesson[] = [...coreLessons, ...extraCourseLessons];
 export const lessonById: Record<string, Lesson> = Object.fromEntries(lessons.map((l) => [l.id, l]));
 
 const LEVEL_META: Record<CEFR, { name: string; nameKo: string; description: string }> = {
@@ -90,12 +95,18 @@ export const courses: Course[] = LEVELS.map((level) => {
 });
 
 /** Authored lessons, counted against the 1,028-lesson map. */
-export const AUTHORED_TOTAL = lessons.filter((l) => plannedById[l.id]).length;
-export { PLANNED_TOTAL };
+export const AUTHORED_TOTAL = coreLessons.filter((l) => plannedById[l.id]).length;
+export { PLANNED_TOTAL, extraCourses };
 
 export const unitById: Record<string, Unit> = Object.fromEntries(
-  courses.flatMap((c) => c.units).map((u) => [u.id, u]),
+  [...courses, ...extraCourses].flatMap((c) => c.units).map((u) => [u.id, u]),
 );
+
+/** The extra course a unit belongs to, or undefined for units of the curriculum. */
+export const extraCourseByUnit: Record<string, ExtraCourse | undefined> = Object.fromEntries(
+  extraCourses.flatMap((c) => c.units.map((u) => [u.id, c])),
+);
+export type { ExtraCourse };
 
 export function courseOf(level: CEFR): Course {
   return courses.find((c) => c.level === level)!;

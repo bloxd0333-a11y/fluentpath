@@ -51,10 +51,21 @@ interface Props {
   onEnter: () => void;
 }
 
-function Options({ items, selected, onSelect, locked, correctIndex }: { items: string[]; selected: number | null; onSelect: (i: number) => void; locked: boolean; correctIndex?: number }) {
+const NO_OPTIONS: string[] = [];
+
+/** Choices whose own labels give their order ("[1]", "(A)") stay as written. */
+const LABELLED = /^[[(]?[A-D1-4][\])]?$/;
+
+function Options({ seed, items, selected, onSelect, locked, correctIndex }: { seed: string; items: string[]; selected: number | null; onSelect: (i: number) => void; locked: boolean; correctIndex?: number }) {
+  // Mixed on screen (the same way every time), because lessons may list the right answer first.
+  const order = useMemo(() => {
+    const idx = items.map((_, i) => i);
+    return items.every((t) => LABELLED.test(t)) ? idx : shuffle(idx, seed);
+  }, [items, seed]);
   return (
     <div className="grid gap-2" role="radiogroup">
-      {items.map((t, i) => {
+      {order.map((i, pos) => {
+        const t = items[i];
         const isSel = selected === i;
         const showRight = locked && correctIndex === i;
         const showWrong = locked && isSel && correctIndex !== i;
@@ -73,7 +84,7 @@ function Options({ items, selected, onSelect, locked, correctIndex }: { items: s
             )}
           >
             <span className="relative grid size-7 shrink-0 place-items-center">
-              <span className={cn("font-study", isSel || showRight ? "font-bold" : "text-[var(--muted)]")}>{i + 1}</span>
+              <span className={cn("font-study", isSel || showRight ? "font-bold" : "text-[var(--muted)]")}>{pos + 1}</span>
               {showRight ? <PenRing className="absolute inset-0 size-7 text-mint" /> : showWrong ? <PenSlash className="absolute inset-0 size-7 text-coral" /> : null}
             </span>
             <span className="keep-all font-study">{t}</span>
@@ -261,7 +272,7 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
           <p className="keep-all mb-1 font-study text-2xl leading-snug">{ex.prompt}</p>
           {ex.promptKo && <p className="keep-all mb-4 text-[var(--muted)]">{ex.promptKo}</p>}
           {!ex.promptKo && <div className="mb-4" />}
-          <Options items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
+          <Options seed={ex.id} items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
         </div>
       );
     case "read":
@@ -269,10 +280,10 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
         <div>
           <div className="mb-6 border-y border-[var(--text)] py-4">
             <div className="mb-1 flex justify-end"><SpeakButton text={ex.passage} label={tr("지문 듣기")} /></div>
-            <p className="font-study text-lg leading-8">{ex.passage}</p>
+            <p className="whitespace-pre-line font-study text-lg leading-8">{ex.passage}</p>
           </div>
           <p className="keep-all mb-3 text-lg font-black">{ex.question}</p>
-          <Options items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
+          <Options seed={ex.id} items={ex.options.map((o) => o.text)} selected={choice} onSelect={(i) => setResponse({ kind: "choice", index: i })} locked={locked} correctIndex={locked ? ex.answer : undefined} />
         </div>
       );
     case "fill": {
@@ -325,9 +336,11 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
       return (
         <div>
           <ListenButtons text={ex.audio} />
+          {ex.question && <p className="keep-all mb-3 font-study text-xl">{ex.question}</p>}
           {ex.mode === "choose" ? (
             <Options
-              items={ex.options ?? []}
+              seed={ex.id}
+              items={ex.options ?? NO_OPTIONS}
               selected={choice}
               onSelect={(i) => setResponse({ kind: "choice", index: i })}
               locked={locked}
@@ -335,6 +348,12 @@ export function ExerciseView({ ex, response, setResponse, locked, onEnter }: Pro
             />
           ) : (
             <TextAnswer value={text} onChange={setText} locked={locked} placeholder={tr("들은 문장을 입력")} onEnter={onEnter} />
+          )}
+          {locked && ex.question && (
+            <div className="mt-6 border-y border-[var(--text)] py-4">
+              <p className="mb-1 text-sm font-bold">{tr("들은 내용")}</p>
+              <p className="whitespace-pre-line font-study text-lg leading-8">{ex.audio}</p>
+            </div>
           )}
         </div>
       );

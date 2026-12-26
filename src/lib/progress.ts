@@ -2,7 +2,7 @@
 // events it implies, so persistence (local or Supabase) stays separate from rules.
 
 import type { CEFR, Exercise, Lesson } from "@/content/types";
-import { courses, lessonById } from "@/content/courses";
+import { courses, extraCourseByUnit, lessonById } from "@/content/courses";
 import {
   COINS, XP, dayKey, weekKey, gainHearts, levelFromXp, lessonXp, loseHeart, questsFor, touchStreak,
   type Hearts, type QuestDef, type Streak, MAX_HEARTS,
@@ -437,6 +437,7 @@ export function equipItem(s: ProgressState, itemId: string | null, slot: keyof P
 // ── Course unlocking ──────────────────────────────────────────────────────
 /** A unit is open when it is the first unit of a level or the previous unit's lessons are all passed. */
 export function isUnitUnlocked(s: ProgressState, unitId: string): boolean {
+  if (extraCourseByUnit[unitId]) return true;
   for (const c of courses) {
     const i = c.units.findIndex((u) => u.id === unitId);
     if (i < 0) continue;
@@ -456,6 +457,8 @@ export function isUnitUnlocked(s: ProgressState, unitId: string): boolean {
 export function isLessonUnlocked(s: ProgressState, lessonId: string): boolean {
   const lesson = lessonById[lessonId];
   if (!lesson) return false;
+  // Extra courses are open from the start: learners pick the test part or situation they need.
+  if (extraCourseByUnit[lesson.unitId]) return true;
   if (!isUnitUnlocked(s, lesson.unitId)) return false;
   const ids = courses.flatMap((c) => c.units).find((u) => u.id === lesson.unitId)!.lessonIds;
   const idx = ids.indexOf(lessonId);

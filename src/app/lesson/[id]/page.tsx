@@ -3,7 +3,7 @@
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useState } from "react";
 import { ArrowLeft, Heart, Lock } from "lucide-react";
-import { lessonById, unitById } from "@/content/courses";
+import { extraCourseByUnit, lessonById, unitById } from "@/content/courses";
 import { grammarById } from "@/content/grammar";
 import { pronunciationById } from "@/content/pronunciation";
 import { vocabById } from "@/content/vocabulary";
@@ -11,7 +11,7 @@ import { completeLesson, isLessonUnlocked } from "@/lib/progress";
 import { currentHearts } from "@/lib/gamification";
 import { useStore } from "@/lib/store";
 import { Button, ButtonLink, Empty, Spinner } from "@/components/ui";
-import { GrammarExplanation, PronunciationGuide, VocabCard } from "@/components/lesson/Teaching";
+import { GrammarExplanation, GuideView, PronunciationGuide, VocabCard } from "@/components/lesson/Teaching";
 import { Session, type SessionItem } from "@/components/lesson/Session";
 import { SummaryScreen } from "@/components/lesson/Summary";
 import { KIND_META } from "@/components/learn/LessonIcon";
@@ -24,7 +24,7 @@ function LessonInner() {
   const { ready, state, getState, commit } = useStore();
   const lesson = lessonById[id];
   const studyOnly = search.get("study") === "1";
-  const hasTeaching = !!(lesson?.grammarTopicId || lesson?.pronunciationId || lesson?.vocabIds?.length);
+  const hasTeaching = !!(lesson?.grammarTopicId || lesson?.pronunciationId || lesson?.vocabIds?.length || lesson?.guide);
   const [phase, setPhase] = useState<"teach" | "practice">(hasTeaching ? "teach" : "practice");
   const [run, setRun] = useState(0);
 
@@ -44,10 +44,18 @@ function LessonInner() {
     return <Empty icon="BookOpen" doodle="clumsy" title={tr("레슨을 찾을 수 없어요")} body={tr("주소가 올바른지 확인해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
 
   const unit = unitById[lesson.unitId];
+  const extra = extraCourseByUnit[lesson.unitId];
+  const home = extra ? `/courses/${extra.id}` : "/";
   const unlocked = isLessonUnlocked(state, lesson.id);
 
   const teaching = (
     <>
+      {lesson.guide && (
+        <>
+          <h2 className="mb-6 text-3xl font-bold">{pick(lesson.titleKo, lesson.title)}</h2>
+          <GuideView guide={lesson.guide} />
+        </>
+      )}
       {lesson.grammarTopicId && <GrammarExplanation topic={grammarById[lesson.grammarTopicId]} />}
       {lesson.pronunciationId && <PronunciationGuide topic={pronunciationById[lesson.pronunciationId]} />}
       {lesson.vocabIds && (
@@ -67,7 +75,7 @@ function LessonInner() {
     return (
       <div className="pb-32 pt-4">
         <button onClick={() => router.back()} className="mb-4 flex items-center gap-1 font-bold text-[var(--muted)] hover:text-[var(--text)]"><ArrowLeft size={18} /> {tr("뒤로")}</button>
-        <p className="mb-1 text-sm text-[var(--muted)]">{unit.level} · {tr("{n}단원", { n: unit.index })} · {tr(KIND_META[lesson.kind].label)}</p>
+        <p className="mb-1 text-sm text-[var(--muted)]">{extra ? pick(extra.titleKo, extra.title) : unit.level} · {tr("{n}단원", { n: unit.index })} · {tr(KIND_META[lesson.kind].label)}</p>
         <div className="mb-8">
           <p className="text-sm font-bold">{tr("학습 목표")}</p>
           <p className="keep-all">{lesson.objective}</p>
@@ -107,10 +115,10 @@ function LessonInner() {
       mode="lesson"
       lessonId={lesson.id}
       useHearts={useHearts}
-      onExit={() => router.push("/")}
+      onExit={() => router.push(home)}
       onFinish={finish}
       renderSummary={(summary, tally) => (
-        <SummaryScreen summary={summary} tally={tally} title={pick(lesson.titleKo, lesson.title)} passAccuracy={lesson.passAccuracy} onRetry={() => setRun((r) => r + 1)} />
+        <SummaryScreen summary={summary} tally={tally} title={pick(lesson.titleKo, lesson.title)} passAccuracy={lesson.passAccuracy} continueHref={home} onRetry={() => setRun((r) => r + 1)} />
       )}
     />
   );

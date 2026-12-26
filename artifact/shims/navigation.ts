@@ -10,6 +10,7 @@ export function useParams<T extends Record<string, string>>(): T {
   return useMemo(() => {
     const [, kind, value] = path.split("/");
     if (kind === "lesson") return { id: value } as unknown as T;
+    if (kind === "courses") return { id: value } as unknown as T;
     if (kind === "session") return { kind: value } as unknown as T;
     return {} as T;
   }, [path]);

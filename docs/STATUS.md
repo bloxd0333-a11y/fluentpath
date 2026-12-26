@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-18 (second batch: A2 Units 5–16, 330 lessons written)
+Last updated: 2026-12-26 (extra courses added; all 1,028 curriculum lessons are written)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -13,7 +13,9 @@ Last updated: 2026-12-18 (second batch: A2 Units 5–16, 330 lessons written)
 | Area | What works | How it was checked |
 |---|---|---|
 | Curriculum map | 1,028 planned lessons: A1–C2 × 16 units, fixed slot template (vocab, grammar, pronunciation, speaking, vocab 2, grammar practice, reading, listening, writing, [grammar 2], exam). Unwritten lessons show as "준비 중" on the Learn page with an honest "작성 완료" count | unit tests lock the 1,028 count, unique ids and titles |
-| Authored lessons | **330 of 1,028.** All of A1 (Units 1–16, 160 lessons) and all of A2 (Units 1–16, 164 lessons; Units 13–16 have a second grammar lesson). Plus an early B1 Unit 4 sample (6/11) | tests: every exercise's own answer grades correct, every writing sample meets its own requirements and word count, ids unique; headless play-through of all 200 patch lessons in order (see below) |
+| Authored lessons | **1,028 of 1,028** curriculum lessons, plus **144 lessons in 7 extra courses** (see below) | tests: every exercise's own answer grades correct, samples meet their own requirements, ids unique |
+| Extra courses | `src/content/extra-courses/`: TOEIC (20), OPIc (16), IELTS Academic (20), real-life conversations (24), work English (20), natural English (20), short stories A1–C2 (24). Shown under Learn → 추가 코스, all open from the start. Not in the database seed | `extra-courses.test.ts`; sample lessons from each course played in a headless browser |
+| Answer order | Choice options are mixed on screen (same order each time per question) for every lesson, because content may list the correct one first | browser run |
 | Grammar teaching | 57 topics, each with sections A–G, 200+ Korean words, 6 examples, 3–4 mistakes and a comparison table. A1: be동사, 현재시제, have/has, 소유격, 가산·불가산, some/any, there is/are, 현재진행, like -ing, 지시사, can, 시간 전치사, 관사, 날씨 it, 형용사 위치, wh-의문문, was/were, 규칙 과거, want/would like, 제안. A2: 불규칙 과거, be going to, will vs going to, 비교급, as…as, 최상급, 최상급 + I've ever, 과거진행, when/while, 현재 vs 진행, 상태동사, much/many, a few/a little, would you like to, 진행형 미래, 이야기 순서어, 과거 시간절, 현재완료 경험, 경험 vs 과거, been/gone, 방법 부사, 형용사 vs 부사, good/well·hard/hardly, 목적격 대명사, 분리형 구동사, 소유대명사, 제로 조건문, if vs when, unless. Plus 현재완료 topics for B1 | test enforces minimums |
 | Pronunciation | 33 topics (e.g. /r/–/l/, /f/–/p/, th, /v/–/b/, short/long i, plural -s, -ing, teen/ty, can/can't, schwa, /w/, question intonation, weak was/were, -ed endings, linking, gonna/wanna, weak than, superlative stress): mouth position, voicing, Korean-speaker issues, stress, linking, intonation, 10+ examples each; lab with drills and free practice | browser run |
 | Vocabulary | 392 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
@@ -35,11 +37,10 @@ Last updated: 2026-12-18 (second batch: A2 Units 5–16, 330 lessons written)
 ## Remaining work
 1. Connect Supabase project, apply migration + seed, test sign-up, sync across two browsers, leagues.
 2. Push code to a GitHub repo and deploy on Vercel.
-3. Content: 698 lessons left to write (hand-written, in batches spread across levels, per Jian's choice). Batch log:
+3. Content: the curriculum is complete. Early batch log:
    - Batch 1 (2026-12-18): A1 U1 l5–l9, A1 U2 l4–l6, l8 → 26/1,028.
    - First patch (2026-12-18, Jian asked for 200): A1 U3–U16 and A2 U1–U4 → 206/1,028 (200 in the patch + the B1 U4 sample).
    - Second batch (2026-12-18, "continue"): A2 U5–U16, 124 lessons → 330/1,028. Website build (`npm run build:web`) and installable PWA added at the same time.
-   - Next: A2 U5–U16 (120 lessons) to finish A2, then B1.
 4. Placement test to set the starting level automatically.
 5. Offline support (service worker) for the PWA.
 6. Push notifications for streak reminders when the app is closed (currently only while the app is open, after 8 p.m.).
