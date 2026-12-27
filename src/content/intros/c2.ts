@@ -1,4 +1,4 @@
-/** Explanations for the C2 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the C2 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const c2 = `
 @c2-u1-l4
 # 같은 소식, 세 가지 목소리
@@ -1087,4 +1087,292 @@ Ultimately, the question is not whether A, but how B로 질문 자체를 바꾸�
 - Seldom does progress come without effort. | 노력 없이 발전이 오는 일은 드물다.
 - Ultimately, tools are only as good as their users. | 결국 도구는 쓰는 사람만큼만 좋다.
 x Rarely does a tool replaces a person. | Rarely does a tool replace a person. | does 뒤에는 동사원형을 씁니다.
+
+@c2-u1-l1
+# 같은 뜻, 다른 격식
+start와 commence, try와 endeavour, find out과 ascertain, consider와 deem은 뜻이 거의 같지만 쓰는 자리가 다릅니다. 오른쪽 말은 공문, 보고서, 법률 글에 어울리고 친구에게 쓰면 농담처럼 들립니다. 한 글 안에서 격식 수준을 섞지 않는 것이 더 중요합니다.
+# 문법과 낱말의 이름
+endeavour는 to + 동사가 뒤에 오고, deem은 deem + 목적어 + 형용사로 쓰며 수동태가 흔합니다. ascertain은 강세가 맨 뒤에 있습니다. colloquial은 '일상 대화체의'라는 형용사이고 속어인 slang과는 다릅니다. jargon은 한 분야 사람들끼리 통하는 말로 셀 수 없으며, 밖의 사람에게 쓰면 배려가 없다는 느낌을 줍니다.
+- The work was deemed satisfactory. | 그 작업은 만족스럽다고 판단되었다.
+- The report is full of legal jargon. | 그 보고서는 법률 용어로 가득하다.
+x Hey, shall we commence lunch? | Hey, shall we have lunch? | 친한 사이에 격식체를 쓰면 어색합니다.
+
+@c2-u1-l5
+# 배려하는 완곡어
+pass away는 die를 부드럽게 한 말로 위로할 때 씁니다. senior citizen은 old person보다 정중하고, between jobs는 직장이 없다는 말을 '다음 일을 기다리는 중'으로 바꿉니다. '두 일 사이'라는 그림이므로 전치사를 다른 것으로 바꿀 수 없습니다. 유족에게 dead나 die를 바로 쓰면 차갑게 들립니다.
+# 책임을 흐리는 완곡어
+let someone go는 해고를 '보내 주다'처럼 들리게 하고, collateral damage는 민간인 피해를 기술 용어로 가립니다. economical with the truth는 진실을 '아껴 쓴다'는 비꼬는 말로, 거짓말을 돌려 말합니다. 누가 왜 이 표현을 골랐는지 물어보면 배려인지 회피인지 구별할 수 있습니다.
+- Her father passed away in May. | 그녀의 아버지는 5월에 돌아가셨다.
+- The company had to let me go. | 회사는 나를 내보내야 했다.
+x My dog passed out last week. (죽었다) | My dog passed away last week. | pass out은 '기절하다'입니다.
+
+@c2-u2-l1
+# 확신의 눈금
+undoubtedly(의심 없이) > in all likelihood(십중팔구) > conceivably(어쩌면 가능은 한) > a remote possibility(거의 없음)로 내려갑니다. conceivably는 '상상은 할 수 있다'는 말이라 could와 함께 낮은 가능성을 나타냅니다. likelihood는 관용구 안에서 관사 없이 all과 씁니다.
+# 뻔한 것과 억지스러운 것
+foregone conclusion은 해 보기 전부터 정해진 결과로, forgone(포기한)과 철자가 다릅니다. far-fetched는 '멀리서 끌어온'이라는 그림으로 믿기 힘든 이야기에 씁니다. possibility가 희박할 때는 distance를 나타내는 far가 아니라 remote나 slim을 씁니다. 반대는 strong이나 real possibility입니다.
+- She is undoubtedly the best candidate. | 그녀는 의심할 여지 없이 최고의 후보다.
+- His excuse was rather far-fetched. | 그의 변명은 꽤 억지스러웠다.
+x a high possibility of a win (꽤 높음) | a strong possibility of a win | possibility는 strong, real과 어울립니다.
+
+@c2-u2-l5
+# 확률을 말하는 두 단어
+probability는 수학적인 확률로 high나 low와 쓰고, odds는 내기에서 온 '승산'으로 항상 복수입니다. the odds are against us는 '우리에게 불리하다', against all the odds는 '모든 불리함을 이기고'입니다. 숫자로 말할 때는 The odds are ten to one처럼 읽습니다.
+# 위험에 대비하기
+hazard는 다칠 수 있는 구체적인 위험 요소이고 risk는 그 일이 일어날 가능성입니다. a fire hazard, a health hazard처럼 앞에 명사를 붙입니다. mitigate는 위험이나 피해를 '줄이다'이지 없애는 것은 아닙니다. contingency plan은 일이 틀어졌을 때의 예비 계획이고, worst-case는 명사 앞에서 하이픈으로 잇습니다.
+- The odds are in our favour. | 승산은 우리 쪽에 있다.
+- Loose wires are a hazard. | 늘어진 전선은 위험 요소다.
+x The odd is low. (승산) | The odds are low. | '승산'은 항상 복수 odds입니다.
+
+@c2-u3-l1
+# 누가 이야기하고 누가 겪는가
+protagonist는 이야기의 중심인물, narrator는 이야기를 들려주는 목소리입니다. 둘이 같을 수도 다를 수도 있고, narrator를 author(작가)와 같게 보면 안 됩니다. narration은 '서술'이라는 행위나 방식이라 사람을 가리키지 못합니다. an unreliable narrator는 믿을 수 없는 화자입니다.
+# 숨은 뜻을 만드는 장치
+metaphor는 A를 B라고 바로 말하는 은유이고, like나 as를 쓰면 simile입니다. motif는 작품 곳곳에 되풀이되는 이미지, allegory는 이야기 전체가 다른 뜻을 나타내는 것입니다. irony는 기대와 실제가 어긋나는 것이지 단순한 불운이나 우연이 아닙니다. ironic을 '신기한' 정도로 쓰지 않도록 하세요.
+- The narrator is a ten-year-old girl. | 화자는 열 살 소녀다.
+- The novel is an allegory of power. | 그 소설은 권력에 대한 우화다.
+x It's ironic that we have the same name. | It's a coincidence that we have the same name. | 단순한 우연은 irony가 아닙니다.
+
+@c2-u3-l5
+# 빛과 어둠의 형용사
+luminous는 스스로 빛을 내는 듯 환한 것, serene은 잔잔하고 평온한 것입니다. desolate는 사람도 생기도 없는 쓸쓸함, ominous는 나쁜 일이 올 것 같은 불길함입니다. 날씨나 풍경에 쓰면 인물의 감정까지 비추게 됩니다. ominous는 앞에 강세가 있어 [아머너스]입니다.
+# 감각을 부르는 글
+imagery는 글이 만드는 이미지 전체로 셀 수 없고, image는 하나하나입니다. evocative는 evoke(불러일으키다)의 형용사로 of와 함께 무엇을 떠올리게 하는지 말합니다. be동사 뒤에 serenity 같은 명사를 놓지 않도록 형용사 꼴을 확인하세요. bleak and desolate처럼 비슷한 말을 겹쳐 분위기를 짙게 하기도 합니다.
+- There was an ominous silence. | 불길한 침묵이 흘렀다.
+- The poem is rich in imagery. | 그 시는 심상이 풍부하다.
+x The song is evocative to summer. | The song is evocative of summer. | evocative는 of와 짝입니다.
+
+@c2-u4-l1
+# 추론의 두 방향
+deduction은 일반 원칙에서 개별 결론으로 내려가며, 전제가 참이면 결론도 반드시 참입니다. induction은 여러 사례에서 일반 규칙으로 올라가며, 반례 하나로 무너질 수 있습니다. 문제를 볼 때는 출발점이 규칙인지 관찰인지 먼저 확인하세요. induction은 신입 교육이라는 뜻도 있습니다.
+# 논리의 다른 이름들
+axiom은 증명 없이 받아들이는 출발점, corollary는 이미 증명된 것에서 곧바로 따라 나오는 결과입니다. non sequitur는 라틴어로 '따라 나오지 않는다'이며 앞말과 상관없는 결론입니다. tautology는 같은 말을 되풀이해 새 정보가 없는 것입니다. sequitur는 [세퀴터]로 읽습니다.
+- By deduction, he must be the owner. | 연역해 보면 그가 주인임이 틀림없다.
+- It is a corollary of the first law. | 그것은 첫 번째 법칙의 당연한 귀결이다.
+x a new innovation (동어반복) | an innovation | innovation에 이미 '새로운'이 들어 있습니다.
+
+@c2-u4-l5
+# 생각의 갈래
+ethics는 학문 이름일 때 -s가 붙어도 단수 동사를 씁니다. physics, politics와 같습니다. 사람들이 지키는 윤리 원칙을 말할 때는 복수로 보기도 합니다. utilitarian은 가장 많은 사람에게 가장 큰 행복을 주는 행동이 옳다는 입장이고, 건물이나 물건에 쓰면 '실용 위주의'입니다. determinism은 모든 일이 앞선 원인으로 정해져 있다는 생각입니다.
+# 가치와 판단
+intrinsic은 그 자체로 가진 것, extrinsic은 밖에서 온 것입니다. subjective는 사람마다 다른 '주관적인', objective는 '객관적인'입니다. paradox는 모순처럼 보이지만 생각할 거리가 있는 말로, 단순한 모순인 contradiction과 다릅니다. 이런 말은 largely, purely 같은 부사와 함께 정도를 조절합니다.
+- Beauty is subjective. | 아름다움은 주관적이다.
+- Learning has intrinsic value. | 배움은 그 자체로 가치가 있다.
+x Ethics are my favourite subject. | Ethics is my favourite subject. | 학문 이름은 단수로 취급합니다.
+
+@c2-u5-l1
+# 웃음을 만드는 방식
+slapstick은 넘어지고 부딪치는 몸개그, satire는 권력이나 사회를 비꼬는 풍자, deadpan은 아주 진지한 얼굴로 하는 농담입니다. self-deprecating은 자기를 낮추어 웃기는 것으로 영국 유머의 특징으로 꼽힙니다. 남을 깎아내리는 것과 방향이 반대입니다.
+# 농담의 구조와 단어 모양
+농담은 상황을 깔고(set-up) 마지막 punchline에서 터집니다. 웃음을 얻지 못하면 fall flat이라고 합니다. wit는 '재치'라는 명사, witty는 형용사이니 소유격 뒤에 무엇이 와야 하는지 보세요. satire는 [새타이어], 형용사는 satirical입니다. humor와 달리 wit는 빠른 머리에서 나오는 말솜씨입니다.
+- She gave a witty reply. | 그녀는 재치 있게 대답했다.
+- I didn't get the punchline. | 나는 그 농담의 핵심을 못 알아들었다.
+x He is a satire writer. | He is a satirical writer. | 형용사는 satirical입니다.
+
+@c2-u5-l5
+# 소리로 만드는 농담
+pun은 소리나 뜻이 겹치는 단어로 만드는 말장난이고 play on words와 같습니다. 여기서 play는 '놀이'이고 단어를 '가지고' 논다는 뜻이라 전치사가 정해져 있습니다. double entendre는 한 문장에 순한 뜻과 야한 뜻이 함께 있는 것으로, 자리를 가려 써야 합니다.
+# 실수에서 나온 웃음
+malapropism은 비슷한 소리의 엉뚱한 단어를 쓰는 것, spoonerism은 두 단어의 첫소리를 서로 바꾸는 것입니다. 단어 전체가 틀렸는지, 첫소리만 맞바뀌었는지로 가르세요. tongue-in-cheek은 혀를 볼에 대고 웃음을 참는 그림으로 '진지한 척하는 농담의'입니다. 이를 진담으로 받아들이면 대화가 어긋납니다.
+- That was a terrible pun! | 정말 썰렁한 말장난이었어!
+- His comment was tongue-in-cheek. | 그의 말은 반농담이었다.
+x It's a word play with 'bank'. | It's a play on the word 'bank'. | a play on + 단어로 말합니다.
+
+@c2-u6-l1
+# 병을 알아 가는 순서
+symptom은 환자가 느끼는 증상, diagnosis는 의사가 내리는 병의 이름, prognosis는 앞으로 어떻게 될지에 대한 전망입니다. dia-와 pro-의 차이로 '지금'과 '앞날'을 구별하세요. diagnosis의 복수는 diagnoses이고 make a diagnosis of라고 합니다. 동사는 diagnose A with B입니다.
+# 병의 성격
+acute는 갑자기 심하게 오는 급성, chronic은 오래 가는 만성입니다. chronic이 '심한'을 뜻하는 것은 아닙니다. benign은 해가 적은 '양성의', 반대는 malignant(악성의)입니다. benign은 [비나인]으로 g가 소리 나지 않습니다. symptom은 p가 있고 끝이 m임을 확인하세요.
+- He suffers from chronic back pain. | 그는 만성 허리 통증을 앓는다.
+- She was diagnosed with diabetes. | 그녀는 당뇨병 진단을 받았다.
+x The doctor diagnosed me as flu. | The doctor diagnosed me with flu. | diagnose + 사람 + with + 병입니다.
+
+@c2-u6-l5
+# 법정의 두 편
+plaintiff는 소송을 건 쪽, defendant는 소송을 당했거나 혐의를 받는 쪽입니다. 형사 사건에서는 plaintiff 대신 prosecution(검찰)이 맞은편에 섭니다. defendant는 -ant로 끝납니다. verdict는 배심원이 유죄인지 정하는 평결로 reach와 쓰고, 형량을 정하는 것은 sentence입니다.
+# 돈의 성격
+asset은 가진 재산이고 사람에게 쓰면 '귀한 인재'라는 칭찬입니다. 반대는 liability(부채)입니다. equity는 빚을 뺀 자기 몫이나 회사 지분이며, 다른 맥락에서는 '공정함'입니다. liquidity는 자산을 얼마나 빨리 현금으로 바꿀 수 있는지입니다. 부동산은 자산이지만 liquidity가 낮은 예입니다.
+- The verdict surprised everyone. | 그 평결은 모두를 놀라게 했다.
+- She is a real asset to the team. | 그녀는 팀의 귀중한 존재다.
+x The judge gave a verdict of five years. | The judge gave a sentence of five years. | 형량은 sentence입니다.
+
+@c2-u7-l1
+# 시간을 버는 말
+let me see와 where was I?는 생각하거나 끊긴 이야기를 찾을 때 침묵을 메워 줍니다. 원어민도 끊임없이 쓰므로 유창하지 않다는 표시가 아닙니다. you know는 상대의 공감을 구하는 말인데, 너무 자주 쓰면 자신 없어 보일 수 있습니다. 문장 끝을 올리지 않고 낮게 말하세요.
+# 뜻을 예고하는 말
+the thing is는 거절이나 문제를 꺼내기 직전의 신호입니다. come to think of it은 말하다가 방금 떠오른 생각을 덧붙이는 말이고, off the top of my head는 확인하지 않은 대략의 답임을 알립니다. '~에서 벗어나'라는 off로 시작하며, 정확히 알아보겠다는 말이 뒤에 따르면 더 책임감 있게 들립니다.
+- Come to think of it, you're right. | 생각해 보니 네 말이 맞아.
+- Off the top of my head, I don't know. | 당장은 모르겠어요.
+x The thing is that? | The thing is, I'm broke. | 쉼표 뒤에 문제를 바로 말합니다.
+
+@c2-u7-l5
+# 숫자를 흐리기
+-ish는 숫자나 시간, 형용사 뒤에 바로 붙여 '쯤, 약간'을 나타냅니다. greenish(푸르스름한), fortyish(마흔쯤)처럼 씁니다. or so는 수량 뒤에, give or take는 오차 범위를 덧붙일 때 씁니다. umpteen은 셀 수 없이 많다는 과장이라 뒤에 복수 명사가 오고, 짜증이 섞인 느낌입니다.
+# 이름을 대신하는 말
+thingy는 이름이 생각나지 않는 물건, and whatnot은 비슷한 것들을 묶는 말입니다. 모두 편한 자리의 말이라 보고서나 계약에는 쓸 수 없습니다. 혼자 Ish.라고 대답하면 '뭐, 대충'이 됩니다. 일부러 모호하게 말하는 것은 친근함과 여유를 주지만, 정확한 숫자가 필요한 자리에서는 무성의하게 들립니다.
+- He's tallish with dark hair. | 그는 키가 좀 크고 머리가 검다.
+- We waited twenty minutes or so. | 우리는 20분쯤 기다렸다.
+x about sevenish o'clock | sevenish | -ish에 '쯤'이 들어 있어 about과 겹칩니다.
+
+@c2-u8-l1
+# 길이에 대한 평가
+concise와 succinct는 짧으면서 할 말을 다 한 칭찬, verbose는 말만 많다는 비판입니다. brief는 단순히 짧다는 뜻이라 내용이 충분한지는 알 수 없습니다. succinct는 [석싱트]로 c 두 개가 다르게 소리 납니다. eloquent는 힘 있고 아름답게 말하는 것으로 길이와는 상관없습니다.
+# 진부함과 명료함
+cliché는 너무 많이 써서 힘을 잃은 표현입니다. 틀린 말은 아니지만 독자가 읽지 않고 지나갑니다. 구체적인 낱말로 바꾸면 살아납니다. clear의 명사는 clarity이고 clearness는 거의 쓰지 않습니다. concise의 명사는 concision이나 conciseness입니다. 형용사에서 명사를 만들 때 -ness를 무조건 붙이지 마세요.
+- He explained it with great clarity. | 그는 아주 명료하게 설명했다.
+- Avoid clichés in your writing. | 글에서 상투어를 피하세요.
+x a verbose compliment (칭찬으로) | an eloquent speech | verbose는 늘 부정적입니다.
+
+@c2-u8-l5
+# 빼도 되는 말 찾기
+redundant는 빼도 뜻이 달라지지 않는 말입니다. past history, end result처럼 뒤의 단어에 이미 앞의 뜻이 있는지 보세요. padding은 분량을 채우려고 넣은 말이고, wordy는 그런 말이 많은 문장입니다. the fact that이 보이면 대개 한 단어로 줄일 수 있습니다. 영국에서 사람이 redundant면 '정리 해고된'입니다.
+# 고치는 단계
+rephrase는 표현을 바꾸는 것, tighten up은 느슨한 곳을 조이는 것, proofread는 마지막에 오타와 문장 부호를 잡는 것입니다. 먼저 내용과 구조, 그다음 문장, 끝에 철자 순으로 하면 헛수고가 없습니다. proofread는 과거형도 철자가 같고 [프루프레드]로 소리만 바뀝니다.
+- Could you rephrase the question? | 질문을 바꿔서 말씀해 주시겠어요?
+- This paragraph is too wordy. | 이 단락은 너무 장황하다.
+x return back to the start | return to the start | return에 이미 back이 들어 있습니다.
+
+@c2-u9-l1
+# 직접 말하지 않고 떠올리게 하기
+allude to는 이름을 밝히지 않고 넌지시 언급하는 것이고, 이름을 대면 refer to나 mention입니다. 명사는 an allusion to입니다. 비슷하게 생긴 illusion(착각)과 elude(피하다)를 조심하세요. proverbial은 '그 유명한 말에 나오는'으로, 이미 다 아는 표현을 빌려 쓴다는 표시입니다.
+# 물려받은 문화
+heritage는 조상에게서 이어받은 유산으로 셀 수 없고, 개인이 물려받는 재산은 inheritance입니다. folklore는 사람들 사이에 전해지는 이야기와 믿음으로 역시 셀 수 없습니다. iconic은 한 시대나 장소를 대표할 만큼 상징적인 것입니다. 명사 icon을 형용사 자리에 쓰지 않도록 하고, '유명한'의 뜻으로 아무 데나 쓰면 힘을 잃습니다.
+- The film alludes to a famous myth. | 그 영화는 유명한 신화를 넌지시 언급한다.
+- We must protect our heritage. | 우리는 유산을 보호해야 한다.
+x an optical allusion | an optical illusion | '착시'는 illusion입니다.
+
+@c2-u9-l5
+# 책에서 나온 말
+Catch-22는 어느 쪽으로도 풀 수 없게 규칙이 서로 물린 상황, Big Brother는 조지 오웰 소설에 나오는 감시하는 권력, Scrooge는 디킨스 소설의 구두쇠입니다. quixotic은 돈키호테에서 와 '이룰 수 없는 이상을 좇는'이며 [퀵소틱]으로 읽습니다. 사람 이름에서 온 말은 대문자를 지키지만 quixotic은 소문자입니다.
+# 전쟁에서 나온 말
+Pyrrhic victory는 이겼지만 손해가 더 큰 승리로, 큰 희생을 치른 피로스 왕의 이야기입니다. meet one's Waterloo는 늘 이기던 사람이 결정적으로 지는 것으로 나폴레옹에서 왔습니다. 단순한 한 번의 패배에는 쓰지 않습니다. 듣는 사람이 배경을 모르면 통하지 않으니 상대를 보고 쓰세요.
+- It's a Catch-22 situation. | 이러지도 저러지도 못하는 상황이다.
+- My uncle is a real Scrooge. | 삼촌은 정말 구두쇠다.
+x a pyrrhic loss | a Pyrrhic victory | 이겼지만 손해가 큰 '승리'에 쓰는 말입니다.
+
+@c2-u10-l1
+# 연설과 연설가
+orator는 말을 잘하는 연설가, podium은 연사가 서는 단, rhetoric은 말로 설득하는 기술입니다. rhetoric은 요즘 empty나 mere와 함께 '알맹이 없는 말'이라는 비판으로 자주 쓰입니다. a rhetorical question은 대답을 바라지 않고 던지는 물음입니다. rhetoric은 앞에, rhetorical은 가운데에 강세가 있습니다.
+# 사람을 움직이는 힘
+rousing은 듣는 사람을 들뜨게 하는 연설이나 노래에 씁니다. galvanise는 전기 충격을 주듯 갑자기 행동하게 만드는 것으로 galvanise + 사람 + into + 행동입니다. inspire보다 급하고 강합니다. posterity는 아직 태어나지 않은 후세로 관사 없이 쓰며 for posterity가 굳은 표현입니다.
+- She stepped up to the podium. | 그녀는 연단에 올랐다.
+- The news galvanised us into action. | 그 소식은 우리를 행동하게 했다.
+x for the posterity | for posterity | 관사 없이 씁니다.
+
+@c2-u10-l5
+# 말을 포장하는 기술
+spin은 나쁜 소식을 좋게 보이도록 돌려 놓는 것으로 put a positive spin on이라고 합니다. soundbite는 방송에 잘라 쓰기 좋은 짧은 말입니다. euphemism은 듣기 싫은 것을 부드럽게 바꾼 이름이고, 거짓은 아니어도 진실을 흐립니다. 뉴스를 읽을 때 쉬운 말로 되돌려 보면 숨은 뜻이 보입니다.
+# 국민 쪽의 단어
+electorate는 유권자 '전체'를 한 덩어리로 말하는 집합 명사라, 한 나라 안에서는 복수로 만들지 않습니다. 한 사람은 a voter입니다. grassroots는 지도부가 아니라 일반 사람들에서 시작된 것으로 명사 앞에 자주 옵니다. U-turn은 정책을 정반대로 바꾸는 것으로 비판하는 느낌이 있고 do나 make와 씁니다.
+- It began as a grassroots movement. | 그것은 풀뿌리 운동으로 시작되었다.
+- That's just political spin. | 그건 정치적 포장일 뿐이다.
+x Ten electorates voted. | Ten voters voted. | 한 사람 한 사람은 voter입니다.
+
+@c2-u11-l1
+# 접두사가 바꾸는 뜻
+mis-는 잘못, over-는 지나치게, under-는 부족하게, inter-는 서로, counter-는 반대로, pseudo-는 가짜입니다. 처음 보는 단어도 접두사와 뿌리를 나누면 짐작할 수 있습니다. 대부분 하이픈 없이 붙여 씁니다. pseudo-는 p가 소리 나지 않아 [수도]입니다.
+# 뜻이 엇갈리는 짝
+underrate는 가치를 낮게 보는 것, underestimate는 크기나 능력을 적게 어림잡는 것입니다. 누가 underrated라면 실제로는 평가보다 훌륭하다는 칭찬입니다. counterproductive는 효과가 없는 정도가 아니라 오히려 나빠지게 하는 것입니다. misinterpret A as B, interdependent와 independent(독립적인)의 차이도 확인하세요.
+- Don't underestimate your opponent. | 상대를 과소평가하지 마라.
+- Astrology is often called a pseudoscience. | 점성술은 흔히 사이비 과학이라 불린다.
+x It was unproductive and made things worse. (역효과) | It was counterproductive. | '역효과를 낳는'은 counterproductive입니다.
+
+@c2-u11-l5
+# 두 단어를 합친 말
+staycation은 stay + vacation, hangry는 hungry + angry입니다. 이렇게 앞뒤를 잘라 붙인 단어를 blend라고 합니다. brunch와 smog도 같은 방식입니다. 처음 보는 말도 어떤 두 단어가 들어 있는지 찾으면 뜻이 보입니다. selfie는 self에 작고 친근한 느낌의 -ie를 붙였고 take a selfie라고 합니다.
+# 새 말도 문법을 따른다
+binge-watch는 규칙 동사라 -ed는 뒤쪽 동사에만 붙습니다. ghost는 원래 '유령'인데 연락을 끊고 사라지는 동사가 되어 ghost + 사람으로 씁니다. doomscrolling은 doom(파멸)과 scroll을 합친 말입니다. 신조어는 대화와 소셜 미디어에 어울리고, 격식 있는 글에서는 풀어 쓰는 편이 안전합니다.
+- We took a selfie on the bridge. | 우리는 다리 위에서 셀카를 찍었다.
+- She ghosted him after a month. | 그녀는 한 달 만에 그와 연락을 끊었다.
+x I took a selca. | I took a selfie. | '셀카'는 영어로 selfie입니다.
+
+@c2-u12-l1
+# 모호함에도 의도가 있다
+ambiguous는 두 가지 이상으로 읽히는 것으로 실수일 수도 있습니다. equivocal은 일부러 분명히 하지 않는다는 느낌이 있어 정치인의 답변에 자주 씁니다. 반대말은 unambiguous와 unequivocal입니다. open-ended는 정해진 답이나 끝이 없는 것으로 질문이나 계약에 씁니다. 나쁜 뜻이 아닙니다.
+# 오해를 막는 말
+misconstrue는 말이나 행동의 뜻을 잘못 받아들이는 것으로 as와 함께 '~로 오해하다'가 됩니다. wording은 어떤 단어를 골랐는지를 가리키며 보통 단수로 씁니다. clarify는 '분명히 하다'라 clarify about이 아니라 바로 목적어나 what절이 옵니다. Could you clarify ~?는 못 알아들었다는 말보다 세련된 질문입니다.
+- The wording of the question is confusing. | 질문의 표현이 헷갈린다.
+- Let me clarify one point. | 한 가지를 분명히 하겠습니다.
+x Please clarify about the rule. | Please clarify the rule. | clarify 뒤에는 바로 목적어가 옵니다.
+
+@c2-u12-l5
+# 대답하지 않고 대답하기
+noncommittal은 찬성도 반대도 밝히지 않는 것, evasive는 숨기는 것이 있는 듯 피하는 것이라 더 나쁘게 들립니다. sidestep은 옆으로 비켜서듯 질문을 피하는 동사로 뒤에 바로 목적어가 옵니다. hedge는 말에 조건을 달아 빠져나갈 길을 두는 것이고, hedge your bets는 '양다리를 걸치다'입니다.
+# 약속처럼 들리지만 약속이 아닌 말
+in due course는 '때가 되면'으로 날짜를 말하지 않습니다. under review는 검토 중이라는 뜻이지 바꾸겠다는 뜻이 아닙니다. 업무 메일에서 이런 답을 받으면 By when ~?처럼 날짜를 물으세요. evasion은 명사이므로 become이나 be 뒤에서는 -ive로 끝나는 형용사를 고릅니다.
+- He gave a noncommittal shrug. | 그는 확답 없이 어깨만 으쓱했다.
+- She sidestepped the issue. | 그녀는 그 문제를 피해 갔다.
+x He sidestepped from the question. | He sidestepped the question. | sidestep 뒤에는 목적어가 바로 옵니다.
+
+@c2-u13-l1
+# 속담이 전하는 충고
+The early bird ~는 서두르면 이득이라는 말, Rome wasn't built in a day는 조급해하지 말라는 말입니다. Too many cooks ~는 참견하는 사람이 많으면 망친다는 뜻이고, Every cloud ~는 나쁜 일에도 좋은 면이 있다는 위로입니다. 뜻이 비슷한 한국 속담과 짝지으면 쉽게 기억됩니다.
+# 자연스럽게 쓰는 법
+원어민은 속담을 끝까지 말하지 않고 앞부분만 꺼낼 때가 많습니다. Well, too many cooks…처럼요. 단어를 바꾸면 어색하니 비교급이나 관사까지 그대로 외우세요. better late than never는 늦은 사람을 너그럽게 받아 주는 말인데, 내가 늦었을 때 쓰면 뻔뻔하게 들릴 수 있습니다.
+- Better late than never! | 늦더라도 안 하는 것보다 낫지!
+- Remember, Rome wasn't built in a day. | 기억해, 로마는 하루아침에 세워지지 않았어.
+x Many cooks spoil the soup. | Too many cooks spoil the broth. | 속담의 낱말은 바꾸지 않습니다.
+
+@c2-u13-l5
+# as … as로 비유하기
+simile은 as나 like를 써서 닮은 것에 빗대는 표현입니다. as + 형용사 + as + 명사가 기본이며, 두 번째 as를 like로 바꾸지 않습니다. cucumber와 cool, bee와 busy처럼 첫소리가 같아 외우기 쉽습니다. 대화에서는 앞의 as를 빼기도 합니다. 왜 오이인지 따지기보다 덩어리로 외우세요.
+# 반어와 상황
+as clear as mud는 진흙처럼 맑다고 해서 사실은 '전혀 모르겠다'는 농담입니다. like a fish out of water는 낯선 자리에서 어색한 사람을 말하며 as가 아니라 like를 씁니다. fiddle은 바이올린을 편하게 부르는 말로, 건강한 어르신을 말할 때 자주 등장합니다. fit은 여기서 '몸이 좋은'입니다.
+- You look as cool as a cucumber. | 너 정말 침착해 보인다.
+- He's as busy as a bee today. | 그는 오늘 몹시 바쁘다.
+x as clear like mud | as clear as mud | as … as의 짝을 지킵니다.
+
+@c2-u14-l1
+# 영어처럼 보이는 한국어
+notebook은 공책, sharp는 '날카로운', health는 '건강'이라 노트북, 샤프, 헬스의 뜻으로는 통하지 않습니다. 원어민은 laptop, mechanical pencil, gym이라고 합니다. 아르바이트는 독일어 Arbeit에서 온 말이라 영어에서는 part-time job이라고 합니다. have나 get과 함께 씁니다.
+# 만들어진 표현 바꾸기
+아이쇼핑은 '눈'이 아니라 가게의 '창문'을 보며 걷는 그림으로 말하고, go window-shopping이라고 합니다. 스킨십은 영어에 없는 말이라 physical affection이나 physical contact로 풀어야 합니다. Konglish는 틀린 한국어가 아니라 한국어 단어가 된 외래어입니다. 영어로 말할 때만 바꾸면 됩니다.
+- I left my laptop at the office. | 노트북을 사무실에 두고 왔어요.
+- She has a part-time job at a bakery. | 그녀는 빵집에서 아르바이트를 해요.
+x I go to health every day. | I go to the gym every day. | '헬스장'은 gym입니다.
+
+@c2-u14-l5
+# 뜻이 달라진 외래어
+false friend는 모양이 비슷해 아는 단어 같지만 뜻이 다른 말입니다. sign은 '서명하다'나 '표지판'이고 유명인에게 받는 사인은 다른 단어를 씁니다. 계약서의 서명은 signature입니다. meeting은 업무 회의라 소개팅이나 단체 미팅은 blind date나 group date라고 해야 오해가 없습니다.
+# 가게와 집에서
+호치키스는 상표 이름이라 영어로는 staple(철하다)에서 나온 말을 씁니다. villa는 바닷가나 시골의 고급 주택이라, 한국의 빌라를 villa라고 하면 부자로 들립니다. small apartment building이라고 설명하세요. '서비스로 드려요'의 service도 통하지 않고, 가게(house)가 낸다는 그림으로 말합니다.
+- Please sign here. | 여기에 서명해 주세요.
+- We met on a blind date. | 우리는 소개팅으로 만났어요.
+x Can I have your sign? (유명인에게) | Can I have your autograph? | sign은 '표지판'으로 들립니다.
+
+@c2-u15-l1
+# 자료가 서로 만나는 방식
+corroborate는 다른 증거로 '뒷받침하다', converge는 여러 길이 한 점으로 모이는 것, concur는 의견이 같은 것입니다. concur는 with + 사람이나 의견과 씁니다. discrepancy는 같아야 할 두 자료가 어긋난 '차이'라서 단순한 difference보다 문제가 있다는 느낌을 줍니다. between과 함께 씁니다.
+# 종합은 요약이 아니다
+synthesise는 여러 자료를 한 줄씩 늘어놓는 것이 아니라, 관계를 찾아 하나의 새로운 설명으로 엮는 것입니다. 'A는 이렇고 B는 저렇다'에서 그치지 말고 어디서 만나고 어긋나는지 말하세요. in line with는 '~와 같은 방향인'으로 결과나 정책에 씁니다. 명사는 synthesis이고 복수는 syntheses입니다.
+- The witness corroborated his story. | 목격자가 그의 말을 뒷받침했다.
+- I concur with the committee. | 저는 위원회와 의견이 같습니다.
+x a discrepancy of the two reports | a discrepancy between the two reports | 두 가지의 차이는 between으로 말합니다.
+
+@c2-u15-l5
+# 믿을 만한 연구의 조건
+sample size는 조사한 사람의 수로 large나 small과 씁니다. 크기를 말하므로 little이나 few와는 어울리지 않습니다. control group은 처치를 받지 않아 비교 기준이 되는 집단입니다. longitudinal은 같은 사람을 오래 따라가는 연구이고, 한 시점에서 견주는 것은 cross-sectional입니다.
+# 한계를 밝히는 말
+self-reported data는 참가자가 스스로 답한 것이라 기억이나 체면 때문에 틀릴 수 있습니다. limitation은 연구의 한계로 보통 복수로 말하고, 숨기기보다 먼저 밝히는 것이 좋은 글입니다. replicate는 같은 방법으로 다시 해서 같은 결과가 나오는지 보는 것입니다. 단순히 베끼는 copy와 다릅니다.
+- Our study has several limitations. | 우리 연구에는 몇 가지 한계가 있다.
+- The results were replicated twice. | 그 결과는 두 번 재현되었다.
+x The sample size was few. | The sample size was small. | size는 small이나 large로 말합니다.
+
+@c2-u16-l1
+# 주장과 증거를 평가하는 말
+cogent는 논리가 단단해 설득되는 주장에, tenuous는 거미줄처럼 가늘어 끊어질 듯한 연결이나 근거에 씁니다. 서로 반대쪽에 있는 말입니다. salient는 여러 가지 중 가장 두드러져 중요한 것으로 points, features와 어울립니다. nuanced는 흑백으로 나누지 않고 미묘한 차이까지 살핀 것입니다.
+# 사람과 사물을 묘사하는 말
+meticulous는 작은 것까지 꼼꼼한 것으로 칭찬입니다. 까다롭다는 fussy와 느낌이 다르고 전치사는 about이나 in을 씁니다. ubiquitous는 '어디에나 있는'으로 이미 끝까지 간 말이라 very를 붙이지 않습니다. [유비쿼터스]로 y 소리로 시작하니 앞에 an이 아니라 a를 씁니다.
+- She keeps meticulous records. | 그녀는 꼼꼼하게 기록한다.
+- He offered a nuanced view of the war. | 그는 전쟁을 섬세하게 바라보는 견해를 내놓았다.
+x an ubiquitous logo | a ubiquitous logo | [유] 소리 앞에는 a를 씁니다.
+
+@c2-u16-l5
+# 문제의 성격을 가르는 말
+pervasive는 곳곳에 스며 퍼진 것으로 주로 나쁜 영향이나 냄새, 태도에 씁니다. intractable은 아무리 애써도 풀리지 않는 갈등이나 문제에, exacerbate는 이미 나쁜 상황을 '더 나쁘게 하다'에 씁니다. 좋은 상황에는 쓸 수 없고 목적어도 문제나 긴장 같은 말이 옵니다. [이그재서베잇]으로 읽습니다.
+# 태도와 접근
+pragmatic은 원칙보다 실제로 통하는 것을 택하는 태도입니다. ambivalent는 관심이 없는 것이 아니라 좋고 싫은 마음이 함께 있는 것으로 about이나 towards와 씁니다. indifferent(무관심한)와 구별하세요. scrutinise는 examine보다 꼼꼼히 살피는 것이며, 동사이므로 전치사 없이 바로 목적어가 옵니다.
+- We need a pragmatic approach. | 우리는 현실적인 접근이 필요하다.
+- Stress can exacerbate the condition. | 스트레스는 그 병을 악화시킬 수 있다.
+x I'm ambivalent. I don't care at all. | I'm indifferent. I don't care at all. | ambivalent는 두 마음이 함께 있는 것입니다.
 `;

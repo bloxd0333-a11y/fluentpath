@@ -1328,7 +1328,7 @@ x My salary is expensive. | My salary is high. | 급여는 높거나 낮습니�
 # 셀 수 없는 것을 세는 그릇
 용기 + of + 내용물입니다. a bottle of water, a jar of jam, a packet of crisps, a carton of juice처럼 물건마다 어울리는 그릇이 있습니다. bottle은 목이 좁은 병, jar는 입구가 넓은 병입니다. 여러 개면 그릇에 -s를 붙입니다.
 # dozen과 slice
-dozen은 12개입니다. 앞에 숫자가 있으면 -s도 of도 붙이지 않습니다. dozens of는 '수십 개의'라는 다른 뜻입니다. slice는 얇게 썬 한 조각으로 빵, 치즈, 피자에 씁니다. a의 발음과 함께 a slice of를 [어슬라이서브]로 이어 말해 보세요.
+dozen은 12개입니다. 앞에 숫자가 있으면 -s도 of도 붙이지 않습니다. dozens of는 '수십 개의'라는 다른 뜻입니다. slice는 얇게 썬 한 조각으로 빵, 치즈, 피자에 씁니다. 여러 조각이면 two slices of처럼 slice에 -s를 붙입니다.
 - Two bottles of water, please. | 물 두 병 주세요.
 - I ate a slice of pizza. | 피자 한 조각을 먹었다.
 x a dozen of eggs | a dozen eggs | dozen 뒤에 of를 쓰지 않습니다.
@@ -1337,8 +1337,8 @@ x a dozen of eggs | a dozen eggs | dozen 뒤에 of를 쓰지 않습니다.
 # 조리법을 나누는 동사
 boil은 끓는 물에 익히는 것, fry는 기름에 익히는 것입니다. '볶다'도 영어로는 stir-fry입니다. chop은 칼로 써는 것, mix는 섞는 것, add는 더 넣는 것입니다. 요리법에서는 명령문으로 바로 시작합니다.
 # 함께 쓰는 말과 철자
-무엇에 넣는지는 add A to B로 말합니다. into small pieces는 '작은 조각으로'입니다. fry는 y로 끝나 과거형에서 y를 i로 바꾸고, chop은 p를 한 번 더 씁니다. recipe는 마지막 e까지 읽어 세 마디로 소리 냅니다. cook의 뜻으로만 외우지 말고 재료와 함께 외우세요.
-- Boil the water first. | 먼저 물을 끓이세요.
+무엇에 넣는지는 add A to B로 말합니다. into small pieces는 '작은 조각으로'입니다. fry는 y로 끝나 과거형에서 y를 i로 바꾸고, chop은 p를 한 번 더 씁니다. recipe는 마지막 e까지 읽어 세 마디로 소리 냅니다. boil an egg, fry an onion처럼 재료와 함께 외우면 오래 남습니다.
+- Boil the potatoes for ten minutes. | 감자를 10분 동안 삶으세요.
 - Mix the eggs and milk. | 달걀과 우유를 섞으세요.
 x Add salt in the soup. | Add salt to the soup. | add는 to와 짝입니다.
 

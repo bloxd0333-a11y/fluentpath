@@ -1,4 +1,4 @@
-/** Explanations for the B2 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the B2 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const b2 = `
 @b2-u1-l4
 # 일화는 배경부터
@@ -1156,4 +1156,292 @@ Please let me know if I have missed anything.(빠진 것이 있으면 알려 주
 - Would it be possible to deliver in two stages? | 두 번에 나누어 배송하는 것이 가능할까요?
 - Please let me know if I have missed anything. | 빠진 것이 있으면 알려 주십시오.
 x I look forward to work with you. | I look forward to working with you. | look forward to 뒤에는 -ing입니다.
+
+@b2-u1-l1
+# 이야기를 이루는 부분
+anecdote는 실제로 겪은 짧고 재미있는 이야기, plot은 소설이나 영화의 줄거리입니다. twist는 예상을 뒤집는 반전으로 a twist at the end라고 하고, flashback은 과거로 돌아가는 장면입니다. 돌아가는 방향이 있으므로 뒤에 오는 전치사도 '~로'의 뜻을 가집니다.
+# 평가하고 놀라움을 전하는 말
+gripping은 grip(꽉 쥐다)에서 나온 말로 '눈을 뗄 수 없는'입니다. 책이나 영화에 쓰고 사람에게는 쓰지 않습니다. unexpectedly는 '예상치 못하게'라는 부사이며, 구어에서는 맑은 하늘의 번개를 떠올리게 하는 관용구로 바꿔 말할 수 있습니다. I didn't see it coming은 '그럴 줄 몰랐다'입니다.
+- She told us an anecdote about her first job. | 그녀는 첫 직장에 얽힌 일화를 들려줬다.
+- The plot is simple, but the twist is brilliant. | 줄거리는 단순하지만 반전이 훌륭하다.
+x a reversal at the end of the film | a twist at the end of the film | 이야기의 반전은 twist입니다.
+
+@b2-u1-l5
+# 보는 방법이 다른 동사
+glance는 잠깐 흘끗 보는 것, stare는 오래 빤히 보는 것입니다. 둘 다 보는 대상 앞에 at을 씁니다. gaze는 감탄하며 바라보는 느낌입니다. 이야기에서 look 대신 이런 동사를 쓰면 부사 없이도 장면이 살아납니다.
+# 갑작스러운 움직임
+grab은 재빨리 움켜잡는 것, rush는 급히 가는 것, scream은 높은 소리로 비명을 지르는 것입니다. collapse는 사람이면 기운이 빠져 '쓰러지다', 건물이면 '무너지다'입니다. 모두 규칙 동사이고 grab은 과거형에서 b를 한 번 더 씁니다. grab a coffee는 '간단히 커피 한잔하다'라는 일상 표현입니다.
+- He grabbed his coat and ran out. | 그는 외투를 움켜쥐고 뛰어나갔다.
+- The old bridge collapsed in the storm. | 폭풍에 오래된 다리가 무너졌다.
+x She glanced to the clock. | She glanced at the clock. | 보는 대상 앞에는 at을 씁니다.
+
+@b2-u2-l1
+# 결정과 그 뒤에 오는 것
+결정은 do가 아니라 make와 함께 make a decision입니다. consequence는 행동 뒤에 따라오는 결과로 대개 좋지 않은 일에 쓰며, '결과들'을 뭉뚱그려 말할 때 복수로 씁니다. result는 좋고 나쁨이 없는 중립적인 말입니다. reconsider는 re-(다시) + consider(생각하다)입니다.
+# 인생의 갈림길
+at a crossroads는 어느 쪽으로 갈지 정해야 하는 때입니다. 모양은 -s로 끝나지만 앞에 a가 옵니다. turning point는 이미 방향이 바뀐 순간입니다. hindsight는 일이 지난 뒤에야 보이는 깨달음으로 with나 in과 함께 쓰고 관사를 붙이지 않습니다. life-changing은 명사 앞에서 하이픈으로 잇습니다.
+- We have to live with the consequences. | 우리는 그 결과를 감당해야 한다.
+- In hindsight, it was the right choice. | 돌이켜 보면 옳은 선택이었다.
+x I did an important decision. | I made an important decision. | decision은 make와 짝입니다.
+
+@b2-u2-l5
+# 운, 운명, 우연
+luck은 '운'으로 셀 수 없습니다. '행운 하나'라고 하려면 a piece of luck이나 a stroke of luck이라고 합니다. fate는 정해진 운명, coincidence는 서로 상관없는 두 일이 겹친 우연의 일치입니다. coincidence는 셀 수 있어 a가 붙습니다.
+# 부사로 말하기
+by chance는 '계획 없이 우연히'이고 on purpose(일부러)의 반대입니다. narrowly는 avoid, escape, miss와 함께 '아슬아슬하게'라는 뜻입니다. fortunate는 lucky보다 격식 있는 말로 be fortunate to + 동사로 씁니다. be meant to는 '~할 운명이다'라는 표현으로 fate와 잘 어울립니다.
+- We met by chance on a train. | 우리는 기차에서 우연히 만났다.
+- He narrowly escaped injury. | 그는 간신히 부상을 면했다.
+x I had a good luck. | I had good luck. | luck에는 a를 붙이지 않습니다.
+
+@b2-u3-l1
+# 책임지지 않고 전하는 말
+뉴스는 확인되지 않은 일을 단정하지 않습니다. allegedly는 범죄나 잘못의 혐의가 있을 때, reportedly는 보도로 전해졌을 때 쓰는 부사입니다. claim은 '~라고 주장하다'로, 말한 사람이 옳은지 쓰는 사람은 모른다는 거리를 둡니다. 한국어의 '클레임(불만 제기)'은 complaint입니다.
+# 출처를 밝히는 말
+according to 뒤에는 다른 사람이나 자료가 옵니다. 내 생각에는 쓸 수 없습니다. source는 정보가 나온 곳, spokesperson은 회사나 기관을 대신해 말하는 대변인입니다. rumour는 근거가 불확실한 소문으로 spread(퍼지다)와 함께 씁니다. 이름을 밝히지 않은 출처는 an anonymous source입니다.
+- The singer is reportedly planning a new album. | 그 가수는 새 앨범을 준비 중이라고 전해진다.
+- He claims to be a doctor. | 그는 자신이 의사라고 주장한다.
+x According to my opinion, it's true. | In my opinion, it's true. | 내 의견에는 according to를 쓰지 않습니다.
+
+@b2-u3-l5
+# 맡겨서 하는 일
+수리나 설치를 남에게 맡길 때는 have + 물건 + 과거분사를 씁니다. have my car repaired는 '차를 수리 맡기다'입니다. repair, install, deliver, dry-clean 같은 동사가 이 자리에 자주 옵니다. 내가 직접 했다면 I repaired my car라고 해야 하니 뜻이 달라집니다.
+# 누구에게 맡길까
+plumber는 물과 관을 고치는 배관공으로 b가 소리 나지 않아 [플러머]입니다. mechanic은 자동차나 기계의 정비사, electrician은 전기 기사입니다. 세탁소는 물 없이 빠는 곳이라는 뜻이며, 가게 이름이라 's가 붙습니다. beyond repair의 beyond는 '~의 범위를 넘은'입니다.
+- I had my bike repaired yesterday. | 어제 자전거를 수리 맡겼다.
+- They delivered the sofa this morning. | 오늘 아침에 소파가 배달되었다.
+x I cut my hair at the salon. (남이 잘라 줌) | I had my hair cut at the salon. | 남이 해 준 일에는 have + 목적어 + 과거분사입니다.
+
+@b2-u4-l1
+# 뜻에 따라 고르는 연결어
+더할 때는 furthermore와 moreover, 결과는 consequently와 therefore, 예상과 다를 때는 nevertheless, 두 가지를 나란히 견줄 때는 whereas입니다. 뜻이 비슷해 보여도 앞뒤 문장의 관계를 먼저 따져야 합니다. 더하는 말과 뒤집는 말을 바꾸면 글의 논리가 거꾸로 됩니다.
+# 접속사와 부사의 구두점
+whereas는 접속사라서 쉼표 하나로 두 절을 잇습니다. 나머지는 부사여서 두 문장을 쉼표만으로 붙일 수 없습니다. 마침표로 끊고 새 문장을 시작하거나 세미콜론을 쓰고, 부사 뒤에 쉼표를 찍습니다. 모두 글에서 쓰는 격식 있는 말이라 대화에서는 also, so, but이 자연스럽습니다.
+- He likes tea, whereas I prefer coffee. | 그는 차를 좋아하는 반면 나는 커피가 더 좋다.
+- The plan is cheap. Moreover, it is simple. | 그 계획은 싸다. 게다가 간단하다.
+x It rained, nevertheless we went. | It rained. Nevertheless, we went. | 부사로 두 문장을 이을 때 쉼표만으로는 부족합니다.
+
+@b2-u4-l5
+# 원인에서 결과로, 결과에서 원인으로
+A leads to B는 원인이 앞, due to는 결과가 앞에 오고 원인이 뒤에 옵니다. due to 뒤에는 문장이 아니라 명사가 옵니다. 문장을 쓰려면 because를 씁니다. lead to와 contribute to의 to는 전치사라서 뒤에 명사나 -ing가 옵니다. 동사원형을 쓰면 틀립니다.
+# 원인의 크기와 성격
+factor는 여러 원인 가운데 하나, trigger는 총의 방아쇠처럼 일을 갑자기 터지게 하는 계기입니다. contribute to는 '일부 원인이 되다'라 lead to보다 책임을 약하게 말합니다. impact는 큰 영향으로 have an impact on의 꼴로 씁니다. effect on과 전치사가 같습니다.
+- The mistake led to a long delay. | 그 실수는 긴 지연으로 이어졌다.
+- Cost was the main factor. | 비용이 주된 요인이었다.
+x due to it rained | due to the rain | due to 뒤에는 명사를 씁니다.
+
+@b2-u5-l1
+# 앞날을 말하는 단어
+trend는 오래 이어지는 변화의 방향으로 a trend towards/in으로 씁니다. forecast는 자료를 바탕으로 한 예측이고 weather forecast가 대표적입니다. foresee는 fore-(미리) + see로 '내다보다'입니다. 과거형은 foresaw이고, 부정문에서 문제나 어려움과 함께 자주 나옵니다.
+# 일어날 일의 성격
+inevitable은 막을 수 없는 일, emerge는 숨어 있거나 없던 것이 드러나는 것입니다. emerge는 스스로 나타나는 동사라 수동태로 쓰지 않습니다. long-term은 명사 앞에 하이픈으로 붙는 형용사이고, '장기적으로'라는 부사구는 in the long term으로 띄어 씁니다. 반대말은 short-term입니다.
+- New problems have emerged. | 새로운 문제들이 생겨났다.
+- Change is inevitable. | 변화는 피할 수 없다.
+x A new trend was emerged. | A new trend emerged. | emerge는 수동태로 쓰지 않습니다.
+
+@b2-u5-l5
+# 기술이 바꾸는 사회
+automation은 사람이 하던 일을 기계가 저절로 하게 하는 것, AI는 기계가 판단하고 배우는 기술입니다. innovation은 새로운 생각이나 방법인 '혁신'입니다. 동사는 innovate, 형용사는 innovative이니 명사 앞에 오는 자리에는 형용사를 고르세요. 세 단어 모두 셀 수 없는 뜻으로 많이 씁니다.
+# 편리함의 다른 면
+privacy는 남에게 보이지 않을 권리, surveillance는 지켜보는 감시입니다. under surveillance는 '감시를 받는'입니다. divide는 명사일 때 '격차, 틈'으로 the digital divide는 기술을 쓸 수 있는 사람과 없는 사람의 차이를 말합니다. privacy는 영국에서 [프리버시], 미국에서 [프라이버시]로 읽습니다.
+- Automation has changed factory work. | 자동화는 공장 일을 바꾸었다.
+- People worry about their privacy online. | 사람들은 온라인 사생활을 걱정한다.
+x an innovation idea | an innovative idea | 명사 앞에는 형용사 innovative입니다.
+
+@b2-u6-l1
+# 토론의 흐름
+motion은 오늘 찬반을 가릴 안건입니다. '움직임'이라는 뜻만 알면 헷갈립니다. 한쪽이 argument를 내면 다른 쪽이 counterargument로 맞섭니다. counter-는 '맞서는'이라는 뜻입니다. rebut은 그 주장이 틀렸음을 이유를 들어 보이는 것이고, 단순히 반대한다고 말하는 disagree보다 강합니다.
+# 인정하면서 버티기
+concede는 이기고 싶지만 어쩔 수 없이 '인정하다'이고, valid는 이치에 맞는 '타당한'입니다. a valid point를 인정한 다음 반박하면 말에 힘이 생깁니다. point of view 앞에는 from을 써서 '~의 관점에서'라고 합니다. in my opinion과 전치사가 섞이지 않게 덩어리로 외우세요. valid는 여권이나 표가 '유효한'도 됩니다.
+- I concede that the cost is high. | 비용이 높다는 점은 인정한다.
+- From a student's point of view, it's unfair. | 학생 관점에서는 불공평하다.
+x That's a counterargue. | That's a counterargument. | '반론'은 명사 counterargument입니다.
+
+@b2-u6-l5
+# 옳고 그름을 말하는 단어
+moral은 개인이 느끼는 선악, ethical은 직업이나 사회가 정한 옳음의 기준에 가깝습니다. ethical 앞에 un-을 붙이면 '비윤리적인'입니다. 명사는 ethics로 -s가 붙습니다. moral이 명사면 이야기가 주는 '교훈'입니다. morale(사기)과 철자와 강세가 다릅니다.
+# 판단이 어려울 때
+dilemma는 어느 쪽을 골라도 문제가 남는 상황으로, 단순히 어려운 문제에는 쓰지 않습니다. justify는 '정당한 이유를 대다'이며 뒤에 동사가 오면 -ing를 씁니다. consent는 허락하는 '동의'로 give consent, without consent라고 합니다. controversial은 사람마다 의견이 크게 갈리는 것입니다.
+- It was a moral dilemma. | 그것은 도덕적 딜레마였다.
+- She gave her consent in writing. | 그녀는 서면으로 동의했다.
+x How can you justify to lie? | How can you justify lying? | justify 뒤에는 -ing가 옵니다.
+
+@b2-u7-l1
+# 증거의 세기를 나누는 동사
+demonstrate는 분명히 '입증하다', indicate는 '그런 것 같다고 나타내다'로 더 조심스럽습니다. suggest도 약한 쪽입니다. 연구 결과를 말할 때 증거보다 센 동사를 쓰면 과장이 됩니다. prove는 거의 완전한 증명이라 학술 글에서도 아껴 씁니다.
+# 글에서 하는 일을 말하는 동사
+analyse는 부분으로 나누어 살피는 것, assess는 가치나 정도를 따지는 것, illustrate는 예나 그림으로 보여 주는 것, highlight는 중요한 점이 눈에 띄게 하는 것입니다. assess는 s가 두 번씩 네 개입니다. 미국식은 analyze, 명사는 analysis입니다. 모두 바로 뒤에 목적어가 오고 about을 쓰지 않습니다.
+- The results demonstrate a clear link. | 결과는 분명한 연관성을 보여 준다.
+- We need to assess the damage. | 피해를 평가해야 한다.
+x This essay analyses about crime. | This essay analyses crime. | analyse 뒤에 about이 없습니다.
+
+@b2-u7-l5
+# 셀 수 없는 학술 명사
+research, evidence, data는 셀 수 없는 것으로 다룹니다. a research, evidences라고 하지 않고 some research, a piece of evidence라고 합니다. 연구 한 건은 a study입니다. data는 전통적으로 복수라 격식 있는 글에서는 The data show도 보이지만, a를 붙이지 않는 것은 같습니다.
+# 자료를 모으고 밝히기
+do나 conduct와 함께 do research, conduct a survey라고 합니다. survey는 여러 사람에게 묻는 설문, statistics는 숫자로 정리한 통계, findings는 연구로 알아낸 결과로 보통 복수입니다. cite는 출처를 밝히며 인용하는 것이고 [싸잇]으로 site, sight와 소리가 같습니다.
+- Several studies support this idea. | 여러 연구가 이 생각을 뒷받침한다.
+- She cited three recent reports. | 그녀는 최근 보고서 세 편을 인용했다.
+x many researches | a lot of research | research는 셀 수 없습니다.
+
+@b2-u8-l1
+# 일을 진행하는 구동사
+draw up은 계약서나 계획을 '작성하다', carry out은 조사나 계획을 '실행하다', follow up은 끝난 뒤 '이어서 챙기다'입니다. put forward는 의견이나 안을 앞으로 내놓는 그림이라 '제안하다'입니다. 격식 있는 한 단어로는 각각 prepare, conduct, propose가 됩니다.
+# 맡고 물러나기
+take on은 책임이나 일을 '떠맡다', step down은 높은 자리에서 '물러나다'입니다. step down은 목적어가 없고 from + 직책으로 말합니다. carry out, draw up, take on, put forward는 it이 가운데로 들어갑니다. follow up은 on과 함께 follow up on the email처럼 씁니다. carry의 과거형은 y가 i로 바뀝니다.
+- They carried out the plan on time. | 그들은 계획을 제때 실행했다.
+- He stepped down as chairman. | 그는 의장직에서 물러났다.
+x We carried out it. | We carried it out. | it은 두 단어 사이에 넣습니다.
+
+@b2-u8-l5
+# 일정이 어디쯤인지
+on track은 기차가 선로 위에 있듯 '계획대로', behind schedule은 '늦은', ahead of schedule은 '예정보다 빠른'입니다. behind에는 of가 없고 ahead에는 of가 있습니다. milestone은 길가의 거리 표석에서 나온 말로 큰 진전이 있는 단계입니다.
+# 무엇에 힘을 쓸지
+prioritise는 '먼저 할 일을 정하다'라는 동사이고 명사는 priority입니다. my 뒤나 형용사 뒤에는 명사가 와야 합니다. allocate는 돈, 시간, 사람을 '배정하다'로 allocate A to B라고 합니다. deliverable은 정해진 날까지 넘겨주어야 하는 결과물로 주로 복수로 씁니다. 미국식 철자는 prioritize입니다.
+- We're two weeks behind schedule. | 일정보다 2주 늦었다.
+- Let's prioritise the urgent tasks. | 급한 일부터 우선 처리하자.
+x We are behind of schedule. | We are behind schedule. | behind 뒤에는 of가 없습니다.
+
+@b2-u9-l1
+# 모험이냐 안전이냐
+take the plunge는 차가운 물에 뛰어드는 그림으로, 오래 망설이던 일을 '드디어 저지르다'입니다. play it safe는 반대로 위험을 피하는 것입니다. 관용구 안의 the와 it은 바꾸거나 빼지 않습니다. follow your heart는 계산보다 마음을 따르라는 말로 your를 my, her로 바꿀 수 있습니다.
+# 선택의 대가
+commitment는 오래 책임지겠다는 약속으로 m이 둘, t는 하나씩입니다. make a commitment라고 하며, 연애에서는 진지한 관계를 뜻하기도 합니다. sacrifice는 소중한 것을 내놓는 '희생'으로 make sacrifices for라고 합니다. gap year는 진학이나 취업 전에 쉬거나 경험을 쌓는 한 해로 take a gap year라고 합니다.
+- She took a gap year before university. | 그녀는 대학 가기 전에 1년을 쉬었다.
+- Marriage is a serious commitment. | 결혼은 진지한 약속이다.
+x I'll play safe it. | I'll play it safe. | it은 play와 safe 사이에 옵니다.
+
+@b2-u9-l5
+# 일하는 방식
+freelance는 회사에 속하지 않고 일감마다 계약하는 것으로 형용사, 부사, 동사로 모두 씁니다. 사람은 freelancer입니다. entrepreneur는 스스로 사업을 일으키는 사람으로 프랑스어에서 와 강세가 맨 뒤 [너]에 있습니다. '프리터'나 '프리' 같은 줄임말은 통하지 않습니다.
+# 배우면서 준비하기
+apprenticeship은 기술을 현장에서 돈을 받으며 여러 해 배우는 과정, internship은 비교적 짧은 실무 체험입니다. qualification은 시험이나 교육으로 얻은 자격입니다. vocation은 '하늘이 준 일'이라는 느낌의 천직으로, 글자 하나가 다른 vacation과 뜻이 전혀 다릅니다.
+- He works freelance from home. | 그는 집에서 프리랜서로 일한다.
+- She did an internship at a bank. | 그녀는 은행에서 인턴을 했다.
+x I'm a freelance. | I'm a freelancer. | 사람을 말할 때는 freelancer입니다.
+
+@b2-u10-l1
+# 뉴스를 만드는 말
+headline은 기사 제목이고, 크게 보도되는 것은 make headlines로 관사 없이 복수입니다. breaking news는 방금 들어온 속보입니다. news는 -s로 끝나도 셀 수 없는 단수라 The news is ~, some news라고 합니다. coverage는 어떤 일을 다루는 보도로 역시 셀 수 없습니다.
+# 누가, 어떻게 전하는가
+correspondent는 해외나 한 분야를 맡은 기자입니다. tabloid는 크고 자극적인 제목으로 유명인의 사생활을 주로 다루는 대중지입니다. 반대로 진지한 신문은 quality newspaper라고 합니다. bias는 '편향'이라는 명사이고 be동사 뒤에는 형용사 biased가 옵니다. against와 쓰면 불리하게, towards와 쓰면 유리하게 치우친 것입니다.
+- The news is good today. | 오늘은 좋은 소식이 있다.
+- The article shows clear bias. | 그 기사는 뚜렷한 편향을 보인다.
+x The report is bias. | The report is biased. | be 뒤에는 형용사 biased를 씁니다.
+
+@b2-u10-l5
+# 퍼지는 것과 따르는 사람
+go viral은 바이러스처럼 짧은 시간에 퍼지는 것으로 과거형은 went viral입니다. follower는 계정을 따르는 사람, influencer는 그 많은 팔로워에게 영향을 주는 사람입니다. follow는 바로 목적어가 와서 follow me라고 하고, 'SNS'는 영어로 social media라고 해야 통합니다.
+# 보이지 않는 거름망
+algorithm은 무엇을 보여 줄지 정하는 계산 규칙입니다. 그 결과 비슷한 의견만 되돌아오는 방이 echo chamber, 즉 메아리 방입니다. misinformation은 information처럼 셀 수 없습니다. 잘못 알고 퍼뜨리는 것이고, 일부러 속이려고 만든 것은 disinformation이라고 구별합니다.
+- Her song went viral last year. | 그녀의 노래는 작년에 급속히 퍼졌다.
+- I found it on social media. | 소셜 미디어에서 찾았어.
+x I saw it on SNS. | I saw it on social media. | SNS는 영어권에서 잘 통하지 않습니다.
+
+@b2-u11-l1
+# 추측의 근거
+speculate는 정보가 부족한 채 '이럴까 저럴까' 하는 것으로 speculate about이라고 합니다. assumption은 확인하지 않고 사실로 여기는 것이며 make와 짝을 이룹니다. presumably는 '상황을 보니 아마'로, 근거가 있어 maybe보다 확신이 큽니다. 문장 앞이나 동사 앞에 놓습니다.
+# 그럴듯함과 성급함
+plausible은 이야기가 '그럴듯한'이지 '사실인'이 아닙니다. 반대말은 implausible입니다. jump to conclusions는 충분히 알아보지 않고 결론으로 뛰어넘는 것으로 conclusions를 복수로 씁니다. likelihood는 likely의 명사로, in all likelihood는 '십중팔구'라는 굳은 표현입니다.
+- It's a plausible explanation. | 그럴듯한 설명이다.
+- Don't jump to conclusions. | 성급하게 결론 내리지 마.
+x It has a high likely. | There is a high likelihood. | 명사는 likelihood입니다.
+
+@b2-u11-l5
+# 수사 드라마의 단어
+investigate는 '조사하다'로 뒤에 about 없이 바로 대상이 옵니다. 명사로 바꾸면 an investigation into가 됩니다. motive는 범행을 한 이유, alibi는 그 시간에 다른 곳에 있었다는 증명입니다. alibi는 [앨러바이]로 읽으며 have an alibi for + 시간이라고 합니다.
+# 범인과 은폐
+culprit은 잘못을 한 사람인데, 사람 말고도 문제의 원인에 the main culprit이라고 쓸 수 있습니다. suspect는 아직 의심만 받는 사람이라 culprit과 다릅니다. forensic은 과학으로 증거를 찾는 일을 꾸미는 형용사입니다. 숨기는 행동은 동사 cover up으로 띄우고, 그 사건은 명사 cover-up으로 하이픈을 넣습니다.
+- The culprit was never found. | 범인은 끝내 잡히지 않았다.
+- They tried to cover up the mistake. | 그들은 실수를 은폐하려 했다.
+x We investigated about the case. | We investigated the case. | investigate 뒤에는 about이 없습니다.
+
+@b2-u12-l1
+# 분위기를 고르는 형용사
+bustling은 사람과 활기가 넘치는 긍정적인 '북적이는'으로 with와 함께 씁니다. crowded는 답답하다는 느낌이 섞입니다. tranquil은 고요하고 평화로운 곳, picturesque는 엽서처럼 예쁜 마을이나 풍경에 씁니다. picturesque는 [픽처레스크]로 끝이 -que입니다.
+# 강한 인상을 주는 말
+dazzling은 눈이 부실 만큼 빛나거나 뛰어난 것, breathtaking은 숨이 멎을 만큼 아름다운 것입니다. 이런 -ing 형용사는 감동을 '주는' 쪽을 꾸밉니다. vivid는 기억, 색, 꿈, 묘사와 어울려 '생생한'입니다. 이미 강한 단어라 very 대신 absolutely나 truly를 씁니다.
+- I had a vivid dream last night. | 어젯밤 생생한 꿈을 꿨다.
+- It's a tranquil place by a lake. | 호숫가의 고요한 곳이다.
+x a very breathtaking view | an absolutely breathtaking view | 강한 형용사에는 absolutely가 어울립니다.
+
+@b2-u12-l5
+# 땅의 모양 그리기
+landscape는 넓은 땅의 전체 모습, valley는 산 사이의 낮은 땅, cliff는 바다나 땅 위로 깎아지른 절벽, meadow는 풀과 꽃이 있는 들판입니다. 하나씩 외우기보다 산에서 바다로 내려오는 그림을 그리며 놓아 보세요. scenery도 풍경이지만 셀 수 없습니다.
+# 거친 것과 차가운 것
+rugged는 바위가 많고 울퉁불퉁해 거친 땅에 씁니다. 사람 얼굴에 쓰면 '남성적으로 다부진'이라는 칭찬이 되기도 합니다. glacier는 천천히 움직이는 거대한 얼음으로 영국은 [글래시어], 미국은 [글레이셔]입니다. cliff는 f가 두 개입니다. '~의 끝, 가장자리'는 on the edge of로 말합니다.
+- Cows were eating grass in the meadow. | 소들이 풀밭에서 풀을 뜯고 있었다.
+- The glacier is melting quickly. | 빙하가 빠르게 녹고 있다.
+x beautiful sceneries | beautiful scenery | scenery는 셀 수 없습니다.
+
+@b2-u13-l1
+# 말한 사람의 태도가 담긴 동사
+allege는 증명되지 않은 잘못을 '주장하다', acknowledge는 사실을 '인정하다', insist는 물러서지 않고 '고집하다', dismiss는 들을 가치가 없다고 '일축하다'입니다. dismiss는 직원을 '해고하다'라는 뜻도 있고, 의견을 어떻게 여겼는지는 as로 덧붙입니다.
+# 동사마다 다른 뒷모양
+reassure와 persuade는 반드시 사람을 목적어로 씁니다. reassure + 사람 + that, persuade + 사람 + to + 동사입니다. insist는 on + -ing나 that절과 씁니다. acknowledge와 allege는 바로 that절이 옵니다. 말하는 내용만 외우지 말고 뒤에 누가 오는지까지 함께 익히세요.
+- She persuaded me to apply. | 그녀는 나를 설득해 지원하게 했다.
+- He insisted on going alone. | 그는 혼자 가겠다고 고집했다.
+x She persuaded to me to go. | She persuaded me to go. | persuade 뒤에 사람이 바로 옵니다.
+
+@b2-u13-l5
+# 다툼이 커지는 순서
+dispute는 의견이 맞서는 분쟁, lawsuit는 법원으로 가져간 소송입니다. 소송은 file a lawsuit against로 '제기'합니다. breach는 약속이나 법을 어기는 것으로 breach of contract라고 하며, 이미 '위반'이라는 뜻이라 break와 함께 쓰면 겹칩니다. 동사로 breach a contract도 됩니다.
+# 해결로 가는 길
+mediator는 양쪽 사이에서 돕는 중재자로 판결을 내리지는 않습니다. settlement는 돈이나 조건을 정해 끝내는 합의, consensus는 여러 사람의 생각이 하나로 모인 것입니다. 둘 다 reach와 어울립니다. consensus는 c가 앞에 하나뿐이고 가운데는 s입니다.
+- They settled the dispute out of court. | 그들은 법정 밖에서 분쟁을 해결했다.
+- We failed to reach a consensus. | 우리는 합의에 이르지 못했다.
+x They broke a breach of contract. | They breached the contract. | breach 자체가 '어기다'입니다.
+
+@b2-u14-l1
+# 적게 가지고 사는 말
+minimalism은 꼭 필요한 것만 남기는 생활 방식이고 사람은 minimalist입니다. declutter는 de-(없애다) + clutter(잡동사니)로 '안 쓰는 것을 치우다'입니다. downsize는 집이나 회사 규모를 줄이는 것인데, 회사에 쓰면 직원을 줄인다는 뜻이 될 때가 많습니다.
+# 아끼는 사람과 오래가는 방식
+frugal은 낭비하지 않는다는 좋은 뜻이고 stingy는 인색하다는 나쁜 뜻입니다. sustainable은 환경을 해치지 않고 오래 이어 갈 수 있는 것이며 명사가 sustainability입니다. '워라밸'은 work-life balance를 줄인 한국식 말이니 풀어서 말해야 합니다. have나 achieve와 함께 씁니다.
+- I decluttered my desk this morning. | 오늘 아침 책상을 정리했다.
+- Sustainable fashion is growing. | 지속 가능한 패션이 성장하고 있다.
+x good work-life-bal | a good work-life balance | 줄이지 않고 끝까지 말합니다.
+
+@b2-u14-l5
+# 돈을 쓰는 순간
+splurge on은 평소와 달리 큰맘 먹고 쓰는 것이라 후회보다 즐거움이 담깁니다. impulse buy는 계획 없이 산 물건으로 명사입니다. 행동은 buy something on impulse라고 합니다. bargain은 값에 비해 좋은 물건이고, 동사면 '흥정하다'입니다. '바겐세일'은 그냥 sale이라고 합니다.
+# 소비 습관을 설명하는 말
+subscription은 돈을 정기적으로 내는 구독이고 동사는 subscribe to입니다. brand loyalty는 늘 같은 상표를 사는 것입니다. materialistic은 물건과 돈을 가장 중요하게 여기는 태도로, 비판하는 느낌이 있습니다. 형용사는 끝에 -ic까지 붙여야 합니다.
+- I bought these shoes on impulse. | 이 신발은 충동적으로 샀다.
+- She cancelled her subscription. | 그녀는 구독을 취소했다.
+x There's a bargain sale today. | There's a sale today. | '바겐세일'은 sale이면 됩니다.
+
+@b2-u15-l1
+# 강조 부사에도 짝이 있다
+very로 다 해결하지 않고 어울리는 부사를 고르면 훨씬 자연스럽습니다. highly recommended/successful/unlikely, deeply moved/sorry/concerned, bitterly cold/disappointed처럼 굳은 짝으로 외우세요. bitterly는 아프고 쓰라린 느낌이라 좋은 일에는 쓰지 않습니다.
+# 정도가 꽉 찬 말
+absolutely와 utterly는 amazing, impossible처럼 이미 끝까지 간 형용사와 씁니다. utterly는 부정적인 말과 더 자주 만납니다. incredibly는 보통 형용사와 강한 형용사 모두에 쓸 수 있습니다. 부사 자리에 deep처럼 형용사를 쓰지 않도록 -ly를 확인하세요. highly는 '높게'가 아니라 '매우'입니다.
+- I'm deeply sorry for the mistake. | 실수에 대해 깊이 사과드립니다.
+- It's bitterly cold outside. | 밖은 살을 에는 듯 춥다.
+x very impossible | absolutely impossible | 끝까지 간 형용사에는 absolutely를 씁니다.
+
+@b2-u15-l5
+# 보통 말과 극단의 말
+angry → furious, scared → terrified, surprised → astonished, dirty → filthy, hungry → starving, funny → hilarious로 짝지어 외우세요. 오른쪽 단어에는 이미 '매우'가 들어 있습니다. 그래서 very 대신 absolutely나 completely를 쓰고, a bit이나 more와도 잘 쓰지 않습니다.
+# 어떻게 쓰이는지
+terrified of(~을 몹시 무서워하는), furious with + 사람, furious about + 일, astonished at/by처럼 전치사까지 붙여 익히세요. starving은 대화에서 '배고파 죽겠다'는 과장으로 씁니다. filthy는 매우 더럽다는 센 말이라 남의 물건에 쓰면 무례할 수 있습니다. hilarious는 가운데 [레]에 강세가 있습니다.
+- My boss was furious with me. | 상사는 나에게 몹시 화가 났다.
+- The film was absolutely hilarious. | 그 영화는 정말 배꼽 빠지게 웃겼다.
+x I'm very starving. | I'm absolutely starving. | 극단 형용사에는 very를 쓰지 않습니다.
+
+@b2-u16-l1
+# 협상에서 오가는 것
+negotiate는 '협상하다'로 negotiate a price처럼 바로 목적어를 쓰거나, negotiate with + 상대라고 합니다. 상대의 제안에 맞서 내는 새 제안이 counteroffer로, counter와 offer를 붙인 명사입니다. concession은 원하는 것을 조금 내주는 '양보'이고 make와 짝입니다.
+# 힘과 한계
+leverage는 지렛대에서 나온 말로 상대를 움직일 수 있는 힘입니다. deal-breaker는 이것 하나 때문에 거래를 그만둘 만큼 중요한 조건입니다. 반대로 양쪽 모두 얻는 것이 win-win입니다. win-win은 보통 situation이나 solution 앞에서 형용사로 씁니다. 사람을 고르는 이야기에도 deal-breaker를 자주 씁니다.
+- We negotiated a better price. | 우리는 더 좋은 가격으로 협상했다.
+- Having another offer gave her leverage. | 다른 제안이 있어서 그녀는 협상력이 생겼다.
+x We did some concessions. | We made some concessions. | concession은 make와 씁니다.
+
+@b2-u16-l5
+# 계약서를 읽는 단어
+clause는 번호가 붙은 조항 하나, terms는 계약 조건 전체로 '조건'일 때 항상 복수입니다. term이 단수면 '기간, 학기, 용어'가 됩니다. fine print는 작은 글씨로 적힌 불리한 내용을 가리킵니다. 여기서 fine은 '좋은'이 아니라 '가는, 작은'입니다.
+# 서명한 뒤의 책임
+binding은 bind(묶다)에서 나와 '반드시 지켜야 하는'이고 legally와 어울립니다. obligation은 법이나 약속 때문에 해야 하는 의무로 have an obligation to + 동사, under no obligation은 '의무가 없는'입니다. renegotiate는 이미 맺은 계약의 조건을 다시 협상하는 것입니다.
+- Please read the terms carefully. | 조건을 잘 읽어 보세요.
+- You are under no obligation to buy. | 꼭 사셔야 하는 것은 아닙니다.
+x I accept the term of the contract. (조건) | I accept the terms of the contract. | 계약 조건은 복수 terms입니다.
 `;

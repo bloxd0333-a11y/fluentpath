@@ -1215,7 +1215,7 @@ x the car handle (운전대) | the steering wheel | 운전대는 steering wheel�
 없던 것을 만들면 invent, 원래 있던 것을 찾으면 discover입니다. 전화기는 invent, 섬이나 새로운 별은 discover입니다. develop은 오랜 시간 '개발하다', design은 모양과 구조를 '설계하다'입니다.
 # 명사와 소리
 invent의 명사는 invention(발명품), discover의 명사는 discovery, develop의 명사는 development입니다. electricity는 셀 수 없어 an을 붙이지 않습니다. run on은 '~로 작동하다'입니다. design은 [디자인]으로 sign과 같은 방식으로 읽습니다. 영어의 develop 끝에는 e가 없습니다.
-- Who invented the telephone? | 누가 전화를 발명했나요?
+- Who invented the camera? | 누가 카메라를 발명했나요?
 - They discovered a new kind of fish. | 그들은 새로운 물고기 종을 발견했다.
 x He invented America. | He discovered America. | 이미 있던 것은 discover입니다.
 

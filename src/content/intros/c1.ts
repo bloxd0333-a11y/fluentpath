@@ -1,4 +1,4 @@
-/** Explanations for the C1 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the C1 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const c1 = `
 @c1-u1-l4
 # 연설 첫 문장의 도치
@@ -1089,4 +1089,292 @@ I would welcome the opportunity to discuss ~(~에 대해 이야기할 기회를 
 - I am particularly drawn to your work with schools. | 귀사의 학교 관련 활동에 특히 끌립니다.
 - I would welcome the chance to meet you. | 만나 뵐 기회를 주시면 감사하겠습니다.
 x I am writing to apply the position of manager. | I am writing to apply for the position of manager. | '~에 지원하다'는 apply for입니다.
+
+@c1-u1-l1
+# 이미 부정이 들어 있는 부사
+seldom, scarcely, by no means, on no account에는 '아니다'가 들어 있어 not을 더하지 않습니다. seldom은 rarely보다 격식 있는 말이고, scarcely는 '거의 ~않다'이면서 when과 함께 '~하자마자'도 됩니다. by no means의 means는 '방법, 수단'으로 언제나 -s가 붙습니다.
+# 문장 앞에 놓으면 순서가 바뀐다
+이 말들을 강조하려고 문장 앞에 두면 의문문처럼 조동사가 주어 앞으로 나옵니다. Seldom have I ~, On no account should you ~처럼요. '~하자마자'에서 짝이 다릅니다. no sooner는 비교급이라 than과, scarcely와 hardly는 when과 어울립니다. on no account는 강한 금지로 안내문에 씁니다.
+- Seldom does he admit a mistake. | 그는 좀처럼 실수를 인정하지 않는다.
+- This is by no means a simple task. | 이것은 결코 간단한 일이 아니다.
+x Seldom I eat meat. | Seldom do I eat meat. | 부정 부사가 앞에 오면 조동사가 주어 앞으로 갑니다.
+
+@c1-u1-l5
+# '드물다'의 여러 얼굴
+unprecedented는 전에 한 번도 없었던 일로 좋은 일과 나쁜 일에 모두 씁니다. precedent(선례)에 un-이 붙은 말입니다. unparalleled는 견줄 상대가 없을 만큼 뛰어난 것이며, 끝의 -ed를 빠뜨리지 않아야 형용사가 됩니다. extraordinary는 '보통을 벗어난'으로 extra와 ordinary를 이어 읽지 않고 [익스트로더너리]라고 합니다.
+# 현상과 획기적인 일
+phenomenon은 단수, phenomena가 복수입니다. once-in-a-lifetime은 명사 앞에서 하이픈으로 묶어 형용사처럼 씁니다. landmark는 눈에 띄는 건물이라는 뜻에서 나아가 a landmark case처럼 '역사에 남을'이라는 뜻으로 명사 앞에 옵니다.
+- The country faced an unprecedented crisis. | 그 나라는 전례 없는 위기를 맞았다.
+- These phenomena are hard to explain. | 이 현상들은 설명하기 어렵다.
+x a strange phenomena | a strange phenomenon | 하나일 때는 phenomenon입니다.
+
+@c1-u2-l1
+# 초점을 좁히는 부사
+specifically는 '바로 이것을 위해', primarily는 '주로', particularly는 '여럿 중에서도 특히'입니다. notably는 눈에 띄는 예를 들 때 쉼표 뒤에 두고 이름을 이어 말합니다. 뜻이 모두 '특히'로 번역되지만, 예를 드는지 목적을 좁히는지에 따라 고르세요.
+# 대답과 순서에서
+precisely는 '정확히'이며 상대가 내 생각을 딱 맞혔을 때 한 단어 대답으로 씁니다. above all은 여러 가지를 늘어놓은 뒤 가장 중요한 하나를 말할 때 씁니다. 순서상 '우선'인 first of all과 다릅니다. 동사나 과거분사를 꾸밀 때는 specific이 아니라 -ally가 붙은 부사가 필요합니다.
+- The book is primarily about trust. | 그 책은 주로 신뢰에 관한 것이다.
+- Above all, be honest with yourself. | 무엇보다 자신에게 솔직하라.
+x I particular like this one. | I particularly like this one. | 동사 앞에는 부사를 씁니다.
+
+@c1-u2-l5
+# 일이 많고 사람이 적을 때
+workload는 한 사람이 맡은 일의 양이라 heavy나 light와 씁니다. 하나의 양을 말하므로 '많은 업무량'을 many로 세지 않습니다. understaffed는 under-(부족한) + staff + -ed로 '직원이 모자란'입니다. overworked(과로한)와 원인과 결과로 이어집니다. staff는 직원 전체를 가리켜 보통 -s를 붙이지 않습니다.
+# 사람 사이의 문제
+micromanage는 작은 일까지 하나하나 간섭하는 것, miscommunication은 뜻이 잘못 전해진 것입니다. morale[머랠]은 팀의 사기로 low, high, boost와 어울립니다. moral(도덕적인)과 철자와 강세가 다릅니다. burnout은 명사이고 동사로는 burn out처럼 띄어 씁니다.
+- Her workload has doubled. | 그녀의 업무량은 두 배가 되었다.
+- A small bonus boosted morale. | 작은 보너스가 사기를 높였다.
+x The team's moral is low. | The team's morale is low. | '사기'는 끝에 e가 있는 morale입니다.
+
+@c1-u3-l1
+# 단정하지 않는 기술
+학술 글은 증거만큼만 주장합니다. arguably는 '그렇게 주장할 만하다'로 뒤에 최상급이 자주 옵니다. '논란이 있다'가 아니라 오히려 약한 찬성입니다. seemingly는 겉으로는 그래 보이지만 다를 수 있다는 뜻을 풍깁니다. suggest는 prove보다 훨씬 조심스러운 동사입니다.
+# 문법에서 놓치기 쉬운 것
+be likely to + 동사원형에서 to를 빠뜨리지 마세요. tend to도 뒤에 동사원형이 오고, 일반적인 경향이라 현재시제로 씁니다. to some extent는 완전한 동의가 아닌 '어느 정도'이며, 범위를 넓히면 to a large extent가 됩니다. suggest 뒤에 결과를 말할 때는 that절을 씁니다.
+- Prices tend to rise in summer. | 가격은 여름에 오르는 경향이 있다.
+- The seemingly simple task took hours. | 간단해 보이던 일이 몇 시간 걸렸다.
+x It is likely rain. | It is likely to rain. | likely 뒤에는 to + 동사원형입니다.
+
+@c1-u3-l5
+# 연구의 뼈대
+hypothesis는 검증할 예상, variable은 값이 달라지는 요소, sample은 실제로 조사한 일부 사람이나 자료입니다. hypothesis의 복수는 hypotheses로 끝소리가 [시즈]가 됩니다. test, support, reject a hypothesis처럼 말하고, 증명했다고 단정하는 prove는 피하는 편입니다.
+# 상관과 믿을 만함
+correlation은 두 가지가 함께 움직이는 관계로 between A and B로 씁니다. 하나가 다른 하나의 원인이라는 causation과는 다릅니다. methodology는 연구 방법의 전체 설계입니다. peer review는 같은 분야 전문가의 심사이고, 논문이 심사를 '받은' 것이므로 동사는 수동태로 씁니다.
+- The data support our hypothesis. | 자료는 우리의 가설을 뒷받침한다.
+- There is a weak correlation between the two. | 둘 사이에는 약한 상관관계가 있다.
+x two hypothesises | two hypotheses | 복수형은 hypotheses입니다.
+
+@c1-u4-l1
+# 동사가 정해져 있는 명사
+영어에는 뜻이 통해도 원어민이 쓰지 않는 조합이 있습니다. threat는 pose, deadline은 meet, awareness는 raise, conclusion은 draw나 reach, research는 conduct나 do입니다. '만들다', '하다'로 번역된다고 make나 do를 넣으면 어색해집니다. 새 명사를 배울 때 동사를 함께 적어 두세요.
+# 짝을 넓혀 가기
+pose는 threat 외에 problem, risk, challenge와도 어울립니다. raise는 money, a question, concerns와도 씁니다. 전치사까지 함께 익히면 pose a threat to, raise awareness of, conduct research into가 됩니다. bear in mind는 뒤에 that절이 오거나, 짧은 목적어를 가운데에 넣어 bear it in mind라고 합니다.
+- The virus poses a risk to children. | 그 바이러스는 아이들에게 위험이 된다.
+- What conclusion can we draw from this? | 여기서 어떤 결론을 낼 수 있을까?
+x We made a research. | We conducted research. | research는 conduct나 do와 씁니다.
+
+@c1-u4-l5
+# 같은 행동, 다른 평가
+assertive는 예의를 지키며 분명히 말하는 좋은 태도, pushy는 상대를 밀어붙이는 나쁜 태도입니다. persistent는 포기하지 않는 것으로 칭찬도 되고, 끈질긴 기침처럼 '없어지지 않는'도 됩니다. stubborn은 틀려도 바꾸지 않는 고집입니다. 사람을 소개할 때 단어 하나로 평가가 뒤집힙니다.
+# economical과 economic
+economical은 돈이나 연료를 아끼는 '경제적인', economic은 '경제에 관한'입니다. an economic crisis는 경제 위기, an economical car는 연료가 적게 드는 차입니다. stingy는 써야 할 돈도 안 쓰는 인색함이라 칭찬이 될 수 없습니다. thrifty나 frugal은 긍정적으로 쓰입니다.
+- She's assertive without being rude. | 그녀는 무례하지 않으면서 당당하다.
+- The country faces economic problems. | 그 나라는 경제 문제에 직면해 있다.
+x an economical crisis | an economic crisis | '경제에 관한'은 economic입니다.
+
+@c1-u5-l1
+# 글과 연구를 평가하는 형용사
+empirical은 이론이 아니라 관찰과 실험에 근거한 것, coherent는 생각이 앞뒤로 잘 이어지는 것입니다. comprehensive는 '빠짐없이 다루는'인데, comprehensible은 '이해할 수 있는'이라 끝만 다른 전혀 다른 말입니다. comprehend(이해하다)와 묶어 두면 헷갈리지 않습니다.
+# 관계를 나타내는 말
+inherent는 원래부터 안에 들어 있는 것으로 in과 함께 씁니다. subsequent는 '그 뒤에 이어진'이라 명사 앞에 오고, '~의 뒤에'는 subsequent to입니다. consequent(결과로 생긴)와 달리 단순히 시간이 뒤라는 뜻입니다. paradigm은 한 시대의 생각의 틀로 g가 소리 나지 않아 [패러다임]입니다.
+- The essay is clear and coherent. | 그 글은 명확하고 일관성이 있다.
+- We offer comprehensive training. | 우리는 종합적인 교육을 제공한다.
+x a comprehensible guide (빠짐없는 안내) | a comprehensive guide | '빠짐없이 다루는'은 comprehensive입니다.
+
+@c1-u5-l5
+# 남의 말을 쓰는 세 가지 방법
+quotation은 그대로 옮기고 따옴표를 붙이는 것, paraphrase는 뜻을 살려 내 말로 바꾸는 것, summary는 줄이는 것입니다. 어느 쪽이든 citation, 곧 출처 표기가 있어야 합니다. 없으면 plagiarism이 됩니다. 단어 몇 개만 바꾼 것도 충분한 paraphrase가 아닙니다.
+# 형태와 전치사
+attribute A to B는 'A를 B가 했다고, B 때문이라고 보다'이고 수동태로 자주 씁니다. 동사는 뒤쪽 [트리]에, '속성'이라는 명사는 앞에 강세가 있습니다. bibliography는 글 끝에 싣는 참고문헌 목록입니다. '따옴표'는 여는 것과 닫는 것이 있어 복수로 말하며 quotation을 명사 앞에 그대로 씁니다.
+- Always cite the original source. | 항상 원래 출처를 밝히세요.
+- She attributes her success to luck. | 그녀는 성공을 운 덕분이라고 한다.
+x He attributed it on stress. | He attributed it to stress. | attribute는 to와 짝입니다.
+
+@c1-u6-l1
+# 설득의 세기를 조절하는 말
+persuasive는 말이나 사람이 설득력 있는 것, compelling은 거부하기 힘들 만큼 강한 것입니다. compelling은 이야기가 '눈을 뗄 수 없는'이라는 뜻도 됩니다. undeniable은 un- + deny + -able로 '부정할 수 없는'이니, 정말 확실한 사실에만 써야 반박당하지 않습니다.
+# 행동을 부르는 말
+urge는 ask보다 훨씬 강하게 '촉구하다'로 urge + 사람 + to + 동사입니다. vital은 '생명에 꼭 필요한'에서 온 말로 for나 to와 쓰고, It is vital that ~으로도 말합니다. appeal은 사람에게 호소할 때 to가 필요하고, 무엇을 구하는지는 for로 말합니다. 명사로는 '매력'도 됩니다.
+- She made a persuasive case. | 그녀는 설득력 있는 주장을 폈다.
+- Police appealed for information. | 경찰은 제보를 호소했다.
+x They urged to people to vote. | They urged people to vote. | urge 뒤에는 사람이 바로 옵니다.
+
+@c1-u6-l5
+# 광고를 만드는 단어
+slogan은 짧고 기억에 남는 문구, jingle은 광고에 쓰는 짧은 노래입니다. catchy는 catch(붙잡다)에서 나와 귀와 기억을 붙잡는 노래나 문구에 씁니다. catching은 병이 '옮는'이라는 다른 뜻이니 주의하세요. campaign은 목표를 정해 일정 기간 벌이는 활동으로 launch나 run과 어울리고 g가 소리 나지 않습니다.
+# 누가 누구에게
+target audience는 광고가 겨냥한 사람들입니다. '타깃'만 말하지 않고 두 단어로 씁니다. consumer는 물건을 쓰고 소비하는 일반 사람, customer는 특정 가게의 손님입니다. endorse는 유명인이 돈을 받고 제품을 추천하거나, 정치인을 공개적으로 지지하는 것입니다.
+- The slogan is short and catchy. | 그 문구는 짧고 귀에 쏙 들어온다.
+- Who is our target audience? | 우리의 목표 고객은 누구인가?
+x a catching tune | a catchy tune | 기억에 남는 노래는 catchy입니다.
+
+@c1-u7-l1
+# 회의에서 자주 나오는 그림
+back to the drawing board는 도면을 다시 펴는 그림이라 '처음부터 다시', get the ball rolling은 공을 굴리기 시작하는 그림이라 '일을 시작하다'입니다. rolling은 진행 중인 상태를 나타내므로 -ing를 바꾸지 않습니다. think outside the box는 정해진 틀 밖에서 생각하는 것입니다.
+# 정보와 품질
+a ballpark figure는 정확하지 않아도 되는 어림값으로, 정확한 금액을 약속하는 말이 아닙니다. keep someone in the loop는 진행 상황을 계속 알려 주는 것이고 반대는 out of the loop입니다. cut corners는 시간이나 돈을 아끼려고 해야 할 일을 빼먹는 것이라 항상 부정적입니다.
+- Can you give me a ballpark figure? | 대략적인 금액을 알려 주시겠어요?
+- I'll keep you in the loop. | 진행 상황을 계속 알려 드릴게요.
+x Let's get the ball roll. | Let's get the ball rolling. | 굳은 표현이라 rolling을 그대로 씁니다.
+
+@c1-u7-l5
+# 위와 아래로 그리는 기분
+기쁨은 over the moon처럼 높은 곳, 우울함은 down in the dumps처럼 낮은 곳으로 표현합니다. on edge는 벼랑 끝에 선 듯 '초조한'으로 the를 넣지 않습니다. on the edge of와 다른 말이니 조심하세요. 모두 be동사와 함께 쓰는 대화체라 격식 있는 글에는 어울리지 않습니다.
+# 쌓인 감정이 풀릴 때
+let off steam은 압력솥에서 김을 빼듯 스트레스를 푸는 것입니다. a weight off my shoulders는 어깨의 짐이 내려간 것으로 off 뒤에 from을 더하지 않습니다. my는 사람에 맞게 바꿉니다. be fed up with는 오래 참다가 '이제 질린'이고, with 뒤에 명사나 -ing가 옵니다.
+- She was over the moon about her new job. | 그녀는 새 직장 때문에 날아갈 듯 기뻤다.
+- I go running to let off steam. | 나는 스트레스를 풀려고 달린다.
+x I'm fed up of to wait. | I'm fed up with waiting. | with 뒤에는 -ing를 씁니다.
+
+@c1-u8-l1
+# 격식 이메일의 정해진 말
+regarding은 about의 격식체로 뒤에 바로 명사가 오고 to나 of를 붙이지 않습니다. enclose는 봉투에 함께 넣는 '동봉하다'라 종이 편지에 쓰고, 이메일 첨부는 attach입니다. forthcoming은 '곧 있을'로 upcoming보다 격식 있고 명사 앞에 옵니다. '정보를 잘 말해 주는'이라는 뜻도 있습니다.
+# 정중하게 부탁하기
+appreciate는 '고맙게 여기다'로 목적어가 꼭 필요합니다. 그래서 if절이 이어질 때는 중간에 자리를 채우는 단어를 넣어야 합니다. at your earliest convenience는 정중하지만 '되도록 빨리'라는 뜻입니다. inconvenience는 셀 수 없는 말로 apologise for와 짝을 이룹니다.
+- Thank you for your email regarding the course. | 강좌에 관한 이메일 감사합니다.
+- I would appreciate your help. | 도와주시면 감사하겠습니다.
+x regarding to your question | regarding your question | regarding 뒤에 to를 쓰지 않습니다.
+
+@c1-u8-l5
+# 보고서의 처음부터 끝까지
+outline으로 개요를 밝히고, objective로 목적을 세우고, 자료를 바탕으로 estimate(추정)한 뒤, feasible한지 따져 recommendation을 내고 implement(실행)합니다. objective는 명사로 '목표', 형용사로 '객관적인'입니다. feasible은 possible보다 '현실적인 조건으로 해낼 수 있는'에 가깝습니다.
+# 권고할 때의 문법
+recommend, recommendation, essential 뒤의 that절에서는 주어가 단수여도 동사원형을 쓰는 격식체가 있습니다. 영국에서는 should를 넣기도 합니다. estimate는 동사면 [에스티메잇], 명사면 [에스티밋]으로 끝소리가 달라집니다. 수동태 문장은 It is + 과거분사 + that으로 시작하면 객관적으로 들립니다.
+- The plan is ambitious but feasible. | 그 계획은 야심 차지만 실현 가능하다.
+- We recommend that he see a specialist. | 우리는 그가 전문의를 만날 것을 권한다.
+x I recommend him to see it. (권고) | I recommend that he see it. | recommend는 that절을 씁니다.
+
+@c1-u9-l1
+# 말의 방향을 알리는 신호
+by the way와 incidentally는 '생각난 김에' 다른 이야기를 꺼낼 때 씁니다. incidentally가 조금 더 격식 있습니다. anyway는 옆길로 샜다가 본론으로 돌아오거나 이야기를 마무리할 때 씁니다. as I was saying은 끊긴 말을 다시 잇는 말로, 진행형 모양 그대로 굳어 있습니다.
+# 말하면서 고치기
+I mean은 방금 한 말을 풀거나 바로잡는 신호입니다. mind you는 앞말과 반대되는 점을 덧붙여 '그렇긴 해도'라는 뜻이며, 영국 대화에서 자주 들립니다. 이런 말은 번역하면 뜻이 거의 없지만 빠지면 말이 딱딱하게 들립니다. 대신 글, 특히 격식 있는 글에는 쓰지 않습니다.
+- Anyway, let's get back to the plan. | 아무튼, 다시 계획 이야기로 돌아가죠.
+- By the way, did you call Mum? | 그런데 엄마한테 전화했어?
+x Mind to you, it was cheap. | Mind you, it was cheap. | 두 단어로 굳은 표현입니다.
+
+@c1-u9-l5
+# 글에서 쓰는 연결어
+nonetheless는 '그럼에도', conversely는 방향이 반대인 경우, in other words는 같은 뜻을 쉽게 다시 말할 때 씁니다. conversely는 단순한 '하지만'이 아니라 앞의 관계를 거꾸로 뒤집을 때 어울립니다. 이 셋은 문장을 잇는 부사라 뒤에 쉼표를 찍습니다.
+# 뒤에 오는 모양이 특별한 말
+hence에는 이미 '그래서 이런 이유로'가 들어 있어 why를 더하면 겹칩니다. 뒤에 명사만 올 수도 있습니다. thereby는 앞의 행동이 가져온 결과를 -ing로 덧붙입니다. notwithstanding은 전치사처럼 명사와 쓰는데, 특이하게 명사 뒤에 놓을 수도 있습니다. despite보다 훨씬 딱딱합니다.
+- He was ill; nonetheless, he came. | 그는 아팠지만 그래도 왔다.
+- They closed two shops, thereby saving money. | 그들은 가게 둘을 닫아 돈을 아꼈다.
+x thereby save money | thereby saving money | thereby 뒤에는 -ing가 옵니다.
+
+@c1-u10-l1
+# 논증을 뜯어보기
+premise는 논증이 딛고 선 전제로 rest on이나 be based on과 씁니다. 전제가 틀리면 결론도 흔들립니다. implication은 직접 말하지 않았지만 따라 나오는 뜻이나 앞으로의 영향입니다. '영향'일 때는 주로 복수입니다. imply(암시하다)는 말한 쪽, infer(추론하다)는 듣는 쪽의 일입니다.
+# 약점을 짚는 말
+flawed는 '결함이 있는'으로 seriously, deeply와 어울립니다. substantiate는 증거로 뒷받침하는 것, undermine은 밑을 파서 무너뜨리듯 약하게 하는 것입니다. 글자가 비슷한 underline은 '강조하다'라 방향이 반대입니다. sweeping generalisation은 몇몇 사례로 모두를 싸잡아 말하는 것입니다.
+- His argument is deeply flawed. | 그의 주장은 심각한 결함이 있다.
+- This has serious implications for schools. | 이것은 학교에 심각한 영향을 준다.
+x Are you inferring that I lied? (암시하다) | Are you implying that I lied? | 말하는 쪽이 넌지시 비치는 것은 imply입니다.
+
+@c1-u10-l5
+# 논리 대신 쓰는 속임수
+ad hominem은 주장 대신 사람을 공격하는 것, straw man은 상대의 말을 과장하거나 바꾼 뒤 그것을 공격하는 것, slippery slope는 작은 한 걸음이 반드시 재앙으로 이어진다고 하는 것입니다. 상대가 정말 한 말인지, 단계마다 근거가 있는지 물으면 구별할 수 있습니다.
+# 증거를 잘못 쓰는 오류
+anecdotal evidence는 한두 사람의 경험이라 전체를 보여 주지 못합니다. cherry-pick은 잘 익은 체리만 따듯 유리한 자료만 고르는 것입니다. fallacy는 이렇게 그럴듯하지만 잘못된 추론을 가리키며 복수는 fallacies입니다. 사람이 아닌 data나 report를 받는 관계대명사는 who가 아닙니다.
+- That's a common fallacy. | 그것은 흔한 오류다.
+- You're attacking a straw man. | 당신은 하지도 않은 주장을 공격하고 있어요.
+x He is a fallacy. | His argument is a fallacy. | fallacy는 사람이 아니라 논리의 잘못입니다.
+
+@c1-u11-l1
+# 동사와 형용사를 명사로 바꾸기
+emerge → emergence, rely → reliance, reluctant → reluctance, scarce → scarcity, prevalent → prevalence, deteriorate → deterioration입니다. 어떤 꼬리가 붙는지는 단어마다 달라, 모두 -ness로 만들 수는 없습니다. 이렇게 바꾸면 한 문장의 내용을 주어 하나에 담을 수 있어 학술 글에서 많이 씁니다.
+# 명사가 되면 전치사가 필요하다
+reliance on(~에 대한 의존), reluctance to + 동사(~하기를 꺼림), scarcity of, prevalence of, deterioration in(~의 악화)처럼 뒤가 정해져 있습니다. emergence와 emergency(비상사태)는 글자가 비슷하지만 뜻이 다릅니다. 명사를 너무 많이 쌓으면 글이 무거워지니 필요한 곳에만 쓰세요.
+- There was a deterioration in his health. | 그의 건강이 악화되었다.
+- Her reluctance to speak was obvious. | 그녀가 말하기를 꺼리는 것이 분명했다.
+x reliance of technology | reliance on technology | rely on처럼 on을 씁니다.
+
+@c1-u11-l5
+# 경제 뉴스의 핵심
+inflation은 물가가 계속 오르는 것, recession은 경제가 줄어드는 시기입니다. inflation은 관사 없이 쓰고 a recession은 셀 수 있습니다. deficit은 들어온 돈보다 나간 돈이 많은 적자이고 반대는 surplus(흑자)입니다. 해마다의 적자가 쌓인 것이 debt라서 둘은 다릅니다.
+# 정부의 수단
+fiscal은 세금과 정부 지출에 관한 것, monetary는 돈의 양과 금리에 관한 것으로 중앙은행이 맡습니다. subsidy는 정부가 주는 보조금이고 복수는 subsidies입니다. tariff는 수입품에 매기는 세금으로 impose a tariff on이라고 합니다. subsidy는 '주는 돈', tariff는 '걷는 돈'으로 기억하세요.
+- Inflation fell to two per cent. | 물가 상승률이 2퍼센트로 떨어졌다.
+- Farmers receive a government subsidy. | 농부들은 정부 보조금을 받는다.
+x The inflation is rising. | Inflation is rising. | 일반적인 물가 상승에는 the를 붙이지 않습니다.
+
+@c1-u12-l1
+# 말을 부드럽게 하는 채움말
+kind of와 sort of는 '좀, 약간'이라 단정하지 않게 해 줍니다. a kind of + 명사면 '일종의'라는 본래 뜻이 됩니다. or something은 하나를 예로 들면서 '그런 거 아무거나', and stuff는 비슷한 것을 더 말하지 않고 묶는 말입니다. or와 and를 바꾸지 마세요.
+# 시간을 벌고 이유를 꺼내기
+you see는 상대가 모르는 이유를 설명할 때, let me think는 생각할 시간을 벌 때 씁니다. let 뒤에는 동사원형이 옵니다. 침묵하거나 한국어로 '음, 그'를 넣는 대신 이런 말을 쓰면 대화가 끊기지 않습니다. 다만 면접이나 발표에서는 줄이고, 글에는 쓰지 않는 것이 좋습니다.
+- It's sort of a secret. | 그건 좀 비밀이야.
+- Do you want a coffee or something? | 커피나 뭐 좀 마실래?
+x Let me to think. | Let me think. | let 뒤에는 to 없이 동사원형이 옵니다.
+
+@c1-u12-l5
+# 맞장구에도 종류가 있다
+Tell me about it!은 '나한테 말해 줘'가 아니라 '내 말이!'라는 강한 공감으로, 주로 힘들고 짜증 나는 일에 씁니다. Same here는 '나도 그래'로 to나 me 없이 두 단어입니다. You bet!은 '물론이지!'라는 흔쾌한 대답입니다. 번역하지 말고 상황과 함께 외우세요.
+# 놀람과 받아들임
+No way!는 놀랄 때 '말도 안 돼!', 부탁에 답할 때는 '절대 싫어!'라 말투로 구별합니다. Fair enough는 완전히 찬성하지 않아도 상대의 이유를 인정하는 말입니다. No wonder 뒤에는 문장이 바로 와서 '~한 게 당연하다'가 됩니다. 모두 친한 사이의 말이라 윗사람이나 공식 자리에서는 조심하세요.
+- No wonder you're hungry! | 그러니까 배가 고프지!
+- 'Can you help?' 'You bet!' | '도와줄 수 있어?' '물론이지!'
+x Same to me! (나도 그래) | Same here! | '나도 그래'는 Same here입니다.
+
+@c1-u13-l1
+# 전체와 부분
+infrastructure는 도로, 전기, 수도처럼 사회를 받치는 바탕 시설로 셀 수 없습니다. infra라고 줄여 말하면 잘 통하지 않습니다. mechanism은 무엇이 작동하는 방식이나 장치, component는 전체를 이루는 부품이나 요소로 셀 수 있습니다. component는 가운데에 강세가 있습니다.
+# 차례를 나타내는 세 단어
+sequence는 정해진 순서, phase는 긴 과정의 한 단계, cycle은 끝나면 다시 처음으로 돌아오는 순환입니다. 되풀이되는지 아닌지로 cycle과 sequence를 가르세요. in sequence는 '차례대로'이고 끝은 -ce입니다. phase는 [페이즈]로 읽고 face와 소리가 다릅니다. 새로 시작하는 단계는 enter a new phase입니다.
+- The project is in its final phase. | 그 프로젝트는 마지막 단계에 있다.
+- The city invested in infrastructure. | 그 도시는 기반 시설에 투자했다.
+x new infrastructures | new infrastructure | 보통 셀 수 없는 명사로 씁니다.
+
+@c1-u13-l5
+# 표로 정하는 정치
+constituency는 의원 한 명을 뽑는 지역, referendum은 한 가지 문제를 국민이 직접 투표로 정하는 것입니다. 사람을 뽑는 투표인 election과 다릅니다. 과반을 얻은 당이 없으면 여러 당이 coalition을 이루며 form a coalition이라고 합니다. hold a referendum on도 짝으로 외우세요.
+# 다스리고 책임지기
+legislation은 '법률' 전체를 이르는 셀 수 없는 말이라 한 가지는 a piece of legislation입니다. law는 셀 수 있습니다. governance는 government(정부)보다 넓게 회사나 기관을 '운영하는 방식'입니다. accountable은 형용사, accountability는 명사로 '설명하고 책임질 의무'입니다. be accountable to + 사람, for + 일입니다.
+- The government passed new legislation. | 정부는 새 법을 통과시켰다.
+- Leaders must be accountable to the public. | 지도자는 대중에게 책임을 져야 한다.
+x a new legislation | a new law | legislation은 셀 수 없습니다.
+
+@c1-u14-l1
+# 발표 준비
+visual aid는 그림, 표, 슬라이드처럼 이해를 돕는 자료이고 handout은 나눠 주는 종이입니다. 한국어의 '프린트물'이나 '유인물'에 해당합니다. rehearse는 '실제처럼 연습하다'로 명사는 rehearsal입니다. '리허설하다'를 do rehearsal이라고 하기보다 동사 하나로 말하는 편이 자연스럽습니다.
+# 청중을 사로잡고 끝맺기
+captivate는 '마음을 붙잡다'로 capture와 뿌리가 같습니다. takeaway는 듣고 나서 가져갈 핵심으로 붙여 씁니다. 영국에서는 '포장 음식'도 됩니다. 동사는 take away로 띄어 씁니다. wrap up은 선물을 포장하듯 마무리하는 것이고, w는 소리 나지 않습니다.
+- Let's wrap up the meeting. | 회의를 마무리합시다.
+- I rehearsed in front of a mirror. | 나는 거울 앞에서 예행연습을 했다.
+x I'll give you a print. | I'll give you a handout. | 나눠 주는 자료는 handout입니다.
+
+@c1-u14-l5
+# 부분의 크기
+proportion은 전체에서 차지하는 비율, fraction은 '아주 작은 부분'입니다. a large proportion, a small fraction처럼 크기를 붙입니다. a proportion of 뒤에 복수 명사가 오면 동사도 복수로 맞추는 것이 보통입니다. approximately는 about의 격식체로 숫자 바로 앞에 옵니다.
+# 견주고 설명하기
+account for는 비율과 함께 쓰면 '차지하다', 이유와 함께 쓰면 '설명하다'입니다. 수동태로 바꾸지 않고 부분이 주어가 됩니다. outnumber는 '수가 더 많다'라는 동사 하나로 비교가 끝나 more를 더하지 않습니다. respondent는 설문에 답한 사람으로 participant보다 좁은 말입니다.
+- Rent accounts for half of my spending. | 월세가 내 지출의 절반을 차지한다.
+- Approximately 300 people took part. | 약 300명이 참여했다.
+x Women are more outnumbered than men. (여자가 더 많다) | Women outnumber men. | 많은 쪽이 outnumber의 주어입니다.
+
+@c1-u15-l1
+# 법률 문서의 굳은 말
+hereby는 '이 문서로써'라는 뜻으로 주어와 동사 사이에 옵니다. I hereby declare ~처럼 말하는 순간 효력이 생기는 문장에 씁니다. pursuant to는 '~에 따라'로 according to의 법률체입니다. 일상 이메일에 쓰면 지나치게 딱딱하니 알아보는 것을 목표로 하세요.
+# 의무와 책임
+stipulate는 계약이 조건을 '분명히 정하다'로 that절을 이끌며, 격식 글에서는 that을 생략하지 않습니다. provision은 법이나 계약의 조항입니다. comply는 with와 함께 '지키다', liable은 for와 함께 '법적으로 책임지는'입니다. liable to + 동사는 '~하기 쉬운'이라는 다른 뜻입니다.
+- We comply with all local laws. | 우리는 모든 현지 법을 준수한다.
+- You are liable for any damage. | 손상에 대한 책임은 당신에게 있다.
+x You must comply the rules. | You must comply with the rules. | comply에는 with가 필요합니다.
+
+@c1-u15-l5
+# 정책을 둘러싼 사람과 힘
+stakeholder는 결정에 영향을 받는 모든 사람으로, 주식을 가진 shareholder(주주)보다 넓습니다. mandate는 선거로 국민에게 받은 권한입니다. scrutiny는 꼼꼼히 따져 보는 것으로 under scrutiny, close scrutiny라고 하며 셀 수 없습니다. 동사는 scrutinise입니다.
+# 움직이게 하는 장치
+incentive는 하고 싶게 만드는 유인으로 뒤에 to + 동사가 옵니다. initiative는 새로 시작하는 계획이면서 take the initiative(먼저 나서다)처럼 '주도권'도 됩니다. statutory는 '법으로 정한'으로 휴가, 권리, 수당 앞에 씁니다. 철자가 비슷한 statuary는 '조각상들'이라 엉뚱한 뜻이 됩니다.
+- The plan came under close scrutiny. | 그 계획은 면밀한 검토를 받았다.
+- She took the initiative and called them. | 그녀가 먼저 나서서 그들에게 전화했다.
+x an incentive for work harder | an incentive to work harder | incentive 뒤에는 to + 동사원형입니다.
+
+@c1-u16-l1
+# 성과를 말하는 동사
+면접에서는 I was responsible for보다 무엇을 바꾸었는지 보여 주는 동사가 강합니다. spearhead는 창끝처럼 앞장서 '이끌다', streamline은 군더더기를 없애 '효율적으로 만들다'입니다. 뒤에 숫자로 결과를 붙이면 설득력이 커집니다. accomplishment는 이룬 일로 c가 두 개입니다.
+# 일하는 방식
+track record는 지금까지 쌓은 실적으로 proven, strong과 어울리고 of나 in이 뒤따릅니다. proactive는 문제가 생기기 전에 움직이는 것이고 반대는 reactive입니다. liaise는 부서나 회사 사이에서 '연락하고 조율하다'로 with + 상대, between A and B로 씁니다. i가 두 번 들어가는 철자에 주의하세요.
+- He has a strong track record in sales. | 그는 영업에서 뛰어난 실적이 있다.
+- I liaise with the design team. | 저는 디자인팀과 협력합니다.
+x I liaise the suppliers. | I liaise with the suppliers. | liaise에는 with가 필요합니다.
+
+@c1-u16-l5
+# 사람을 키우는 리더
+delegate는 일을 '맡기다'로 delegate A to B, empower는 스스로 결정할 힘을 주는 것으로 empower + 사람 + to + 동사입니다. mentor는 경험을 나누며 이끄는 것인데 바로 사람이 목적어로 옵니다. 도움을 받는 사람은 mentee입니다. delegate가 명사면 회의에 온 '대표'이고 끝소리가 [것]으로 약해집니다.
+# 어떤 자질인가
+visionary는 앞날을 그리는 사람, decisive는 망설이지 않고 정하는 사람입니다. decisive는 '승부를 가르는'이라는 뜻도 있습니다. resilient는 눌렸다가 다시 튀어 오르듯 어려움을 딛고 일어서는 것입니다. strong과 달리 '넘어졌다가 회복한다'는 뜻이 핵심이며 명사는 resilience입니다.
+- She delegates work to her team. | 그녀는 팀에게 일을 맡긴다.
+- Children are often remarkably resilient. | 아이들은 놀라울 만큼 회복력이 있다.
+x He empowered us deciding. | He empowered us to decide. | empower + 사람 + to + 동사원형입니다.
 `;
