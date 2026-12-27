@@ -10,6 +10,7 @@ import { shopItemById } from "@/lib/catalog";
 import { cn } from "./ui";
 import { Onboarding } from "./Onboarding";
 import { LanguagePicker } from "./LanguagePicker";
+import { SoundNotice } from "./SoundNotice";
 import { tr } from "@/lib/i18n";
 import { Coin } from "@/components/art";
 
@@ -110,6 +111,7 @@ export function AppShell({ children }: { children: ReactNode }) {
     return (
       <>
         <ThemeSync />
+        <SoundNotice />
         <main className="mx-auto min-h-dvh max-w-2xl px-4">{children}</main>
       </>
     );
@@ -118,6 +120,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <>
       <ThemeSync />
+      <SoundNotice />
       <StreakReminder />
       {ready && !state.profile.uiLang && <LanguagePicker />}
       {ready && !!state.profile.uiLang && !state.profile.onboarded && <Onboarding />}

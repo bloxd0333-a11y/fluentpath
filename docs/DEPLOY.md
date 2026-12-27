@@ -34,6 +34,9 @@ Without step 3 the site still works fully in guest mode, with progress saved in 
 npm run build:web      # writes dist-web/
 ```
 
+The live site is GitHub Pages (`gh-pages` branch): publish with `scripts/deploy-web.sh "what changed"`,
+which also keeps the recorded lesson audio. Other hosts need the `audio/` folder from that branch too.
+
 Upload the contents of `dist-web/` to any static host. The quickest, with no Git:
 Netlify Drop (app.netlify.com/drop) or Cloudflare Pages *Upload assets*. A ready-built copy is
 `fluentpath-website.zip` in the project files.

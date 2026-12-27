@@ -72,6 +72,8 @@ export default defineConfig(({ mode }) => {
     ],
   },
   define: {
+    // The website carries its recordings beside index.html; the claude.ai artifact can't load them.
+    "process.env.NEXT_PUBLIC_AUDIO_BASE": JSON.stringify(web ? "./audio/" : ""),
     "process.env.NEXT_PUBLIC_SUPABASE_URL": JSON.stringify(env.NEXT_PUBLIC_SUPABASE_URL ?? ""),
     "process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY": JSON.stringify(env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? ""),
     "process.env": "{}", __FP_WEB__: JSON.stringify(web) },

@@ -5,7 +5,7 @@ import { Check, Keyboard, Mic, Square, Volume2, Turtle, X } from "lucide-react";
 import type { Exercise } from "@/content/types";
 import type { Response } from "@/lib/grading";
 import { checkRequirements, wordCount } from "@/lib/grading";
-import { listenOnce, speak, sttSupported } from "@/lib/speech";
+import { listenOnce, speak, stopSpeaking, sttSupported } from "@/lib/speech";
 import { SpeakButton } from "./Teaching";
 import { cn } from "@/components/ui";
 import { PenRing, PenSlash } from "@/components/pen";
@@ -164,7 +164,10 @@ function OrderAnswer({ ex, setResponse, locked }: { ex: Extract<Exercise, { type
 function ListenButtons({ text }: { text: string }) {
   useEffect(() => {
     const t = setTimeout(() => speak(text), 300);
-    return () => clearTimeout(t);
+    return () => {
+      clearTimeout(t);
+      stopSpeaking();
+    };
   }, [text]);
   return (
     <div className="mb-6 flex items-center gap-3">

@@ -1,7 +1,19 @@
 "use client";
 
-// Browser speech: text-to-speech (speechSynthesis) and speech recognition
-// (Web Speech API, available in Chrome, Edge and Safari; not in Firefox).
+// Sound for lessons, and speech recognition.
+//
+// English is played from recorded files (made by scripts/audio), because the browser's own
+// voice is missing or silent in some places, such as the browser inside the Claude app. Text
+// without a file, such as a sentence the learner types, falls back to the browser's voice.
+// Recognition uses the Web Speech API (Chrome, Edge and Safari; not Firefox).
+
+import { audioPath } from "./audio-key";
+
+/** Folder of the recorded files, or "" where they can't be reached. */
+const AUDIO_BASE = process.env.NEXT_PUBLIC_AUDIO_BASE ?? "https://bloxd0333-a11y.github.io/fluentpath/audio/";
+
+/** Sent on window when neither a file nor the browser's voice could make a sound. */
+export const NO_SOUND_EVENT = "fluentpath:nosound";
 
 let cachedVoice: SpeechSynthesisVoice | null | undefined;
 
@@ -27,40 +39,72 @@ export function dialogueLines(text: string): { who: string; text: string }[] | n
   return parsed.map((m) => ({ who: m![1], text: m![2] }));
 }
 
-/** Read a dialogue with a different voice (or at least a different pitch) for each speaker. */
-function speakDialogue(lines: { who: string; text: string }[], opts: { slow?: boolean; onEnd?: () => void }) {
+type SpeakOptions = { slow?: boolean; onEnd?: () => void };
+
+const reportNoSound = () => window.dispatchEvent(new Event(NO_SOUND_EVENT));
+
+/** Read with the browser's voice, using a different voice or pitch for each speaker of a dialogue. */
+function speakWithBrowser(text: string, opts: SpeakOptions) {
+  if (!ttsSupported()) {
+    reportNoSound();
+    return;
+  }
   const main = englishVoice();
   const other = window.speechSynthesis.getVoices().find((v) => v.lang === "en-US" && v.name !== main?.name) ?? main;
+  const dialogue = dialogueLines(text);
+  const lines = dialogue ?? [{ who: "", text }];
   const speakers = [...new Set(lines.map((l) => l.who))];
+  let started = false;
   lines.forEach((l, i) => {
     const n = speakers.indexOf(l.who);
     const u = new SpeechSynthesisUtterance(l.text);
     u.lang = "en-US";
     const v = n % 2 ? other : main;
     if (v) u.voice = v;
-    u.pitch = [1.1, 0.8, 1.3][n % 3];
+    if (dialogue) u.pitch = [1.1, 0.8, 1.3][n % 3];
     u.rate = opts.slow ? 0.65 : 0.95;
-    if (i === lines.length - 1 && opts.onEnd) u.onend = opts.onEnd;
+    u.onstart = () => {
+      started = true;
+    };
+    if (i === lines.length - 1)
+      u.onend = () => {
+        // A browser without a working voice "finishes" at once and never starts.
+        if (!started) reportNoSound();
+        opts.onEnd?.();
+      };
     window.speechSynthesis.speak(u);
   });
 }
 
-export function speak(text: string, opts: { slow?: boolean; onEnd?: () => void } = {}) {
-  if (!ttsSupported()) return false;
-  window.speechSynthesis.cancel();
-  const lines = dialogueLines(text);
-  if (lines) {
-    speakDialogue(lines, opts);
-    return true;
+let player: HTMLAudioElement | null = null;
+let turn = 0;
+
+/** Play English text aloud, replacing whatever is playing. */
+export function speak(text: string, opts: SpeakOptions = {}) {
+  if (typeof window === "undefined") return;
+  const mine = ++turn;
+  if (ttsSupported()) window.speechSynthesis.cancel();
+  if (!AUDIO_BASE) {
+    speakWithBrowser(text, opts);
+    return;
   }
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US";
-  const v = englishVoice();
-  if (v) u.voice = v;
-  u.rate = opts.slow ? 0.65 : 0.95;
-  if (opts.onEnd) u.onend = opts.onEnd;
-  window.speechSynthesis.speak(u);
-  return true;
+  // One element for everything: iPhones only let an element play by itself once a tap has started it.
+  player ??= new Audio();
+  player.onended = () => opts.onEnd?.();
+  player.src = AUDIO_BASE + audioPath(text);
+  player.defaultPlaybackRate = player.playbackRate = opts.slow ? 0.7 : 1;
+  player.play().catch((e: Error) => {
+    // Replaced by a newer sound, or the browser wants a tap first (the listen button is right there).
+    if (mine !== turn || e.name === "AbortError" || e.name === "NotAllowedError") return;
+    speakWithBrowser(text, opts);
+  });
+}
+
+/** Stop any sound, e.g. when leaving a question. */
+export function stopSpeaking() {
+  turn++;
+  player?.pause();
+  if (ttsSupported()) window.speechSynthesis.cancel();
 }
 
 if (typeof window !== "undefined" && "speechSynthesis" in window) {

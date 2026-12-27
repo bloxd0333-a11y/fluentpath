@@ -6,7 +6,7 @@ Last updated: 2026-12-27 (explanations for every mistake)
 - **Audience:** Korean-speaking learners (all explanations in Korean).
 - **App type:** mobile-first installable web app (PWA) with desktop/tablet layouts. Native apps can come later from the same code (e.g. Capacitor) if needed.
 - **Content:** pre-written lessons stored in code and seeded into the database, plus an AI tutor for questions, sentence analysis and writing feedback.
-- **Stack:** Next.js 16 + React 19 + Tailwind 4, Supabase (Postgres, Auth, RLS), Claude API (`claude-opus-5-5`, override with `ANTHROPIC_MODEL`), browser Web Speech API for audio.
+- **Stack:** Next.js 16 + React 19 + Tailwind 4, Supabase (Postgres, Auth, RLS), Claude API (`claude-opus-5-5`, override with `ANTHROPIC_MODEL`), recorded audio files for English (Kokoro voices, `scripts/audio`) with the browser's voice as fallback.
 - **Hearts:** used only in unit exams and an opt-in "challenge mode"; normal lessons and all practice are heart-free. Revision returns a heart; hearts regenerate one per 30 minutes.
 
 ## Done and verified
@@ -19,7 +19,7 @@ Last updated: 2026-12-27 (explanations for every mistake)
 | Grammar teaching | 57 topics, each with sections A–G, 200+ Korean words, 6 examples, 3–4 mistakes and a comparison table. A1: be동사, 현재시제, have/has, 소유격, 가산·불가산, some/any, there is/are, 현재진행, like -ing, 지시사, can, 시간 전치사, 관사, 날씨 it, 형용사 위치, wh-의문문, was/were, 규칙 과거, want/would like, 제안. A2: 불규칙 과거, be going to, will vs going to, 비교급, as…as, 최상급, 최상급 + I've ever, 과거진행, when/while, 현재 vs 진행, 상태동사, much/many, a few/a little, would you like to, 진행형 미래, 이야기 순서어, 과거 시간절, 현재완료 경험, 경험 vs 과거, been/gone, 방법 부사, 형용사 vs 부사, good/well·hard/hardly, 목적격 대명사, 분리형 구동사, 소유대명사, 제로 조건문, if vs when, unless. Plus 현재완료 topics for B1 | test enforces minimums |
 | Pronunciation | 33 topics (e.g. /r/–/l/, /f/–/p/, th, /v/–/b/, short/long i, plural -s, -ing, teen/ty, can/can't, schwa, /w/, question intonation, weak was/were, -ed endings, linking, gonna/wanna, weak than, superlative stress): mouth position, voicing, Korean-speaker issues, stress, linking, intonation, 10+ examples each; lab with drills and free practice | browser run |
 | Vocabulary | 392 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
-| Exercise types | multiple choice, fill-in, word order, translation (both ways), error correction, transformation, listening (TTS), pronunciation (speech recognition), reading, writing, speaking | browser run of 3 lessons |
+| Exercise types | multiple choice, fill-in, word order, translation (both ways), error correction, transformation, listening (recorded audio), pronunciation (speech recognition), reading, writing, speaking | browser run of 3 lessons |
 | Feedback | correct answer, why my answer is wrong, explanation, rule, per-option notes, tip, extra example; missed items retried at the end; repeated-mistake detection with a recommended lesson | browser run |
 | Explaining mistakes | `src/lib/diagnose/` compares a typed, ordered, dictated or spoken answer with the nearest accepted answer, word by word, and names each mistake (title, why, how to fix; about 100 kinds) with the wrong words struck out. Writing and speaking answers get the missing requirement with a model sentence, plus a proofreader that reports only certain errors. Wrong choices show their own note; 1,320 weak notes were rewritten and `src/content/listen-notes.ts` adds 1,020 for listening. The level test's missed questions show the same explanations | `diagnose.test.ts` runs it over every exercise: no silent wrong answer, no false alarm on the lessons' own English; samples read by eye; browser run |
 | Punctuation corrections | Correct-the-sentence items whose only mistake is punctuation or a hyphen no longer accept the sentence unchanged | unit test |
@@ -48,4 +48,10 @@ Last updated: 2026-12-27 (explanations for every mistake)
    - Second batch (2026-12-18, "continue"): A2 U5–U16, 124 lessons → 330/1,028. Website build (`npm run build:web`) and installable PWA added at the same time.
 4. Offline support (service worker) for the PWA.
 5. Push notifications for streak reminders when the app is closed (currently only while the app is open, after 8 p.m.).
-6. Audio: optional neural TTS voices instead of the browser voice.
+
+## Lesson audio
+The browser's own voice is silent in some places (the browser inside the Claude Mac app finishes at once without a sound), so English is played from mp3 files on the `gh-pages` branch, in `audio/`. They are not on `main`.
+- A file's name is a hash of the exact text (`src/lib/audio-key.ts`). Changed or new text simply has no file until it is recorded, and uses the browser's voice meanwhile. If that is silent too, the app says so.
+- `scripts/audio/generate.sh <audio folder>` records only what is missing. `LESSONS="regex"` limits it to matching lesson ids; `REDO="text"` records one text again. Expect about 4 texts per second for single words and 1 per second for sentences on 4 cores.
+- `scripts/audio/overrides.json` says how to read a text the voice gets wrong. Single letters are already read as their names.
+- `scripts/deploy-web.sh "what changed"` builds, records missing audio and publishes, keeping the published audio. Do not replace `gh-pages` with `dist-web` by hand, because that deletes the audio.
