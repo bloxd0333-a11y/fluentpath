@@ -41,7 +41,7 @@ export function vocabExercise(v: VocabEntry, salt = ""): Exercise {
   const opts = [v, ...others].sort((a, b) => h(a.id + salt) - h(b.id + salt));
   return {
     id: `vocab-${v.id}-mcq`, type: "mcq", tags: [`vocab:${v.id}`], feedback: fb,
-    prompt: `What does “${v.word}” mean?`, promptKo: tr("알맞은 뜻을 고르세요."),
+    prompt: v.level === "A0" ? v.word : `What does “${v.word}” mean?`, promptKo: tr("알맞은 뜻을 고르세요."),
     options: opts.map((o) => ({ text: o.ko, why: o.id === v.id ? tr("정답입니다.") : tr("이것은 '{word}'의 뜻입니다.", { word: o.word }) })),
     answer: opts.findIndex((o) => o.id === v.id),
   };

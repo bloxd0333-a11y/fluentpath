@@ -41,7 +41,7 @@ export async function POST(req: Request) {
     return Response.json({ error: "bad_request" }, { status: 400 });
   }
   const mode: Mode = body.mode && body.mode in MODES ? (body.mode as Mode) : "chat";
-  const level = typeof body.level === "string" && /^(A1|A2|B1|B2|C1|C2)$/.test(body.level) ? body.level : "A1";
+  const level = typeof body.level === "string" && /^(A0|A1|A2|B1|B2|C1|C2)$/.test(body.level) ? body.level : "A1";
   const weaknesses = Array.isArray(body.weaknesses) ? body.weaknesses.slice(0, 5).map(String) : [];
   const messages: Anthropic.Beta.BetaMessageParam[] = (body.messages ?? [])
     .filter((m) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())

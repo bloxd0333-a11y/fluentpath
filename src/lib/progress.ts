@@ -498,9 +498,10 @@ export function chooseLevel(s: ProgressState, cefr: CEFR): ProgressState {
   return { ...s, placement: below ? null : s.placement, profile: { ...s.profile, cefr } };
 }
 
-/** Next lesson to continue: first unlocked, unpassed lesson of an unfinished unit at the learner's level (or any). */
+/** Next lesson to continue: first unlocked, unpassed lesson of an unfinished unit at the learner's level, then higher levels, then lower ones. */
 export function nextLesson(s: ProgressState): Lesson | null {
-  const order = [s.profile.cefr, ...courses.map((c) => c.level).filter((l) => l !== s.profile.cefr)];
+  const own = LEVELS.indexOf(s.profile.cefr);
+  const order = [...LEVELS.slice(own), ...LEVELS.slice(0, own)];
   for (const level of order) {
     const c = courses.find((x) => x.level === level)!;
     for (const u of c.units) if (!isUnitDone(s, u.id)) for (const id of u.lessonIds) if (!s.lessons[id]?.passed && isLessonUnlocked(s, id)) return lessonById[id];

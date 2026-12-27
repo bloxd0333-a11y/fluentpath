@@ -62,7 +62,7 @@ export function GuideView({ guide }: { guide: LessonGuide }) {
           </div>
         ))}
       </div>
-      <section className="border-t border-[var(--text)] pt-4">
+      {guide.phrases.length > 0 && <section className="border-t border-[var(--text)] pt-4">
         <h3 className="text-xl font-bold">{tr("핵심 표현")}</h3>
         <ul>
           {guide.phrases.map((e) => (
@@ -77,7 +77,7 @@ export function GuideView({ guide }: { guide: LessonGuide }) {
             </li>
           ))}
         </ul>
-      </section>
+      </section>}
       {!!guide.mistakes?.length && (
         <section className="border-t border-[var(--text)] pt-4">
           <h3 className="mb-3 text-xl font-bold">{tr("자주 하는 실수")}</h3>
@@ -285,7 +285,7 @@ export function VocabCard({ v }: { v: VocabEntry }) {
       <div className="flex items-start gap-2">
         <div className="flex-1">
           <p className="four-line text-3xl">{v.word}</p>
-          <p className="mt-2 text-sm text-[var(--muted)]"><span className="font-study text-base">{v.ipa}</span> · {v.pos} · {v.level}</p>
+          <p className="mt-2 text-sm text-[var(--muted)]"><span className="font-study text-base">{v.ipa}</span>{v.pos && <> · {v.pos}</>} · {v.level}</p>
         </div>
         <SpeakButton text={v.word} size={22} />
         <SpeakButton text={v.word} slow size={22} />

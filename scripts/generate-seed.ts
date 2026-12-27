@@ -2,11 +2,15 @@
 // content lives in the database while staying reviewable in code.
 // Run: npm run seed:sql
 import { writeFileSync } from "node:fs";
-import { courses, lessons } from "../src/content/courses";
+import { courses as allCourses, lessons } from "../src/content/courses";
 import { grammarTopics } from "../src/content/grammar";
 import { pronunciationTopics } from "../src/content/pronunciation";
-import { vocabulary } from "../src/content/vocabulary";
+import { vocabulary as allVocabulary } from "../src/content/vocabulary";
 import { ACHIEVEMENTS, SHOP_ITEMS } from "../src/lib/catalog";
+
+// The database holds the A1–C2 curriculum. The app reads the starter level and the extra courses from code.
+const courses = allCourses.filter((c) => c.level !== "A0");
+const vocabulary = allVocabulary.filter((v) => v.level !== "A0");
 
 const q = (s: string | number | null | undefined) =>
   s === null || s === undefined ? "null" : typeof s === "number" ? String(s) : `'${s.replace(/'/g, "''")}'`;

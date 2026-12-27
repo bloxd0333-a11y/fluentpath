@@ -540,5 +540,7 @@
  "들려준 내용": "Texte entendu",
  "이 브라우저에서는 이 소리를 재생할 수 없어요. Chrome이나 Safari에서 열어 보세요.": "Ce navigateur ne peut pas lire ce son. Essayez d'ouvrir FluentPath dans Chrome ou Safari.",
  "시험 전 총정리": "Révision avant le test",
- "시험에는 이 단원에서 배운 내용이 나와요. 아래 내용을 훑어보고 시작하세요.": "Le test porte sur le contenu de cette unité. Parcours cette page, puis commence."
+ "시험에는 이 단원에서 배운 내용이 나와요. 아래 내용을 훑어보고 시작하세요.": "Le test porte sur le contenu de cette unité. Parcours cette page, puis commence.",
+ "글자를 순서대로 눌러 단어를 만드세요": "Touchez les lettres dans l'ordre pour former le mot",
+ "영어가 처음이라면 여기서. 알파벳부터 첫 대화까지": "Vous débutez en anglais ? Commencez ici : de l'alphabet à la première conversation"
 }

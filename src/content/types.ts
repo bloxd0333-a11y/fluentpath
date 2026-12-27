@@ -2,7 +2,8 @@ import type { PlannedLesson } from "./blueprint";
 // Content model for FluentPath. All teaching content is authored here as typed data,
 // rendered by the app, and exported to the database by scripts/generate-seed.ts.
 
-export type CEFR = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+/** A0 is the starter level, before the CEFR scale: learners who have never met English. */
+export type CEFR = "A0" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 
 export type Skill =
   | "grammar"
@@ -122,6 +123,8 @@ export interface OrderExercise extends ExerciseBase {
   ko: string;
   words: string[];
   answers: string[];
+  /** The tiles are the letters of one word. */
+  spell?: true;
 }
 
 export interface TranslateExercise extends ExerciseBase {
@@ -153,6 +156,8 @@ export interface ListenExercise extends ExerciseBase {
   question?: string;
   options?: string[];
   answers: string[];
+  /** Why each wrong option is wrong. */
+  notes?: Record<string, string>;
 }
 
 export interface SpeakExercise extends ExerciseBase {

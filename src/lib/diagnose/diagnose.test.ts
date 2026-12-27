@@ -65,7 +65,7 @@ describe("diagnose on the course content", () => {
     expect(short).toEqual([]);
   });
   it("never reports a mistake in the lessons' own correct English", () => {
-    const hits = all.flatMap((e) => {
+    const hits = all.filter((e) => !(e.type === "order" && e.spell)).flatMap((e) => {
       const texts = [e.feedback.extra.en, "passage" in e && e.passage, "sample" in e && e.sample, e.type === "speak" && e.mode === "repeat" && e.target, ...(["correct", "transform", "translate", "order"].includes(e.type) && "answers" in e ? (e.answers ?? []) : [])];
       return texts.filter((t): t is string => !!t).flatMap((t) => proofread(t).map((m) => `${e.id} ${m.title}: ${m.why}`));
     });

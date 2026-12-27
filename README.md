@@ -38,6 +38,7 @@ src/content/        Typed teaching content (single source of truth)
   vocabulary.ts     Vocabulary entries (IPA, collocations, usage, register, mistakes)
   pronunciation.ts  Pronunciation topics (mouth position, voicing, Korean-speaker issues, 10+ examples)
   lessons/*.ts      Lessons with 5–9 mixed exercises, each with full feedback
+  starter/          level A0: 300 lessons for complete beginners
   courses.ts        CEFR A1–C2 curriculum map (10 units per level) + authored lessons
 src/lib/
   grading.ts        Answer checking (contractions, Korean endings, traps, writing rubric, speech score)

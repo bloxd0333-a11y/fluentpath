@@ -71,10 +71,18 @@ export function checkRequirements(text: string, reqs: { pattern: string; label: 
 
 export const wordCount = (s: string) => (s.trim().match(/[A-Za-z'’-]+/g) ?? []).length;
 
+const ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" ");
+const TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split(" ");
+const numberWord = (n: number) => (n < 20 ? ONES[n] : TENS[Math.floor(n / 10) - 2] + (n % 10 ? ` ${ONES[n % 10]}` : ""));
+
+/** Speech recognition writes "five" as "5" and "five dollars" as "$5": spell numbers below 100 out. */
+const sayNumbers = (s: string) =>
+  s.replace(/\$(\d+)/g, "$1 dollars").replace(/\b(\d{1,2}):00\b/g, "$1 o'clock").replace(/\b(\d{1,2}):(\d\d)\b/g, "$1 $2").replace(/(?<![\d.,])\d{1,2}(?![\d.,]*\d)/g, (n) => numberWord(Number(n)));
+
 /** Word-level similarity between a speech transcript and its target (0–1). */
 export function speechScore(transcript: string, target: string): { score: number; missed: string[] } {
-  const said = normalizeEn(transcript).split(" ").filter(Boolean);
-  const want = normalizeEn(target).split(" ").filter(Boolean);
+  const said = normalizeEn(sayNumbers(transcript)).split(" ").filter(Boolean);
+  const want = normalizeEn(sayNumbers(target)).split(" ").filter(Boolean);
   if (want.length === 0) return { score: 0, missed: [] };
   const pool = [...said];
   const missed: string[] = [];
@@ -165,6 +173,8 @@ export function correctAnswerText(ex: Exercise): string {
       return ex.mode === "repeat" ? ex.target : "";
     case "write":
       return ex.sample;
+    case "order":
+      return ex.spell ? ex.words.join("") : ex.answers[0];
     default:
       return ex.answers[0];
   }

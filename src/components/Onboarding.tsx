@@ -22,7 +22,7 @@ export function Onboarding() {
   const { state, update, cloud, session } = useStore();
   const [step, setStep] = useState(0);
   const [name, setName] = useState("");
-  const [level, setLevel] = useState<CEFR>("A1");
+  const [level, setLevel] = useState<CEFR>("A0");
   const [goal, setGoal] = useState(50);
   const [testing, setTesting] = useState(false);
   /** Starting unit found by the level test. */
@@ -46,7 +46,7 @@ export function Onboarding() {
           <PlacementTest
             onExit={() => setTesting(false)}
             onStart={leave}
-            decline={{ label: tr("처음부터 시작하기"), onClick: () => { setLevel("A1"); leave(null); } }}
+            decline={{ label: tr("처음부터 시작하기"), onClick: () => { setLevel("A0"); leave(null); } }}
           />
         </div>
       </div>

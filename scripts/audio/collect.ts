@@ -37,8 +37,16 @@ each((e) => e.feedback.extra?.en);
 const known = new Set([...texts].flatMap((t) => t.match(/\b[a-zé']{2,}\b/g) ?? []));
 const ACRONYMS = new Set(["US", "IT", "TV", "UK", "AI", "ID", "PIN", "OK", "PM", "AM", "CEO", "HR", "PC", "DJ", "PR", "EU", "UN"]);
 
+// Words the voice says wrongly, respelled: "Ms." as letters, "excuse" as the noun, "close" as "near" when it opens a sentence.
+const RESPELL: [RegExp, string][] = [
+  [/\bMs\.?(?=\s[A-Z])/g, "Miz"], [/\bExcuse\b/g, "Excuze"], [/\bexcuse (?=me\b)/g, "excuze "],
+  [/(^|[.!?:]\s+|\n)Close (?=the|your|it|this|that)/g, "$1Cloze "],
+  [/\bBusan\b/g, "Boosahn"], [/\bJun\b(?!\.? ?\d)/g, "Joon"],
+];
+
 function spoken(text: string): string {
   if (Object.hasOwn(overrides, text)) return overrides[text];
+  text = RESPELL.reduce((t, [re, by]) => t.replace(re, by), text);
   // A single letter is read as its name; in lower case "a" would become "uh".
   if (/^[a-z]$/i.test(text)) return text.toUpperCase();
   let s = text

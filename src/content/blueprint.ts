@@ -517,7 +517,7 @@ const C2: UnitSpec[] = [
     g2: "Mixed structures review / 복합 구문 복습" }),
 ];
 
-const SPECS: Record<CEFR, UnitSpec[]> = { A1, A2, B1, B2, C1, C2 };
+const SPECS: Record<Exclude<CEFR, "A0">, UnitSpec[]> = { A1, A2, B1, B2, C1, C2 };
 
 const SLOTS: { key: keyof UnitSpec; slot: string; kind: LessonKind }[] = [
   { key: "v1", slot: "l1", kind: "vocabulary" },
@@ -537,7 +537,7 @@ function split(p: Pair): [string, string] {
   return [p.slice(0, i), p.slice(i + 3)];
 }
 
-const LEVELS: CEFR[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 
 export const blueprint: PlannedUnit[] = LEVELS.flatMap((level) =>
   SPECS[level].map((spec, i) => {

@@ -80,7 +80,7 @@ export default function LearnPage() {
               <ChevronRight size={18} className="ml-auto shrink-0" />
             </Link>
           )}
-          <div className="mb-3 grid grid-cols-6 border-b border-[var(--border)]" role="tablist" aria-label={tr("CEFR 레벨")}>
+          <div className="mb-3 grid grid-cols-7 border-b border-[var(--border)]" role="tablist" aria-label={tr("CEFR 레벨")}>
             {courses.map((c) => (
               <button
                 key={c.level}
