@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-27 (explanations for every mistake)
+Last updated: 2026-12-27 (a teaching page before every lesson)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -18,6 +18,7 @@ Last updated: 2026-12-27 (explanations for every mistake)
 | Extra courses | `src/content/extra-courses/`: TOEIC (20), OPIc (16), IELTS Academic (20), real-life conversations (24), work English (20), natural English (20), short stories A1–C2 (24). Shown under Learn → 추가 코스, all open from the start. Not in the database seed | `extra-courses.test.ts`; sample lessons from each course played in a headless browser |
 | Answer order | Choice options are mixed on screen (same order each time per question) for every lesson, because content may list the correct one first | browser run |
 | Grammar teaching | 57 topics, each with sections A–G, 200+ Korean words, 6 examples, 3–4 mistakes and a comparison table. A1: be동사, 현재시제, have/has, 소유격, 가산·불가산, some/any, there is/are, 현재진행, like -ing, 지시사, can, 시간 전치사, 관사, 날씨 it, 형용사 위치, wh-의문문, was/were, 규칙 과거, want/would like, 제안. A2: 불규칙 과거, be going to, will vs going to, 비교급, as…as, 최상급, 최상급 + I've ever, 과거진행, when/while, 현재 vs 진행, 상태동사, much/many, a few/a little, would you like to, 진행형 미래, 이야기 순서어, 과거 시간절, 현재완료 경험, 경험 vs 과거, been/gone, 방법 부사, 형용사 vs 부사, good/well·hard/hardly, 목적격 대명사, 분리형 구동사, 소유대명사, 제로 조건문, if vs when, unless. Plus 현재완료 topics for B1 | test enforces minimums |
+| Teaching before every lesson | Every lesson opens with a Korean explanation before its first question. Grammar and pronunciation lessons use their topic page. The other 576 A1–C2 lessons (reading, listening, speaking, writing, vocabulary) and the 144 extra-course lessons have points, phrases with audio and common mistakes written as plain text in `src/content/intros/<level>.ts` (format in `parse.ts`). Unit exams open with a review page built from the unit's grammar, words and sounds. Explanations teach the skill and never quote the answer or transcript | unit test (no lesson without teaching, minimum length) + browser run |
 | Pronunciation | 33 topics (e.g. /r/–/l/, /f/–/p/, th, /v/–/b/, short/long i, plural -s, -ing, teen/ty, can/can't, schwa, /w/, question intonation, weak was/were, -ed endings, linking, gonna/wanna, weak than, superlative stress): mouth position, voicing, Korean-speaker issues, stress, linking, intonation, 10+ examples each; lab with drills and free practice | browser run |
 | Vocabulary | 392 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
 | Exercise types | multiple choice, fill-in, word order, translation (both ways), error correction, transformation, listening (recorded audio), pronunciation (speech recognition), reading, writing, speaking | browser run of 3 lessons |

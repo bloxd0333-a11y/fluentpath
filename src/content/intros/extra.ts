@@ -716,7 +716,7 @@ x I ran into with Tom. | I ran into Tom. | run into 뒤에는 바로 사람이 �
 @x-natural-u1-l3
 # 문제에서 해결까지
 break down(고장 나다) → look into(조사하다) → figure out(알아내다) → deal with(처리하다) → work out(잘 풀리다)로 이어 외우세요. give up은 도중에 '포기하다'입니다. break down은 기계에 쓰고, 사람에게 쓰면 '무너져 울다'가 됩니다. 과거형은 broke down입니다.
-# find out과 figure out
+# 알게 되는 것과 알아내는 것
 find out은 물어보거나 읽어서 정보를 '알게 되다', figure out은 머리를 써서 답이나 방법을 '알아내다'입니다. 지도를 보며 생각했다면 어느 쪽인지 떠올려 보세요. figure out 뒤에는 how to나 where we were 같은 말도 옵니다. look into와 deal with는 나눌 수 없어 it이 맨 뒤에 옵니다.
 x Let me look it into. | Let me look into it. | look into는 나누지 않습니다.
 
