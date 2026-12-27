@@ -14,10 +14,13 @@ const CONTRACTIONS: [RegExp, string][] = [
   [/\b(is|are|was|were|do|does|did|have|has|had|could|would|should)n't\b/g, "$1 not"],
 ];
 
+export function expandContractions(s: string): string {
+  return CONTRACTIONS.reduce((t, [re, rep]) => t.replace(re, rep), s);
+}
+
 /** Normalise an English answer: case, curly quotes, contractions, punctuation, spacing. */
 export function normalizeEn(s: string): string {
-  let t = s.toLowerCase().replace(/[’‘`]/g, "'").replace(/[“”]/g, '"').trim();
-  for (const [re, rep] of CONTRACTIONS) t = t.replace(re, rep);
+  let t = expandContractions(s.toLowerCase().replace(/[’‘`]/g, "'").replace(/[“”]/g, '"').trim());
   t = t.replace(/(\d):(\d\d)/g, "$1$2");
   return t.replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
 }
@@ -40,8 +43,20 @@ export function matchesAny(input: string, answers: string[]): boolean {
     const n = norm(x);
     return ko ? [n] : [n, n.replace(/\b(he|she|it|that|there|what|who) is\b/g, "$1 has")];
   };
+  // Answers that are only punctuation (";") have nothing left after normalising.
+  const symbols = answers.filter((a) => !norm(a));
+  if (!norm(input)) return symbols.some((a) => a.trim() === input.trim());
   const given = variants(input);
   return answers.some((a) => variants(a).some((v) => given.includes(v)));
+}
+
+/** Case, spacing and the final full stop aside, exactly what was typed. */
+export const punctuationKey = (s: string) => s.toLowerCase().replace(/[’‘`]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ").trim().replace(/[.!?]+$/, "");
+
+/** When a sentence differs from its correction only in punctuation, punctuation has to be right. */
+function matchesCorrection(input: string, sentence: string, answers: string[]): boolean {
+  if (!matchesAny(sentence, answers)) return matchesAny(input, answers);
+  return answers.some((a) => punctuationKey(a) === punctuationKey(input));
 }
 
 export interface RequirementResult {
@@ -106,10 +121,12 @@ export function grade(ex: Exercise, r: Response): GradeResult {
     }
     case "order":
     case "translate":
-    case "correct":
     case "transform":
       if (r.kind !== "text") return { correct: false };
       return { correct: matchesAny(r.value, ex.answers), given: r.value };
+    case "correct":
+      if (r.kind !== "text") return { correct: false };
+      return { correct: matchesCorrection(r.value, ex.sentence, ex.answers), given: r.value };
     case "listen":
       if (r.kind === "choice") {
         const picked = ex.options?.[r.index] ?? "";
