@@ -11,8 +11,8 @@ import { completeLesson, isLessonUnlocked, isSkipTest } from "@/lib/progress";
 import { skipTestExercises } from "@/lib/practice";
 import { currentHearts } from "@/lib/gamification";
 import { useStore } from "@/lib/store";
-import { Button, ButtonLink, Empty, Spinner } from "@/components/ui";
-import { GrammarExplanation, GuideView, PronunciationGuide, VocabCard } from "@/components/lesson/Teaching";
+import { Button, ButtonLink, Empty, Spinner, cn } from "@/components/ui";
+import { ExamReview, GrammarExplanation, GuideView, PronunciationGuide, VocabCard } from "@/components/lesson/Teaching";
 import { Session, type SessionItem } from "@/components/lesson/Session";
 import { SummaryScreen } from "@/components/lesson/Summary";
 import { KIND_META } from "@/components/learn/LessonIcon";
@@ -25,7 +25,7 @@ function LessonInner() {
   const { ready, state, getState, commit } = useStore();
   const lesson = lessonById[id];
   const studyOnly = search.get("study") === "1";
-  const hasTeaching = !!(lesson?.grammarTopicId || lesson?.pronunciationId || lesson?.vocabIds?.length || lesson?.guide);
+  const hasTeaching = !!(lesson?.grammarTopicId || lesson?.pronunciationId || lesson?.vocabIds?.length || lesson?.guide || lesson?.kind === "exam");
   const [phase, setPhase] = useState<"teach" | "practice">(hasTeaching ? "teach" : "practice");
   const [run, setRun] = useState(0);
 
@@ -65,12 +65,13 @@ function LessonInner() {
           <GuideView guide={lesson.guide} />
         </>
       )}
+      {!lesson.guide && lesson.kind === "exam" && <ExamReview lessons={unit.lessonIds.map((l) => lessonById[l])} />}
       {lesson.grammarTopicId && <GrammarExplanation topic={grammarById[lesson.grammarTopicId]} />}
       {lesson.pronunciationId && <PronunciationGuide topic={pronunciationById[lesson.pronunciationId]} />}
       {lesson.vocabIds && (
-        <div className="flex flex-col gap-4">
+        <div className={cn("flex flex-col gap-4", lesson.guide && "mt-9 border-t border-[var(--text)] pt-4")}>
           <div>
-            <h2 className="text-2xl font-black">{pick(lesson.titleKo, lesson.title)}</h2>
+            <h2 className={cn("font-bold", lesson.guide ? "text-xl" : "text-3xl")}>{lesson.guide ? tr("어휘") : pick(lesson.titleKo, lesson.title)}</h2>
             <p className="keep-all text-[var(--muted)]">{tr("단어를 따로 외우기보다, 예문과 자주 쓰는 표현(연어) 속에서 익혀 보세요. 학습한 단어는 단어장에 저장되어 간격 반복으로 다시 나옵니다.")}</p>
           </div>
           {lesson.vocabIds.map((v) => <VocabCard key={v} v={vocabById[v]} />)}

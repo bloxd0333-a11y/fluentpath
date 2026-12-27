@@ -1,7 +1,10 @@
 "use client";
 
 import { Volume2, Turtle } from "lucide-react";
-import type { GrammarTopic, LessonGuide, PronunciationTopic, VocabEntry } from "@/content/types";
+import type { GrammarTopic, Lesson, LessonGuide, Mistake, PronunciationTopic, VocabEntry } from "@/content/types";
+import { grammarById } from "@/content/grammar";
+import { pronunciationById } from "@/content/pronunciation";
+import { vocabById } from "@/content/vocabulary";
 import { speak } from "@/lib/speech";
 import { Card } from "@/components/ui";
 import { pick, tr } from "@/lib/i18n";
@@ -33,7 +36,21 @@ function Section({ letter, title, children }: { letter: string; title: string; c
   );
 }
 
-/** Study page of an extra-course lesson: what to know, then the phrases to use. */
+function MistakeList({ mistakes }: { mistakes: Mistake[] }) {
+  return (
+    <ul className="flex flex-col gap-2">
+      {mistakes.map((m) => (
+        <li key={m.wrong} className="border-b border-[var(--border)] pb-3 last:border-0">
+          <p className="font-study text-lg text-[var(--muted)] line-through decoration-[var(--pen)] decoration-2">{m.wrong}</p>
+          <p className="font-study text-lg text-coral">{m.right}</p>
+          <p className="keep-all mt-1 text-sm text-[var(--muted)]">{m.why}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Teaching page: the explanation, the English to know, then common mistakes. */
 export function GuideView({ guide }: { guide: LessonGuide }) {
   return (
     <div className="flex flex-col gap-9">
@@ -56,10 +73,17 @@ export function GuideView({ guide }: { guide: LessonGuide }) {
                 <SpeakButton text={e.en} slow />
               </div>
               <p className="keep-all text-[var(--muted)]">{e.ko}</p>
+              {e.note && <p className="keep-all mt-1 text-sm">{e.note}</p>}
             </li>
           ))}
         </ul>
       </section>
+      {!!guide.mistakes?.length && (
+        <section className="border-t border-[var(--text)] pt-4">
+          <h3 className="mb-3 text-xl font-bold">{tr("자주 하는 실수")}</h3>
+          <MistakeList mistakes={guide.mistakes} />
+        </section>
+      )}
     </div>
   );
 }
@@ -125,15 +149,7 @@ export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
       </Section>
 
       <Section letter="E" title={tr("자주 하는 실수")}>
-        <ul className="flex flex-col gap-2">
-          {topic.mistakes.map((m) => (
-            <li key={m.wrong} className="border-b border-[var(--border)] pb-3 last:border-0">
-              <p className="font-study text-lg text-[var(--muted)] line-through decoration-[var(--pen)] decoration-2">{m.wrong}</p>
-              <p className="font-study text-lg text-coral">{m.right}</p>
-              <p className="keep-all mt-1 text-sm text-[var(--muted)]">{m.why}</p>
-            </li>
-          ))}
-        </ul>
+        <MistakeList mistakes={topic.mistakes} />
       </Section>
 
       <Section letter="F" title={`${tr("비교")}: ${topic.comparison.title}`}>
@@ -158,6 +174,61 @@ export function GrammarExplanation({ topic }: { topic: GrammarTopic }) {
       <Section letter="G" title={tr("이해도 확인")}>
         <p className="keep-all text-sm text-[var(--muted)]">{tr("다음 단계의 연습 문제가 이 문법을 다양한 방식(빈칸, 오류 수정, 문장 바꾸기, 번역 등)으로 확인합니다. 각 문제 뒤에 자세한 해설이 나옵니다.")}</p>
       </Section>
+    </div>
+  );
+}
+
+/** Before a unit exam: everything the unit taught, on one page. */
+export function ExamReview({ lessons }: { lessons: Lesson[] }) {
+  const unique = <T,>(list: (T | undefined)[]) => [...new Set(list.filter((x) => x !== undefined))] as T[];
+  const grammar = unique(lessons.map((l) => l.grammarTopicId)).map((id) => grammarById[id]);
+  const pronunciation = unique(lessons.map((l) => l.pronunciationId)).map((id) => pronunciationById[id]);
+  const words = unique(lessons.flatMap((l) => l.vocabIds ?? [])).map((id) => vocabById[id]);
+  return (
+    <div className="flex flex-col gap-9">
+      <div>
+        <h2 className="text-3xl font-bold">{tr("시험 전 총정리")}</h2>
+        <p className="keep-all mt-2 text-[var(--muted)]">{tr("시험에는 이 단원에서 배운 내용이 나와요. 아래 내용을 훑어보고 시작하세요.")}</p>
+      </div>
+      {grammar.length > 0 && (
+        <section className="border-t border-[var(--text)] pt-4">
+          <h3 className="mb-3 text-xl font-bold">{tr("문법")}</h3>
+          <div className="flex flex-col gap-7">
+            {grammar.map((g) => (
+              <div key={g.id}>
+                <h4 className="mb-1 text-lg font-bold"><span className="marker">{pick(g.titleKo, g.title)}</span></h4>
+                <p className="keep-all">{g.concept}</p>
+                <div className="my-3 flex flex-col gap-2">
+                  {g.structure.formulas.map((f) => <code key={f} className="keep-all rounded-xl bg-[var(--accent-soft)] px-4 py-2 font-study">{f}</code>)}
+                </div>
+                <div className="flex items-start gap-1"><p className="flex-1 font-study text-lg">{g.examples[0].en}</p><SpeakButton text={g.examples[0].en} /></div>
+                <p className="mb-3 text-sm text-[var(--muted)]">{g.examples[0].ko}</p>
+                <MistakeList mistakes={g.mistakes.slice(0, 2)} />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+      {words.length > 0 && (
+        <section className="border-t border-[var(--text)] pt-4">
+          <h3 className="text-xl font-bold">{tr("어휘")}</h3>
+          <ul className="grid gap-x-8 sm:grid-cols-2">
+            {words.map((v) => (
+              <li key={v.id} className="flex items-center gap-2 border-b border-[var(--border)] py-2">
+                <div className="min-w-0 flex-1"><p className="font-study text-lg">{v.word}</p><p className="keep-all text-sm text-[var(--muted)]">{v.ko}</p></div>
+                <SpeakButton text={v.word} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {pronunciation.map((p) => (
+        <section key={p.id} className="border-t border-[var(--text)] pt-4">
+          <h3 className="mb-2 text-xl font-bold">{tr("발음")}: {pick(p.titleKo, p.title)}</h3>
+          <p className="keep-all">{p.mouth}</p>
+          <p className="keep-all mt-2">{p.koreanDifficulty}</p>
+        </section>
+      ))}
     </div>
   );
 }
