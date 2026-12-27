@@ -1,0 +1,3 @@
+{
+ "//": "Exact text in the app -> what the voice should say instead, for texts it reads wrongly. After changing one that already has a file, run generate.sh with REDO=\"that text\"."
+}

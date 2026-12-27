@@ -27,6 +27,8 @@ self.addEventListener("fetch", (event) => {
   if (!sameOrigin && !FONT_HOSTS.includes(url.hostname)) return;
   // Sign-in, the AI tutor and sync must always reach the server.
   if (sameOrigin && url.pathname.startsWith("/api/")) return;
+  // Lesson audio: Safari asks for it in ranges, which a cached copy can't answer.
+  if (url.pathname.includes("/audio/")) return;
 
   if (req.mode === "navigate") {
     event.respondWith(
