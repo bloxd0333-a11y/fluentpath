@@ -19,6 +19,8 @@ describe("diagnoseText", () => {
     expect(titles("I yesterday met him.", "I met him yesterday.")).toMatch(/어순/);
     expect(titles("I have been to Jeju last summer.", "I went to Jeju last summer.")).toMatch(/현재완료와 과거시제/);
     expect(titles("Tourism account for 10% of jobs.", "Tourism accounts for 10% of jobs.")).toMatch(/-s/);
+    expect(titles("Could you do me a help?", "Could you do me a favor?")).not.toMatch(/품사/);
+    expect(titles("She is a teach.", "She is a teacher.")).toMatch(/품사/);
   });
   it("compares with the nearest accepted answer", () => {
     const d = diagnoseText("I would like a cup of coffee pleas.", ["Can I have a coffee?", "I would like a cup of coffee, please."]);

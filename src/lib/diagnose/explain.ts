@@ -270,7 +270,7 @@ function swap(c: Context, op: Op): Issue {
     const senses = L.PREP_SENSE[g] && L.PREP_SENSE[r] ? `기본 뜻이 다릅니다. ${g}: ${L.PREP_SENSE[g]} / ${r}: ${L.PREP_SENSE[r]}.` : "";
     return issue("전치사", time ?? (senses || `여기에는 ${q(g)}가 아니라 ${q(r)}가 옵니다.`), lead ? `전치사는 앞말과 짝이 정해진 경우가 많습니다. ${q(around(ts, op.a, 1, 2))}를 통째로 외우세요.` : `${q(around(ts, op.a, 0, 3))}로 고치세요.`);
   }
-  const agent = /(er|or)$/.test(r) && L.VERBS.has(g) && !/^(clean|clear|slow|dry|warm|cool|open|light|close|tidy|live|last|long)$/.test(g);
+  const agent = /(er|or)$/.test(r) && r.startsWith(g.replace(/e$/, "")) && L.VERBS.has(g) && !/^(clean|clear|slow|dry|warm|cool|open|light|close|tidy|live|last|long)$/.test(g);
   if (agent) return issue("품사", `${q(g)}는 동사입니다. 이 자리에는 -er/-or를 붙인 명사가 필요합니다.`, `${q(around(ts, op.a, 1, 1))}로 쓰세요.`);
   if (sameAdjective(g, r) && g !== r) {
     const than = ts.some((t) => t.w === "than");
