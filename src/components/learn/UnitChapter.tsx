@@ -121,7 +121,7 @@ export function LessonPreview({ lesson }: { lesson: Lesson }) {
             <Lock size={14} className="mr-1 inline" /> {tr("앞의 레슨을 먼저 통과하면 열려요.")}
           </p>
         )}
-        {(lesson.grammarTopicId || lesson.pronunciationId || lesson.vocabIds || lesson.guide) && (
+        {(lesson.grammarTopicId || lesson.pronunciationId || lesson.vocabIds || lesson.guide || lesson.kind === "exam") && (
           <ButtonLink href={`/lesson/${lesson.id}?study=1`} variant="secondary">{tr("설명만 읽기")}</ButtonLink>
         )}
       </div>

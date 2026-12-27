@@ -204,10 +204,14 @@ export type LessonKind =
   | "speaking"
   | "exam";
 
-/** Short study page shown before the exercises of an extra-course lesson. */
+/** The teaching page shown before a lesson's exercises: explains in Korean what the exercises will ask for. */
 export interface LessonGuide {
+  /** The explanation, one idea per point. */
   points: { heading: string; body: string }[];
-  phrases: { en: string; ko: string }[];
+  /** English to know before starting, playable. `note` says when or why to use it. */
+  phrases: { en: string; ko: string; note?: string }[];
+  /** Mistakes Korean speakers often make with this lesson's content. */
+  mistakes?: Mistake[];
 }
 
 export interface Lesson {
