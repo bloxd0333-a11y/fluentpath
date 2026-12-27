@@ -17,7 +17,7 @@ export function parseIntros(text: string): Record<string, LessonGuide> {
   for (const raw of text.split("\n")) {
     const line = raw.trim();
     if (!line) continue;
-    if (line.startsWith("@")) {
+    if (/^@[a-z]/.test(line)) {
       const id = line.slice(1);
       if (out[id]) throw new Error(`Two explanations for ${id}`);
       g = out[id] = { points: [], phrases: [] };
