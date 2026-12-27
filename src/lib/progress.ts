@@ -2,7 +2,7 @@
 // events it implies, so persistence (local or Supabase) stays separate from rules.
 
 import type { CEFR, Exercise, Lesson } from "@/content/types";
-import { courses, extraCourseByUnit, lessonById } from "@/content/courses";
+import { LEVELS, courses, extraCourseByUnit, lessonById, unitById } from "@/content/courses";
 import {
   COINS, XP, dayKey, weekKey, gainHearts, levelFromXp, lessonXp, loseHeart, questsFor, touchStreak,
   type Hearts, type QuestDef, type Streak, MAX_HEARTS,
@@ -63,6 +63,13 @@ export interface ProgressState {
   counters: { pronunciationExercises: number; perfectLessons: number; reviews: number; grammarLessons: number; examsPassed: number };
   weekly: { week: string; xp: number };
   xpLog: { at: number; amount: number; reason: string }[];
+  /** Latest level test result: every unit before `unitId` counts as known. */
+  placement: Placement | null;
+}
+
+export interface Placement {
+  unitId: string;
+  at: number;
 }
 
 export type DbEvent =
@@ -105,6 +112,7 @@ export function initialState(now = Date.now()): ProgressState {
     counters: { pronunciationExercises: 0, perfectLessons: 0, reviews: 0, grammarLessons: 0, examsPassed: 0 },
     weekly: { week: weekKey(new Date(now)), xp: 0 },
     xpLog: [],
+    placement: null,
   };
 }
 
@@ -314,6 +322,7 @@ export function completeLesson(
       s = { ...s, coins: s.coins + COINS.streakMilestone };
       notes.push(`${tr("{n}일 연속 학습 달성!", { n: st.milestone })} +${COINS.streakMilestone} 🐟`);
     }
+    if (lesson.kind === "exam" && firstPass && unitSkip(s, lesson.unitId)) notes.push(tr("이 단원을 건너뛰었어요. 레슨은 언제든 다시 볼 수 있어요."));
     s = settleQuests(s, now, events, notes);
   }
   const ach = unlockAchievements(s, now, events);
@@ -434,43 +443,67 @@ export function equipItem(s: ProgressState, itemId: string | null, slot: keyof P
   return { ...s, inventory: { ...s.inventory, equipped: { ...s.inventory.equipped, [slot]: itemId } } };
 }
 
-// ── Course unlocking ──────────────────────────────────────────────────────
-/** A unit is open when it is the first unit of a level or the previous unit's lessons are all passed. */
-export function isUnitUnlocked(s: ProgressState, unitId: string): boolean {
-  if (extraCourseByUnit[unitId]) return true;
-  for (const c of courses) {
-    const i = c.units.findIndex((u) => u.id === unitId);
-    if (i < 0) continue;
-    if (i === 0) return true;
-    // Learners placed at a level may open any unit up to the first unfinished authored one.
-    for (let j = 0; j < i; j++) {
-      const u = c.units[j];
-      if (u.lessonIds.length === 0) continue;
-      if (!u.lessonIds.every((id) => s.lessons[id]?.passed)) return false;
-    }
-    return true;
-  }
-  return false;
+// ── Course unlocking and skipping ─────────────────────────────────────────
+const unitOrder: Record<string, number> = Object.fromEntries(courses.flatMap((c) => c.units).map((u, i) => [u.id, i]));
+
+/** How a unit was skipped, or null when it was not (or all its lessons are passed anyway). */
+export function unitSkip(s: ProgressState, unitId: string): "test" | "placement" | null {
+  const unit = unitById[unitId];
+  if (!unit || !(unitId in unitOrder) || unit.lessonIds.every((id) => s.lessons[id]?.passed)) return null;
+  if (unit.lessonIds.some((id) => lessonById[id].kind === "exam" && s.lessons[id]?.passed)) return "test";
+  return s.placement && unitOrder[unitId] < (unitOrder[s.placement.unitId] ?? 0) ? "placement" : null;
 }
 
-/** Lessons inside a unit unlock in order. */
+/** A unit is done when every lesson is passed, or when it was skipped. */
+export function isUnitDone(s: ProgressState, unitId: string): boolean {
+  return unitById[unitId].lessonIds.every((id) => s.lessons[id]?.passed) || unitSkip(s, unitId) !== null;
+}
+
+/** A unit is open when it is the first of its level, or once it or the unit before it is done. */
+export function isUnitUnlocked(s: ProgressState, unitId: string): boolean {
+  if (extraCourseByUnit[unitId]) return true;
+  const units = courses.find((c) => c.units.some((u) => u.id === unitId))?.units;
+  if (!units) return false;
+  const i = units.findIndex((u) => u.id === unitId);
+  return i === 0 || isUnitDone(s, unitId) || isUnitDone(s, units[i - 1].id);
+}
+
+/** Lessons inside a unit unlock in order. Its exam is always open: passing it early skips the unit. */
 export function isLessonUnlocked(s: ProgressState, lessonId: string): boolean {
   const lesson = lessonById[lessonId];
   if (!lesson) return false;
   // Extra courses are open from the start: learners pick the test part or situation they need.
   if (extraCourseByUnit[lesson.unitId]) return true;
+  if (lesson.kind === "exam" || isUnitDone(s, lesson.unitId)) return true;
   if (!isUnitUnlocked(s, lesson.unitId)) return false;
-  const ids = courses.flatMap((c) => c.units).find((u) => u.id === lesson.unitId)!.lessonIds;
+  const ids = unitById[lesson.unitId].lessonIds;
   const idx = ids.indexOf(lessonId);
   return idx === 0 || !!s.lessons[ids[idx - 1]]?.passed;
 }
 
-/** Next lesson to continue: first unlocked, unpassed lesson at the learner's level (or any). */
+/** Whether this exam would be taken to skip its unit, before the unit's lessons are finished. */
+export function isSkipTest(s: ProgressState, lesson: Lesson): boolean {
+  return lesson.kind === "exam" && !extraCourseByUnit[lesson.unitId] && !s.lessons[lesson.id]?.passed
+    && unitById[lesson.unitId].lessonIds.some((id) => id !== lesson.id && !s.lessons[id]?.passed);
+}
+
+/** Start from the unit the level test found; everything before it counts as known. */
+export function applyPlacement(s: ProgressState, unitId: string, now = Date.now()): ProgressState {
+  return { ...s, placement: { unitId, at: now }, profile: { ...s.profile, cefr: unitById[unitId].level } };
+}
+
+/** Pick a level by hand. Going below the level test result clears it, so those units are studied again. */
+export function chooseLevel(s: ProgressState, cefr: CEFR): ProgressState {
+  const below = s.placement && LEVELS.indexOf(cefr) < LEVELS.indexOf(unitById[s.placement.unitId]?.level ?? "A1");
+  return { ...s, placement: below ? null : s.placement, profile: { ...s.profile, cefr } };
+}
+
+/** Next lesson to continue: first unlocked, unpassed lesson of an unfinished unit at the learner's level (or any). */
 export function nextLesson(s: ProgressState): Lesson | null {
   const order = [s.profile.cefr, ...courses.map((c) => c.level).filter((l) => l !== s.profile.cefr)];
   for (const level of order) {
     const c = courses.find((x) => x.level === level)!;
-    for (const u of c.units) for (const id of u.lessonIds) if (!s.lessons[id]?.passed && isLessonUnlocked(s, id)) return lessonById[id];
+    for (const u of c.units) if (!isUnitDone(s, u.id)) for (const id of u.lessonIds) if (!s.lessons[id]?.passed && isLessonUnlocked(s, id)) return lessonById[id];
   }
   return null;
 }

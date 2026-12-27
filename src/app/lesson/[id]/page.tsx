@@ -1,13 +1,14 @@
 "use client";
 
 import { useParams, useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useCallback, useState } from "react";
+import { Suspense, useCallback, useMemo, useState } from "react";
 import { ArrowLeft, Heart, Lock } from "lucide-react";
 import { extraCourseByUnit, lessonById, unitById } from "@/content/courses";
 import { grammarById } from "@/content/grammar";
 import { pronunciationById } from "@/content/pronunciation";
 import { vocabById } from "@/content/vocabulary";
-import { completeLesson, isLessonUnlocked } from "@/lib/progress";
+import { completeLesson, isLessonUnlocked, isSkipTest } from "@/lib/progress";
+import { skipTestExercises } from "@/lib/practice";
 import { currentHearts } from "@/lib/gamification";
 import { useStore } from "@/lib/store";
 import { Button, ButtonLink, Empty, Spinner } from "@/components/ui";
@@ -28,8 +29,16 @@ function LessonInner() {
   const [phase, setPhase] = useState<"teach" | "practice">(hasTeaching ? "teach" : "practice");
   const [run, setRun] = useState(0);
 
-  // Unit exams always use hearts; normal lessons only in challenge mode.
-  const useHearts = lesson?.kind === "exam" || state.profile.challengeMode;
+  // An exam taken early to skip its unit. Decided once per run: finishing the exam changes the answer.
+  const { skipTest, items } = useMemo(() => {
+    const s = getState();
+    const early = ready && !!lesson && isSkipTest(s, lesson);
+    const exercises = early ? skipTestExercises(s, lesson) : lesson?.exercises ?? [];
+    return { skipTest: early, items: exercises.map((ex): SessionItem => ({ ex })) };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, lesson, run]);
+  // Unit exams use hearts, except when trying to skip a unit; normal lessons only in challenge mode.
+  const useHearts = !skipTest && (lesson?.kind === "exam" || state.profile.challengeMode);
   const finish = useCallback(
     (t: { correct: number; total: number }) => {
       const r = completeLesson(getState(), lesson, t);
@@ -103,11 +112,10 @@ function LessonInner() {
   if (!unlocked) {
     return <Empty icon="BookOpen" doodle="sitting" title={tr("아직 잠긴 레슨이에요")} body={tr("같은 단원의 앞 레슨을 먼저 통과해 주세요.")} action={<ButtonLink href="/" className="mt-3">{tr("학습으로 돌아가기")}</ButtonLink>} />;
   }
-  if (lesson.kind === "exam" && currentHearts(state.hearts).count === 0) {
+  if (lesson.kind === "exam" && useHearts && currentHearts(state.hearts).count === 0) {
     return <Empty icon="BookOpen" doodle="laying" title={tr("하트가 없어요")} body={tr("단원 시험에는 하트가 필요해요. 복습을 하면 하트 1개를 얻고, 30분마다 1개씩 회복됩니다.")} action={<ButtonLink href="/session/review" className="mt-3">{tr("복습하고 하트 얻기")}</ButtonLink>} />;
   }
 
-  const items: SessionItem[] = lesson.exercises.map((ex) => ({ ex }));
   return (
     <Session
       key={run}

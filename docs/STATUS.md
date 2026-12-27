@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-27 (accounts, sync, leagues and friends live)
+Last updated: 2026-12-27 (level test and unit skipping)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -26,6 +26,9 @@ Last updated: 2026-12-27 (accounts, sync, leagues and friends live)
 | Profile & stats | level, XP, streak, lessons, words, accuracy, study time, 7-day XP chart, weekly report vs last week, accuracy per skill, achievements, settings (theme, level, goal, challenge mode, private ranking, reminders) | browser run |
 | Persistence | guest progress survives reloads (localStorage) | browser run |
 | Accounts, cloud sync, leagues, friends (live 2026-12-27) | Email + password sign-up, guest progress kept at sign-in, progress combined across devices by three-way merge (`src/lib/merge.ts`), weekly league, friend codes. Supabase project `fluentpath` (`cazfgttimtkrxzgbcust`, Seoul, free plan) | sign-up, sync, offline changes, league, friends and account switching run in browsers against the online database; promotion, access rules and lost replies tested on a local copy of the server |
+| Level test | Adaptive, 10–22 grammar and vocabulary questions (`src/lib/placement.ts`), hand-picked from the unit exams (`src/content/placement.ts`). Places to the nearest group of four units and counts everything before as skipped. Offered in onboarding, on the Learn page until taken, and in Profile. Choosing a lower level by hand clears the result | unit tests, including simulated learners who guess and slip; browser run |
+| Skipping a unit | Every unit exam is open from the start. Passing it early (75%, no hearts used) marks the unit as skipped and opens the next one; its lessons stay available and are not counted as studied. Retries draw new questions from the unit's lessons | unit tests + browser run |
+| Skips and sync | `placement` in the progress state and the exam's lesson record; the merge keeps the newer test, and a guest's result carries into an account | unit tests |
 | Database | full schema with RLS, triggers, league settle / league board / friends RPCs, seed of all content | ran against a local Postgres (PGlite) |
 | Build | `next build` passes, TypeScript strict, 28 tests pass, no console errors across pages | |
 | Published link | `npm run build:artifact` builds a single-page version (hash routes, same code, `artifact/`) that runs as a claude.ai artifact. Progress is saved in the browser. AI tutor, sign-in, leagues and microphone input are unavailable there; speaking exercises fall back to typing | every page opened headlessly in the built version, plus a headless play-through of all 200 patch lessons in order: 200/200 passed, 0 correct answers rejected, no console errors. Second batch: website build, A1 + A2 U1–U7 (230 lessons) and A2 U8–U16 (94 lessons) played through, 0 rejected, no console errors |
@@ -41,7 +44,6 @@ Last updated: 2026-12-27 (accounts, sync, leagues and friends live)
    - Batch 1 (2026-12-18): A1 U1 l5–l9, A1 U2 l4–l6, l8 → 26/1,028.
    - First patch (2026-12-18, Jian asked for 200): A1 U3–U16 and A2 U1–U4 → 206/1,028 (200 in the patch + the B1 U4 sample).
    - Second batch (2026-12-18, "continue"): A2 U5–U16, 124 lessons → 330/1,028. Website build (`npm run build:web`) and installable PWA added at the same time.
-4. Placement test to set the starting level automatically.
-5. Offline support (service worker) for the PWA.
-6. Push notifications for streak reminders when the app is closed (currently only while the app is open, after 8 p.m.).
-7. Audio: optional neural TTS voices instead of the browser voice.
+4. Offline support (service worker) for the PWA.
+5. Push notifications for streak reminders when the app is closed (currently only while the app is open, after 8 p.m.).
+6. Audio: optional neural TTS voices instead of the browser voice.

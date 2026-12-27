@@ -14,6 +14,7 @@ import Leaderboard from "@/app/leaderboard/page";
 import Notebook from "@/app/notebook/page";
 import Pronunciation from "@/app/pronunciation/page";
 import Tutor from "@/app/tutor/page";
+import Placement from "@/app/placement/page";
 import Login from "@/app/login/page";
 import LessonPage from "@/app/lesson/[id]/page";
 import SessionPage from "@/app/session/[kind]/page";
@@ -29,6 +30,7 @@ const PAGES: Record<string, ComponentType> = {
   "/pronunciation": Pronunciation,
   "/tutor": Tutor,
   "/login": Login,
+  "/placement": Placement,
 };
 
 function Routes() {

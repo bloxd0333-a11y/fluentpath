@@ -4,7 +4,8 @@
 //   remote = the account now
 // Counters add up what both sides earned since `base`; records keep the newest version.
 
-import { initialState, type DailyCounters, type ProgressState } from "./progress";
+import { unitById } from "@/content/courses";
+import { initialState, type DailyCounters, type Placement, type ProgressState } from "./progress";
 
 type Dict<T> = Record<string, T>;
 
@@ -63,6 +64,18 @@ function mergeDaily(base: DailyCounters | null, l: DailyCounters, r: DailyCounte
   };
 }
 
+/** Level test results: the side that changed it wins, and the later test if both did. */
+function mergePlacement(base: ProgressState | null, l: Placement | null, r: Placement | null): Placement | null {
+  if (base) {
+    if (same(l, base.placement)) return r;
+    if (same(r, base.placement)) return l;
+    return (l?.at ?? 0) > (r?.at ?? 0) ? l : r;
+  }
+  // First sign-in on this device: keep the further one, so the account never loses skipped units.
+  const rank = (p: Placement | null) => (p && unitById[p.unitId] ? `${unitById[p.unitId].level}-${String(unitById[p.unitId].index).padStart(2, "0")}` : "");
+  return rank(l) > rank(r) ? l : r;
+}
+
 export function mergeStates(base: ProgressState | null, local: ProgressState, remote: ProgressState): ProgressState {
   if (base && same(base, local)) return remote;
   if (base && same(base, remote)) return local;
@@ -86,9 +99,17 @@ export function mergeStates(base: ProgressState | null, local: ProgressState, re
   const profile = base ? changedFields(base.profile, local.profile, remote.profile) : { ...remote.profile, uiLang: remote.profile.uiLang ?? local.profile.uiLang };
   const equipped = base ? changedFields(base.inventory.equipped, local.inventory.equipped, remote.inventory.equipped) : remote.inventory.equipped;
 
+  const placement = mergePlacement(base, local.placement, remote.placement);
+  // A guest's level test counts when they sign in, along with the level it found.
+  // If both devices took one, the level follows the test that won.
+  const placedHere = !!placement && !same(placement, remote.placement);
+  const placedThere = !!placement && !!base && same(placement, remote.placement) && !same(placement, base.placement) && !same(local.placement, base.placement);
+  const cefr = placedHere ? local.profile.cefr : placedThere ? remote.profile.cefr : profile.cefr;
+
   return {
     ...remote,
-    profile,
+    placement,
+    profile: { ...profile, cefr },
     xp: add(b.xp, local.xp, remote.xp),
     coins: add(b.coins, local.coins, remote.coins),
     hearts: base && !same(local.hearts, base.hearts) ? local.hearts : remote.hearts,

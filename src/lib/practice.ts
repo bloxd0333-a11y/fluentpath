@@ -1,5 +1,5 @@
-import type { Exercise, VocabEntry } from "@/content/types";
-import { lessons } from "@/content/courses";
+import type { Exercise, Lesson, VocabEntry } from "@/content/types";
+import { lessonById, lessons, unitById } from "@/content/courses";
 import { vocabById, vocabulary } from "@/content/vocabulary";
 import { dueItems } from "./srs";
 import { weakestTags, type ProgressState } from "./progress";
@@ -97,4 +97,25 @@ export function buildPractice(kind: PracticeKind, s: ProgressState, now = Date.n
   // free: a mixed set from lessons already passed, no hearts
   const pool = lessons.filter((l) => s.lessons[l.id]?.passed && l.kind !== "exam").flatMap((l) => l.exercises);
   return pool.sort((a, b) => h(a.id + s.daily.day + s.xp) - h(b.id + s.daily.day + s.xp)).slice(0, 10).map((ex) => ({ ex, lessonId: lessonOfExercise[ex.id] }));
+}
+
+/**
+ * Questions for a unit's exam taken early to skip the unit. The first try is the exam itself;
+ * later tries draw new questions from the unit's lessons, because the answers have been shown.
+ */
+export function skipTestExercises(s: ProgressState, exam: Lesson): Exercise[] {
+  const tries = s.lessons[exam.id]?.attempts ?? 0;
+  if (tries === 0) return exam.exercises;
+  const pools = unitById[exam.unitId].lessonIds
+    .filter((id) => id !== exam.id)
+    .map((id) => lessonById[id].exercises.filter((e) => e.type !== "speak" && e.type !== "write").sort((a, b) => h(a.id) - h(b.id)))
+    .filter((p) => p.length > 0);
+  // One question per lesson in turn, so every topic of the unit is covered; each try moves on in every pool.
+  const out: Exercise[] = [];
+  for (let round = 0; out.length < exam.exercises.length && round < 10; round++)
+    for (const p of pools) {
+      const ex = p[(tries - 1 + round) % p.length];
+      if (out.length < exam.exercises.length && !out.includes(ex)) out.push(ex);
+    }
+  return out;
 }

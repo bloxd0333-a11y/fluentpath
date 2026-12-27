@@ -103,7 +103,7 @@ export function StatsBar({ compact = false }: { compact?: boolean }) {
 export function AppShell({ children }: { children: ReactNode }) {
   const path = usePathname();
   const { ready, state } = useStore();
-  const focus = path.startsWith("/lesson") || path.startsWith("/session");
+  const focus = path.startsWith("/lesson") || path.startsWith("/session") || path === "/placement";
   const active = (href: string) => (href === "/" ? path === "/" || path.startsWith("/courses") : path.startsWith(href));
 
   if (focus) {

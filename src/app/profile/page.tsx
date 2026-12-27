@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { LogIn, LogOut, Pencil, Snowflake } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { ACHIEVEMENTS, shopItemById } from "@/lib/catalog";
-import { achievementStats, weakestTags } from "@/lib/progress";
+import { achievementStats, chooseLevel, weakestTags } from "@/lib/progress";
 import { dayKey, levelFromXp, displayStreak } from "@/lib/gamification";
 import { isMastered } from "@/lib/srs";
 import { skillOfTag, tagLabel, lessonForTag } from "@/lib/tags";
@@ -158,10 +158,11 @@ export default function ProfilePage() {
             </label>
             <label className="flex items-center justify-between gap-3 font-bold">
               {tr("현재 레벨")}
-              <select value={state.profile.cefr} onChange={(e) => setProfile({ cefr: e.target.value as CEFR })} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] px-2 py-1">
+              <select value={state.profile.cefr} onChange={(e) => update((s) => chooseLevel(s, e.target.value as CEFR))} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] px-2 py-1">
                 {courses.map((c) => <option key={c.level} value={c.level}>{c.level} {pick(c.nameKo, c.name)}</option>)}
               </select>
             </label>
+            <Link href="/placement" className="font-bold text-[var(--accent-ink)] underline">{tr("레벨 테스트 보기")}</Link>
             <label className="flex items-center justify-between gap-3 font-bold">
               {tr("하루 목표")}
               <select value={state.profile.dailyGoalXp} onChange={(e) => setProfile({ dailyGoalXp: Number(e.target.value) })} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] px-2 py-1">
