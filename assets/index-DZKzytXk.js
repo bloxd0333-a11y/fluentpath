@@ -717,14 +717,9549 @@ W: Pretty well. The home page is done, but we're still testing the payment page.
 Leo: In a client call till 4:30, sorry. After that?
 Nina: 4:45 works. I'll send you the draft now so you can take a look first.
 Leo: Perfect. Talk soon.`,`What will Leo probably do before 4:45?`,[[`Read the draft`,`Nina가 먼저 보라고 초안을 보냅니다.`],[`Write the ad`,`초안은 이미 있습니다.`],[`Cancel the client call`,`통화는 4시 30분까지 합니다.`]],N(`so you can take a look first가 할 일입니다.`,`so (that) you can… = ~할 수 있도록`,`Need처럼 주어 I가 빠지는 것이 메신저 말투입니다.`,`Need a hand?`,`도와줄까요?`)),l_(`Write one chat message to your team. You are working from home today, and you will join the 2 p.m. meeting online.`,`재택과 회의 참석 방법을 알리세요.`,12,[[`\\b(home|remotely|wfh)\\b`,`재택`],[`\\b(meeting|2|two)\\b`,`회의`],[`\\b(online|video|zoom|link|remotely|call)\\b`,`참석 방법`]],`Hi everyone, just a heads-up: I'm working from home today. I'll join the 2 p.m. meeting online. Could someone share the link? Thanks!`,N(`한 메시지에 모든 정보가 담겼습니다.`,`Just a heads-up: …`,`느낌표 하나는 친근함을, 셋은 부담을 줍니다.`,`I'll join online.`,`온라인으로 참석할게요.`))])]),u_(`B2`,`Job interviews`,`영어 면접`,`자기소개부터 역질문까지 면접의 핵심 질문에 답합니다.`,[I(`speaking`,`Tell me about yourself`,`자기소개와 지원 동기`,`현재, 과거, 미래의 틀로 자기소개를 만듭니다.`,F([[`1분 틀: 현재 → 과거 → 미래`,`지금 하는 일(I'm currently…) → 쌓은 경험(Before that, …) → 지원한 이유(That's why I'm excited about…). 가족이나 취미 이야기는 하지 않습니다.`],[`지원 동기는 회사 이야기로`,`Because it's a famous company 대신 회사가 하는 일 가운데 하나를 구체적으로 말하고 내 경험과 이으세요.`]],[[`I'm currently working as a sales manager.`,`현재 영업 관리자로 일하고 있습니다.`],[`I have five years of experience in marketing.`,`마케팅에서 5년의 경력이 있습니다.`],[`I was responsible for managing a team of four.`,`네 명으로 된 팀 관리를 맡았습니다.`],[`I'm looking for a new challenge.`,`새로운 도전을 찾고 있습니다.`],[`That's why I'm excited about this position.`,`그래서 이 자리에 큰 기대를 갖고 있습니다.`]]),[P(`'Tell me about yourself.' Which answer fits an interview?`,[[`I'm currently a designer at a small startup, where I lead our mobile app projects.`,`현재 하는 일과 역할을 바로 말합니다.`],[`I was born in Daegu in a family of four.`,`면접관이 알고 싶은 내용이 아닙니다.`],[`What do you want to know?`,`준비가 안 된 것처럼 보입니다.`]],N(`일과 관련된 이야기로 시작하세요.`,`I'm currently…, where I…`,`1분이 넘지 않게 연습하세요.`,`I currently work at a bank.`,`현재 은행에서 일합니다.`)),n_(`I have five years experiences in marketing.`,[`I have five years of experience in marketing`,`I have five years' experience in marketing`],N(`경력의 experience는 셀 수 없습니다.`,`숫자 years of experience in…`,`experiences는 '여러 가지 체험'입니다.`,`I have a lot of experience with children.`,`아이들을 다룬 경험이 많습니다.`)),Eg(`I was responsible ___ training new staff. (전치사)`,[`for`],N(`be responsible for + -ing입니다.`,`be responsible for`,`이력서에는 Trained new staff처럼 동사로 시작하세요.`,`I'm responsible for the budget.`,`저는 예산을 맡고 있습니다.`),{to:`responsible to + 사람은 '~에게 보고하는'입니다.`}),s_(`Thanks for coming in today. So, tell me about yourself.`,`현재 → 과거 → 미래(지원 이유)를 말하세요.`,[[`\\b(currently|now|i work|i'm a|i am a|student|graduat\\w+)\\b`,`현재`],[`\\b(before|previously|worked|years|experience|was|studied)\\b`,`과거 경험`],[`\\b(excited|looking for|that's why|interested|would like|position|role)\\b`,`지원 이유`]],N(`세 부분이 한 줄기로 이어집니다.`,`I'm currently… Before that… That's why…`,`숫자 하나를 넣으면 기억에 남습니다.`,`I'm currently a marketing assistant at a food company, where I manage our social media. Before that, I worked in customer service for two years. I love understanding customers, and that's why I'm excited about this role.`,`현재 식품 회사 마케팅 보조로 SNS를 관리하고 있습니다. 그 전에는 2년간 고객 서비스에서 일했습니다. 고객을 이해하는 일을 좋아해서 이 자리에 큰 기대를 갖고 있습니다.`)),t_(`저는 새로운 도전을 찾고 있습니다.`,[`I'm looking for a new challenge`,`I am looking for a new challenge`,`I'm looking for new challenges`,`I am looking for new challenges`],N(`이직 이유를 긍정적으로 말하는 표준 표현입니다.`,`look for a new challenge`,`전 직장 험담은 절대 하지 마세요.`,`I'm ready for a new challenge.`,`새로운 도전을 할 준비가 됐습니다.`))]),I(`speaking`,`Strengths and weaknesses`,`강점과 약점`,`증거가 있는 강점과 개선 중인 약점을 말합니다.`,F([[`강점 = 단어 + 증거`,`I'm organized로 끝내지 말고 For example, I created a checklist that cut our mistakes in half처럼 결과를 붙이세요.`],[`약점 = 사실 + 노력`,`I'm a perfectionist는 너무 흔합니다. 실제 약점 하나와 그것을 고치려고 지금 하는 일을 말하세요. 그 일의 핵심 능력은 약점으로 고르지 마세요.`]],[[`One of my strengths is attention to detail.`,`제 강점 중 하나는 꼼꼼함입니다.`],[`I work well under pressure.`,`저는 압박 속에서도 일을 잘합니다.`],[`I used to struggle with public speaking.`,`예전에는 발표를 어려워했습니다.`],[`I've been working on it by taking a class.`,`수업을 들으며 고쳐 가고 있습니다.`],[`I'm a quick learner.`,`저는 빨리 배웁니다.`]]),[P(`Which is the strongest answer about a strength?`,[[`I'm organized. Last year I created a schedule that helped us finish two weeks early.`,`강점을 결과로 증명했습니다.`],[`I'm organized, kind, smart, and fast.`,`증거 없이 나열했습니다.`],[`I don't know, you should ask my friends.`,`준비 부족으로 보입니다.`]],N(`강점은 하나만 골라 증거를 대세요.`,`강점 + For example + 결과`,`숫자가 있으면 가장 좋습니다.`,`I finished it two weeks early.`,`2주 일찍 끝냈습니다.`)),n_(`One of my strength is that I learn quickly.`,[`One of my strengths is that I learn quickly`],N(`one of 뒤에는 복수명사가 옵니다.`,`one of my + 복수명사 + 단수 동사`,`면접 답변에서 가장 흔한 문법 실수입니다.`,`One of my goals is to lead a team.`,`제 목표 중 하나는 팀을 이끄는 것입니다.`)),Eg(`I used to struggle ___ public speaking. (전치사)`,[`with`],N(`struggle with는 '~을 어려워하다'입니다.`,`struggle with + 명사`,`used to가 '지금은 나아졌다'는 뜻을 더합니다.`,`Many people struggle with it.`,`많은 사람이 그걸 어려워해요.`),{in:`struggle에는 with를 씁니다.`}),s_(`What is your biggest weakness?`,`약점과 지금 하는 노력을 말하세요.`,[[`\\b(struggle\\w*|difficult|hard|nervous|weakness|used to|sometimes|tend to)\\b`,`약점`],[`\\b(so|now|working on|improv\\w+|started|learning|taking|practi\\w+|to fix)\\b`,`노력`]],N(`약점을 인정하고 개선 과정을 보여 줬습니다.`,`I used to… So I started…`,`마지막은 나아진 결과로 끝내세요.`,`I used to get nervous when I spoke in front of people. So last year I joined a speaking club, and now I give a short presentation every month.`,`예전에는 사람들 앞에서 말할 때 긴장했습니다. 그래서 작년에 말하기 모임에 들어갔고, 지금은 매달 짧은 발표를 합니다.`)),o_(`I work well under pressure.`,N(`under pressure는 '압박을 받는 상황에서'입니다.`,`work well under pressure`,`바로 뒤에 예를 하나 준비하세요.`,`I stay calm under pressure.`,`저는 압박 속에서도 침착합니다.`))]),I(`speaking`,`Tell me about a time when…`,`경험을 묻는 질문`,`STAR 구조로 문제 해결 경험을 말합니다.`,F([[`STAR`,`Situation(상황) → Task(내 역할) → Action(내가 한 일) → Result(결과). 상황은 짧게, 행동은 길게, 결과는 숫자로 말합니다.`],[`we가 아니라 I`,`팀의 성과라도 면접관은 '당신이' 무엇을 했는지 듣고 싶어 합니다. I suggested, I called, I created처럼 행동 동사를 쓰세요.`],[`이야기 세 개로 돌려쓰기`,`갈등 해결, 실수, 성취 이야기 세 개를 준비하면 대부분의 질문에 맞출 수 있습니다.`]],[[`Two years ago, our team was losing customers.`,`2년 전 저희 팀은 고객을 잃고 있었습니다.`],[`My job was to find out why.`,`제 일은 그 이유를 알아내는 것이었습니다.`],[`So I called fifty customers myself.`,`그래서 직접 고객 50명에게 전화했습니다.`],[`As a result, complaints dropped by 30 percent.`,`그 결과 불만이 30% 줄었습니다.`],[`What I learned was the value of listening.`,`제가 배운 것은 경청의 가치입니다.`]]),[P(`Which sentence is the 'Action' in a STAR answer?`,[[`I called fifty customers and asked why they left.`,`내가 한 구체적인 행동입니다.`],[`Our sales were falling.`,`상황(Situation)입니다.`],[`Sales rose by ten percent.`,`결과(Result)입니다.`]],N(`Action은 I + 행동 동사입니다.`,`S 상황 · T 역할 · A 행동 · R 결과`,`네 부분에 각각 한두 문장을 배정하세요.`,`I created a new schedule.`,`제가 새 일정표를 만들었습니다.`)),e_(`그 결과 불만이 30퍼센트 줄었습니다.`,`As a result, / complaints dropped / by 30 percent`,N(`결과에 숫자를 넣으면 설득력이 생깁니다.`,`drop by + 숫자`,`숫자가 없으면 상사나 고객의 반응을 말하세요.`,`Costs fell by ten percent.`,`비용이 10% 줄었습니다.`)),n_(`We solved the problem, and the customer was satisfying.`,[`We solved the problem, and the customer was satisfied`,`I solved the problem, and the customer was satisfied`],N(`감정을 느끼는 사람은 -ed입니다.`,`satisfied(만족한) / satisfying(만족스럽게 하는)`,`bored/boring, excited/exciting도 같은 규칙입니다.`,`The client was very satisfied.`,`고객이 매우 만족했습니다.`)),i_(`Last year, two people on my team weren't speaking to each other, and it was slowing us down. I was the team leader, so I met with each of them separately and then brought them together. We agreed on clearer roles. After that, we finished the project on time.`,`이 답변에서 말하는 사람이 한 행동은?`,[`두 사람을 따로 만난 뒤 함께 모았다`,`한 명을 다른 팀으로 보냈다`,`상사에게 보고했다`,`프로젝트를 혼자 끝냈다`],N(`met with each… then brought them together가 Action입니다.`,`갈등 질문의 모범 구조`,`누구의 잘못인지는 말하지 않은 점을 배우세요.`,`We agreed on clearer roles.`,`더 분명한 역할에 합의했습니다.`)),s_(`Tell me about a time when you solved a difficult problem at work or at school.`,`상황, 행동(I + 과거동사), 결과를 말하세요.`,[[`\\b(was|were|had)\\b`,`상황`],[`\\bi (\\w+ly )?(\\w+ed|made|found|wrote|spoke|met|took|built|went|sent|set|told|got|gave|began)\\b`,`내 행동`],[`\\b(as a result|in the end|finally|so we|after that|percent|on time|succe\\w+)\\b`,`결과`]],N(`상황, 행동, 결과가 분명합니다.`,`S → T → A → R`,`1분 30초 안에 말할 수 있게 다듬으세요.`,`In college, our group project was behind schedule because nobody knew who was doing what. I created a shared task list and checked it with everyone every morning. As a result, we finished two days early.`,`대학 때 누가 무엇을 하는지 몰라 조별 과제가 늦어지고 있었습니다. 제가 공유 할 일 목록을 만들어 매일 아침 확인했고, 그 결과 이틀 일찍 끝냈습니다.`))]),I(`speaking`,`Your questions and follow-up`,`역질문과 마무리`,`좋은 질문을 하고, 연봉을 말하고, 감사 메일을 씁니다.`,F([[`Do you have any questions for us?`,`No라고 답하면 관심이 없어 보입니다. What does a typical day look like? / How do you measure success in this role? 같은 질문을 두세 개 준비하세요.`],[`연봉 질문`,`바로 숫자를 말하기 어렵다면 Could you share the range for this position?이라고 되물어도 됩니다.`],[`24시간 안에 감사 메일`,`면접에서 나눈 이야기 하나를 언급하고 다시 한번 관심을 보이세요. 네 문장이면 충분합니다.`]],[[`What does a typical day look like?`,`보통 하루는 어떻게 되나요?`],[`How would you describe the team?`,`팀은 어떤 분위기인가요?`],[`What are the next steps?`,`다음 절차는 무엇인가요?`],[`Could you share the salary range?`,`연봉 범위를 알려 주실 수 있나요?`],[`Thank you for your time today.`,`오늘 시간 내 주셔서 감사합니다.`]]),[P(`The interviewer asks, 'Do you have any questions for us?' What is the best reply?`,[[`Yes. What would you want me to achieve in the first three months?`,`일에 대한 관심과 의지가 보입니다.`],[`No, not really.`,`관심이 없어 보입니다.`],[`What does your company do?`,`조사를 안 했다는 뜻이 됩니다.`]],N(`일을 이미 시작한 것처럼 묻는 질문이 강합니다.`,`역질문 2~3개 준비`,`홈페이지에 있는 내용은 묻지 마세요.`,`What do you enjoy about working here?`,`여기서 일하는 것의 어떤 점이 좋으세요?`)),n_(`What does a typical day looks like?`,[`What does a typical day look like`],N(`does가 있으면 동사는 원형입니다.`,`does + 주어 + 동사원형`,`like를 빼면 뜻이 통하지 않습니다.`,`What does the team look like?`,`팀은 어떻게 구성되어 있나요?`)),s_(`Do you have any questions for me?`,`일이나 팀에 대한 질문을 하나 이상 하세요.`,[[`\\b(what|how|who|could you|when|which)\\b`,`질문`],[`\\b(team|role|day|position|company|success|project\\w*|steps|training|job)\\b`,`일 관련 주제`]],N(`일과 팀에 대한 관심을 보여 줬습니다.`,`Yes, I do. What…? How…?`,`답을 들은 뒤 짧게 반응하는 것도 잊지 마세요.`,`Yes, I do. How would you describe the team I'd be working with? And what are the next steps in the process?`,`네, 있습니다. 함께 일할 팀은 어떤 분위기인가요? 그리고 다음 절차는 무엇인가요?`)),Eg(`Could you share the salary ___ for this position? (범위)`,[`range`],N(`salary range는 '연봉 범위'입니다.`,`salary range`,`내 희망을 말할 때는 I'm looking for something around…입니다.`,`The range is quite wide.`,`범위가 꽤 넓어요.`)),l_(`Write a thank-you e-mail to Ms. Park after your interview today.`,`감사, 면접에서 나눈 내용, 관심을 쓰세요.`,35,[[`\\b(thank|thanks)\\b`,`감사`],[`\\b(learn\\w*|hear\\w*|discuss\\w*|talk\\w*|enjoyed|team|project)\\b`,`면접 내용`],[`\\b(excited|interested|look forward|looking forward|hope|enthusiastic)\\b`,`관심`]],`Dear Ms. Park, Thank you for taking the time to meet with me today. I really enjoyed learning about your team's plans for the new app. Our conversation made me even more excited about the position. Please let me know if you need any more information. I look forward to hearing from you. Best regards, Hana Kim`,N(`감사 → 구체적 내용 → 관심 → 마무리입니다.`,`Thank you for… I enjoyed learning about…`,`구체적인 내용 하나가 복사한 메일과의 차이입니다.`,`I enjoyed learning about your team.`,`팀에 대해 알게 되어 즐거웠습니다.`))])])]),__,y_],E_=T_.map(e=>e.course),e1=T_.flatMap(e=>e.lessons),t1=Object.assign({},...[`
+@a1-u1-l4
+# 자기소개는 세 가지 정보로 충분합니다
+처음 만난 사람에게는 이름, 출신, 하는 일을 말하면 됩니다. 영어로는 세 문장 모두 be동사(am, is, are)로 만듭니다. My name is 뒤에는 이름, I'm from 뒤에는 나라나 도시, I'm a 뒤에는 직업이 옵니다.
+# from과 live in은 다른 정보입니다
+be from은 태어나거나 자란 곳, live in은 지금 사는 곳입니다. 소개를 듣거나 읽을 때 두 장소가 함께 나오면 어느 쪽을 묻는지 확인하세요. now(지금)가 있으면 보통 live in 쪽 정보입니다.
+# 친구를 소개할 때는 주어가 바뀝니다
+남자는 He is, 여자는 She is로 시작합니다. 직업 앞에는 a나 an을 꼭 붙입니다. 한국어에는 없는 말이라 빠뜨리기 쉽습니다. 모음 소리로 시작하는 직업(artist, engineer) 앞에는 an을 씁니다.
+# 소리는 줄여서 말합니다
+대화에서는 I am을 I'm, She is를 She's로 줄입니다. I'm from은 [아임 프럼]처럼 한 덩어리로 들립니다. from을 세게 읽지 말고 뒤의 나라 이름을 또렷하게 말하세요.
+- My name is Jiwon. | 제 이름은 지원이에요.
+- I'm from Incheon. | 저는 인천 출신이에요. | 출신
+- I live in Seoul now. | 지금은 서울에 살아요. | 현재 사는 곳
+- She is my best friend. | 그녀는 제 가장 친한 친구예요.
+- He is an engineer. | 그는 엔지니어예요. | 모음 소리 앞에는 an
+x I from Korea. | I'm from Korea. | from은 동사가 아니므로 be동사가 꼭 필요합니다.
+x She is nurse. | She is a nurse. | 직업 앞에는 a나 an을 붙입니다.
+
+@a1-u1-l7
+# 소개 글에서 찾을 정보
+사람을 소개하는 글에는 이름, 나이, 출신, 직업, 성격이 차례로 나옵니다. 각 정보에는 신호가 되는 표현이 있습니다. 숫자 + years old는 나이, from은 출신, a + 직업은 하는 일, is + 형용사는 성격이나 상태입니다.
+# 대명사가 누구인지 확인하기
+첫 문장에 이름이 나온 뒤에는 He, His로 이어집니다. He is는 그 사람 자신의 이야기이고, his mother is는 그 사람 어머니의 이야기입니다. 문장의 주어가 바뀌면 정보의 주인도 바뀝니다.
+# but은 반대되는 정보를 알려 줍니다
+A, but B는 'A이지만 B'입니다. 앞 내용만 듣고 짐작하는 것과 다른 정보가 뒤에 옵니다. 그래서 문제는 but 앞뒤를 자주 묻습니다. 두 부분을 따로 읽고 각각 누구의 이야기인지 구별하세요.
+# 부정문을 놓치지 마세요
+isn't는 is not의 줄임말로 '~이 아니다'입니다. 글자가 작아서 그냥 지나치면 뜻이 정반대가 됩니다. 형용사 앞에 not이나 n't가 있는지 꼭 보세요.
+- He is thirty years old. | 그는 서른 살이다. | 영어에서는 나이를 be동사로 말합니다.
+- She is from Italy, but her father is Korean. | 그녀는 이탈리아 출신이지만 아버지는 한국인이다.
+- He isn't quiet. | 그는 조용하지 않다.
+- She is a piano teacher. | 그녀는 피아노 선생님이다. | a + 과목 + teacher
+- on weekends | 주말마다
+x He has 22 years old. | He is 22 years old. | 나이는 have가 아니라 be동사로 말합니다.
+
+@a1-u1-l8
+# 줄임말은 짧게 붙어서 들립니다
+영어 대화에서는 거의 항상 줄임말을 씁니다. I'm [아임], she's [쉬즈], he's [히즈], they're [데어]처럼 한 음절로 들립니다. 받아쓸 때는 어포스트로피(')까지 적어야 합니다.
+# they're, their, there는 소리가 같습니다
+세 단어는 귀로 구별할 수 없고 문장으로 구별합니다. they're는 they are의 줄임말이라 뒤에 from, happy, students 같은 말이 옵니다. their는 '그들의'라서 바로 뒤에 명사가 오고, there는 '거기'입니다.
+# 평서문인지 질문인지 듣기
+Yes나 No로 대답하는 질문은 Are you, Is she처럼 be동사로 시작하고 끝이 올라갑니다. 평서문은 주어로 시작하고 끝이 내려갑니다. 첫 단어와 끝의 억양만 들어도 절반은 맞힐 수 있습니다.
+# 이름 철자 듣기
+영어로 이름을 말할 때는 뒤에 철자를 한 글자씩 불러 주는 일이 많습니다. A는 [에이], E는 [이], I는 [아이], R은 [알]입니다. 특히 A, E, I를 헷갈리기 쉬우니 알파벳 이름을 미리 소리 내어 읽어 보세요.
+# 질문에 대답하기
+Are you로 물으면 Yes, I am. 또는 No, I'm not.으로 답하고, 한 문장을 덧붙이면 대화가 이어집니다. Yes 뒤에는 줄여서 I'm이라고 끝내지 않습니다.
+- She's my friend. | 그녀는 제 친구예요.
+- They're students. | 그들은 학생이에요.
+- Are you from Seoul? | 서울 출신이세요?
+- How do you spell your name? | 이름 철자가 어떻게 되나요?
+- Yes, I am. I'm from Daegu. | 네, 그래요. 대구에서 왔어요.
+x Yes, I'm. | Yes, I am. | 짧은 대답의 끝에서는 줄임말을 쓰지 않습니다.
+
+@a1-u1-l9
+# 프로필의 순서
+이름 → 출신 → 하는 일이나 공부 → 나이 → 성격 순서로 쓰면 읽는 사람이 편합니다. 한 문장에는 정보를 한두 개만 넣으세요. 모든 문장에 주어와 be동사가 있는지 확인합니다.
+# be동사 뒤에 올 수 있는 말
+I'm 뒤에는 세 종류가 옵니다. 명사(I'm a student), 형용사(I'm friendly), from + 장소(I'm from Busan)입니다. 직업처럼 셀 수 있는 명사에는 a나 an을 붙이고, 형용사 앞에는 붙이지 않습니다.
+# a와 an은 철자가 아니라 소리로 고릅니다
+뒤 단어가 모음 소리로 시작하면 an입니다. university는 글자 u로 시작하지만 소리가 [유]라서 a university입니다. 반대로 honest는 h가 소리 나지 않아 an honest입니다.
+# 나이 쓰는 법
+I'm 25. 또는 I'm 25 years old. 둘 중 하나로 씁니다. years까지만 쓰고 old를 빼면 틀린 문장이 됩니다.
+# 마지막 점검
+문장의 첫 글자, 나 I, 이름과 도시 이름은 대문자로 씁니다. 문장 끝에는 마침표를 찍으세요.
+- I'm a nurse from Gwangju. | 저는 광주에서 온 간호사예요.
+- I'm twenty-three years old. | 저는 스물세 살이에요.
+- I'm friendly and a little shy. | 저는 친절하고 조금 수줍음이 많아요.
+- I'm an office worker. | 저는 회사원이에요.
+x I am kind and I student. | I am kind and I am a student. | and 뒤의 새 문장에도 동사가 필요합니다.
+x i'm from busan. | I'm from Busan. | I와 도시 이름은 대문자로 씁니다.
+
+@a1-u2-l4
+# 하루를 말할 때는 현재시제
+매일 되풀이하는 일은 현재시제로 말합니다. I, you, we, they 뒤에는 동사 그대로, he, she, it 뒤에는 -s를 붙입니다. go는 goes, have는 has가 됩니다.
+# 시간과 방법을 덧붙이기
+시각은 at seven, 하루의 때는 in the morning, in the evening, 교통수단은 by bus, by subway로 말합니다. usually, often, always 같은 빈도부사는 일반동사 앞에 둡니다.
+# 질문을 듣고 대답하기
+What time do you로 물으면 시각으로, What do you do로 물으면 하는 일로 답합니다. Do you로 시작하면 Yes, I do. 또는 No, I don't.로 먼저 답하고 한 문장을 덧붙입니다. 질문의 do를 대답에 그대로 넣지 않아도 됩니다.
+# 순서를 보여 주는 말
+여러 일을 이어 말할 때 First, Then, After that을 쓰면 훨씬 알아듣기 쉽습니다. 먼저 하는 일, 그다음 일, 마지막 일 순서로 세 문장만 만들어 보세요.
+# 발음
+get up은 t가 부드럽게 이어져 [게럽]처럼 들립니다. goes는 [고우즈]로, 끝을 '즈'에 가깝게 울리는 소리로 냅니다.
+- I wake up at six thirty. | 저는 6시 30분에 일어나요.
+- He goes to school by bus. | 그는 버스로 학교에 가요. | he 뒤에는 goes
+- I usually watch TV in the evening. | 저는 저녁에 보통 텔레비전을 봐요.
+- First, I have breakfast. | 먼저 아침을 먹어요.
+- After that, I go to work. | 그다음에 출근해요.
+x I go to work on bus. | I go to work by bus. | 교통수단은 by + 이름으로 말하고 a나 the를 넣지 않습니다.
+x She get up early. | She gets up early. | she 뒤의 동사에는 -s를 붙입니다.
+
+@a1-u2-l7
+# 일과를 쓴 글의 뼈대
+누가, 언제, 무엇을 하는지가 문장마다 하나씩 나옵니다. 시각은 at, 요일은 on, 하루의 때는 in이나 after work 같은 말로 표시됩니다. 읽으면서 시간 표현에 먼저 눈을 두면 답이 있는 문장을 빨리 찾을 수 있습니다.
+# 부정문 다음 문장이 중요합니다
+doesn't가 있으면 그 일을 하지 않는다는 뜻이고, 그러면 대신 무엇을 하는지가 바로 다음 문장에 나오는 경우가 많습니다. 두 문장을 함께 읽어야 정확한 답을 찾습니다.
+# 횟수를 말하는 법
+once는 한 번, twice는 두 번, 세 번부터는 three times입니다. 뒤에 a week, a month를 붙이면 '일주일에', '한 달에'가 됩니다. 이때 a는 '하나의'가 아니라 '~마다'입니다.
+# sleep late의 뜻
+sleep late는 늦게 잠드는 것이 아니라 늦잠을 자는 것입니다. 늦게 자는 것은 go to bed late입니다.
+# 질문 만들기
+그 사람이 하는 일을 물을 때는 Does + 주어 + 동사원형 순서입니다. Does에 이미 -s가 들어 있으므로 뒤의 동사에는 -s를 붙이지 않습니다.
+- She works at a bank. | 그녀는 은행에서 일한다.
+- He doesn't drink coffee. | 그는 커피를 마시지 않는다.
+- I exercise twice a week. | 나는 일주일에 두 번 운동한다.
+- I sleep late on Saturdays. | 나는 토요일마다 늦잠을 잔다.
+- Does she live in Busan? | 그녀는 부산에 사나요?
+x Does he works here? | Does he work here? | Does 뒤에는 동사원형을 씁니다.
+
+@a1-u2-l8
+# 시각 듣기: 30과 13
+thirty(30)는 앞을 세게 [써리], thirteen(13)은 뒤를 세게 길게 [써틴]으로 말합니다. 시각에서는 six thirty처럼 시와 분을 숫자 두 개로 이어 말합니다.
+# 작은 -s를 들으세요
+주어가 my mother, my brother, he, she처럼 한 사람이면 동사 끝에 -s가 붙습니다. makes [메익스], leaves [리브즈], walks [웍스]처럼 약하게 들리지만, 받아쓸 때 빠지면 틀립니다. 소리를 놓쳤어도 주어를 보고 되살릴 수 있습니다.
+# 빈도 표현의 크기
+always(항상) → usually(보통) → often(자주) → sometimes(가끔) → rarely(거의 안) → never(절대 안) 순서로 줄어듭니다. rarely는 not이 없어도 이미 부정에 가까운 뜻입니다.
+# 두 동작이 이어질 때
+and로 이어진 문장에서는 앞 동작과 뒤 동작이 순서대로 일어납니다. 질문이 '그다음에 무엇을 하는가'라면 and 뒤를 들으세요.
+# 빠르게 들리는 말
+Does he는 [더지]처럼 붙고, don't의 t는 거의 들리지 않습니다. want와 won't처럼 헷갈리는 말이 아니라 문장 앞부분의 '하지 않는다' 신호로 기억하세요.
+- He leaves home at seven thirty. | 그는 7시 30분에 집을 나선다.
+- My sister drinks tea every morning. | 언니는 매일 아침 차를 마신다.
+- I rarely watch TV. | 나는 텔레비전을 거의 보지 않는다.
+- Does she work on Saturdays? | 그녀는 토요일에 일하나요?
+- We don't have lunch together. | 우리는 점심을 같이 먹지 않는다.
+x I don't rarely cook. | I rarely cook. | rarely에 이미 부정의 뜻이 있어 don't를 더하지 않습니다.
+
+@a1-u2-l9
+# 일과 글은 시간 순서로
+아침 → 낮 → 저녁 순서로 쓰면 구성을 따로 고민할 필요가 없습니다. 문장마다 시각이나 때를 하나씩 넣고, 매일 하는 일이므로 모두 현재시제로 씁니다.
+# 빈도부사의 자리
+always, usually, often, sometimes, never는 일반동사 앞에 옵니다. I usually walk처럼요. 하지만 be동사가 있으면 그 뒤로 갑니다. He is often busy처럼 씁니다. '일반동사 앞, be동사 뒤'로 외우세요.
+# 가족의 일과를 쓸 때
+주어가 my father, my sister처럼 한 사람이면 동사에 -s를 붙입니다. get → gets, go → goes, have → has, study → studies입니다. 부정은 doesn't + 동사원형입니다. 다 쓴 뒤 주어마다 동사를 짝지어 확인하세요.
+# 문장을 잇는 말
+Then(그러고 나서), After work(퇴근 후), In the evening(저녁에)으로 시작하면 짧은 문장도 자연스럽게 이어집니다.
+- I usually get up at seven. | 나는 보통 7시에 일어난다.
+- She is often tired on Fridays. | 그녀는 금요일에 자주 피곤하다. | be동사 뒤
+- Then I take the subway to work. | 그러고 나서 지하철로 출근한다.
+- My father goes to bed at ten. | 아버지는 10시에 주무신다.
+- My brother doesn't eat breakfast. | 남동생은 아침을 먹지 않는다.
+x I get up usually at seven. | I usually get up at seven. | 빈도부사는 일반동사 앞에 둡니다.
+x My mother have a small shop. | My mother has a small shop. | 한 사람이 주어이면 has입니다.
+
+@a1-u3-l4
+# 사진 속 사람을 소개하는 순서
+먼저 This is my + 가족으로 누구인지 말하고, His name is 또는 Her name is로 이름을 덧붙입니다. 그다음 외모와 성격을 한 문장씩 말하면 됩니다. 사진 속 사람도 He is my brother보다 This is my brother로 시작하는 것이 자연스럽습니다.
+# has와 is를 구별하기
+머리 모양, 눈, 안경, 수염처럼 '가지고 있는 것'은 has로, 키나 성격처럼 '어떠한지'는 is로 말합니다. 한 문장에 둘 다 넣을 때는 각각의 동사를 따로 써야 합니다.
+# 가족 수 말하기
+한국어로는 '우리 가족은 네 명이에요'지만 영어는 There are four people in my family.라고 합니다. '우리 가족 안에 네 사람이 있다'는 구조입니다.
+# What is she like?는 성격 질문입니다
+like가 있지만 '무엇을 좋아하니'가 아닙니다. '어떤 사람이니?'라는 뜻이므로 kind, funny, quiet 같은 형용사로 답합니다. 좋아하는 것을 물을 때는 What does she like?입니다.
+# 's로 관계 잇기
+my sister's friend는 '언니의 친구'입니다. 's 앞이 주인이고, 뒤가 실제로 말하는 사람입니다. 끝에서부터 거꾸로 생각하지 말고 한국어와 같은 순서로 읽으면 됩니다. husband는 남편, wife는 아내입니다.
+- This is my brother. His name is Junho. | 이 사람은 제 남동생이에요. 이름은 준호예요.
+- He has short hair and brown eyes. | 그는 짧은 머리에 갈색 눈이에요.
+- She's very funny. | 그녀는 아주 재미있어요.
+- There are five people in my family. | 우리 가족은 다섯 명이에요.
+- What is your father like? | 아버지는 어떤 분이세요? | 성격을 묻는 질문
+x She is long hair. | She has long hair. | 머리 모양은 has로 말합니다.
+x Her name Mina. | Her name is Mina. | is를 빠뜨리지 마세요.
+
+@a1-u3-l7
+# 가족 글은 관계도를 그리며 읽으세요
+사람이 여러 명 나오므로 읽으면서 '아버지 – 직업 – 성격'처럼 짧게 정리하면 좋습니다. 새 사람이 나오면 my mother, my brother 같은 말이 먼저 나오고, 다음 문장부터는 She, He로 이어집니다.
+# 대명사는 바로 앞 사람
+He가 나오면 바로 앞에 나온 남자, She가 나오면 바로 앞에 나온 여자를 찾으세요. They는 두 명 이상입니다. 답을 고르기 전에 그 문장의 주어가 누구인지 한 문장 앞으로 돌아가 확인하면 실수가 줄어듭니다.
+# so는 결과를 말합니다
+A, so B는 'A라서 B'입니다. so 앞이 이유, 뒤가 결과입니다. Why로 묻는 문제의 답은 so 앞에 있습니다. because는 반대로 뒤에 이유가 옵니다.
+# have는 '있다'로 옮깁니다
+have a garden을 '정원을 가지다'보다 '정원이 있다'로 옮기면 자연스럽습니다. a little garden의 little은 '작은'이라는 뜻이고, on the roof는 '옥상에'입니다.
+- cousin | 사촌
+- grandparents | 조부모님
+- My aunt lives with us. | 이모는 우리와 함께 사신다. | live with + 사람
+- He is quiet, but he is kind. | 그는 조용하지만 친절하다.
+- It's far, so I don't go often. | 멀어서 자주 가지 않는다. | so 앞이 이유
+x My parents lives in Jeju. | My parents live in Jeju. | parents는 두 사람이므로 -s를 붙이지 않습니다.
+
+@a1-u3-l8
+# 사람을 가리키는 with
+the woman with long hair는 '머리가 긴 여자'입니다. with 뒤에 머리, 안경, 수염 같은 특징이 와서 여러 사람 가운데 누구인지 알려 줍니다. the man까지만 듣지 말고 with 뒤를 끝까지 들으세요.
+# 's가 두 가지입니다
+He's tall의 's는 is이고, my brother's wife의 's는 '~의'입니다. 뒤에 형용사가 오면 is, 뒤에 사람이나 물건이 오면 '~의'입니다. 관계를 묻는 문제에서는 's 뒤의 단어가 실제 주인공입니다.
+# has는 따로 들립니다
+외모를 말할 때 키는 he's, 수염이나 머리는 he has입니다. 한 문장에 둘 다 나올 수 있으니 받아쓸 때 구별해서 적으세요.
+# 자녀와 형제 단어
+son(아들), daughter(딸, gh는 소리 나지 않음), brother, sister, an only child(외동)를 미리 알아 두세요. '형제가 있나요?'는 Do you have any brothers or sisters?로 묻습니다.
+- the girl with glasses | 안경 쓴 여자아이
+- my sister's son | 언니의 아들
+- He has a son and two daughters. | 그는 아들 하나와 딸 둘이 있다.
+- She's tall and she has curly hair. | 그녀는 키가 크고 곱슬머리다.
+- I'm an only child. | 저는 외동이에요.
+x Their is my cousin. | Their son is my cousin. | their(그들의) 뒤에는 반드시 명사가 옵니다.
+
+@a1-u3-l9
+# 글의 뼈대
+가족 수로 시작하고, 한 사람씩 '관계 → 이름 → 직업 → 외모나 성격' 순서로 소개한 뒤, 가족에 대한 한마디로 끝냅니다. 한 사람당 한두 문장이면 5~6문장이 금방 채워집니다.
+# 가족 수는 There are로
+My family is four people은 틀린 문장입니다. There are + 수 + people in my family로 씁니다.
+# his와 her를 구별하기
+한국어로는 '이름은 ~이다'라고만 해도 되지만 영어는 누구의 이름인지 밝힙니다. 남자는 His name, 여자는 Her name입니다. '아버지의 이름'은 my father's name처럼 's를 씁니다. his는 주인이 남자라는 뜻이지 뒤의 명사와는 상관이 없습니다.
+# 두 문장을 and로 잇기
+같은 사람에 대한 두 가지 정보는 and he, and she로 이으면 됩니다. 이때 뒤 문장에도 주어와 동사를 쓰고, 한 사람이 주어이면 works, has처럼 -s를 확인하세요. 은행이나 병원에서 일한다고 할 때는 work at을 씁니다.
+- There are three people in my family. | 우리 가족은 세 명이다.
+- My mother's name is Yeonghee. | 어머니의 이름은 영희다.
+- She works at a hospital. | 그녀는 병원에서 일한다.
+- He has short hair and glasses. | 그는 짧은 머리에 안경을 썼다.
+- I love my family. | 나는 우리 가족을 사랑한다.
+x My father name is Minsu. | My father's name is Minsu. | '~의'를 나타내는 's가 필요합니다.
+x She have two sisters. | She has two sisters. | she 뒤에는 has를 씁니다.
+
+@a1-u4-l4
+# 주문하는 두 가지 방법
+I'd like + 음식, please.와 Can I have + 음식, please?가 가장 안전합니다. I'd like는 I would like의 줄임말로 I want보다 훨씬 공손합니다. I want는 가게에서 명령처럼 들릴 수 있습니다.
+# 수와 양 말하기
+한 잔이나 한 개는 a coffee, a sandwich, 두 개는 two coffees처럼 말합니다. 물, 우유, 빵은 셀 수 없으므로 some water처럼 some을 씁니다. 크기는 a small latte, a large tea처럼 음료 앞에 옵니다.
+# 직원이 자주 하는 질문
+What can I get for you?는 '무엇을 드릴까요?', For here or to go?는 '드시고 가세요, 가져가세요?'입니다. For here, please. 또는 To go, please.라고 답하면 됩니다. Would you like a receipt?는 영수증이 필요한지 묻는 말입니다.
+# 권유를 받았을 때
+Would you like to try it?에는 Yes, please. 또는 No, thank you.로 답합니다. 매운 음식이 걱정되면 less spicy(덜 맵게)를 써서 부탁할 수 있습니다.
+# 원화 금액 듣기
+영어에는 '만' 단위가 없습니다. 4,500원은 four thousand five hundred, 12,000원은 twelve thousand입니다. thousand 앞의 숫자를 먼저 잡고 hundred를 들으세요.
+- I'd like a small coffee, please. | 작은 커피 한 잔 주세요.
+- Can I have some bread, please? | 빵 좀 주시겠어요?
+- To go, please. | 가져갈게요.
+- No, thank you. | 아니요, 괜찮습니다.
+- That's six thousand won. | 6천 원입니다.
+x I like a latte, please. | I'd like a latte, please. | I like는 '좋아한다'이고, 주문할 때는 I'd like입니다.
+x Give me water. | Can I have some water, please? | 명령문은 무례하게 들립니다.
+
+@a1-u4-l7
+# 메뉴판은 처음부터 끝까지 읽지 않습니다
+질문을 먼저 보고 필요한 줄만 찾습니다. 제목에서 식사 시간, 작은 제목(Sandwiches, Soups, Drinks)에서 종류, 오른쪽에서 가격을 봅니다. 맨 아래 작은 글씨에는 포함되는 것과 오늘 없는 메뉴가 적혀 있습니다.
+# come with와 with
+come with는 '~이 함께 나오다'입니다. 메뉴 옆 괄호에 with ~가 있으면 값에 포함된다는 뜻입니다. 어느 음식에 무엇이 딸려 나오는지 줄을 구별해서 읽으세요.
+# 없다는 표현
+don't have any + 명사는 '하나도 없다'입니다. available은 '이용할 수 있는, 살 수 있는'이라는 뜻이고, NOT available을 묻는 문제에서는 이런 부정문을 찾으면 됩니다. vegetarian은 고기를 넣지 않은 음식입니다.
+# 시간과 계산
+12:00–2:00처럼 가운데 줄은 from 12 to 2로 읽습니다. 그 시간이 지나면 주문할 수 없습니다. 총액을 묻는 문제는 두 가격을 각각 찾은 뒤 더하세요. How much는 값을 묻는 말입니다.
+- How much is the soup? | 수프는 얼마예요?
+- It comes with a salad. | 샐러드가 함께 나와요.
+- today's special | 오늘의 특별 메뉴
+- We don't have any fish today. | 오늘은 생선이 없습니다.
+- from eleven to two | 11시부터 2시까지
+x How many is the coffee? | How much is the coffee? | 가격은 how much로 묻습니다.
+
+@a1-u4-l8
+# 식당 대화에는 순서가 있습니다
+주문할 준비가 되었는지 묻고 → 주문하고 → 추가로 필요한 것을 묻고 → 끝냅니다. 지금 어느 단계인지 알면 다 들리지 않아도 뜻을 짐작할 수 있습니다.
+# 주문 내용은 수와 음식을 짝지어 듣기
+I'll have는 '~로 할게요'입니다. 음료는 a glass of(한 잔), two glasses of(두 잔)처럼 그릇으로 셉니다. a와 two는 짧게 지나가므로 glass인지 glasses인지, 끝소리도 단서로 삼으세요.
+# make it + 형용사
+make it less spicy는 '덜 맵게 해 주세요', make it hot은 '뜨겁게 해 주세요'입니다. less는 '덜', more는 '더'입니다.
+# 거절과 마무리
+Sorry로 시작하면 보통 안 되거나 없다는 말이 이어집니다. Anything else?에 No, that's all.이라고 답하면 주문이 끝났다는 뜻입니다. No만 듣고 거절이나 불만으로 오해하지 마세요.
+# some more
+some more + 명사는 '조금 더'입니다. 이미 있는 것을 더 달라고 할 때 씁니다. Could we have는 Can we have보다 조금 더 공손합니다.
+- Can I take your order? | 주문하시겠어요?
+- I'll have the fish, please. | 생선으로 할게요.
+- two glasses of water | 물 두 잔
+- Could you make it less salty? | 덜 짜게 해 주시겠어요?
+- That's all, thanks. | 그게 다예요, 감사합니다.
+x two orange juice | two glasses of orange juice | 주스는 셀 수 없어서 잔으로 셉니다.
+
+@a1-u4-l9
+# 무엇을 쓸까요
+음식 이름 → 들어가는 재료 → 맛 → 언제, 누구와 먹는지 → 좋아하는 이유 순서로 쓰면 5문장이 됩니다. My favourite food is로 시작하면 쉽습니다. favorite은 미국식 철자입니다.
+# 셀 수 있는 재료와 없는 재료
+egg, tomato, onion처럼 하나씩 셀 수 있으면 an egg, two tomatoes로 씁니다. rice, cheese, meat, soup, kimchi처럼 덩어리나 가루, 액체는 -s를 붙이지 않고 some rice처럼 씁니다. o로 끝나는 tomato와 potato는 -es를 붙입니다.
+# 그릇으로 세기
+셀 수 없는 음식의 양은 a bowl of(한 그릇), a glass of(한 잔), a cup of(한 컵), a piece of(한 조각)로 나타냅니다. 두 그릇이면 two bowls of rice처럼 그릇 쪽에 -s를 붙입니다.
+# 한국 음식 설명하기
+음식 이름은 로마자로 쓰고 뒤에 짧은 설명을 붙이면 외국인도 이해합니다. '엄마가 만든 음식'은 my mom's + 음식으로 간단히 말할 수 있습니다.
+- My favourite food is bibimbap. | 내가 가장 좋아하는 음식은 비빔밥이다.
+- It has some rice and an egg in it. | 그 안에 밥과 달걀이 들어 있다.
+- It's hot and a little spicy. | 뜨겁고 조금 맵다.
+- my grandma's soup | 할머니가 끓여 주신 국
+- I often eat it with my family. | 나는 그것을 가족과 자주 먹는다.
+x I eat many rice. | I eat a lot of rice. | rice는 셀 수 없어 many를 쓰지 않습니다.
+x two bowl of soup | two bowls of soup | 두 그릇이면 bowl에 -s를 붙입니다.
+
+@a1-u5-l4
+# 동네에 무엇이 있는지 말하기
+하나이면 There's a + 장소, 여러 개이면 There are some + 복수 명사입니다. There's a nice park처럼 형용사는 명사 바로 앞에 넣습니다. 뒤에 near my house 같은 위치를 붙이면 문장이 완성됩니다.
+# 질문과 짧은 대답
+Is there a bank?에는 Yes, there is. / No, there isn't.로 답합니다. 짧은 대답 뒤에 It's로 위치를 덧붙이세요. 처음 소개할 때는 There is, 이미 말한 장소를 다시 말할 때는 It is를 씁니다.
+# 위치를 말하는 전치사
+next to(바로 옆), opposite(맞은편), near(가까이), between A and B(A와 B 사이)를 씁니다. next는 to까지 함께 써야 하고, opposite과 near 뒤에는 to를 붙이지 않습니다.
+# 없는 것 말하기
+missing은 '없는, 빠진'입니다. 동네에 없는 것은 There isn't a + 단수 또는 There aren't any + 복수로 말합니다. '아쉽게도'라는 느낌을 주려면 뒤에 but I'd like one.(있으면 좋겠어요)을 붙일 수 있습니다.
+# 발음
+There's a는 [데어저]처럼 이어서 약하게 말하고, 장소 이름을 가장 세게 말합니다.
+- There's a small library near my house. | 우리 집 근처에 작은 도서관이 있어요.
+- There are two supermarkets. | 슈퍼마켓이 두 개 있어요.
+- Yes, there is. It's opposite the school. | 네, 있어요. 학교 맞은편이에요.
+- There isn't a cinema. | 영화관은 없어요.
+- There aren't any parks. | 공원이 하나도 없어요.
+x It has a park near my house. | There is a park near my house. | '~이 있다'고 소개할 때는 There is를 씁니다.
+x It's next the bank. | It's next to the bank. | next에는 to가 함께 옵니다.
+
+@a1-u5-l7
+# 지도를 그리며 읽기
+장소 안내문은 머릿속이나 종이에 네모를 그리며 읽으면 쉽습니다. 한 문장에 장소가 두 개 나오면 하나는 이미 아는 장소, 다른 하나는 새 장소입니다. 이미 아는 장소를 기준으로 새 장소를 그려 넣으세요.
+# 위치가 문장 앞에 나올 때
+Next to the school, there's a bank.는 There's a bank next to the school.과 같은 뜻입니다. 쉼표 앞은 위치, there's 뒤가 새로 소개하는 장소입니다. 순서가 바뀌어도 침착하게 there's 뒤를 찾으세요.
+# 전치사 뜻 정리
+next to는 옆, opposite은 길 건너 맞은편, behind는 뒤, in front of는 앞, between A and B는 둘 사이, on the corner는 모퉁이입니다. behind the school은 학교 뒤쪽이지 학교 안이 아닙니다.
+# 있다, 없다를 구별하기
+There isn't a, There aren't any는 없다는 말입니다. 뒤에 but there are가 이어지면 '여기는 없지만 다른 곳에는 있다'는 뜻이니 장소까지 확인하세요. open 24 hours는 하루 종일 문을 연다는 뜻입니다.
+- Behind the hospital, there's a car park. | 병원 뒤에 주차장이 있다.
+- The school is opposite the bank. | 학교는 은행 맞은편에 있다.
+- between the park and the station | 공원과 역 사이에
+- on the corner | 모퉁이에
+- a ten-minute walk from here | 여기서 걸어서 10분 | minute에 -s를 붙이지 않습니다.
+x between the bank to the café | between the bank and the café | between은 and와 짝입니다.
+
+@a1-u5-l8
+# 길을 묻는 말
+Excuse me로 말을 걸고 is there a + 장소 + near here?로 묻습니다. '이 근처에 ~이 있나요?'라는 뜻입니다. pharmacy는 약국, post office는 우체국입니다. pharmacy의 ph는 [f] 소리입니다.
+# one은 앞에 나온 장소
+Yes, there's one next to the bank.에서 one은 '하나'가 아니라 방금 물어본 그 장소를 대신합니다. 답을 들을 때는 one 뒤의 위치 표현이 가장 중요합니다.
+# 거리 듣기
+about은 '약', walk는 '걷는 거리'입니다. a five-minute walk는 '걸어서 5분'이며, 숫자와 minute가 붙어 형용사처럼 쓰이므로 minutes라고 하지 않습니다. 시간 숫자와 walk를 함께 들으세요.
+# 비슷한 위치 표현
+in front of는 건물 바로 앞, opposite은 길 건너 맞은편입니다. between A and B는 두 장소 이름을 모두 들어야 답할 수 있습니다. 전치사는 약하게 발음되므로 앞뒤 장소와 함께 한 덩어리로 들으세요.
+# 없다고 할 때
+Sorry로 시작하면 대개 없다는 답입니다. there aren't any + 복수는 '하나도 없다', around here는 '이 근처에'입니다. Try + 장소는 '거기로 가 보세요'라는 제안입니다.
+- Excuse me, is there a bank near here? | 실례합니다, 이 근처에 은행이 있나요?
+- There's one next to the station. | 역 옆에 하나 있어요. | one = 은행
+- It's about a five-minute walk. | 걸어서 5분쯤이에요.
+- in front of the museum | 박물관 앞에서
+- There aren't any cafés around here. | 이 근처에는 카페가 없어요.
+x It's ten minutes walk. | It's a ten-minute walk. | a를 붙이고 minute는 단수로 씁니다.
+
+@a1-u5-l9
+# 글의 순서
+거리의 이름이나 느낌 → 있는 것 → 위치 → 없는 것 → 좋아하는 곳 순서로 쓰면 5~6문장이 됩니다. 첫 문장은 I live on a quiet street.처럼 전체 느낌으로 시작하세요.
+# is와 are 고르기
+There 바로 뒤의 동사는 뒤에 오는 명사에 맞춥니다. a school이면 is, two schools이면 are입니다. 여러 가지를 나열할 때는 첫 번째 명사에 맞추면 됩니다. 첫 번째가 복수이면 are를 씁니다.
+# 한국어와 어순이 다릅니다
+'우리 집 옆에 가게가 있다'는 영어로 '있다 – 가게 – 옆에 – 우리 집' 순서입니다. There's a shop next to my house. 위치를 문장 끝에 둔다고 기억하세요.
+# There is와 It is
+새 장소를 처음 소개할 때는 There is a café. 그 카페를 더 설명할 때는 It is small and quiet.처럼 It으로 받습니다. 이렇게 번갈아 쓰면 There is만 되풀이하지 않아도 됩니다.
+- There's a bakery next to my building. | 우리 건물 옆에 빵집이 있다.
+- There are three cafés and a bank. | 카페 세 개와 은행 하나가 있다.
+- It's small but very popular. | 작지만 아주 인기 있다.
+- There isn't a hospital on my street. | 우리 거리에는 병원이 없다.
+- My favourite place is the park. | 내가 가장 좋아하는 곳은 공원이다.
+x There have a school. | There is a school. | there 뒤에는 have가 아니라 be동사를 씁니다.
+x There's many shops. | There are many shops. | 복수 명사 앞에는 are를 씁니다.
+
+@a1-u6-l4
+# 지금 하는 일은 be + -ing
+전화나 메시지에서 '지금 ~하는 중이야'는 I'm + 동사ing입니다. I'm eating, I'm working처럼요. be동사와 -ing 둘 다 있어야 합니다. 한국어로 '나 밥 먹어'라고 해도 지금 하는 중이라면 영어는 진행형입니다.
+# -ing 붙이는 법
+대부분 그대로 붙이지만, drive, make처럼 e로 끝나면 e를 빼고 driving, making이 됩니다. run, sit, swim은 끝 글자를 한 번 더 써서 running, sitting, swimming입니다.
+# 바쁠 때 말하기
+I can't talk now.(지금 통화 못 해)라고 한 뒤 이유를 진행형으로 말합니다. Are you busy?라는 질문에는 Yes, I am. 뒤에 지금 하는 일을 덧붙이면 자연스럽습니다.
+# 다른 사람이 하는 일
+한 명이면 He's, She's, 여러 명이면 They're를 씁니다. 주변을 둘러보고 전화하는 사람, 걷는 사람, 이야기하는 사람을 한 문장씩 말해 보세요.
+# 이번 주의 일
+진행형은 지금 이 순간뿐 아니라 this week처럼 요즘 한동안 하는 일에도 씁니다. What are you doing this week?라고 물으면 요즘 하는 일이나 정해진 계획을 말하면 됩니다.
+- I'm cooking dinner. | 저녁을 만들고 있어.
+- What are you doing? | 뭐 하고 있어?
+- She's talking on the phone. | 그녀는 통화하고 있어.
+- They're waiting for a bus. | 그들은 버스를 기다리고 있어.
+- I'm studying a lot this week. | 이번 주에는 공부를 많이 하고 있어.
+x I working now. | I'm working now. | be동사를 빠뜨리면 안 됩니다.
+x I'm drive. | I'm driving. | be동사 뒤에는 -ing를 붙입니다.
+
+@a1-u6-l7
+# 메시지를 읽을 때 찾을 것
+누가 누구에게, 어디에서, 왜 쓰는지를 먼저 찾으세요. 첫 줄의 Hi 뒤가 받는 사람, 맨 끝의 이름이 보낸 사람입니다. 글 속의 I는 보낸 사람입니다.
+# 진행형이 알려 주는 것
+is/are + -ing는 지금 눈앞에서 일어나는 일입니다. 주어가 여러 명 나오므로 '누가 – 무엇을 하는 중'을 짝지어 읽으세요. a man next to me처럼 위치가 붙으면 그 전체가 주어입니다. 동사는 man에 맞춰 is가 됩니다.
+# 가는 이유를 말하는 for
+go to + 장소 + for + 행사는 '~ 때문에 ~에 가다'입니다. go to Jeju for a holiday는 '휴가로 제주에 가다'입니다. Why로 묻는 문제의 답은 for 뒤에 있습니다.
+# 날씨와 미래 계획
+비가 오는 중은 It's raining으로 it을 주어로 씁니다. a little은 '조금'입니다. 진행형이라도 this weekend, tomorrow 같은 미래 시간이 있으면 지금 하는 일이 아니라 계획을 묻거나 말하는 것입니다.
+- A woman behind me is singing. | 내 뒤의 여자가 노래하고 있다.
+- Two boys are playing soccer. | 남자아이 둘이 축구를 하고 있다.
+- She's going to Daegu for a meeting. | 그녀는 회의 때문에 대구에 가는 중이다.
+- It's snowing a little. | 눈이 조금 오고 있다.
+- What are you doing tomorrow? | 내일 뭐 해? | 계획을 묻는 말
+x Two kids is playing. | Two kids are playing. | 두 명이면 are입니다.
+
+@a1-u6-l8
+# 전화 통화에서 들을 것
+전화한 사람은 보통 Are you busy?로 시작하고, 받은 사람은 지금 하는 일을 말합니다. Sorry가 들리면 통화가 어렵다는 신호이고, 바로 뒤의 I'm + -ing가 그 이유입니다.
+# call back은 다시 전화하기
+call you back은 '내가 너에게 다시 전화하다'입니다. 뒤에 in five minutes가 오면 '5분 뒤에'입니다. in은 '안에'가 아니라 '지나서'라는 뜻입니다. later는 '나중에'입니다.
+# Is Minji there?
+전화에서 이 말은 '거기 민지 있어요?', 즉 바꿔 달라는 뜻입니다. 없다고 할 때는 No, she isn't. 하고 어디서 무엇을 하는지 이어 말합니다.
+# having은 '먹는 중'
+have dinner, have lunch에서 have는 '먹다'이므로 진행형으로 쓸 수 있습니다. 반면 '가지고 있다'는 뜻의 have는 진행형으로 쓰지 않습니다.
+# not과 just
+I'm not ~ing. I'm just ~ing.는 '~하는 게 아니라 그냥 ~하는 거야'입니다. not이 붙은 동작은 답이 아니고 just 뒤가 실제로 하는 일입니다.
+- Are you free now? | 지금 시간 있어?
+- Sorry, I'm driving. | 미안, 운전 중이야.
+- I'll call you back in five minutes. | 5분 뒤에 다시 전화할게.
+- We're having lunch. | 우리는 점심을 먹고 있어.
+- He isn't working. He's just reading. | 그는 일하는 게 아니라 그냥 책을 읽고 있어.
+x I'll call back you. | I'll call you back. | you 같은 대명사는 call과 back 사이에 넣습니다.
+
+@a1-u6-l9
+# 사진 묘사의 순서
+장소와 전체 모습 → 사람들이 하는 일 → 옷차림 → 분위기 순서로 씁니다. In the photo로 시작하면 사진 이야기라는 것이 분명해집니다. 사람과 사물이 있다는 말은 There is/are를 씁니다.
+# 사진 속 동작은 진행형
+사진은 한순간을 멈춘 것이므로 is/are + -ing로 씁니다. 한 사람이면 is, 여러 사람이면 are입니다. sit은 sitting, run은 running, lie는 lying으로 철자가 바뀝니다.
+# 옷차림은 wear
+입고 있는 상태는 is wearing입니다. put on은 입는 동작이라 사진 묘사에는 맞지 않습니다. 옷은 a + 색깔 + 옷 순서로 쓰고, jeans, glasses, shoes처럼 짝으로 된 것에는 a를 쓰지 않습니다.
+# 같은 주어는 한 번만
+한 사람이 두 가지를 하고 있으면 He's standing and talking.처럼 be동사를 한 번만 쓰고 -ing를 and로 이을 수 있습니다.
+- In the photo, there is a big tree. | 사진에는 큰 나무가 있다.
+- A girl is running with a dog. | 여자아이가 개와 함께 달리고 있다.
+- He's wearing a white T-shirt and jeans. | 그는 흰 티셔츠와 청바지를 입고 있다.
+- Some people are sitting on the grass. | 몇몇 사람이 잔디에 앉아 있다.
+- They look happy. | 그들은 행복해 보인다.
+x A man wearing a hat. | A man is wearing a hat. | be동사가 없으면 문장이 되지 않습니다.
+x She is sit on a chair. | She is sitting on a chair. | 진행형에는 -ing가 필요합니다.
+
+@a1-u7-l4
+# 좋아하는 일은 동사ing로
+like, love, enjoy 뒤에 '~하는 것'을 쓸 때 동사에 -ing를 붙입니다. I like cooking.처럼요. 두 가지이면 and로 잇고 둘 다 -ing로 맞춥니다. In my free time은 '여가 시간에'입니다.
+# 좋아하는 정도
+love(아주 좋아함) > like > don't mind(싫지 않음, 괜찮음) > don't like > hate(아주 싫어함) 순서입니다. don't mind는 '신경 쓰지 않다'가 아니라 '해도 괜찮다' 정도의 뜻입니다. but 뒤에 really love가 나오면 그쪽이 진짜 좋아하는 것입니다.
+# 관심 있는 것
+I'm interested in 뒤에는 명사나 -ing가 옵니다. 전치사가 in이라는 것과, interesting(재미있는)이 아니라 interested(관심 있는)라는 것을 기억하세요.
+# 이유 덧붙이기
+because 뒤에는 주어와 동사가 있는 문장이 옵니다. because it's fun, because it's boring처럼 짧아도 됩니다. 이유가 있으면 대화가 훨씬 자연스럽습니다.
+# 얼마나 자주 하는지
+How often으로 물으면 횟수로 답합니다. once a week(일주일에 한 번), twice a month(한 달에 두 번), three times a week처럼 말합니다. every weekend도 좋습니다.
+- I like taking photos. | 저는 사진 찍는 걸 좋아해요.
+- I don't like getting up early because I'm always tired. | 늘 피곤해서 일찍 일어나는 걸 안 좋아해요.
+- I'm interested in history. | 저는 역사에 관심이 있어요.
+- I don't mind cooking. | 요리하는 건 괜찮아요. | 싫지 않다는 뜻
+- About twice a week. | 일주일에 두 번쯤요.
+x I'm interesting in music. | I'm interested in music. | 사람이 관심을 느낄 때는 interested입니다.
+x I like play games. | I like playing games. | like 뒤에 동사를 그대로 쓸 수 없습니다.
+
+@a1-u7-l7
+# 여러 사람의 소개 글 읽기
+세 사람이 나오면 표를 만든다고 생각하세요. 이름, 좋아하는 것, 싫어하는 것, 얼마나 자주. 질문에 이름이 있으면 그 사람의 문단만 읽고, 이름이 없으면(Who로 시작하면) 키워드를 세 문단에서 찾습니다.
+# 좋다와 싫다 구별하기
+love, enjoy, be interested in은 좋아하는 쪽, don't like, hate는 싫어하는 쪽입니다. 같은 문장에 but이 있으면 앞과 뒤가 반대입니다. 질문의 NOT도 꼭 표시해 두세요.
+# 횟수 표현
+every evening은 '매일 저녁', twice a week는 '일주일에 두 번', on Mondays는 '월요일마다'입니다. 요일에 -s가 붙으면 매주 되풀이된다는 뜻입니다. never는 '절대 하지 않는다'입니다.
+# so로 이유 찾기
+이유, so 결과 순서입니다. Why로 묻는 문제에서 so가 보이면 그 앞을 읽으세요. crowded는 '붐비는', retired는 '은퇴한'이라는 뜻입니다.
+- I'm interested in cooking. | 나는 요리에 관심이 있다.
+- She practises the piano every day. | 그녀는 매일 피아노를 연습한다.
+- on Sundays | 일요일마다
+- I hate noisy places, so I stay home. | 시끄러운 곳을 싫어해서 집에 있는다.
+- free time | 여가 시간
+x I play guitar in every evening. | I play the guitar every evening. | every 앞에는 전치사를 쓰지 않습니다.
+
+@a1-u7-l8
+# 취미 대화에서 들을 것
+누가, 무엇을, 얼마나 자주, 좋아하는지 싫어하는지를 듣습니다. What do you like doing?은 빠르게 [와루유라익두잉]처럼 이어지지만, like doing만 잡으면 취미를 묻는 말이라는 것을 알 수 있습니다.
+# and로 이어지는 두 가지
+좋아하는 것이 두 개이면 -ing and -ing로 이어집니다. 앞의 것만 듣고 멈추지 말고 and 뒤도 들으세요. try new food는 '새로운 음식을 먹어 보다'입니다.
+# 횟수 듣기
+once, twice, three times 뒤의 a week, a month까지 들어야 합니다. three times a week와 three times a month는 큰 차이입니다. about은 '약'입니다.
+# 초대와 대답
+Do you want to come with us?는 함께 가자는 초대입니다. I'd love to!는 '정말 그러고 싶어요', 즉 수락입니다. 뒤에 but이 이어지면 거절이 되니 끝까지 들으세요.
+# 운동과 악기
+play 뒤에 악기가 오면 play the drums처럼 the를 붙입니다. hiking, climbing, swimming은 go와 함께 go hiking처럼 말합니다.
+- What do you enjoy doing? | 뭐 하는 걸 즐기세요?
+- I love baking and drawing. | 빵 굽기와 그림 그리기를 정말 좋아해요.
+- I go swimming about twice a month. | 한 달에 두 번쯤 수영하러 가요.
+- He doesn't like running. | 그는 달리기를 좋아하지 않아요.
+- Sure, I'd love to! | 좋아요, 꼭 가고 싶어요! | 초대 수락
+x I go to climbing. | I go climbing. | go + -ing 사이에 to를 넣지 않습니다.
+
+@a1-u7-l9
+# 첫 메시지의 구성
+인사와 이름 → 사는 곳이나 하는 일 → 좋아하는 것 → 싫어하는 것 → 질문 순서로 씁니다. 마지막에 질문을 넣으면 상대가 답장하기 쉽습니다. 문장은 짧고 친근하게 쓰세요.
+# enjoy 뒤에는 -ing만
+like와 love 뒤에는 to + 동사도 쓸 수 있지만, enjoy 뒤에는 반드시 -ing입니다. 그래서 세 동사 모두 -ing로 쓰는 습관을 들이면 틀릴 일이 없습니다.
+# listen에는 to가 필요합니다
+음악을 '듣다'는 listen to music입니다. watch movies, read books, play games에는 전치사가 없지만 listen만은 to가 붙습니다. -ing가 되어도 listening to는 그대로입니다.
+# 질문으로 끝내기
+What do you like doing? 또는 Do you like + -ing?로 묻습니다. 의문사 다음에 do you, 그다음 동사 순서입니다. free time 앞에는 in your를 붙입니다.
+- Hi! I'm Seoyeon from Jeonju. | 안녕! 나는 전주에 사는 서연이야.
+- I enjoy watching movies. | 나는 영화 보는 걸 즐겨.
+- I love listening to music. | 나는 음악 듣는 걸 정말 좋아해.
+- I don't like doing sports. | 나는 운동하는 걸 좋아하지 않아.
+- What about you? | 너는 어때?
+x I enjoy to read. | I enjoy reading. | enjoy 뒤에는 to를 쓰지 않습니다.
+x What you like doing? | What do you like doing? | 질문에는 do가 필요합니다.
+
+@a1-u8-l4
+# 가게 대화의 흐름
+인사 → 물건 찾기 → 가격 묻기 → 입어 보기 → 사기 → 계산 순서입니다. 직원의 Can I help you?에는 I'm looking for + 물건(~을 찾고 있어요) 또는 Do you have + 물건?으로 답합니다.
+# 가격을 물을 때 is와 are
+하나이면 How much is this?, 여러 개나 짝으로 된 것이면 How much are these?입니다. 청바지(jeans), 신발(shoes)은 한 벌, 한 켤레여도 복수로 씁니다.
+# this, that, these, those
+내 가까이에 있으면 this(하나), these(여럿), 멀리 있으면 that(하나), those(여럿)입니다. this shirt, these shirts처럼 뒤 명사와 짝을 맞춥니다.
+# 입어 보기와 사기
+Can I try it on?은 '입어 봐도 돼요?', 복수이면 Can I try them on?입니다. 사겠다고 할 때는 I'll take it.(복수 I'll take them.)이라고 합니다. 카드 결제는 pay by card입니다.
+# 가격 듣기
+12.50은 twelve fifty처럼 숫자 두 개로 읽고 point는 말하지 않습니다. 0.99로 끝나는 가격이 많아 ninety-nine이 자주 들립니다.
+- I'm looking for a jacket. | 재킷을 찾고 있어요.
+- How much are these shoes? | 이 신발은 얼마예요?
+- Can I try it on? | 입어 봐도 돼요?
+- I'll take it. | 이걸로 할게요.
+- Can I pay in cash? | 현금으로 내도 돼요?
+x How much is these shoes? | How much are these shoes? | 복수에는 are를 씁니다.
+x I'll buy it this. | I'll take this. | it과 this를 겹쳐 쓰지 않습니다.
+
+@a1-u8-l7
+# 전단은 필요한 줄만 찾기
+제목에서 언제 하는지, 본문에서 물건과 가격, 맨 아래에서 결제와 규칙을 찾습니다. only는 '~만'이므로 그 조건 밖에서는 할인을 받을 수 없습니다.
+# 가격 표현 읽기
+£3 for a bag of ten은 '열 개들이 한 봉지에 3파운드'입니다. £4 each는 '하나에 4파운드', two for £7는 '두 개에 7파운드'입니다. 여러 개를 살 때는 each 가격을 곱하지 말고 묶음 가격이 있는지 먼저 보세요.
+# usually와 half price
+usually £3이라고 쓰여 있으면 평소 가격이지 오늘 가격이 아닙니다. half price는 반값입니다. p는 pence(펜스)로 100펜스가 1파운드입니다.
+# NOT 문제
+목록에 있는 것을 하나씩 지우고 남는 것을 고르세요. Colours와 Sizes 뒤에 적힌 것만 판매한다는 뜻입니다.
+# 안내하는 명령문
+Bring, Pay처럼 동사로 시작하면 '~하세요'입니다. your own은 '당신 자신의'라서 손님이 직접 가져와야 한다는 뜻이고, cost는 '값이 ~이다'입니다.
+- £5 for a bag of ten | 열 개들이 한 봉지에 5파운드
+- These socks are £2 each. | 이 양말은 하나에 2파운드다.
+- three for £10 | 세 개에 10파운드
+- a loaf of bread | 빵 한 덩이
+- Bring your own cup. | 개인 컵을 가져오세요.
+x two T-shirt for £15 | two T-shirts for £15 | 두 개이면 복수 -s가 필요합니다.
+
+@a1-u8-l8
+# 시장에서 들리는 질문
+How much는 가격, How many는 개수를 묻습니다. much와 many만 구별해도 대답이 돈인지 숫자인지 알 수 있습니다. How many would you like?는 '몇 개 드릴까요?'입니다.
+# 가격과 단위
+three pounds a kilo, two pounds for a bag처럼 가격 뒤에 단위가 옵니다. pounds는 영국 돈의 단위입니다. fifteen fifty는 15.50처럼 앞은 파운드, 뒤는 펜스입니다.
+# -teen과 -ty
+13~19의 teen은 끝을 길고 세게, 30, 40의 -ty는 앞을 세게 짧게 말합니다. nineteen은 끝까지 길게 들리고 ninety는 [나이니]처럼 짧게 끝납니다.
+# these ones와 those ones
+ones는 앞에서 말한 물건을 대신합니다. here가 붙으면 가까운 쪽, there가 붙으면 먼 쪽입니다. Not으로 시작하면 그것이 아니라는 뜻이니 그다음 말을 들으세요.
+# cheaper와 altogether
+cheaper는 '더 싼'입니다. after와 함께 쓰이면 언제부터 싸지는지 알려 줍니다. altogether는 '모두 합해서'로 계산할 때 나옵니다. just는 '~만'입니다.
+- How much are these oranges? | 이 오렌지 얼마예요?
+- They're two pounds a kilo. | 1킬로에 2파운드예요.
+- Those ones there, please. | 저쪽 저것들 주세요.
+- That's fifteen fifty altogether. | 모두 15파운드 50펜스입니다.
+- How many would you like? | 몇 개 드릴까요?
+x How many is it? | How much is it? | 가격은 how much로 묻습니다.
+
+@a1-u8-l9
+# 메모는 짧고 정확하게
+누구에게 쓰는지 → 부탁 → 살 것과 수량 → 조건(가격, 가게) → 고맙다는 말 순서로 씁니다. 부탁은 Please buy 또는 Can you buy로 시작하세요.
+# 수량 쓰기
+셀 수 있는 것은 six eggs, three apples처럼 숫자와 복수로 씁니다. 셀 수 없는 것은 단위를 씁니다. a loaf of bread(빵 한 덩이), a bottle of milk(우유 한 병), a bag of rice(쌀 한 봉지)처럼요. 두 덩이는 two loaves of bread이고 bread에는 -s를 붙이지 않습니다.
+# 지시어
+집에 있는 것과 비교할 때 this one, that one을 쓸 수 있습니다. 여러 개이면 these, those입니다.
+# 사지 말라고 하기
+Don't + 동사원형으로 씁니다. anything 뒤에 형용사가 오는 것이 특징입니다. something cold(시원한 것), anything sweet(단것 아무것도)처럼 형용사가 뒤에서 꾸밉니다. '너무'는 too를 형용사 앞에 씁니다.
+# 가격 한도
+under £10은 '10파운드 아래로', Don't spend more than £10은 '10파운드 넘게 쓰지 마'입니다.
+- Please buy six eggs and some rice. | 달걀 여섯 개와 쌀을 좀 사다 줘.
+- two bottles of water | 물 두 병
+- Get something cheap. | 싼 걸로 사.
+- Don't forget the milk! | 우유 잊지 마!
+- Thanks a lot! | 정말 고마워!
+x a milk and two waters | some milk and two bottles of water | 셀 수 없는 것은 some이나 단위와 함께 씁니다.
+x Don't buy expensive anything. | Don't buy anything expensive. | anything은 형용사가 뒤에 옵니다.
+
+@a1-u9-l4
+# can 뒤에는 동사 그대로
+할 수 있으면 can, 없으면 can't를 쓰고 뒤에는 동사원형을 씁니다. he나 she가 와도 cans가 되지 않고 동사에 -s도 붙지 않습니다.
+# 얼마나 잘하는지 말하기
+very well(아주 잘) > quite well(꽤 잘) > a little(조금) > not very well(별로) > not at all(전혀) 순서입니다. 이 말들은 문장 끝에 옵니다. I can ski quite well.처럼요. good이 아니라 well을 쓴다는 점에 주의하세요.
+# 할 수 있는 것과 없는 것 함께 말하기
+I can A, but I can't B.가 가장 쓸모 있는 틀입니다. 듣기에서도 but 앞뒤를 나누어 무엇을 할 수 있고 없는지 정리하세요.
+# 질문하기
+Can you + 동사원형?으로 묻고 끝을 올립니다. How many languages can you speak?처럼 의문사가 있으면 '의문사 + can + 주어 + 동사' 순서입니다.
+# 발음 차이
+can은 약하게 [큰], can't는 세게 [캔트] 또는 [칸트]로 말합니다. 약하게 들리면 할 수 있다, 강하게 들리면 할 수 없다고 생각하면 대개 맞습니다.
+- I can ski quite well. | 저는 스키를 꽤 잘 타요.
+- I can't drive at all. | 저는 운전을 전혀 못해요.
+- She can dance, but she can't sing. | 그녀는 춤은 추지만 노래는 못해요.
+- Can you play the piano? | 피아노 칠 줄 아세요?
+- I can speak a little Japanese. | 일본어를 조금 할 수 있어요.
+x I can swim very good. | I can swim very well. | 동작을 꾸밀 때는 well입니다.
+x He can speaks Chinese. | He can speak Chinese. | can 뒤에는 동사원형입니다.
+
+@a1-u9-l7
+# 구인 공고에서 찾을 것
+어떤 일인지, 누가 지원할 수 있는지, 꼭 필요한 능력, 하면 안 되는 것, 급여, 지원 방법을 찾습니다. 줄마다 정보가 다르므로 질문의 키워드와 같은 줄을 찾으세요.
+# 꼭 필요한 것과 있으면 좋은 것
+You must, You need to는 반드시 해야 하는 조건입니다. It's great if you can, not necessary는 있으면 좋지만 없어도 되는 조건입니다. 두 가지를 섞어 놓은 문제가 자주 나옵니다.
+# can't의 두 가지 뜻
+능력이 없다는 뜻도 있지만, 공고나 안내문에서 You can't는 '~하면 안 된다'는 금지입니다. 뒤에 but you can이 나오면 대신 할 수 있는 방법을 알려 줍니다.
+# 나이와 급여
+18 or older는 '18세 이상'으로 18세도 포함합니다. £10 an hour는 '한 시간에 10파운드'입니다. an은 '~마다'라는 뜻이고, hour는 h가 소리 나지 않아 an을 씁니다.
+- You need to speak English. | 영어를 할 수 있어야 합니다.
+- It's not necessary. | 꼭 필요하지는 않습니다.
+- You can't park here. | 여기에 주차하면 안 됩니다.
+- 16 or older | 16세 이상
+- £10 an hour | 시간당 10파운드
+x You can't to smoke here. | You can't smoke here. | can't 뒤에 to를 넣지 않습니다.
+
+@a1-u9-l8
+# can의 여러 쓰임 듣기
+Can I ~?는 '제가 ~해도 될까요?'로 허락을 구하거나 도움을 제안하는 말이고, Can you ~? / Could you ~?는 '~해 주시겠어요?'라는 부탁입니다. I인지 you인지만 들어도 누가 행동할지 알 수 있습니다.
+# 부탁을 받아들이는 말, 거절하는 말
+Of course!, Sure!, No problem!은 모두 '네, 그럼요'입니다. 거절할 때는 No라고 하지 않고 Sorry 뒤에 이유를 말합니다. 그래서 Sorry가 들리면 거절이라고 판단하세요.
+# borrow와 lend
+borrow는 '빌리다', lend는 '빌려주다'입니다. Can I borrow ~?는 내가 빌리는 것입니다.
+# 가게에서 쓰는 말
+by card는 카드로, in cash는 현금으로, cash only는 '현금만 받음'입니다. can't pay by card라고 하면 카드는 안 된다는 뜻입니다. only 앞의 단어가 되는 것입니다.
+# where가 들어간 부탁
+Could you show me where + 장소 + is/are?는 위치를 알려 달라는 말입니다. toilet은 화장실이며, 미국에서는 restroom이라고 합니다.
+- Can I use your pen? | 펜 좀 써도 될까요?
+- Could you open the window? | 창문 좀 열어 주시겠어요?
+- Of course! | 그럼요!
+- Sorry, I need it now. | 미안하지만 지금 제가 필요해요. | 부드러운 거절
+- You can pay in cash. | 현금으로 내실 수 있어요.
+x Can I lend your book? | Can I borrow your book? | 내가 빌리는 것은 borrow입니다.
+
+@a1-u9-l9
+# 지원 이메일의 형식
+Dear + 이름으로 시작하고, 어떤 일에 지원하는지 → 나의 능력 → 일할 수 있는 시간 → 감사 인사 → 이름 순서로 씁니다. 이름을 모르면 Dear Sir or Madam을 씁니다.
+# can의 형태
+can 뒤에는 언제나 동사원형입니다. can speaking, can to drive는 모두 틀립니다. and로 이어도 I can swim and drive처럼 동사원형을 나란히 씁니다.
+# 능력을 구체적으로
+well, quite well, a little을 문장 끝에 붙이면 믿음직해 보입니다. 못 하는 것은 숨기기보다 I can't ~, but I can ~처럼 할 수 있는 것과 함께 쓰면 좋습니다. 배우겠다는 뜻으로 but I can learn quickly를 붙여도 됩니다.
+# also의 자리
+'~도'라는 뜻의 also는 can과 동사 사이에 옵니다. '주말에'는 on weekends입니다.
+# 공손한 마무리
+Thank you for reading my email. 또는 I hope to hear from you.로 끝내고 Best regards, 아래에 이름을 씁니다.
+- I would like to apply for the job. | 그 일에 지원하고 싶습니다.
+- I can cook very well. | 저는 요리를 아주 잘합니다.
+- I can also speak a little Chinese. | 중국어도 조금 할 수 있습니다.
+- I can't drive, but I can take the bus. | 운전은 못하지만 버스를 탈 수 있습니다.
+- Best regards, | 안부를 전하며 | 이메일의 끝인사
+x I can to work on Sunday. | I can work on Sunday. | can 뒤에 to를 쓰지 않습니다.
+x I can well swim. | I can swim well. | well은 동사 뒤에 둡니다.
+
+@a1-u10-l4
+# 예약과 약속
+병원이나 미용실처럼 시간을 정하는 예약은 make an appointment입니다. 친구와 만날 약속은 appointment라고 하지 않고 Let's meet라고 말합니다. I'd like to는 공손한 '~하고 싶어요'입니다.
+# 시간 전치사 세 개
+시각은 at, 요일과 날짜는 on, 달과 계절, 하루의 때는 in입니다. at three, on Thursday, on the tenth of June, in July, in the morning처럼 씁니다. 작은 시간은 at, 하루는 on, 긴 시간은 in이라고 기억하세요.
+# 날짜는 순서로 말합니다
+영어 날짜는 first, second, third, fourth, fifth처럼 순서를 나타내는 말로 읽습니다. 5월 5일은 the fifth of May 또는 May fifth입니다.
+# 안 될 때와 다시 제안할 때
+Sorry, I'm busy on Monday. 하고 이유를 말한 뒤 How about + 다른 요일?로 새 제안을 합니다. What time shall we meet?에는 Let's meet at + 시각 + at + 장소로 답합니다. at을 두 번 쓰는 것이 맞습니다.
+# 시각 표현
+quarter past two는 2시 15분, half past two는 2시 30분, quarter to three는 3시 15분 전(2시 45분)입니다.
+- I'd like to make an appointment. | 예약하고 싶은데요.
+- I'm free on Friday afternoon. | 금요일 오후에 시간이 있어요.
+- How about Monday? | 월요일은 어때요?
+- Let's meet at six at the station. | 6시에 역에서 만나요.
+- It's on the tenth of June. | 6월 10일이에요.
+x I'm free in Friday. | I'm free on Friday. | 요일 앞에는 on을 씁니다.
+x Let's meet on three. | Let's meet at three. | 시각 앞에는 at을 씁니다.
+
+@a1-u10-l7
+# 일정표 읽는 법
+각 줄에 '행사 – 날짜 – 시각 – 장소'가 들어 있습니다. 질문에 나온 행사 이름을 찾아 그 줄만 읽으세요. 첫 줄에는 언제의 일정인지(term, 학기) 적혀 있습니다.
+# 날짜 쓰는 순서
+영국식은 3 March처럼 날짜 + 달, 미국식은 March 3처럼 달 + 날짜입니다. 21–25 April은 '4월 21일부터 25일까지'입니다. 달 이름은 언제나 대문자로 시작합니다.
+# 시간 표현
+noon은 낮 12시, a.m.은 오전, p.m.은 오후입니다. from 6 to 8은 '6시부터 8시까지'이므로 끝나는 시각을 물으면 to 뒤의 숫자를 봅니다. start와 finish 가운데 무엇을 묻는지 확인하세요.
+# 학교 단어
+term은 학기, sports day는 운동회, mid-term exams는 중간고사, holiday는 쉬는 날이나 방학, parents' evening은 저녁에 여는 학부모 상담입니다.
+# can의 또 다른 뜻
+사람이 아닌 것이 주어일 때 can은 '~할 수도 있다'입니다. Times can change.는 '시간은 바뀔 수 있습니다'입니다. every month는 '매달'이고 앞에 전치사가 없습니다.
+- The class starts at nine. | 수업은 9시에 시작한다.
+- from two to four p.m. | 오후 2시부터 4시까지
+- at noon | 정오에
+- There is no school on Friday. | 금요일에는 학교에 가지 않는다.
+- Plans can change. | 계획은 바뀔 수 있다.
+x on 3 p.m. | at 3 p.m. | 시각은 at과 함께 씁니다.
+
+@a1-u10-l8
+# 날짜와 시각을 받아 적기
+요일은 on, 시각은 at 뒤에 나옵니다. 전치사가 들리면 다음 단어를 적을 준비를 하세요. 장소도 at 뒤에 올 수 있으므로 at이 두 번 들리면 하나는 시각, 하나는 장소입니다.
+# 순서 숫자 듣기
+날짜의 끝소리 th는 약해서 잘 들리지 않습니다. twentieth(20일), twenty-second(22일), thirtieth(30일)처럼 앞의 숫자를 먼저 잡으세요. 1, 2, 3으로 끝나면 first, second, third로 모양이 완전히 바뀝니다.
+# quarter past와 quarter to
+quarter는 15분입니다. past는 지난 것, to는 남은 것입니다. quarter past nine은 9시 15분, quarter to nine은 9시가 되기 15분 전입니다. to 뒤의 숫자보다 한 시간 앞이라고 생각하면 됩니다.
+# next, early, have to
+next Friday는 '다음 금요일', leave early는 '일찍 떠나다', have to는 '~해야 하다'입니다. I'm sorry가 들리면 뒤에 이유가 이어지므로 끝까지 들으세요.
+- When is the party? | 파티가 언제야?
+- It's on the second of May. | 5월 2일이야.
+- on Friday evening at eight | 금요일 저녁 8시에
+- at quarter past nine | 9시 15분에
+- I have to go home early. | 집에 일찍 가야 해.
+x My birthday is in 3rd May. | My birthday is on 3rd May. | 날짜 앞에는 on을 씁니다.
+
+@a1-u10-l9
+# 일주일을 정리하는 방법
+월요일부터 일요일까지 모두 쓸 필요는 없습니다. 바쁜 날, 특별한 날, 쉬는 날을 골라 5~7문장으로 쓰세요. 매주 되풀이하는 일은 현재시제로 씁니다.
+# 한 문장에 전치사가 두 개
+요일과 시각을 함께 쓰면 On Tuesday I have a class at four.처럼 on과 at이 모두 들어갑니다. 시각 앞에 in을 쓰는 실수가 많습니다. a.m.이나 p.m.이 붙어도 at입니다.
+# 요일 + 하루의 때
+'아침에'만 말하면 in the morning이지만 요일이 붙으면 on Monday morning으로 바뀝니다. in the Monday morning이라고 하지 않습니다. 밤은 at night입니다.
+# 전치사가 필요 없는 말
+every day, every evening, this week, next Friday, tomorrow 앞에는 전치사를 쓰지 않습니다. every나 this가 보이면 on, in을 지우세요.
+# 시간 표현의 자리
+시간 표현은 문장 맨 앞이나 맨 끝에 둡니다. 맨 앞에 몇 번 써 주면 글이 순서대로 읽힙니다.
+- On Tuesday I have a meeting at two. | 화요일 2시에 회의가 있다.
+- On Friday evening I meet my friends. | 금요일 저녁에는 친구들을 만난다.
+- In the afternoon I study at the library. | 오후에는 도서관에서 공부한다.
+- I walk my dog every morning. | 나는 매일 아침 개를 산책시킨다.
+- At the weekend I rest at home. | 주말에는 집에서 쉰다. | 미국에서는 on the weekend
+x in Monday morning | on Monday morning | 요일이 있으면 on입니다.
+x on every Sunday | every Sunday | every 앞에는 전치사를 쓰지 않습니다.
+
+@a1-u11-l4
+# 집을 안내할 때
+가까운 방은 This is the kitchen, 조금 떨어진 방은 That's the bathroom이라고 말합니다. 집에 하나뿐인 공간은 듣는 사람도 무엇인지 알 수 있으므로 the를 씁니다.
+# 방과 가구 말하기
+몇 개인지 말할 때는 There's a, There are two를 씁니다. 방 안의 물건을 처음 나열할 때는 하나하나 a나 an을 붙입니다. 마지막 물건 앞에는 and를 넣습니다.
+# 위치 표현
+next to the bed(침대 옆), under the window(창문 아래), in the corner(구석에), on the wall(벽에), at the end of the hall(복도 끝에), on the left(왼쪽에)를 익혀 두세요. left와 right 앞에는 on the를 씁니다.
+# 이미 말한 가구는 the
+처음에는 There's a desk. 다시 말할 때는 The desk is next to the window. 또는 It's next to the window.입니다. 처음에는 a, 다음부터는 the라고 기억하세요.
+# 좋아하는 방과 이유
+My favourite room is ~ because ~로 말합니다. because 뒤에는 it's quiet, I like cooking처럼 주어와 동사가 있어야 합니다.
+- This is my bedroom. | 여기가 제 방이에요.
+- There's a sofa and a small table. | 소파와 작은 탁자가 있어요.
+- It's under the window. | 창문 아래에 있어요.
+- It's on the right. | 오른쪽에 있어요.
+- I like it because it's warm. | 따뜻해서 좋아해요.
+x There are bed and desk. | There's a bed and a desk. | 하나씩 있는 가구에는 a를 붙입니다.
+x in the left | on the left | 왼쪽과 오른쪽에는 on을 씁니다.
+
+@a1-u11-l7
+# 임대 광고의 구성
+위치 → 방 안에 있는 것 → 함께 쓰는 공간 → 월세 → 규칙 순서입니다. 질문이 '방 안'을 묻는지 '집 전체'를 묻는지 구별하세요. 방에 있는 것은 The room has 뒤에, 함께 쓰는 곳은 You share 뒤에 있습니다.
+# share A with B
+share the kitchen with a friend는 '친구와 부엌을 함께 쓰다'입니다. with 뒤에 함께 쓰는 사람이 나옵니다. Who로 물으면 with 뒤를 보세요.
+# 없는 것 찾기
+there isn't a, No + 명사는 없거나 안 된다는 뜻입니다. but 앞에는 있는 것, 뒤에는 없는 것이 나오기도 합니다. No smoking은 '금연', No pets는 '반려동물 금지'입니다.
+# 광고의 짧은 표현
+광고에서는 문장을 줄여 씁니다. (bills included)는 '공과금 포함', a month는 '한 달에', fridge는 냉장고입니다. rent는 집세, tidy는 '정리를 잘하는'입니다. 번역할 때는 빠진 말을 채워 자연스러운 한국어로 옮기세요.
+- The room has a bed and a wardrobe. | 방에는 침대와 옷장이 있다.
+- I share a flat with my sister. | 나는 언니와 아파트를 함께 쓴다.
+- There's a garden, but there isn't a garage. | 정원은 있지만 차고는 없다.
+- 400,000 won a month | 한 달에 40만 원
+- internet included | 인터넷 포함
+x share the kitchen to two people | share the kitchen with two people | '~와 함께'는 with입니다.
+
+@a1-u11-l8
+# 이삿날 대화의 핵심은 물건과 위치
+Where do you want the + 가구?는 '~을 어디에 둘까요?'입니다. 대답은 Put it + 위치로 나옵니다. 위치가 두 개 이어질 수 있으니 첫 번째만 듣고 멈추지 마세요.
+# goes in은 '자리가 ~이다'
+물건이 주어인 The bed goes in this room.에서 go는 '가다'가 아니라 '~에 놓으면 된다'입니다. is for the kitchen(부엌에 둘 것)도 같은 정보를 줍니다.
+# a에서 the로
+처음 나온 물건은 a lamp, 다시 말할 때는 the lamp입니다. the가 들리면 앞에서 말한 바로 그 물건이니, 앞 문장과 연결해서 들으세요.
+# 관사가 없는 표현
+have dinner, go to bed, go home에는 a나 the가 없습니다. 식사 이름과 '자러 가다'는 한 덩어리로 외우세요.
+# 정리와 관련된 말
+a mess는 어질러진 상태, unpack은 짐을 풀다, tidy up은 정리하다, Let's는 '~하자'입니다. tomorrow처럼 언제 할지를 알려 주는 말도 함께 들으세요.
+- Where do you want this box? | 이 상자 어디에 둘까요?
+- Put it on the table. | 탁자 위에 놓아 주세요.
+- The desk goes in my room. | 책상은 제 방에 놓을 거예요.
+- Let's have lunch first. | 점심 먼저 먹자.
+- under the window | 창문 아래에
+x go to the bed | go to bed | '자러 가다'에는 the를 쓰지 않습니다.
+
+@a1-u11-l9
+# 묘사하는 순서
+방의 크기와 느낌 → 가장 큰 가구 → 그 주변 물건 → 창문과 벽 → 그 방에서 하고 싶은 일 순서로 쓰면 읽는 사람이 그림을 그릴 수 있습니다.
+# a, an, the 쓰는 법
+처음 나오는 단수 물건에는 a나 an을 꼭 붙입니다. 형용사가 있으면 형용사의 첫소리에 맞춥니다. a desk지만 an old desk, an armchair지만 a big armchair입니다. 두 번째부터는 the를 씁니다.
+# 위치 표현 늘리기
+next to(옆), above(위쪽, 떨어져서), on(위, 닿아서), under(아래), in front of(앞), between(사이), in the corner(구석)를 섞어 쓰세요. 벽에 걸린 것은 on the wall, 침대 위쪽의 그림은 above the bed입니다.
+# 문장에 변화 주기
+There's a로만 계속 시작하지 말고 The desk is, It has, On the wall there's처럼 시작을 바꾸면 글이 훨씬 좋아집니다.
+- My dream room is big and bright. | 내가 꿈꾸는 방은 크고 밝다.
+- There's an old piano in the corner. | 구석에 오래된 피아노가 있다.
+- The sofa is next to the window. | 소파는 창문 옆에 있다.
+- There's a clock above the door. | 문 위쪽에 시계가 있다.
+- I can read there every day. | 거기서 매일 책을 읽을 수 있다.
+x There is big window. | There is a big window. | 형용사가 있어도 a가 필요합니다.
+x a orange chair | an orange chair | 모음 소리 앞에는 an입니다.
+
+@a1-u12-l4
+# 날씨는 가벼운 인사말
+영어권에서는 모르는 사람과도 날씨로 말을 시작합니다. 문장 끝의 isn't it?은 진짜 질문이 아니라 '그렇죠?' 하고 맞장구를 바라는 말이라 끝을 내려 말합니다. Yes, it is! 또는 Yes, beautiful!이라고 답하면 됩니다.
+# 날씨의 주어는 it
+한국어에는 없지만 영어 날씨 문장에는 it이 꼭 필요합니다. 형용사는 It's sunny, 비와 눈은 지금 오는 중이면 It's raining, 평소에 자주 온다면 It rains a lot입니다.
+# What's the weather like?
+like가 있지만 '좋아하다'가 아니라 '어때?'입니다. It's + 날씨로 답합니다. How is the weather like?는 틀린 말입니다. but a bit cold처럼 but으로 한 가지를 더하면 자연스럽습니다.
+# 계절과 기온
+In summer, In winter처럼 계절에는 in을 씁니다. 기온은 It's 30 degrees, '~까지 올라갈 수 있다'는 It can be 35 degrees입니다.
+# 앞으로의 날씨
+going to rain은 '비가 올 것이다'입니다. now(지금)와 this afternoon(오늘 오후)이 함께 나오면 지금과 나중의 날씨가 다르다는 뜻입니다.
+- Nice weather today! | 오늘 날씨 좋네요!
+- It's cloudy but quite warm. | 흐리지만 꽤 따뜻해요.
+- In winter it's cold and it snows a lot. | 겨울에는 춥고 눈이 많이 와요.
+- It's going to snow tonight. | 오늘 밤에 눈이 올 거예요.
+- I like windy days. | 저는 바람 부는 날을 좋아해요.
+x Today is rain. | It's raining today. | 날씨는 it으로 시작하고 rain은 동사로 씁니다.
+x How is the weather like? | What's the weather like? | like와 함께 쓰는 의문사는 what입니다.
+
+@a1-u12-l7
+# 일기예보 읽는 법
+요일별로 나뉘어 있으므로 질문의 요일을 먼저 찾습니다. 같은 요일 안에서도 morning, afternoon, evening마다 날씨가 바뀔 수 있으니 시간까지 맞춰 보세요.
+# 일기예보의 줄임말
+일기예보에서는 It's를 자주 생략하고 Cloudy, Warm처럼 짧게 씁니다. a high of 20 degrees는 '최고 기온 20도', a low of는 '최저 기온'입니다. cooler는 '전날보다 더 선선함'입니다.
+# 날씨가 동작을 할 때
+the sun comes out은 '해가 나오다', the rain stops는 '비가 그치다'입니다. 많은 비는 heavy rain, 약한 바람은 a light wind라고 합니다. big rain이라고 하지 않습니다.
+# 이유와 결과
+so 앞은 이유, 뒤는 결과입니다. may는 '~할지도 모른다'이고 may not은 '~하지 않을 수도 있다'입니다. run은 배나 버스가 주어이면 '운행하다'입니다.
+# dry의 뜻
+날씨에서 dry는 '비가 오지 않는'입니다. 야외 활동에 좋은 날을 묻는 문제라면 dry, sunny를 찾으세요.
+- a high of 25 degrees | 최고 기온 25도
+- heavy snow | 폭설, 많은 눈
+- The rain stops in the afternoon. | 비는 오후에 그친다.
+- It's very cold, so wear a coat. | 아주 추우니 코트를 입으세요.
+- The bus may not run tomorrow. | 내일은 버스가 운행하지 않을 수도 있다.
+x strong rain | heavy rain | 비나 눈이 많이 오는 것은 heavy로 말합니다.
+
+@a1-u12-l8
+# 앞으로의 날씨를 듣기
+will이나 going to가 들리면 지금이 아니라 앞으로의 날씨입니다. tomorrow, on Sunday, this evening 같은 시간 표현과 함께 적으세요. will은 [을]처럼 아주 약하게 들립니다.
+# 추운 정도
+cool(선선한) → cold(추운) → freezing(몹시 추운), 반대로 warm(따뜻한) → hot(더운) → boiling(몹시 더운)입니다. freezing은 '얼고 있는'이 아니라 아주 춥다는 뜻으로 쓰입니다.
+# 기온 숫자
+temperature는 기온, degrees는 도입니다. reach는 '~에 이르다'이므로 뒤의 숫자가 최고 기온입니다. thirty와 thirteen의 강세 차이에 주의하세요.
+# 준비물 묻기
+Should I take ~?는 '~을 가져가야 할까?'입니다. 대답의 이유 부분에 날씨가 나옵니다. umbrella는 우산, all day는 '하루 종일'입니다.
+# 형용사 순서
+옷을 묘사할 때는 크기 → 색 → 재료 → 옷 순서입니다. a long red wool scarf처럼요. 여러 형용사가 이어져도 마지막 명사까지 들어야 무엇인지 알 수 있습니다.
+- It will be hot tomorrow. | 내일은 더울 거예요.
+- It's freezing today! | 오늘 엄청 춥다!
+- Temperatures will reach thirty degrees. | 기온이 30도까지 오를 것입니다.
+- Should I wear a coat? | 코트를 입어야 할까?
+- a small blue umbrella | 작은 파란 우산 | 크기 → 색
+x a black big coat | a big black coat | 크기가 색보다 앞에 옵니다.
+
+@a1-u12-l9
+# 글의 구성
+좋아하는 계절 → 그때의 날씨 → 볼 수 있는 풍경 → 하는 일 → 이유 순서로 씁니다. My favourite season is로 시작하세요.
+# it을 빠뜨리지 마세요
+In summer is hot은 주어가 없는 문장입니다. In summer it is hot이라고 써야 합니다. 비와 눈도 it rains, it snows입니다. and로 두 문장을 이을 때 뒤쪽에도 it을 써 주면 안전합니다.
+# 형용사로 풍경 그리기
+warm sunny days, red leaves, fresh snow처럼 형용사를 명사 앞에 놓습니다. 두 개를 이어 쓸 때는 느낌이나 크기를 앞에, 색을 뒤에 둡니다. leaf의 복수는 leaves입니다.
+# in과 on 고르기
+계절 전체는 in spring, 어떤 날에는 on warm days처럼 on을 씁니다. day가 보이면 on이라고 기억하세요.
+# 이유 쓰기
+because 뒤에는 문장, because of 뒤에는 명사가 옵니다. because it isn't too hot, because of the flowers처럼 구별하세요.
+- My favourite season is spring. | 내가 가장 좋아하는 계절은 봄이다.
+- In spring it's warm and sunny. | 봄에는 따뜻하고 화창하다.
+- There are beautiful flowers everywhere. | 어디에나 아름다운 꽃이 있다.
+- I go for walks on warm evenings. | 따뜻한 저녁에는 산책을 한다.
+- I like it because it isn't too hot. | 너무 덥지 않아서 좋아한다.
+x In spring is warm. | In spring it is warm. | 날씨 문장에는 주어 it이 필요합니다.
+x It's many rain in July. | It rains a lot in July. | rain은 동사로 쓰고 many와 함께 쓰지 않습니다.
+
+@a1-u13-l4
+# 의문사 고르기
+무엇은 what, 어디는 where, 언제는 when, 누구는 who, 왜는 why, 어떻게는 how입니다. how는 뒤에 말을 붙여 how often(얼마나 자주), how many(몇 개), how long(얼마나 오래)이 됩니다.
+# 질문의 어순
+의문사 + do/does/did + 주어 + 동사원형입니다. 상대에게는 do you, 다른 한 사람에게는 does he, 지난 일에는 did you를 씁니다. did가 있으면 동사는 원래 모양으로 돌아갑니다.
+# 대답을 듣고 이어 묻기
+좋은 인터뷰는 상대의 대답에서 새 질문을 만듭니다. 운동을 한다고 하면 얼마나 자주 하는지, 무언가를 시작했다고 하면 왜 시작했는지 물어보세요.
+# '내가 ~하는지 물어보세요'라는 지시
+Ask me where I work.는 나에게 질문하라는 지시입니다. 이때 I를 you로 바꾸고 do를 넣어 직접 질문으로 만들어야 합니다. 지시문의 어순을 그대로 따라 하지 마세요.
+# 억양
+의문사로 시작하는 질문은 끝을 내려 말합니다. 끝을 올리는 것은 Do you, Are you처럼 예/아니요로 답하는 질문입니다.
+- What do you do on Sundays? | 일요일에는 뭐 하세요?
+- How often do you exercise? | 얼마나 자주 운동하세요?
+- When did you move here? | 언제 여기로 이사했어요? | did 뒤에는 동사원형
+- What does your brother do? | 형은 무슨 일을 하세요? | 직업을 묻는 말
+- How many cousins do you have? | 사촌이 몇 명이에요?
+x Where you live? | Where do you live? | do를 빠뜨리지 마세요.
+x Why did you started? | Why did you start? | did 뒤에는 동사원형입니다.
+
+@a1-u13-l7
+# 인터뷰는 질문과 답이 짝입니다
+Q는 질문, A는 대답입니다. 문제에 나온 의문사와 같은 의문사로 시작하는 Q를 찾으면 바로 아래가 답입니다. 인터뷰의 you는 인터뷰를 받는 사람, I도 그 사람입니다.
+# 의문사가 요구하는 정보
+Where → 장소, How often → 횟수, Who → 사람, Which → 여럿 가운데 하나, Why → 이유입니다. 대답이 문장이 아니라 Never!, My mother.처럼 짧을 수도 있습니다.
+# 짧은 대답 풀어 읽기
+My mother.는 My mother taught me.를 줄인 말입니다. 문제의 선택지는 이 짧은 대답을 온전한 문장으로 바꿔 놓습니다. 또 love watching을 enjoy seeing처럼 비슷한 말로 바꾸기도 합니다.
+# almost never
+almost는 '거의'입니다. almost never는 '거의 한 번도 안', almost always는 '거의 항상'입니다.
+# taught, became
+teach의 과거는 taught, become의 과거는 became입니다. who가 주어인 질문에는 did가 없습니다. Who taught you?처럼 바로 동사가 나옵니다.
+- How often do you travel? | 얼마나 자주 여행하세요?
+- Almost never. | 거의 안 해요.
+- Who helped you? | 누가 도와주셨나요? | who가 주어라 did가 없음
+- Which colour is your favourite? | 어떤 색을 가장 좋아하세요?
+- Because I love children. | 아이들을 정말 좋아하기 때문이에요.
+x Who did teach you? | Who taught you? | '누가'를 물을 때는 did 없이 과거 동사를 씁니다.
+
+@a1-u13-l8
+# 안내 데스크에서 묻는 것
+이름 철자, 전화번호, 생년월일, 이메일, 머무는 기간을 묻습니다. first name은 이름, surname은 성(family name, last name과 같은 말), date of birth는 생년월일입니다.
+# 전화번호 듣기
+숫자를 하나씩 읽으며 0은 [오우] 또는 zero라고 합니다. double은 같은 숫자가 두 번이라는 뜻입니다. double three는 33이지 23이나 3 두 자리가 아닙니다. 세 자리나 네 자리씩 끊어 적으세요.
+# 이메일 주소 듣기
+@는 at, 점은 dot, 밑줄(_)은 underscore, 가운데 줄(-)은 hyphen 또는 dash라고 읽습니다. 들은 말을 기호로 바꿔 적는 연습을 해 보세요.
+# How long과 기간
+How long are you staying?은 '얼마나 머무세요?'입니다. 정해진 계획이라 진행형을 씁니다. 대답은 two nights(2박)처럼 짧게 나옵니다.
+# 질문의 종류 구별하기
+의문사 없이 Is, Are, Do로 시작하고 끝이 올라가면 Yes나 No로 답하는 질문입니다. Could you ~?는 모양은 질문이지만 부탁입니다.
+- How do you spell your surname? | 성의 철자가 어떻게 되세요?
+- double seven | 77 | 같은 숫자가 두 번
+- jisu dot kim at mail dot com | jisu.kim@mail.com
+- How long are you staying? | 얼마나 머무르세요?
+- Is this your first visit? | 처음 방문하시는 건가요?
+x My birth date is when? | What's your date of birth? | 생년월일은 이 표현으로 묻습니다.
+
+@a1-u13-l9
+# 인터뷰 질문을 고르는 법
+쉬운 사실 질문(이름, 일)에서 시작해 경험, 이유, 생각을 묻는 질문으로 나아가면 좋습니다. 여섯 질문에 서로 다른 의문사를 쓰면 다양한 이야기를 들을 수 있습니다.
+# do를 넣는 어순
+의문사 덩어리 + do/does/did + 주어 + 동사원형입니다. what kind of food, how many books, which subject처럼 의문사에 명사가 붙으면 그 덩어리 전체가 맨 앞으로 나갑니다. 그 뒤에 do you가 와야 합니다.
+# 지난 일을 물을 때
+did를 쓰고 동사는 원래 모양으로 둡니다. '처음'은 first를 동사 앞에 넣습니다. When did you first meet?처럼요.
+# who가 주어일 때
+'누가 당신을 도왔나요?'처럼 who가 주어이면 do나 did 없이 Who helped you?라고 씁니다. '누구를 도왔나요?'는 Who did you help?입니다.
+# 표기
+질문마다 물음표를 붙이고, 선생님처럼 예의를 갖출 상대에게도 의문사 질문은 그대로 써도 괜찮습니다.
+- What subject do you teach? | 어떤 과목을 가르치세요?
+- When did you first visit Korea? | 언제 처음 한국에 오셨어요?
+- How often do you read books? | 얼마나 자주 책을 읽으세요?
+- Who helped you the most? | 누가 가장 많이 도와주었나요?
+- Why do you like your job? | 왜 그 일을 좋아하세요?
+x What sports you like? | What sports do you like? | 명사가 붙은 의문사 뒤에도 do가 필요합니다.
+
+@a1-u14-l4
+# was와 were 고르기
+I, he, she, it 뒤에는 was, you, we, they 뒤에는 were입니다. 지난 일에 '~였다, ~에 있었다'고 말할 때 씁니다. 장소는 at home, at work, at school처럼 at과 함께 말합니다.
+# How was ~?에 답하기
+How was your day?는 '오늘 하루 어땠어?'입니다. It was + 형용사로 답하고 한 문장을 덧붙이세요. 주말이 하나이므로 weekend에는 was를 씁니다.
+# 기분과 이유
+How did you feel?에는 I was tired, I was happy처럼 답하고 because로 이유를 붙입니다. because 뒤의 문장도 과거로 맞춥니다.
+# 상대의 말에 반응하기
+상대가 어디에 있었다고 하면 Was it fun?, Who was there?, Were there many people?처럼 되물으세요. was와 were를 주어 앞으로 보내면 질문이 됩니다.
+# 태어난 때와 곳
+'태어났다'는 I was born입니다. I born은 틀립니다. 장소에는 in + 도시, 연도에는 in + 연도를 씁니다. 1998은 nineteen ninety-eight, 2005는 two thousand and five로 읽습니다.
+- I was at home all day. | 하루 종일 집에 있었어요.
+- It was great, thanks. | 아주 좋았어요, 고마워요.
+- I was tired because I worked late. | 늦게까지 일해서 피곤했어요.
+- Were you at school yesterday? | 어제 학교에 있었어요?
+- I was born in Ulsan in 1999. | 저는 1999년에 울산에서 태어났어요.
+x I was born at 2003. | I was born in 2003. | 연도 앞에는 in을 씁니다.
+x We was busy. | We were busy. | we에는 were를 씁니다.
+
+@a1-u14-l7
+# 일기는 시간 순서로 읽기
+in the morning, at lunchtime, in the afternoon, in the evening을 표시하며 읽으면 '언제의 기분'을 묻는 문제를 정확히 풀 수 있습니다. 하루 동안 기분이 여러 번 바뀝니다.
+# 기분 단어
+embarrassed(창피한), nervous(긴장한), excited(신난), worried(걱정하는), tired(피곤한)를 알아 두세요. 바로 뒤나 앞에 그 이유가 because나 so로 이어집니다.
+# 반대말로 바꾼 답
+글에는 wasn't difficult라고 쓰여 있고 선택지에는 easy라고 나오는 식의 문제가 많습니다. not + 형용사는 반대말로 바꿔 생각하세요. at all은 '전혀'로 부정을 더 강하게 합니다.
+# There was와 There were
+'~이 있었다'입니다. 하나이면 was, 여러 개이면 were입니다. '몇 명'을 물으면 There were 뒤의 숫자를 찾으세요.
+# 일기에 자주 나오는 말
+What a day!는 '정말 대단한 하루였어!', in the end는 '결국', after all은 '어쨌든 결국', on time은 '제시간에'입니다.
+- I was late, so I ran to school. | 늦어서 학교까지 뛰어갔다.
+- The test wasn't easy at all. | 시험은 전혀 쉽지 않았다.
+- There were six people in the room. | 방에 여섯 명이 있었다.
+- I was nervous before the exam. | 시험 전에 긴장했다.
+- on time | 제시간에
+x I was embarrassing. | I was embarrassed. | 창피함을 느끼는 사람에게는 -ed를 씁니다.
+
+@a1-u14-l8
+# 약하게 들리는 was와 were
+문장 가운데의 was는 또렷한 [워즈]가 아니라 짧고 약한 [wəz]로, were는 [wər]로 지나갑니다. 힘이 실리는 것은 형용사와 명사입니다. 받아쓸 때는 주어를 보고 was인지 were인지 정하세요.
+# 문장 끝의 were는 강합니다
+Yes, they were.처럼 짧은 대답의 끝에서는 또렷하게 들립니다. 부정의 wasn't, weren't도 강하게 들리니 긍정과 구별하는 단서가 됩니다.
+# so + 형용사 + that
+so tired that I slept는 '너무 피곤해서 잤다'입니다. so 뒤가 이유, that 뒤가 결과입니다. that은 약하게 들리거나 빠지기도 합니다. fall asleep은 '잠들다'이고 과거는 fell asleep입니다.
+# -ing와 -ed 형용사
+boring은 지루하게 만드는 것, bored는 지루함을 느끼는 사람입니다. amazing, exciting은 경기나 영화에, excited, worried는 사람에게 씁니다.
+# There wasn't any
+셀 수 없는 것이 없었다는 말입니다. 뒤에 so가 이어지면 그래서 무엇을 했는지 나옵니다.
+- The shop was closed. | 가게가 닫혀 있었다.
+- We were really tired. | 우리는 정말 피곤했다.
+- It was so cold that we went home. | 너무 추워서 집에 갔다.
+- There wasn't any bread. | 빵이 하나도 없었다.
+- The concert was amazing! | 콘서트가 굉장했어!
+x I was so boring that I left. | I was so bored that I left. | 지루함을 느낀 사람은 bored입니다.
+
+@a1-u14-l9
+# 일기 쓰기
+날짜나 전체 느낌 → 아침 → 오후 → 저녁 → 마지막 기분 순서로 쓰면 됩니다. 때마다 '어디에 있었는지'와 '기분이 어땠는지' 두 가지를 쓰세요.
+# 주어에 맞는 was/were
+I was, my friend was이지만 my friends were입니다. 명사 끝에 -s가 있으면 were라고 확인하세요. 한 문장에 주어가 두 번 나오면 동사도 각각 맞춰야 합니다.
+# '많았다', '있었다'
+'사람이 많았다'를 people were many라고 쓰지 않고 There were a lot of people이라고 씁니다. 하나이거나 셀 수 없는 것은 There was a problem, There was some food입니다. people은 복수입니다.
+# 기분을 넣어 쓰기
+I was tired, but I was happy.처럼 but으로 두 기분을 이으면 생생합니다. 이유는 because로 붙이세요. 사람의 기분에는 -ed 형용사(bored, excited)를 씁니다.
+# 시간 표현
+yesterday, last night 앞에는 전치사를 쓰지 않습니다. in the morning, at night은 그대로 씁니다.
+- Yesterday was a long day. | 어제는 긴 하루였다.
+- In the morning I was at the library. | 아침에는 도서관에 있었다.
+- There was a festival near my house. | 집 근처에서 축제가 있었다.
+- My parents were tired, too. | 부모님도 피곤하셨다.
+- It was a good day. | 좋은 하루였다.
+x People were many. | There were a lot of people. | '~이 많았다'는 There were로 씁니다.
+x I was in home. | I was at home. | '집에'는 at home입니다.
+
+@a1-u15-l4
+# 지난 일은 과거형으로
+규칙동사는 -ed를 붙입니다(cleaned, watched, played). 자주 쓰는 불규칙동사는 외워야 합니다. go → went, have → had, eat → ate, see → saw, meet → met입니다.
+# did가 있으면 동사는 원형
+질문은 What did you do?, Did you like it?처럼 did + 주어 + 동사원형입니다. 부정은 I didn't + 동사원형입니다. 과거 표시는 did 하나로 충분하므로 didn't went라고 하지 않습니다.
+# 순서대로 이야기하기
+First, Then, After that, In the evening을 써서 두세 가지 일을 이으세요. 두 동작은 and then으로 간단히 이을 수 있습니다.
+# 대화 이어 가기
+Did you로 물으면 Yes, I did. 또는 No, I didn't. 뒤에 실제로 한 일을 덧붙입니다. 상대가 어딘가에 갔다고 하면 어땠는지, 좋았는지 되물어 보세요.
+# want와 실제로 한 일
+I wanted to swim, but it was cold, so I read a book.에서 wanted to는 하고 싶었던 것이고, 실제로 한 일은 so 뒤에 있습니다. 들을 때 이 둘을 구별하세요.
+- I met my friends on Saturday. | 토요일에 친구들을 만났어요.
+- Then we had dinner together. | 그다음 저녁을 같이 먹었어요.
+- Did you have fun? | 재미있었어요?
+- No, I didn't. I stayed home. | 아니요. 집에 있었어요.
+- I didn't watch TV. | 텔레비전을 보지 않았어요.
+x I didn't went out. | I didn't go out. | didn't 뒤에는 동사원형을 씁니다.
+x I go shopping last Sunday. | I went shopping last Sunday. | last Sunday는 지난 일이므로 과거형입니다.
+
+@a1-u15-l7
+# 블로그 글은 요일과 순서로 읽기
+On Saturday, On Sunday로 문단이 나뉘고, 그 안에서 until, Then, In the afternoon이 순서를 알려 줍니다. 질문의 요일과 때를 먼저 찾은 뒤 그 안의 동사를 읽으세요.
+# 과거형 알아보기
+-ed로 끝나면 지난 일입니다. 불규칙 과거인 had(먹었다, 가졌다), got(도착했다, 얻었다), went(갔다)도 자주 나옵니다. get home은 '집에 도착하다'입니다.
+# until과 for
+until ten은 '10시까지 계속', for two hours는 '두 시간 동안'입니다. stay in bed until은 그 시각까지 누워 있었다는 뜻입니다.
+# 하지 않은 일
+didn't 뒤의 일은 하지 않은 일입니다. 문제에서 NOT을 묻거나 이유를 묻는다면 didn't가 있는 문장과 그 뒤의 because를 보세요. at all이 붙으면 '전혀'입니다.
+# 좋아한 것과 싫어한 것
+loved A, but hated B처럼 한 문장에 둘이 함께 나옵니다. NOT like를 물으면 hated 쪽을 고르세요. invite는 '초대하다', queue는 '줄'입니다.
+- I stayed at work until nine. | 나는 9시까지 회사에 있었다.
+- We talked for two hours. | 우리는 두 시간 동안 이야기했다.
+- She invited me to her party. | 그녀가 나를 파티에 초대했다.
+- We got home late. | 우리는 집에 늦게 도착했다.
+- I didn't sleep at all. | 나는 한숨도 못 잤다.
+x She invited me the party. | She invited me to the party. | invite + 사람 + to + 행사
+
+@a1-u15-l8
+# -ed의 세 가지 소리
+무성음 뒤에서는 [t](worked, stopped), 유성음과 모음 뒤에서는 [d](cleaned, played), t나 d로 끝나는 동사 뒤에서만 한 음절이 늘어 [ɪd](wanted, needed)로 들립니다. 음절이 하나 늘었는지 세어 보면 쉽게 구별됩니다.
+# 안 들려도 과거입니다
+walked along처럼 뒤에 모음이 오면 d나 t가 다음 단어로 넘어가고, 자음이 오면 거의 사라집니다. 이럴 때는 문장 안의 다른 과거 동사나 last night 같은 시간 표현이 단서입니다.
+# did 질문
+Did you는 [디쥬]처럼 붙어 들립니다. 뒤의 동사는 원형입니다. 대답 Yes, I did. / No, I didn't.가 먼저 나오고 자세한 내용이 이어집니다.
+# not anything = nothing
+didn't ~ anything은 '아무것도 ~하지 않았다'입니다. special 같은 형용사는 anything 뒤에 옵니다.
+# stop -ing, start -ing
+stop working은 '일하던 것을 멈추다', start cooking은 '요리를 시작하다'입니다. 두 동작이 and로 이어지면 앞이 먼저 일어난 일입니다.
+- Did you sleep well? | 잘 잤어요?
+- I washed my car. | 세차를 했어요. | [워시트], 한 음절
+- I needed some rest. | 휴식이 좀 필요했어요. | [니디드], 두 음절
+- He didn't eat anything. | 그는 아무것도 먹지 않았어요.
+- It started raining. | 비가 오기 시작했어요.
+x I didn't do nothing. | I didn't do anything. | 부정어를 두 번 쓰지 않습니다.
+
+@a1-u15-l9
+# 블로그 글의 구성
+한 줄 요약(어떤 주말이었나) → 토요일 → 일요일 → 하지 못한 일 → 느낌 순서로 6~8문장을 씁니다. First, Then, After that, In the evening으로 순서를 보여 주세요.
+# 동사를 모두 과거로
+지난 주말 이야기에서는 모든 동사가 과거여야 합니다. 첫 문장은 과거로 쓰다가 뒤에서 현재로 돌아가는 실수가 많습니다. 다 쓴 뒤 동사에만 밑줄을 그어 확인하세요.
+# 철자 규칙
+e로 끝나면 -d(baked), 자음 + y는 -ied(studied), 짧은 모음 + 자음 하나는 겹쳐서 -ed(stopped, planned)입니다. visit은 강세가 앞에 있어 visited로 씁니다.
+# 불규칙동사
+went, had, ate, saw, met, bought, made, took은 자주 쓰므로 그대로 외우세요. bought와 brought(가져왔다)를 구별하세요.
+# 하지 않은 일도 쓰기
+I didn't + 동사원형으로 한 문장쯤 넣으면 글이 자연스러워집니다. '~까지 걷다'는 walk to + 장소입니다.
+- Last weekend was very busy. | 지난 주말은 아주 바빴다.
+- First I cleaned my room. | 먼저 방을 청소했다.
+- After that, I met a friend for lunch. | 그다음 친구를 만나 점심을 먹었다.
+- We ate noodles and drank tea. | 우리는 국수를 먹고 차를 마셨다.
+- I didn't have time to study. | 공부할 시간이 없었다.
+x I studyed all day. | I studied all day. | 자음 + y는 y를 i로 바꾸고 -ed를 붙입니다.
+x We eated pizza. | We ate pizza. | eat의 과거는 ate입니다.
+
+@a1-u16-l4
+# 제안하는 네 가지 방법
+Let's + 동사(~하자), How about + -ing나 명사?(~은 어때?), Why don't we + 동사?(우리 ~하는 게 어때?), Shall we + 동사?(~할까?)입니다. 뒤에 오는 모양이 서로 다르니 짝으로 외우세요.
+# Why don't we는 이유를 묻는 말이 아닙니다
+'왜 우리는 안 하니?'가 아니라 부드러운 제안입니다. 그래서 Because로 답하지 않고 Good idea! 또는 Sounds good!으로 답합니다.
+# 거절은 이유와 새 제안으로
+That's too early.처럼 문제를 말하고 How about eleven?처럼 다른 안을 냅니다. 초대를 받았을 때는 I'd love to, but I'm busy.가 가장 예의 바른 거절입니다.
+# 교통편 정하기
+How should we get there?는 '거기에 어떻게 갈까?'입니다. by bus, by subway, by taxi로 답하고, 걸어서는 on foot입니다. by foot보다 on foot이 일반적입니다.
+# instead
+instead는 '그 대신'입니다. 듣기에서 여러 제안이 나오면 마지막에 정해진 것이 답인 경우가 많습니다. I'm not sure는 부드러운 반대입니다.
+- How about going to the beach? | 바닷가에 가는 건 어때?
+- Why don't we have lunch first? | 점심부터 먹는 게 어때?
+- Sounds good! | 좋아!
+- I'd love to, but I have to work. | 정말 가고 싶은데 일해야 해.
+- Let's take a taxi instead. | 대신 택시를 타자.
+x How about go to the park? | How about going to the park? | about 뒤에는 -ing나 명사가 옵니다.
+x Let's to go. | Let's go. | Let's 뒤에는 동사원형을 씁니다.
+
+@a1-u16-l7
+# 포스터에서 계획에 필요한 정보 찾기
+날짜와 시간, 장소, 프로그램, 비용, 가는 방법을 차례로 찾습니다. 질문의 키워드(fireworks, tickets, station)와 같은 단어가 있는 줄로 바로 가면 됩니다.
+# free의 뜻
+포스터에서 free는 '무료'입니다. Entry is free는 '입장료가 없음'이지만, 그 안의 자전거 대여나 음식은 돈을 낼 수 있습니다. 무엇이 무료인지 확인하세요.
+# limited와 book
+limited는 '수가 정해져 있는'입니다. 자리가 한정되어 있으니 book(예약하다)하라는 말이 이어집니다. 여기서 book은 책이 아닙니다.
+# 가는 방법
+exit는 출구, on foot은 걸어서, Line 2는 2호선입니다. There is no parking은 '주차할 곳이 없다'이고, 뒤의 so please don't는 그래서 하지 말아 달라는 부탁입니다.
+# 시간 표기
+11 a.m. – 9 p.m.은 '오전 11시부터 오후 9시까지', every evening from 6은 '매일 저녁 6시부터'입니다.
+- Entry is free. | 입장은 무료입니다.
+- Seats are limited. | 좌석이 한정되어 있습니다.
+- Please book online. | 온라인으로 예약해 주세요.
+- ten minutes on foot | 걸어서 10분
+- There is no Wi-Fi, so please bring a map. | 와이파이가 없으니 지도를 가져오세요.
+x five minutes by walk | five minutes on foot | '걸어서'는 on foot입니다.
+
+@a1-u16-l8
+# 약속 전화에서 들을 것
+무엇을 할지 → 좋은지 싫은지 → 언제, 어디서 만날지 순서로 흘러갑니다. 시간은 중간에 바뀔 수 있으니 마지막에 정해진 것을 들으세요.
+# 수락과 거절의 신호
+Sure!, Of course!, Sounds great!은 수락입니다. I'd love to만 있으면 수락이지만 I'd love to, but이면 거절이나 다른 제안입니다. but이 들리는지에 집중하세요.
+# Can we make it ~?
+여기서 make it은 '만들다'가 아니라 '(시간을) ~로 하다'입니다. Can we make it eight?은 8시로 바꾸자는 말입니다. have to work until five는 '5시까지 일해야 한다'입니다.
+# 이동 방법
+get a taxi는 '택시를 타다', walk는 '걷다', minutes on foot은 '걸어서 ~분'입니다. only가 붙으면 '~밖에 안 된다', so 뒤에 결정이 나옵니다.
+# 함께 가기
+join us는 '우리와 함께하다'입니다. The more, the merrier는 '많을수록 더 즐겁다'는 표현으로, 누가 더 와도 좋다는 뜻입니다.
+- Do you want to have dinner with me? | 나랑 저녁 먹을래?
+- Shall we meet at six? | 6시에 만날까?
+- Can we make it eight? | 8시로 할 수 있을까?
+- Can my friend join us? | 내 친구도 같이 가도 돼?
+- Let's get a bus. | 버스를 타자.
+x I'd love, but I'm busy. | I'd love to, but I'm busy. | to를 빠뜨리지 마세요.
+
+@a1-u16-l9
+# 초대 메시지에 꼭 넣을 것
+무슨 행사인지, 언제, 어디서 만날지, 어떻게 갈지, 답을 달라는 말이 필요합니다. 하나라도 빠지면 상대가 다시 물어야 합니다.
+# 초대하는 문장
+Would you like to + 동사원형?이 정중하고 친근한 초대입니다. to를 빼면 '~을 원하세요?'라는 뜻이 되어 뒤에 명사만 올 수 있습니다. 비교해 보세요. Would you like some tea? / Would you like to drink tea?
+# 만날 약속 제안하기
+Why don't we + 동사원형?으로 시간과 장소를 제안합니다. 장소는 at exit 3, 시각은 at five처럼 둘 다 at이고, 장소를 먼저 쓰고 시각을 나중에 씁니다. 요일은 on, 교통편은 by subway입니다.
+# 마무리
+Let me know.는 '알려 줘'입니다. Let me know if you can come.이라고 하면 '올 수 있는지 알려 줘'가 됩니다. I hope you can come!으로 끝내면 따뜻합니다.
+- Would you like to come to my party? | 내 파티에 올래?
+- It's on Saturday at five. | 토요일 5시야.
+- Why don't we meet at the station? | 역에서 만나는 게 어때?
+- We can go there by bus. | 거기까지 버스로 갈 수 있어.
+- Let me know if you can come. | 올 수 있는지 알려 줘.
+x Why don't we meeting at six? | Why don't we meet at six? | Why don't we 뒤에는 동사원형입니다.
+x Let me to know. | Let me know. | let me 뒤에는 to 없이 동사를 씁니다.
+
+@a1-u1-l1
+# 처음 만났을 때의 말
+hello는 언제, 누구에게나 쓸 수 있는 인사입니다. 처음 만난 사람에게는 Nice to meet you라고 합니다. 두 번째부터는 meet 대신 see를 써서 Nice to see you라고 합니다.
+# from과 나를 소개하는 틀
+I'm + 이름, I'm from + 나라, I'm a + 직업/신분입니다. student처럼 셀 수 있는 신분 앞에는 a를 붙이고, 나라 이름 앞에는 a를 붙이지 않습니다. '친구를 사귀다'는 make를 쓰고 friends를 복수로 말합니다. 나와 상대, 두 사람이 필요하기 때문입니다.
+- My name is Sora. | 제 이름은 소라예요.
+- I'm from Busan. | 저는 부산에서 왔어요.
+x I'm student. | I'm a student. | 신분 앞에는 a가 필요합니다.
+
+@a1-u1-l5
+# 나라 이름과 국적은 다른 단어
+Korea는 나라 이름이고 Korean은 '한국의, 한국 사람, 한국어'입니다. 나는 나라가 아니므로 '저는 한국인이에요'에는 Korean을 씁니다. from 뒤에는 나라 이름이 옵니다. 둘 다 첫 글자를 항상 대문자로 씁니다.
+# 직업 앞의 a와 an
+직업은 a teacher, a doctor처럼 a와 함께 말합니다. 첫소리가 모음(아, 에, 이, 오, 우)이면 an입니다. 직업을 물을 때 What is your job?도 맞지만 '무엇을 하세요?'라고 묻는 What do you ~?가 더 자연스럽습니다.
+- She's Japanese. She's from Japan. | 그녀는 일본인이에요. 일본에서 왔어요.
+- He's an artist. | 그는 화가예요.
+x I'm Korea. | I'm Korean. | 사람에게는 국적을 나타내는 말을 씁니다.
+
+@a1-u2-l1
+# 하루를 여는 단어
+wake up은 눈을 뜨는 것, get up은 침대에서 나오는 것입니다. 그래서 순서가 wake up 다음에 get up입니다. 아침 식사를 하는 것은 eat보다 have breakfast라고 많이 말하며, 식사 이름 앞에는 a나 the를 붙이지 않습니다.
+# live와 work
+live in + 도시, work in/at + 장소입니다. usually는 일반동사 앞에 놓습니다. work가 '일'이라는 명사일 때는 셀 수 없어서 -s를 붙이지 않고 a lot of work라고 합니다. in the morning(아침에)은 in과 the를 함께 외우세요.
+- I usually get up at seven. | 저는 보통 7시에 일어나요.
+- I live in Incheon. | 저는 인천에 살아요.
+x I live Incheon. | I live in Incheon. | 도시 앞에는 in이 필요합니다.
+
+@a1-u2-l5
+# 얼마나 자주인지 말하는 단어
+always(항상) → often(자주) → sometimes(가끔) → never(전혀) 순으로 횟수가 줄어듭니다. 이 단어들은 일반동사 앞, be동사 뒤에 옵니다. never에는 이미 '안'이라는 뜻이 있어 don't와 함께 쓰지 않습니다.
+# 시간 앞의 작은 단어
+시각 앞에는 at을 씁니다. o'clock은 정각에만 붙이고 '9시 30분'에는 쓰지 않습니다. weekend는 on the weekend나 at the weekend라고 하지만, this나 next가 앞에 있으면 on을 빼고 this weekend라고만 합니다.
+- She is never late. | 그녀는 절대 늦지 않아요.
+- I sometimes walk to school. | 저는 가끔 학교에 걸어가요.
+x I go always by bus. | I always go by bus. | 일반동사 앞에 놓습니다.
+
+@a1-u3-l1
+# 영어 가족 이름은 단순합니다
+aunt는 이모, 고모, 숙모를 모두 부르는 말이고 uncle도 삼촌, 외삼촌, 고모부에 다 씁니다. cousin은 남자든 여자든 사촌입니다. sibling은 형제자매를 한꺼번에 이르는 말이지만 대화에서는 brothers and sisters를 더 많이 씁니다.
+# 나이 차이 말하기
+오빠와 남동생이 모두 brother라서 나이를 밝히려면 older나 younger를 앞에 붙입니다. parents는 두 분이라 복수입니다. '~의'를 나타낼 때 -s로 끝난 복수에는 s 뒤에 점만 찍습니다. 한 사람이면 my mother's처럼 's입니다.
+- I have two cousins. | 저는 사촌이 둘 있어요.
+- My younger brother is six. | 제 남동생은 여섯 살이에요.
+x my old sister (누나, 언니) | my older sister | old는 '늙은'이고 비교하는 말은 older입니다.
+
+@a1-u3-l5
+# 겉모습과 성격
+tall, young과 hair는 겉모습이고 kind, funny, quiet는 성격입니다. 모두 be동사 뒤에 씁니다. hair는 전체를 하나로 보아 -s를 붙이지 않고 She has short hair처럼 has와 씁니다.
+# funny와 fun
+funny는 사람을 웃게 하는 '웃긴'이고, fun은 즐거운 시간이나 활동에 쓰는 '재미있는'입니다. 놀이공원은 fun, 농담은 funny입니다. 상대의 친절에 고마울 때는 That's kind of you처럼 of를 씁니다. young의 비교형은 younger(더 어린)로, 동생을 말할 때 씁니다.
+- My uncle is funny. | 우리 삼촌은 웃겨요.
+- He has brown hair. | 그는 머리가 갈색이에요.
+x The game was funny. (즐거웠다) | The game was fun. | 즐거운 활동에는 fun을 씁니다.
+
+@a1-u4-l1
+# 셀 수 없는 음식
+water, bread, meat, cheese는 영어에서 셀 수 없는 것으로 봅니다. a bread, two waters 대신 a glass of water, a slice of cheese처럼 그릇이나 조각을 셉니다. 여러 개면 slices of ~처럼 그릇과 조각 쪽에 -s를 붙입니다.
+# 채소와 과일
+vegetable은 하나씩 셀 수 있고 [베쥐터블]로 짧게 읽습니다. fruit는 보통 -s 없이 씁니다. 식당이나 집에서 부탁할 때는 Can I have ~?가 가장 쓸모 있습니다. 고기를 안 먹는 사람은 vegetarian입니다. pear는 '배'로 [페어]입니다.
+- Can I have some bread? | 빵 좀 주시겠어요?
+- I like fruit. | 저는 과일을 좋아해요.
+x a cheese | a slice of cheese | 치즈는 조각으로 셉니다.
+
+@a1-u4-l5
+# 식당에서의 순서
+menu를 보고 → order(주문)하고 → 먹은 뒤 bill(계산서)을 부탁합니다. order는 바로 뒤에 음식을 말하며 for가 필요 없습니다. waiter를 부를 때는 Hey!가 아니라 Excuse me라고 합니다.
+# menu의 진짜 뜻
+한국어의 '메뉴'는 음식 하나를 가리키기도 하지만 영어의 menu는 음식 목록 전체입니다. 음식 하나는 dish이고, 어떤 음식이 목록에 있는지는 on the menu로 말합니다. delicious에는 이미 '아주'가 들어 있어 very와 잘 쓰지 않습니다. spicy는 '매운'이고 hot은 '뜨거운'도 됩니다.
+- I'd like to order the soup. | 수프를 주문할게요.
+- This curry is spicy. | 이 카레는 매워요.
+x This menu is good. (음식이 맛있다) | This dish is good. | 음식 하나는 dish입니다.
+
+@a1-u5-l1
+# 장소와 하는 일을 짝지으세요
+bank에서는 돈을 찾고, library에서는 책을 빌리고, supermarket에서는 장을 보고, station에서는 기차나 지하철을 탑니다. library는 책을 파는 곳이 아닙니다. 파는 곳은 bookshop입니다. park는 '공원'이면서 '주차하다'라는 동사도 됩니다.
+# 한국어와 다른 점
+hospital은 크게 아플 때 가는 종합병원입니다. 감기 정도면 go to the doctor's라고 합니다. '마트'도 영어에서는 mart보다 supermarket이라고 합니다. 장소를 말할 때는 보통 go to the ~로 the를 붙입니다.
+- I go to the library on Sundays. | 저는 일요일마다 도서관에 가요.
+- Where is the bank? | 은행이 어디에 있어요?
+x I go to library. | I go to the library. | 동네의 장소에는 보통 the를 붙입니다.
+
+@a1-u5-l5
+# 그림으로 기억하는 위치
+next to는 바로 옆, between은 두 개의 사이, opposite는 길을 두고 마주 보는 자리, behind는 뒤, near는 가까운 곳입니다. between은 A and B와 함께 씁니다. opposite와 in front of는 다릅니다. in front of는 바로 앞에 있는 것입니다.
+# of가 붙는 것과 안 붙는 것
+in front of에는 of가 꼭 있어야 하고, behind, near, opposite 뒤에는 of나 to가 없습니다. next to의 to도 빠뜨리지 마세요. 짧은 단어라 자주 틀리니 덩어리째 소리 내어 외우는 것이 좋습니다.
+- The café is next to the school. | 카페는 학교 옆에 있어요.
+- My house is near the park. | 우리 집은 공원 근처예요.
+x It's next the bank. | It's next to the bank. | next 뒤에 to가 필요합니다.
+
+@a1-u6-l1
+# 전치사가 따라다니는 동사
+wait와 listen은 바로 뒤에 사람이나 음악이 올 수 없습니다. wait for + 기다리는 것, listen to + 듣는 것이고 talk to + 사람입니다. 반대로 watch, cook, clean은 바로 뒤에 말합니다. watch TV, clean the room처럼요.
+# 두 가지 뜻
+cook은 '요리하다'이면서 '요리사'입니다. cooker는 사람이 아니라 조리 기구입니다. clean은 '청소하다'와 '깨끗한', watch는 '보다'와 '손목시계'입니다. 문장에서 어디에 있는지 보면 뜻을 알 수 있습니다. watch는 움직이는 것을 지켜볼 때 씁니다.
+- Please wait for me. | 저를 기다려 주세요.
+- I'm talking to my mum. | 엄마랑 이야기하고 있어요.
+x I'm waiting the bus. | I'm waiting for the bus. | wait 뒤에 for를 씁니다.
+
+@a1-u6-l5
+# 입고 있는 상태는 wear 하나로
+한국어는 옷은 입고, 신발은 신고, 안경은 쓰지만 영어는 모두 wear입니다. 지금 걸치고 있으면 is wearing이라고 합니다. 입는 동작은 put on입니다. dress는 여자가 입는 원피스나 드레스이고, 와이셔츠는 그냥 shirt입니다.
+# 짝이 있는 물건
+jeans와 shoes는 다리와 발이 둘이라 항상 복수입니다. 그래서 are와 함께 쓰고, 하나를 셀 때는 a pair of jeans(청바지 한 벌), a pair of shoes(신발 한 켤레)라고 합니다. tight는 '꽉 끼는'입니다.
+- She's wearing a red jacket. | 그녀는 빨간 재킷을 입고 있어요.
+- These jeans are new. | 이 청바지는 새 거예요.
+x a jeans | a pair of jeans | 짝이 있는 옷은 pair로 셉니다.
+
+@a1-u7-l1
+# 좋아하는 정도
+enjoy(즐기다)와 hate(몹시 싫어하다)는 반대쪽 끝에 있습니다. enjoy 뒤에 동사가 오면 항상 -ing를 씁니다. hobby는 '취미'이고, 여가 시간에는 in my free time이라고 합니다.
+# interested in
+관심이 있는 사람은 interested, 관심을 끄는 물건은 interesting입니다. 내가 느끼면 -ed라고 기억하세요. 뒤에는 in이 옵니다. sport는 종류에 따라 동사가 달라 공으로 하면 play, -ing로 끝나면 go, 요가처럼 혼자 하는 운동은 do를 씁니다.
+- I enjoy cooking. | 저는 요리를 즐겨요.
+- He's interested in cars. | 그는 자동차에 관심이 있어요.
+x I play swimming. | I go swimming. | -ing로 끝나는 운동에는 go를 씁니다.
+
+@a1-u7-l5
+# music과 song
+music은 셀 수 없어 a music이라고 하지 않습니다. 한 곡씩 셀 때는 song을 씁니다. '노래를 하다'는 동사 sing이고 song은 노래라는 명사입니다. listen to music, sing a song을 통째로 외우세요.
+# 영화와 배우
+movie는 watch나 see와 함께 쓰고 영국에서는 film이라고도 합니다. actor는 모음 소리로 시작하니 an이 붙습니다. favourite은 그 자체가 '가장 좋아하는'이라서 most를 더하지 않습니다. 미국에서는 favorite로 씁니다. concert에 가는 것은 go to a concert입니다.
+- What's your favourite song? | 가장 좋아하는 노래가 뭐예요?
+- I went to a concert. | 콘서트에 갔어요.
+x I like this music very much. It's a good music. | It's good music. | music 앞에는 a를 쓰지 않습니다.
+
+@a1-u8-l1
+# 사고파는 단어
+buy는 돈을 내고 사는 것, sell은 돈을 받고 파는 것입니다. 손님은 I want to buy ~, 가게에는 Do you sell ~?이라고 묻습니다. buy의 과거형은 규칙에 맞지 않아 bought[보트]로 바뀝니다. 쇼핑하러 가는 것은 go shopping이고 to가 없습니다.
+# 비싸다와 높다
+물건은 expensive나 cheap이지만 price(가격)는 high나 low입니다. '가격이 비싸다'를 그대로 옮기지 않도록 주의하세요. too expensive는 '너무 비싼'이라 살 수 없다는 뜻이 들어 있습니다.
+- This hat is cheap. | 이 모자는 싸요.
+- They sell fresh fruit. | 그들은 신선한 과일을 팔아요.
+x I go to shopping. | I go shopping. | go와 -ing 사이에 to를 넣지 않습니다.
+
+@a1-u8-l5
+# 옷 가게에서 묻는 말
+색은 What colour ~?, 크기는 What size ~?로 묻습니다. What colour do you have?는 '무슨 색이 있어요?'입니다. 크기는 small, medium, large이고 더 큰 것은 a bigger size입니다. 미국에서는 color로 씁니다.
+# try on의 it 자리
+try on은 '입어 보다, 신어 보다'입니다. 옷 이름은 뒤에 와도 되지만 it이나 them은 try와 on 사이에 넣습니다. 계산할 때는 pay by card(카드로), pay in cash(현금으로)로 전치사가 다릅니다.
+- Can I try on this shirt? | 이 셔츠 입어 봐도 돼요?
+- I'd like to pay in cash. | 현금으로 계산할게요.
+x What is colour? | What colour is it? | what과 colour를 붙여서 묻습니다.
+
+@a1-u9-l1
+# '타다'와 '그리다'
+drive는 자동차를 운전하는 것, ride는 자전거나 말처럼 올라타는 것입니다. draw는 연필로 선을 그리는 것이고 물감으로 칠하면 paint입니다. '할 수 있다'는 can + 동사원형으로 말합니다.
+# 뒤에 바로 목적어
+climb은 뒤에 바로 산 이름이 오고 to가 없습니다. 마지막 b는 소리 나지 않아 [클라임]입니다. 언어를 하는 것은 speak + 언어 이름으로 in 없이 말합니다. swim에 -ing를 붙이면 m이 하나 더 생겨 swimming이 됩니다.
+- I can speak a little English. | 저는 영어를 조금 해요.
+- Can you drive? | 운전할 줄 아세요?
+x I can drive a bike. | I can ride a bike. | 자전거는 ride입니다.
+
+@a1-u9-l5
+# 교실에서 부탁하기
+Can you ~?는 상대에게 해 달라는 부탁이고 Can I ~?는 내가 해도 되는지 묻는 말입니다. 물건을 잠깐 쓰고 돌려줄 때는 borrow(빌리다)입니다. 상대가 나에게 빌려주는 것은 lend입니다.
+# 못 들었을 때와 모를 때
+다시 말해 달라면 repeat, 뜻을 알려 달라면 explain, 철자를 알려 달라면 spell입니다. explain은 '무엇을' 먼저 말하고 사람은 to와 함께 뒤에 둡니다. close는 문과 창문에 쓰는 '닫다'이고 [클로우즈]로 끝소리가 z입니다.
+- Can I open the door? | 문을 열어도 돼요?
+- Can you spell your name? | 이름 철자를 말해 주시겠어요?
+x Can I lend your pen? | Can I borrow your pen? | 내가 빌릴 때는 borrow입니다.
+
+@a1-u10-l1
+# 날짜는 순서로
+날짜는 first, second, third처럼 순서를 나타내는 말로 읽습니다. '12월 25일'은 the twenty-fifth of December입니다. date는 며칠인지, day는 무슨 요일인지 물을 때 씁니다. 월과 요일은 항상 대문자로 시작합니다.
+# 앞에 붙는 말
+요일과 날짜 앞에는 on, 달 앞에는 in입니다. tomorrow, today, next week 앞에는 아무것도 붙이지 않습니다. holiday는 '휴가'이고 '휴가를 가다'는 go on holiday입니다. calendar는 [캘린더]로 -ar로 끝나는 철자에 주의하세요.
+- My birthday is in April. | 제 생일은 4월에 있어요.
+- See you tomorrow! | 내일 봐요!
+x in Monday | on Monday | 요일 앞에는 on을 씁니다.
+
+@a1-u10-l5
+# 시각을 읽는 두 가지
+숫자를 그대로 읽거나(seven thirty) half past와 quarter를 씁니다. past는 '지난', to는 '전'입니다. quarter는 15분이라 quarter past nine은 9시 15분, quarter to가 붙으면 다음 시각의 15분 전입니다.
+# 늦음과 약속
+late는 늦은, early는 이른입니다. '10분 늦었다'는 ten minutes late로 숫자를 앞에 둡니다. '~분 뒤에'라는 앞일은 in ten minutes라고 합니다. appointment는 병원이나 업무 예약이고, 친구와 만나는 약속은 I'm meeting a friend라고 말합니다.
+- It's half past two. | 2시 반이에요.
+- The film starts in five minutes. | 영화가 5분 뒤에 시작해요.
+x I have an appointment with my friend. (놀 약속) | I'm meeting my friend. | appointment는 병원이나 업무에 씁니다.
+
+@a1-u11-l1
+# 방과 그 안의 물건
+kitchen에는 fridge가, bedroom에는 침대가, living room에는 sofa가 있습니다. 앞에 bed, bath처럼 하는 일이 붙어 방 이름이 됩니다. 방이 두 개 이상이면 -s를 붙입니다. fridge는 refrigerator를 줄인 말입니다.
+# 집에서 화장실 묻기
+집에서는 toilet이나 restroom보다 bathroom이 자연스럽습니다. Can I use ~?로 부탁하세요. 위치는 in the kitchen(부엌 안), on the sofa(소파 위), by the window(창가)로 말합니다. 소파에 앉거나 눕는 것은 위에 있는 것이라 on입니다.
+- There's a table in the kitchen. | 부엌에 식탁이 있어요.
+- Please open the window. | 창문을 열어 주세요.
+x The milk is on the fridge. (안에) | The milk is in the fridge. | 안에 있으면 in입니다.
+
+@a1-u11-l5
+# do와 함께 쓰는 집안일
+do the dishes(설거지하다), do the laundry(빨래하다)처럼 집안일에는 do를 많이 씁니다. laundry는 셀 수 없어 a lot of laundry라고 합니다. wash는 손이나 옷을 물로 씻는 것입니다.
+# 한 단어로 된 동사
+vacuum은 청소기로 청소하다, iron은 다림질하다, tidy는 어질러진 것을 정리하다입니다. tidy는 '깔끔한'이라는 형용사도 됩니다. 반대말은 messy(지저분한)입니다. iron의 r은 거의 들리지 않으니 글자대로 읽지 않도록 조심하세요. vacuum은 [배큐엄]입니다.
+- I wash my hands before dinner. | 저는 저녁 먹기 전에 손을 씻어요.
+- My desk is tidy. | 제 책상은 깔끔해요.
+x I make the laundry. | I do the laundry. | 집안일에는 do를 씁니다.
+
+@a1-u12-l1
+# 날씨의 주인은 it
+날씨를 말할 때는 항상 It's로 시작합니다. today나 weather를 주어로 바로 쓰기보다 It's windy today처럼 말하세요. sun, wind, cloud에 -y를 붙이면 sunny, windy, cloudy라는 형용사가 됩니다.
+# rain과 snow의 두 얼굴
+rain과 snow는 '비, 눈'이라는 명사이면서 '비가 오다, 눈이 오다'라는 동사입니다. 지금 내리고 있으면 It's snowing처럼 -ing를 씁니다. 명사일 때는 셀 수 없어 a lot of rain입니다. temperature는 숫자라서 hot이 아니라 high나 low와 씁니다.
+- It's cloudy and cold. | 흐리고 추워요.
+- It rains a lot in July. | 7월에는 비가 많이 와요.
+x Today is rain. | It's raining today. | 날씨는 it으로 시작합니다.
+
+@a1-u12-l5
+# 계절과 온도
+계절 앞에는 in을 씁니다. in spring, in winter처럼요. autumn은 영국식이고 미국에서는 fall이라고 합니다. 온도는 cold(추운), cool(시원한), warm(따뜻한), hot(더운) 순으로 올라가고 freezing은 '얼 만큼 추운'입니다.
+# cold의 두 뜻
+날씨나 물이 차가우면 It's cold, 사람이 추위를 느끼면 I'm cold입니다. 감기에 걸린 것은 I have a cold로 have와 a가 꼭 필요합니다. 관사 하나로 뜻이 달라지니 문장째 외우세요. come out은 꽃이 '피다'입니다.
+- It's warm in May. | 5월에는 따뜻해요.
+- I'm cold. Can you close the window? | 추워요. 창문을 닫아 줄래요?
+x I'm a cold. | I have a cold. | 감기는 have로 말합니다.
+
+@a1-u13-l1
+# how 뒤에 붙는 말이 질문을 바꿉니다
+how often은 횟수, how long은 걸리는 시간이나 길이, how far는 거리를 묻습니다. 대답도 Twice a week, Ten minutes, Two kilometres처럼 달라집니다. how long에 이미 시간의 뜻이 있어 time을 더 쓰지 않습니다.
+# which, whose, why
+which는 정해진 몇 개 가운데 고를 때, what은 범위가 없을 때 씁니다. whose는 '누구의'로 대답에 Mina's처럼 's가 나옵니다. who's(who is)와 소리가 같지만 다른 말입니다. why로 물으면 Because ~로 대답합니다.
+- Why are you happy? | 왜 기분이 좋아요?
+- How long is the film? | 영화가 얼마나 길어요?
+x How long time is it? | How long is it? | time을 빼고 묻습니다.
+
+@a1-u13-l5
+# 신청서에 나오는 단어
+surname은 성(Kim, Lee), first name은 이름입니다. 영어로는 이름을 먼저, 성을 나중에 말합니다. address는 d가 두 개이고 email address, home address 모두에 씁니다. 나이는 How old ~?로 묻고 I'm twenty처럼 be동사로 답합니다.
+# 번호와 이메일 읽기
+전화번호는 숫자를 하나씩 읽고, 같은 숫자가 이어지면 double을 씁니다. 이메일의 점은 dot, @는 at이라고 읽습니다. '~와 결혼한'은 한국어의 '와' 때문에 with를 쓰기 쉽지만 be married to가 맞습니다. '동갑'은 the same age입니다.
+- My surname is Park. | 제 성은 박이에요.
+- What's your email address? | 이메일 주소가 뭐예요?
+x I have twenty years. | I'm twenty years old. | 나이는 be동사로 말합니다.
+
+@a1-u14-l1
+# 지난 때를 가리키는 말
+yesterday(어제), last night(어젯밤), two days ago(이틀 전)는 모두 과거형 동사와 함께 씁니다. ago는 기간 뒤에 놓고, last 앞에는 on이나 at을 붙이지 않습니다. then은 '그때'이면서 '그다음에'도 됩니다.
+# born과 busy
+'태어났다'는 I was born으로 was가 꼭 필요합니다. 뒤에는 in + 장소나 연도가 옵니다. busy는 '바쁜'이고 무엇 때문에 바쁜지는 with로 말합니다. [비지]로 읽으니 철자의 u에 속지 마세요. 가게나 길이 붐빌 때도 busy를 씁니다.
+- I was at school yesterday. | 저는 어제 학교에 있었어요.
+- She was born in 2001. | 그녀는 2001년에 태어났어요.
+x ago three days | three days ago | ago는 기간 뒤에 옵니다.
+
+@a1-u14-l5
+# 느끼는 사람은 -ed
+bored, tired, excited, worried는 사람이 느끼는 기분입니다. 지루하게 만드는 수업은 boring, 신나게 하는 여행은 exciting입니다. I'm boring이라고 하면 '나는 재미없는 사람이다'가 되니 조심하세요.
+# 감정 뒤의 작은 단어
+worried about(~이 걱정되는), excited about(~에 들뜬), angry with + 사람(~에게 화난), nervous about(~ 때문에 긴장한)처럼 뒤에 오는 말을 함께 외웁니다. nervous는 '신경질적인'이 아니라 '긴장되고 떨리는'입니다.
+- I'm nervous about the test. | 시험 때문에 긴장돼요.
+- He was tired after work. | 그는 일이 끝난 뒤 피곤했어요.
+x I'm exciting! | I'm excited! | 내가 느끼는 감정은 -ed입니다.
+
+@a1-u15-l1
+# 주말에 하는 일
+relax는 편하게 쉬는 것, chat은 가볍게 수다 떠는 것, invite는 초대하는 것입니다. 소풍은 have a picnic이나 go on a picnic, 산책은 go for a walk라고 합니다. '집으로 초대하다'는 invite + 사람 + to my house입니다.
+# 과거형 철자
+invite는 -d만 붙이고, relax와 walk는 -ed를 붙입니다. chat처럼 짧은 모음 뒤에 자음 하나로 끝나는 단어는 마지막 글자를 한 번 더 쓰고 -ed를 붙입니다. relax는 뒤쪽 [랙스]에, museum은 가운데 [지]에 힘을 줍니다.
+- We relaxed at home. | 우리는 집에서 쉬었어요.
+- I went for a walk. | 저는 산책하러 갔어요.
+x I invited to Jun. | I invited Jun. | invite 뒤에는 사람이 바로 옵니다.
+
+@a1-u15-l5
+# 모양이 바뀌는 과거형
+자주 쓰는 동사일수록 -ed를 붙이지 않고 모양이 바뀝니다. go → went, see → saw, have → had, eat → ate, get → got, come → came입니다. ate는 [에잇], saw는 [쏘]로 읽습니다. 주어가 누구든 모양은 하나입니다.
+# 부정문과 질문에서는 원래대로
+didn't나 Did가 앞에 오면 동사는 원형으로 돌아갑니다. I didn't went가 아니라 I didn't go입니다. have a good time(즐겁게 보내다), get home(집에 도착하다)처럼 짝을 지어 외우면 문장이 쉽게 나옵니다. home 앞에는 to가 없습니다.
+- I saw a good film. | 좋은 영화를 봤어요.
+- We came by train. | 우리는 기차로 왔어요.
+x Did you saw it? | Did you see it? | Did 뒤에는 원형입니다.
+
+@a1-u16-l1
+# 약속을 만드는 단어
+free는 '시간이 있는'이면서 '무료의'입니다. 사람이 주어면 앞의 뜻입니다. join은 이미 하고 있는 사람들과 함께하는 것이고 뒤에 with 없이 사람이 바로 옵니다. together는 문장 끝에 두어 '함께'를 나타냅니다.
+# plan과 ticket
+계획이 있는지 물을 때는 보통 복수 plans를 씁니다. 표는 a ticket for/to + 행사나 장소입니다. 갈 때만 쓰는 표는 a single(미국은 one-way)이고, 갔다가 오는 표는 다른 이름이 있습니다. festival은 '축제'로 앞에 힘을 줍니다.
+- I'm free on Sunday. | 일요일에 시간 있어요.
+- Let's go together. | 같이 가요.
+x Do you want to join with us? (함께하자) | Do you want to join us? | join 뒤에 with를 쓰지 않습니다.
+
+@a1-u16-l5
+# by + 교통수단
+어떻게 가는지 말할 때 by bus, by train, by taxi처럼 a나 the 없이 씁니다. 걸어서 가는 것만 by가 아니라 on을 씁니다. 다리와 발을 떠올리며 on foot으로 외우세요. 지하철은 미국에서 subway입니다.
+# take, ride, drive
+버스, 지하철, 택시, 기차는 take를 씁니다. 자전거는 올라타서 가므로 ride, 자동차를 직접 몰면 drive입니다. take 뒤에는 a나 the가 붙습니다. take the bus, take a taxi처럼요. '회사에 걸어간다'는 walk to work로도 말합니다.
+- I go to school by train. | 저는 기차로 학교에 가요.
+- We took the subway. | 우리는 지하철을 탔어요.
+x by a car | by car | by 뒤에는 관사를 쓰지 않습니다.
 `,`
+@a2-u1-l4
+# 여행 이야기의 네 가지 재료
+언제, 어디로, 누구와, 무엇을 했는지 이 네 가지만 있으면 이야기가 됩니다. 영어에서는 When(맨 앞이나 맨 끝) + went to + 장소 + with + 사람 순서로 한 문장에 담을 수 있습니다. last winter, two years ago처럼 끝난 시점이 나오면 동사는 과거형입니다.
+# 활동을 말하는 불규칙동사
+여행 이야기에는 go → went, see → saw, eat → ate, take → took, buy → bought, swim → swam이 자주 나옵니다. 두 활동은 and로 잇고 둘 다 과거형으로 맞춥니다.
+# How was it?에는 느낌으로
+It was + 형용사로 답하고 because나 but으로 이유나 아쉬운 점을 붙입니다. '재미있었다'는 It was fun입니다. funny는 '웃긴'이라는 뜻이라 여행 전체에는 어울리지 않습니다.
+# 부정문과 질문
+did나 didn't가 있으면 뒤의 동사는 원형입니다. didn't have, didn't see처럼요. 긍정문에서만 saw, had로 바뀝니다. 한 문장 안에서 didn't have ~, but we saw ~처럼 두 모양이 함께 나오기도 합니다.
+- Last winter, I went to Sokcho with my friends. | 지난겨울에 친구들과 속초에 갔어요.
+- We ate fresh fish and walked on the beach. | 신선한 생선을 먹고 바닷가를 걸었어요.
+- It was fun, but it was very cold. | 재미있었지만 아주 추웠어요.
+- I bought some postcards. | 엽서를 좀 샀어요.
+- We didn't see the sunrise. | 해돋이는 못 봤어요.
+x I went to there by train. | I went there by train. | there에는 to를 붙이지 않습니다.
+x We didn't had much money. | We didn't have much money. | didn't 뒤에는 동사원형을 씁니다.
+
+@a2-u1-l7
+# 엽서의 구성
+받는 사람(Dear) → 어디에서 쓰는지 → 한 일 → 앞으로의 일정 → 끝인사와 보낸 사람 순서입니다. on the first day, yesterday, in the afternoon 같은 말이 시간의 흐름을 알려 주므로 먼저 표시하세요.
+# 과거형에서 원래 동사 찾기
+규칙동사는 -ed로 끝나고(rented, arrived), 불규칙동사는 모양이 바뀝니다. drive → drove, see → saw, find → found, buy → bought입니다. found는 '설립하다'가 아니라 find의 과거로, 여기서는 '찾았다'입니다. climb처럼 b가 소리 나지 않는 동사도 과거형은 규칙대로입니다.
+# 이유를 묻는 문제
+Why didn't ~?의 답은 didn't가 있는 문장의 because 뒤에 있습니다. 하지 못한 일과 실제로 한 일을 구별하면서 읽으세요.
+# worth it
+be worth it은 '그만한 가치가 있다'입니다. 힘들거나 비쌌지만 보람이 있었다고 말할 때 but과 함께 씁니다.
+# 현재형으로 쓴 일정
+We go back on Friday.처럼 현재시제에 미래 시점이 붙으면 이미 정해진 비행기나 기차 일정입니다.
+- We rented bikes and rode around the lake. | 자전거를 빌려 호수 주위를 돌았다.
+- I found a nice café near the hotel. | 호텔 근처에서 좋은 카페를 찾았다.
+- It was expensive, but it was worth it. | 비쌌지만 그럴 가치가 있었다.
+- We didn't go out because it was too hot. | 너무 더워서 나가지 않았다.
+- Greetings from Busan! | 부산에서 인사 전해요!
+x It was worth. | It was worth it. | worth 뒤에는 it이나 -ing가 필요합니다.
+
+@a2-u1-l8
+# 여행담에서 숫자와 시간 듣기
+ago는 '~ 전에'로 기간 바로 뒤에 옵니다. two years ago는 '2년 전'입니다. 머문 기간은 spend의 과거 spent와 함께 나옵니다. spent a week there는 '거기서 일주일을 보냈다'입니다. mostly는 '주로'라서 가장 오래 있었던 곳을 알려 줍니다.
+# 과거 동사의 끝소리
+spent, went, slept는 끝의 t가 약합니다. took [툭], made [메이드], caught [코트]처럼 모음이 바뀐 것은 모음을 듣고 알아차려야 합니다. take a class는 '수업을 듣다'입니다.
+# but 뒤가 말하고 싶은 것
+좋은 점을 말한 뒤 but이 나오면 아쉬운 점이 이어집니다. too + 형용사는 '너무 ~하다'로 부정적인 느낌입니다. very hot은 그냥 많이 더운 것이고, too hot은 견디기 힘들었다는 뜻입니다.
+# 좋았다는 말의 다른 표현
+'집에 가기 싫었다'고 하면 여행이 무척 좋았다는 뜻입니다. 이렇게 돌려 말하는 문장의 속뜻도 생각하며 들으세요. come home, go home에는 to가 없습니다.
+- My best trip was to Taiwan. | 내 최고의 여행은 대만 여행이었다.
+- We spent five days in Osaka. | 우리는 오사카에서 닷새를 보냈다.
+- I went there two years ago. | 2년 전에 거기에 갔다.
+- The hotel was too noisy. | 호텔이 너무 시끄러웠다.
+- I didn't want to leave. | 떠나고 싶지 않았다.
+x I spent there a week. | I spent a week there. | spend 바로 뒤에는 기간이 옵니다.
+x before three years | three years ago | 지금부터 '~ 전'은 ago로 말합니다.
+
+@a2-u1-l9
+# 친구에게 쓰는 이메일의 네 부분
+인사(Hi + 이름, + 안부) → 휴가 이야기 → 소감 → 마무리(답장 부탁, 끝인사, 이름)입니다. 친구에게는 Dear Sir나 To whom it may concern 같은 격식 표현을 쓰지 않습니다.
+# 본문의 모든 동사를 과거로
+last month, last week로 시작했다면 그 이야기 안의 동사는 전부 과거형이어야 합니다. and 뒤의 동사까지 확인하세요. 안부를 묻는 문장(How are you?)과 지금의 느낌(I miss it)은 현재형 그대로입니다.
+# 이야기를 이어 주는 말
+On the first day, The next day, In the evening, On the last day로 문장을 시작하면 순서가 분명해집니다. 하루에 하나씩만 골라 쓰면 충분합니다.
+# 소감과 마무리
+The best part was ~(가장 좋았던 건 ~)로 소감을 쓰고, How was your holiday?나 Write soon!으로 상대에게 말을 건넵니다. 끝인사는 Love, Take care, See you soon, 가운데 하나를 쓰고 다음 줄에 이름을 씁니다.
+- Hi Minsu, how are you? | 안녕 민수야, 잘 지내?
+- Last month I went to Yeosu with my sister. | 지난달에 언니와 여수에 갔어.
+- On the first day, we took a boat. | 첫날에는 배를 탔어.
+- The best part was the night view. | 가장 좋았던 건 야경이었어.
+- Write soon! | 곧 답장해 줘!
+x I went to Yeosu and take many photos. | I went to Yeosu and took many photos. | and 뒤의 동사도 과거형으로 맞춥니다.
+
+@a2-u2-l4
+# 정해 둔 계획은 be going to
+이미 마음먹은 일은 I'm going to + 동사원형입니다. 주어에 따라 am, is, are가 바뀌고, 부정은 I'm not going to입니다. 대화에서는 [거너]처럼 줄여 들리지만 말할 때는 또박또박 going to라고 해도 괜찮습니다.
+# 언제, 왜를 덧붙이기
+next year, this summer, in March 같은 시간 표현을 맨 앞이나 맨 끝에 둡니다. 이유는 because + 문장, 또는 to + 동사원형(~하려고)으로 말합니다. to save money처럼 to를 쓰면 짧고 자연스럽습니다.
+# 질문에 답하기
+Are you going to ~?에는 Yes, I am. / No, I'm not.으로 답합니다. Yes, I do나 Yes, I going이 아닙니다. 짧은 대답 뒤에 계획을 한 문장 더하세요.
+# 하지 않을 일
+What aren't you going to do?는 하지 않기로 한 일을 묻습니다. I'm not going to + 동사로 답하면 됩니다. 질문이 부정이어도 말하는 방법은 같습니다.
+# 두 계획을 한 번에
+going to 뒤에 동사 두 개를 and로 이을 수 있습니다. 두 번째 동사도 원형이고 going to를 되풀이하지 않습니다.
+- Next year, I'm going to change jobs. | 내년에 직장을 옮길 거예요.
+- I'm going to study French to travel in Europe. | 유럽을 여행하려고 프랑스어를 공부할 거예요.
+- Yes, I am. I like my city. | 네, 그럴 거예요. 제 도시가 좋거든요.
+- I'm not going to work on weekends. | 주말에는 일하지 않을 거예요.
+- Are you going to move? | 이사할 거예요?
+x I going to learn piano. | I'm going to learn the piano. | be동사를 빠뜨리지 마세요.
+x I'm going to studying. | I'm going to study. | to 뒤에는 동사원형을 씁니다.
+
+@a2-u2-l7
+# 결심 글에서 찾을 것
+사람마다 무엇을 할지(I'm going to), 왜 하는지(for, to, because), 무엇을 이미 했는지, 주변에서 뭐라고 하는지가 나옵니다. 이름별로 나누어 읽고, 질문의 이름과 같은 문단에서 답을 찾으세요.
+# going to와 will 구별하기
+going to는 이미 정한 계획입니다. will은 앞일을 예측하거나(I think it will) 그 자리에서 강하게 다짐할 때(I won't!) 씁니다. probably(아마)와 definitely(분명히)는 will 바로 뒤에 옵니다. won't는 will not의 줄임말입니다.
+# 이미 한 일은 have + 과거분사
+I've already bought는 '벌써 샀다'입니다. 계획을 위해 준비를 끝냈다는 뜻으로, 앞으로 할 일과 구별해야 합니다. 진행형 + 미래 시간(I'm starting on Monday)은 날짜까지 잡힌 일정입니다.
+# miss의 뜻
+miss는 '놓치다' 말고도 '그리워하다, 없어서 아쉬워하다'라는 뜻이 있습니다. 끊거나 떠난 것 뒤에 나오면 이 뜻입니다.
+# 전문가의 말
+마지막 문단의 Experts say 뒤에는 조언이 나옵니다. small and specific은 '작고 구체적인'입니다. 구체적인 목표에는 언제, 얼마나가 들어 있습니다.
+- She's going to save money for a new laptop. | 그녀는 새 노트북을 사려고 돈을 모을 것이다.
+- I'll probably be tired. | 나는 아마 피곤할 것이다.
+- I've already bought the tickets. | 표는 벌써 샀다.
+- I'm starting a new job on Monday. | 월요일에 새 일을 시작한다.
+- I miss my old friends. | 옛 친구들이 그립다.
+x I will probably to stop. | I will probably stop. | will 뒤에는 동사원형만 옵니다.
+
+@a2-u2-l8
+# 확실한 계획과 아직 모르는 계획
+We're going to가 들리면 정해진 계획, I think I'll이나 We'll probably가 들리면 아직 정하지 않은 생각입니다. it depends on은 '~에 달려 있다'이므로 조건에 따라 바뀔 수 있다는 신호입니다.
+# 누가 하는지 듣기
+주어가 바뀌면 계획도 다릅니다. isn't going to와 is going to가 이어서 나오면 앞은 하지 않을 일, 뒤는 실제로 할 일입니다. 부정의 n't를 놓치면 답이 반대가 됩니다.
+# won't와 want
+won't는 입술을 둥글게 [워운트], want는 [원트]에 가깝습니다. won't 뒤에는 동사원형이 바로 오고, want 뒤에는 to나 명사가 옵니다. 소리가 헷갈리면 뒤의 구조로 판단하세요.
+# 받아쓰기 요령
+going to는 [거너]로, I'll은 [아일]처럼 짧게 들립니다. 달 이름 앞의 in, 요일 앞의 on은 약하게 지나가므로 문법으로 채워 넣으세요. yet은 '아직'으로 부정문 끝에 옵니다.
+- We're going to visit my uncle in May. | 우리는 5월에 삼촌을 찾아뵐 거야.
+- He isn't going to come. He's going to study. | 그는 오지 않고 공부할 거야.
+- I think I'll stay home. | 집에 있을까 해.
+- It depends on my work. | 내 일에 달려 있어.
+- I won't be late. | 늦지 않을게.
+x It depends the weather. | It depends on the weather. | depend에는 on이 필요합니다.
+
+@a2-u2-l9
+# 계획 문단의 흐름
+가까운 일에서 먼 일로 나아갑니다. First → Then → After that → In five years 순서로 쓰고, 마지막에 희망을 한 문장 넣으세요. 첫 문장은 I have some plans for the next five years.처럼 주제를 알려 주면 좋습니다.
+# 세 가지 미래 표현을 나누어 쓰기
+이미 정한 계획은 going to, 바라는 일은 hope to + 동사, 확실하지 않은 예측은 will probably나 I think I'll입니다. 모든 문장을 will로 쓰면 무엇이 진짜 계획인지 알 수 없습니다.
+# in five years의 뜻
+in + 기간은 '지금부터 ~ 뒤에'입니다. in five years는 '5년 뒤에', for five years는 '5년 동안', by next year는 '내년까지'입니다. after five years라고 하면 어색합니다.
+# 이유와 과정 넣기
+계획만 늘어놓지 말고 because나 to + 동사로 이유를 붙이세요. '이것을 하려고 먼저 저것을 한다'는 관계가 보이면 좋은 글이 됩니다.
+- First, I'm going to finish school. | 먼저 학교를 마칠 것이다.
+- After that, I'm going to look for a job. | 그다음 일자리를 찾을 것이다.
+- I hope to live near the sea. | 바다 근처에 살고 싶다. | 희망
+- I'll probably buy a small car. | 아마 작은 차를 살 것이다. | 예측
+- In five years, I want to have my own shop. | 5년 뒤에는 내 가게를 갖고 싶다.
+x I hope living in Canada. | I hope to live in Canada. | hope 뒤에는 to + 동사원형이 옵니다.
+x After five years I will be a chef. | In five years I will be a chef. | 지금부터 5년 뒤는 in five years입니다.
+
+@a2-u3-l4
+# 비교 문장 만들기
+A is + 비교급 + than + B입니다. 짧은 형용사는 -er(smaller, cheaper), 긴 형용사는 more(more expensive, more crowded)를 씁니다. y로 끝나면 -ier(busier, noisier), good은 better, bad는 worse, far는 further로 바뀝니다. 형용사 두 개를 and로 이어도 than은 한 번만 씁니다.
+# 차이의 크기
+much나 a lot은 '훨씬', a bit이나 a little은 '조금'입니다. 비교급 앞에 놓습니다. very는 비교급 앞에 쓸 수 없습니다.
+# 도시를 비교할 항목
+크기(bigger), 물가(cheaper), 교통(more convenient), 분위기(quieter, more exciting), 자연(closer to the sea) 가운데 두세 가지를 고르세요. but으로 장점과 단점을 함께 말하면 설득력이 생깁니다.
+# prefer로 선택 말하기
+I prefer A는 'A가 더 좋다'입니다. 비교 대상을 말할 때는 prefer A to B로, than이 아니라 to를 씁니다. 이유는 because it's + 비교급으로 붙입니다.
+# 나쁜 점 말하기
+What's worse는 '무엇이 더 나쁜가'입니다. traffic은 셀 수 없으므로 The traffic is worse라고 합니다.
+- Daegu is hotter than Seoul in summer. | 대구는 여름에 서울보다 더워요.
+- My town is quieter and cleaner. | 우리 동네가 더 조용하고 깨끗해요.
+- Rent is much more expensive here. | 여기는 월세가 훨씬 비싸요.
+- I prefer small towns to big cities. | 저는 대도시보다 작은 도시가 더 좋아요.
+- It's a bit further from the airport. | 공항에서 조금 더 멀어요.
+x Seoul is more big than Suwon. | Seoul is bigger than Suwon. | 짧은 형용사에는 more를 쓰지 않습니다.
+x It is very cheaper. | It is much cheaper. | 비교급은 much로 강조합니다.
+
+@a2-u3-l7
+# 비교 리뷰 읽기
+두 제품이 한 문단씩 나오지만 문장 속 it이 어느 쪽인지 계속 확인해야 합니다. its camera is better라고 하면 it은 그 문단의 제품이고, 비교 대상은 다른 제품입니다. 가격, 무게, 배터리, 카메라를 표로 정리하며 읽으면 좋습니다.
+# 비교급만 보고 반대쪽도 알기
+A가 더 가볍다면 B는 더 무겁습니다. 문제는 글에 쓰인 말의 반대편을 묻기도 합니다. lighter와 heavier, cheaper와 more expensive를 짝으로 알아 두세요.
+# as … as의 의미
+as big as는 '~만큼 큰', 즉 같다는 뜻입니다. just를 붙이면 '똑같이'가 됩니다. not as good as는 '~만큼 좋지 않은', 다시 말해 더 나쁘다는 뜻입니다. 뒤의 as 이하는 생략되기도 합니다.
+# 가격 차이 계산
+costs 뒤의 금액 두 개를 빼면 됩니다. 두 가격이 떨어져 있으니 먼저 둘 다 찾으세요.
+# 결론 찾기
+verdict는 '최종 평가', value for money는 '가격 대비 만족도'입니다. if ~ is important to you 뒤에는 그런 사람에게 맞는 제품이 나옵니다. last는 '지속되다', drop은 '떨어뜨리다'입니다.
+- This laptop is lighter than mine. | 이 노트북은 내 것보다 가볍다.
+- The screen isn't as bright. | 화면이 그만큼 밝지 않다. | 더 어둡다는 뜻
+- It's just as fast as the new one. | 새것과 똑같이 빠르다.
+- The battery lasts ten hours. | 배터리가 10시간 간다.
+- good value for money | 가성비가 좋은 것
+x It isn't as better as mine. | It isn't as good as mine. | as와 as 사이에는 원래 형용사를 씁니다.
+
+@a2-u3-l8
+# 집을 비교하는 대화
+flat은 영국식 '아파트'입니다. 첫 번째 집(the first one)과 두 번째 집(the second one) 가운데 어느 쪽 이야기인지 문장 첫머리에서 정해집니다. one은 flat을 대신합니다.
+# 숫자가 붙은 비교
+two metres longer, ten thousand won cheaper처럼 차이의 크기가 비교급 앞에 옵니다. 숫자는 그 집의 가격이 아니라 두 집의 차이입니다. a month는 '한 달에'입니다.
+# -er 소리 듣기
+비교급 -er은 [어]로 약하게 끝나고, than은 [던]처럼 줄어듭니다. big과 bigger, noisy와 noisier처럼 한 음절이 더 들리는지 확인하세요. further는 far의 비교급으로 뒤에 from이 옵니다.
+# not as … as
+the other one은 '다른 하나'입니다. isn't as A as the other one이라고 하면 그 집이 덜 A하다는 뜻입니다. 부정어를 놓치면 반대로 듣게 됩니다.
+# 이유와 결과
+so 앞의 이유와 뒤의 결과를 함께 들으세요. main road는 큰길입니다. 말하기 문제에서는 I'd choose ~ because it's + 비교급으로 선택과 이유를 말합니다.
+- The second flat is smaller but newer. | 두 번째 집은 작지만 더 새 집이다.
+- It's fifty thousand won cheaper a month. | 한 달에 5만 원 더 싸다.
+- The bathroom isn't as big as this one. | 욕실이 여기만큼 크지 않다.
+- It's further from my office. | 내 사무실에서 더 멀다.
+- I'd choose the first one. | 나라면 첫 번째를 고르겠다.
+x It's more far from here. | It's further from here. | far의 비교급은 further 또는 farther입니다.
+
+@a2-u3-l9
+# 비교 단락의 뼈대
+주제문 → 비교 1 → 비교 2 → 비교 3 → 결론 순서입니다. 주제문은 무엇과 무엇을 비교하는지, 비슷한지 다른지를 밝히는 문장입니다. 한쪽의 좋은 점 하나만 말하는 문장은 주제문이 되기 어렵습니다.
+# 항목별로 비교하기
+물가, 공기, 교통, 할 일처럼 항목을 정해 두 곳을 나란히 비교하세요. 도시 이야기를 다 쓰고 시골 이야기를 따로 쓰면 비교가 잘 보이지 않습니다.
+# 비교급과 as … as 섞기
+비교급 + than, much + 비교급, not as + 형용사 + as를 번갈아 쓰면 문장이 단조롭지 않습니다. 같은 내용을 A is cheaper than B 또는 B is not as cheap as A로 바꿔 쓸 수 있습니다.
+# 대조를 보여 주는 연결어
+However와 On the other hand는 문장 맨 앞에 쓰고 쉼표를 붙입니다. but은 한 문장 안에서 두 부분을 잇습니다. Also나 For example은 덧붙이거나 예를 드는 말이지 대조가 아닙니다.
+# 결론
+Overall 또는 I prefer ~ because로 자신의 선택을 밝히며 끝냅니다.
+- City life and country life are very different. | 도시 생활과 시골 생활은 아주 다르다.
+- Houses are cheaper in the countryside. | 시골은 집이 더 싸다.
+- However, there are fewer jobs. | 하지만 일자리가 더 적다. | 문장 맨 앞 + 쉼표
+- The air isn't as clean in the city. | 도시는 공기가 그만큼 깨끗하지 않다.
+- Overall, I prefer the countryside. | 전체적으로 나는 시골이 더 좋다.
+x It is quiet, however it is boring. | It is quiet. However, it is boring. | however는 두 문장을 쉼표만으로 잇지 못합니다.
+
+@a2-u4-l4
+# 최고의 경험을 말하는 틀
+the + 최상급 + 명사 + I've ever + 과거분사입니다. '지금까지 ~한 것 중 가장 ~한'이라는 뜻입니다. the best film I've ever seen처럼 말하세요. ever는 '지금까지'라는 뜻으로 have와 과거분사 사이에 들어갑니다.
+# 과거분사 확인하기
+eat → eaten, see → seen, take → taken, do → done, visit → visited, hear → heard, read → read(발음은 [레드])입니다. 과거형 ate, saw, took을 넣지 않도록 주의하세요.
+# 최상급 만들기
+짧은 말은 the -est(the happiest, the scariest), 긴 말은 the most(the most beautiful), good은 the best, bad는 the worst입니다. 대부분 the가 붙지만 my best friend처럼 소유격이 있으면 the를 뺍니다.
+# 질문에 답하기
+최상급 질문에는 The best ~ was …로 받은 뒤 언제, 왜를 과거시제로 덧붙입니다. '내 인생에서'는 of my life라고 하고 in my life도 쓸 수 있습니다.
+# 솔직하게 말하기
+정말 '최고'가 아니어도 one of the best + 복수 명사(가장 좋은 것 중 하나)라고 하면 부담 없이 말할 수 있습니다.
+- It was the best concert I've ever seen. | 지금까지 본 것 중 최고의 공연이었어요.
+- The worst food I've ever had was at a station. | 지금까지 먹은 최악의 음식은 역에서였어요.
+- That was the longest day of my life. | 내 인생에서 가장 긴 하루였어요.
+- It was last spring in Gyeongju. | 지난봄 경주에서였어요.
+- It's one of the nicest places in Korea. | 한국에서 가장 멋진 곳 중 하나예요.
+x the best food I've ever ate | the best food I've ever eaten | have 뒤에는 과거분사를 씁니다.
+x the most happiest day | the happiest day | most와 -est를 함께 쓰지 않습니다.
+
+@a2-u4-l7
+# 기록에 관한 글 읽기
+the + 최상급 + 명사가 나올 때마다 '무엇이 – 어떤 면에서 – 얼마나'를 연결하세요. 숫자 옆의 단위도 중요합니다. metres는 높이나 길이, degrees는 온도, people은 인구입니다.
+# 범위가 좁은 최상급에 주의
+the biggest hot desert와 the biggest desert of all은 다릅니다. 앞에 붙은 단어 하나(hot)가 범위를 좁힙니다. of all은 '모든 것 중에서'입니다. 이런 차이가 문제로 자주 나옵니다.
+# 단어의 정의 찾기
+because나 is a place with 뒤에는 그 단어가 무슨 뜻인지 설명이 나옵니다. 우리가 아는 이미지와 글의 정의가 다르면 글을 따라야 합니다. 사막은 '더운 곳'이 아니라 '비나 눈이 아주 적은 곳'입니다.
+# 최상급과 비교급은 같은 말이 될 수 있습니다
+가장 크다는 말은 '다른 모든 것보다 크다(bigger than all ~)'로 바꿔 말할 수 있습니다. 선택지에서 이런 바꿔 말하기를 찾으세요.
+# 뜻밖의 사실은 but 뒤에
+huge와 tiny처럼 반대되는 말이 but을 사이에 두고 나오면 글쓴이가 놀라운 점을 말하는 것입니다. population은 인구, record는 '기록' 또는 '기록하다'입니다.
+- the longest river in the world | 세계에서 가장 긴 강
+- one of the oldest cities in Asia | 아시아에서 가장 오래된 도시 중 하나
+- It is higher than any other mountain here. | 이곳의 다른 어떤 산보다 높다.
+- minus twenty degrees | 영하 20도
+- The island is small, but its population is large. | 섬은 작지만 인구는 많다.
+x the highest mountain of the world | the highest mountain in the world | 장소의 범위에는 in을 씁니다.
+
+@a2-u4-l8
+# 퀴즈 질문의 틀
+What's the + 최상급 + 명사 + in + 장소?입니다. 보기를 주고 고르게 할 때는 Which를 쓰고 끝에 A, B, or C를 말합니다. or 앞에서는 억양이 올라가고 마지막에서 내려갑니다.
+# 최상급의 끝소리 -est
+-est는 [이스트]로 약하게 붙습니다. 뒤 단어가 m이나 r 같은 자음으로 시작하면 t가 거의 들리지 않아 largest island, highest mountain이 이어져 들립니다. 앞에 the가 있으면 최상급이라고 판단하세요.
+# 긴 숫자 듣기
+천 단위는 thousand, 백 단위는 hundred로 끊고, 영국식은 hundred 뒤에 and를 넣습니다. 1,250은 one thousand two hundred and fifty입니다. thousand를 들으면 쉼표를 찍고 다음 숫자를 기다리세요.
+# also와 기간의 of
+also는 '또한'으로 앞의 내용에 정보를 더합니다. of the day, of the year처럼 기간을 말할 때는 최상급 뒤에 of를 씁니다. 장소는 in입니다.
+# 나라의 지리
+한국의 지리를 다루므로 산, 섬, 강 이름을 영어 발음으로 들을 준비를 하세요. 말하기에서는 직접 최상급 질문을 만들어 보게 됩니다.
+- What's the biggest city in Korea? | 한국에서 가장 큰 도시는 어디인가요?
+- Which is the oldest: A, B, or C? | A, B, C 중 가장 오래된 것은?
+- That's right! | 맞습니다!
+- two thousand three hundred and ten | 2,310
+- the best answer of the day | 오늘 최고의 답
+x Which is longest river? | Which is the longest river? | 최상급 앞에 the를 넣으세요.
+
+@a2-u4-l9
+# 리뷰의 순서
+한 줄 결론 → 위치와 분위기 → 가장 좋았던 점 → 아쉬운 점 → 추천 순서로 씁니다. 첫 문장에 장소 이름과 최상급을 함께 넣으면 읽는 사람이 바로 무엇에 관한 글인지 알 수 있습니다.
+# the best … I've ever been to
+식당이나 도시처럼 '가 본' 곳에는 been to를 씁니다. 전치사 to를 끝에 꼭 남겨 두세요. 먹어 본 음식은 I've ever eaten, 방문한 곳은 I've ever visited(전치사 없음)입니다.
+# 범위를 나타내는 전치사
+장소 안에서는 in(in the city), 기간이나 무리 가운데서는 of(of the year, of all), 메뉴는 on(on the menu)입니다. menu는 종이 위의 목록이라 on을 씁니다.
+# one of the most
+최고라고 단정하기 어려우면 one of the most popular cafés처럼 씁니다. 뒤 명사는 반드시 복수입니다.
+# 추천하는 문장
+I recommend + 명사 또는 -ing입니다. I recommend visiting in spring.처럼 씁니다. I recommend you to visit은 어색한 표현입니다.
+- It's the best café I've ever been to. | 내가 가 본 카페 중 최고다.
+- The staff are the friendliest in town. | 직원들이 동네에서 가장 친절하다.
+- It's one of the most popular places in Jeonju. | 전주에서 가장 인기 있는 곳 중 하나다.
+- The only problem was the noise. | 유일한 문제는 소음이었다.
+- I recommend trying the cheesecake. | 치즈케이크를 먹어 보기를 추천한다.
+x one of the best restaurant | one of the best restaurants | one of 뒤에는 복수 명사가 옵니다.
+x the best place I've ever been | the best place I've ever been to | 가 본 곳에는 to가 필요합니다.
+
+@a2-u5-l4
+# 아픈 곳 말하기
+병 이름은 I have a + 증상(a headache, a cold, a fever, a sore throat)으로 말합니다. 몸의 부위가 아프면 My + 부위 + hurts입니다. My back hurts.처럼요. I'm headache는 틀린 말입니다.
+# 언제부터 아팠는지
+지금까지 계속 아프면 현재완료 I've had를 씁니다. 시작한 때는 since(since Monday), 걸린 기간은 for(for three days)입니다. How long으로 물으면 for나 since로 답합니다.
+# 의사의 첫 질문
+What seems to be the problem?은 '어디가 불편하세요?'라는 뜻입니다. problem이 있다고 겁낼 필요 없이 증상을 말하면 됩니다.
+# 의사에게 물어보기
+Should I + 동사원형?은 '~해야 하나요?'이고, 약에 대해서는 How often should I take it?(얼마나 자주 먹어야 하나요?)처럼 묻습니다. 약을 먹는 것은 eat이 아니라 take medicine입니다.
+# 친구에게 조언하기
+You should + 동사원형으로 말하고, 두 가지면 and 뒤에도 원형을 씁니다. should 뒤에 to를 넣지 않습니다. plenty of는 '충분히 많은'입니다.
+- I have a sore throat and a cough. | 목이 아프고 기침이 나요.
+- My stomach hurts. | 배가 아파요.
+- I've had this cold for a week. | 일주일째 감기를 앓고 있어요.
+- Should I stay home from work? | 회사를 쉬어야 할까요?
+- You should rest and eat something warm. | 쉬면서 따뜻한 것을 드세요.
+x I'm headache. | I have a headache. | 두통은 have와 함께 말합니다.
+x I have a fever since Monday. | I've had a fever since Monday. | since에는 현재완료를 씁니다.
+
+@a2-u5-l7
+# 조언 글의 구조
+First, Second, Also, Finally가 새 조언의 시작을 알립니다. 조언마다 '무엇을 하라 – 왜'가 한 쌍이므로, 조언을 찾으면 바로 뒤의 because나 설명까지 읽으세요. 제목과 마지막 문장을 합치면 글의 주제가 보입니다.
+# 조언의 여러 모습
+You should(~하는 게 좋다), try to(~하도록 해 보라), why don't you(~하는 게 어때), Don't(~하지 마라)는 모두 조언입니다. why don't you는 이유를 묻는 말이 아닙니다.
+# don't have to와 shouldn't
+don't have to는 '~할 필요가 없다'(해도 되고 안 해도 됨), shouldn't는 '~하지 않는 게 좋다'입니다. 둘을 바꿔 이해하면 글의 뜻이 달라집니다.
+# by then, instead of
+by then은 '그때쯤이면 이미'입니다. feel thirsty는 '목이 마르다'이고, already는 '이미'입니다. 몸은 목이 마르기 전부터 신호를 보낸다는 내용을 이해하는 열쇠입니다.
+# keep + 목적어 + 형용사
+keep you warm은 '너를 따뜻하게 해 주다'처럼 어떤 상태가 계속되게 한다는 뜻입니다. awake는 '깨어 있는', skip은 '거르다', junk food는 몸에 좋지 않은 간식류입니다.
+- Try to go to bed before midnight. | 자정 전에 자도록 해 보세요.
+- You don't have to run every day. | 매일 뛸 필요는 없다.
+- Why don't you walk to work? | 걸어서 출근하는 게 어때요?
+- Coffee keeps me awake. | 커피를 마시면 잠이 안 온다.
+- Small changes make a big difference. | 작은 변화가 큰 차이를 만든다.
+x You should to sleep more. | You should sleep more. | should 뒤에는 to가 없습니다.
+
+@a2-u5-l8
+# 약국 대화의 흐름
+증상 말하기 → 약 추천 → 먹는 방법 → 주의할 점 → 낫지 않을 때 할 일 순서입니다. 숫자와 before, after가 들리는 부분이 가장 중요합니다.
+# 복용법 듣기
+Take + 몇 알 + 하루 몇 번 + 언제 순서로 나옵니다. tablet이나 pill은 알약입니다. twice a day(하루 두 번), before meals(식전), after meals(식후), before bed(자기 전)를 알아 두세요. one tablet의 one과 three times의 three를 섞지 않도록 적으면서 들으세요.
+# 하지 말라는 말
+shouldn't나 don't가 들리면 주의 사항입니다. with this medicine은 '이 약과 함께'라는 뜻입니다. should의 l은 소리 나지 않고, shouldn't의 끝 t는 약해서 [슈든]처럼 들립니다.
+# If로 시작하는 안내
+If you still feel ill은 '그래도 계속 아프면'입니다. you'd better는 you had better의 줄임말로 '~하는 게 좋겠다'는 강한 조언입니다. 'd는 거의 들리지 않습니다.
+# 약 달라고 하기
+Do you have anything for + 증상?은 '~에 듣는 약 있나요?'입니다. slight는 '가벼운', sore throat은 '목 아픔'입니다.
+- Do you have anything for a cough? | 기침약 있나요?
+- Take two tablets twice a day. | 하루 두 번 두 알씩 드세요.
+- before meals | 식전에
+- You shouldn't drive after taking this. | 이 약을 드신 뒤에는 운전하지 마세요.
+- You'd better see a doctor. | 병원에 가 보시는 게 좋겠어요.
+x You'd better to rest. | You'd better rest. | had better 뒤에는 동사원형입니다.
+x eat medicine | take medicine | 약은 take와 함께 씁니다.
+
+@a2-u5-l9
+# 아픈 친구에게 쓰는 메시지
+공감 → 조언 2~3가지 → 도와주겠다는 말 → 격려 순서로 씁니다. 처음부터 '이렇게 해'라고 하면 차갑게 들리므로 먼저 마음을 표현하세요.
+# 공감하는 말
+I'm sorry to hear (that) ~은 '~라니 안됐다'입니다. sorry지만 사과가 아닙니다. 뒤에는 you're ill처럼 문장이 옵니다. 놀리거나 나무라는 말로 시작하지 않습니다.
+# 조언을 부드럽게
+You should + 동사원형, Why don't you + 동사원형?, Try + -ing를 섞어 쓰면 명령처럼 들리지 않습니다. shouldn't 뒤에도 원형만 옵니다. to나 -ing를 넣지 마세요.
+# 도와주겠다는 말
+Let me know if you need anything.(필요한 게 있으면 알려 줘), I can bring you some soup.(수프를 가져다줄 수 있어)처럼 씁니다. if 뒤에는 will을 쓰지 않습니다.
+# 마무리
+Get well soon!은 '빨리 나아!'입니다. well은 여기서 '건강한'이라는 뜻입니다. Take care도 좋습니다.
+- I'm sorry to hear you have the flu. | 독감에 걸렸다니 안됐다.
+- You should sleep a lot. | 잠을 많이 자는 게 좋아.
+- Why don't you drink some ginger tea? | 생강차를 마셔 보는 게 어때?
+- Let me know if you need anything. | 필요한 게 있으면 알려 줘.
+- Get well soon! | 빨리 나아!
+x I'm sorry to hear about you are sick. | I'm sorry to hear you are sick. | 문장 앞에는 about을 쓰지 않습니다.
+
+@a2-u6-l4
+# 규칙을 말하는 세 가지 표현
+꼭 해야 하는 일은 have to, 안 해도 되는 일은 don't have to, 하면 안 되는 일은 can't나 mustn't입니다. 한국어로 '안 해도 된다'와 '하면 안 된다'가 전혀 다르듯이 영어도 완전히 다른 말입니다.
+# have to의 변화
+he나 she에는 has to, 질문은 Do you have to?, 부정은 don't have to입니다. 지난 일은 had to, 지난 일을 물을 때는 Did you have to?입니다. have to는 [해프터]처럼 붙여 발음합니다.
+# 장소를 앞에 두기
+At my school, In our office처럼 어디의 규칙인지 먼저 말하면 듣는 사람이 이해하기 쉽습니다. 규칙은 모두에게 해당하므로 we를 주어로 쓰는 것이 자연스럽습니다.
+# 짧은 대답
+Do you have to ~?에는 Yes, I do. / No, I don't.로 답합니다. Yes, I have는 틀립니다. Did로 물으면 Yes, I did.입니다.
+# but으로 대비하기
+안 해도 되는 일과 해야 하는 일을 but으로 이으면 규칙이 분명해집니다. neat은 '단정한', suit은 '정장'입니다.
+- At my office, we have to wear a name card. | 우리 회사에서는 이름표를 달아야 해요.
+- I have to answer a lot of emails. | 이메일에 많이 답해야 해요.
+- We don't have to work on Saturdays. | 토요일에는 일하지 않아도 돼요.
+- You can't eat in the library. | 도서관에서는 먹으면 안 돼요.
+- We had to clean the classroom. | 교실을 청소해야 했어요.
+x She have to go now. | She has to go now. | she에는 has to를 씁니다.
+x You don't have to smoke here. (금지) | You can't smoke here. | don't have to는 금지가 아니라 '안 해도 된다'입니다.
+
+@a2-u6-l7
+# 규칙문은 번호로 나누어 읽기
+한 번호에 한 주제가 들어 있습니다. 질문의 단어(visitors, kitchen, smoking)로 번호를 먼저 찾고, 그 안에서 시간과 조건을 확인하세요.
+# 의무, 금지, 불필요
+have to와 must는 의무, mustn't와 must not, is not allowed는 금지, don't have to는 불필요입니다. 같은 must라도 not이 붙으면 '안 해도 된다'가 아니라 '하면 안 된다'입니다.
+# allowed와 not anywhere
+be allowed는 '허용되다'입니다. not ~ anywhere는 '어디에서도 ~ 아니다'이므로 한 군데도 되는 곳이 없습니다. including은 '~을 포함해서'입니다.
+# 시간 조건
+from A to B, between A and B는 그 사이의 시간입니다. 질문의 시각이 그 범위 안에 있는지 계산해 보세요. 밤 11시에서 아침 7시처럼 날짜를 넘기는 범위에 주의합니다. more than three nights는 3박을 넘을 때이고 3박은 들어가지 않습니다.
+# keep + 물건 + 형용사
+keep the kitchen clean은 '부엌을 깨끗하게 유지하다'입니다. tidy는 '정돈된', sign in은 '방문 기록을 적다', overnight은 '하룻밤', resident는 '거주자'입니다.
+- Guests must sign in at the office. | 손님은 사무실에서 방문 기록을 적어야 합니다.
+- Pets are not allowed. | 반려동물은 안 됩니다.
+- You mustn't cook in your room. | 방에서 요리하면 안 됩니다.
+- Please keep the hall clean. | 복도를 깨끗하게 유지해 주세요.
+- If you lose your key, tell the office. | 열쇠를 잃어버리면 사무실에 알리세요.
+x You must not pay. It's free. | You don't have to pay. It's free. | 필요가 없다는 뜻이면 don't have to입니다.
+
+@a2-u6-l8
+# 첫날 안내를 들을 때
+세 칸을 만들어 들으세요. 해야 하는 일(have to), 하면 안 되는 일(mustn't), 안 해도 되는 일(don't have to). 문장마다 어느 칸인지 정하면 내용이 정리됩니다.
+# 소리의 차이
+have to는 [해프터], don't have to는 앞의 don't가 강하게 들립니다. mustn't는 가운데 t가 소리 나지 않아 [머슨트]입니다. must의 부정이라는 것을 소리로 익혀 두세요.
+# by와 until
+by nine은 '9시까지 (도착하면 됨)', until nine은 '9시까지 (계속)'입니다. 마감이나 도착 시각에는 by를 씁니다.
+# 허락 구하기
+ask + 사람 + for permission은 '~에게 허락을 구하다'입니다. If you want to가 나오면 그 뒤에 해야 할 절차가 이어집니다. manager는 상사, password는 비밀번호, share는 '알려 주다, 공유하다'입니다.
+# so와 don't have to
+so 앞의 이유 때문에 안 해도 된다는 흐름이 자주 나옵니다. 받아쓸 때 to를 빠뜨리지 마세요. 말하기에서는 Do I have to ~?로 규칙을 확인하는 질문을 해 봅니다.
+- You have to finish this by Friday. | 이것을 금요일까지 끝내야 해요.
+- You don't have to work late. | 늦게까지 일하지 않아도 돼요.
+- You mustn't open this door. | 이 문을 열면 안 돼요.
+- Ask your manager for permission. | 상사에게 허락을 구하세요.
+- Do I have to wear a uniform? | 유니폼을 입어야 하나요?
+x Come here until nine. | Come here by nine. | 도착 시한은 by로 말합니다.
+
+@a2-u6-l9
+# 안내문의 구성
+환영 인사 → 꼭 지킬 것 → 하면 안 되는 것 → 안 해도 되는 것 → 문의 방법 순서로 씁니다. 부담스러운 규칙만 늘어놓지 말고 안 해도 되는 것도 알려 주면 친절한 안내문이 됩니다.
+# 글로 쓰는 규칙은 must
+게시판이나 안내문에서는 must와 must not이 많이 쓰이고, 말로 설명할 때는 have to와 can't가 많습니다. 글에서는 gotta나 wanna 같은 줄인 말을 쓰지 않습니다.
+# 주어를 복수로
+All members, New members, Members처럼 복수로 쓰면 he나 she를 고민하지 않아도 되고 has to, doesn't로 바꿀 일도 없습니다. 복수 주어에는 have to, don't have to입니다.
+# 구체적으로 쓰기
+'늦지 마세요'보다 '7시까지 오세요'가 좋은 규칙입니다. by + 시각, on + 요일, 금액을 넣으세요. 날짜는 by the 10th of each month(매달 10일까지)처럼 씁니다.
+# 조건 붙이기
+If you can't come, please tell us before Friday.처럼 if를 쓰면 예외 상황도 안내할 수 있습니다. if 뒤에는 현재시제를 씁니다.
+- Welcome to our book club! | 우리 독서 동아리에 오신 것을 환영합니다!
+- Members must come on time. | 회원은 제시간에 와야 합니다.
+- You don't have to finish the whole book. | 책을 다 읽지 않아도 됩니다.
+- You must not use your phone during meetings. | 모임 중에는 휴대폰을 쓰면 안 됩니다.
+- If you have questions, please email us. | 질문이 있으면 이메일을 보내 주세요.
+x Every members must pay. | All members must pay. | every 뒤에는 단수, all 뒤에는 복수가 옵니다.
+
+@a2-u7-l4
+# 길을 묻는 말
+Excuse me, how do I get to + 장소?가 기본입니다. get to는 '~에 도착하다'입니다. how can I go to보다 자연스럽습니다. nearest는 '가장 가까운'입니다.
+# 길 안내는 명령문으로
+동사로 바로 시작합니다. Go straight(직진하세요), Turn left at the bank(은행에서 왼쪽으로 도세요), Cross the road(길을 건너세요), Walk along the river(강을 따라 걸으세요). 길을 알려 줄 때는 명령문이 무례하지 않습니다.
+# 끝나는 지점 알려 주기
+until you see + 건물(~이 보일 때까지), for five minutes(5분 동안), at the traffic lights(신호등에서)를 붙이면 훨씬 정확해집니다.
+# 위치와 거리
+도착 지점은 It's on your left/right, It's next to ~, It's opposite ~로 말합니다. 거리는 It's about ten minutes on foot.처럼 걸리는 시간으로 말하는 것이 편합니다.
+# 택시를 타야 하는지 물으면
+Should I ~?에는 이유와 함께 답하세요. 가까우면 No, just walk. It's close.처럼 말하고, 하지 말라고 할 때는 Don't + 동사원형을 씁니다.
+- How do I get to the library? | 도서관에 어떻게 가나요?
+- Go straight for two blocks. | 두 블록 직진하세요.
+- Turn right at the corner. | 모퉁이에서 오른쪽으로 도세요.
+- It's on your right, opposite the park. | 오른쪽에 있어요. 공원 맞은편이에요.
+- It takes about five minutes. | 5분쯤 걸려요.
+x Go to straight. | Go straight. | straight 앞에 to를 쓰지 않습니다.
+x Turn to left. | Turn left. | left와 right 앞에도 to가 없습니다.
+
+@a2-u7-l7
+# 길 안내 글을 읽는 법
+출발점에서 도착점까지 화살표로 정리하며 읽으세요. First, Then, After that, Finally가 새로운 단계의 시작입니다. 질문이 묻는 장소가 몇 번째 단계에 있는지 찾으면 답이 가까이 있습니다.
+# until과 when
+walk until you reach는 '~에 닿을 때까지 걷다', when you leave는 '~에서 나오면'입니다. 미래의 일이지만 until과 when 뒤에는 will을 쓰지 않고 현재형을 씁니다. reach 뒤에는 to가 없습니다.
+# 명령문이 하는 일
+같은 명령문이라도 길 안내(Turn right), 추천(Don't miss ~: 꼭 보세요), 부탁(Please be quiet)으로 쓰임이 다릅니다. Don't miss는 '놓치지 마세요'라서 사실은 권하는 말입니다.
+# 이유 찾기
+so 앞, because 뒤가 이유입니다. free는 '무료', don't need는 '필요하지 않다'입니다.
+# 위치 단어
+at the bottom of the hill은 '언덕 아래에', at the top of는 '꼭대기에', along the wall은 '담을 따라', gate는 '문', palace는 '궁'입니다. on your left는 걷는 사람 기준의 왼쪽입니다.
+- Take exit 3 and go straight. | 3번 출구로 나가 직진하세요.
+- Walk along the river until you see a bridge. | 다리가 보일 때까지 강을 따라 걸으세요.
+- When you leave the museum, turn left. | 박물관에서 나오면 왼쪽으로 도세요.
+- Don't miss the night market. | 야시장을 꼭 가 보세요.
+- at the top of the hill | 언덕 꼭대기에
+x until you will see a bank | until you see a bank | until 뒤에는 현재형을 씁니다.
+
+@a2-u7-l8
+# 길을 잃었다는 말
+I'm lost는 '길을 잃었어요'입니다. I lost라고 하면 '졌다'거나 '잃어버렸다'가 되므로 be동사가 있는지 들으세요. Excuse me로 말을 거는 부분은 약하게 지나갑니다.
+# 방향과 기준 건물을 짝으로 듣기
+turn right만으로는 어디서 도는지 알 수 없습니다. 바로 뒤의 at + 장소까지 한 덩어리로 들으세요. go back은 '되돌아가다', main road는 '큰길'입니다.
+# until 뒤의 표지
+until you see 뒤에 나오는 건물이 다음 단계의 기준점입니다. big, white 같은 형용사는 그 건물을 알아보게 하는 단서입니다.
+# opposite과 You can't miss it
+opposite은 '길 건너 맞은편'으로 across the street from과 같습니다. next to(바로 옆)와 구별하세요. You can't miss it은 '놓칠 수 없다', 즉 쉽게 찾을 수 있다는 뜻이지 놓치면 안 된다는 금지가 아닙니다.
+# 다시 말해 확인하기
+길을 들은 뒤에는 First, Then, After that을 써서 상대에게 되풀이해 보세요. 실제 여행에서도 가장 확실한 방법입니다.
+- I think I'm lost. | 길을 잃은 것 같아요.
+- Go back to the station. | 역으로 되돌아가세요.
+- Turn left at the supermarket. | 슈퍼마켓에서 왼쪽으로 도세요.
+- It's across from the church. | 교회 맞은편이에요.
+- You can't miss it. | 쉽게 찾으실 거예요.
+x I lost. Can you help me? | I'm lost. Can you help me? | 길을 잃은 상태는 I'm lost입니다.
+
+@a2-u7-l9
+# 길 안내 글에 필요한 것
+출발점(어느 역, 몇 번 출구) → 방향 → 기준이 되는 건물 → 걸리는 시간 → 도착 지점의 모습 → 길을 잃었을 때 연락하라는 말 순서로 쓰세요.
+# 좋은 기준점 고르기
+처음 오는 사람도 쉽게 알아볼 수 있는 것이 좋습니다. 큰 간판, 학교, 다리처럼 움직이지 않는 것을 고르고, '나무가 있는 곳'이나 '차가 서 있는 곳'은 피하세요. big, red, tall 같은 형용사를 붙이면 더 분명합니다.
+# When 문장
+When you come out of the bank, turn left.처럼 씁니다. 미래의 일이라도 when 뒤에는 현재형입니다. When으로 시작한 부분이 앞에 오면 쉼표를 찍습니다.
+# 순서와 명령문
+First, Then, After that, Finally 뒤에 동사원형으로 시작하는 문장을 씁니다. You turn left보다 Turn left가 간결합니다. go up은 오르막, go down은 내리막입니다.
+# 마무리
+My building is on your left. It's number 12.처럼 마지막 지점을 확실히 알려 주고 Call me if you get lost.로 끝내면 좋습니다.
+- Come out of exit 4. | 4번 출구로 나와.
+- When you see a big school, turn right. | 큰 학교가 보이면 오른쪽으로 돌아.
+- Walk up the hill for three minutes. | 언덕을 3분 동안 올라가.
+- My house is on your left, next to a pharmacy. | 우리 집은 왼쪽, 약국 옆이야.
+- Call me if you get lost. | 길을 잃으면 전화해.
+x go out from the station | come out of the station | 역에서 나오는 것은 come out of로 씁니다.
+
+@a2-u8-l4
+# 그 순간 하고 있던 일
+과거의 한 시점에 진행 중이던 일은 was/were + -ing입니다. I was cooking at seven은 7시에 요리하는 중이었다는 뜻이고, I cooked at seven은 7시에 요리를 했다(시작했다)는 뜻입니다.
+# 질문과 대답
+What were you doing at nine?에는 I was + -ing로 답합니다. Were you ~ing?에는 Yes, I was. / No, I wasn't.로 답하고, 아니라면 실제로 하던 일을 덧붙이세요.
+# when으로 두 동작 잇기
+길게 진행되던 일은 과거진행형, 갑자기 끼어든 짧은 일은 과거형입니다. I was sleeping when the phone rang.처럼 when 뒤에 짧은 사건이 옵니다. when이 문장 앞에 오면 쉼표를 찍습니다.
+# 여러 사람의 동작
+주어마다 was와 were를 맞추세요. my parents were, my sister was입니다. 동시에 일어나던 두 일은 and나 while로 이을 수 있습니다.
+# 강세
+말할 때 was는 약하게 [wəz], 부정의 wasn't는 강하게 말합니다. 아니라고 하고 고쳐 말할 때는 바뀐 동사에 힘을 주세요.
+- I was watching a film at nine last night. | 어젯밤 9시에 영화를 보고 있었어요.
+- No, I wasn't. I was taking a shower. | 아니요. 샤워하고 있었어요.
+- I was driving when I heard the news. | 그 소식을 들었을 때 운전 중이었어요.
+- My brother was playing games. | 남동생은 게임을 하고 있었어요.
+- What were they doing? | 그들은 뭐 하고 있었어요?
+x I was sleep when you called. | I was sleeping when you called. | was 뒤에는 -ing가 필요합니다.
+x What did you doing? | What were you doing? | 진행형 질문은 were로 만듭니다.
+
+@a2-u8-l7
+# 배경과 사건을 나누어 읽기
+이야기에서 과거진행형(was working, was raining)은 배경, 과거형(went out, heard)은 사건입니다. 배경은 그림, 사건은 그 위에서 일어나는 일이라고 생각하세요. 이야기는 과거형 동사를 따라가면 순서가 보입니다.
+# when과 while
+suddenly나 when 뒤에는 갑자기 일어난 일, while 뒤에는 진행 중이던 일이 옵니다. '그때 무엇을 하고 있었나'를 묻는 문제는 was -ing를, '무슨 일이 일어났나'를 묻는 문제는 과거형을 찾으세요.
+# 뒤에서 밝혀지는 이유
+이야기 글은 궁금한 일을 먼저 보여 주고 이유를 나중에 설명합니다. 왜 그랬는지 묻는 문제의 답은 그 사건보다 뒤쪽 문단에 있을 수 있습니다.
+# go out과 come back on
+불이나 전기가 주어이면 go out은 '꺼지다', come back on은 '다시 들어오다'입니다. knock on은 '두드리다', heavily는 비가 '많이', beat은 심장이 '뛰다', fix는 '고치다', electricity는 '전기'입니다.
+# 번역 요령
+was + -ing는 '~하고 있었다'로 옮깁니다. fast는 형용사와 부사의 모양이 같습니다.
+- It was snowing when I left the office. | 사무실을 나올 때 눈이 오고 있었다.
+- Suddenly, the TV went off. | 갑자기 텔레비전이 꺼졌다.
+- While I was cooking, someone knocked on the door. | 요리하는 동안 누군가 문을 두드렸다.
+- The lights came back on. | 불이 다시 들어왔다.
+- He was trying to open the window. | 그는 창문을 열려고 애쓰고 있었다.
+x While I walked home, it was started to rain. | While I was walking home, it started to rain. | 진행 중인 일은 과거진행형, 사건은 과거형입니다.
+
+@a2-u8-l8
+# 목격자의 말에서 정리할 것
+어디서, 몇 시쯤, 누가 무엇을 하고 있었는지(배경), 그때 무슨 일이 일어났는지(사건), 그 뒤에 어떻게 했는지를 순서대로 적으세요. 사람이 여러 명 나오므로 주어를 특히 잘 들어야 합니다.
+# was -ing의 소리
+was는 [wəz]로 약하고 -ing는 [인]처럼 짧게 들릴 때가 많습니다. standing at, crossing the처럼 뒤 단어와 이어집니다. 동사 부분만 들렸다면 배경 설명인지 사건인지 when의 위치로 판단하세요.
+# when 뒤가 사건
+was crossing … when a car came에서 when 뒤가 갑자기 일어난 일입니다. around the corner는 '모퉁이를 돌아'입니다.
+# 돌려 말한 뜻
+wasn't watching the road는 '길을 보지 않고 있었다', 즉 주의하지 않았다는 뜻입니다. pay attention은 '주의를 기울이다'입니다. 선택지는 이렇게 다른 말로 바꿔 나옵니다.
+# 사고와 관련된 말
+luckily는 '다행히', injured는 '다친', badly injured는 '심하게 다친'이므로 not과 함께 쓰이면 심하지 않다는 뜻입니다. 구급차를 부르는 것은 call an ambulance로, for나 to가 없습니다.
+- I was waiting for a taxi at about six. | 6시쯤 택시를 기다리고 있었어요.
+- A woman was riding a bike when it happened. | 그 일이 일어났을 때 한 여자가 자전거를 타고 있었어요.
+- He wasn't looking at the traffic lights. | 그는 신호등을 보고 있지 않았어요.
+- Luckily, nobody was hurt. | 다행히 아무도 다치지 않았어요.
+- I called the police. | 제가 경찰에 신고했어요.
+x I called to the police. | I called the police. | call 뒤에는 to를 쓰지 않습니다.
+
+@a2-u8-l9
+# 이야기의 세 단계
+배경(언제, 어디서, 무엇을 하는 중) → 사건(Suddenly, When) → 결말(In the end)입니다. 첫 문장에서 날씨나 장소를 과거진행형과 함께 쓰면 장면이 그려집니다. 결말부터 밝히는 첫 문장은 재미를 줄입니다.
+# 시제 나누기
+배경과 진행 중이던 일은 was/were + -ing, 하나씩 일어나는 사건은 과거형입니다. 모든 동사를 진행형으로 쓰면 이야기가 앞으로 나아가지 않습니다. 특히 see, hear, know, want 같은 동사는 보통 진행형으로 쓰지 않습니다.
+# while과 when 고르기
+while + 긴 동작(진행형), when + 짧은 사건(과거형)입니다. 이 부분이 문장 앞에 오면 뒤에 쉼표를 찍고, 뒤에 오면 쉼표를 찍지 않습니다.
+# 읽는 재미를 더하는 말
+suddenly(갑자기), at that moment(그 순간), to my surprise(놀랍게도), luckily(다행히)를 한두 번만 쓰세요. 너무 많이 쓰면 효과가 줄어듭니다.
+# 끝맺기
+In the end 뒤에 결과와 느낌을 씁니다. I'll never forget that day.처럼 마지막 한마디를 더하면 완성됩니다.
+- It was a warm evening, and I was sitting by the river. | 따뜻한 저녁이었고 나는 강가에 앉아 있었다.
+- While I was shopping, I met my cousin. | 쇼핑하다가 사촌을 만났다.
+- Suddenly, someone called my name. | 갑자기 누군가 내 이름을 불렀다.
+- To my surprise, it was my best friend. | 놀랍게도 내 가장 친한 친구였다.
+- In the end, we had dinner together. | 결국 우리는 함께 저녁을 먹었다.
+x Suddenly it was starting to rain and I was running. | Suddenly it started to rain and I ran. | 이어지는 사건은 과거형으로 씁니다.
+
+@a2-u9-l4
+# 직업을 묻고 답하기
+What do you do?는 '지금 뭐 하세요?'가 아니라 '무슨 일을 하세요?'입니다. I'm a + 직업으로 답하고 a나 an을 빠뜨리지 마세요. 지금 하는 행동을 묻는 말은 What are you doing?입니다.
+# work 뒤의 전치사
+회사 이름에는 work for나 work at, 분야나 부서에는 work in(in sales, in a hospital)을 씁니다. '~로 일하다'는 work as a + 직업입니다.
+# 평소와 요즘
+평소 하는 일은 현재시제(I answer calls), 요즘 한동안 하는 일은 현재진행형(I'm working on a new project)입니다. usually는 현재시제와, at the moment, this month, these days는 진행형과 어울립니다. 두 시제를 but으로 이으면 변화를 보여 줄 수 있습니다.
+# 일에 대한 생각
+I like my job because ~, The best part is ~, It's hard, but ~처럼 말합니다. like, love, want, know 같은 상태를 나타내는 동사는 진행형으로 쓰지 않습니다. 학생이라면 I'm a student. I study ~라고 답하면 됩니다.
+- I'm an accountant. | 저는 회계사예요.
+- I work for a food company. | 식품 회사에서 일해요.
+- I usually meet customers and write reports. | 보통 고객을 만나고 보고서를 써요.
+- At the moment, I'm planning an event. | 지금은 행사를 준비하고 있어요.
+- I like it because my team is great. | 팀이 좋아서 마음에 들어요.
+x I'm work at a bank. | I work at a bank. | am과 work를 함께 쓰지 않습니다.
+x I'm liking my job. | I like my job. | like는 진행형으로 쓰지 않습니다.
+
+@a2-u9-l7
+# 평소와 이번 달을 나누어 읽기
+앞부분의 현재시제와 usually는 늘 하는 일, This month 뒤의 현재진행형은 지금만 다른 일입니다. 질문에 usually가 있는지 this month가 있는지에 따라 답이 있는 문단이 다릅니다.
+# 힘든 점과 좋은 점
+The job is hard. 다음에는 힘든 이유가, But 다음에는 좋은 점이 나옵니다. 짧은 평가 문장이 나오면 그 뒤에 구체적인 설명이 이어진다고 예상하세요.
+# 상태동사
+like, love, need, know, want, miss(그리워하다)는 마음이나 상태를 나타내므로 보통 진행형으로 쓰지 않습니다. enjoy는 활동에 가까워 I'm enjoying it이라고 할 수 있습니다.
+# 근무와 관련된 말
+work nights는 '밤에 일하다', shift는 '교대 근무', ward는 '병동', days off는 '쉬는 날', colleague는 '동료', proper meal은 '제대로 된 식사', train은 '교육하다'입니다. patient는 여기서 '환자'입니다. '참을성 있는'이라는 형용사도 있으니 문장 속 자리를 보세요.
+# 이유 찾기
+though는 문장 끝에서 '하지만'이라는 뜻으로 쓰입니다. 변화의 이유는 so 앞에 있습니다.
+- She usually works in the daytime. | 그녀는 보통 낮에 일한다.
+- This week I'm working nights. | 이번 주에는 야간 근무를 하고 있다.
+- I don't have time for lunch. | 점심 먹을 시간이 없다.
+- I miss my old team. | 예전 팀이 그립다.
+- He's training a new cook. | 그는 새 요리사를 교육하고 있다.
+x I'm missing my family every day. | I miss my family every day. | 그리워하는 감정은 보통 현재시제로 씁니다.
+
+@a2-u9-l8
+# 면접 질문의 유형
+Can you tell me about ~?은 '~에 대해 말씀해 주시겠어요?'라는 부탁입니다. 현재 하는 일, 하고 싶은 이유, 근무 조건을 묻는 질문이 이어집니다. current는 '지금의'입니다.
+# 하는 일에서 직업 알아내기
+직업 이름을 말하지 않고 하는 일만 설명하는 경우가 많습니다. 전화를 받고 손님을 돕는다면 고객 상담, 요리와 주방 이야기가 나오면 요리사처럼 동사와 명사를 모아 짐작하세요. order는 여기서 '주문'입니다.
+# 지금 배우고 있는 것
+At the moment나 these days 뒤의 진행형은 요즘 하는 일을 말합니다. in the evenings처럼 복수로 쓰면 '저녁마다'입니다.
+# Do you mind ~?의 대답
+Do you mind working late?은 '늦게 일하는 것이 싫으신가요?'라는 뜻이라, 괜찮으면 원칙적으로 No, that's fine.입니다. 하지만 실제 대화에서는 Yes, that's fine.이라고도 하므로 yes나 no보다 뒤의 that's fine을 들으세요. work overtime은 '초과 근무를 하다'입니다.
+# 지원 이유 말하기
+I want this job because 뒤에 '좋아하는 것'과 '잘하는 것'을 한 문장씩 말하면 됩니다. challenge는 '도전'입니다.
+- Can you tell me about yourself? | 자기소개를 해 주시겠어요?
+- I work for a travel company. | 저는 여행사에서 일합니다.
+- At the moment, I'm learning Spanish. | 지금은 스페인어를 배우고 있습니다.
+- Do you mind working on weekends? | 주말 근무 괜찮으신가요?
+- I want this job because I love children. | 아이들을 좋아해서 이 일을 하고 싶습니다.
+x Do you mind to work late? | Do you mind working late? | mind 뒤에는 -ing가 옵니다.
+
+@a2-u9-l9
+# 짧은 이력 소개의 순서
+직업과 경력 → 평소 하는 일 → 요즘 하는 일 → 잘하거나 좋아하는 것 → 앞으로의 목표 순서로 씁니다. 첫 문장이 가장 중요합니다. 취미나 나이보다 하는 일과 경력을 먼저 쓰세요.
+# with … years of experience
+'~에서 5년의 경력이 있는'은 with five years of experience in + 분야입니다. experience는 '경력'이라는 뜻일 때 셀 수 없으므로 -s를 붙이지 않습니다. years에는 -s를 붙입니다.
+# 두 시제 나누어 쓰기
+늘 하는 업무는 현재시제, currently나 at the moment가 붙은 일은 현재진행형입니다. currently(현재)를 써 놓고 동사를 현재시제로 두는 실수를 조심하세요. 단, work나 live처럼 오래 이어지는 일은 currently와 현재시제도 함께 쓸 수 있습니다.
+# 글의 말투
+직장용 프로필이므로 이모티콘이나 지나친 자랑은 피하고, I'm good at -ing, I enjoy -ing처럼 담담하게 씁니다. 숫자(몇 년, 몇 명)를 넣으면 믿음직합니다.
+- I'm a designer with three years of experience. | 저는 경력 3년의 디자이너입니다.
+- I usually work with small companies. | 주로 작은 회사들과 일합니다.
+- Currently, I'm building my own website. | 현재 제 웹사이트를 만들고 있습니다.
+- I'm good at solving problems. | 저는 문제 해결을 잘합니다.
+- In the future, I hope to lead a team. | 앞으로 팀을 이끌고 싶습니다.
+x five years of experiences | five years of experience | '경력'은 셀 수 없는 명사입니다.
+x I'm good at design and cook. | I'm good at designing and cooking. | at 뒤의 동사는 -ing로 맞춥니다.
+
+@a2-u10-l4
+# How many와 How much
+셀 수 있는 것은 How many + 복수 명사(people, plates), 셀 수 없는 것은 How much + 단수형(food, water, rice)으로 묻습니다. people은 이미 복수라 -s가 없습니다.
+# 양으로 답하기
+a lot of는 양쪽에 다 쓸 수 있습니다. 조금 있다는 말은 셀 수 있으면 a few(a few apples), 셀 수 없으면 a little(a little milk)입니다. much와 many는 부정문과 질문에서 주로 씁니다. '많이 필요하지 않다'는 don't need much / many입니다.
+# 용기로 세기
+음료나 양념은 그릇으로 셉니다. a bottle of(병), a can of(캔), a carton of(종이 팩), a packet of(봉지)이고 여러 개이면 앞쪽에 -s를 붙여 two bottles of water입니다.
+# 의견 내기
+We should buy ~, We need ~, How about ~?로 말하면 함께 정하는 느낌이 납니다.
+# 권하고 답하기
+권할 때는 질문이라도 any가 아니라 some을 씁니다. Would you like some tea?에는 Yes, please. / Just a little, please. / No, thanks. I'm full.로 답합니다.
+- How many plates do we need? | 접시가 몇 개 필요해요?
+- How much juice is there? | 주스가 얼마나 있어요?
+- We need a few lemons. | 레몬이 몇 개 필요해요.
+- two bottles of water | 물 두 병
+- Would you like some salad? | 샐러드 좀 드실래요?
+x How much people are coming? | How many people are coming? | 사람은 셀 수 있으므로 many입니다.
+x a few milk | a little milk | 우유는 셀 수 없어 a little을 씁니다.
+
+@a2-u10-l7
+# 요리법의 구성
+제목 옆에 몇 인분인지(serves + 숫자), 그다음 재료 목록, 그다음 만드는 순서가 나옵니다. 여기서 serve는 '~인분이 되다'이고, 마지막에 나오는 serve는 '내놓다'입니다.
+# 재료의 양
+a few + 셀 수 있는 것, a little + 셀 수 없는 것, a cup of, half an onion처럼 씁니다. 질문이 'a few인 재료'를 묻는다면 목록에서 그 단어를 바로 찾으면 됩니다. chopped는 '잘게 썬'입니다.
+# 요리 동사
+chop(썰다), mix(섞다), add(넣다), heat(달구다), put(놓다), fry(부치다, 볶다)는 모두 명령문으로 쓰입니다. bowl은 그릇, frying pan은 프라이팬, flour(밀가루)는 flower(꽃)와 발음이 같습니다.
+# Don't …, or …
+Don't be late, or you'll miss the bus.에서 or는 '그러지 않으면'입니다. or 뒤에 나쁜 결과가 오므로 이유를 묻는 문제의 답이 됩니다.
+# 시간과 조건
+for five minutes는 '5분 동안', on each side는 '양면을 각각'입니다. When it's ~, it's ready는 언제 완성되는지 알려 줍니다. already는 '이미', crispy는 '바삭한'입니다.
+- This recipe serves four. | 이 요리법은 4인분이다.
+- Add a little salt and a few mushrooms. | 소금 조금과 버섯 몇 개를 넣으세요.
+- Fry it for two minutes on each side. | 양면을 2분씩 부치세요.
+- Don't use too much oil, or it will be greasy. | 기름을 너무 많이 쓰지 마세요. 그러면 느끼해져요.
+- When it's brown, it's ready. | 갈색이 되면 다 된 거예요.
+x Mix the eggs to the milk. | Mix the eggs with the milk. | mix는 A and B 또는 A with B로 씁니다.
+
+@a2-u10-l8
+# 장 보는 대화에서 들을 것
+집에 있는 것, 살 것, 사지 않을 것, 값을 나누어 들으세요. How many나 How much로 시작하면 바로 다음 대답이 양입니다. have we got은 do we have와 같은 뜻의 영국식 표현입니다.
+# only a few의 느낌
+a few는 '몇 개 있다'이지만 only가 붙으면 '몇 개밖에 없다'가 되어 부족하다는 뜻입니다. 그래서 바로 뒤에 사자는 말이 이어집니다. a dozen은 '12개'입니다.
+# 용기 단어 듣기
+a carton of milk(우유 한 팩), a jar of honey(꿀 한 병), a loaf of bread(빵 한 덩이)에서 of는 [어]처럼 약합니다. two cartons처럼 복수 -s가 있는지도 확인하세요. jar는 입구가 넓은 유리병입니다.
+# Don't buy too much
+사지 말라는 것이 아니라 너무 많이 사지 말라는 말입니다. last time은 '지난번에'로 그 이유를 설명합니다.
+# 금액 듣기
+만 단위가 없으므로 45,000은 forty-five thousand로 말합니다. thousand 앞의 두 자리 숫자를 잡고 0 세 개를 붙이세요. forty에는 u가 없고 fourteen과 강세가 다릅니다.
+- How much rice have we got? | 쌀이 얼마나 있어?
+- Only a little. Let's buy some. | 조금밖에 없어. 좀 사자.
+- a carton of eggs and a jar of honey | 달걀 한 판과 꿀 한 병
+- Don't buy too many snacks. | 과자를 너무 많이 사지 마.
+- That's thirty-five thousand won. | 3만 5천 원입니다.
+x two carton of milk | two cartons of milk | 두 개이면 carton에 -s를 붙입니다.
+
+@a2-u10-l9
+# 요리법 쓰는 순서
+음식 소개 한 줄 → You need로 시작하는 재료 → First, Then, After that, Finally로 이어지는 순서 → 먹는 방법이나 요령으로 씁니다.
+# 재료 목록 쓰기
+셀 수 있으면 숫자 + 복수(3 potatoes), 셀 수 없으면 a little, some, a cup of를 씁니다. a few는 셀 수 있는 것에만 붙입니다. some은 양쪽에 다 쓸 수 있어 안전합니다.
+# 동사와 짝이 되는 전치사
+add A to B(B에 A를 넣다), put A in B(B 안에 A를 담다), mix A with B(A를 B와 섞다), cut A into pieces(A를 조각으로 자르다)입니다. 한국어의 '~에'가 모두 in은 아닙니다.
+# 명령문으로 간결하게
+You should boil보다 Boil이 요리법답습니다. 시간은 for + 숫자 + minutes, 조건은 When the water boils처럼 when + 현재형으로 씁니다.
+# 요령 덧붙이기
+Don't cook it too long, or it will be hard.처럼 '하지 마라, 그러면 ~된다'로 쓰면 도움이 되는 글이 됩니다.
+- You need two eggs, some rice and a little oil. | 달걀 두 개와 밥, 기름 조금이 필요하다.
+- First, cut the carrots into small pieces. | 먼저 당근을 작게 자른다.
+- Then add the rice to the pan. | 그다음 팬에 밥을 넣는다.
+- Cook everything for five minutes. | 모두 함께 5분 동안 익힌다.
+- Finally, put an egg on top. | 마지막으로 위에 달걀을 올린다.
+x a few sugar | a little sugar | 설탕은 셀 수 없습니다.
+x Put the eggs to the bowl. | Put the eggs in the bowl. | 안에 담을 때는 in을 씁니다.
+
+@a2-u11-l4
+# 초대하기 전에 일정 묻기
+Are you doing anything on Friday?는 '금요일에 뭐 할 일 있어?'라는 말로, 초대하기 전에 자주 묻습니다. 진행형이지만 앞으로의 약속을 뜻합니다. 듣는 사람은 No, I'm free. Why?처럼 답합니다.
+# 초대와 수락
+Would you like to + 동사원형?으로 초대합니다. 수락은 I'd love to! 또는 That sounds great!이고, 바로 이어서 What time should I come?처럼 시간이나 가져갈 것을 물으면 자연스럽습니다.
+# 예의 있게 거절하기
+I'd love to, but + 이유입니다. 이유는 이미 잡힌 약속이므로 현재진행형 I'm meeting my parents로 말합니다. No, I can't.만 말하면 차갑게 들립니다. How about next week?처럼 다른 날을 제안하면 더 좋습니다.
+# 진행형으로 약속 말하기
+시간과 장소까지 정해진 일은 I'm -ing + 미래 시간입니다. 주말 계획을 말할 때 On Saturday I'm …, and on Sunday I'm …처럼 요일별로 나누세요.
+- Are you doing anything tomorrow night? | 내일 밤에 뭐 해?
+- Would you like to have dinner with us? | 우리랑 저녁 먹을래?
+- I'd love to! Can I bring anything? | 좋아! 뭐 가져갈까?
+- I'd love to, but I'm working that day. | 그러고 싶은데 그날 일해.
+- I'm meeting my cousin on Sunday. | 일요일에 사촌을 만나.
+x Would you like going to the park? | Would you like to go to the park? | would like 뒤에는 to + 동사원형입니다.
+x I'm go to Busan on Friday. | I'm going to Busan on Friday. | 진행형에는 -ing를 붙입니다.
+
+@a2-u11-l7
+# 초대장에서 찾을 정보
+누구의 행사인지, 날짜와 시각, 장소, 가는 방법, 언제까지 답해야 하는지, 부탁할 것을 찾습니다. 시각이 여러 개 나오면 각각 무엇이 시작하는 시각인지 연결하세요. ceremony는 '식'입니다.
+# by는 마감
+Please reply by Friday는 '금요일까지 답해 주세요'입니다. until을 쓰지 않습니다. reply와 let us know는 모두 답을 달라는 말입니다.
+# 진행형은 정해진 일정
+We're having a party는 이미 준비한 행사를 말합니다. are bringing도 마찬가지로 '데려올 예정이다'입니다. guest는 동반인, allergy는 알레르기입니다.
+# 부탁하는 문장
+Please + 동사, Let us know if ~(~인지 알려 주세요), No + 명사, please(~은 사양합니다)가 나옵니다. let us know if의 if는 '만약'이 아니라 '~인지'입니다. 알려 달라는 것이 두 가지일 수 있으니 끝까지 읽으세요.
+# company의 뜻
+company는 '회사' 말고 '함께 있음, 동행'이라는 뜻도 있습니다. I enjoy your company.는 '당신과 함께 있는 것이 즐겁다'입니다.
+- Please reply by 10 June. | 6월 10일까지 답장해 주세요.
+- Lunch is served at noon. | 점심은 정오에 제공됩니다.
+- Let us know if you can come. | 오실 수 있는지 알려 주세요.
+- There is no lift, so please use the stairs. | 엘리베이터가 없으니 계단을 이용해 주세요.
+- Thank you for your company. | 함께해 주셔서 감사합니다.
+x Please reply until Friday. | Please reply by Friday. | 마감 시한은 by입니다.
+
+@a2-u11-l8
+# 초대 전화에서 들을 것
+어떤 행사인지, 요일과 시각, 장소, 가져갈 것, 온다는 대답인지 아닌지를 적으세요. We're having a + 행사는 '~을 열어'라는 뜻입니다. barbecue, housewarming(집들이) 같은 말이 뒤에 옵니다.
+# our place
+place는 '장소'지만 대화에서 my place, our place라고 하면 '우리 집'입니다. new가 붙으면 새로 이사한 집입니다.
+# don't need to와 if you want
+You don't need to bring anything은 '아무것도 안 가져와도 돼'입니다. 뒤에 but if you want가 오면 원할 때만 하면 되는 일입니다. 꼭 해야 하는 일로 오해하지 마세요.
+# 수락과 거절
+I'd love to!가 단독으로 내려가며 끝나면 수락입니다. but이나 Unfortunately(안타깝게도)가 들리면 거절입니다. 거절의 이유는 보통 진행형으로 나옵니다.
+# 대략의 시각
+around four는 '4시쯤'입니다. come around는 여기서 '놀러 오다'가 아니라 come과 around four로 끊어 들으세요. 누가 무엇을 가져오는지도 주어와 함께 적으세요.
+- We're having a party on Saturday night. | 토요일 밤에 파티를 해.
+- It's at my place in Suwon. | 수원에 있는 우리 집에서야.
+- You don't need to bring any food. | 음식은 안 가져와도 돼.
+- Come around six. | 6시쯤 와.
+- Unfortunately, he's working on Sunday. | 안타깝게도 그는 일요일에 일해.
+x You don't need bring anything. | You don't need to bring anything. | need 뒤에 to를 넣습니다.
+
+@a2-u11-l9
+# 거절 메시지의 다섯 단계
+감사 → 아쉬움과 거절 → 이유 → 다른 제안 → 축하나 끝인사 순서입니다. 거절부터 쓰지 말고 고맙다는 말로 시작하는 것이 예의입니다.
+# 감사하는 표현
+Thank you for + 명사 또는 -ing입니다. Thank you for inviting me to your party.처럼 invite + 사람 + to + 행사로 씁니다. so much를 넣으면 더 따뜻합니다.
+# 부드러운 거절
+I'd love to come, but unfortunately I can't.처럼 가고 싶은 마음을 먼저 보여 주고 unfortunately를 붙입니다. I don't want to나 I'm busy만 쓰면 무심해 보입니다.
+# 이유는 현재진행형으로
+이미 정해진 약속이나 여행은 I'm visiting, I'm working처럼 진행형으로 씁니다. 현재시제 I visit은 늘 하는 일처럼 들립니다. 이유는 한 가지면 충분합니다.
+# 다른 제안
+How about + 명사나 -ing?, Can we + 동사?, Let's + 동사로 다른 날을 제안하세요. Have a great time!으로 끝내면 좋습니다.
+- Thank you for inviting me to dinner. | 저녁 식사에 초대해 줘서 고마워.
+- I'd love to come, but I can't. | 가고 싶지만 갈 수가 없어.
+- I'm visiting my parents that weekend. | 그 주말에 부모님을 뵈러 가.
+- How about lunch next week? | 다음 주에 점심 어때?
+- Have a wonderful day! | 멋진 하루 보내!
+x Thank you for invite me. | Thank you for inviting me. | for 뒤의 동사는 -ing입니다.
+x How about we meeting on Monday? | How about meeting on Monday? | how about 뒤에는 -ing를 바로 씁니다.
+
+@a2-u12-l4
+# 이야기를 시작하는 말
+You won't believe what happened!(무슨 일이 있었는지 못 믿을걸!), Guess what!(있잖아!)으로 상대의 관심을 끕니다. what happened는 '무슨 일이 일어났는지'로, did를 넣지 않습니다.
+# 순서를 만드는 말
+Yesterday나 Last week로 시작해 Then, After that, Two days later(이틀 뒤), In the end(결국)로 이어 갑니다. later 앞에는 기간이 옵니다. '지금부터 이틀 뒤'는 in two days이고, 이야기 속의 이틀 뒤는 two days later입니다.
+# 모든 사건은 과거형
+lose → lost, find → found, leave → left, fall → fell, run → ran, call → called를 확인하세요. 상대가 And then what did you do?처럼 물으면 다음 행동을 과거형으로 답합니다.
+# 감정 말하기
+I was so + 형용사, I felt + 형용사로 말합니다. surprised(놀란), scared(무서운), relieved(안도한), embarrassed(창피한), angry(화난) 가운데 고르세요. 사람의 감정에는 surprising이 아니라 surprised입니다.
+# 듣는 사람의 반응
+Really?, Oh no!, And then?이 나오면 이야기를 계속해 달라는 신호입니다.
+- Guess what happened to me! | 나한테 무슨 일이 있었는지 맞혀 봐!
+- Yesterday, I left my bag on the bus. | 어제 버스에 가방을 두고 내렸어.
+- After that, I called the bus company. | 그다음 버스 회사에 전화했어.
+- I was so relieved. | 정말 안심했어.
+- In the end, I got it back. | 결국 되찾았어.
+x I was so surprising. | I was so surprised. | 감정을 느끼는 사람에게는 -ed를 씁니다.
+x After two days, later he called. | Two days later, he called. | 기간 + later로 씁니다.
+
+@a2-u12-l7
+# 우화의 구조
+Once upon a time(옛날 옛적에)로 시작해 One day(어느 날)에서 사건이 일어나고, In the end로 끝난 뒤 교훈(lesson)이 나옵니다. 처음의 성격과 마지막의 달라진 모습을 비교하면 교훈이 보입니다.
+# before와 after로 순서 읽기
+Before A, B는 B가 먼저 일어난 일입니다. 문장에 나온 순서와 실제 순서가 다를 수 있습니다. After that day는 '그날 이후로'입니다.
+# 감정과 이유 연결하기
+scared, relieved, embarrassed가 나오면 because 뒤나 바로 앞 사건에서 이유를 찾으세요. too가 붙으면 감정이 하나 더 있다는 뜻입니다. proud는 '자랑스러운'인데 이야기에서는 '잘난 척하는'이라는 뜻으로도 쓰입니다.
+# 과거 동사
+tell → told, fall → fell, swim → swam, feel → felt, become → became입니다. sink는 '가라앉다', log는 '통나무', shout는 '소리치다', laugh at은 '~을 비웃다'입니다.
+# be good at
+be good at + 명사/-ing는 '~을 잘하다'입니다. everyone은 뜻이 '모두'이지만 단수로 취급해 is를 씁니다.
+- Once upon a time, there was a small fox. | 옛날에 작은 여우가 살았다.
+- Before he ate, he washed his hands. | 그는 먹기 전에 손을 씻었다.
+- She was scared because it was dark. | 어두워서 그녀는 무서웠다.
+- They laughed at him. | 그들은 그를 비웃었다.
+- Everyone is good at something. | 누구나 잘하는 것이 있다.
+x Everyone are different. | Everyone is different. | everyone은 단수로 취급합니다.
+
+@a2-u12-l8
+# 웃긴 이야기의 흐름
+평범한 시작 → 준비 → 문제를 알아차리는 순간 → 감정 → 뜻밖의 결말로 흘러갑니다. 웃음이 나오는 부분은 대개 When이나 suddenly가 있는 문장의 뒤쪽입니다.
+# 알아차렸다는 realize
+I realized (that) + 문장은 '~라는 것을 깨달았다'입니다. 문제의 핵심이 바로 뒤에 나옵니다. 그 뒤의 진행형(was wearing)은 깨닫기 전부터 계속되던 상태입니다. realize의 z 소리와 d를 이어 들으세요.
+# 두 동작의 순서
+Before I left, I ~에서는 before 뒤의 일이 나중입니다. put on은 '입다', check twice는 '두 번 확인하다'이므로 꼼꼼히 준비했다는 뜻이 됩니다. When I got to는 '~에 도착했을 때'입니다.
+# 감정과 상대의 반응
+embarrassed 뒤에 but이 나오면 상대의 반응이 예상과 달랐다는 신호입니다. just laughed는 '그냥 웃었다'입니다.
+# 결말
+In the end 뒤에 결과가 나옵니다. get the job은 '취직이 되다', still은 '아직도'입니다. 말하기에서는 Have you ever had ~?라는 경험 질문에 When I ~, I was so embarrassed처럼 답해 봅니다.
+- Last Friday, I had an important meeting. | 지난 금요일에 중요한 회의가 있었어.
+- When I got home, I realized I had no key. | 집에 도착해서 열쇠가 없다는 걸 깨달았어.
+- Before I went out, I checked my bag. | 나가기 전에 가방을 확인했어.
+- I was embarrassed, but everyone was kind. | 창피했지만 모두 친절했어.
+- In the end, it was fine. | 결국 괜찮았어.
+x I realized that I wear my slippers. | I realized that I was wearing my slippers. | 과거 이야기이므로 뒤 문장도 과거로 맞춥니다.
+
+@a2-u12-l9
+# 짧은 이야기의 설계
+시작(언제, 어디서, 누가) → 사건 → 감정 → 결말 네 칸을 먼저 한 줄씩 메모하고 쓰세요. 사건은 하나면 충분합니다. 여러 사건을 넣으면 짧은 글에서 흐려집니다.
+# 순서를 잡는 단서
+One day, Last summer는 시작, Then, After that, Suddenly는 가운데, In the end는 끝에 옵니다. 순서를 맞추는 문제에서는 이 말들이 결정적인 단서이고, 대명사(it, they)가 가리키는 것이 앞에 나와 있는지도 확인하세요.
+# in the end와 at the end
+in the end는 '결국', at the end는 '~의 끝에'입니다. at the end of the film처럼 뒤에 of가 따라옵니다. 이야기의 결말을 말할 때는 in the end입니다.
+# before, when으로 문장 잇기
+Before we left, we packed some food.처럼 쓰면 문장이 길어지고 자연스러워집니다. 두 부분 모두 과거형이고, 앞에 온 부분 뒤에 쉼표를 찍습니다.
+# 감정을 보여 주기
+so + 형용사를 쓰거나 My hands were shaking처럼 몸의 반응을 쓰면 더 생생합니다.
+- Last summer, I went hiking with my dad. | 지난여름 아빠와 등산을 갔다.
+- Before we started, it was sunny. | 출발하기 전에는 맑았다.
+- Then we heard a strange sound. | 그때 이상한 소리가 들렸다.
+- We were so scared. | 우리는 너무 무서웠다.
+- In the end, it was only a small dog. | 결국 그것은 작은 개일 뿐이었다.
+x At the end, we got home safely. | In the end, we got home safely. | '결국'은 in the end입니다.
+
+@a2-u13-l4
+# 경험을 묻는 질문
+Have you ever + 과거분사?는 '지금까지 ~해 본 적 있어요?'입니다. 언제인지는 중요하지 않고 해 봤는지만 묻습니다. ever는 질문에, never는 부정에 씁니다. anyone이 주어이면 단수라서 Has anyone ever ~?입니다.
+# 대답하기
+Yes, I have. / No, I haven't.로 답합니다. No만 말하지 말고 But I'd love to ~(하지만 꼭 해 보고 싶어요)를 붙이면 대화가 이어집니다. 해 본 적이 없으면 I've never + 과거분사입니다. never에 이미 부정이 들어 있으니 haven't와 함께 쓰지 않습니다.
+# 자세한 이야기는 과거시제로
+경험이 있다고 한 다음 언제, 어디서를 말할 때는 과거형으로 바꿉니다. I've been to Vietnam. I went there in 2022.처럼요. in 2022, last year, two years ago가 들어가면 현재완료를 쓸 수 없습니다.
+# been과 gone
+가 본 적이 있으면 been to, 가고 지금 여기 없으면 gone to입니다. 내 경험을 말할 때는 항상 been입니다.
+# 자주 쓰는 과거분사
+meet → met, eat → eaten, see → seen, ride → ridden, try → tried, lose → lost입니다.
+- Have you ever ridden a horse? | 말을 타 본 적 있어요?
+- No, I haven't. But I'd love to try. | 아니요. 하지만 해 보고 싶어요.
+- I've never eaten Indian food. | 인도 음식을 먹어 본 적이 없어요.
+- I've been to Jeju. I went there last May. | 제주에 가 봤어요. 작년 5월에 갔어요.
+- How was the food? | 음식은 어땠어요?
+x I've been there last year. | I went there last year. | last year가 있으면 과거시제를 씁니다.
+x I haven't never tried it. | I've never tried it. | 부정어는 하나만 씁니다.
+
+@a2-u13-l7
+# 세 가지 시간을 구별하며 읽기
+have + 과거분사는 지금까지의 경험, 과거형은 끝난 일, 현재진행형 + 미래 시간은 앞으로의 계획입니다. 같은 사람의 문단 안에 셋이 모두 나옵니다. 질문의 시제를 보고 어느 문장을 찾을지 정하세요.
+# 횟수와 날짜
+three times, many times처럼 횟수는 현재완료와 함께, in 2020처럼 날짜는 과거형과 함께 나옵니다. When으로 물으면 과거형 문장에, How many times로 물으면 현재완료 문장에 답이 있습니다.
+# never 찾기
+'해 본 적 없는 것'은 never가 있는 문장입니다. want to나 on my list는 하고 싶은 일이지 한 일이 아닙니다.
+# either의 뜻
+부정문 끝의 either는 '~도 (아니다)'입니다. 긍정문이라면 too를 씁니다. I've never flown, and I've never sailed, either.처럼 두 번째 부정문에 붙습니다.
+# 알아 둘 말
+abroad는 '해외에', licence는 '면허', northern lights는 '오로라', 10K는 '10킬로미터 달리기', I can't wait!은 '기다릴 수 없을 만큼 기대돼!'라는 뜻입니다. abroad 앞에는 to를 쓰지 않습니다.
+- I've never lived abroad. | 나는 해외에 살아 본 적이 없다.
+- She has been skiing twice. | 그녀는 스키를 두 번 타러 가 봤다.
+- He ran a marathon in 2019. | 그는 2019년에 마라톤을 했다.
+- I don't like coffee, and I don't like tea, either. | 커피를 안 좋아하고 차도 안 좋아한다.
+- I can't wait! | 정말 기대돼!
+x I've been to abroad. | I've been abroad. | abroad에는 to를 붙이지 않습니다.
+
+@a2-u13-l8
+# 최상급 + ever로 묻는 질문
+the funniest thing you've ever seen은 '지금까지 본 가장 웃긴 것'입니다. 라디오 사회자의 질문은 이 틀로 나오므로, 형용사와 과거분사 두 단어를 잡으면 주제를 알 수 있습니다.
+# 've와 's는 아주 약합니다
+I've eaten의 've는 거의 들리지 않습니다. 과거분사 eaten, slept, tried가 단서입니다. husband's never tried의 's는 is나 '~의'가 아니라 has입니다. 뒤에 never와 과거분사가 오면 has라고 판단하세요.
+# 경험 다음의 과거형
+현재완료로 경험을 말한 뒤 과거형으로 자세히 설명합니다. when I was ten은 '열 살 때', three years ago는 '3년 전'입니다. 언제인지 묻는 문제는 두 번째 문장에서 답이 나옵니다.
+# 누구의 경험인지
+말하는 사람과 남편, 친구의 경험을 섞어서 묻습니다. 주어 I, he, she를 적어 두세요. look + 형용사는 '~해 보이다'입니다.
+# not … at all, made of
+wasn't tired at all은 '전혀 피곤하지 않았다'입니다. be made of는 '~로 만들어지다'로 재료를 나타냅니다. anything strange처럼 형용사가 anything 뒤에 오는 것도 확인하세요.
+- the best thing I've ever bought | 지금까지 산 것 중 가장 좋은 것
+- He's never eaten sushi. | 그는 초밥을 먹어 본 적이 없다. | 's = has
+- I tried it when I was young. | 어렸을 때 그것을 먹어 봤다.
+- The table is made of glass. | 탁자는 유리로 만들어졌다.
+- I wasn't scared at all. | 전혀 무섭지 않았다.
+x I've never eaten strange anything. | I've never eaten anything strange. | 형용사는 anything 뒤에 옵니다.
+
+@a2-u13-l9
+# 글의 세 부분
+해 본 일 → 해 보지 못한 일 → 꼭 해 보고 싶은 일 순서로 씁니다. 각 부분에 2~3문장씩 쓰면 6~8문장이 됩니다.
+# 현재완료로 열고 과거형으로 이어 가기
+I've tried surfing.으로 경험을 소개하고, 다음 문장은 I tried it in Busan last summer. It was difficult.처럼 과거형으로 이어 갑니다. 날짜가 있는 문장에 have를 쓰면 틀립니다. 문장마다 시간 표현이 있는지 확인하세요.
+# been to와 횟수
+여행 경험은 have been to + 장소 + 횟수입니다. once, twice, three times를 끝에 붙입니다. gone to를 쓰면 아직 거기 가 있다는 뜻이 되므로 나의 경험에는 맞지 않습니다.
+# 해 보지 못한 일
+I've never + 과거분사, 또는 I haven't + 과거분사 + yet(아직 못 해 봤다)입니다. yet에는 언젠가 하겠다는 느낌이 있습니다. 두 번째 부정문에는 either를 붙일 수 있습니다.
+# 희망으로 마무리
+Someday(언젠가), I want to / I'd love to + 동사원형으로 끝냅니다. 이유를 because로 덧붙이세요.
+- I've been to Busan many times. | 나는 부산에 여러 번 가 봤다.
+- I went there with my family in 2023. | 2023년에 가족과 갔다.
+- I've never learned to swim. | 수영을 배워 본 적이 없다.
+- I haven't seen snow in another country yet. | 아직 다른 나라에서 눈을 본 적이 없다.
+- Someday, I'd love to visit Iceland. | 언젠가 아이슬란드에 가 보고 싶다.
+x I have visited Rome in 2020. | I visited Rome in 2020. | 연도가 있으면 과거시제입니다.
+
+@a2-u14-l4
+# 형용사와 부사로 사람 그리기
+성격은 be동사 + 형용사(She's kind), 행동하는 방식은 동사 + 부사(She speaks kindly)로 말합니다. 형용사는 사람을, 부사는 동작을 꾸밉니다. 두 가지를 섞어 쓰면 인물이 살아납니다.
+# 부사 만들기
+대부분 -ly를 붙입니다. calm → calmly, careful → carefully, happy → happily입니다. 예외로 good → well, fast → fast, hard → hard입니다. hardly는 '거의 ~않다'라는 전혀 다른 말입니다. 부사는 동사와 목적어 뒤에 옵니다.
+# 존경한다고 말하기
+I admire my grandmother because ~로 시작합니다. admire는 상태동사라 진행형으로 쓰지 않습니다. '가장'은 the most를 문장 끝에 붙입니다.
+# 잘하는 것
+be good at + 명사/-ing, 또는 동사 + well입니다. She's good at cooking.과 She cooks well.은 같은 뜻입니다.
+# 느낌은 형용사로
+feel, look, sound 뒤에는 부사가 아니라 형용사를 씁니다. I feel happy라고 하지 happily라고 하지 않습니다. even when은 '~할 때조차'입니다.
+- I admire my aunt because she's brave. | 이모는 용감해서 존경해요.
+- She always listens patiently. | 그녀는 늘 참을성 있게 들어 줘요.
+- He works hard every day. | 그는 매일 열심히 일해요.
+- She's good at teaching. | 그녀는 가르치는 걸 잘해요.
+- I feel calm when I'm with him. | 그와 함께 있으면 마음이 차분해져요.
+x He drives very careful. | He drives very carefully. | 동작을 꾸밀 때는 부사입니다.
+x I feel comfortably. | I feel comfortable. | feel 뒤에는 형용사를 씁니다.
+
+@a2-u14-l7
+# 회상 글 읽기
+처음의 나 → 만남 → 결정적인 사건 → 변화 → 지금의 나 순서입니다. When I was + 나이, One day, After that, Today가 각 단계의 시작입니다. 변화를 묻는 문제는 After that 다음을 보세요.
+# 부사가 알려 주는 것
+어떻게 말했는지, 어떻게 웃었는지를 묻는 문제의 답은 동사 뒤 부사에 있습니다. quietly(조용히), kindly(친절하게), gently(부드럽게), patiently(참을성 있게)를 확인하세요. speak quietly라고 해서 약한 사람이라는 뜻은 아닙니다.
+# hardly는 부정입니다
+I hardly spoke는 '거의 말하지 않았다'입니다. hard(열심히)와 모양이 비슷하지만 뜻은 관계가 없습니다. not이 없어도 부정으로 읽어야 합니다.
+# 앞의 내용으로 성격 짐작하기
+실수해도 웃지 않고 다시 해 보자고 했다면 patient한 사람입니다. 글은 성격 단어를 먼저 말하고 행동으로 보여 주므로, 행동을 다른 말로 바꾼 선택지를 고르세요. encourage는 '격려하다'입니다.
+# 알아 둘 말
+shy(수줍은), aloud(소리 내어), silent(조용한), shake(떨리다), proud(자랑스러운), improve(나아지다), just like(꼭 ~처럼), try to + 동사(~하려고 노력하다)입니다.
+- He hardly ate anything. | 그는 거의 아무것도 먹지 않았다.
+- She answered kindly. | 그녀는 친절하게 대답했다.
+- My voice was shaking. | 내 목소리가 떨리고 있었다.
+- I felt proud of myself. | 나는 내가 자랑스러웠다.
+- My writing improved slowly. | 내 글쓰기 실력은 천천히 나아졌다.
+x I hardly studied, so I passed. (열심히) | I studied hard, so I passed. | '열심히'는 hard입니다.
+
+@a2-u14-l8
+# 연수 강사의 말은 명령문
+start, turn, check, relax처럼 동사로 시작합니다. 동사 뒤의 부사가 '어떻게' 하라는 것인지 알려 주므로 끝까지 들으세요. out of는 '~에서 밖으로', engine은 '엔진'입니다.
+# 부사 듣기
+slowly, carefully, deeply의 -ly는 [리]로 짧게 붙습니다. more slowly는 '더 천천히'입니다. fast는 형용사와 부사가 같아서 too fast가 '너무 빨리'라는 뜻이 됩니다. fastly라는 말은 없습니다.
+# hard와 hardly
+can hardly see는 '거의 볼 수 없다', raining hard는 '비가 세차게 온다'입니다. 한 문장 근처에 함께 나올 수 있으니 -ly가 붙었는지 잘 들으세요. can hardly는 not이 없어도 부정입니다.
+# look + 형용사
+You look tired.는 '피곤해 보여요'입니다. look 뒤에는 부사가 오지 않습니다. nervous는 '긴장한', breathe는 동사 '숨 쉬다'로 끝소리가 [ð]입니다.
+# 칭찬
+Well done!은 '잘했어요!'이고, You + 동사 + well은 '~을 잘하네요'입니다. a careful driver(형용사 + 명사)와 drive carefully(동사 + 부사)를 비교해 보세요.
+- Turn the wheel slowly. | 핸들을 천천히 돌리세요.
+- You're driving too fast. | 너무 빨리 운전하고 있어요.
+- I can hardly hear you. | 당신 말이 거의 안 들려요.
+- You look relaxed today. | 오늘은 편안해 보이네요.
+- Well done! You did it well. | 잘했어요! 아주 잘하셨어요.
+x Drive more slow, please. | Drive more slowly, please. | 동사를 꾸미므로 부사를 씁니다.
+
+@a2-u14-l9
+# 인물 묘사의 순서
+누구인지 → 외모 → 성격 → 행동 방식과 예 → 내가 느끼는 점 순서로 씁니다. 성격 단어만 늘어놓지 말고 단어마다 증거가 되는 행동을 하나씩 붙이세요.
+# 말하지 말고 보여 주기
+She's patient.라고만 쓰면 믿기 어렵습니다. '언제, 어떻게 행동하는지'를 쓰면 좋은 예가 됩니다. For example 뒤에 always, when ~ 같은 말로 구체적인 상황을 쓰세요. 같은 뜻의 형용사를 되풀이하는 것은 예가 아닙니다.
+# good과 well, hard와 hardly
+동사를 꾸밀 때는 well과 hard를 씁니다. very good으로 동사를 꾸미거나 hardly를 '열심히'로 쓰는 것이 가장 흔한 실수입니다. 부사의 자리는 speak English well처럼 목적어 뒤입니다.
+# 외모 말하기
+look + 형용사(젊어 보인다)와 look like + 명사(배우처럼 보인다)를 구별하세요. 머리, 눈은 has, 키는 is로 씁니다.
+# 부드럽게 단점 쓰기
+a bit shy, sometimes a little loud처럼 a bit, sometimes를 넣으면 부드럽습니다. but으로 장점을 이어 주세요.
+- My uncle is tall and looks young. | 삼촌은 키가 크고 젊어 보인다.
+- He's very generous. | 그는 아주 너그럽다.
+- For example, he always pays for lunch. | 예를 들어 그는 늘 점심을 산다.
+- He speaks slowly and clearly. | 그는 천천히 또렷하게 말한다.
+- She's a bit shy, but very kind. | 그녀는 조금 수줍지만 아주 친절하다.
+x She looks like kind. | She looks kind. | 형용사 앞에는 like를 쓰지 않습니다.
+x He plays very well the guitar. | He plays the guitar very well. | 부사는 목적어 뒤에 둡니다.
+
+@a2-u15-l4
+# 앱을 소개하는 틀
+I use + 앱 + to + 동사원형(~하려고) 또는 for + 명사/-ing(~용으로)입니다. to watch videos, for learning English처럼 쓰세요. 가장 자주 쓴다면 the most를 끝에 붙입니다.
+# 순서대로 설명하기
+First, download it. Then, sign up. After that, choose a language.처럼 순서어 + 명령문입니다. 단계는 세 개 정도가 듣기 좋습니다.
+# 자주 쓰는 구동사
+sign up(가입하다), log in(로그인하다), turn on/off(켜다/끄다), set up(설정하다)이 있습니다. 목적어가 it이나 them이면 두 단어 사이에 넣어 turn it on, set it up이라고 합니다. log in 뒤에 무엇에 로그인하는지 말할 때는 log in to입니다.
+# 목적격 대명사
+앱은 it, 친구들은 them, 나에게는 me입니다. They send me photos.처럼 send + 사람 + 물건 순서로 말합니다. chat with them처럼 전치사 뒤에도 목적격을 씁니다.
+# 아쉬운 점
+It's great, but sometimes it's slow.처럼 장점 뒤에 but으로 단점을 붙이면 균형 잡힌 설명이 됩니다.
+- I use this app to learn new words. | 새 단어를 배우려고 이 앱을 써요.
+- First, sign up with your phone number. | 먼저 전화번호로 가입하세요.
+- After that, turn it on. | 그다음 그것을 켜세요.
+- My friends send me funny videos. | 친구들이 웃긴 영상을 보내 줘요.
+- It's useful, but there are too many ads. | 유용하지만 광고가 너무 많아요.
+x Turn on it. | Turn it on. | 대명사는 두 단어 사이에 넣습니다.
+x I use it for watch videos. | I use it to watch videos. | 목적은 to + 동사원형으로 말합니다.
+
+@a2-u15-l7
+# 변화를 따라 읽기
+The first two days, By day four, On day seven, Now가 시간의 표지입니다. 처음의 어려움, 중간의 좋은 변화, 지금의 습관을 나누어 정리하세요. by day four는 '4일째쯤 되자'입니다.
+# 구동사와 목적어
+turn off(끄다), turn back on(다시 켜다)은 목적어가 사이에 들어갈 수 있습니다. turned the TV off와 turned off the TV는 같은 뜻입니다. put ~ in a drawer는 '서랍에 넣다'입니다.
+# keep -ing와 keep 물건
+kept checking은 '계속 확인했다', keep my phone in the kitchen은 '부엌에 두다'입니다. 뒤에 -ing가 오는지 명사가 오는지로 뜻이 갈립니다. reach for는 '~을 잡으려고 손을 뻗다'입니다.
+# NOT 문제 풀기
+좋은 변화가 아닌 것을 고르는 문제는 선택지를 하나씩 글에서 확인하세요. 숫자를 바꿔 함정을 만들기도 합니다. 전체 메시지 수와 중요한 메시지 수를 구별하세요.
+# not … anymore
+'더 이상 ~ 아니다'입니다. anymore는 문장 끝에 옵니다. screen time은 화면을 보는 시간, notification은 '알림', shocked는 '충격받은', roommate는 '같이 사는 사람'입니다.
+- I turned the TV off and went to bed. | 텔레비전을 끄고 잤다.
+- I kept looking at the clock. | 계속 시계를 봤다.
+- By the third day, I felt better. | 사흘째가 되자 기분이 나아졌다.
+- I keep my shoes by the door. | 신발은 문 옆에 둔다.
+- I don't smoke anymore. | 나는 더 이상 담배를 피우지 않는다.
+x I'm not live there anymore. | I don't live there anymore. | 일반동사의 부정에는 don't를 씁니다.
+
+@a2-u15-l8
+# 상담 전화의 흐름
+문제 설명 → 확인 질문 → 지시 → 결과 → 다음 문제나 마무리입니다. First, Now 뒤에 나오는 명령문이 고객이 할 일입니다.
+# 고장을 말하는 표현
+isn't working은 '작동하지 않는다', won't open은 '열리려 하지 않는다'입니다. won't는 미래가 아니라 물건이 말을 듣지 않는다는 뜻입니다. 소리가 want와 비슷하니 뒤에 동사원형이 오는지 확인하세요.
+# 끄고 켜기
+turn it off는 [터니로프], plug it in은 [플러기린]처럼 이어집니다. it이 사이에 끼어 빠르게 들리므로 off와 on이 어느 쪽인지가 중요합니다. back이 들어가면 '다시'입니다. plugged in은 '전원이 연결된' 상태입니다.
+# log in to
+log in to my account에서 in과 to가 연달아 들립니다. account는 '계정', reset은 '다시 설정하다', password는 '비밀번호'입니다. can't와 can은 강세로 구별하세요. can't는 강하게 들립니다.
+# 앞으로 해 줄 일
+I'll은 그 자리에서 해 주겠다는 말입니다. send you a link에서 받는 사람이 앞, 보내는 물건이 뒤입니다. 말하기에서는 느린 컴퓨터에 대해 명령문으로 조언해 봅니다.
+- My printer isn't working. | 프린터가 작동하지 않아요.
+- The door won't close. | 문이 안 닫혀요.
+- Is it turned on? | 켜져 있나요?
+- Please plug it in. | 전원을 연결해 주세요.
+- I'll send you an email. | 이메일을 보내 드릴게요.
+x My phone doesn't working. | My phone isn't working. | 진행형 부정은 isn't입니다.
+
+@a2-u15-l9
+# 후기의 구성
+무엇을 언제 샀는지 → 첫인상 → 장점 2가지 → 단점 1가지 → 추천 여부 순서입니다. 마지막 문장은 누구에게 추천하는지까지 써야 도움이 됩니다. 새로운 단점을 갑자기 꺼내며 끝내지 마세요.
+# 구동사와 대명사
+set up, turn on, put on, give back 같은 말은 it, them이 오면 반드시 가운데에 넣습니다. set it up, turn it on입니다. 일반 명사라면 set up the phone, set the phone up 모두 됩니다.
+# It was easy to + 동사
+'~하기 쉬웠다'는 It was easy to use입니다. 이 it은 문장의 형식을 맞추는 말일 수도, 제품 자체일 수도 있습니다. difficult to, comfortable to도 같은 방식입니다.
+# 장단점 연결하기
+However 뒤에 쉼표를 찍고 단점을 씁니다. The only problem is that ~(유일한 문제는 ~)도 유용합니다. 과거의 일(샀다, 설정했다)은 과거형, 지금의 평가는 현재형으로 씁니다.
+# 추천하는 말
+I'd recommend + 물건 + to + 사람입니다. recommend you this라고 쓰지 않습니다. Overall은 '전체적으로'입니다.
+- I bought these earphones two months ago. | 두 달 전에 이 이어폰을 샀다.
+- The sound is clear and the battery lasts long. | 소리가 깨끗하고 배터리가 오래간다.
+- It was easy to turn it on. | 켜기 쉬웠다.
+- However, the case is too big. | 하지만 케이스가 너무 크다.
+- I'd recommend them to my friends. | 친구들에게 추천하고 싶다.
+x I recommend you this phone. | I recommend this phone to you. | recommend + 물건 + to + 사람입니다.
+
+@a2-u16-l4
+# 방법을 묻고 설명하기
+Can you explain how to + 동사원형?은 '~하는 방법을 설명해 줄래요?'입니다. how to 뒤에는 동사원형이 옵니다. 설명은 '필요한 것 → 순서 → 주의할 점 → 요령'으로 하세요.
+# 필요한 것 먼저
+You need ~로 재료나 도구를 말하고 First로 첫 단계를 시작합니다. 단계는 명령문으로 짧게 말합니다.
+# when과 if의 차이
+when은 반드시 일어나는 일(물이 끓으면), if는 일어날 수도 있는 일(너무 오래 두면)에 씁니다. 두 경우 모두 언제나 그런 사실을 말할 때는 현재시제를 쓰고 will을 쓰지 않습니다.
+# 결과 말하기
+If you + 현재형, it + 현재형으로 '~하면 ~된다'를 말합니다. taste, get, turn 뒤에는 형용사가 옵니다. It gets cold, It tastes sweet처럼요.
+# unless
+unless는 if ~ not, '~하지 않는 한'입니다. Don't + 동사 + unless + 긍정문으로 쓰면 '~한 경우가 아니면 하지 마세요'가 됩니다. unless 안에는 not을 넣지 않습니다.
+# 구동사 사이의 목적어
+put the eggs in처럼 물건을 가운데 넣어 말할 수 있습니다. pour A into B는 'A를 B에 붓다'입니다.
+- Can you show me how to cook rice? | 밥 짓는 법을 보여 줄래요?
+- First, wash the rice twice. | 먼저 쌀을 두 번 씻으세요.
+- When the oil is hot, add the garlic. | 기름이 뜨거워지면 마늘을 넣으세요.
+- If you cook it too long, it gets hard. | 너무 오래 익히면 딱딱해져요.
+- Don't open it unless it's ready. | 다 되지 않았으면 열지 마세요.
+x When the water will boil, add salt. | When the water boils, add salt. | when 뒤에는 현재시제를 씁니다.
+x It tastes bitterly. | It tastes bitter. | taste 뒤에는 형용사를 씁니다.
+
+@a2-u16-l7
+# 과정을 설명하는 글
+First, Then, When, Finally를 따라 단계를 번호로 정리하세요. 마지막에 the whole process starts again 같은 말이 있으면 처음으로 돌아가는 순환 과정입니다.
+# 언제나 일어나는 일
+If + 현재, 현재는 '~하면 (항상) ~한다'입니다. 과학적인 사실이라 will을 쓰지 않습니다. If 문장이 여러 개 이어지면 조건과 결과를 짝지어 표로 만들어 보세요. 조건이 '부족할 때'인지 '너무 많을 때'인지가 다릅니다.
+# unless 읽기
+Unless the water is warm, they die.는 '물이 따뜻하지 않으면 죽는다'입니다. unless 안의 긍정문을 부정으로 바꿔 읽으세요.
+# This is why
+This is why 뒤에는 결과가, 앞에는 이유가 있습니다. because와 순서가 반대입니다. so도 뒤가 결과입니다.
+# 변화를 나타내는 말
+turn yellow는 '노랗게 변하다', turn into fruit는 '열매로 바뀌다'입니다. turn 뒤에 형용사가 오면 색이나 상태, into + 명사가 오면 다른 것이 됩니다. seed(씨앗), root(뿌리), shoot(싹), soil(흙), leaf(잎, 복수 leaves), take in(흡수하다)을 알아 두세요.
+- If ice gets warm, it melts. | 얼음은 따뜻해지면 녹는다.
+- Unless you water it, it dies. | 물을 주지 않으면 죽는다.
+- In autumn, the leaves turn red. | 가을에는 잎이 빨갛게 변한다.
+- Water turns into ice. | 물은 얼음으로 변한다.
+- This is why birds fly south. | 이것이 새들이 남쪽으로 날아가는 이유다.
+x Unless you don't hurry, you'll be late. | Unless you hurry, you'll be late. | unless에 이미 부정이 있습니다.
+
+@a2-u16-l8
+# 안내 방송 듣기
+안내 방송은 조건(When, If, unless)과 행동(명령문)이 한 쌍입니다. '어떤 때 – 무엇을 하라'를 짝지어 들으세요. 첫 문장은 환영 인사이고 중요한 정보는 그 뒤에 나옵니다.
+# 해야 할 일과 하지 말 일
+동사로 시작하면 할 일, Don't나 Do not으로 시작하면 하지 말 일입니다. 공식 안내에서는 Don't 대신 Do not이라고 또박또박 말해 더 강하게 들립니다. Don't 문장 바로 뒤에 대신할 방법이 자주 나옵니다.
+# unless의 논리
+Don't A unless B는 'B일 때만 A 해도 된다'는 뜻입니다. 금지 문장이지만 예외 조건이 붙어 있습니다. 선택지에서는 only if로 바꿔 나올 수 있습니다.
+# 안전 단어
+fire alarm은 화재경보, emergency exit는 비상구, stairs는 계단, smoke는 연기, immediately는 '즉시'(right away와 같음), cover는 '가리다', stay low는 '몸을 낮추다'입니다. exit는 [엑싯] 또는 [에그짓]으로 들립니다.
+# 받아쓰기와 말하기
+listen to의 to, there's의 's처럼 약한 말은 문법으로 채우세요. 말하기에서는 If + 상황, + 명령문으로 지진이 났을 때의 행동을 설명합니다. earthquake는 '지진', shake는 '흔들리다'입니다.
+- When the alarm rings, go outside. | 경보가 울리면 밖으로 나가세요.
+- Do not use your phone here. | 여기서 휴대폰을 사용하지 마십시오.
+- If you see smoke, call for help. | 연기가 보이면 도움을 요청하세요.
+- Don't open the door unless you know the person. | 아는 사람이 아니면 문을 열지 마세요.
+- Leave the building right away. | 즉시 건물을 떠나세요.
+x If there will be a fire, use the stairs. | If there is a fire, use the stairs. | if 뒤에는 현재시제를 씁니다.
+
+@a2-u16-l9
+# 방법 안내문의 구성
+제목(How to ~) → 필요한 것 → 단계 → 문제가 생겼을 때 → 요령 순서로 씁니다. 한 단계에 한 가지 동작만 넣으면 따라 하기 쉽습니다.
+# 조건과 행동을 한 문장에
+When the soil is dry, water the plant.처럼 when + 현재형, + 명령문으로 쓰면 '언제' 해야 하는지가 분명합니다. will을 쓰지 않도록 주의하세요. '물을 넣을 것이다'처럼 자신의 계획을 쓰는 문장은 안내문에 맞지 않습니다.
+# if로 문제 해결 알려 주기
+If it doesn't work, turn it off and on again.처럼 일어날 수도 있는 문제에는 if를 씁니다. 결과를 설명할 때는 If you ~, it ~s로 씁니다.
+# unless 바르게 쓰기
+unless는 '~가 아니라면'이므로 뒤에 긍정문이 옵니다. Don't add sugar unless you want it sweet.는 '달게 먹고 싶은 게 아니면 설탕을 넣지 마세요'입니다. 뜻이 헷갈리면 if ~ not으로 바꿔 보세요.
+# 짧고 정확하게
+시간(for ten minutes), 양(a little), 위치(near a window)를 넣으세요. 마지막에 Enjoy!나 Good luck!을 쓰면 친근합니다.
+- How to grow a cactus | 선인장 키우는 방법
+- You need a small pot and some dry soil. | 작은 화분과 마른 흙이 필요하다.
+- When the soil is dry, give it a little water. | 흙이 마르면 물을 조금 준다.
+- If the leaves turn brown, move it into the shade. | 잎이 갈색으로 변하면 그늘로 옮긴다.
+- Don't move it unless it needs more light. | 빛이 더 필요한 게 아니면 옮기지 않는다.
+x How to making tea | How to make tea | how to 뒤에는 동사원형을 씁니다.
+
+@a2-u1-l1
+# trip, travel, visit
+trip은 다녀오는 여행 한 번을 세는 명사로 go on a trip이라고 합니다. travel은 주로 '여행하다'라는 동사입니다. visit는 바로 뒤에 장소나 사람이 오고 to를 쓰지 않습니다. '~에 묵다'는 stay at + 숙소, stay in + 도시입니다.
+# amazing과 amazed
+대단한 것은 amazing, 놀란 사람은 amazed입니다. view는 창문이나 산에서 보이는 '경치'이고 '견해'라는 뜻도 있습니다. 해변의 모래 위에 있는 것이라 on the beach라고 합니다.
+- We stayed in a small hotel. | 우리는 작은 호텔에 묵었다.
+- The view from the top was amazing. | 정상에서 본 경치는 놀라웠다.
+x We visited at the museum. | We visited the museum. | visit 뒤에는 전치사가 없습니다.
+
+@a2-u1-l5
+# 여행 단어의 짝
+pack a bag(짐을 싸다), book a flight(항공편을 예약하다), rent a car(차를 빌리다), buy souvenirs(기념품을 사다)처럼 동사와 함께 외우세요. 비행기를 놓치는 것은 miss로, lose(잃어버리다)와 다릅니다.
+# go + -ing
+관광하러 가는 것은 go sightseeing입니다. go와 -ing 사이에 to를 넣지 않습니다. go shopping, go hiking과 같은 모양입니다. rent는 돈을 내고 빌리는 것, borrow는 공짜로 빌리는 것입니다. rent가 명사면 '집세'입니다. sightseeing과 luggage는 셀 수 없습니다.
+- We rented bikes for the day. | 우리는 하루 동안 자전거를 빌렸다.
+- I missed the last bus. | 마지막 버스를 놓쳤다.
+x I lost my flight. | I missed my flight. | 시간을 놓친 것은 miss입니다.
+
+@a2-u2-l1
+# 인생의 순서대로
+dream(꿈) → goal(이루려고 정한 목표) → graduate(졸업하다) → career(직업 경력) → retire(은퇴하다)로 이어집니다. goal은 dream보다 구체적입니다. career는 오래 쌓아 가는 일의 길이고 job은 지금 하는 일자리 하나입니다.
+# 전치사 확인
+graduate는 바로 뒤에 학교가 올 수 없고 from이 필요합니다. save는 '돈을 모으다'일 때 save money, 무엇을 위해 모으는지는 for로 말합니다. save에는 '구하다', '저장하다'라는 뜻도 있습니다. 목표를 이루는 것은 reach나 achieve a goal입니다.
+- She graduated from high school in 2020. | 그녀는 2020년에 고등학교를 졸업했다.
+- I want a career in medicine. | 의료 분야에서 일하고 싶다.
+x I'm saving money to a car. | I'm saving money for a car. | 모으는 목적은 for로 말합니다.
+
+@a2-u2-l5
+# 확신의 크기
+definitely(틀림없이) > probably(아마 그럴 것이다) > perhaps(어쩌면) 순입니다. probably는 꽤 높은 가능성이라 '글쎄'와는 다릅니다. perhaps는 문장 맨 앞에 두는 일이 많습니다.
+# 부사의 자리
+probably와 definitely는 will 뒤에 옵니다. 하지만 won't가 있으면 그 앞에 둡니다. 한국어처럼 아무 데나 넣지 않도록 하세요. hope 뒤에는 앞일이라도 보통 현재시제를 쓰고, predict는 근거를 가지고 '예측하다'입니다. in the future는 '앞으로'입니다.
+- She'll probably be late. | 그녀는 아마 늦을 것이다.
+- Perhaps it will snow. | 어쩌면 눈이 올지도 모른다.
+x I will come definitely not. | I definitely won't come. | won't 앞에 둡니다.
+
+@a2-u3-l1
+# 도시를 견주는 형용사
+modern(현대적인), crowded(붐비는), noisy(시끄러운), convenient(편리한), safe(안전한), dangerous(위험한)는 모두 비교급으로 자주 쓰입니다. safe는 safer, y로 끝나는 noisy는 y를 i로 바꾸고 -er, 긴 단어는 앞에 more를 붙입니다. modern도 more를 씁니다.
+# convenient의 주어
+convenient는 물건이나 위치, 시간에 쓰는 말입니다. 사람을 주어로 쓰면 어색하므로 It's convenient for me처럼 it으로 말하세요. crowded는 사람이 많아 빽빽한 것이고 noisy는 소리가 큰 것입니다. safe의 반대가 dangerous입니다.
+- The market is more crowded at weekends. | 시장은 주말에 더 붐빈다.
+- Is this area safe at night? | 이 동네는 밤에 안전한가요?
+x more safe than | safer than | 짧은 단어에는 -er를 붙입니다.
+
+@a2-u3-l5
+# 도시와 시골의 짝
+도시에는 traffic(교통량)과 pollution(오염)이, countryside에는 nature(자연)와 peaceful한 분위기가 어울립니다. '시골에'는 in the countryside로 the가 꼭 붙습니다. country만 쓰면 '나라'로도 읽힙니다.
+# 셀 수 없는 세 단어
+traffic, pollution, nature는 셀 수 없어 -s를 붙이지 않고 a lot of, less와 씁니다. nature는 '자연'이라는 뜻일 때 the 없이 씁니다. neighbor는 이웃 사람이고 동네는 neighborhood입니다. 영국식 철자는 neighbour입니다. peaceful은 '조용하고 평화로운'입니다.
+- Our neighbors are very kind. | 우리 이웃들은 아주 친절하다.
+- There was less traffic today. | 오늘은 차가 덜 막혔다.
+x There were many traffics. | There was a lot of traffic. | traffic은 셀 수 없습니다.
+
+@a2-u4-l1
+# 유명함과 인기
+famous는 많은 사람이 아는 것, popular는 많은 사람이 좋아하는 것입니다. 전치사도 다릅니다. famous for + 이유, popular with + 좋아하는 사람들입니다. 유명해도 인기가 없을 수 있습니다.
+# 크기와 시간의 끝
+huge는 very big, tiny는 very small, ancient는 very old와 같습니다. 이미 강한 뜻이라 very를 붙이지 않습니다. ancient는 사람 나이가 아니라 아주 오래된 문명이나 건물에 씁니다. record는 명사일 때 앞, 동사일 때 뒤에 힘을 주며 '기록을 세우다'는 set, '깨다'는 break입니다.
+- Paris is famous for its art. | 파리는 예술로 유명하다.
+- The café is popular with students. | 그 카페는 학생들에게 인기가 있다.
+x a very huge building | a huge building | huge에 이미 '아주'가 들어 있습니다.
+
+@a2-u4-l5
+# 지형 이름과 the
+강, 대양, 사막 이름에는 the를 붙이고(the Nile, the Pacific Ocean, the Sahara Desert), 산 하나와 섬 하나의 이름에는 붙이지 않습니다(Mount Everest, Jeju Island). 여러 산이 이어진 산맥에는 the가 붙습니다.
+# 헷갈리는 철자와 소리
+desert(사막)는 s가 하나이고 앞에 힘을 줍니다. dessert(후식)는 s가 두 개이고 뒤에 힘을 줍니다. island의 s는 소리 나지 않아 [아일런드]입니다. population은 사람 수라서 many가 아니라 large나 small과 쓰고, climb 뒤에는 산이 바로 옵니다.
+- The city has a small population. | 그 도시는 인구가 적다.
+- We crossed the river by boat. | 우리는 배로 강을 건넜다.
+x the Mount Halla | Mount Halla | 산 하나의 이름에는 the가 없습니다.
+
+@a2-u5-l1
+# 아픈 곳 말하기
+My + 몸 부위 + hurts가 가장 쉽습니다. 부위가 둘이면 My knees hurt로 -s가 없어집니다. 목이 아플 때는 I have a sore throat라고 합니다. 겉의 목은 neck, 안쪽 목구멍은 throat입니다. back은 '등'과 '허리'를 모두 가리킵니다.
+# 소리와 표현
+knee의 k는 소리 나지 않아 [니]이고, stomach의 ch는 [ㅋ]로 읽습니다. 미용실에서 머리를 자르는 것은 head가 아니라 hair나 haircut을 씁니다. head는 목 위의 머리 전체이기 때문입니다. '무릎을 굽히다'는 bend one's knees입니다.
+- My shoulder hurts. | 어깨가 아파요.
+- He has a sore back. | 그는 허리가 아프다.
+x My neck is sore inside. (목감기) | I have a sore throat. | 목 안쪽은 throat입니다.
+
+@a2-u5-l5
+# have와 함께 쓰는 증상
+headache, fever, cough 앞에는 have a를 씁니다. I'm headache가 아니라 I have a ~입니다. sore는 '쓰라리고 쑤시는'이라는 형용사로 be동사 뒤나 명사 앞에 옵니다. 운동한 다음 날의 근육통에도 씁니다.
+# 약은 먹지 않고 take
+영어로 약은 take medicine이라고 합니다. eat이나 drink를 쓰지 않습니다. hurt는 현재와 과거의 모양이 같아 yesterday 같은 말로 시제를 구별합니다. headache는 [헤데이크], cough의 gh는 [프]로 소리 납니다. '기침하다'라는 동사도 cough입니다.
+- I have a bad cough. | 기침이 심해요.
+- Did you take your medicine? | 약 먹었어요?
+x I ate some medicine. | I took some medicine. | 약에는 take를 씁니다.
+
+@a2-u6-l1
+# 규칙을 말하는 짝
+규칙을 지키는 것은 follow the rules, 어기는 것은 break the rules입니다. be allowed는 '허락되다'이고 뒤에 동사가 오면 to를 씁니다. 표지판의 No + -ing는 '~ 금지'입니다. No smoking, No parking처럼요.
+# 콩글리시와 두 가지 뜻
+parking은 '주차하는 일'이라 장소를 말할 때는 parking lot(미국)이나 car park(영국)라고 합니다. fine은 '좋은' 말고 '벌금'이라는 명사도 됩니다. get a fine은 '벌금을 물다'입니다. sign은 '표지판'이면서 '서명하다'이고 g는 소리 나지 않습니다.
+- You are not allowed to eat here. | 여기서 먹으면 안 됩니다.
+- The sign says 'No parking'. | 표지판에 '주차 금지'라고 쓰여 있다.
+x It's not allowed smoking. | Smoking is not allowed. | 행동을 주어로 말합니다.
+
+@a2-u6-l5
+# 시간과 출석
+meet a deadline은 '마감을 지키다', miss a deadline은 '놓치다'입니다. on time은 정해진 시각에 딱 맞게, in time은 늦지 않게입니다. absent는 '결석한'으로 from과 함께 쓰고 반대말은 present입니다.
+# attend와 permission
+attend는 '참석하다'이고 to 없이 바로 행사나 학교가 옵니다. permission은 셀 수 없는 '허락'으로 ask for permission(허락을 구하다), get permission(허락을 받다)이라고 합니다. uniform은 u로 시작하지만 [유]로 소리 나서 관사에 주의해야 합니다.
+- She always arrives on time. | 그녀는 늘 제시간에 도착한다.
+- You must ask for permission first. | 먼저 허락을 구해야 한다.
+x I was absent at school. | I was absent from school. | absent는 from과 씁니다.
+
+@a2-u7-l1
+# 길 안내의 기본 동사
+turn left/right(좌/우회전하다), go straight on(곧장 가다), cross the road(길을 건너다), go along the street(길을 따라가다)만 알면 대부분 설명할 수 있습니다. 명령문으로 말해도 길 안내에서는 무례하지 않습니다.
+# 위치를 짚는 말
+at the traffic lights(신호등에서), on the corner(모퉁이에), along the river(강을 따라)로 전치사가 다릅니다. street(거리)와 straight(곧장)는 소리가 비슷하니 조심하세요. straight의 gh는 소리 나지 않습니다. 신호등은 불이 여러 개라 보통 lights로 복수입니다.
+- Turn right at the corner. | 모퉁이에서 오른쪽으로 도세요.
+- Cross the road at the lights. | 신호등에서 길을 건너세요.
+x Turn to left. | Turn left. | left 앞에 to를 쓰지 않습니다.
+
+@a2-u7-l5
+# 공항에서의 순서
+짐(luggage)을 맡기고 → passport와 boarding pass를 보여 주고 → gate로 가서 탑니다. '도착하다'는 공항처럼 한 지점이면 arrive at, 도시나 나라면 arrive in입니다.
+# 셀 수 없는 짐과 지연
+luggage는 셀 수 없어 -s를 붙이지 않고 a piece of luggage로 셉니다. suitcase는 셀 수 있습니다. delay는 '지연시키다'라서 비행기가 늦어진 것은 be delayed라는 수동태로 말합니다. boarding은 '탑승 중'이라 지금 게이트로 가야 한다는 신호입니다.
+- Where can I pick up my luggage? | 짐은 어디서 찾나요?
+- The flight is delayed by an hour. | 비행기가 한 시간 지연되었습니다.
+x I have three luggages. | I have three pieces of luggage. | luggage는 piece로 셉니다.
+
+@a2-u8-l1
+# 사고를 나타내는 동사
+slip은 미끄러지는 것, drop은 손에서 놓쳐 떨어뜨리는 것, crash는 세게 부딪치는 것입니다. 무엇에 부딪쳤는지는 crash into로 말합니다. fall은 사람이 넘어지거나 떨어지는 것이고 drop은 물건을 떨어뜨리는 것이라 주어가 다릅니다.
+# 철자와 표현
+slip과 drop은 짧은 모음 뒤에 자음 하나로 끝나 과거형에서 p를 한 번 더 씁니다. by accident는 '실수로, 우연히'이고 반대말은 on purpose(일부러)입니다. injured는 사고로 다친 것이며 be injured로 씁니다. suddenly는 d가 두 개입니다.
+- He dropped a glass in the kitchen. | 그는 부엌에서 유리잔을 떨어뜨렸다.
+- I called you by accident. | 실수로 전화했어요.
+x My phone was fallen. | I dropped my phone. | 내가 떨어뜨린 것은 drop입니다.
+
+@a2-u8-l5
+# 긴급할 때의 말
+Call an ambulance!(구급차를 불러 주세요!), Call the police!(경찰을 불러 주세요!)가 핵심입니다. emergency는 '응급 상황'으로 in an emergency라고 합니다. 두 단어 모두 모음으로 시작해 an이 붙습니다.
+# 문법에 주의할 단어
+police는 경찰 전체를 가리켜 are와 함께 씁니다. 한 사람은 a police officer입니다. '불이 났다'는 fire happened가 아니라 There was a fire라고 합니다. witness는 '목격자'이자 '목격하다', rescue는 위험에서 '구조하다'입니다.
+- There was a fire near my school. | 우리 학교 근처에 불이 났다.
+- They rescued a dog from the river. | 그들은 강에서 개를 구조했다.
+x The police is here. | The police are here. | police는 복수로 취급합니다.
+
+@a2-u9-l1
+# 직업에는 a/an
+영어는 직업을 말할 때 반드시 a나 an을 붙입니다. 한국어에는 없는 말이라 빠뜨리기 쉽습니다. accountant처럼 모음 소리로 시작하면 an입니다. chef는 식당의 전문 요리사로 [셰프], cook은 요리하는 사람 전체를 말합니다.
+# 일하는 곳
+in a factory, in an office, in a hospital처럼 건물 안에서 일하면 in을 씁니다. 회사 이름 앞에는 at이나 for를 써서 work for Samsung이라고 합니다. out of the office는 '사무실에 없는, 외근 중인'입니다. lawyer는 [로이어]로 읽습니다.
+- My aunt is a nurse. | 우리 이모는 간호사다.
+- He works in a small office. | 그는 작은 사무실에서 일한다.
+x He is engineer. | He is an engineer. | 직업 앞에는 a나 an이 필요합니다.
+
+@a2-u9-l5
+# 회사에서 만나는 사람
+colleague는 함께 일하는 동료, manager는 팀을 이끄는 상사, customer는 가게에서 물건을 사는 손님입니다. 집이나 행사에 온 손님은 guest라서 customer와 구별합니다. colleague는 [칼리그]로 뒤의 -ue는 소리 나지 않습니다.
+# 일과 돈
+have a meeting(회의하다), be in a meeting(회의 중이다)을 씁니다. '야근하다'는 night work가 아니라 work overtime입니다. salary는 매달이나 해마다 정해진 급여로 high나 low와 쓰고, 시간당 받는 돈은 wage라고 합니다.
+- I have a meeting at ten. | 10시에 회의가 있다.
+- She works overtime on Fridays. | 그녀는 금요일마다 야근한다.
+x My salary is expensive. | My salary is high. | 급여는 높거나 낮습니다.
+
+@a2-u10-l1
+# 셀 수 없는 것을 세는 그릇
+용기 + of + 내용물입니다. a bottle of water, a jar of jam, a packet of crisps, a carton of juice처럼 물건마다 어울리는 그릇이 있습니다. bottle은 목이 좁은 병, jar는 입구가 넓은 병입니다. 여러 개면 그릇에 -s를 붙입니다.
+# dozen과 slice
+dozen은 12개입니다. 앞에 숫자가 있으면 -s도 of도 붙이지 않습니다. dozens of는 '수십 개의'라는 다른 뜻입니다. slice는 얇게 썬 한 조각으로 빵, 치즈, 피자에 씁니다. 여러 조각이면 two slices of처럼 slice에 -s를 붙입니다.
+- Two bottles of water, please. | 물 두 병 주세요.
+- I ate a slice of pizza. | 피자 한 조각을 먹었다.
+x a dozen of eggs | a dozen eggs | dozen 뒤에 of를 쓰지 않습니다.
+
+@a2-u10-l5
+# 조리법을 나누는 동사
+boil은 끓는 물에 익히는 것, fry는 기름에 익히는 것입니다. '볶다'도 영어로는 stir-fry입니다. chop은 칼로 써는 것, mix는 섞는 것, add는 더 넣는 것입니다. 요리법에서는 명령문으로 바로 시작합니다.
+# 함께 쓰는 말과 철자
+무엇에 넣는지는 add A to B로 말합니다. into small pieces는 '작은 조각으로'입니다. fry는 y로 끝나 과거형에서 y를 i로 바꾸고, chop은 p를 한 번 더 씁니다. recipe는 마지막 e까지 읽어 세 마디로 소리 냅니다. boil an egg, fry an onion처럼 재료와 함께 외우면 오래 남습니다.
+- Boil the potatoes for ten minutes. | 감자를 10분 동안 삶으세요.
+- Mix the eggs and milk. | 달걀과 우유를 섞으세요.
+x Add salt in the soup. | Add salt to the soup. | add는 to와 짝입니다.
+
+@a2-u11-l1
+# 행사와 사람
+wedding은 결혼식이라는 행사, marriage는 결혼 생활입니다. 행사에 초대받은 사람은 guest입니다. anniversary는 해마다 돌아오는 기념일이고 생일은 birthday라고 따로 말합니다. graduation은 졸업이나 졸업식입니다.
+# celebrate의 목적어
+celebrate는 '사람'이 아니라 '일이나 날'을 축하합니다. celebrate your birthday는 되지만 사람을 축하할 때는 Congratulations!나 congratulate를 씁니다. 집들이는 opening party가 아니라 새집을 따뜻하게 한다는 그림이 담긴 이름입니다. 결혼식에 가는 것은 go to a wedding입니다.
+- We celebrated his birthday at home. | 우리는 집에서 그의 생일을 축하했다.
+- There were eighty guests. | 하객이 여든 명 있었다.
+x Let's celebrate you! | Let's celebrate your birthday! | 축하하는 '일'을 목적어로 씁니다.
+
+@a2-u11-l5
+# 초대에 답하기
+accept는 받아들이는 것, decline은 정중하게 거절하는 것입니다. refuse보다 부드럽습니다. invitation은 invite의 명사입니다. 거절할 때 문장 앞에 부드러운 부사를 놓으면 아쉬운 마음이 전해집니다.
+# bring과 available
+bring은 말하는 곳이나 함께 갈 곳으로 '가져오다', take는 다른 곳으로 '가져가다'입니다. 과거형은 brought[브로트]로 buy의 과거형 bought와 r 하나가 다릅니다. available은 사람에게 쓰면 '시간이 되는', 물건에 쓰면 '구할 수 있는'입니다.
+- I'd love to accept your invitation. | 초대를 기꺼이 받아들일게요.
+- Are you available on Monday? | 월요일에 시간 되세요?
+x I can't come. I have a decline. | I'm sorry, I have to decline. | decline은 동사로 씁니다.
+
+@a2-u12-l1
+# 이야기를 움직이는 동사
+happen은 일이 '일어나다'이고 스스로 일어나므로 was happened처럼 쓰지 않습니다. decide는 뒤에 to + 동사가 와서 '~하기로 결정하다'입니다. realize는 몰랐던 사실을 문득 '깨닫다'로 that 문장이 자주 이어집니다.
+# '결국'의 두 표현
+in the end는 여러 일이 있은 뒤 마지막에, eventually는 오랜 시간이 걸려 마침내라는 느낌입니다. at the end는 '~의 끝에'라 of가 뒤에 붙습니다. character는 '등장인물'이면서 사람의 '성격'도 되며 앞에 힘을 줍니다. 영국에서는 realise로 씁니다.
+- What happened to your hand? | 손이 왜 그래요?
+- He decided to walk home. | 그는 집에 걸어가기로 했다.
+x In the end of the film, she leaves. | At the end of the film, she leaves. | of가 있으면 at the end입니다.
+
+@a2-u12-l5
+# 느끼는 사람과 일으키는 것
+scared, surprised, embarrassed, disappointed는 느끼는 사람에게 씁니다. 그 감정을 일으킨 것은 -ing형이고, scared만 scary로 모양이 다릅니다. proud(자랑스러운)와 relieved(안심한)도 사람의 기분입니다.
+# 뒤에 오는 전치사
+proud of, scared of(~을 무서워하는), surprised at/by, disappointed with로 외우세요. embarrassed는 남 앞에서 창피한 것이고 r과 s가 두 개씩입니다. 자기 잘못이 부끄러운 ashamed와는 다릅니다. relieved는 걱정이 사라져 '휴' 하는 기분입니다.
+- I'm scared of dogs. | 나는 개를 무서워한다.
+- She was relieved to hear the news. | 그녀는 소식을 듣고 안심했다.
+x I'm proud about my son. | I'm proud of my son. | proud는 of와 짝입니다.
+
+@a2-u13-l1
+# 횟수를 말하는 단어
+한 번은 one time보다 once, 두 번은 twice라고 합니다. 세 번부터는 three times입니다. once는 '예전에 한때'라는 뜻도 있습니다. o로 시작하지만 [원스]로 소리 납니다. ever는 질문에서 '한 번이라도'를 뜻합니다.
+# taste와 목록
+taste는 '맛이 나다'일 때 뒤에 형용사가 옵니다. look, smell, sound도 같은 규칙을 따릅니다. '맛보다'일 때는 taste the soup처럼 목적어가 옵니다. bucket list는 살면서 해 보고 싶은 일의 목록이라 그 '위에' 적혀 있다는 전치사를 씁니다.
+- I've been skiing three times. | 스키를 세 번 타 봤다.
+- This soup tastes strange. | 이 수프는 맛이 이상하다.
+x It smells well. | It smells good. | 감각 동사 뒤에는 형용사입니다.
+
+@a2-u13-l5
+# 세 번째 모양, 과거분사
+have 뒤에는 과거형이 아니라 과거분사가 옵니다. do-did-done, see-saw-seen, eat-ate-eaten, write-wrote-written, fly-flew-flown처럼 세 모양을 리듬 있게 소리 내어 외우세요. -en이나 -n으로 끝나는 것이 많습니다.
+# 경험을 말할 때
+Have you ever + 과거분사 ~?는 '~해 본 적 있어요?'이고, I've never + 과거분사는 '한 번도 안 해 봤다'입니다. been은 '가 본 적 있다'로 have been to + 장소로 씁니다. written은 t가 두 개입니다. saw나 ate를 have 뒤에 쓰지 않도록 조심하세요.
+- I've never flown before. | 비행기를 타 본 적이 없다.
+- Have you ever been to Japan? | 일본에 가 본 적 있어요?
+x I have saw it. | I have seen it. | have 뒤에는 과거분사가 옵니다.
+
+@a2-u14-l1
+# 성격 형용사와 반대말
+patient(참을성 있는)–impatient, polite(예의 바른)–rude, confident(자신 있는)–shy, generous(인심 좋은)–mean, hard-working–lazy로 짝지어 외우세요. im-이나 un-을 앞에 붙여 반대말을 만드는 단어가 많습니다.
+# 형용사와 명사
+confident는 '자신 있는'이라는 형용사, confidence는 '자신감'이라는 명사입니다. be 뒤에는 형용사, have 뒤에는 명사가 옵니다. patient는 '환자'라는 전혀 다른 뜻도 있습니다. 선물이나 도움에 고마울 때는 That's very + 형용사 + of you라고 합니다.
+- My grandmother is very patient. | 우리 할머니는 참을성이 많으시다.
+- He speaks with confidence. | 그는 자신 있게 말한다.
+x She is confidence. | She is confident. | be 뒤에는 형용사를 씁니다.
+
+@a2-u14-l5
+# 행동을 평가하는 말
+careful(조심하는)과 careless(부주의한)는 끝만 다릅니다. -ful은 '가득한', -less는 '없는'입니다. rude는 예의 없는 것, honest는 거짓말하지 않는 것입니다. honest의 h는 소리 나지 않아 관사는 an입니다.
+# behave와 부사
+behave는 '행동하다'라는 동사이므로 뒤에 형용사가 아니라 부사가 옵니다. good의 부사는 well, bad의 부사는 badly입니다. Behave yourself!는 '얌전히 굴어!'입니다. hard-working은 형용사이고 '열심히 일하다'는 work hard로 순서가 다릅니다. hardly는 '거의 ~않다'라 조심해야 합니다.
+- Be careful with that knife. | 그 칼 조심해.
+- He works hard every day. | 그는 매일 열심히 일한다.
+x He works hardly. (열심히) | He works hard. | hard는 그대로 부사로도 씁니다.
+
+@a2-u15-l1
+# 휴대폰 이야기
+battery가 다 되어 가면 is dying이나 is almost dead라고 사람처럼 말합니다. 충전하는 기계는 charger, 충전하다는 charge입니다. 화면 위에 보이는 것은 on the screen으로 on을 씁니다. 배터리 소리는 [배러리]에 가깝습니다.
+# 콩글리시 조심
+'핸드폰'은 phone이나 smartphone이고, '어플'은 app[앱]입니다. 다운로드하는 것은 '다운받다'처럼 줄이지 않고 download라고 합니다. 비밀번호는 password이며 forget과 자주 씁니다. 네 자리 숫자로 된 번호는 PIN이라고 합니다.
+- I need to charge my phone. | 휴대폰을 충전해야 해.
+- This app is free. | 이 앱은 무료야.
+x my hand phone | my phone | handphone은 한국식 표현입니다.
+
+@a2-u15-l5
+# 두 단어가 한 동사
+turn on/off(켜다/끄다), plug in(꽂다), set up(설치하다), back up(백업하다), log in(로그인하다)은 뒤의 작은 단어가 뜻을 정합니다. 전등은 open/close가 아니라 turn on/off입니다. 문만 열고 닫습니다.
+# 목적어의 자리와 과거형
+명사는 뒤에도 가운데에도 올 수 있지만(turn off the TV / turn the TV off), it은 꼭 가운데입니다. 로그인하는 곳은 log in to로 말합니다. plug는 g를 한 번 더 써 plugged, set은 과거형도 set입니다. password, login처럼 명사로 쓰면 붙여 쓰는 것도 있습니다.
+- Can you turn it off? | 그것 좀 꺼 줄래요?
+- I set up my new laptop. | 새 노트북을 설치했다.
+x Turn on it. | Turn it on. | it은 가운데에 넣습니다.
+
+@a2-u16-l1
+# 상태가 바뀌는 동사
+freeze는 액체가 얼어 고체가 되는 것, melt는 고체가 녹아 액체가 되는 것입니다. heat는 '열을 가하다'이고 물이 끓는 것은 boil입니다. 과학적 사실은 항상 참이라 현재시제로 말합니다. 주어가 water면 -s를 붙입니다.
+# 품사 구별
+heat는 명사나 동사, hot은 형용사입니다. '뜨겁다'에는 be hot을 씁니다. liquid와 solid는 '액체, 고체'라는 명사이며 '액체의, 단단한'이라는 형용사도 됩니다. float는 물에 뜨는 것이고 반대말은 sink(가라앉다)입니다. freeze의 과거형은 froze입니다.
+- Butter melts in a hot pan. | 버터는 뜨거운 팬에서 녹는다.
+- The lake froze last night. | 어젯밤 호수가 얼었다.
+x Ice melt in the sun. | Ice melts in the sun. | ice는 단수이므로 -s가 붙습니다.
+
+@a2-u16-l5
+# 사용 설명서의 동사
+press(누르다), remove(빼다), pour(붓다), fill(채우다)은 명령문의 첫 단어로 나옵니다. 정중하게는 앞에 Please를 붙입니다. push보다 press가 버튼에 자주 쓰입니다. remove의 반대는 put on이나 add입니다.
+# fill과 pour의 방향
+fill은 그릇이 목적어로 fill + 그릇 + with + 내용물, pour는 액체가 목적어로 pour + 액체 + into + 그릇입니다. 무엇을 먼저 말하는지가 다릅니다. warning은 위험을 알리는 '경고'이고, emergency exit은 불이 났을 때 나가는 문입니다. exit은 [엑싯]이나 [에그짓]으로 읽습니다.
+- Fill the bottle with water. | 병에 물을 채우세요.
+- Pour the juice into a glass. | 주스를 잔에 따르세요.
+x Fill water in the cup. | Fill the cup with water. | fill 뒤에는 그릇이 먼저 옵니다.
 `,`
+@b1-u1-l4
+# 의견은 '입장 → 이유 → 예' 순서로
+In my opinion, I think, I believe로 입장을 밝히고 because로 이유를, For example로 예를 붙입니다. In my opinion과 I think는 뜻이 겹치므로 한 문장에 하나만 씁니다. should be + 과거분사는 '~되어야 한다'로 정책에 대한 의견에 자주 쓰입니다.
+# 정중하게 반대하기
+바로 No, you're wrong이라고 하면 대화가 끊깁니다. I see your point, but / That's a fair point, but처럼 상대의 말을 먼저 인정하고 but 뒤에 내 생각을 말합니다. I'm afraid는 '두렵다'가 아니라 '유감이지만'입니다. still은 '그래도 여전히'라는 뜻으로 입장이 바뀌지 않았음을 보여 줍니다.
+# 양보: although
+Although + 주어 + 동사, 주어 + 동사입니다. '~이긴 하지만'이라는 뜻으로 반대 의견의 장점을 인정하면서 내 주장을 말할 때 씁니다. although가 있으면 but을 또 쓰지 않습니다.
+# 해결책 말하기
+One solution is to + 동사, 또는 One solution is + 명사로 시작하고 so로 결과를 연결하세요. 하나만 구체적으로 말하는 것이 여러 개를 늘어놓는 것보다 좋습니다.
+# 억양
+I see your point 뒤에서 살짝 올려 멈추고 but 뒤의 핵심어를 강하게 말하면 정중하면서도 분명하게 들립니다.
+- I agree because it saves money. | 돈을 아끼니까 동의해요.
+- You have a point, but I'm not sure about that. | 일리가 있지만 그건 잘 모르겠어요.
+- Although it's expensive, it's worth trying. | 비싸지만 해 볼 만해요.
+- In my opinion, museums should be free. | 제 생각에는 박물관이 무료여야 해요.
+- One solution is to build more bike lanes. | 한 가지 해결책은 자전거 도로를 더 만드는 거예요.
+x I am agree with you. | I agree with you. | agree는 동사이므로 be동사와 함께 쓰지 않습니다.
+x Although it's old, but it works well. | Although it's old, it works well. | although와 but은 하나만 씁니다.
+
+@b1-u1-l7
+# 여러 사람의 글을 비교하며 읽기
+글마다 '찬성/반대/중립 – 이유 – 제안'을 한 줄로 적어 보세요. I strongly believe는 강한 주장, I understand why ~. However,는 상대를 인정한 뒤의 반대, Both letters make good points는 중립에서 시작하는 말입니다.
+# However 앞과 뒤
+However 앞에는 상대의 생각이나 인정하는 내용이, 뒤에는 글쓴이의 진짜 주장이 옵니다. 앞부분만 읽고 찬성하는 글이라고 판단하면 틀립니다.
+# 이유와 결과의 연쇄
+so 뒤는 결과입니다. 'A가 비싸진다, 그래서 B도 오른다'처럼 원인이 두 단계로 이어지기도 합니다. Why로 묻는 문제는 so 바로 앞을 보세요. 개인적인 이유는 my son, my shop처럼 자기 이야기에 들어 있습니다.
+# 제안하는 표현
+instead(그 대신), should, Why not + 동사원형?(~해 보는 게 어떨까?)이 나오면 제안입니다. Why not은 이유를 묻는 말이 아닙니다.
+# 어휘
+ban(금지하다), be worried about(~을 걱정하다), charge a fee(요금을 받다), delivery(배달), disabled(장애가 있는), on foot(걸어서)을 알아 두세요. asthma는 천식입니다.
+- I strongly believe that we need change. | 저는 변화가 필요하다고 굳게 믿습니다.
+- I understand the problem. However, I don't agree. | 문제는 이해합니다. 하지만 동의하지 않습니다.
+- Rents rose, so many shops closed. | 임대료가 올라서 많은 가게가 문을 닫았다.
+- Why not start with one street? | 거리 하나부터 시작해 보면 어떨까요?
+- Although it was raining, many people came. | 비가 왔지만 많은 사람이 왔다.
+x Why not to try it? | Why not try it? | why not 뒤에는 동사원형이 옵니다.
+
+@b1-u1-l8
+# 토론에서 입장 알아내기
+사회자가 Today's issue is로 주제를 소개하면 이어지는 사람이 찬성인지 반대인지부터 판단하세요. I'm all for it은 '전적으로 찬성', I'm against it은 '반대'입니다. for가 '~을 위해'가 아니라 '찬성하는'이라는 점이 중요합니다.
+# 정중한 반대의 신호
+I see your point 자체는 동의가 아닙니다. 바로 뒤의 However나 but부터가 그 사람의 생각입니다. 반대로 Exactly!, That's exactly my point!는 강한 동의입니다.
+# because와 because of
+because 뒤에는 문장, because of 뒤에는 명사가 옵니다. 받아쓸 때 of는 [어브]로 약하게 들리므로 뒤에 동사가 있는지를 보고 판단하세요.
+# 토론 어휘
+productivity는 '생산성', afford는 '감당할 여유가 있다', staff는 '직원들'로 복수처럼 쓰이고, rested는 '충분히 쉰', make mistakes는 '실수하다'입니다. can't afford it은 돈이 부족해 할 수 없다는 뜻입니다.
+# 내 의견 말하기
+찬반을 먼저 말하고 because로 이유 하나, Also로 이유 하나를 더 붙이면 두 문장 답변이 됩니다. would를 쓰는 질문에는 I would로 답합니다.
+- I'm all for this plan. | 저는 이 계획에 전적으로 찬성합니다.
+- We can't afford a bigger office. | 더 큰 사무실을 쓸 여유가 없습니다.
+- because of the bad weather | 나쁜 날씨 때문에
+- Exactly! That's what I mean. | 맞아요! 제 말이 그거예요.
+- Yes, because I'd have more time with my family. | 네, 가족과 보낼 시간이 늘어날 테니까요.
+x because of it was late | because it was late | 문장 앞에는 of를 쓰지 않습니다.
+
+@b1-u1-l9
+# 의견 문단의 뼈대
+주제문 → 이유 1 + 예 → 이유 2 + 예 → 반대 의견 인정 → 결론입니다. 7~9문장이면 각 부분에 한두 문장씩 쓰면 됩니다.
+# 좋은 주제문
+주제문에는 '무엇에 대해' 그리고 '내 입장이 무엇인지'가 들어 있어야 합니다. 사실만 적은 문장이나 There are many ~처럼 입장이 없는 문장, I will write about ~처럼 계획만 말하는 문장은 약합니다. should를 넣으면 입장이 분명해집니다.
+# 연결어의 자리
+Firstly, Secondly, In addition, Overall은 문장 맨 앞에 쓰고 쉼표를 붙입니다. because는 문장 중간에서 이유를 잇습니다. Because로만 이루어진 토막 문장을 쓰지 않도록 주의하세요.
+# 반대 의견을 한 번 인정하기
+Although some people say ~, I believe ~로 쓰면 생각이 깊어 보입니다. although 문장에는 but을 넣지 않고 두 부분 사이에 쉼표를 찍습니다.
+# 결론은 새 말로
+Overall 뒤에 처음의 주장을 다른 표현으로 다시 씁니다. 새 이유를 결론에서 꺼내지 않습니다.
+- In my opinion, schools should start later. | 내 생각에 학교는 더 늦게 시작해야 한다.
+- Firstly, teenagers need more sleep. | 첫째, 십 대는 잠이 더 필요하다.
+- Although it may be difficult, it is possible. | 어려울 수 있지만 가능하다.
+- For example, my school changed its timetable. | 예를 들어 우리 학교는 시간표를 바꿨다.
+- Overall, I believe this is a good idea. | 전체적으로 나는 이것이 좋은 생각이라고 믿는다.
+x I like this idea. Because it is cheap. | I like this idea because it is cheap. | because 부분만으로는 문장이 되지 않습니다.
+
+@b1-u2-l4
+# 1차 조건문의 짜임
+If + 현재시제, will + 동사원형입니다. 앞일을 말하지만 if 쪽에는 will을 쓰지 않습니다. 실제로 일어날 수 있는 일에 대한 약속, 경고, 거래를 모두 이 틀로 말합니다.
+# 약속
+I promise I'll ~, 그리고 as soon as + 현재시제(~하자마자)를 씁니다. as soon as도 if처럼 뒤에 현재시제가 옵니다. pay back은 '갚다', get paid는 '월급을 받다'입니다.
+# 거래와 조건
+OK, if you ~, I'll ~은 '네가 ~하면 내가 ~할게'라는 협상입니다. 부탁을 바로 들어주기 어려울 때 조건을 붙이면 자연스럽습니다.
+# 경고
+확실하면 will이나 won't, 가능성이 있으면 might를 씁니다. If you're late, I won't ~는 단호한 경고, you might ~는 걱정하는 말입니다. unless(~하지 않으면)를 쓰면 부정을 한 단어로 줄일 수 있습니다.
+# 억양
+If 부분의 끝은 올려 이야기가 이어진다는 느낌을 주고, 뒤 문장은 내려 끝냅니다. won't를 강하게 말할수록 경고가 세집니다.
+- I'll call you as soon as I arrive. | 도착하자마자 전화할게요.
+- If you help me cook, I'll wash the dishes. | 요리를 도와주면 설거지는 내가 할게.
+- If you don't take a coat, you might catch a cold. | 코트를 안 가져가면 감기에 걸릴지도 몰라.
+- If we cut down more trees, the air will get worse. | 나무를 더 베면 공기가 나빠질 거예요.
+- I won't go unless you come with me. | 네가 같이 안 가면 나도 안 가.
+x If it will rain, we'll stay home. | If it rains, we'll stay home. | if 뒤에는 현재시제를 씁니다.
+x As soon as I will get home, I'll cook. | As soon as I get home, I'll cook. | as soon as 뒤에도 will을 쓰지 않습니다.
+
+@b1-u2-l7
+# 문단마다 주제가 하나씩
+기사는 첫 문장이 그 문단의 주제인 경우가 많습니다. 난방과 냉방, 전구, 환경처럼 문단별로 한 단어 제목을 붙이며 읽으면 문제가 묻는 곳을 바로 찾을 수 있습니다.
+# 숫자와 전치사
+by seven percent는 '7퍼센트만큼'(차이), up to 20 times는 '최대 20배', two degrees warmer는 '2도 더 따뜻한'입니다. drop by와 drop to는 다릅니다. by는 줄어든 양, to는 줄어든 결과입니다.
+# 확신의 정도
+will은 확실한 예측, may와 might는 '그럴 수도 있다'입니다. 글쓴이의 태도를 묻는 문제에서는 이런 조동사를 보세요. might가 있으면 기대하지만 장담하지는 않는 것입니다.
+# 조건과 결과 읽기
+if every home ~, the country will ~은 '모두가 하면'이라는 조건이 붙은 결과입니다. as soon as 뒤의 명령문은 언제 해야 하는지를 알려 줍니다.
+# 표현
+turn off(끄다), at the wall(콘센트에서), on standby(대기 상태로), replace A with B(A를 B로 바꾸다), save(절약하다), protect(보호하다)를 알아 두세요. A as well as B는 'B뿐 아니라 A도'로 A 쪽을 더 강조합니다.
+- Prices fell by ten percent. | 가격이 10퍼센트 내렸다.
+- up to three times faster | 최대 세 배 빠른
+- Replace the old fridge with a new one. | 낡은 냉장고를 새것으로 바꾸세요.
+- This might help. | 이것이 도움이 될지도 모른다.
+- It's good for your health as well as the planet. | 지구뿐 아니라 건강에도 좋다.
+x The bill dropped of 5 percent. | The bill dropped by 5 percent. | 줄어든 양은 by로 나타냅니다.
+
+@b1-u2-l8
+# 연설의 구조
+공약(If you vote for me, I'll ~) → 구체적인 계획(First, Second) → 어려움 인정(It might not be easy, but ~) → 경고와 행동 촉구(Unless we act ~) 순서입니다. 지금 어느 단계인지 알면 다음 내용을 예상할 수 있습니다.
+# I'll을 듣기
+I'll과 we'll은 [아일], [윌]처럼 짧습니다. 앞에 if 문장이 있었다면 뒤에는 will이 온다고 예상하고 채워 넣으세요. vote for는 '~에게 투표하다'입니다.
+# stop selling과 stop to sell
+stop + -ing는 하던 일을 그만두는 것입니다. '무엇이 사라지는가'를 묻는 문제의 핵심입니다. in plastic bottles는 '플라스틱병에 담긴'입니다.
+# 시작하는 때
+As soon as가 들리면 언제부터인지가 바로 뒤에 나옵니다. term은 학기, recycling bin은 재활용 통입니다.
+# unless의 뜻 풀기
+unless는 '~하지 않으면'입니다. 뒤에 나쁜 결과가 이어지면 사실은 '~해야 한다'고 설득하는 말입니다. keep + -ing는 '계속 ~하다', worth it은 '그만한 가치가 있는'입니다.
+- If you choose me, I'll listen to every student. | 저를 뽑아 주시면 모든 학생의 말을 듣겠습니다.
+- We'll stop using paper cups. | 우리는 종이컵 사용을 멈출 것입니다.
+- As soon as summer starts, the pool will open. | 여름이 시작되면 바로 수영장이 문을 엽니다.
+- It might take time, but we can do it. | 시간이 걸릴지 모르지만 할 수 있습니다.
+- Unless we change, nothing will change. | 우리가 변하지 않으면 아무것도 변하지 않습니다.
+x Unless we don't act, it will get worse. | Unless we act, it will get worse. | unless에 이미 부정이 들어 있습니다.
+
+@b1-u2-l9
+# 포스터 문구의 특징
+길게 설명하지 않습니다. 짧은 명령문, 구체적인 숫자, 마지막의 행동 촉구가 핵심입니다. '환경은 중요합니다' 같은 막연한 말보다 무엇을 하면 무엇이 달라지는지 보여 주세요.
+# 제목 만들기
+명령문 + 결과가 좋습니다. 명령문은 Bring, Turn off, Say no to처럼 동사로 시작합니다. 여기에 we'll save ~ 같은 결과를 붙이면 읽는 사람이 움직일 이유가 생깁니다.
+# if 문장의 시제
+If everyone, If each student 뒤에는 현재시제 단수 동사가 옵니다. everyone과 each는 단수라 -s를 붙입니다. 결과 쪽에 will이나 might를 씁니다. will을 양쪽에 쓰는 것이 가장 흔한 실수입니다.
+# unless로 위기감 주기
+Unless we act now, ~ might ~처럼 하지 않았을 때의 결과를 한 번 보여 줍니다. 너무 겁을 주기보다 희망적인 문장으로 끝내세요.
+# 마무리
+Join us!, Start today!, Every small step counts.처럼 짧게 끝냅니다. count는 여기서 '중요하다'입니다.
+- Say no to plastic bags! | 비닐봉지를 거절하세요!
+- If each family saves one litre of water, we'll save a lake. | 가정마다 물 1리터를 아끼면 호수 하나를 아낍니다.
+- Turn off the lights when you leave. | 나갈 때 불을 끄세요.
+- Unless we recycle more, our beaches might disappear. | 재활용을 더 하지 않으면 해변이 사라질지도 모릅니다.
+- Join us today! | 오늘 함께하세요!
+x If everyone help, we will win. | If everyone helps, we will win. | everyone은 단수로 취급합니다.
+
+@b1-u3-l4
+# 이름을 모를 때 설명하는 기술
+단어가 생각나지 않을 때 It's a thing that ~, It's a person who ~, It's a place where ~로 설명하면 대화가 끊기지 않습니다. 먼저 큰 종류(thing, person, place)를 말하고 관계절로 특징을 붙입니다.
+# who, that, where 고르기
+사람은 who, 물건은 that이나 which입니다. 장소는 뒤에 '주어 + 동사'가 있으면 where를 씁니다. a place where you can swim은 맞지만, 장소가 주어 역할을 하면 a place that sells books처럼 that을 씁니다.
+# that 뒤의 두 가지 모양
+that 뒤에 바로 동사가 오면 물건이 하는 일(a thing that keeps you warm), 주어가 오면 사람이 물건으로 하는 일(a thing that you use to ~)입니다. 뒤의 경우 that은 생략할 수 있습니다. 이때 use it처럼 it을 다시 쓰지 않습니다.
+# 쓰임 말하기
+use A to + 동사원형은 '~하는 데 A를 쓰다'입니다. 용도를 말하는 가장 쉬운 방법입니다. something that ~은 '~하는 어떤 것'입니다.
+# 가장 중요한 발명품
+couldn't live without은 '~ 없이는 못 산다'입니다. because로 이유를 붙여 답하세요.
+- It's a thing that you use to cut paper. | 종이를 자르는 데 쓰는 물건이에요. | 가위
+- It's a person who flies planes. | 비행기를 조종하는 사람이에요.
+- It's a place where people watch films. | 사람들이 영화를 보는 곳이에요.
+- It's something that keeps food cold. | 음식을 차갑게 해 주는 것이에요.
+- I couldn't live without my glasses. | 안경 없이는 못 살아요.
+x a thing that you use it to write | a thing that you use to write | that이 이미 목적어이므로 it을 빼야 합니다.
+x a person which teaches | a person who teaches | 사람에게는 which를 쓰지 않습니다.
+
+@b1-u3-l7
+# 세 부분으로 나뉜 글
+소제목마다 '그 전에는 어땠나 – 무엇이 바뀌었나'를 찾으세요. Before the 1920s, In the 1900s, Today 같은 시간 표현이 이전과 이후를 나눕니다.
+# 관계절을 괄호로 묶기
+긴 문장은 who, which, that으로 시작하는 부분을 괄호로 묶고 뼈대를 먼저 읽습니다. families (who lived in cities) had to buy ~처럼요. 쉼표가 있는 which는 그 앞의 것에 대한 추가 설명입니다.
+# whose
+whose + 명사는 '그것의 ~'입니다. the car, whose engine ~은 '엔진이 ~한 그 차'입니다. 질문이 What about it?이라면 whose 바로 뒤의 명사가 답일 때가 많습니다.
+# no longer와 had to
+no longer는 '더 이상 ~않다', had to는 '~해야 했다'입니다. no longer had to는 '더 이상 ~할 필요가 없게 되었다'로 발명이 가져온 자유를 말합니다.
+# 다른 의견
+Some historians say, However, some experts worry는 글쓴이가 아닌 다른 사람의 생각입니다. 누구의 의견인지 구별하세요. invention(발명품), laundry(빨래), device(기기), last(지속되다), connect(연결하다)를 알아 두세요.
+- People who had no car walked everywhere. | 차가 없는 사람들은 어디든 걸어 다녔다.
+- She no longer had to wait. | 그녀는 더 이상 기다릴 필요가 없었다.
+- a writer whose books are loved by children | 책이 아이들에게 사랑받는 작가
+- The bike, which was cheap, sold well. | 그 자전거는 값이 싸서 잘 팔렸다.
+- It is a tool that everyone needs. | 그것은 누구나 필요로 하는 도구다.
+x the phone who changed the world | the phone that changed the world | 물건에는 who를 쓰지 않습니다.
+
+@b1-u3-l8
+# 안내 설명 듣기
+전시물마다 이름 → 언제, 누가 → 특징 → 지금과의 비교가 나옵니다. 문장이 길어도 핵심은 앞의 명사와 뒤의 동사입니다. 가운데에 낀 관계절은 덧붙인 정보입니다.
+# 끼어든 관계절의 소리
+which was built in 1950처럼 쉼표로 묶인 부분은 앞뒤에서 살짝 쉬고 조금 낮은 소리로 말합니다. 그 뒤에 본동사가 나오니 끊긴 문장을 이어서 들으세요. 연도는 두 자리씩 nineteen fifty처럼 읽습니다.
+# 사라진 that
+the book you gave me처럼 목적어를 대신하는 that은 자주 생략됩니다. 명사 뒤에 바로 주어가 이어지면 '~가 ~한 명사'라고 이해하세요.
+# whose와 who's
+소리가 같습니다. 뒤에 명사가 바로 오면 whose(그 사람의), 형용사나 -ing가 오면 who's(who is)입니다.
+# 표현
+ahead of one's time은 '시대를 앞선', fill은 '가득 채우다', object는 '물건', a million times faster는 '백만 배 빠른'입니다. Please don't로 시작하면 관람 규칙입니다.
+- This is the room where he worked. | 이곳이 그가 일했던 방입니다.
+- This clock, which was made in 1890, still works. | 1890년에 만들어진 이 시계는 아직도 작동합니다.
+- the camera you bought yesterday | 어제 네가 산 카메라 | that 생략
+- an artist whose work was not popular | 작품이 인기가 없었던 예술가
+- Please don't lean on the glass. | 유리에 기대지 마세요.
+x the place where I visited | the place that I visited | visit의 목적어이므로 where가 아니라 that입니다.
+
+@b1-u3-l9
+# 정의 문단의 순서
+정의 → 생김새와 쓰임 → 누가 언제 만들었는지 → 생활이 어떻게 바뀌었는지 → 단점이나 앞으로의 모습입니다.
+# 정의 문장 만드는 법
+A + 이름 + is a + 종류 + that + 특징입니다. 종류(machine, tool, device, vehicle)가 들어가야 정의가 됩니다. '유용하다', '모두 좋아한다' 같은 문장은 의견이지 정의가 아닙니다. '~은 ~할 때다'라는 식의 is when도 피하세요.
+# 관계대명사 고르기
+기계나 물건은 that/which, 발명한 사람은 who, 그 사람의 무엇은 whose입니다. 물건을 who로 받지 않도록 주의합니다. by itself는 '저절로, 혼자서'입니다.
+# 관계절로 두 문장 합치기
+It was invented by a man. His name was ~ 대신 It was invented by a man whose name was ~처럼 쓰면 글이 어른스러워집니다. 하지만 한 문장에 관계절은 하나나 둘까지만 넣으세요.
+# 역사와 영향
+발명된 일은 was invented by, 영향은 It changed the way (that) people + 동사(사람들이 ~하는 방식을 바꾸었다)로 씁니다.
+- A kettle is a pot that boils water quickly. | 전기 주전자는 물을 빨리 끓이는 용기다.
+- It was invented by an engineer who loved coffee. | 커피를 좋아하는 엔지니어가 발명했다.
+- People use it when they travel. | 사람들은 여행할 때 그것을 쓴다.
+- It changed the way people communicate. | 그것은 사람들이 소통하는 방식을 바꾸었다.
+- However, it can be expensive to repair. | 하지만 수리비가 비쌀 수 있다.
+x A bicycle is when you ride with two wheels. | A bicycle is a vehicle that has two wheels. | 정의에는 is when이 아니라 종류를 나타내는 명사를 씁니다.
+
+@b1-u4-l4
+# 성취를 말하는 현재완료
+지금까지 이룬 것, 해 본 것은 have + 과거분사로 말합니다. 시점보다 '했다'는 사실이 중요할 때입니다. I've learned, I've finished, I've won처럼요. 최고의 경험을 묻는 질문도 the best thing you've ever done으로 나옵니다.
+# 시점이 나오면 과거시제로
+When, last year, in 2020이 나오는 순간 과거형으로 바꿉니다. 먼저 현재완료로 소식을 전하고, 다음 문장에서 과거형으로 자세히 이야기하는 흐름을 익히세요.
+# for와 since
+How long으로 물으면 I've + 과거분사(또는 have been -ing) + for + 기간 / since + 시작점으로 답합니다. for five years, since 2021, since I was ten처럼 since 뒤에는 과거 문장도 올 수 있습니다.
+# already와 yet
+already(벌써)는 have와 과거분사 사이, yet(아직)은 부정문과 질문의 끝에 옵니다. I've already ~, but I haven't ~ yet은 이룬 것과 남은 것을 한 문장에 담는 좋은 틀입니다.
+# 자랑스럽다고 말하기
+be proud of + 명사/-ing, be proud that + 문장입니다. 무엇을 자랑스러워하는지 묻는 What are you most proud of?에서 of가 끝에 남습니다.
+- I'm proud that I've finished university. | 대학을 마친 것이 자랑스러워요.
+- I've run a marathon. I ran it last October. | 마라톤을 해 봤어요. 작년 10월에 뛰었어요.
+- I've worked here for six years. | 여기서 6년째 일하고 있어요.
+- I've already saved some money, but I haven't bought a car yet. | 돈은 좀 모았지만 아직 차는 못 샀어요.
+- What's the hardest thing you've ever done? | 지금까지 한 일 중 가장 힘들었던 건 뭐예요?
+x I've passed the test last week. | I passed the test last week. | last week와 현재완료는 함께 쓸 수 없습니다.
+x I live here since 2019. | I've lived here since 2019. | since에는 현재완료를 씁니다.
+
+@b1-u4-l7
+# 인터뷰 기사의 시간
+옮겨 간 때(In 2015, The first year)는 과거시제, 그때부터 지금까지의 변화(Since then)는 현재완료로 나옵니다. 질문이 '그때 어땠나'인지 '지금까지 무엇을 이루었나'인지에 따라 다른 문단을 보세요.
+# 전환점 찾기
+turning point는 '전환점'입니다. Things changed when 뒤에 무엇이 상황을 바꾸었는지 나옵니다. 그 앞은 어려움, 그 뒤는 좋아진 일입니다.
+# Since then 뒤의 나열
+has + 과거분사가 여러 번 이어지며 그동안 이룬 일을 보여 줍니다. 사실 확인 문제는 하나씩 대조해야 합니다. 직접 한 말과 기자의 설명을 모두 확인하세요.
+# yet과 already
+Not yet은 '아직 아니에요', I haven't ~ yet은 '아직 ~하지 못했다', I've already decided는 '이미 결정했다'입니다. 아직 못 한 일과 이미 정한 일을 섞지 마세요.
+# 어휘
+regret(후회하다), a word of German(독일어 한 마디), degree(학위), raise children(아이를 키우다), improve(나아지다), had planned(그전에 계획했었다)를 알아 두세요.
+- I've lived abroad for five years. | 나는 5년째 해외에 살고 있다.
+- I've never regretted my choice. | 내 선택을 후회한 적이 없다.
+- That was the turning point in my career. | 그것이 내 경력의 전환점이었다.
+- Since then, she has written two books. | 그 뒤로 그녀는 책 두 권을 썼다.
+- Have you found a flat? Not yet. | 집은 구했어요? 아직이요.
+x She has moved to Berlin in 2015. | She moved to Berlin in 2015. | 연도가 있으면 과거시제입니다.
+
+@b1-u4-l8
+# 인터뷰 질문 듣기
+How many ~ have you ~ so far?는 '지금까지 몇 개나'입니다. so far(지금까지)가 들리면 현재완료 질문입니다. have you는 [해뷰]로 이어집니다.
+# 숫자가 두 개 이상 나올 때
+나라 수, 여행 기간, 날짜가 한 문장에 함께 나옵니다. 숫자 뒤의 단위(countries, years)를 함께 적어야 '얼마 동안'을 묻는 문제에서 헷갈리지 않습니다. for 뒤가 기간입니다.
+# 경험과 사건
+I've been to는 경험, was와 got lost는 그 안의 한 사건입니다. 언제, 어디서 일어난 일인지는 과거형 문장에서 들으세요. be on the road는 '여행 중이다'입니다.
+# 아직이라는 말
+haven't been to ~ yet은 '아직 못 가 봤다'이지 '안 갈 것이다'가 아닙니다. next on my list는 '다음에 할 일'입니다. settle down은 '정착하다'이고, not ready yet은 아직 그럴 마음이 없다는 뜻입니다.
+# 대답 연습
+가 본 곳은 I've been to ~. I went there in ~., 못 가 본 곳은 I haven't been to ~ yet.으로 말합니다. 시제가 바뀌는 자리를 의식하며 말하세요.
+- How many books have you written so far? | 지금까지 책을 몇 권 쓰셨어요?
+- I've been a guide for ten years. | 10년째 가이드로 일하고 있어요.
+- The best moment was in Nepal. | 최고의 순간은 네팔에서였어요.
+- I haven't tried diving yet. | 아직 다이빙은 못 해 봤어요.
+- She wants to settle down in Busan. | 그녀는 부산에 정착하고 싶어 한다.
+x I've gone to ten countries. | I've been to ten countries. | 다녀온 경험은 been입니다.
+
+@b1-u4-l9
+# 두 시제가 섞인 글 읽기
+현재완료는 지금까지 이어지는 일이나 경험, 과거시제는 끝난 사건입니다. When으로 묻는 문제의 답은 in March, last year처럼 시점이 있는 과거시제 문장에 있습니다. had never + 과거분사는 그 과거보다 더 전까지의 경험입니다.
+# since then과 ever since
+since then은 '그때부터 지금까지', ever since는 '그 뒤로 쭉'입니다. 두 표현 모두 현재완료와 짝을 이룹니다. keep in touch는 '연락하고 지내다'이고 과거분사는 kept입니다.
+# 내 경험을 쓰는 순서
+첫 문장은 현재완료로 주제를 엽니다(I've always loved ~, The best trip I've ever taken ~). 두 번째 문장부터 언제, 어디서, 누구와, 무슨 일이 있었는지를 과거시제로 씁니다. 마지막에 다시 현재완료나 현재시제로 지금의 의미를 말하면 글이 닫힙니다.
+# 시제 점검 방법
+문장마다 시간 표현에 밑줄을 그으세요. yesterday, in 2022, ago가 있으면 과거형, already, never, since, so far가 있으면 현재완료입니다. 시간 표현이 없으면 '언제인지 중요한가'를 생각해 정합니다.
+- I've always wanted to learn the guitar. | 늘 기타를 배우고 싶었다.
+- In May I finally bought one. | 5월에 드디어 하나 샀다.
+- Since then, I've practised every day. | 그 뒤로 매일 연습해 왔다.
+- We met in Rome and have been friends ever since. | 우리는 로마에서 만났고 그 뒤로 쭉 친구다.
+- It has changed the way I think. | 그 일은 내 생각을 바꾸어 놓았다.
+x Since then, I visited two more cities. | Since then, I've visited two more cities. | since then에는 현재완료를 씁니다.
+
+@b1-u5-l4
+# 만드는 사람보다 과정이 중요할 때
+음식이나 제품이 만들어지는 과정에서는 누가 하는지가 중요하지 않으므로 수동태 is/are + 과거분사를 씁니다. The rice is washed(쌀을 씻는다)처럼 재료가 주어가 됩니다. 재료가 하나이거나 셀 수 없으면 is, 여러 개이면 are입니다.
+# 순서어와 함께
+First, Then, Next, After that, Finally를 앞에 두고 수동태 문장을 이어 갑니다. 같은 주어가 두 과정을 거치면 is cut and salted처럼 be동사를 한 번만 씁니다.
+# made of, made from, made with, made in
+재료가 그대로 보이면 made of(나무 의자), 모양이 완전히 바뀌면 made from(우유로 만든 치즈), 들어간 재료를 말할 때는 made with, 만든 곳은 made in, 만든 사람이나 회사는 made by입니다.
+# 가능과 의무
+can be + 과거분사(~될 수 있다), should be + 과거분사(~되어야 한다)입니다. 조동사 뒤에는 is가 아니라 be를 씁니다.
+# 과거분사 모음
+cut → cut, make → made, mix → mixed, bake → baked, fry → fried, shape → shaped, pour → poured, keep → kept입니다.
+- First, the beans are washed. | 먼저 콩을 씻어요.
+- Then the soup is boiled for an hour. | 그다음 국을 한 시간 끓여요.
+- This bag is made of leather. | 이 가방은 가죽으로 만들어졌어요.
+- It can be eaten cold. | 차갑게 먹을 수도 있어요.
+- My shoes were made in Italy. | 제 신발은 이탈리아에서 만들어졌어요.
+x The fish is clean and cook. | The fish is cleaned and cooked. | 수동태에는 과거분사가 필요합니다.
+x It can is made at home. | It can be made at home. | 조동사 뒤에는 be를 씁니다.
+
+@b1-u5-l7
+# 역사 설명문 읽기
+시간 표현(more than 2,000 years ago, in the late 1500s, until the 18th century, Today)을 순서대로 늘어놓으면 글의 지도가 됩니다. 글이 항상 시간 순서대로 진행되지는 않으니 연도를 기준으로 정리하세요.
+# 수동태로 전하는 역사
+was made, were brought, was added처럼 수동태가 많은 이유는 누가 했는지보다 무엇이 일어났는지가 중요하기 때문입니다. 행위자가 중요하면 by 뒤에 나옵니다. '어떻게 들어왔나'를 물으면 by를 찾으세요.
+# not ~ until
+was not used until 1950은 '1950년이 되어서야 처음 쓰였다'입니다. '그때까지는 안 쓰였다'와 같은 말이므로 처음 쓰인 시점을 묻는 문제의 열쇠입니다.
+# so that ~ could
+so that + 주어 + could는 '~할 수 있도록'으로 목적을 말합니다. 왜 그렇게 했는지 묻는 문제의 답입니다.
+# called로 정의하기
+This event, called ~에서 called는 '~라고 불리는'입니다. 바로 앞에 무엇인지 설명이 있습니다. 어휘로는 store(보관하다), clay pot(항아리), trader(상인), export(수출하다), replace(대신하다), widely(널리)를 알아 두세요.
+- Tea was brought to Europe by traders. | 차는 상인들에 의해 유럽에 전해졌다.
+- The road was not built until 1970. | 그 길은 1970년이 되어서야 만들어졌다.
+- Fish was dried so that it could be kept longer. | 생선은 더 오래 보관할 수 있도록 말려졌다.
+- a festival called Chuseok | 추석이라는 명절
+- Good friends can never be replaced. | 좋은 친구는 결코 대신할 수 없다.
+x The song was wrote in 1950. | The song was written in 1950. | 수동태에는 과거형이 아니라 과거분사를 씁니다.
+
+@b1-u5-l8
+# 견학 안내의 흐름
+공장 소개(언제 세워졌나, 얼마나 만드나) → 재료의 출처 → 만드는 단계 → 안전 규칙 → 포장과 배송입니다. After that과 Finally가 단계를 알려 줍니다.
+# 수동태 소리
+is와 are는 거의 들리지 않고 과거분사의 끝 -ed만 짧게 붙습니다. are imported from은 [어임포티드프럼]처럼 이어집니다. 주어가 물건인데 과거분사가 들리면 수동태라고 생각하고 be동사를 채워 적으세요.
+# 능동과 수동 구별
+The factory produces는 공장이 만드는 것, The factory was opened는 공장이 세워진 것입니다. 한 문장 안에 둘 다 나올 수 있으니 동사 모양을 확인하세요.
+# 규칙을 말하는 must be
+must be + 과거분사는 '~되어야 한다'로 안내문에 자주 쓰입니다. at all times는 '항상', worn은 wear의 과거분사입니다.
+# 단어
+cocoa bean(카카오 콩), roast(볶다), pour into(~에 붓다), mould(틀), cool(식히다), pack(포장하다), hairnet(머리망)을 알아 두면 쉽게 들립니다. by 뒤에는 누가 또는 무엇이 하는지가 나옵니다.
+- The factory was built in 1990. | 이 공장은 1990년에 지어졌습니다.
+- The coffee is imported from Brazil. | 커피는 브라질에서 수입됩니다.
+- After that, the milk is heated and cooled. | 그다음 우유를 데우고 식힙니다.
+- Gloves must be worn here. | 여기서는 장갑을 껴야 합니다.
+- The boxes are checked by a robot. | 상자는 로봇이 검사합니다.
+x Helmets must worn. | Helmets must be worn. | must와 과거분사 사이에 be가 필요합니다.
+
+@b1-u5-l9
+# 과정 설명문의 형식
+도입(무엇이고 무엇으로 만드는지) → 단계 4~5개 → 보관하거나 먹는 방법입니다. 격식 있는 설명문에서는 You나 We를 쓰지 않고 재료를 주어로 한 수동태를 씁니다.
+# be동사를 빠뜨리지 마세요
+The potatoes peeled는 '감자가 껍질을 벗겼다'가 되어 틀립니다. are peeled여야 합니다. and로 잇는 두 번째 과거분사에는 be를 되풀이하지 않아도 되지만, 첫 번째에는 반드시 있어야 합니다.
+# 순서어의 문장 부호
+First, Then, Next, Finally로 시작하고 쉼표를 찍습니다(Then은 쉼표 없이도 씁니다). When the water boils, ~ 또는 After it is baked, ~처럼 시간 부사절을 섞으면 자연스럽습니다.
+# 이유와 방법 덧붙이기
+so that it stays soft(부드럽게 유지되도록), for two hours(두 시간 동안), in a cool place(서늘한 곳에)를 붙이면 자세한 설명이 됩니다. 보관 방법은 It should be kept ~로 끝맺습니다.
+- Tofu is made from soybeans. | 두부는 콩으로 만든다.
+- First, the beans are left in water overnight. | 먼저 콩을 하룻밤 물에 담가 둔다.
+- Then they are crushed and boiled. | 그다음 으깨서 끓인다.
+- After it is cooled, it is cut into blocks. | 식힌 뒤 네모나게 자른다.
+- It should be kept in the fridge. | 냉장고에 보관해야 한다.
+x Finally, it serves with sauce. | Finally, it is served with sauce. | 음식은 내놓는 것이 아니라 '내어지는' 것이므로 수동태입니다.
+
+@b1-u6-l4
+# 예전과 지금을 비교하는 틀
+I used to + 동사원형, but now + 현재시제가 기본입니다. 예전에는 그랬지만 지금은 아니라는 뜻이 이미 들어 있습니다. 성격(used to be), 습관(used to play), 있었던 것(There used to be) 모두 말할 수 있습니다.
+# 부정과 질문
+did가 들어가면 used의 d가 빠집니다. I didn't use to like, Did you use to play?, What did you use to do?처럼 씁니다. 소리는 used to와 거의 같은 [유스터]입니다.
+# used to와 be used to
+be used to + -ing는 '~에 익숙하다'로 전혀 다른 뜻입니다. I used to live alone(예전에 혼자 살았다)과 I'm used to living alone(혼자 사는 데 익숙하다)을 비교하세요.
+# 이제는 하지 않는 일
+I don't do it any more는 '이제 안 해요'입니다. any more는 문장 끝에 옵니다. used to 문장 다음에 이 말을 붙이면 대비가 분명해집니다.
+# 동네의 변화
+How has it changed?라는 질문에는 There used to be ~, but now there's ~로 답합니다. 없어진 것과 새로 생긴 것을 한 쌍으로 말하세요.
+- I used to hate vegetables, but now I love them. | 예전에는 채소를 싫어했는데 지금은 좋아해요.
+- I didn't use to wake up early. | 예전에는 일찍 일어나지 않았어요.
+- There used to be a cinema here. | 여기에 영화관이 있었어요.
+- I used to play the violin, but I don't any more. | 바이올린을 켰었는데 이제는 안 해요.
+- What did you use to watch on TV? | 예전에 텔레비전에서 뭘 봤어요?
+x I didn't used to like it. | I didn't use to like it. | did가 있으면 use to로 씁니다.
+x I use to live in Daegu. (지난 일) | I used to live in Daegu. | 긍정문에는 used to를 씁니다.
+
+@b1-u6-l7
+# 과거의 모습을 전하는 세 표현
+used to는 예전의 습관과 상태 모두에, would는 되풀이되던 행동에만 씁니다. would가 과거 이야기 속에 나오면 '~할 것이다'가 아니라 '~하곤 했다'입니다. be, have, live 같은 상태에는 would를 쓰지 않습니다.
+# get used to는 적응
+get used to + 명사/-ing는 '~에 익숙해지다'입니다. had to get used to a new city는 새 도시에 적응해야 했다는 뜻이지 예전에 그 도시에 살았다는 뜻이 아닙니다.
+# 지금과 옛날을 견주는 글
+Today와 In the 1980s가 번갈아 나옵니다. 첫 문단에서 지금의 모습과 옛날 모습을 대비해 흥미를 끌고, 가운데에서 생활을 자세히 묘사하고, 전환점을 말한 뒤 사람들의 느낌으로 끝납니다.
+# 생활 장면 찾기
+교통, 놀이, 가게, 친구와의 약속처럼 주제별로 한두 문장씩 나옵니다. 질문의 명사로 위치를 찾으세요. If you wanted to ~, you would ~는 '~하고 싶으면 ~하곤 했다'라는 그 시절의 방식입니다.
+# 어휘
+crowded(붐비는), rice field(논), agree on(~을 정하다), turning point(전환점), clean up(깨끗이 정비하다), simply(그냥)를 알아 두세요.
+- My father would tell us stories every night. | 아버지는 매일 밤 이야기를 들려주시곤 했다.
+- This building used to be a school. | 이 건물은 예전에 학교였다.
+- She had to get used to the cold. | 그녀는 추위에 적응해야 했다.
+- We would meet in front of the station. | 우리는 역 앞에서 만나곤 했다.
+- Most homes didn't use to have a phone. | 예전에는 대부분의 집에 전화가 없었다.
+x There would be a river here. | There used to be a river here. | 상태에는 would를 쓰지 않습니다.
+
+@b1-u6-l8
+# 옛이야기에서 들을 것
+어디에 살았는지, 가족이 무엇을 하곤 했는지, 지금과 다른 점은 무엇인지, 나중에 어떤 변화가 있었는지를 들으세요. When I was a girl은 '어렸을 때'입니다.
+# would와 'd
+my father would는 [파더룯], we would는 we'd [위드]로 줄어듭니다. 과거 이야기에서 'd 뒤에 동사원형이 오면 would, 과거분사가 오면 had입니다. every morning 같은 말이 함께 나오면 습관입니다.
+# didn't use to
+[디든유스터]로 이어집니다. '예전에는 ~하지 않았다/없었다'이고, 뒤에 so가 이어지면 그래서 어떻게 살았는지가 나옵니다. electricity는 '전기', candlelight는 '촛불빛'입니다.
+# 단서로 직업과 성격 짐작하기
+직업 이름을 말하지 않고 하는 일만 묘사하기도 합니다. go out on his boat before sunrise에서 어떤 직업인지 생각해 보세요. strict는 '엄격한'이고 but 뒤에는 따뜻한 면이 이어집니다.
+# get used to와 걸린 시간
+It took me years to + 동사는 '~하는 데 몇 년이 걸렸다'입니다. get used to 뒤의 명사가 힘들었던 대상입니다. 말하기에서는 조부모님이 하시던 일을 would로 두 가지 말해 봅니다.
+- We used to live on a farm. | 우리는 농장에 살았었다.
+- Every Sunday, she would bake bread. | 일요일마다 그녀는 빵을 굽곤 했다.
+- We didn't use to have a TV, so we'd sing. | 텔레비전이 없어서 노래를 부르곤 했다.
+- It took me months to get used to the food. | 음식에 익숙해지는 데 몇 달이 걸렸다.
+- My grandpa would give us sweets. | 할아버지는 사탕을 주시곤 했다.
+x It took years me to learn. | It took me years to learn. | take + 사람 + 시간 + to 순서입니다.
+
+@b1-u6-l9
+# 회상 글의 세 부분
+used to로 배경을 만들고(어디 살았는지, 어떤 아이였는지), would로 장면을 그리고(함께 하던 일), Nowadays로 지금과 비교하며 끝냅니다.
+# used to 먼저, would는 나중
+첫 문장부터 would를 쓰면 '~할 것이다'로 오해할 수 있습니다. When I was a child, I used to ~로 과거임을 분명히 한 뒤 would를 쓰세요. used to만 되풀이하지 않게 도와줍니다.
+# would를 쓸 수 없는 때
+성격, 상태, 소유, 사는 곳은 used to만 가능합니다. would be kind, would have a dog, would live는 모두 used to로 고칩니다. play, go, tell, cook처럼 동작일 때만 would입니다. 단 한 번 있었던 일은 둘 다 아니고 과거형을 씁니다.
+# 감각을 넣어 묘사하기
+the smell of rice(밥 냄새), the sound of rain(빗소리), my grandmother's hands처럼 냄새와 소리, 구체적인 물건을 하나씩 넣으면 장면이 살아납니다.
+# 마무리
+Nowadays, These days로 지금의 모습을 쓰고, I miss ~, I still remember ~로 느낌을 담아 끝냅니다.
+- When I was seven, I used to live by the sea. | 일곱 살 때 나는 바닷가에 살았다.
+- After school, we would catch small crabs. | 방과 후에 우리는 작은 게를 잡곤 했다.
+- I didn't use to like the quiet nights. | 조용한 밤을 좋아하지 않았었다.
+- I still remember the smell of the sea. | 아직도 바다 냄새가 기억난다.
+- Nowadays, I only go there once a year. | 요즘은 일 년에 한 번만 간다.
+x I would have a cat when I was young. | I used to have a cat when I was young. | 소유는 상태이므로 used to를 씁니다.
+
+@b1-u7-l4
+# 뒤에 to가 오는 동사
+앞으로의 바람과 결심을 나타내는 want, hope, plan, decide, would like, be determined는 to + 동사원형을 씁니다. My ambition is to ~(내 포부는 ~하는 것이다)도 같습니다.
+# 뒤에 -ing가 오는 동사
+지금 하거나 해 온 일에 관한 enjoy, finish, avoid, give up, keep은 -ing를 씁니다. '아직 안 한 일은 to, 이미 해 본 일은 -ing'라고 느낌을 잡으면 많은 경우에 맞습니다.
+# 희망의 세기
+I'd like to(하고 싶다) → I hope to(바란다) → I'm determined to(꼭 하기로 결심했다) 순으로 강해집니다. be determined to는 이유 because ~와 함께 말하면 설득력이 있습니다.
+# 포기한 일 말하기
+give up + -ing는 '~하는 것을 그만두다'입니다. 언제, 왜 그만두었는지 과거시제로 이야기하세요. Have you ever로 물었으니 Yes, I have로 받고 I gave up ~으로 이어 갑니다.
+# 발음
+to는 [터]로 약하게, 뒤의 동사를 강하게 말합니다. want to는 [워너]로 들리기도 하지만 정식 자리에서는 또박또박 말하세요.
+- My dream is to open a small café. | 제 꿈은 작은 카페를 여는 거예요.
+- I hope to speak English at work. | 직장에서 영어를 쓰고 싶어요.
+- I enjoy drawing, and I'd like to try painting. | 그림 그리기를 즐기고, 채색화도 해 보고 싶어요.
+- I'm determined to stop smoking. | 담배를 꼭 끊을 거예요.
+- I gave up learning the drums because it was too loud. | 너무 시끄러워서 드럼 배우기를 포기했어요.
+x I enjoy to cook. | I enjoy cooking. | enjoy 뒤에는 -ing가 옵니다.
+x I gave up to run. | I gave up running. | give up 뒤에도 -ing를 씁니다.
+
+@b1-u7-l7
+# 주장 → 사례 → 조언
+글은 흔한 믿음을 소개하고(Many people believe) 그것이 틀렸다고 말한 뒤(Research suggests this is not true), 한 사람의 사례와 전문가의 조언을 보여 줍니다. 첫 문장이 글쓴이의 의견이라고 생각하면 안 됩니다.
+# 실패와 전환 찾기
+at first(처음에는) 뒤에 실패한 방법이, Then 뒤에 바뀐 방법이 나옵니다. kept giving up은 '계속 포기했다', tried + -ing는 '(효과가 있는지) 시험 삼아 해 봤다'입니다.
+# stop -ing와 stop to
+stopped worrying은 '걱정하기를 그만두었다', stopped to worry는 '걱정하려고 멈추었다'입니다. 문제에서 이 차이를 묻습니다.
+# manage와 suggest
+manage to + 동사는 '(어렵지만) 해내다'로 실제로 성공했다는 뜻입니다. suggest, recommend 뒤에는 -ing가 옵니다. instead of 뒤도 -ing입니다.
+# 어휘
+fluent(유창한), advantage(장점), memorize(외우다), subtitles(자막), motivation(동기), make progress(발전하다), hold a conversation(대화를 이어 가다)을 알아 두세요.
+- I tried learning with songs. | 노래로 배워 봤다.
+- She stopped comparing herself to others. | 그녀는 남과 비교하기를 그만두었다.
+- He managed to finish the race. | 그는 경주를 끝내 냈다.
+- They recommend reading for pleasure. | 그들은 즐기기 위한 독서를 권한다.
+- Walk instead of taking the bus. | 버스를 타는 대신 걸으세요.
+x My teacher suggested to watch films. | My teacher suggested watching films. | suggest 뒤에는 -ing를 씁니다.
+
+@b1-u7-l8
+# 조언의 방향 듣기
+avoid -ing(~하지 마라), try -ing(~해 봐라), remember to(잊지 말고 ~해라)를 구별하세요. avoid가 들리면 뒤의 행동은 하지 말라는 것입니다. 내용만 듣고 하라는 말로 오해하기 쉽습니다.
+# 받아쓰기 단서
+to는 약하게 [터], -ing는 [인]처럼 들립니다. 소리가 약해도 앞 동사를 알면 뒤 모양을 정할 수 있습니다. avoid와 try(시도해 보다)에는 -ing, '잊지 않고 하다'의 remember에는 to입니다.
+# remember to와 remember -ing
+remember to call은 '전화하는 것을 잊지 않다', remember calling은 '전화했던 일을 기억하다'입니다. 조언에서는 앞의 것이 쓰입니다.
+# It's easier to
+It's much easier to + 동사는 '~하기가 훨씬 쉽다'입니다. 앞 문장의 행동을 하면 좋은 이유를 설명합니다. concentrate는 '집중하다', revise는 영국 영어로 '복습하다', break는 '쉬는 시간'입니다.
+# 질문이 들어간 문장
+think about why you started에서 why 뒤는 '주어 + 동사' 순서입니다. lose motivation은 '의욕을 잃다', in the first place는 '애초에'입니다.
+- Avoid eating while you study. | 공부하면서 먹지 마세요.
+- Try reading the text aloud. | 글을 소리 내어 읽어 보세요.
+- Remember to take short breaks. | 짧게 쉬는 것을 잊지 마세요.
+- It's easier to learn in the morning. | 아침에 배우기가 더 쉽습니다.
+- Think about what you want. | 무엇을 원하는지 생각해 보세요.
+x Avoid to study at night. | Avoid studying at night. | avoid 뒤에는 -ing를 씁니다.
+
+@b1-u7-l9
+# 학습 계획의 네 칸
+목표(무엇을, 언제까지) → 방법(매일, 매주 할 일) → 피할 것 → 다짐 순서로 씁니다.
+# 좋은 목표는 잴 수 있습니다
+'영어를 잘하고 싶다'보다 '몇 월까지 무엇을 한다'가 낫습니다. My goal is to + 동사 + by + 날짜로 쓰세요. by는 '~까지'의 마감입니다. 하루에 얼마나 하는지도 숫자로 적습니다.
+# 동사 뒤의 모양 점검
+to를 쓰는 것: plan to, hope to, want to, need to, be determined to. -ing를 쓰는 것: keep, avoid, practise, spend time, start(둘 다 가능). 특히 avoid to는 아주 흔한 실수입니다. spend + 시간 + -ing도 익혀 두세요.
+# 약점과 대책을 짝짓기
+I often forget ~, so I'll ~처럼 자신의 약점과 해결책을 so로 연결하면 현실적인 계획이 됩니다.
+# 다짐으로 끝맺기
+Even if I'm busy, I'll ~(바쁘더라도 ~할 것이다)나 I'm determined to ~로 끝내세요.
+- My goal is to read three English books by May. | 내 목표는 5월까지 영어책 세 권을 읽는 것이다.
+- I'll spend twenty minutes reviewing every night. | 매일 밤 20분을 복습하는 데 쓸 것이다.
+- I'll avoid using my phone at my desk. | 책상에서 휴대폰을 쓰지 않을 것이다.
+- I'll keep writing a diary in English. | 영어 일기를 계속 쓸 것이다.
+- I'm determined to finish this plan. | 이 계획을 꼭 끝낼 것이다.
+x I spend an hour to study. | I spend an hour studying. | spend + 시간 뒤에는 -ing를 씁니다.
+
+@b1-u8-l4
+# 확신의 세기
+must(틀림없이 ~일 것이다) > might / could / may(~일지도 모른다) > can't(~일 리가 없다)입니다. '~일 리 없다'는 mustn't가 아니라 can't입니다. mustn't는 '~하면 안 된다'는 금지입니다.
+# 근거를 꼭 붙이기
+추측만 하면 억지처럼 들립니다. because 뒤에 눈에 보이는 단서를 말하세요. '추측 + because + 단서'가 이 레슨의 기본 틀입니다.
+# 지금의 일과 이미 일어난 일
+지금의 상태를 추측할 때는 must be, might be, 지금 하고 있는 일은 might be + -ing입니다. 이미 일어난 일이면 must have + 과거분사(~했음이 틀림없다), can't have + 과거분사(~했을 리가 없다)를 씁니다. 가 보고 온 곳은 must have been to입니다.
+# 두 가지 가능성 말하기
+She might ~, or she could ~처럼 or로 이으면 됩니다. 둘 다 확신하지 못한다는 뜻입니다.
+# 강세
+추측에서는 must, can't를 강하게, might는 조금 망설이듯 말합니다. 뒤의 be는 약합니다.
+- He must be tired, because he keeps yawning. | 계속 하품하는 걸 보니 피곤한 게 틀림없어요.
+- She can't be at work. Her car is here. | 직장에 있을 리 없어요. 차가 여기 있어요.
+- They might be sleeping. | 자고 있을지도 몰라요.
+- It must have rained, because the ground is wet. | 땅이 젖은 걸 보니 비가 온 게 틀림없어요.
+- He could be a teacher, or he might be a writer. | 선생님이거나 작가일 수도 있어요.
+x It mustn't be true. (추측) | It can't be true. | '~일 리 없다'는 can't입니다.
+x He must to be rich. | He must be rich. | must 뒤에는 to를 쓰지 않습니다.
+
+@b1-u8-l7
+# 추리 이야기 읽기
+사건 → 증거 → 용의자 한 사람씩 검토 → 결정적 단서 순서입니다. 용의자마다 '의심되는 이유'와 '아닌 이유'를 적으며 읽으세요. evidence는 '증거', clue는 '단서', thief는 '도둑'입니다.
+# 사실과 추측 구별하기
+was, had disappeared는 사실, must, might, can't, seem, probably는 추측입니다. 문제가 '왜 그렇게 생각하는가'를 물으면 추측 문장 바로 뒤의 설명을 찾으세요.
+# had + 과거분사
+월요일 아침에 알아차렸고 그림은 그 전에 사라졌습니다. 이렇게 더 먼저 일어난 일에 had disappeared를 씁니다. go off는 경보가 '울리다', prove는 '증명하다'입니다.
+# 드러내지 않은 결론
+추리 이야기는 범인을 직접 말하지 않고 행동으로 암시합니다. pale이 '옅은'(색)과 '창백한'(얼굴)으로 두 번 다르게 쓰인 것처럼, 마지막 문장의 표정이나 행동에서 결론을 끌어내야 합니다.
+# seem
+seem + 형용사는 '~해 보이다'로 완전히 확신하지 않는 말입니다. involved는 '관련된'입니다.
+- Someone must have a second key. | 누군가 열쇠를 하나 더 갖고 있는 게 틀림없다.
+- The cook can't be guilty. | 요리사가 범인일 리 없다.
+- The door had been locked. | 문은 잠겨 있었다.
+- She seems nervous. | 그녀는 긴장한 것 같다.
+- His ticket proves that he was in Busan. | 그의 표는 그가 부산에 있었다는 것을 증명한다.
+x He seems honestly. | He seems honest. | seem 뒤에는 형용사가 옵니다.
+
+@b1-u8-l8
+# 소리를 단서로 장소 짐작하기
+I can hear, I can smell 뒤의 명사가 단서입니다. announcement(안내 방송), whisper(속삭이다), seagull(갈매기)처럼 특정 장소와 연결되는 단어를 모으세요. 단서 다음에 결론이 나옵니다.
+# 얼마나 확신하는지 듣기
+definitely와 must는 거의 확실, might와 could는 반반, can't는 아니라고 확신하는 것입니다. '화자가 확신하는가'를 묻는 문제는 장소가 아니라 이 단어를 들어야 풀립니다. can't의 t는 약하지만 모음이 강하고 길게 들립니다.
+# 겉모습으로 판단하는 말
+It looks like + 문장은 '~인 것 같다', some kind of + 명사는 '일종의 ~'로 정확히 모를 때 씁니다. 눈에 보이는 것이나 상황 전체를 보고 하는 추측입니다.
+# so와 because
+so 앞의 단서에서 so 뒤의 결론을 끌어냅니다. because는 반대로 결론을 말한 뒤 이유를 붙입니다.
+# 말하기
+지금 들리는 소리를 두 가지 말하고 so I must be ~로 결론을 내려 보세요. a, the보다 소리 이름을 정확히 말하는 것이 중요합니다.
+- I can hear children. We must be near a school. | 아이들 소리가 들려. 학교 근처인 게 틀림없어.
+- It might be a hotel. I'm not sure. | 호텔일지도 몰라. 잘 모르겠어.
+- It can't be a library. It's too noisy. | 도서관일 리 없어. 너무 시끄러워.
+- It looks like it's closed. | 문을 닫은 것 같아.
+- some kind of machine | 일종의 기계
+x It looks like closed. | It looks closed. | 형용사 앞에는 like 없이 look만 씁니다.
+
+@b1-u8-l9
+# 보고서의 순서
+사건(무엇이, 언제, 어디서 사라졌나) → 단서 → 용의자별 추측과 이유 → 결론입니다. 사실은 과거시제로, 추측은 must/might/can't로 써서 읽는 사람이 구별하게 하세요.
+# 추측에는 늘 이유를
+'범인일 리 없다'고만 쓰지 말고 because나 so로 근거를 붙입니다. 알리바이(그 시간에 다른 곳에 있었음)는 was at home that night처럼 과거시제로 씁니다.
+# probably의 자리
+be동사가 있으면 그 뒤(is probably), 일반동사 앞(probably took), 조동사가 있으면 그 뒤(will probably)입니다. 부정문에서는 probably isn't처럼 not 앞에 옵니다.
+# 누군가를 관계절로 말하기
+someone who has a key, a person who works at night처럼 쓰면 범인의 조건을 좁힐 수 있습니다.
+# 결론 쓰기
+In conclusion, the thief is probably ~ 또는 I believe that ~으로 끝냅니다. 증거가 부족하면 However, we need more evidence.라고 덧붙이면 신중해 보입니다.
+- On Friday, a laptop disappeared from Room 3. | 금요일에 3호실에서 노트북이 사라졌다.
+- The window was open, so the thief might have used it. | 창문이 열려 있었으니 도둑이 그곳을 이용했을지도 모른다.
+- Mina can't be the thief because she was abroad. | 미나는 해외에 있었으므로 범인일 리 없다.
+- The answer is probably simple. | 답은 아마 간단할 것이다.
+- We need more evidence. | 증거가 더 필요하다.
+x He is someone who probably is honest. | He is someone who is probably honest. | probably는 be동사 뒤에 둡니다.
+
+@b1-u9-l4
+# 말을 전할 때 바뀌는 것
+다른 사람의 말을 옮기면 I는 he나 she로, my는 his나 her로 바뀌고 시제가 하나 뒤로 갑니다. am/is → was, will → would, can → could, 과거형 → had + 과거분사입니다. tomorrow는 the next day, here는 there로 바꾸기도 합니다.
+# say와 tell
+said 뒤에는 바로 내용이, told 뒤에는 사람이 먼저 옵니다. She said she was ~ / She told me she was ~. said me는 틀립니다. 사람을 넣고 싶으면 said to me도 가능하지만 told me가 자연스럽습니다.
+# 부탁과 지시 전하기
+명령문은 told + 사람 + to + 동사원형, 부탁은 asked + 사람 + to + 동사원형입니다. 하지 말라는 말은 told me not to ~입니다.
+# 질문 전하기
+Yes/No 질문은 asked if, 의문사 질문은 asked where처럼 의문사를 그대로 씁니다. 뒤는 '주어 + 동사' 순서로 돌아가고 do나 did가 없어집니다.
+# 전달하는 기술
+누가 전화했는지 → 무슨 말을 했는지 → 무엇을 해 달라는지 순서로 전하면 듣는 사람이 바로 움직일 수 있습니다.
+- He said he was busy. | 그는 바쁘다고 했어요. | 원래 말: I'm busy.
+- She told me she would call later. | 그녀는 나중에 전화하겠다고 했어요.
+- Dad told me to close the window. | 아빠가 창문을 닫으라고 하셨어요.
+- A man asked if we were open. | 한 남자가 영업하는지 물었어요.
+- My boss asked me not to be late. | 상사가 늦지 말라고 부탁했어요.
+x She said me the news. | She told me the news. | 사람이 바로 오면 told를 씁니다.
+x He asked where was the bank. | He asked where the bank was. | 전달하는 질문은 주어 + 동사 순서입니다.
+
+@b1-u9-l7
+# 간접화법으로 쓴 기사
+기사에는 큰따옴표로 옮긴 직접 인용과 said that, asked if로 요약한 간접 인용이 섞여 있습니다. 간접 인용을 읽을 때는 원래 어떤 말이었을지 되돌려 보세요.
+# 전달 동사가 주는 정보
+admitted(인정했다: 숨기고 싶었던 일), explained(설명했다), mentioned(언급했다), announced(발표했다: 새 소식)는 단순한 said보다 말한 사람의 태도까지 알려 줍니다. 문제에 같은 동사가 나오면 그 문장으로 가세요.
+# 시제 되돌리기
+she would publish는 원래 I will publish, had studied는 I studied, loved는 I love입니다. 과거로 쓰였다고 해서 지금은 아니라는 뜻이 아닙니다. 사는 곳을 loved라고 했어도 지금도 사랑하는 것입니다.
+# 질문 되돌리기
+asked if she was planning은 'Are you planning?'입니다. she → you, was → are로 바꾸고 어순을 뒤집습니다. whether는 if와 같은 뜻입니다.
+# 조언 전하기
+told them not to + 동사는 'Don't ~'라고 한 말입니다. and to로 이어지면 두 번째 조언은 긍정입니다. win a star는 '별을 받다', recipe는 '요리법', publish는 '출판하다'입니다.
+- He admitted that he had made a mistake. | 그는 실수했다고 인정했다.
+- She announced that she would leave. | 그녀는 떠나겠다고 발표했다.
+- They asked if I was ready. | 그들은 내가 준비됐는지 물었다.
+- The doctor told him not to smoke. | 의사는 그에게 담배를 피우지 말라고 했다.
+- She mentioned that she had a brother. | 그녀는 남동생이 있다고 언급했다.
+x She told that she was tired. | She said that she was tired. | told 뒤에는 듣는 사람이 필요합니다.
+
+@b1-u9-l8
+# 음성 메시지의 구조
+이름(It's ~) → 용건 → 부탁이나 질문 → 끝인사입니다. 자기 이름을 말할 때 I'm이 아니라 It's나 This is를 씁니다. 누가 무엇을 원하는지 두 가지를 적으세요.
+# 못 온다는 말
+can't make it은 '못 간다, 참석할 수 없다'입니다. make를 '만들다'로 이해하면 뜻이 통하지 않습니다. to 뒤에 행사가 옵니다. I'm sorry가 들리면 이런 말이 이어질 가능성이 큽니다.
+# 부탁과 제안
+Please call us back은 부탁, Do you want me to ~?는 '내가 ~해 줄까?'라는 제안입니다. 뒤의 것은 me가 있어서 말하는 사람이 행동합니다. pick up은 '차로 데리러 가다'입니다.
+# 간접화법으로 바꾸기
+들은 뒤 고르는 문제에서는 세 가지를 확인하세요. can't → couldn't처럼 시제가 바뀌었는지, I와 you가 바르게 바뀌었는지, 질문이면 asked if + 주어 + 동사인지, 부탁이면 asked me to인지입니다.
+# 전하기 연습
+두 메시지를 and로 이어 전합니다. 듣는 사람이 바뀌면 me가 you로, my dad가 your dad로 바뀝니다. 누구에게 말하고 있는지 먼저 생각하세요.
+- Hi, it's Jimin. I can't make it to the meeting. | 안녕하세요, 지민이에요. 회의에 못 가요.
+- Do you want me to buy anything? | 내가 뭐 사 갈까?
+- She said she couldn't find the key. | 그녀는 열쇠를 못 찾겠다고 했다.
+- He asked if I needed help. | 그는 도움이 필요한지 물었다.
+- The dentist asked you to call back. | 치과에서 다시 전화해 달라고 했어요.
+x He asked if did I want coffee. | He asked if I wanted coffee. | if 뒤에는 did를 쓰지 않습니다.
+
+@b1-u9-l9
+# 대화를 글로 옮기는 순서
+누구와 언제, 어디서 이야기했는지 → 상대가 한 말 → 내 질문과 대답 → 부탁이나 조언 → 느낀 점 순서로 씁니다. 모든 말을 옮길 필요는 없고 중요한 서너 가지만 고르세요.
+# 질문 옮기기
+의문사 질문은 asked me + 의문사 + 주어 + 동사입니다. what was my name이 아니라 what my name was입니다. 예/아니요 질문에는 if나 whether를 넣습니다. 문장 끝에는 물음표가 아니라 마침표를 찍습니다.
+# said, told, asked 섞기
+said (that), told me (that), asked me if, asked me to, told me not to를 골고루 쓰면 글이 지루하지 않습니다. explained, promised, suggested -ing도 좋습니다. suggest 뒤에는 me to를 쓰지 않습니다.
+# 시제와 시간 표현
+전체를 과거로 맞추고 will → would, can → could, have → had로 바꿉니다. tomorrow → the next day, this week → that week로 고치면 더 정확합니다.
+# 따옴표를 쓴다면
+가장 인상적인 한마디만 직접 인용으로 남기세요. "Don't worry," she said.처럼 쉼표는 따옴표 안에 넣습니다.
+- Yesterday I talked to my cousin on the phone. | 어제 사촌과 통화했다.
+- He told me that he had moved to Incheon. | 그는 인천으로 이사했다고 말했다.
+- I asked him why he had chosen Incheon. | 나는 왜 인천을 골랐는지 물었다.
+- He suggested meeting on Sunday. | 그는 일요일에 만나자고 제안했다.
+- "Don't worry," she said. | "걱정하지 마." 그녀가 말했다.
+x I asked her what did she want. | I asked her what she wanted. | did를 빼고 동사를 과거형으로 씁니다.
+x He suggested me to rest. | He suggested that I rest. | suggest + 사람 + to는 쓰지 않습니다.
+
+@b1-u10-l4
+# 상상의 조건문
+사실이 아니거나 일어날 가능성이 적은 일은 If + 과거형, would + 동사원형으로 말합니다. 모양은 과거지만 지금이나 앞날에 대한 상상입니다. be동사는 주어와 상관없이 were를 쓰는 것이 격식 있고, 대화에서는 was도 들립니다.
+# would로 답하기
+질문이 What would you do if ~?이면 if 부분은 되풀이하지 않고 I'd ~로 바로 답해도 됩니다. 두 가지를 하겠다면 I'd ~, and I'd ~처럼 이으세요.
+# could와 wouldn't
+could는 '~할 수 있을 텐데', wouldn't는 '~하지 않을 텐데'입니다. even for a million dollars(백만 달러를 줘도)는 절대 하지 않을 일을 강조합니다.
+# 이유 덧붙이기
+because 뒤가 실제 사실이면 현재시제를 씁니다. 상상(would)과 사실(현재시제)을 한 문장 안에서 구별하세요.
+# 발음
+I'd는 [아이드]로 아주 짧습니다. if 부분 끝은 올리고 뒤 문장은 내립니다. if I found의 found처럼 상상의 동사에 강세를 둡니다.
+- If I had more time, I'd learn to paint. | 시간이 더 있다면 그림을 배울 거예요.
+- I'd give half to my family. | 절반은 가족에게 줄 거예요.
+- I'd live in Spain because I love the sun. | 햇볕을 좋아해서 스페인에 살 거예요.
+- I wouldn't lie to my friends. | 친구에게 거짓말하지 않을 거예요.
+- If I were you, I'd say sorry. | 내가 너라면 사과할 거야.
+x If I would win, I would travel. | If I won, I would travel. | if 뒤에는 would가 아니라 과거형을 씁니다.
+x I'd to buy a house. | I'd buy a house. | would 뒤에는 동사원형만 옵니다.
+
+@b1-u10-l7
+# 상상과 실제 나누기
+If I won ~, I would ~은 상상, Research shows, Take the case of ~는 실제 사례입니다. 실제로 한 일은 과거시제(spent, donated)로, 하고 싶은 후회나 상상은 would로 나옵니다.
+# 후회로 읽는 If I could go back
+과거로 돌아갈 수 없는데 '돌아갈 수 있다면 ~하겠다'고 말하면, 실제로는 그렇게 하지 않은 것을 후회한다는 뜻입니다. 문장의 속뜻을 묻는 문제에 대비하세요.
+# 연구 결과의 흐름
+시간에 따른 변화(for the first year, but after that)를 정리하세요. return to the same level은 '원래 수준으로 돌아가다'입니다.
+# NOT mentioned 문제
+글에 나온 문제점을 하나씩 확인해 지웁니다. lose friends, argue with(~와 다투다), have no purpose(목적이 없다)처럼 or로 나열된 부분을 꼼꼼히 보세요.
+# 어휘
+quit(그만두다), luxury(사치스러운), invest(투자하다), donate(기부하다), charity(자선 단체), wise(현명한), have nothing left(남은 것이 없다)를 알아 두세요. donate A to B의 짝도 중요합니다.
+- If I could go back, I would study music. | 돌아갈 수 있다면 음악을 공부할 텐데. | 하지 않은 것을 후회
+- She donated her old clothes to charity. | 그녀는 헌 옷을 자선 단체에 기부했다.
+- He argued with his brother about money. | 그는 돈 때문에 형과 다투었다.
+- Prices returned to the same level. | 가격이 같은 수준으로 돌아갔다.
+- If I moved away, I would miss my friends. | 멀리 이사하면 친구들이 그리울 것이다.
+x If I stopped to work, I would be bored. | If I stopped working, I would be bored. | 그만두는 것은 stop + -ing입니다.
+
+@b1-u10-l8
+# 딜레마 대화 듣기
+질문(What would you do if ~?) → 대답 → 반대 의견 → 새 질문으로 이어집니다. 누가 무엇을 하겠다고 하는지 사람별로 나누어 들으세요. dilemma는 어느 쪽도 쉽지 않은 선택입니다.
+# 조건이 두 개일 때
+if it was A, I'd ~. But if it was B, I'd ~처럼 상황에 따라 답이 달라질 수 있습니다. 한쪽만 듣고 그 사람의 의견이라고 판단하지 마세요. it depends on이 그런 뜻입니다.
+# 충고하는 If I were you
+'내가 너라면'으로 시작해 I'd ~로 충고합니다. anyway는 '어쨌든, 상황과 상관없이'이므로 조건을 따지지 말라는 뜻이 됩니다.
+# 'd와 wouldn't
+I'd의 'd는 거의 안 들리지만, 상상하는 상황이면 would가 있다고 보고 적으세요. wouldn't는 강하게 들립니다. '하지 않겠다'는 말 뒤에 실제로 할 일이 이어집니다.
+# what if
+what if + 과거형은 '만약 ~라면 어떻게 할래?'입니다. 뒤에 what would you do가 생략되어 있습니다. change는 여기서 '거스름돈', straight away는 '곧바로', on a date는 '데이트 중인', give back은 '돌려주다'입니다.
+- What would you do if you found a phone? | 휴대폰을 주우면 어떻게 할래?
+- If I were you, I'd tell the truth. | 내가 너라면 사실대로 말할 거야.
+- What if nobody saw you? | 아무도 너를 못 봤다면?
+- I wouldn't say anything at first. | 처음에는 아무 말도 안 할 거야.
+- I'd ask my sister first. | 먼저 언니에게 물어볼 거야.
+x What would you do if you will see him? | What would you do if you saw him? | 상상하는 조건에는 과거형을 씁니다.
+
+@b1-u10-l9
+# 상상 글의 흐름
+바꾸고 싶은 것 한 가지 → 왜 바꾸고 싶은지(현재 상황, 현재시제) → 바뀌면 생길 일(would) → 어려움 → 결론입니다. 여러 가지를 바꾸려 하지 말고 하나를 깊이 쓰세요.
+# 첫 문장
+If I could change one thing about ~, I would ~가 질문에 바로 답하는 좋은 시작입니다. make + 목적어 + 형용사(~을 ~하게 만들다)를 쓰면 무엇이 달라지는지 분명해집니다.
+# 결과를 사슬처럼
+If people had ~, they would ~. Then they could ~. As a result, ~ might ~처럼 한 결과가 다음 결과를 낳게 쓰면 논리적입니다. would(그럴 것이다), could(할 수 있을 것이다), might(그럴지도 모른다)로 확신을 조절하세요.
+# 시제 섞지 않기
+if 쪽을 과거형으로 시작했으면 결과는 will이 아니라 would입니다. 반대로 지금의 실제 문제를 설명할 때는 현재시제를 씁니다. 상상과 현실의 시제가 섞이면 읽는 사람이 헷갈립니다.
+# 결론
+In conclusion 뒤에 처음의 생각을 짧게 다시 말합니다. It wouldn't be easy, but ~으로 현실적인 어려움도 인정하면 좋습니다.
+- If I could change one thing about my city, I would add more parks. | 우리 도시에서 하나를 바꿀 수 있다면 공원을 늘리겠다.
+- At the moment, children have nowhere to play. | 지금은 아이들이 놀 곳이 없다. | 사실은 현재시제
+- If there were more trees, the air would be cleaner. | 나무가 더 많다면 공기가 더 깨끗할 것이다.
+- Families could spend weekends outside. | 가족들이 주말을 밖에서 보낼 수 있을 것이다.
+- It wouldn't be easy, but it would be worth it. | 쉽지 않겠지만 그럴 가치가 있을 것이다.
+x If we had more buses, the roads will be quieter. | If we had more buses, the roads would be quieter. | 과거형 if의 짝은 would입니다.
+
+@b1-u11-l4
+# 요즘 계속해 온 일
+have been + -ing는 얼마 전부터 지금까지 계속하거나 되풀이해 온 일입니다. lately, recently(요즘, 최근에)와 잘 어울립니다. '요즘 뭐 하고 지냈어?'는 What have you been up to?입니다.
+# 진행형과 완료형 고르기
+활동 자체와 그 과정이 중요하면 have been -ing(I've been painting the kitchen), 끝난 결과나 개수가 중요하면 have + 과거분사(I've painted two rooms)입니다. know, have(소유), be 같은 상태동사는 have been -ing로 쓰지 않습니다.
+# for와 since
+How long have you been -ing?에는 for + 기간 또는 since + 시작점으로 답합니다. live, work는 I've lived와 I've been living이 거의 같은 뜻입니다.
+# 지금 상태의 이유
+You look tired.처럼 눈에 보이는 상태의 이유를 말할 때 because I've been -ing가 딱 맞습니다. 방금까지 한 일이 지금 모습의 원인이기 때문입니다. exhausted는 '녹초가 된'입니다.
+# 오랜만에 만났을 때
+It's been ages!와 Long time no see!는 '정말 오랜만이야!'입니다. been은 약하게 [빈]으로 말하고 뒤의 동사를 강하게 말하세요.
+- I've been reading a lot lately. | 요즘 책을 많이 읽고 있어요.
+- I've been learning Thai since January. | 1월부터 태국어를 배우고 있어요.
+- My hands are dirty because I've been fixing my bike. | 자전거를 고치고 있어서 손이 더러워요.
+- I've been writing a report, and I've finished half of it. | 보고서를 쓰고 있는데 절반을 끝냈어요.
+- What have you been up to? | 어떻게 지냈어요?
+x I'm working here for two years. | I've been working here for two years. | 과거부터 지금까지 이어진 일에는 현재완료진행을 씁니다.
+x I've been knowing her for years. | I've known her for years. | know는 상태동사라 진행형을 쓰지 않습니다.
+
+@b1-u11-l7
+# 블로그에서 시간 정리하기
+since I arrived, for the past month, since last week, So far, yesterday가 각각 다른 시제와 어울립니다. 지금까지 이어지는 일은 현재완료 계열, yesterday는 과거시제입니다. 무엇이 언제부터 이어지는지 표시하며 읽으세요.
+# 계속된 활동과 결과
+have been -ing는 그동안 해 온 활동, have + 과거분사 + 숫자는 이룬 결과입니다. So far, I've learned / made / washed처럼 개수가 나오면 결과입니다. 둘을 구별하는 문제가 나옵니다.
+# 아픈 몸, 하고 있는 생각
+has been hurting은 얼마 전부터 계속 아프다는 뜻, I've been thinking about -ing는 '~할까 생각 중이다'입니다. 아직 결정하지 않았다는 점에 주의하세요.
+# 유머와 과장
+like a grandmother(할머니처럼), more than I can count(셀 수 없을 만큼)는 과장해서 재미있게 쓴 표현입니다. 사실로 받아들이지 말고 느낌을 읽으세요. It's harder than it sounds는 '듣기보다 힘들다'입니다.
+# 어휘
+sanctuary(보호소), staff(직원), make progress(발전하다), exhausting(진을 빼는), energetic(활기찬), post(글을 올리다)를 알아 두세요.
+- I've been helping in the kitchen for two weeks. | 2주째 주방에서 돕고 있다.
+- So far, I've met ten new people. | 지금까지 새 사람을 열 명 만났다. | 결과
+- My knee has been hurting since Monday. | 월요일부터 무릎이 계속 아프다.
+- I've been thinking about changing jobs. | 이직을 생각하고 있다.
+- It's easier than it looks. | 보기보다 쉽다.
+x I've been washing five cars. (끝난 개수) | I've washed five cars. | 개수를 말할 때는 현재완료를 씁니다.
+
+@b1-u11-l8
+# 오랜만에 만난 친구의 대화
+인사(Long time no see!) → 근황 묻기 → 서로의 변화 → 다시 만날 약속 순서입니다. You look so ~는 겉모습을 보고 하는 칭찬입니다.
+# been 듣기
+have been은 [해빈], has been은 [해즈빈]처럼 줄어 앞 단어에 붙습니다. It's been crazy busy의 It's는 It is가 아니라 It has입니다. 뒤에 been이 들리면 has로 이해하세요.
+# since에서 기간 계산하기
+since last spring처럼 시작점만 말하면 지금까지 얼마나 되었는지 스스로 계산해야 합니다. How long ~?에는 About + 기간처럼 for를 빼고 짧게 답하기도 합니다.
+# 결과와 과정
+I've lost six kilos는 결과(현재완료), I've been sleeping better는 요즘 계속되는 변화(진행)입니다. 한 문장에 함께 나올 수 있습니다. lose weight는 '살이 빠지다'입니다.
+# catch up
+catch up은 여기서 '밀린 이야기를 나누다'입니다. properly는 '제대로'이므로 지금은 시간이 부족하니 다시 만나자는 뜻입니다. startup은 '신생 회사'입니다.
+- Long time no see! How have you been? | 오랜만이야! 어떻게 지냈어?
+- I've been working from home since March. | 3월부터 재택근무를 하고 있어.
+- How long have you been running? | 달리기는 얼마나 됐어?
+- I've lost three kilos. | 3킬로 빠졌어.
+- Let's catch up over coffee. | 커피 마시면서 밀린 얘기 하자.
+x How long are you learning English? (지금까지) | How long have you been learning English? | 지금까지의 기간을 물을 때는 현재완료진행입니다.
+
+@b1-u11-l9
+# 근황 이메일의 순서
+연락 못 한 사과 → 요즘 하는 일 → 이룬 일 → 상대 안부 → 만나자는 제안입니다. 오랜 친구에게 쓰므로 I am writing to inform you 같은 격식 표현은 피합니다.
+# 연락하지 못했다는 말
+Sorry I haven't been in touch for so long.(오래 연락 못 해서 미안해)은 지금까지의 일이라 현재완료를 씁니다. be in touch는 '연락하고 지내다'입니다.
+# 두 가지 완료형 나누기
+계속 해 온 일: I've been learning, I've been working. 끝낸 일: I've finished, I've moved, I've made. since나 for가 있는데 am/is + -ing를 쓰는 것이 가장 흔한 실수입니다. 한국어로는 둘 다 '일하고 있다'라서 헷갈립니다.
+# 시점이 있으면 과거형
+Last month I moved to ~처럼 시점을 밝힌 일은 과거시제로 씁니다. 한 이메일 안에서 세 시제가 자연스럽게 섞입니다.
+# 마무리
+How have you been? What have you been up to?로 묻고 Let's catch up soon!으로 끝냅니다. 축약형과 느낌표를 써도 좋습니다.
+- Hi Yerin! It's been ages. | 안녕 예린아! 정말 오랜만이야.
+- I've been taking piano lessons since May. | 5월부터 피아노 레슨을 받고 있어.
+- I've finally finished my degree. | 드디어 학위를 마쳤어.
+- How have you been? | 어떻게 지냈어?
+- Let's catch up soon! | 조만간 만나서 얘기하자!
+x I'm living in Busan since last year. | I've been living in Busan since last year. | since가 있으면 현재완료진행을 씁니다.
+
+@b1-u12-l4
+# 불만은 세 단계로
+부드럽게 말 걸기 → 문제 설명 → 해결 요청입니다. I'm sorry to bother you, but은 '번거롭게 해서 죄송하지만'이고, there's a problem with + 명사로 문제를 말합니다. 사람을 탓하지 말고 물건이나 상황을 주어로 쓰면 정중합니다.
+# 요청의 정중함 단계
+Can you < Could you < Would you mind + -ing? < I was wondering if + 문장 순으로 정중합니다. Would you mind는 '~하는 것을 꺼리시나요?'라서 뒤에 -ing가 오고, 괜찮다는 대답은 No, not at all입니다.
+# I was wondering if
+모양은 과거지만 지금의 부탁입니다. 뒤에는 could나 과거형이 오면 자연스럽습니다. 물음표를 붙이지 않는 평서문입니다.
+# 예약과 다를 때
+I booked A, but I got B로 사실을 말하고 Could you check if ~?로 확인을 부탁합니다. 원하는 것이 안 되면 다른 안을 먼저 내 보세요. available은 '이용할 수 있는'입니다.
+# 문제를 말하는 표현
+isn't working(작동하지 않다), is broken(고장 났다), is too noisy, is dirty 정도면 대부분 설명할 수 있습니다. 고칠 사람을 보내 달라고 할 때는 send someone to + 동사입니다.
+- I'm sorry to bother you, but the shower isn't working. | 번거롭게 해 드려 죄송하지만 샤워기가 안 돼요.
+- Could you send someone to look at it? | 봐 줄 사람을 보내 주시겠어요?
+- Would you mind changing my table? | 자리를 바꿔 주실 수 있을까요?
+- Could you check if there's a quieter room? | 더 조용한 방이 있는지 확인해 주시겠어요?
+- I was wondering if I could check out later. | 체크아웃을 늦게 할 수 있을까 해서요.
+x Would you mind to help me? | Would you mind helping me? | mind 뒤에는 -ing가 옵니다.
+x I was wondering if can I pay later. | I was wondering if I could pay later. | if 뒤는 주어 + 동사 순서입니다.
+
+@b1-u12-l7
+# 이용 후기의 짜임
+기본 정보와 장점 → Unfortunately로 시작하는 문제 → 직원의 대응 → 작은 문제 하나 더 → Overall 총평과 추천입니다. 별점과 총평이 어떻게 이어지는지도 보세요.
+# although와 had + 과거분사
+Although I had booked ~, we were given ~은 '예약했는데도 ~을 받았다'입니다. 예약이 먼저라 had를 씁니다. were given은 '받았다'라는 수동태로, 준 사람보다 받은 우리가 중심입니다.
+# 간접 요청 읽기
+asked if she could ~는 부탁(Could you ~?), asked whether we would mind -ing는 정중한 제안(Would you mind ~?)을 옮긴 말입니다. 원래 대화로 바꿔 생각하면 누가 무엇을 원했는지 분명해집니다.
+# 문제와 해결 짝짓기
+문제마다 해결이 따라옵니다. upgrade는 '더 좋은 것으로 바꿔 주다', at no extra cost는 '추가 요금 없이', replace는 '교체하다', faulty는 '결함이 있는'입니다. within ten minutes는 '10분 안에'입니다.
+# 어휘
+facilities(시설), face(~을 향하다), reservation(예약), apologize(사과하다), housekeeping(객실 관리부), handle a complaint(불만을 처리하다), suite(거실이 딸린 방)를 알아 두세요.
+- Although we had booked early, the room wasn't ready. | 일찍 예약했는데도 방이 준비되지 않았다.
+- We were given a free drink. | 우리는 무료 음료를 받았다.
+- I asked if they could call a taxi. | 택시를 불러 줄 수 있는지 물었다.
+- a room facing the sea | 바다를 향한 방
+- Overall, the service was excellent. | 전반적으로 서비스가 훌륭했다.
+x Although we had a problem, but we enjoyed it. | Although we had a problem, we enjoyed it. | although와 but을 함께 쓰지 않습니다.
+
+@b1-u12-l8
+# 정중한 질문에서 핵심 찾기
+Could you tell me ~, I was wondering if ~, Would you mind if ~는 포장입니다. 진짜 내용은 그 뒤에 나옵니다. 긴 앞부분에 놀라지 말고 마지막 부분에 집중하세요.
+# 간접 질문의 어순
+Could you tell me 뒤에서는 what time + 주어 + 동사 순서가 됩니다. does가 없고 동사에 -s가 붙습니다. 직접 질문과 비교하며 들어 보세요.
+# Would you mind if I ~?
+'제가 ~해도 괜찮을까요?'라는 허락 구하기입니다. if 뒤에는 과거형이 옵니다. Would you mind + -ing?(당신이 해 주시겠어요?)와 달리 행동하는 사람이 나입니다.
+# No가 허락입니다
+mind는 '꺼리다'이므로 No, not at all.은 '아니요, 전혀 꺼리지 않아요', 즉 괜찮다는 뜻입니다. No만 듣고 거절로 오해하지 마세요. 뒤에 We can ~이 이어지면 허락이 확실합니다.
+# 시각과 층
+half past nine은 9시 30분, until은 '~까지 계속'입니다. second floor는 미국에서는 2층, 영국에서는 3층입니다. Certainly는 '물론입니다'라는 격식 있는 대답입니다.
+- Could you tell me where the lift is? | 엘리베이터가 어디 있는지 알려 주시겠어요?
+- Would you mind if I opened the window? | 창문을 열어도 괜찮을까요?
+- No, not at all. Go ahead. | 네, 괜찮아요. 그러세요.
+- I was wondering if you had a map. | 혹시 지도가 있으신가 해서요.
+- The pool is open until half past eight. | 수영장은 8시 반까지 엽니다.
+x Could you tell me what time does it open? | Could you tell me what time it opens? | 간접 질문에는 does를 쓰지 않습니다.
+
+@b1-u12-l9
+# 격식 있는 이메일의 뼈대
+Dear + 이름 → I am writing to + 목적 → 필요한 정보(날짜, 인원) → 요청과 질문 → 감사 → Kind regards + 이름입니다. 이름을 모르면 Dear Sir or Madam으로 시작합니다.
+# 격식에 맞는 표현 고르기
+Hey, want, asap, 축약형(I'm, don't), 느낌표는 피합니다. want 대신 would like, ask 대신 would like to ask, 부탁은 I was wondering if 또는 Could you let me know로 씁니다.
+# 간접 질문 쓰기
+Could you let me know + 의문사 + 주어 + 동사?입니다. how much does it cost가 아니라 how much it costs입니다. 예/아니요 질문은 whether나 if로 바꿉니다. 문장 전체가 Could you로 시작하므로 물음표를 붙입니다.
+# 정보는 구체적으로
+날짜는 on 12 May, 기간은 for three nights, from 12 to 15 May, 인원은 for two people로 씁니다. 받는 사람이 한 번에 답할 수 있게 하세요.
+# 맺음말
+Thank you in advance for your help.나 I look forward to hearing from you.로 끝냅니다. look forward to 뒤에는 -ing입니다.
+- I am writing to ask about your meeting rooms. | 회의실에 관해 문의드리고자 씁니다.
+- I would like to book a room for three nights. | 3박 예약을 하고 싶습니다.
+- Could you let me know whether breakfast is included? | 아침 식사가 포함되는지 알려 주시겠습니까?
+- Thank you in advance for your help. | 도와주셔서 미리 감사드립니다.
+- Kind regards, | 감사합니다 | 격식 있는 끝인사
+x I look forward to hear from you. | I look forward to hearing from you. | 이 to는 전치사라 -ing가 옵니다.
+
+@b1-u13-l4
+# 정해진 약속은 현재진행형
+상대와 시간까지 정한 일은 I'm meeting, I'm visiting처럼 현재진행형입니다. will을 쓰면 지금 막 정한 것처럼 들립니다. 이미 있는 약속 때문에 안 된다고 할 때 진행형을 쓰세요.
+# 시간표는 현재시제
+기차, 비행기, 수업, 영화처럼 사람이 마음대로 바꾸지 않는 시간표는 현재시제입니다. My train leaves at ~, The class starts at ~처럼 말합니다.
+# 지금 정하는 일은 will
+대화 중에 '내가 보내 줄게' 하고 바로 결정하면 I'll ~입니다. 세 가지 미래 표현이 한 대화에 모두 나옵니다.
+# 거절하고 다시 제안하기
+I'm afraid I'm -ing (유감이지만 ~해요)로 거절하고 How about + 시간?, Are you free on ~?, Does that suit you?(그때 괜찮으세요?)로 새 시간을 냅니다. suit는 '편하다, 알맞다'입니다.
+# 확정하기
+마지막에 날짜, 시각, 장소를 한 번 더 말해 확인합니다. Perfect.나 That works for me.로 동의하세요. agenda는 '회의 안건', client는 '고객'입니다.
+- I'm afraid I'm having lunch with a client then. | 죄송하지만 그때 고객과 점심 약속이 있어요.
+- Are you free on Monday afternoon? | 월요일 오후에 시간 되세요?
+- Does three o'clock suit you? | 3시 괜찮으세요?
+- My flight leaves at seven. | 제 비행기는 7시에 떠나요.
+- That works for me. I'll book a room. | 저는 좋아요. 제가 회의실을 예약할게요.
+x I will meet a client at two, so I can't. (이미 잡힌 약속) | I'm meeting a client at two, so I can't. | 정해진 약속은 진행형이 자연스럽습니다.
+x Does Friday suit for you? | Does Friday suit you? | suit 뒤에는 전치사가 없습니다.
+
+@b1-u13-l7
+# 프로그램에서 정보 찾기
+요일별로 나뉘어 있으므로 질문의 요일부터 찾습니다. opens, starts, closes, leaves처럼 현재시제로 된 것은 시간표, is giving, are staying처럼 진행형은 준비된 일정, will be working은 그 시간에 진행 중일 일입니다.
+# 바뀐 일정에 주의
+Please note가 나오면 중요한 변경입니다. has been postponed to는 '~로 미뤄졌다'이므로 원래 요일이 아니라 to 뒤의 요일이 맞습니다. 이유는 because 뒤에 있습니다. cancel(취소하다)과 구별하세요.
+# 참가자가 할 일
+마지막의 Important 부분에서 please로 시작하는 문장을 찾습니다. let us know by는 '~까지 알려 주세요'라는 마감입니다. 부탁이 두 가지일 수 있으니 모두 확인하세요.
+# 거리 표현
+a five-minute walk from은 '~에서 걸어서 5분 거리'입니다. venue는 '행사장', shuttle bus는 '순환 버스'입니다.
+# 어휘
+delegate(대표, 참가자), panel discussion(공개 토론), workshop(실습 모임), accommodation(숙박), itinerary(상세 일정표), take place(열리다)를 알아 두세요.
+- The talk starts at eleven. | 강연은 11시에 시작한다.
+- She is giving a speech on Friday. | 그녀는 금요일에 연설을 한다.
+- The lunch has been moved to Tuesday. | 점심 모임이 화요일로 옮겨졌다.
+- This time tomorrow, we'll be flying to Tokyo. | 내일 이맘때 우리는 도쿄로 날아가고 있을 것이다.
+- Please let us know by Monday. | 월요일까지 알려 주세요.
+x The meeting is taken place at ten. | The meeting takes place at ten. | take place는 수동태로 쓰지 않습니다.
+
+@b1-u13-l8
+# 원래 계획과 바뀐 계획
+was going to는 '~하려고 했는데 (못 했다)'입니다. 뒤에 but과 이유가 옵니다. 실제로 한 일이 아니라는 점을 놓치지 마세요. 새 계획은 instead, let's, I'll 뒤에 나옵니다.
+# 미뤄졌다는 말
+has been postponed는 '연기되었다', reschedule은 '일정을 다시 잡다'입니다. has been은 [해즈빈]으로 약하게 들리니 postponed를 중심으로 들으세요. be on a business trip은 '출장 중이다'입니다.
+# 날짜와 시각 듣기
+날짜는 the fifteenth처럼 th로 끝나고 시각은 two thirty처럼 숫자만 이어집니다. thirteenth는 뒤쪽 -TEEN에, thirtieth는 앞쪽 THIR-에 강세가 있습니다.
+# will be -ing
+I'll be flying은 그 시각에 비행 중일 것이라는 뜻입니다. 그래서 그때는 안 된다는 이유가 됩니다. I'll fly(탈게)와 느낌이 다릅니다.
+# 다음 할 일
+마지막 문장에서 누가 무엇을 하기로 했는지 들으세요. confirm은 '확정하다', suggest는 '제안하다'입니다. 말하기에서는 I was going to ~, but ~, so ~ instead로 변경을 설명합니다.
+- I was going to cook, but I was too tired. | 요리하려고 했는데 너무 피곤했어요.
+- The class has been cancelled. | 수업이 취소됐어요.
+- Can we move it to the fifteenth? | 15일로 옮길 수 있을까요?
+- I'll be driving at that time. | 그 시간에는 운전 중일 거예요.
+- I'm going on Sunday instead. | 대신 일요일에 가요.
+x I was going to called you. | I was going to call you. | to 뒤에는 동사원형을 씁니다.
+
+@b1-u13-l9
+# 일정 이메일의 순서
+인사와 목적 → 도착 → 날짜별 일정 → 연락 가능한 시간 → 확인 요청 → 끝인사로 씁니다. 날짜와 시각은 한눈에 보이게 쓰세요.
+# 세 가지 형태 나누어 쓰기
+비행기와 기차는 현재시제(My flight lands at ~), 사람과 잡은 약속은 현재진행형(I'm meeting ~), 그 기간에 하고 있을 일은 will be -ing(I'll be staying at ~)입니다. '아마', '언젠가'처럼 불확실한 말은 일정 이메일에 맞지 않습니다.
+# will be 뒤의 -ing
+will be stay는 틀립니다. will stay 또는 will be staying입니다. be가 있으면 -ing까지 써야 합니다. 정중하게 일정을 물을 때도 Will you be joining us?처럼 이 형태가 부드럽습니다.
+# 전치사
+on Monday, at 9.40, from Monday to Wednesday, until Friday, by Thursday를 정확히 쓰세요. '~에 도착하다'는 arrive in + 도시, arrive at + 건물입니다.
+# 확인 요청
+Could you confirm + 명사? 또는 Could you confirm whether ~?로 묻습니다. If you have any questions, please let me know.로 끝내면 무난합니다.
+- My train arrives at 10.15 on Tuesday. | 제 기차는 화요일 10시 15분에 도착합니다.
+- I'm having dinner with the sales team that evening. | 그날 저녁에는 영업팀과 식사합니다.
+- I'll be visiting the factory all morning. | 오전 내내 공장을 방문하고 있을 것입니다.
+- Could you confirm the address? | 주소를 확인해 주시겠어요?
+- I'm looking forward to meeting you. | 만나 뵙기를 기대합니다.
+x I'll be arrive at six. | I'll be arriving at six. | will be 뒤에는 -ing가 옵니다.
+
+@b1-u14-l4
+# 두 가지를 함께 말하기
+both + 복수 명사는 '둘 다', neither + 단수 명사는 '둘 다 ~아니다', either + 단수 명사는 '둘 중 아무거나'입니다. both of them, neither of them처럼 of를 넣어도 됩니다. neither에는 이미 부정이 있으므로 not을 쓰지 않습니다.
+# 나도 그래, 나도 안 그래
+긍정문에는 So do I, 부정문에는 Neither do I로 맞장구칩니다. do 자리는 상대 문장의 동사에 맞춥니다. I'm tired → So am I, I can't swim → Neither can I, I went → So did I. Me too와 Me neither는 더 편한 표현입니다.
+# 선택 말하기
+I'd rather + 동사원형 (than + 동사원형), I'd prefer + 명사 / to + 동사입니다. would rather 뒤에는 to가 없습니다.
+# 비교해서 의견 내기
+공통점을 both나 neither로 말하고 but으로 차이를 말한 뒤 I'd rather로 고르면 자연스러운 흐름이 됩니다.
+# 타협하기
+compromise는 '절충안'입니다. How about A this time and B next time?처럼 둘 다 살리는 제안을 하면 대화가 부드럽게 끝납니다.
+- Both hotels are clean, but neither has a pool. | 두 호텔 모두 깨끗하지만 둘 다 수영장은 없어요.
+- I don't eat meat. – Neither do I. | 저는 고기를 안 먹어요. – 저도요.
+- I love the mountains. – So do I. | 산을 정말 좋아해요. – 저도요.
+- I'd rather stay home than go out. | 나가느니 집에 있고 싶어요.
+- How about pizza today and sushi tomorrow? | 오늘은 피자, 내일은 초밥 어때요?
+x I'd rather to walk. | I'd rather walk. | would rather 뒤에는 동사원형입니다.
+x I don't like it. – So do I. | I don't like it. – Neither do I. | 부정문에는 neither로 맞장구칩니다.
+
+@b1-u14-l7
+# 고민 상담 칼럼 읽기
+첫 번째 편지는 상황과 두 선택지, 두 번째 편지는 조언입니다. 선택지마다 급여, 시간, 거리, 분위기를 장점과 단점으로 나누어 정리하세요. However가 장점에서 단점으로 바뀌는 지점입니다.
+# would로 쓴 조건
+아직 고르지 않은 일이라 I would have to, I could work처럼 would와 could로 씁니다. '그 일을 한다면'이라는 상상입니다. 실제로 하고 있는 일로 읽지 마세요.
+# neither와 both
+Both ~, and neither ~는 '둘 다 ~하고 둘 다 ~하지 않다'입니다. neither of them is perfect를 바꿔 말하면 두 곳 모두 단점이 있다는 뜻입니다.
+# would rather + 사람 + 과거형
+I'd rather you stayed는 '네가 머물러 주면 좋겠다'입니다. 다른 사람이 해 주기를 바라는 말로, 모양은 과거지만 지금의 바람입니다. 부모님의 바람과 본인의 선호(prefer A to B)를 구별하세요.
+# 조언의 핵심
+조언 편지에서는 명령문(make a list, ask yourself)과 마지막 문장이 핵심입니다. pros and cons(장단점), commute(통근하다), security(안정), satisfaction(만족), pay rise(급여 인상), suit(맞다)를 알아 두세요.
+- Both jobs have advantages. | 두 일 모두 장점이 있다.
+- Neither of the flats is near a station. | 두 집 모두 역에서 가깝지 않다.
+- My wife would rather I worked less. | 아내는 내가 일을 덜 하기를 바란다.
+- I prefer walking to driving. | 나는 운전보다 걷기를 더 좋아한다.
+- Write down the pros and cons. | 장단점을 적어 보세요.
+x I prefer tea than coffee. | I prefer tea to coffee. | prefer는 than이 아니라 to와 짝입니다.
+
+@b1-u14-l8
+# 두 집의 정보 나누기
+the first one, the second one이 문장마다 바뀝니다. both면 두 집 모두, neither면 두 집 다 아님입니다. 표를 두 칸으로 나누어 들으세요.
+# but 앞뒤로 집이 바뀝니다
+The first one is ~, but the kitchen in the second one is ~처럼 한 문장 안에서 대상이 바뀝니다. but 뒤의 주어를 새로 확인해야 합니다. spacious는 '넓은', cramped는 '비좁은'입니다.
+# Neither do I
+부정문에 대한 동의입니다. 두 사람의 의견이 같다는 뜻이며, 뒤에 이유가 이어집니다. 짧고 빠르게 지나가므로 Neither의 첫소리를 잡으세요. [니더] 또는 [나이더]로 발음합니다.
+# 선택의 신호
+I'd rather는 '차라리 ~하겠다', let's take는 '~로 하자'입니다. 이유나 단점을 많이 들었더라도 최종 선택은 let's 뒤에 있습니다.
+# 집을 구할 때 쓰는 말
+landlord(집주인), deposit(보증금), rent(월세), parking space(주차 공간)입니다. ask if we can ~은 집주인에게 물어볼 내용을 말합니다.
+- Both rooms are bright. | 두 방 모두 밝다.
+- Neither of them has a balcony. | 둘 다 발코니가 없다.
+- I'd rather live somewhere quiet. | 조용한 곳에 살고 싶다.
+- The living room is a bit cramped. | 거실이 조금 비좁다.
+- Let's ask the landlord about the rent. | 집주인에게 월세를 물어보자.
+x Neither flat don't have a lift. | Neither flat has a lift. | neither에 이미 부정이 있습니다.
+
+@b1-u14-l9
+# 장단점 글의 구성
+서론(두 선택지 소개) → 장점 → 단점 → 결론(내 선택과 이유)입니다. 도시의 장단점과 시골의 장단점을 각각 한 문단씩 쓰거나, 항목별로 비교해도 됩니다.
+# 연결어의 기능
+장점에서 단점으로 넘어갈 때는 However, On the other hand, 덧붙일 때는 In addition, Moreover, 결과는 As a result, 예는 For example입니다. 연결어는 앞뒤 내용의 관계에 맞춰 고릅니다. 모두 문장 앞에서 쉼표를 찍습니다.
+# 장단점을 소개하는 문장
+One advantage of -ing is that + 문장, The main disadvantage is + 명사로 씁니다. of 뒤의 동사는 -ing입니다.
+# prefer A to B
+prefer 뒤에 -ing를 쓰면 비교하는 쪽도 to + -ing입니다. 여기서 to는 전치사라 동사원형이 오지 않고, than은 쓰지 않습니다. would rather를 쓰면 rather A than B입니다.
+# 결론 쓰기
+In conclusion 뒤에 균형 잡힌 의견을 씁니다. Both ~ have ~, but personally I ~가 무난합니다. 새로운 장단점을 결론에서 꺼내지 마세요.
+- Both options have good and bad points. | 두 선택지 모두 장단점이 있다.
+- One advantage of living alone is that it is quiet. | 혼자 사는 것의 한 가지 장점은 조용하다는 것이다.
+- However, it can be lonely. | 하지만 외로울 수 있다.
+- In addition, the rent is higher. | 게다가 월세가 더 비싸다.
+- I prefer cooking at home to eating out. | 나는 외식보다 집에서 요리하는 것을 더 좋아한다.
+x One advantage of live here is the park. | One advantage of living here is the park. | 전치사 of 뒤에는 -ing를 씁니다.
+
+@b1-u15-l4
+# 구동사로 하루를 말하기
+원어민은 일상에서 rise, solve보다 wake up, sort out 같은 구동사를 훨씬 많이 씁니다. drop off(내려 주다), pick up(데리러 가다, 사 오다), run out of(다 떨어지다), sort out(해결하다), look after(돌보다)를 익히세요.
+# 나뉘는 구동사
+drop off, pick up, sort out은 목적어를 가운데에 넣을 수 있습니다. 명사는 앞뒤 모두 되지만(drop the kids off / drop off the kids), 대명사 it, him, her, them은 반드시 가운데입니다(pick her up).
+# 나뉘지 않는 구동사
+run out of, look after, get on with는 나눌 수 없습니다. ran out of it처럼 목적어를 끝에 둡니다. of를 빠뜨리지 마세요. 물건이 주어이면 My phone ran out of battery라고 합니다.
+# 과거형
+wake → woke, run → ran, get → got, drop → dropped입니다. 지난 하루를 말할 때 모두 과거형으로 바꾸고, 동작을 and로 이어 리듬감 있게 말하세요.
+# 강세
+구동사는 뒤의 짧은 말(up, off, out)에 강세가 옵니다. woke UP, sorted it OUT처럼 말하면 자연스럽습니다.
+- I woke up before my alarm. | 알람이 울리기 전에 깼어요.
+- I dropped my son off and went to work. | 아들을 내려 주고 출근했어요.
+- We ran out of coffee this morning. | 오늘 아침에 커피가 떨어졌어요.
+- My sister picked them up at four. | 언니가 4시에 그들을 데리러 갔어요.
+- There was a problem, but I sorted it out. | 문제가 있었지만 해결했어요.
+x I picked up her at six. | I picked her up at six. | 대명사는 가운데에 넣습니다.
+x My car ran out gas. | My car ran out of gas. | run out 뒤에 of가 필요합니다.
+
+@b1-u15-l7
+# 블로그의 흐름
+이사 전의 걱정 → 처음의 어려움(The first few weeks) → 좋아진 계기(Things got better when) → 문제와 해결 → 지금과 조언입니다. 각 문단의 첫 문장을 이어 읽으면 전체 이야기가 됩니다.
+# 관계를 말하는 구동사
+get on with(잘 지내다), fall out(사이가 틀어지다, 과거 fell out), make up(화해하다), put up with(참다)를 묶어서 외우세요. fall out과 make up은 짝을 이룹니다. over는 여기서 '~ 문제로'입니다.
+# 글자 그대로가 아닌 뜻
+run out of things to do는 '할 일이 다 떨어지다', 즉 할 일이 없다는 뜻입니다. 물건이 아닌 것에도 쓸 수 있습니다. 문맥으로 뜻을 확장해 보세요.
+# 생활과 관련된 구동사
+grow up(자라다), eat out(외식하다), tidy up(치우다), sort out(해결하다), give up(포기하다), look forward to(기대하다)도 나옵니다. sort out the heating은 난방 문제를 해결한다는 뜻입니다.
+# 어휘
+take weeks to(~하는 데 몇 주가 걸리다), landlord(집주인), bill(요금 청구서), grateful(감사하는), invitation(초대), get used to(익숙해지다)를 알아 두세요.
+- I grew up in a small town. | 나는 작은 도시에서 자랐다.
+- They fell out over money. | 그들은 돈 때문에 사이가 틀어졌다.
+- We made up the next day. | 우리는 다음 날 화해했다.
+- I put up with the noise for a year. | 나는 1년 동안 소음을 참았다.
+- I get on well with my neighbours. | 나는 이웃들과 잘 지낸다.
+x I grew up my son alone. | I brought up my son alone. | grow up은 '자라다'이고 '키우다'는 bring up입니다.
+
+@b1-u15-l8
+# 집안일 대화에서 들을 것
+문제가 무엇인지, 누가 언제 해결하기로 했는지를 들으세요. We've run out of는 '다 떨어졌다', I'll은 '내가 하겠다'는 약속입니다. again이 붙으면 불만이 섞여 있습니다.
+# 구동사의 소리
+run out of는 [러나우러브], pick some up은 [픽써멉], sort it out은 [쏘리라웃]처럼 한 덩어리로 이어집니다. 동사와 뒤의 짧은 말 사이에 it이나 some이 끼면 더 빨라집니다. 뒤쪽 up, out이 강하게 들리는 것을 단서로 삼으세요.
+# put up with
+세 단어가 모여 '참다'입니다. can't put up with it any more는 '더는 못 참겠다'입니다. put이나 up의 원래 뜻으로 풀지 마세요. the guy next door는 '옆집 남자'입니다.
+# 역할 나누기
+It's your turn to + 동사는 '네가 ~할 차례다'입니다. by the way는 '그런데 말이야' 하고 화제를 바꿀 때 씁니다. on my way back from은 '~에서 돌아오는 길에'입니다.
+# 관계 말하기
+How do you get on with ~?는 '~와 잘 지내?'입니다. get on well with라고 답하고 불편한 점은 but으로 부드럽게 붙이세요.
+- We've run out of rice. | 쌀이 떨어졌어.
+- I'll pick some up after work. | 퇴근하고 사 올게.
+- I can't put up with this heat. | 이 더위를 못 참겠어.
+- It's your turn to cook. | 네가 요리할 차례야.
+- I get on well with my boss. | 나는 상사와 잘 지내.
+x I'll pick up it later. | I'll pick it up later. | it은 pick과 up 사이에 넣습니다.
+
+@b1-u15-l9
+# 친구에게 쓰는 이메일의 말투
+축약형(I'm, we've), 구동사, 짧은 문장, 감탄사(Guess what?, Anyway)를 씁니다. I would like to inform you나 I discovered that ~ 같은 문어체는 어색합니다. Guess what?은 '있잖아!'처럼 소식을 꺼내는 말입니다.
+# 내용의 순서
+안부 → 새 집이나 새 소식 → 함께 사는 사람들 → 웃기거나 힘들었던 일 → 만나자는 말 순서로 쓰세요. 화제를 바꿀 때 By the way, 마무리할 때 Anyway를 씁니다.
+# 구동사로 바꾸기
+move into(이사 들어가다), find out(알아내다), get on with(잘 지내다), sort out(해결하다), come over(놀러 오다), put up with(참다)를 넣으면 말하듯 자연스럽습니다. 대명사의 자리(sort it out)를 확인하세요.
+# look forward to -ing
+to 뒤에 동사원형을 쓰기 쉽지만 여기서 to는 전치사입니다. I'm looking forward to seeing you.처럼 -ing나 명사를 씁니다. 친구에게는 진행형 I'm looking forward to가 더 친근합니다.
+# 끝인사
+Take care, Love, See you soon, 다음 줄에 이름을 씁니다. Yours faithfully나 Kind regards는 친구 사이에 너무 딱딱합니다.
+- Guess what? We've got a cat! | 있잖아, 우리 고양이 생겼어!
+- I moved into my new place last week. | 지난주에 새 집으로 들어갔어.
+- The heating broke, but we sorted it out. | 난방이 고장 났는데 해결했어.
+- You should come over soon. | 조만간 놀러 와.
+- I'm looking forward to hearing your news. | 네 소식 기다릴게.
+x I'm looking forward to meet you. | I'm looking forward to meeting you. | look forward to 뒤에는 -ing가 옵니다.
+
+@b1-u16-l4
+# 지금에 대한 바람
+I wish + 과거형은 '(지금) ~라면 좋을 텐데'입니다. 모양은 과거지만 현재 사실과 반대되는 바람입니다. I wish I had more money는 지금 돈이 없다는 뜻입니다. 할 수 있으면 좋겠다는 I wish I could입니다.
+# 과거에 대한 후회
+I wish I had + 과거분사는 '(그때) ~했더라면 좋았을 텐데'입니다. 하지 말았어야 할 일은 I wish I hadn't + 과거분사입니다. 시점이 과거이면 한 단계 더 과거로 간다고 생각하세요.
+# if only와 hope
+If only는 I wish보다 감정이 강합니다. 앞으로 실제로 일어날 수 있는 일은 wish가 아니라 I hope + 현재시제로 말합니다. I hope you feel better soon.처럼요.
+# 공감해 주기
+What a shame!은 '아쉬워라, 안됐다'입니다. shame을 '부끄러움'으로 이해하지 마세요. I know how you feel(그 마음 알아), I'm sure ~ understood(분명 이해했을 거야)로 위로를 이어 갑니다.
+# 말하기 흐름
+바람을 말한 뒤 지금의 실제 상황을 현재시제로 덧붙이면 듣는 사람이 이해하기 쉽습니다. wish를 강하게, 뒤의 동사도 강하게 말하세요.
+- I wish I lived near the sea. | 바다 근처에 살면 좋을 텐데.
+- I wish I could sing. | 노래를 잘하면 좋겠어요.
+- I wish I had taken that job. | 그 일을 했더라면 좋았을 텐데.
+- What a shame! Maybe next time. | 아쉽다! 다음에 하면 되지.
+- If only I had a car! | 차가 있기만 하면!
+x I wish I have more time. | I wish I had more time. | 현재에 대한 바람은 과거형으로 씁니다.
+x I wish I studied harder at school. (과거) | I wish I had studied harder at school. | 과거의 일에는 had + 과거분사를 씁니다.
+
+@b1-u16-l7
+# 고민과 답장
+고민 편지에서는 지금 상황 → 과거의 선택 → 후회 → 질문을, 답장에서는 First of all, Secondly, Finally로 나뉜 조언을 정리하세요. 조언마다 핵심 문장이 하나씩 있습니다.
+# wish로 속마음 읽기
+I wish I had followed ~는 하지 않은 일에 대한 후회, I wish I were ~는 지금 그렇지 않다는 아쉬움, If only I could ~는 간절한 바람입니다. 실제로 일어난 일과 반대로 읽어야 합니다. were는 격식 있는 표현입니다.
+# 아직 하지 않은 이유
+but I'm worried about ~처럼 바람 뒤의 but에서 현실적인 이유를 찾으세요.
+# 조언의 여러 모습
+Don't blame ~, You don't have to ~, Why not ~?, You could ~는 모두 조언입니다. You don't have to는 '~할 필요는 없다'는 안심시키는 말입니다. 구체적인 행동을 묻는 문제는 Why not과 You could를 보세요.
+# 후회에 관한 메시지
+regret은 '후회(하다)', miss out on은 '~할 기회를 놓치다', blame은 '탓하다', mortgage는 '주택 대출', retrain은 '재교육을 받다', career change는 '전직'입니다. A, not B 구조에서는 A가 답입니다.
+- I wish I had listened to my teacher. | 선생님 말씀을 들었더라면 좋았을 텐데.
+- I wish I were braver. | 더 용감하다면 좋을 텐데.
+- Don't blame yourself. | 자신을 탓하지 마세요.
+- I don't want to miss out on this chance. | 이 기회를 놓치고 싶지 않다.
+- Why not talk to your family first? | 먼저 가족과 이야기해 보는 게 어때요?
+x I regret to not travel more. (지난 일) | I regret not travelling more. | 지난 일의 후회는 regret (not) + -ing입니다.
+
+@b1-u16-l8
+# 인생 이야기 듣기
+전체 느낌 → 아쉬운 일 → 가족의 사건 → 그 시절에 없던 것 → 조언 순서로 나옵니다. look back on은 '되돌아보다'입니다. on이 빠지지 않게 받아쓰세요.
+# had의 소리
+I wish I had travelled에서 had는 [어드]나 'd로 거의 사라집니다. If only we'd had의 'd도 had입니다. wish 뒤에서 과거분사가 들리면 과거에 대한 후회라고 판단하세요.
+# 후회의 내용
+I wish I had A라면 실제로는 A를 하지 않은 것입니다. 다음 문장이 실제 사실(나이, 연도)을 알려 줍니다. for the first time at sixty는 '예순에 처음으로'입니다.
+# 떠난 사람
+emigrate는 '(다른 나라로) 이민 가다', back then은 '그 시절에'입니다. 기간(for twenty years)과 연도를 구별해서 들으세요.
+# 조언 듣기
+Don't be afraid of + 명사, take every opportunity(모든 기회를 잡다)처럼 명령문으로 나옵니다. 부정문과 긍정문이 짝을 이룹니다. 말하기에서는 과거의 후회(wish + had p.p.)와 지금의 바람(wish + 과거형)을 하나씩 말해 봅니다.
+- When I look back, I feel grateful. | 되돌아보면 감사한 마음이 든다.
+- I wish I had spent more time with my dad. | 아버지와 더 많은 시간을 보냈더라면.
+- My aunt emigrated to Canada. | 이모는 캐나다로 이민 갔다.
+- If only we had taken more photos! | 사진을 더 찍어 두었더라면!
+- Don't be afraid of mistakes. | 실수를 두려워하지 마라.
+x I look back my childhood. | I look back on my childhood. | look back 뒤에 on이 필요합니다.
+
+@b1-u16-l9
+# 편지의 구성
+Dear + 나이의 나 → 그때 상황에 대한 공감 → 후회 한두 가지 → 지금 바라는 것 → 조언 → 따뜻한 끝인사로 씁니다. 과거의 나에게 말하는 것이므로 you를 씁니다.
+# 후회를 정확한 시제로
+그때 하지 않은 일은 I wish I had + 과거분사, 하지 말았어야 할 일은 I wish I hadn't + 과거분사입니다. when I was twelve처럼 과거 시점이 있으면 반드시 had가 필요합니다. I wish I didn't는 지금에 대한 바람이 됩니다.
+# 지금의 바람
+I wish I could tell you ~, I wish you were here처럼 지금 불가능한 일은 과거형으로 씁니다. spend time -ing, waste time -ing를 활용하세요.
+# 조언은 명령문으로
+Don't worry so much about ~, Try to + 동사, Spend more time with ~를 씁니다. 이유를 because로 붙이면 진심이 전해집니다.
+# 희망으로 끝내기
+후회만 쓰면 무거우니 지금 괜찮다는 말, 자랑스럽다는 말을 넣어 끝내세요. Everything will be fine.이나 I'm proud of you.가 좋습니다.
+- Dear sixteen-year-old me, | 열여섯 살의 나에게
+- I wish I had been kinder to Mum. | 엄마에게 더 친절했더라면 좋았을 텐데.
+- I wish I hadn't worried so much. | 그렇게 걱정하지 말걸.
+- Try to enjoy every day. | 하루하루를 즐기려고 해 봐.
+- You'll be fine. I'm proud of you. | 넌 괜찮을 거야. 네가 자랑스러워.
+x I wish I hadn't quitted. | I wish I hadn't quit. | quit의 과거분사는 quit입니다.
+
+@b1-u1-l1
+# 의견을 주고받는 동사
+agree with + 사람/의견, agree to + 제안, disagree with입니다. agree는 동사이므로 am을 붙이지 않습니다. believe that ~은 think보다 강한 믿음이고, argue는 이유를 들어 '주장하다'이면서 '말다툼하다'도 됩니다.
+# opinion과 point
+In my opinion은 문장 앞에 두고, 뒤에 I think를 겹치지 않습니다. point는 말의 '요점'입니다. You have a point(일리가 있네요), What's your point?(요점이 뭐예요?)처럼 씁니다. argue의 명사는 e가 빠집니다. 정중하게 반대할 때는 부드러운 말을 앞에 두고 quite를 넣으세요.
+- I disagree with that idea. | 저는 그 생각에 동의하지 않아요.
+- They argue about money a lot. | 그들은 돈 때문에 자주 다툰다.
+x I'm agree with him. | I agree with him. | agree 앞에 be동사를 쓰지 않습니다.
+
+@b1-u1-l5
+# 사회 문제의 짝 단어
+범죄는 do가 아니라 commit을 쓰고, 해결책은 find a solution to ~, 문제를 다루는 것은 deal with an issue입니다. issue는 의견이 갈리는 '쟁점', problem은 해결해야 할 '문제'라는 느낌입니다.
+# 품사와 강세
+homeless는 형용사라 혼자 '노숙자 한 명'이 될 수 없습니다. people이나 person을 붙이거나 the homeless(노숙자들)로 씁니다. unemployment와 equality는 셀 수 없습니다. -ity로 끝나는 단어는 바로 앞 음절에 강세가 옵니다. un-은 '~이 없는'이라 employment(고용)와 반대입니다.
+- The police say crime is falling. | 경찰은 범죄가 줄고 있다고 말한다.
+- There is no easy solution to this issue. | 이 쟁점에는 쉬운 해결책이 없다.
+x He did a crime. | He committed a crime. | 범죄에는 commit을 씁니다.
+
+@b1-u2-l1
+# 날씨와 기후
+weather는 오늘이나 이번 주의 날씨, climate는 한 지역의 오랜 평균입니다. 그래서 climate change라고 하고 하루의 날씨에는 climate를 쓰지 않습니다. environment는 the를 붙여 the environment라고 합니다.
+# waste, recycle, protect
+waste는 '낭비하다'이자 '낭비, 쓰레기'로 a waste of time처럼 씁니다. recycle은 다시 원료로 만드는 것이고 reuse는 그대로 다시 쓰는 것입니다. protect A from B는 'A를 B로부터 보호하다'입니다. '비닐'은 영어로 vinyl이 아니라 plastic이라고 합니다. environment의 가운데 n을 빠뜨리지 마세요.
+- Don't waste electricity. | 전기를 낭비하지 마세요.
+- This cream protects your hands from the cold. | 이 크림은 추위로부터 손을 보호한다.
+x a vinyl bag | a plastic bag | 비닐봉지는 plastic bag입니다.
+
+@b1-u2-l5
+# affect와 effect
+affect는 '영향을 주다'라는 동사, effect는 '영향'이라는 명사입니다. A affects B = A has an effect on B로 바꿔 쓸 수 있습니다. 관사 an이 있거나 형용사 뒤에 있으면 명사입니다. 소리가 비슷하니 자리로 구별하세요.
+# 원인, 결과, 예방
+cause는 '일으키다'이자 '원인'으로 the cause of ~라고 합니다. result는 나중에 나온 결과이고 As a result로 문장을 잇습니다. prevent는 뒤에 from + -ing가 와서 '~하지 못하게 막다'입니다. risk는 '위험'이며 '위험에 처한'은 전치사 하나로 표현합니다.
+- Stress affects everyone. | 스트레스는 모두에게 영향을 준다.
+- The rain had no effect on the match. | 비는 경기에 영향을 주지 않았다.
+x It effected my sleep. | It affected my sleep. | 동사는 affect입니다.
+
+@b1-u3-l1
+# 물건을 설명하는 순서
+무엇으로(material) → 어떤 모양(shape) → 어디에 쓰는지(for -ing)로 말하면 이름을 몰라도 통합니다. 재료가 보이면 made of, 모양은 in the shape of a circle처럼 말합니다. object는 물건 전체를 가리키는 가장 넓은 단어입니다.
+# device와 tool
+tool은 손으로 쓰는 도구, device는 전기나 기술로 움직이는 기기입니다. handle은 냄비나 문의 손잡이인데, 자동차의 '핸들'은 영어로 steering wheel입니다. handle이 동사면 '다루다'입니다. 용도는 a tool for cutting처럼 for + -ing로 말하세요.
+- The box is made of paper. | 그 상자는 종이로 만들어졌다.
+- What is this device for? | 이 기기는 어디에 쓰는 건가요?
+x the car handle (운전대) | the steering wheel | 운전대는 steering wheel입니다.
+
+@b1-u3-l5
+# invent와 discover
+없던 것을 만들면 invent, 원래 있던 것을 찾으면 discover입니다. 전화기는 invent, 섬이나 새로운 별은 discover입니다. develop은 오랜 시간 '개발하다', design은 모양과 구조를 '설계하다'입니다.
+# 명사와 소리
+invent의 명사는 invention(발명품), discover의 명사는 discovery, develop의 명사는 development입니다. electricity는 셀 수 없어 an을 붙이지 않습니다. run on은 '~로 작동하다'입니다. design은 [디자인]으로 sign과 같은 방식으로 읽습니다. 영어의 develop 끝에는 e가 없습니다.
+- Who invented the camera? | 누가 카메라를 발명했나요?
+- They discovered a new kind of fish. | 그들은 새로운 물고기 종을 발견했다.
+x He invented America. | He discovered America. | 이미 있던 것은 discover입니다.
+
+@b1-u4-l1
+# 현재완료와 함께 다니는 말
+already는 '벌써'로 have와 과거분사 사이에, yet은 부정문과 의문문의 끝에 옵니다. since 뒤에는 시작한 때, for 뒤에는 기간이 옵니다. recently는 '최근에'로 현재완료와 과거형 모두에 쓰입니다.
+# 여행과 경험
+abroad는 부사라서 to나 in 없이 go abroad, live abroad라고 합니다. trip은 다녀오는 짧은 여행, journey는 가는 길 자체나 긴 여정입니다. experience가 '경력, 경험 전체'면 셀 수 없고, '겪은 일 하나'면 셀 수 있습니다. achieve는 goal, success와 잘 어울립니다.
+- I've already eaten. | 벌써 먹었어요.
+- She lived abroad for two years. | 그녀는 2년 동안 해외에서 살았다.
+x I have many experiences in sales. (경력) | I have a lot of experience in sales. | 경력은 셀 수 없습니다.
+
+@b1-u4-l5
+# 인생의 큰 사건
+get a promotion(승진하다), get married to(~와 결혼하다), settle down(자리를 잡다), raise children(아이를 키우다)을 묶어 외우세요. '~와'라고 해서 married with를 쓰지 않습니다. turning point는 삶의 방향이 바뀐 '전환점'입니다.
+# raise와 rise
+raise는 '~을 올리다, 키우다'로 목적어가 필요하고, rise는 '오르다'로 목적어가 없습니다. raise-raised-raised, rise-rose-risen입니다. 가격이 스스로 오르면 rise입니다. promotion에는 '판촉 행사'라는 뜻도 있습니다. memorable은 '기억에 남을 만한'입니다.
+- The sun rises at six. | 해는 6시에 뜬다.
+- She raised three children. | 그녀는 아이 셋을 키웠다.
+x My salary raised. | My salary rose. | 목적어가 없으면 rise를 씁니다.
+
+@b1-u5-l1
+# 만드는 일의 가족
+produce(생산하다)는 넓은 말이고 manufacture는 공장에서 대량으로 만드는 것, assemble은 부품을 맞추어 조립하는 것입니다. product는 '제품'이라는 명사입니다. produce에 -ing를 붙이면 e가 빠집니다.
+# 나라 밖으로, 안으로
+ex-는 밖, im-은 안입니다. export는 내보내고 import는 들여옵니다. 두 단어 모두 명사일 때 앞, 동사일 때 뒤에 강세가 옵니다. '~에 수출하다'는 export to, '~에서 수입하다'는 import from입니다. 새 제품을 내놓는 것은 launch입니다. assemble은 사람이 '모이다'라는 뜻도 됩니다.
+- Korea exports cars to many countries. | 한국은 여러 나라에 자동차를 수출한다.
+- We import coffee from Brazil. | 우리는 브라질에서 커피를 수입한다.
+x a new produce (신제품) | a new product | 제품은 product입니다.
+
+@b1-u5-l5
+# steal과 rob
+steal은 훔친 물건이, rob은 피해를 본 사람이나 장소가 목적어입니다. steal a bag, rob a bank라고 합니다. steal의 과거형은 stole, 과거분사는 stolen입니다. robbery는 강도 '사건'이고 thief는 훔친 '사람'입니다.
+# 뉴스의 수동태
+be arrested for + 죄는 '~로 체포되다'입니다. victim은 피해자, suspect는 아직 확정되지 않은 용의자입니다. suspect는 명사면 앞, 동사 '의심하다'면 뒤에 강세가 있습니다. thief의 복수는 f가 v로 바뀝니다. knife, wife도 같은 방식입니다.
+- My bike was stolen last night. | 어젯밤 자전거를 도둑맞았다.
+- The victims are safe now. | 피해자들은 이제 안전하다.
+x Someone stole me. | Someone robbed me. | 사람이 목적어면 rob을 씁니다.
+
+@b1-u6-l1
+# 어린 시절을 말하는 표현
+grow up은 스스로 '자라다'이고 raise는 '키우다'입니다. childhood는 셀 수 없는 '어린 시절', memory는 하나하나 셀 수 있는 '추억'입니다. bring back memories는 '추억을 떠올리게 하다'입니다.
+# 사람을 묘사하기
+strict는 규칙에 '엄격한'으로 부모나 선생님에게 씁니다. naughty는 아이가 '말을 안 듣는'이고 어른에게 쓰면 다른 느낌이 되니 주의하세요. tease는 장난으로 '놀리다'이며 무엇을 놀리는지는 about으로 말합니다. 정도가 심하면 bully(괴롭히다)입니다.
+- I have happy memories of my childhood. | 어린 시절의 행복한 추억이 있다.
+- My teacher was strict but fair. | 선생님은 엄격했지만 공평했다.
+x I grew up two sons. | I raised two sons. | grow up은 '자라다'입니다.
+
+@b1-u6-l5
+# 옛날과 지금을 잇는 말
+nowadays는 '요즘'으로 현재시제와 씁니다. these days와 같습니다. no longer는 '더 이상 ~않다'로 이미 부정의 뜻이 있어 not과 함께 쓰지 않습니다. 일반동사 앞, be동사 뒤에 놓습니다. 끝에 두려면 not ~ any more를 씁니다.
+# 세대와 동네
+generation은 '세대'로 my parents' generation처럼 말합니다. 어포스트로피가 복수의 s 뒤에 옵니다. traditional은 오래 이어 온 '전통적인'입니다. neighborhood는 '동네', neighbor는 '이웃 사람'입니다. playground는 놀이터, ground만 쓰면 '땅'입니다.
+- Nowadays, few people write letters. | 요즘은 편지를 쓰는 사람이 거의 없다.
+- He no longer works here. | 그는 이제 여기서 일하지 않는다.
+x She doesn't no longer sing. | She no longer sings. | no longer에 not을 더하지 않습니다.
+
+@b1-u7-l1
+# 이루려는 마음
+ambition은 크게 품은 꿈, determined는 '꼭 하겠다고 마음먹은'입니다. be determined to + 동사로 씁니다. effort는 make와 함께 make an effort라고 하고, attempt는 '시도'로 결과는 성공할 수도 실패할 수도 있습니다.
+# succeed in, give up
+succeed 뒤에는 to가 아니라 in + -ing가 옵니다. 명사는 success, 형용사는 successful입니다. give up은 그만두는 것으로 뒤에 -ing가 오고 it은 가운데에 넣어 give it up이라고 합니다. 반대로 계속하는 것은 keep going입니다.
+- He made a great effort. | 그는 크게 노력했다.
+- Don't give up now! | 지금 포기하지 마!
+x I succeeded to find it. | I succeeded in finding it. | succeed in + -ing입니다.
+
+@b1-u7-l5
+# 공부에 관한 짝 단어
+make progress(발전하다), lose motivation(의욕을 잃다), concentrate on(~에 집중하다), be fluent in(~에 유창하다)을 덩어리로 외우세요. progress는 셀 수 없어 a를 붙이지 않습니다.
+# 명사와 동사
+motivate는 '의욕을 주다', motivation은 '의욕'입니다. 소유격 my 뒤에는 명사가 옵니다. revise는 영국에서 시험 전 '복습하다'이고 미국에서는 review를 씁니다. 글을 '고치다'라는 뜻도 있습니다. memorize는 통째로 외우는 것이고 remember는 기억하고 있는 상태입니다.
+- She's fluent in three languages. | 그녀는 세 언어에 유창하다.
+- I can't concentrate on my book. | 책에 집중할 수가 없다.
+x I made a big progress. | I made great progress. | progress에는 a를 쓰지 않습니다.
+
+@b1-u8-l1
+# 사건을 푸는 단어
+clue는 답으로 이끄는 작은 실마리, evidence는 사실임을 보여 주는 증거입니다. clue는 셀 수 있지만 evidence는 셀 수 없어 a piece of evidence라고 합니다. solve는 mystery, problem, crime과 어울립니다.
+# disappear와 suspicious
+disappear는 스스로 '사라지다'라서 수동태로 쓰지 않습니다. s는 하나, p는 두 개입니다. suspicious는 행동이 '수상한'이면서 사람이 '의심하는'도 됩니다. a suspicious man은 수상한 사람, I'm suspicious of him은 '나는 그를 의심한다'입니다. mystery는 [미스터리]로 y를 [ㅣ]로 읽습니다.
+- The police need more evidence. | 경찰은 증거가 더 필요하다.
+- My cat disappeared for two days. | 고양이가 이틀 동안 사라졌다.
+x My keys were disappeared. | My keys disappeared. | disappear는 수동태가 없습니다.
+
+@b1-u8-l5
+# be와 have로 나누기
+bald, slim, pale, middle-aged는 형용사라 be와 함께, a beard와 curly hair는 가지고 있는 것이라 have와 씁니다. hair 앞의 형용사는 길이 → 모양 → 색 순서입니다. long curly black hair처럼요.
+# 느낌과 소리
+slim은 칭찬에 가까운 '날씬한', thin은 중립, skinny는 '너무 마른'입니다. pale은 아파서 얼굴이 '창백한'이면서 색이 '옅은'입니다. pale blue는 연한 파랑입니다. beard[비어드]는 bird[버드]와 소리가 다르니 모음을 길게 내세요. 콧수염은 moustache입니다.
+- My uncle is bald and has a beard. | 삼촌은 대머리이고 턱수염이 있다.
+- She has short curly hair. | 그녀는 짧은 곱슬머리다.
+x He is beard. | He has a beard. | 수염은 have로 말합니다.
+
+@b1-u9-l1
+# say 대신 쓰는 동사
+admit(잘못을 인정하다), deny(아니라고 하다), complain(불평하다), announce(공식적으로 알리다), mention(잠깐 언급하다), whisper(속삭이다)는 '말했다'에 태도를 더합니다. admit과 deny는 반대말입니다.
+# 뒤에 오는 모양
+mention은 about 없이 바로 목적어가 오고, complain은 about + 일, to + 사람입니다. deny와 admit 뒤에 동사가 오면 -ing입니다. admit은 과거형에서 t를 한 번 더, deny는 y를 i로 바꿉니다. announce는 여러 사람에게 알리는 것이라 친구 사이의 잡담에는 어색합니다.
+- He denied breaking the cup. | 그는 컵을 깨지 않았다고 했다.
+- Did she mention my name? | 그녀가 내 이름을 말했어?
+x He complained me about it. | He complained to me about it. | 사람 앞에는 to를 씁니다.
+
+@b1-u9-l5
+# 소문과 비밀
+rumour는 사실인지 모르는 소문, gossip은 남의 사생활에 대한 이야기입니다. gossip은 셀 수 없고 '험담하다'라는 동사도 됩니다. apparently는 '듣자 하니'로 직접 확인하지 않았다는 뜻입니다. '분명히'가 아닙니다.
+# 관계의 변화
+get engaged(약혼하다) → get married(결혼하다) → split up(헤어지다)입니다. get은 상태가 바뀌는 것, be는 그 상태에 있는 것입니다. split은 과거형도 split입니다. 비밀은 keep a secret(지키다), tell a secret(말하다)로 씁니다. rumour의 미국식은 rumor입니다.
+- Apparently, they're moving to Busan. | 듣자 하니 부산으로 이사 간대.
+- My sister is engaged to a chef. | 언니는 요리사와 약혼했다.
+x Keep the secret to nobody. | Keep it a secret. | '비밀로 해'는 keep it a secret입니다.
+
+@b1-u10-l1
+# 큰돈에 관한 말
+win the lottery는 '복권에 당첨되다'로 lottery에 the가 붙습니다. fortune은 '큰돈'이면서 '운'입니다. cost a fortune(엄청 비싸다), make a fortune(큰돈을 벌다)을 외우세요. luxury는 꼭 필요하지 않은 '사치'입니다.
+# 나누는 일
+donate A to B는 'A를 B에 기부하다'입니다. charity는 자선이라는 뜻일 때 관사 없이 give to charity라고 하고, 자선 단체 하나는 a charity입니다. millionaire는 '백만장자'로 뒤에 강세가 있고 n은 하나입니다. If I won은 상상이라 과거형을 씁니다.
+- The holiday cost a fortune. | 그 휴가는 돈이 엄청 들었다.
+- She works for a small charity. | 그녀는 작은 자선 단체에서 일한다.
+x win a lottery ticket (당첨되다) | win the lottery | 당첨되는 것은 win the lottery입니다.
+
+@b1-u10-l5
+# 돈의 방향
+save는 모으고, invest in은 투자하고, take out a loan은 대출을 받고, owe는 갚아야 할 돈이 있는 것입니다. owe는 사람을 먼저 말해 I owe you ten dollars라고 합니다. borrow는 빌리는 동작이고 owe는 아직 갚지 않은 상태입니다.
+# savings, debt, budget
+savings는 모아 둔 돈으로 항상 -s를 붙입니다. debt의 b는 소리 나지 않고, be in debt는 '빚이 있다'입니다. budget은 쓸 수 있는 돈의 계획으로 on a budget은 '아껴 쓰는'입니다. tight가 붙으면 여유가 적다는 뜻입니다.
+- I owe my brother some money. | 형에게 갚을 돈이 있다.
+- We finally paid off our debts. | 마침내 빚을 다 갚았다.
+x I borrowed a loan. | I took out a loan. | 대출은 take out이나 get을 씁니다.
+
+@b1-u11-l1
+# 일을 해 나가는 단어
+project는 여러 일로 이루어진 큰 과제, task는 그 안의 일 하나입니다. work on은 '~을 하는 중이다'로 아직 끝나지 않은 작업에 씁니다. complete는 '끝내다'이자 '완전한'이라 자리로 구별합니다.
+# 고치기와 돕기
+renovate는 건물이나 방을 '고쳐 새롭게 하다'입니다. 한국어의 '리모델링'에 가깝습니다. reform은 제도를 바꾸는 말이라 집에는 쓰지 않습니다. volunteer는 '봉사자'이자 '봉사하다'이고 뒤에 강세가 있습니다. organize는 행사를 '준비하다', 물건을 '정리하다' 모두 됩니다. form(양식)과 from의 철자도 조심하세요.
+- We're renovating the kitchen. | 부엌을 고치고 있다.
+- She organized a party for him. | 그녀는 그를 위해 파티를 준비했다.
+x I'm reforming my house. | I'm renovating my house. | 집을 고칠 때는 renovate입니다.
+
+@b1-u11-l5
+# 피곤함의 단계
+tired < worn out < exhausted 순으로 강해집니다. exhausted는 이미 '완전히 지친'이라 very보다 completely와 어울립니다. worn out은 물건에 쓰면 '닳아서 못 쓰게 된'입니다. energetic은 반대로 '활기찬'입니다.
+# stress의 품사
+stress는 명사, stressed는 사람이 느끼는 상태, stressful은 스트레스를 주는 일입니다. feel/be/get stressed라고 합니다. struggle with는 '~에 애를 먹다'이고, catch up on + 밀린 일, catch up with + 사람으로 전치사가 달라집니다.
+- My job is stressful. | 내 일은 스트레스가 많다.
+- I need to catch up on my emails. | 밀린 메일을 처리해야 한다.
+x I'm very stress. | I'm very stressed. | be 뒤에는 형용사 stressed입니다.
+
+@b1-u12-l1
+# 가게에서 문제가 생겼을 때
+receipt(영수증)를 보여 주고 refund(환불)를 받거나 새것으로 replace(교체)합니다. '환불받다'는 get a refund, '환불을 요청하다'는 ask for a refund입니다. receipt의 p는 소리 나지 않습니다.
+# complain과 complaint
+complain은 동사, complaint는 명사입니다. make a 뒤에는 명사가 옵니다. faulty는 만들 때부터 '결함이 있는', damaged는 부딪치거나 떨어져 '손상된'입니다. broken은 넓게 '고장 난'입니다. replace A with B는 'A를 B로 바꾸다'입니다.
+- Do you have the receipt? | 영수증 있으세요?
+- The box was damaged. | 상자가 손상되어 있었다.
+x I want to complaint. | I want to complain. | 동사는 complain입니다.
+
+@b1-u12-l5
+# 호텔에서의 흐름
+make a reservation(예약하다) → check in(체크인) → reception(안내 데스크)에 문의 → check out(체크아웃)입니다. 이름은 under the name Kim처럼 under로 말합니다. 동사는 check in으로 띄고, 명사는 check-in으로 하이픈을 넣습니다.
+# facilities와 upgrade
+facilities는 수영장, 헬스장 같은 '시설'로 거의 항상 복수입니다. 한 개만 말할 때는 the pool처럼 이름을 직접 씁니다. upgrade ~ to는 '더 좋은 것으로 바꿔 주다'입니다. '서비스로 준다'는 service가 아니라 free나 on the house라고 해야 합니다.
+- I made a reservation for two nights. | 2박을 예약했습니다.
+- The hotel has great facilities. | 그 호텔은 시설이 훌륭하다.
+x It's service. (공짜로 줄 때) | It's on the house. | '서비스'는 영어로 on the house입니다.
+
+@b1-u13-l1
+# 약속이 바뀔 때
+postpone은 뒤로 미루는 것, cancel은 아예 없애는 것, reschedule은 다른 시간으로 다시 잡는 것입니다. postpone until은 언제까지, postpone to는 어느 날로입니다. confirm은 맞는지 '확인하고 확정하다'입니다.
+# 수동태와 agenda
+행사가 스스로 취소하지 않으므로 was cancelled처럼 수동태로 씁니다. 영국은 l을 두 번, 미국은 한 번 써도 됩니다. agenda는 회의에서 다룰 '안건 목록'이고 schedule은 시간표입니다. on schedule은 '예정대로'이며 schedule은 영국에서 [셰줄], 미국에서 [스케줄]로 읽습니다.
+- The match was postponed. | 경기가 연기되었다.
+- I'd like to confirm my booking. | 예약을 확인하고 싶습니다.
+x The class cancelled. | The class was cancelled. | 수업은 취소되는 것이므로 수동태입니다.
+
+@b1-u13-l5
+# 출장 준비
+itinerary는 비행편, 숙소, 회의 시간이 적힌 여행 일정표, agenda는 회의 안건입니다. accommodation은 숙소 전체를 가리키며 c와 m이 두 개씩입니다. 영국 영어에서는 셀 수 없어 -s를 붙이지 않습니다.
+# trip과 client
+'출장'은 a business trip이고 on과 함께 '출장 중'이 됩니다. travel은 셀 수 없어 a를 붙이지 않습니다. client는 전문가의 서비스를 받는 고객, customer는 가게 손님입니다. jet lag은 시차 때문에 피곤한 것이고 have jet lag이라고 합니다. conference는 여러 사람이 모이는 큰 회의입니다.
+- She's on a business trip this week. | 그녀는 이번 주에 출장 중이다.
+- We need accommodation for ten people. | 열 명이 묵을 숙소가 필요하다.
+x I went to a business travel. | I went on a business trip. | go on a business trip입니다.
+
+@b1-u14-l1
+# 고르는 일의 단어
+option은 고를 수 있는 것 하나, choice는 고르는 일이나 고른 것, alternative는 원래 것 대신 쓸 수 있는 '대안'입니다. preference는 '더 좋아하는 것'으로 have a preference for라고 합니다. '선택하다'는 do가 아니라 make a choice입니다.
+# suit와 compromise
+suit는 시간이나 옷이 '맞다, 어울리다'로 뒤에 사람이 바로 옵니다. 크기가 맞는 것은 fit입니다. compromise는 양쪽이 조금씩 양보하는 '타협'으로 reach와 씁니다. have no option but to + 동사는 '~할 수밖에 없다'입니다.
+- That colour suits you. | 그 색이 너한테 잘 어울려.
+- We have three options. | 우리에게는 세 가지 선택지가 있다.
+x These shoes don't suit me. They're too small. | These shoes don't fit me. | 크기는 fit입니다.
+
+@b1-u14-l5
+# 빌려주는 사람과 빌리는 사람
+landlord는 집을 빌려주는 집주인, tenant는 세 들어 사는 사람입니다. rent는 다달이 내는 월세이자 '빌리다'이고, deposit은 나갈 때 돌려받는 보증금입니다. pay the rent, get the deposit back을 익히세요.
+# 집을 묘사하는 말
+spacious는 넓은, cramped는 비좁아 답답한입니다. small은 중립적이고 cramped는 불만이 담깁니다. furnished는 가구가 있는 집에 쓰고 fully를 붙일 수 있습니다. furniture(가구)는 셀 수 없는 명사로 형용사와 모양이 다릅니다. estate agent는 '부동산 중개인'입니다.
+- The rent is due on the first. | 월세는 1일에 내야 한다.
+- Is the flat furnished? | 그 집에는 가구가 있나요?
+x I bought two furnitures. | I bought two pieces of furniture. | 가구는 piece로 셉니다.
+
+@b1-u15-l1
+# 하루에 쓰는 구동사
+wake up은 눈뜨기, tidy up은 정리하기, pick up은 데리러 가거나 집어 들기, drop off는 내려 주기입니다. pick up과 drop off는 반대로 쌍을 이룹니다. sort out은 문제를 '해결하다'입니다.
+# 나뉘는 것과 안 나뉘는 것
+대부분은 it이나 him을 가운데에 넣습니다. wake him up, drop her off처럼요. 하지만 run out of는 세 단어가 붙어 다녀 run out of it이라고만 합니다. 사람이 주어면 We've run out of ~, 물건이 주어면 The milk has run out입니다. pick up은 '물건을 찾아오다'도 됩니다.
+- Can you pick me up at six? | 6시에 데리러 올래?
+- We've run out of eggs. | 달걀이 다 떨어졌어.
+x Wake up me at seven. | Wake me up at seven. | 대명사는 가운데에 넣습니다.
+
+@b1-u15-l5
+# 관계의 좋고 나쁨
+get on with(잘 지내다), fall out with(사이가 틀어지다), make up(화해하다)이 관계의 흐름을 보여 줍니다. 미국에서는 get along with라고도 합니다. fall의 과거형은 fell, make는 made입니다. fall out은 싸운 뒤 말을 안 하게 되는 느낌입니다.
+# 세 단어를 다 말하기
+put up with는 '참다'로 하나라도 빠지면 다른 뜻이 됩니다. look after는 '돌보다'로 나눌 수 없고, ask out은 데이트를 신청하는 것으로 사람을 가운데에 넣습니다. look after와 look for(찾다)를 헷갈리지 마세요.
+- I get on well with my neighbours. | 나는 이웃들과 잘 지낸다.
+- Who looks after your dog? | 개는 누가 돌봐요?
+x I get on well my boss. | I get on well with my boss. | with를 빠뜨리지 않습니다.
+
+@b1-u16-l1
+# 후회와 용서
+regret + -ing는 지난 일을 후회하는 것이고, 하지 않은 일은 regret not + -ing입니다. blame은 for와 함께 blame me for the accident라고 합니다. 반대로 forgive A for B는 'A의 B를 용서하다'입니다.
+# 기회를 놓치다
+opportunity는 '좋은 기회'로 take(잡다), miss(놓치다)와 씁니다. miss out on은 즐거운 일을 '놓치고 못 하다'라는 느낌이 강합니다. look back on은 '되돌아보다'로 문장 앞의 Looking back은 '돌이켜 보면'이 됩니다. forgive의 과거형은 forgave입니다.
+- I regret selling my guitar. | 기타를 판 것을 후회한다.
+- She forgave him for lying. | 그녀는 거짓말한 그를 용서했다.
+x I regret to say that yesterday. (지난 일) | I regret saying that yesterday. | 지난 일은 regret + -ing입니다.
+
+@b1-u16-l5
+# 삶을 바꾸는 결정
+quit은 '그만두다'로 과거형도 quit입니다. retrain as는 '다시 배워 ~이 되다', career change는 직업 분야를 바꾸는 것입니다. emigrate는 자기 나라를 떠나는 것, immigrate는 다른 나라로 들어가는 것이라 보는 방향이 다릅니다.
+# 돈과 독립
+mortgage는 집을 사려고 은행에서 빌리는 돈으로 t가 소리 나지 않아 [모기지]입니다. take out a mortgage(받다), pay off(다 갚다)와 씁니다. independent는 '독립적인'으로 of나 from과 쓰고, 부사 financially가 붙으면 경제적 독립입니다. 철자 끝은 -ent입니다.
+- He quit smoking last year. | 그는 작년에 담배를 끊었다.
+- They emigrated to Canada in 1998. | 그들은 1998년에 캐나다로 이민 갔다.
+x She emigrated from Australia last year. (호주로 감) | She emigrated to Australia last year. | '~로' 떠나는 것은 to입니다.
 `,`
+@b2-u1-l4
+# 일화는 배경부터
+과거진행형(was/were + -ing)으로 장면을 펼친 뒤 과거형으로 사건을 터뜨립니다. I was waiting for the bus when ~처럼 when 앞이 배경, 뒤가 사건입니다. 듣는 사람이 장면을 떠올릴 시간을 주는 것이 핵심입니다.
+# 더 먼저 일어난 일은 had
+사건의 이유나 이전 상황은 had + 과거분사로 말합니다. 그때까지 얼마나 계속되고 있었는지는 had been + -ing입니다. 왜 큰일이었는지를 설명할 때 이 두 형태가 꼭 필요합니다.
+# 긴장과 마무리
+Suddenly, All of a sudden, Just then으로 사건을 열고, In the end, Luckily, It turned out that으로 결말을 짓습니다. actually를 넣으면 뜻밖이라는 느낌이 납니다.
+# 듣는 사람의 반응에 답하기
+친구가 And then what happened?라고 물으면 한 문장으로 다음 사건을, Why was that ~?라고 물으면 Because ~ had로 배경을 말하세요. 한꺼번에 다 말하지 않고 나누어 말하면 이야기가 살아납니다.
+# 강세
+had been은 [어드빈]으로 약하게, 핵심 동사와 명사는 강하게 말합니다. 사건 직전에 잠깐 멈추면 긴장감이 생깁니다.
+- I was cooking dinner when the lights went out. | 저녁을 만들고 있는데 불이 나갔어요.
+- I realised I had left the door open. | 문을 열어 두고 왔다는 걸 깨달았어요.
+- We had been driving for hours. | 우리는 몇 시간째 운전하고 있었어요.
+- Suddenly, the dog started barking. | 갑자기 개가 짖기 시작했어요.
+- In the end, everything worked out. | 결국 모든 일이 잘 풀렸어요.
+x I was walking when I was seeing him. | I was walking when I saw him. | 갑자기 일어난 사건은 과거형입니다.
+x I forgot because I didn't sleep the night before. | I forgot because I hadn't slept the night before. | 더 먼저 일어난 일에는 had + 과거분사를 씁니다.
+
+@b2-u1-l7
+# 소설 속 시제의 역할
+과거진행형은 카메라가 비추는 장면, 과거형은 앞으로 나아가는 사건, 과거완료는 되돌아보는 정보입니다. had가 나오면 시간이 뒤로 갔다고 표시하며 읽으세요.
+# had been -ing
+had been waiting for ~는 '그때까지 ~동안 기다리고 있었다'입니다. 뒤의 기간이 '얼마나'를 묻는 문제의 답입니다. 이야기가 시작되는 시점이 기준입니다.
+# 보는 동작의 차이
+stare(빤히 보다), glance(힐끗 보다), gaze(지그시 바라보다)처럼 작가는 look 대신 구체적인 동사를 씁니다. 이런 동사가 인물의 마음까지 보여 줍니다.
+# 과거에서 본 미래와 후회
+had promised that she would ~에서 would는 과거에 한 약속입니다. wondered whether she should have + 과거분사는 '~했어야 했나 생각했다'로 흔들리는 마음을 나타냅니다.
+# 반전을 준비하는 단서
+familiar(낯익은), It always is 같은 이상한 말, disappeared(사라졌다)는 결말의 복선입니다. 발췌문의 마지막 문장이 앞의 단서를 새롭게 보이게 합니다. platform(승강장), departure board(출발 안내판), suitcase(여행 가방)를 알아 두세요.
+- He had been waiting since noon. | 그는 정오부터 기다리고 있었다.
+- She stared at the letter for a long time. | 그녀는 편지를 오래 들여다보았다.
+- I glanced at the clock. | 나는 시계를 힐끗 보았다.
+- He wondered whether he should have called. | 그는 전화를 했어야 했나 생각했다.
+- There was something strange about the house. | 그 집에는 어딘가 이상한 데가 있었다.
+x She couldn't remember where had she met him. | She couldn't remember where she had met him. | 간접 의문문은 주어 + 동사 순서입니다.
+
+@b2-u1-l8
+# 사고 이야기의 순서
+상황(무엇을 하고 있었나) → 문제 발생 → 원인 → 도움 → 지금의 느낌입니다. when 뒤에 문제가 나오므로 when이 들리면 집중하세요.
+# 원인은 had 뒤에
+It turned out that은 '알고 보니'로 원인이 드러나는 신호입니다. 이어지는 had forgotten, had left 같은 과거완료가 사고보다 먼저 일어난 원인입니다. had는 [어드], [드]로 약합니다.
+# 돌려 말한 문제 이해하기
+fill up the tank(기름을 가득 채우다)를 잊었다는 말은 결국 무슨 일이 생겼다는 뜻일까요? 듣기 문제는 들은 말을 다른 표현으로 바꿔 답을 냅니다. run out of(다 떨어지다), break down(고장 나다)도 함께 기억하세요.
+# we'd been walking
+we had been이 [위드빈]으로 줄어듭니다. for nearly two hours 같은 기간이 붙어 오래 계속되었음을 알립니다. get dark는 '어두워지다'입니다.
+# 태도를 알려 주는 부사
+Unexpectedly(뜻밖에), Luckily(다행히), Looking back(돌이켜 보면)은 말하는 사람의 느낌을 미리 알려 줍니다. farmhouse는 '농가', invite ~ in은 '안으로 들이다'입니다.
+- We were camping when a storm hit. | 캠핑 중에 폭풍이 닥쳤다.
+- It turned out that he had lost the map. | 알고 보니 그가 지도를 잃어버린 것이었다.
+- We'd been walking for an hour. | 우리는 한 시간째 걷고 있었다.
+- Luckily, a driver stopped to help. | 다행히 운전자 한 명이 멈춰서 도와주었다.
+- Looking back, it was quite funny. | 돌이켜 보면 꽤 웃긴 일이었다.
+x It turned out that I forget my key. | It turned out that I had forgotten my key. | 원인은 먼저 일어난 일이므로 과거완료입니다.
+
+@b2-u1-l9
+# 이야기의 다섯 단계
+배경 → 사건 → 플래시백 → 절정 → 결말입니다. 10~12문장이면 배경 2문장, 사건 3문장, 플래시백 2문장, 절정 2~3문장, 결말 1~2문장이 알맞습니다.
+# 첫 문장으로 끌어들이기
+계획을 말하는 문장(This story is about ~)이나 밋밋한 설명보다 날씨, 소리, 움직임이 있는 장면이 좋습니다. 과거진행형 두 개를 and로 이으면 배경이 살아납니다.
+# 동사를 생생하게
+went 대신 hurried(서둘러 갔다), crept(살금살금 갔다), looked 대신 stared, said 대신 whispered를 쓰세요. 부사를 많이 붙이기보다 정확한 동사 하나가 낫습니다.
+# 플래시백에는 과거완료
+realised that, noticed that 뒤에서 이미 일어난 일을 말하려면 had + 과거분사입니다. 여러 문장이 이어지면 첫 문장만 had로 쓰고 다음부터 과거형으로 돌아와도 됩니다.
+# 정해진 문장으로 끝내기
+마지막 문장이 정해져 있다면 거꾸로 구상하세요. 왜 다시 보지 못했는지, 그 사람이 누구인지 단서를 앞에 하나 심어 두면 결말이 자연스럽습니다.
+- The rain was falling, and the street was empty. | 비가 내리고 있었고 거리는 텅 비어 있었다.
+- She hurried towards the station. | 그녀는 역 쪽으로 서둘러 갔다.
+- He noticed that the window had been broken. | 그는 창문이 깨져 있는 것을 알아차렸다.
+- Without a word, he handed me a key. | 말 한마디 없이 그는 내게 열쇠를 건넸다.
+x I noticed that my bag disappeared. (이미 사라진 뒤) | I noticed that my bag had disappeared. | 알아차리기 전에 일어난 일은 had + 과거분사입니다.
+
+@b2-u2-l4
+# 3차 조건문
+If + had + 과거분사, would have + 과거분사는 과거 사실과 반대되는 상상입니다. 실제로 간 사람이 If I hadn't gone, 실제로 안 간 사람이 If I had gone이라고 말합니다. 문장이 긍정이면 사실은 부정, 부정이면 사실은 긍정입니다.
+# 전환점 소개하기
+The biggest turning point was when + 과거 문장으로 시작합니다. 결정한 일은 decided to, 우연한 일은 happened to나 met을 씁니다.
+# should have로 돌아보기
+should have + 과거분사는 '~했어야 했는데 (안 했다)', shouldn't have는 '하지 말았어야 했는데 (했다)'입니다. before I left처럼 언제 했어야 했는지 붙이면 분명합니다.
+# 후회가 없다고 말하기
+I don't regret + 명사/-ing, It was the best decision I've ever made로 말합니다. Looking back으로 시작하면 정리하는 느낌이 납니다.
+# 발음
+would have는 [우더브], should have는 [슈더브]로 이어지고, 과거분사를 강하게 말합니다. hadn't와 never처럼 부정하는 말에도 강세가 있습니다.
+- The turning point was when I met my teacher. | 전환점은 선생님을 만났을 때였어요.
+- If I hadn't met her, I would have given up. | 그녀를 만나지 않았다면 포기했을 거예요.
+- I should have started earlier. | 더 일찍 시작했어야 했어요.
+- I don't regret changing jobs. | 이직한 것을 후회하지 않아요.
+- Looking back, I was very lucky. | 돌아보면 아주 운이 좋았어요.
+x If I would have known, I would have come. | If I had known, I would have come. | if 쪽에는 would를 쓰지 않습니다.
+x I should had called. | I should have called. | should 뒤에는 항상 have입니다.
+
+@b2-u2-l7
+# 상상과 사실 뒤집기
+역사 글의 If ~ had, ~ would/might have는 실제로 일어나지 않은 일입니다. 읽을 때마다 '그래서 실제로는?' 하고 뒤집어 보세요. If the bridge had fallen이면 실제로 다리는 무너지지 않았습니다.
+# might never have
+would never have보다 조심스러운 말로 '~하지 못했을지도 모른다'입니다. 확신이 아니라 가능성을 말합니다.
+# 두 이야기를 같은 틀로 읽기
+인물, 날짜, 상황 → 결정이나 우연 → 결과 → 만약의 이야기로 정리하세요. 두 이야기의 공통점은 마지막 문단에서 나옵니다.
+# 판단의 근거 찾기
+He felt that something was wrong: 뒤에 콜론이 있으면 이유나 설명이 이어집니다. 왜 그렇게 판단했는지 묻는 문제는 콜론 뒤와 not just ~ 부분을 확인하세요.
+# 어휘
+mould(곰팡이), bacteria(세균), substance(물질), on duty(근무 중인), early-warning(조기 경보), launch(발사하다), commander(상관), false alarm(잘못된 경보), catastrophic(재앙과 같은), depend on(~에 달려 있다)을 알아 두세요.
+- If it had rained, the fire would have stopped. | 비가 왔다면 불이 꺼졌을 것이다. | 실제로는 비가 오지 않음
+- She might never have become a doctor. | 그녀는 의사가 되지 못했을지도 모른다.
+- He noticed that something had changed. | 그는 무언가 바뀐 것을 알아차렸다.
+- A lot depends on the weather. | 많은 것이 날씨에 달려 있다.
+- The results could have been much worse. | 결과가 훨씬 더 나빴을 수도 있다.
+x If he pressed it, many people would have died. | If he had pressed it, many people would have died. | 과거의 가정은 had + 과거분사입니다.
+
+@b2-u2-l8
+# 후회하는 말의 세 신호
+If only I'd ~, I wish I'd ~, I should have ~는 모두 실제로는 그렇게 하지 않았다는 뜻입니다. I'd known의 'd는 had이고 거의 들리지 않으니 뒤의 과거분사로 판단하세요.
+# could have
+could have + 과거분사는 '~할 수 있었는데 (안 했다)'입니다. could have bought가 들리면 실제로는 사지 않은 것입니다. 산 것으로 오해하기 쉬운 부분입니다.
+# 돈과 관련된 말
+make a fortune(큰돈을 벌다), take out a loan(대출을 받다), debt(빚, b는 소리 나지 않음), worth(~의 가치가 있는), a hundred million won(1억 원)을 알아 두세요. a hundred million은 100 × 백만입니다.
+# 남의 평가가 섞인 문장
+My dad told me I should have ~는 아버지의 생각입니다. 누구의 판단인지 구별하세요. but I was too ~ 뒤에는 그렇게 하지 못한 이유가 있습니다.
+# hindsight와 Anyway
+hindsight는 '지나고 나서 아는 것'입니다. 결과를 알고 나면 누구나 현명해진다는 뜻으로 씁니다. Anyway 뒤에서는 분위기가 바뀌어 현재의 마음이 나옵니다. can't complain은 '불평할 것 없다, 만족한다'입니다.
+- If only I'd listened to her! | 그녀 말을 들었더라면!
+- We could have won the game. | 우리는 경기에서 이길 수도 있었다.
+- He took out a loan to buy a car. | 그는 차를 사려고 대출을 받았다.
+- It's easy to be wise in hindsight. | 지나고 나서 현명해지기는 쉽다.
+- I wish I'd taken more risks. | 더 많이 도전했더라면 좋았을 텐데.
+x If only I know the answer then. | If only I had known the answer then. | then이라는 과거에는 had + 과거분사를 씁니다.
+
+@b2-u2-l9
+# 성찰 문단의 순서
+주제문 → 당시 상황 → 결정 → 다른 선택의 가정 → 후회나 만족 → 배운 점입니다. 사건을 나열하는 일기와 달리 '그래서 무엇을 깨달았나'가 중심입니다.
+# 주제문 만들기
+어떤 결정인지와 그 의미가 함께 들어가야 합니다. deciding to + 동사를 주어로 쓰면 결정 자체를 주어로 삼을 수 있습니다. 단순히 '작년에 ~했다'는 사실만으로는 주제문이 되지 않습니다.
+# 가정의 시제
+과거 사실의 반대는 If I hadn't + 과거분사입니다. didn't를 쓰면 지금의 일에 대한 가정이 되어 버립니다. 결과가 과거면 would have + 과거분사, 지금까지 이어지면 would + 동사원형도 가능합니다.
+# 균형 잡힌 마음 쓰기
+I should have ~로 아쉬운 점 하나, However, I don't regret ~로 만족스러운 점을 쓰면 진솔합니다. regret 뒤에는 -ing나 명사입니다.
+# 마무리
+All in all(모든 것을 고려하면), This experience taught me that ~(이 경험으로 ~을 배웠다)으로 끝내세요.
+- Looking back, leaving my first job was a brave choice. | 돌아보면 첫 직장을 떠난 것은 용감한 선택이었다.
+- If I hadn't left, I would have been unhappy. | 떠나지 않았다면 불행했을 것이다.
+- I should have asked for advice first. | 먼저 조언을 구했어야 했다.
+- However, I don't regret taking the risk. | 하지만 위험을 감수한 것을 후회하지 않는다.
+- This experience taught me to trust myself. | 이 경험은 나 자신을 믿는 법을 가르쳐 주었다.
+x I regret to leave my job. (이미 떠남) | I regret leaving my job. | 지난 일의 후회는 regret + -ing입니다.
+
+@b2-u3-l4
+# 뉴스의 거리 두기
+기자는 확인되지 않은 일을 사실처럼 말하지 않습니다. is reported to, is believed to, is said to(~라고 보도된다/여겨진다/전해진다)를 쓰면 '내가 본 것이 아니라 그렇게 알려졌다'는 뜻이 됩니다.
+# to 뒤의 시간
+지금의 일은 to + 동사원형, 이미 일어난 일은 to have + 과거분사, 당한 일은 to have been + 과거분사입니다. be believed to have left는 '떠난 것으로 여겨진다'입니다.
+# 출처와 소문
+According to + 사람/기관은 출처를 밝히는 말로 뒤에 think나 say를 쓰지 않습니다. allegedly는 '(확인되지 않았지만) ~했다고 한다', reportedly는 '보도에 따르면'입니다. 누군가의 잘못에 관해서는 allegedly가 필요합니다.
+# 앞으로의 일
+is expected to + 동사(~할 것으로 예상된다), will be + 과거분사(~될 것이다)로 다음 일정을 말하며 끝냅니다.
+# 전달 말투
+한 문장을 두세 덩어리로 끊고, 덩어리마다 핵심어 하나를 강하게 읽습니다. 감정을 넣지 않고 고르게 말하세요.
+- The driver is believed to have fallen asleep. | 운전자는 졸았던 것으로 보입니다.
+- According to police, no one was hurt. | 경찰에 따르면 다친 사람은 없습니다.
+- He allegedly took the money. | 그가 돈을 가져갔다고 합니다. | 확인되지 않은 혐의
+- The road is expected to reopen tomorrow. | 도로는 내일 다시 열릴 예정입니다.
+- The car is reported to have been found. | 그 차는 발견된 것으로 보도되었습니다.
+x According to the police say, it was an accident. | According to the police, it was an accident. | according to 뒤에는 명사만 옵니다.
+x He is said to left. | He is said to have left. | 이미 일어난 일은 to have + 과거분사입니다.
+
+@b2-u3-l7
+# 과학 기사의 조심스러운 말
+is estimated to(추정된다), is thought to(생각된다), is known to(알려져 있다), is said to have(~했다고 전해진다)는 확실한 정도가 다릅니다. known은 확인된 사실, estimated는 대략의 숫자, said는 이야기로 전해지는 것입니다.
+# 왜 이렇게 썼는지 묻는 문제
+'작가가 왜 이 표현을 썼나'를 물으면 문장의 내용보다 확신의 정도를 답해야 합니다. 뒤에 Although some details ~ 같은 설명이 있으면 이유가 직접 나와 있는 것입니다.
+# 숫자와 비율
+around 500 million(약 5억), two-thirds of them(그중 3분의 2), roughly as many as(대략 ~만큼)를 정확히 읽으세요. two-thirds 뒤의 them이 무엇인지 앞 문장에서 확인합니다. A rather than B는 'B가 아니라 A'입니다.
+# 뜻을 풀어 주는 문장
+어려운 단어 뒤의 줄표나 콤마에 설명이 있습니다. invertebrate — an animal without a backbone처럼요. 모르는 단어를 만나면 바로 뒤를 보세요.
+# 어휘
+neuron(신경 세포), shell(껍데기), shelter(은신처), squeeze through(비집고 지나가다), drainpipe(배수관), handle(다루다), considered(~로 여겨지는)를 알아 두세요.
+- The tree is estimated to be 500 years old. | 그 나무는 500살로 추정된다.
+- Dogs are known to dream. | 개는 꿈을 꾸는 것으로 알려져 있다.
+- He is said to have lived here alone. | 그는 여기서 혼자 살았다고 전해진다.
+- About a third of them are blue. | 그중 약 3분의 1이 파란색이다.
+- The plants need to be watered daily. | 그 식물들은 매일 물을 줘야 한다.
+x It is estimated to having 100 rooms. | It is estimated to have 100 rooms. | to 뒤에는 동사원형이 옵니다.
+
+@b2-u3-l8
+# 라디오 뉴스의 순서
+무슨 일이 어디서 → 원인 추정 → 피해 → 당국의 말 → 앞으로의 상황입니다. 첫 문장에 가장 중요한 정보가 있으니 첫 문장을 놓치지 마세요.
+# 확인된 사실과 추정
+broke out(발생했다), was closed는 사실이고 is thought to have, are reported to have been은 추정이나 보도입니다. 원인은 아직 모르는 경우가 많아 thought가 자주 붙습니다.
+# 길게 이어지는 소리
+to have been은 [투어빈]처럼 뭉쳐 들립니다. 그 뒤의 과거분사(evacuated, injured, damaged)만 또렷합니다. reported to have been evacuated 전체를 '대피한 것으로 보도됐다'로 한 번에 이해하세요.
+# 뉴스 어휘
+evacuate(대피시키다), spokesperson(대변인), seriously hurt(심하게 다친), inspect(점검하다)를 알아 두세요. evacuated from은 '~에서 대피한'입니다.
+# have + 물건 + 과거분사
+had the roof repaired는 '(남을 시켜) 지붕을 수리했다'입니다. 직접 한 것이 아닙니다. 말을 전하는 문장에서는 had가 하나 더 붙어 had had가 되기도 합니다.
+- A storm hit the coast this morning. | 오늘 아침 폭풍이 해안을 덮쳤다.
+- Ten houses are reported to have been damaged. | 집 열 채가 피해를 본 것으로 보도됐다.
+- The cause is thought to be a gas leak. | 원인은 가스 누출로 여겨진다.
+- She had her car checked last week. | 그녀는 지난주에 차를 점검받았다.
+- Schools are expected to open on Monday. | 학교는 월요일에 문을 열 예정이다.
+x I had repaired my phone at the shop. (맡겨서) | I had my phone repaired at the shop. | 남에게 맡긴 일은 have + 물건 + 과거분사입니다.
+
+@b2-u3-l9
+# 뒤집힌 피라미드
+기사는 중요한 것부터 씁니다. 헤드라인 → 첫 문장(누가, 무엇을, 언제, 어디서) → 세부 사항 → 인용 → 앞으로의 전망 순서입니다. 이야기처럼 결말을 아껴 두지 않습니다.
+# 확인되지 않은 원인
+원인을 모르면 The cause is unknown 또는 is believed to have been + 과거분사로 씁니다. I think나 I guess처럼 기자의 생각을 넣거나, 사실로 단정하면 안 됩니다.
+# 두 구조를 섞지 않기
+It is said that + 문장(주어 + 동사) 또는 주어 + is said to + 동사, 둘 중 하나입니다. It is said로 시작했으면 that 뒤에 완전한 문장이 와야 합니다.
+# 인용 넣기
+According to + 이름/직책, 또는 "~," said + 이름으로 씁니다. 연습 기사이므로 실제 인물 대신 a resident(주민), a police spokesperson처럼 쓰세요.
+# 헤드라인
+be동사와 관사를 빼고 현재시제나 과거분사로 짧게 씁니다. 본문에서는 완전한 문장으로 돌아옵니다.
+- Hundreds without power after storm | 폭풍 뒤 수백 명 정전 | 헤드라인
+- A small bridge was damaged on Sunday night. | 일요일 밤 작은 다리가 파손되었다.
+- It is believed that heavy rain was the cause. | 폭우가 원인인 것으로 여겨진다.
+- "It was very loud," said one resident. | "소리가 아주 컸어요." 한 주민이 말했다.
+- Repairs are expected to take two weeks. | 수리에 2주가 걸릴 것으로 예상된다.
+x It is believed the man to be safe. | The man is believed to be safe. | It is believed 뒤에는 that 문장이 와야 합니다.
+
+@b2-u4-l4
+# 두 관점을 나란히
+Some people ~, whereas others ~는 '어떤 사람은 ~한 반면 다른 사람은 ~'입니다. whereas는 문장 안에서 두 절을 잇는 접속사로, 앞에 쉼표를 찍습니다. 비교하는 항목(소음, 일자리, 교통)을 맞추면 설득력이 있습니다.
+# 이유 더하기
+First, Furthermore, In addition, What's more로 근거를 더합니다. Furthermore는 꽤 격식 있는 말이라 토론에 어울립니다. 같은 방향의 내용일 때만 쓰세요.
+# 단점 인정하기
+Although + 문장, Despite + 명사/-ing입니다. despite 뒤에 바로 문장을 쓰지 않습니다. 필요하면 despite the fact that ~으로 씁니다.
+# 결론으로 이끌기
+내 상황을 먼저 말하고 Therefore, I'd ~로 결론을 냅니다. at least for now(적어도 지금은)를 붙이면 여지를 남길 수 있습니다.
+# 억양
+첫 관점은 올려서 끝내고, whereas를 살짝 강조한 뒤 두 번째 관점에서 내려 끝냅니다. 대조되는 단어 두 개에 가장 큰 강세를 주세요.
+- Some students like group work, whereas others hate it. | 조별 활동을 좋아하는 학생도 있지만 싫어하는 학생도 있어요.
+- Furthermore, it costs less. | 게다가 비용도 덜 들어요.
+- Although it's small, it's very comfortable. | 작지만 아주 편안해요.
+- Despite the noise, I sleep well. | 소음에도 불구하고 잠은 잘 자요.
+- Therefore, I'd choose the train. | 그래서 저는 기차를 고르겠어요.
+x Despite it was cold, we went out. | Although it was cold, we went out. | 문장 앞에는 although를 씁니다.
+
+@b2-u4-l7
+# 연결어는 표지판
+칼럼에서 연결어는 다음에 올 내용을 미리 알려 줍니다. Furthermore, Moreover는 같은 편의 근거 추가, Despite, However, Nevertheless는 방향 바꾸기, As a result는 결과입니다. 연결어에 표시만 해도 글의 지도가 생깁니다.
+# 문단마다 누구의 말인가
+Supporters point out(지지자들은 지적한다), some managers argue(일부 관리자는 주장한다)를 보고 찬성 쪽인지 반대 쪽인지 정하세요. 글쓴이의 생각은 대개 마지막 문단에 있습니다.
+# Despite these advantages
+앞 문단의 내용을 these advantages로 묶고 반대쪽으로 넘어가는 문장입니다. 문단 첫 문장이 하는 일을 묻는 문제에 자주 나옵니다.
+# whereas로 견주기
+Some ~, whereas others ~는 서로 다른 두 집단의 상황을 비교합니다. 원인과 결과가 아니라는 점에 주의하세요.
+# 어휘
+overnight(하룻밤 사이에, 갑자기), unconvinced(납득하지 못한), colleague(동료), corridor(복도), switch off(일에서 벗어나 쉬다), compromise(절충안), hybrid(섞인 방식의), it seems unlikely that(~할 것 같지 않다)을 알아 두세요.
+- Despite these problems, the plan went ahead. | 이런 문제에도 불구하고 계획은 진행되었다.
+- Moreover, it is good for your health. | 더욱이 건강에도 좋다.
+- He was tired. Nevertheless, he kept going. | 그는 지쳤다. 그럼에도 계속 갔다.
+- It seems unlikely that prices will fall. | 가격이 내려갈 것 같지 않다.
+- Critics point out that it is expensive. | 비판하는 사람들은 그것이 비싸다고 지적한다.
+x Nevertheless it was raining, we played. | Although it was raining, we played. | nevertheless는 접속사가 아니라 부사입니다.
+
+@b2-u4-l8
+# 강의 첫 문장
+Today we're going to look at ~ 뒤에 강의의 주제가 나옵니다. why나 how로 시작하는 절이 오면 이유나 방법을 설명하겠다는 뜻이니 그 답을 찾으며 들으세요.
+# 용어와 원인
+This is known as ~(이것을 ~라고 부른다)는 새 용어를 소개합니다. be due to + 명사는 '~ 때문이다'이고 largely는 '주로'입니다. 이어지는 which 절에서 원리를 설명합니다.
+# 흐름을 알리는 말
+Furthermore는 두 번째 원인, As a result는 결과나 대응, Whereas는 비교, in order to는 목적입니다. 노트에 원인 1, 원인 2, 결과, 비교로 칸을 나누면 정리하기 쉽습니다.
+# 과학 단어
+absorb(흡수하다), release(내보내다), concrete(콘크리트), asphalt(아스팔트), reflect(반사하다), shady(그늘진), urban(도시의)을 알아 두세요. absorb와 release는 반대말입니다.
+# 해결책 말하기
+could + 동사 + in order to + 목적, As a result, ~ would로 말하면 방법, 목적, 효과가 한 번에 전달됩니다. in order to 뒤에는 동사원형이 옵니다.
+- Today we're going to look at how bees live. | 오늘은 벌이 어떻게 사는지 살펴보겠습니다.
+- The delay is largely due to the weather. | 지연은 주로 날씨 때문입니다.
+- This is known as jet lag. | 이것을 시차증이라고 부릅니다.
+- They planted trees in order to create shade. | 그늘을 만들기 위해 나무를 심었다.
+- As a result, the river is cleaner. | 그 결과 강이 더 깨끗해졌다.
+x It is due to it rained. | It is due to the rain. | due to 뒤에는 명사가 옵니다.
+
+@b2-u4-l9
+# 찬반 에세이의 구조
+서론(주제와 논쟁이 있음을 알림) → 한쪽 근거 → 반대쪽 근거 → 결론(내 의견)입니다. 서론에서 바로 내 의견을 강하게 말하지 않고 양쪽을 공평하게 보여 줍니다.
+# 문단을 여는 말
+첫 문단은 On the one hand, 반대 문단은 On the other hand로 엽니다. 같은 문단 안에서 근거를 더할 때는 Furthermore, In addition, 결과는 As a result입니다. 방향이 바뀌는지 같은지에 따라 고르세요.
+# 전치사구 뒤의 -ing
+in addition to, despite, instead of, because of 뒤에는 명사나 -ing가 옵니다. in addition to의 to는 전치사라 동사원형을 쓰면 안 됩니다.
+# 근거를 깊게
+주장 하나에 이유와 예를 붙입니다. 예를 들어 '연락할 수 있다'에서 멈추지 말고 '언제, 누구에게 도움이 되는지'까지 쓰세요.
+# 결론
+Therefore나 In conclusion으로 시작해 조건이 있는 의견(should ~, but only if ~)을 내면 균형이 있습니다.
+- On the one hand, phones help children stay in touch. | 한편으로 휴대폰은 아이들이 연락하는 데 도움이 된다.
+- In addition to saving time, it saves money. | 시간을 아낄 뿐 아니라 돈도 아낀다.
+- On the other hand, there are several risks. | 반면에 여러 위험이 있다.
+- As a result, some students sleep less. | 그 결과 일부 학생은 잠을 덜 잔다.
+- Therefore, clear rules are necessary. | 따라서 분명한 규칙이 필요하다.
+x Despite of the cost, it is popular. | Despite the cost, it is popular. | despite 뒤에는 of를 쓰지 않습니다. in spite of는 가능합니다.
+
+@b2-u5-l4
+# 미래의 한 장면: will be -ing
+In ten years, people will be -ing는 그때 한창 벌어지고 있을 모습입니다. 마치 미래에 가서 사진을 찍는 느낌으로 씁니다. 생활 모습이나 하루 일과를 묘사할 때 알맞습니다.
+# 그때까지 끝난 일: will have + 과거분사
+By 2045, ~ will have disappeared는 그 시점 전에 이미 완료된 변화입니다. by(~까지)가 신호입니다. What will have changed?라는 질문에는 같은 형태로 답하세요.
+# 곧 일어날 일
+be about to + 동사는 '막 ~하려는 참이다', be due to + 동사는 '~할 예정이다(일정이 정해짐)'입니다. due to 뒤에 명사가 오면 '~ 때문에'라는 다른 뜻이 됩니다.
+# 확신 조절하기
+will definitely > will probably > may/might > I doubt that ~ 순으로 약해집니다. probably는 will 뒤, won't 앞(probably won't)에 둡니다. I doubt that은 '~일 것 같지 않다'입니다.
+# 억양
+시간 표현 뒤에서 한 번 올리고 쉬세요. will be는 약하게, -ing 동사를 강하게 말합니다.
+- In 2050, we'll be growing food on rooftops. | 2050년에는 옥상에서 식량을 기르고 있을 거예요.
+- By then, paper money will have disappeared. | 그때쯤이면 종이돈은 사라졌을 거예요.
+- The new library is due to open in May. | 새 도서관은 5월에 문을 열 예정이에요.
+- I'm about to leave. | 막 나가려던 참이에요.
+- I doubt that robots will replace teachers. | 로봇이 선생님을 대신할 것 같지는 않아요.
+x By 2040, cars will be disappeared. | By 2040, cars will have disappeared. | disappear는 수동태로 쓰지 않으며, 완료는 will have로 나타냅니다.
+
+@b2-u5-l7
+# 통계와 예측 나누기
+According to ~ estimates, published in은 실제 자료이고, Many experts believe, Architects predict, Critics warn은 사람들의 예측이나 의견입니다. 숫자가 두 개 나오면 어느 해의 숫자인지 짝을 지으세요.
+# 미래완료 읽기
+by 2050, ~ will have + 과거분사는 그 해가 되기 전에 끝나 있을 변화입니다. will have been turned into는 '~로 바뀌어 있을 것이다'라는 수동태입니다.
+# 미래진행형 읽기
+will be -ing는 그때의 평소 모습입니다. may be -ing가 되면 확신이 약해집니다. 사실 확인 문제에서 will과 may의 차이가 답을 가르기도 합니다.
+# 예정과 직전
+are due to come into force는 '시행될 예정이다', be about to는 '막 ~하려 하다'입니다. come into force는 법이나 규칙이 효력을 갖는 것입니다.
+# 비판 찾기
+However, not everyone is optimistic(낙관적인) 뒤에 우려가 나옵니다. surveillance(감시), privacy(사생활), restrict(제한하다), diesel(경유), energy-efficient(에너지 효율이 좋은), solar panel(태양광판), humanity(인류)를 알아 두세요.
+- The population is expected to rise to ten million. | 인구는 천만 명까지 늘 것으로 예상된다.
+- By 2030, the line will have been finished. | 2030년까지 그 노선은 완공되어 있을 것이다.
+- The new law is due to come into force in June. | 새 법은 6월에 시행될 예정이다.
+- Critics warn that costs will rise. | 비판하는 사람들은 비용이 오를 것이라고 경고한다.
+- Our future is shaped by small choices. | 우리의 미래는 작은 선택들로 만들어진다.
+x The rate rose at 60%. | The rate rose to 60%. | 도달한 수치는 to로 나타냅니다.
+
+@b2-u5-l8
+# 강연 속 상상으로 들어가기
+Imagine it's the year ~로 시작하면 그 뒤의 will be -ing는 그때의 평소 모습입니다. A rather than B는 'B가 아니라 A'이므로 A 쪽이 강연자의 예측입니다.
+# 진행과 완료 구별하기
+will be와 will have been은 비슷하게 들립니다. be 뒤에 -ing가 오면 진행 중, have 뒤에 과거분사가 오면 이미 끝난 일입니다. will have는 [윌러브], they'll have는 [델러브]로 줄어듭니다.
+# By the time
+By the time + 현재시제, will have + 과거분사는 '~할 때쯤이면 이미 ~했을 것이다'입니다. by the time 뒤에는 미래의 일이라도 will을 쓰지 않습니다.
+# 강연자의 진짜 입장
+I'm not saying that ~은 오해를 막는 말입니다. 그 내용은 강연자의 주장이 아닙니다. 실제 주장은 바로 다음 문장에 나옵니다. just as they always have는 '늘 그래 왔듯이'입니다.
+# 단어
+automate(자동화하다), routine task(반복 업무), emerge(생겨나다), get it right(제대로 하다), wear(착용하다)를 알아 두세요. be about to는 곧 일어날 일입니다.
+- Imagine it's the year 2060. | 2060년이라고 상상해 보세요.
+- We'll be talking to machines every day. | 우리는 매일 기계와 이야기하고 있을 것이다.
+- By the time you wake up, I'll have left. | 네가 깰 때쯤이면 나는 떠났을 거야.
+- I'm not saying that it will be easy. | 쉬울 거라는 말이 아닙니다.
+- New problems will emerge. | 새로운 문제들이 생겨날 것이다.
+x By the time you will arrive, we'll have eaten. | By the time you arrive, we'll have eaten. | by the time 뒤에는 현재시제를 씁니다.
+
+@b2-u5-l9
+# 예측 보고서의 순서
+제목 → 현재 상황 → 예측 두세 가지 → 위험 요소 → 결론입니다. 교통, 일, 교육 중 하나만 골라 깊이 쓰는 것이 좋습니다.
+# 보고서의 말투
+I'm sure, crazy, a lot of stuff 같은 말하기 표현 대신 is likely to, is expected to, may well을 씁니다. 근거 없는 단정(Everyone will ~)보다 조절된 표현이 보고서답습니다.
+# likely to have been
+이미 끝나 있을 변화를 조심스럽게 예측하려면 be likely to have + 과거분사, 수동이면 be likely to have been + 과거분사입니다. By + 연도와 잘 어울립니다.
+# by the time의 시제
+by the time, when, before, until이 이끄는 절에는 will을 쓰지 않습니다. 미래의 일도 현재시제로 쓰고, will은 주절에만 둡니다.
+# 위험과 결론
+However, there are risks. If ~, ~ could로 위험을 하나 쓰고, Overall 뒤에 전망과 제안을 한 문장씩 쓰세요. 현재 상황 부분은 현재시제나 현재완료로 씁니다.
+- At present, most students learn in classrooms. | 현재 대부분의 학생은 교실에서 배운다.
+- Online classes are likely to become more common. | 온라인 수업은 더 흔해질 것 같다.
+- By 2040, many textbooks will have been replaced. | 2040년까지 많은 교과서가 대체되어 있을 것이다.
+- However, some students could be left behind. | 하지만 일부 학생이 뒤처질 수 있다.
+- Overall, the outlook is positive. | 전반적으로 전망은 긍정적이다.
+x When the new line will open, traffic will fall. | When the new line opens, traffic will fall. | 시간 부사절에는 현재시제를 씁니다.
+
+@b2-u6-l4
+# 토론에서 입장 밝히기
+motion은 토론의 '안건'입니다. argue for the motion은 찬성, argue against the motion은 반대입니다. 안건이 부정적인 내용이면 반대하는 쪽이 오히려 그 대상을 옹호하게 되니 내가 어느 쪽인지 분명히 하세요.
+# 양보하고 뒤집기
+Admittedly(인정하건대), Granted(그건 맞습니다만), I see your point로 상대의 말을 조금 인정한 뒤 but이나 However로 내 주장을 합니다. 인정은 짧게, 반박은 길게 말하세요.
+# 부드러운 반대
+I'm not convinced that ~(~라고 납득되지는 않습니다)는 You're wrong보다 훨씬 정중합니다. main cause(주된 원인)를 의심하는 것도 좋은 전략입니다.
+# 답을 바라지 않는 질문
+수사 의문문은 답이 뻔한 질문으로 주장을 강하게 합니다. 끝을 내려 읽으면 질문이 아니라 주장으로 들립니다.
+# 마지막 발언
+To sum up으로 핵심 두 가지를 되풀이하고 For these reasons, I urge you to ~로 끝냅니다. do more good than harm(해보다 득이 많다)을 활용하세요. 양보 부분은 내렸다 올리는 억양으로 아직 할 말이 남았음을 알립니다.
+- Admittedly, it isn't cheap, but it lasts for years. | 싸지 않은 건 인정하지만 오래 씁니다.
+- I'm not convinced that this will work. | 이게 효과가 있을지 납득이 안 됩니다.
+- Granted, it takes time. However, it's worth it. | 시간이 걸리는 건 맞아요. 하지만 그만한 가치가 있어요.
+- Who doesn't want cleaner streets? | 깨끗한 거리를 원하지 않는 사람이 있을까요?
+- For these reasons, I urge you to support the plan. | 이런 이유로 계획을 지지해 주시길 촉구합니다.
+x I urge you vote for us. | I urge you to vote for us. | urge + 사람 + to + 동사입니다.
+
+@b2-u6-l7
+# 양쪽의 주장 정리하기
+Those who want to ~ argue는 폐지 찬성 쪽, Supporters of ~는 유지 쪽입니다. 표에 주장, 근거, 예시를 나누어 적으세요. 마지막 문단은 두 의견을 합친 해결책일 가능성이 큽니다.
+# Granted와 Even so
+Granted 뒤는 상대 의견을 인정하는 부분, Even so(그렇다 해도) 뒤가 진짜 주장입니다. 무엇을 concede(인정)했는지 묻는 문제는 Granted 뒤를 보세요.
+# Isn't it time ~?
+Isn't it time (that) + 과거형은 '이제 ~할 때가 되지 않았나?'입니다. 모양은 질문이지만 '지금 당장 그렇게 해야 한다'는 주장이고, 과거형이지만 과거 이야기가 아닙니다.
+# 콤마 사이의 they ask
+Isn't it time, they ask, that ~에서 they ask는 누구의 질문인지 알려 주는 끼어든 말입니다. 빼고 읽으면 문장이 쉬워집니다. yet receive에서 yet은 '그런데도'입니다.
+# 어휘
+abolish(폐지하다), controversial(논란이 많은), a narrow range of(좁은 범위의), memorise(암기하다), coursework(수행 과제), continuous assessment(지속적인 평가), tutor(과외 교사)를 알아 두세요.
+- Granted, the plan is expensive. Even so, we need it. | 계획이 비싼 건 맞다. 그래도 필요하다.
+- Isn't it time that we changed the rules? | 이제 규칙을 바꿀 때가 되지 않았나?
+- It is a controversial issue. | 그것은 논란이 많은 문제다.
+- He worked hard, yet he failed. | 그는 열심히 했지만 실패했다.
+- Critics argue that the test is unfair. | 비판하는 사람들은 그 시험이 불공평하다고 주장한다.
+x It's time that we change the system. | It's time that we changed the system. | it's time (that) 뒤에는 과거형을 씁니다.
+
+@b2-u6-l8
+# 안건과 입장 듣기
+사회자의 The motion is: 뒤가 토론 안건입니다. 첫 발언자가 그것에 찬성하는지 반대하는지를 정한 뒤 다음 발언자는 반대편이라고 예상하며 들으세요.
+# 인정 뒤의 But
+Admittedly로 시작하면 상대편에 유리한 사실이 먼저 나옵니다. 이것만 듣고 입장을 판단하지 마세요. But is that ~? 이후가 그 사람의 진짜 생각입니다.
+# 질문 모양의 주장
+Isn't it ~?의 끝이 내려가면 대답을 바라는 질문이 아니라 동의를 이끌어 내는 주장입니다. Isn't it time we + 과거형은 '이제 ~해야 한다'입니다.
+# 대조 강세
+It's not A that ~, it's B는 'A가 아니라 B가 문제다'입니다. A와 B가 유난히 크게 들립니다. 강하게 들리는 두 단어를 비교하면 말하는 사람이 무엇을 탓하는지 알 수 있습니다.
+# 어휘
+endangered species(멸종 위기종), cage(우리), protect(보호하다), conservation(보존), natural habitat(자연 서식지), run은 여기서 '운영하다'입니다. Without + 명사, ~ would는 '~이 없다면 ~할 것이다'입니다.
+- Admittedly, it helps some people. But is it fair? | 어떤 사람에게 도움이 되는 건 인정합니다. 하지만 공정한가요?
+- Without the bus, many people couldn't get to work. | 버스가 없다면 많은 사람이 출근할 수 없을 것이다.
+- It's not the price that worries me, it's the quality. | 걱정되는 건 가격이 아니라 품질이다.
+- The café is run by students. | 그 카페는 학생들이 운영한다.
+- Isn't it time we asked the public? | 이제 시민에게 물을 때가 아닌가요?
+x It's not the food is the problem. | It's not the food that is the problem. | 강조 구문에는 that이 필요합니다.
+
+@b2-u6-l9
+# 반박문의 흐름
+상대 주장 요약 → 일부 인정 → 반박 1 → 반박 2 → 수사 의문문 → 결론입니다. 상대의 말을 정확히 요약해야 반박이 공정해 보입니다.
+# 정중하게 시작하기
+While/Although the writer makes ~, I believe ~는 존중과 반대를 한 문장에 담습니다. This is nonsense처럼 사람이나 글 전체를 깎아내리면 설득력을 잃습니다. valid point는 '일리 있는 지적', flawed는 '결함이 있는'입니다.
+# 내용으로 반박하기
+상대의 근거가 (1) 사실이 아니거나 (2) 일부에만 맞거나 (3) 다른 해결책이 있다는 점을 보이세요. '숙제가 너무 많다'면 '없애기'보다 '줄이기'가 답일 수 있다는 식입니다.
+# What's the point of -ing
+'~하는 것이 무슨 소용인가'라는 수사 의문문입니다. of 뒤이므로 -ing가 와야 합니다. There's no point in -ing(~해도 소용없다)도 함께 익혀 두세요. 수사 의문문은 한 글에 한 번이면 충분합니다.
+# 결론
+For these reasons, rather than -ing, we should ~로 대안을 내며 끝내세요.
+- While I understand the concern, I disagree with the solution. | 우려는 이해하지만 해결책에는 동의하지 않는다.
+- Admittedly, some children are very tired. | 일부 아이들이 매우 피곤한 것은 사실이다.
+- However, a little practice can build good habits. | 하지만 약간의 연습은 좋은 습관을 만들 수 있다.
+- What's the point of having rules nobody follows? | 아무도 지키지 않는 규칙이 무슨 소용인가?
+- Rather than banning it, we should improve it. | 금지하기보다 개선해야 한다.
+x There's no point to argue. | There's no point in arguing. | no point in 뒤에는 -ing가 옵니다.
+
+@b2-u7-l4
+# 개요를 말로 설명하기
+주제 → 논지문 → 문단별 주제문 → 근거 → 결론 계획 순으로 말합니다. 선생님의 질문이 어느 부분을 묻는지 파악하고 그 부분만 답하세요.
+# 논지문 말하기
+This essay will argue that + 완전한 문장입니다. 주제만 말하는 about ~은 논지문이 아닙니다. '무엇이 어떠해야 한다'는 주장과 이유가 드러나야 합니다.
+# 주제문 말하기
+Firstly, + 주장 한 가지 + , which would ~(그것은 ~할 것이다)로 결과까지 이으면 문단의 방향이 보입니다. 아직 일어나지 않은 정책의 효과는 would로 말합니다.
+# 근거 소개하기
+I'll use research on ~(~에 관한 연구를 쓰겠다), I'll look for surveys of ~(~에 대한 설문을 찾겠다), For example을 씁니다. 아직 찾지 않은 자료를 있는 것처럼 말하지 마세요.
+# 결론 계획
+restate(다른 말로 다시 말하다), in different words, finish with a prediction / a question / a recommendation으로 설명합니다. 핵심 명사에 강세를 두고 will argue that은 빠르게 이어 말하세요.
+- My essay will argue that museums should be free. | 제 에세이는 박물관이 무료여야 한다고 주장할 거예요.
+- Firstly, it would attract more visitors, which would help local shops. | 첫째, 방문객이 늘어 동네 가게에 도움이 될 거예요.
+- I'll use a survey of students as evidence. | 학생 설문을 근거로 쓸 거예요.
+- I'll restate my main point in different words. | 핵심 내용을 다른 말로 다시 쓸 거예요.
+- I'll finish with a question for the reader. | 독자에게 던지는 질문으로 끝낼 거예요.
+x My essay will argue about schools should change. | My essay will argue that schools should change. | 주장 내용은 that + 문장으로 씁니다.
+
+@b2-u7-l7
+# 에세이의 부품 찾기
+hook은 관심을 끄는 첫 문장, thesis statement(논지문)는 서론 끝의 주장, topic sentence(주제문)는 본론 문단의 첫 문장입니다. 위치만 알아도 문제의 절반은 풀립니다.
+# 논지문 알아보기
+This essay will argue that이 가장 흔한 신호입니다. 배경을 소개하는 문장이나 장면 묘사와 헷갈리지 마세요. despite some disadvantages처럼 반대 의견을 의식한 말이 들어가기도 합니다.
+# This와 These가 가리키는 것
+this pollution, these difficulties처럼 this/these + 명사는 바로 앞의 내용을 묶어 부르는 말입니다. 가리키는 대상을 물으면 앞 문장 전체를 읽고 요약하세요.
+# 예시의 역할
+for example이 있는 문장은 앞의 주장을 뒷받침합니다. '왜 이 도시를 언급했나'는 바로 앞 주장과 연결해 답합니다. Admittedly로 시작하는 문단은 반대 의견을 인정하는 자리입니다.
+# 결론과 어휘
+outweigh(~보다 더 크다)는 장단점을 비교하는 핵심 동사입니다. 마지막 문장이 질문이면 답을 바라는 것이 아니라 생각할 거리를 남기는 것입니다. asthma(천식), pedestrianised(보행자 전용이 된), resident(주민), after all(결국)도 알아 두세요.
+- The benefits outweigh the costs. | 이점이 비용보다 크다.
+- The most obvious problem is the price. | 가장 분명한 문제는 가격이다.
+- These changes, however, take time. | 하지만 이런 변화에는 시간이 걸린다.
+- Pollution is linked to health problems. | 오염은 건강 문제와 관련이 있다.
+- In recent years, the idea has become popular. | 최근 몇 년 사이 그 생각이 인기를 얻었다.
+x The advantages are outweigh the disadvantages. | The advantages outweigh the disadvantages. | outweigh는 동사이므로 are가 필요 없습니다.
+
+@b2-u7-l8
+# 조언의 말투 듣기
+should(~해야 한다), Try not to(~하지 않도록 하세요), Remember, never, 명령문이 조언의 신호입니다. 하라는 것인지 하지 말라는 것인지부터 가려 들으세요. not to의 not이 약하게 들려 반대로 이해하기 쉽습니다.
+# 위치에 관한 말
+at the end of, at the beginning of, at the top을 구별하세요. A, not B의 형태에서는 A가 맞는 위치입니다. introduction(서론), body paragraph(본론 문단), conclusion(결론)이 기준이 됩니다.
+# this + 요약 명사
+같은 명사를 되풀이하는 대신 앞 내용을 this problem, this trend, this approach로 묶는 기술입니다. 글이 매끄럽게 이어지는데, 이런 연결을 cohesion(응집성)이라고 합니다.
+# 결론의 규칙
+introduce는 여기서 '새로 꺼내다'입니다. 결론은 정리하는 자리라 처음 나오는 근거를 넣지 않습니다.
+# 소리 내어 점검하기
+aloud는 '소리 내어', full stop은 영국 영어로 '마침표'(미국은 period), pause는 '잠시 멈추다'입니다. 숨이 차는 문장은 너무 긴 문장이라는 뜻입니다. thesis statement의 th는 혀끝을 이 사이에 두고 발음합니다.
+- Every paragraph should have one main idea. | 문단마다 중심 생각이 하나 있어야 한다.
+- Try not to use the same word twice. | 같은 단어를 두 번 쓰지 않도록 하세요.
+- Prices are rising. This trend worries many people. | 물가가 오르고 있다. 이 추세는 많은 사람을 걱정시킨다.
+- Put your name at the top, not at the bottom. | 이름은 아래가 아니라 위에 쓰세요.
+- Read it aloud before you hand it in. | 제출하기 전에 소리 내어 읽으세요.
+x Try to not repeat. (격식 있는 글) | Try not to repeat. | not은 to 앞에 두는 것이 표준입니다.
+
+@b2-u7-l9
+# 다섯 문단의 역할
+1문단: hook + 배경 + 논지문. 2~4문단: 이유 하나씩, 각각 주제문 + 설명 + 예. 5문단: 논지 재진술 + 마지막 생각. 13~16문장이면 문단마다 약 3문장입니다.
+# hook 쓰는 법
+독자에게 묻는 질문, 놀라운 사실, 짧은 장면이 좋습니다. In this essay I will ~은 hook이 아니고, 사전의 뜻을 옮기는 것도 지루합니다. 통계를 쓰려면 실제로 확인한 숫자만 쓰세요.
+# 문단 연결하기
+Firstly, Secondly, Another important reason is that ~, Finally로 문단을 엽니다. 앞 문단의 내용을 In addition to improving health, ~처럼 받아서 시작하면 더 매끄럽습니다.
+# 주장과 근거 사이
+주장 뒤에 because, 결과는 which means that ~, 예는 For instance로 이으세요. This shows that ~으로 예가 주장과 어떻게 연결되는지 밝혀 줍니다.
+# 결론의 함정
+In conclusion 뒤에 another advantage, also처럼 새 근거를 꺼내지 않습니다. 논지문을 다른 단어로 바꾸어 쓰고 제안이나 전망으로 끝내세요.
+- Have you ever fallen asleep in class? | 수업 시간에 잠든 적이 있는가? | hook
+- This essay will argue that students need more rest. | 이 글은 학생에게 휴식이 더 필요하다고 주장할 것이다.
+- Another important reason is safety. | 또 하나의 중요한 이유는 안전이다.
+- This shows that small changes can help. | 이것은 작은 변화가 도움이 될 수 있음을 보여 준다.
+- In conclusion, the benefits are clear. | 결론적으로 이점은 분명하다.
+x Another reason is because it is cheap. | Another reason is that it is cheap. | reason is 뒤에는 that을 쓰는 것이 바릅니다.
+
+@b2-u8-l4
+# 회의 시작과 진행
+Right, let's get started.로 열고 First, I'd like to look at ~로 안건을 소개합니다. Let's move on to ~(다음은 ~로 넘어갑시다), Any other questions?로 이어 갑니다.
+# 진행 상황 보고
+on track(계획대로), ahead of schedule(일정보다 빠른), behind schedule(일정보다 늦은), reach a milestone(중간 목표를 달성하다)을 씁니다. a few days behind schedule처럼 얼마나 늦는지를 앞에 붙입니다. 좋은 소식을 먼저 말하고 but으로 문제를 말하세요.
+# 업무용 구동사
+take on(고용하다, 맡다), call off(취소하다), put back(미루다), bring forward(앞당기다), draw up(작성하다), follow up with(후속 연락을 하다)입니다. 대명사는 가운데에 넣어 call it off, put it back이라고 합니다. put back과 bring forward는 반대말입니다.
+# 해결책 제안하기
+Let's ~, Why don't we ~?, I think we should ~로 말하고 이유나 날짜를 덧붙입니다. Let's not은 '~하지 말자'입니다. off sick은 '병가 중인'입니다.
+# 실행 항목 정리
+누가 + will + 할 일 + by + 기한으로 말합니다. everyone should prioritise ~(~을 우선하세요)로 전체에 부탁할 수 있습니다.
+- We're two weeks ahead of schedule. | 일정보다 2주 빨라요.
+- Can we bring the meeting forward to Monday? | 회의를 월요일로 앞당길 수 있을까요?
+- Let's put it back to next week. | 다음 주로 미룹시다.
+- Sora will draw up a plan by Thursday. | 소라가 목요일까지 계획을 작성할 거예요.
+- I'll follow up with them tomorrow. | 제가 내일 그쪽에 다시 연락할게요.
+x Let's call off it. | Let's call it off. | 대명사는 동사와 off 사이에 넣습니다.
+
+@b2-u8-l7
+# 업무 메일의 지도
+제목 → 한 줄 목적 → The good news(좋은 소식) → However(차질) → To deal with this(대책) → Overall(전체 전망) → Finally(일정 변경과 부탁) 순입니다. 문단 첫 단어로 내용을 예측하세요.
+# 수동태와 현재완료
+have been fixed, has been set up은 '이미 처리되었다'는 결과를 알립니다. 누가 했는지보다 끝났는지가 중요하기 때문입니다. were carried out by는 '~가 실시했다'입니다.
+# 날짜가 바뀔 때
+bring forward는 '앞당기다', put back이나 postpone은 '미루다'입니다. has been brought forward to Tuesday는 원래보다 이른 화요일입니다. may have to move처럼 아직 확정되지 않은 변경과 구별하세요.
+# 나에게 해당하는 요청
+Please로 시작하는 문장은 따로 표시합니다. by Monday evening은 그때까지라는 마감입니다. input은 '의견, 자료'입니다.
+# 어휘
+milestone(중간 목표), setback(차질), behind schedule(일정보다 늦은), freelance(자유 계약의), launch(출시하다), beta test(시험 운영), prioritise(우선하다), on track(계획대로)을 알아 두세요.
+- The error has already been fixed. | 오류는 이미 수정되었습니다.
+- The survey was carried out in May. | 설문은 5월에 실시되었다.
+- The deadline has been put back to Friday. | 마감이 금요일로 미뤄졌다.
+- We have taken on two new people. | 새 직원 두 명을 채용했다.
+- We are still on track to finish in June. | 여전히 6월에 끝낼 수 있을 것으로 보인다.
+x The meeting has brought forward. | The meeting has been brought forward. | 회의는 앞당겨지는 것이므로 수동태입니다.
+
+@b2-u8-l8
+# 전화 회의에서 자주 쓰는 말
+Can you all hear me?(다 들리세요?), You're on mute(음소거 상태예요), You broke up(소리가 끊겼어요), Could you repeat that?(다시 말해 주시겠어요?)을 익히세요. break up은 여기서 '헤어지다'가 아닙니다.
+# 문제와 결과
+Unfortunately 뒤가 문제, so 뒤가 그 영향입니다. 며칠 늦는지처럼 수를 함께 적으세요. supplier는 '공급업체', parts는 '부품', setback은 '차질'입니다.
+# 제안을 여는 말
+put forward a suggestion은 '제안을 내놓다'이고, 실제 제안은 다음의 Why don't we ~?에 있습니다. split A into B는 'A를 B로 나누다'입니다. 예고하는 문장과 실제 내용을 구별하세요.
+# 구동사 듣기
+draw up은 [드로업]처럼 이어지고, send it round는 '돌려 보내다'입니다. revised는 '수정된'으로 d가 약하게 들립니다. 구동사 가운데 끼어든 it은 앞의 명사입니다.
+# 다음 단계 요약하기
+Sure로 받고 '누가 무엇을 언제까지'를 두세 개 이어 말합니다. meet again on ~으로 다음 회의를 잡으며 끝냅니다.
+- Sorry, you're on mute. | 죄송한데 음소거되어 있어요.
+- Unfortunately, the printer has broken down. | 안타깝게도 프린터가 고장 났습니다.
+- Why don't we split the work into three parts? | 일을 세 부분으로 나누면 어떨까요?
+- Could you send round the notes? | 회의록을 돌려 주시겠어요?
+- You broke up for a second. | 잠깐 소리가 끊겼어요.
+x Why don't we to meet online? | Why don't we meet online? | why don't we 뒤에는 동사원형입니다.
+
+@b2-u8-l9
+# 회의 요약의 네 부분
+참석자와 날짜 → 논의한 내용 → 결정 사항 → 실행 항목(담당자와 기한)입니다. 말한 순서대로 다 적는 것이 아니라 읽는 사람이 알아야 할 것만 추립니다.
+# 수동태로 객관적으로
+The budget was discussed. It was agreed that ~. A new plan will be drawn up.처럼 씁니다. 누가 말했는지보다 결과가 중요하고, 윗사람에게 보내는 글에서는 We talked about stuff 같은 말투를 피합니다. 단, 실행 항목에는 담당자의 이름을 꼭 넣습니다.
+# 동사와 명사형 구별
+동사는 띄어 쓰고(follow up, set up, carry out), 명사나 형용사로 쓰면 붙이거나 하이픈을 넣습니다(a follow-up meeting, the set-up). 앞에 a나 the가 있고 뒤에 명사가 있으면 하이픈을 확인하세요.
+# 지연을 알리는 말
+slightly behind schedule(일정보다 조금 늦은), due to + 이유, The deadline has been moved to ~로 씁니다. 책임을 묻는 말투보다 대책을 함께 적습니다.
+# 실행 항목 쓰기
+Action points: 아래에 이름 + to + 동사 + by + 기한 형태로 짧게 씁니다.
+- The following people attended: Jin, Hana and Paul. | 참석자: 진, 하나, 폴.
+- The design was reviewed. | 디자인을 검토했다.
+- It was agreed that the launch will be delayed. | 출시를 미루기로 합의했다.
+- A follow-up meeting will be held on 3 May. | 후속 회의는 5월 3일에 열린다.
+- Jin to contact the client by Monday. | 진: 월요일까지 고객에게 연락. | 실행 항목 형식
+x We will setup a meeting. | We will set up a meeting. | 동사일 때는 띄어 씁니다.
+
+@b2-u9-l4
+# 과거가 지금에 준 영향
+If + had + 과거분사(과거의 가정), would + 동사원형 + now(지금의 결과)입니다. 두 시점이 섞여 있어 혼합 가정법이라고 합니다. If I had saved money, I would have a house now.처럼요.
+# 성격이 과거에 준 영향
+반대로 지금도 계속되는 성격이나 상태는 If + 과거형(weren't so ~), 그 때문에 과거에 달라졌을 일은 would have + 과거분사입니다. '지금도 그런가'를 기준으로 고르세요.
+# if 없는 조건
+as long as와 provided that(~하기만 하면), even if(설령 ~하더라도), otherwise(그렇지 않으면)로도 조건을 말합니다. even if는 결과가 바뀌지 않는다는 뜻입니다.
+# 도치: Had I
+격식 있는 자리에서는 if를 빼고 had를 앞으로 보냅니다. If I had known → Had I known. 부정은 Had I not known이며 Hadn't I로 줄이지 않습니다.
+# 억양
+if 부분은 올리고 결과는 내립니다. now에 강세를 주면 지금의 결과라는 점이 분명해집니다. speak up(의견을 말하다), hold back(막다), gap year(학업 중의 쉬는 해)도 알아 두세요.
+- If I had taken that job, I would live in Paris now. | 그 일을 택했다면 지금 파리에 살고 있을 거예요.
+- If I were taller, I would have become a model. | 키가 더 컸다면 모델이 됐을 거예요.
+- I'd move abroad as long as my family came too. | 가족이 함께 간다면 해외로 갈 거예요.
+- Even if it were free, I wouldn't use it. | 설령 공짜라도 쓰지 않을 거예요.
+- Had I known the truth, I would have left. | 사실을 알았다면 떠났을 것입니다. | 격식
+x If I had studied law, I would have been a lawyer now. | If I had studied law, I would be a lawyer now. | 지금의 결과는 would + 동사원형입니다.
+
+@b2-u9-l7
+# 표현의 유래에서 뜻으로
+첫 문단은 표현이 어디서 왔는지, Today, people use ~ 이후는 지금 어떤 뜻으로 쓰는지 설명합니다. 유래와 현재의 뜻을 나누어 적으세요. split into는 '~로 나뉘다'입니다.
+# 가정문의 사실 읽기
+If my parents hadn't ~, I might be -ing now에서 부모님은 실제로 그렇게 했고, 나는 지금 다른 일을 하고 있습니다. 앞은 과거, 뒤는 현재라는 점까지 챙겨야 사실 확인 문제를 풉니다.
+# Had로 시작하는 문장
+물음표 없이 Had I ~, 로 시작하면 질문이 아니라 If I had의 도치입니다. 뒤에 would I ~?가 붙으면 그 부분만 질문입니다.
+# 도움과 해로움
+can be useful과 can also make us unhappy가 However로 나뉩니다. especially if 뒤가 해로워지는 조건입니다. counterfactual thinking은 '사실과 다른 상황을 상상하는 사고'입니다.
+# as long as와 even if
+as long as는 '~하는 한, ~할 때만'이라는 조건이고, '~만큼 오래'가 아닙니다. even if는 '설령 ~해도'입니다. approach(접근법), regret(후회하다)도 알아 두세요.
+- If she hadn't called, I'd still be asleep. | 그녀가 전화하지 않았다면 아직 자고 있을 것이다.
+- Had we left earlier, we would have caught the train. | 더 일찍 떠났다면 기차를 탔을 것이다.
+- You can stay as long as you are quiet. | 조용히 하기만 하면 있어도 된다.
+- Even if I could change it, I wouldn't. | 바꿀 수 있다 해도 바꾸지 않을 것이다.
+- The story splits into two parts. | 이야기는 두 부분으로 나뉜다.
+x Even if I can go back in time, I wouldn't. | Even if I could go back in time, I wouldn't. | 불가능한 상상에는 과거형을 씁니다.
+
+@b2-u9-l8
+# 여러 사람의 이야기
+사람마다 '과거의 선택 → 지금의 결과'가 나옵니다. now나 past 표현을 단서로 지금 이야기인지 옛이야기인지 나누어 메모하세요.
+# 가정문에서 실제 삶 알아내기
+If I hadn't done A, I wouldn't be B now라면 실제로 A를 했고 지금 B입니다. 부정이 두 개라 헷갈리기 쉽지만 둘 다 뒤집으면 사실이 됩니다.
+# Had I의 소리
+Had I gone은 [해다이건]처럼 이어져 놓치기 쉽습니다. 문장 맨 앞의 Had와 뒤의 I'd have를 단서로 가정이라고 판단하세요. 이때 하지 않은 일의 결과를 좋게 보는지 나쁘게 보는지가 문제로 나옵니다.
+# 조건을 말하는 말
+as long as는 '~이기만 하면', otherwise는 '그렇지 않으면'입니다. otherwise 뒤에는 앞의 조언을 따르지 않았을 때의 결과가 옵니다. what might have been은 '일어날 수도 있었던 일'입니다.
+# 진로 어휘
+internship(인턴 근무), apprenticeship(일하며 배우는 견습), student loan(학자금 대출), go freelance(프리랜서가 되다), regular client(꾸준한 고객), impatient(참을성 없는), a place at university(대학 입학 자격)를 알아 두세요.
+- If I hadn't moved here, I wouldn't know you. | 여기로 이사 오지 않았다면 너를 몰랐을 거야.
+- Had he stayed, he'd be a manager now. | 남아 있었다면 그는 지금 관리자일 것이다.
+- It's a good job as long as you like people. | 사람을 좋아한다면 좋은 직업이다.
+- Write it down, otherwise you'll forget. | 적어 둬, 안 그러면 잊어버릴 거야.
+- She went freelance last year. | 그녀는 작년에 프리랜서가 되었다.
+x If I weren't so shy, I would talk to her yesterday. | If I weren't so shy, I would have talked to her yesterday. | 어제의 결과는 would have + 과거분사입니다.
+
+@b2-u9-l9
+# 바뀐 역사를 쓰는 순서
+실제로 일어난 순간(과거시제) → 만약의 순간(If I hadn't / Had I not) → 그때 달라졌을 일(would have) → 지금 달라졌을 삶(would + now) → 실제 삶에 대한 생각입니다. 먼저 사실을 쓰지 않으면 읽는 사람이 무엇이 상상인지 모릅니다.
+# 과거와 지금을 잇기
+if 부분은 had + 과거분사, 지금의 결과는 would/might + 동사원형 또는 would be -ing입니다. now, today, at this moment를 넣으면 시점이 분명합니다.
+# 도치문 바르게 쓰기
+Had I not + 과거분사입니다. not은 주어 뒤에 두며 Hadn't I는 이 뜻으로 쓰지 않습니다. 한 글에 한 번만 써서 강조 효과를 살리세요.
+# 상상의 세계를 그리기
+If로 시작하는 문장을 계속 쓰지 않아도 됩니다. 한 번 가정한 뒤에는 I would be living ~. I might have ~.처럼 결과만 이어 쓰면 자연스럽습니다.
+# 마무리
+Even if ~, I would still ~(설령 ~했더라도 여전히 ~)이나 But as things are, I'm glad ~(하지만 지금 이대로 ~해서 기쁘다)로 끝내세요.
+- One rainy day, I took the wrong bus. | 어느 비 오는 날 나는 버스를 잘못 탔다.
+- If I had taken the right one, I wouldn't be a baker now. | 맞는 버스를 탔다면 지금 빵집을 하고 있지 않을 것이다.
+- Had I not walked past that shop, I would never have gone in. | 그 가게 앞을 지나지 않았다면 들어가지 않았을 것이다.
+- I might still be working in an office. | 아직 사무실에서 일하고 있을지도 모른다.
+x If I had taken it, I will be rich now. | If I had taken it, I would be rich now. | 가정의 결과에는 will이 아니라 would입니다.
+
+@b2-u10-l4
+# 뉴스를 꺼내는 말
+I read that ~, I heard that ~, According to ~로 어디서 알게 되었는지부터 밝힙니다. 출처를 말한 뒤에는 The article says ~, They reported that ~으로 이어 가세요.
+# 전달 동사 고르기
+claim(주장하다, 증거는 불분명), deny(부인하다), confirm(확인하다), announce(발표하다)는 단순한 say보다 정보의 성격을 알려 줍니다. deny 뒤에는 명사나 -ing가 옵니다.
+# 출처 평가하기
+reliable(믿을 만한), biased(한쪽으로 치우친), quote sources(출처를 인용하다)를 씁니다. fairly(꽤), a bit(조금)로 정도를 조절하고 이유를 붙이세요. every paper 뒤의 동사는 단수입니다.
+# 왜 퍼졌을까
+go viral은 '인터넷에서 빠르게 퍼지다'이고 과거는 went viral입니다. because it was surprising, it made people feel ~처럼 감정으로 이유를 설명합니다. make + 사람 + 동사원형입니다.
+# 확인 방법 말하기
+I'd check whether ~(~인지 확인하겠다), look for the original source(원래 출처를 찾다)를 쓰세요. whether 뒤는 주어 + 동사 순서입니다.
+- I read that the city is planning a new park. | 시에서 새 공원을 계획한다는 기사를 읽었어요.
+- The singer denied the rumour. | 그 가수는 소문을 부인했어요.
+- I don't think that site is very reliable. | 그 사이트는 별로 믿을 만하지 않은 것 같아요.
+- The video went viral overnight. | 그 영상은 하룻밤 사이에 퍼졌어요.
+- I'd check whether the photo is real. | 사진이 진짜인지 확인할 거예요.
+x He denied to take the money. | He denied taking the money. | deny 뒤에는 -ing가 옵니다.
+
+@b2-u10-l7
+# 연구 소개 글 읽기
+누가, 언제, 무엇을, 얼마나 조사했나(They looked at ~) → 무엇을 발견했나(found that) → 왜 그런가(suggested that) → 우리는 무엇을 할까(So what can ~?)의 순서입니다.
+# 보도 동사의 세기
+found, showed는 자료에서 나온 결과, suggested는 조심스러운 해석, claimed는 증거가 약한 주장입니다. 왜 suggested를 썼는지 묻는 문제는 증명된 사실이 아니라는 점이 핵심입니다.
+# 비교하는 숫자
+70% more likely to는 '~할 가능성이 70퍼센트 더 높은', six times as long as는 '~의 여섯 배만큼 오래'입니다. 무엇이 더 많고 무엇이 더 느린지 방향을 표시하세요. at the same rate는 '같은 속도로'입니다.
+# 풀어 말하기와 강조
+In other words는 같은 내용을 쉽게 다시 말하는 신호입니다. it was A, not B, who ~는 'B가 아니라 A가 ~한 것이다'라는 강조입니다.
+# 어휘
+striking(놀라운), falsehood(거짓), tend to(~하는 경향이 있다), suspicious(의심스러운), lateral(옆으로의), fact-checker(사실 확인 전문가), it is worth -ing(~할 가치가 있다)를 알아 두세요.
+- Tall people are more likely to hit their heads. | 키가 큰 사람은 머리를 부딪칠 가능성이 더 높다.
+- This road is twice as long as that one. | 이 길은 저 길의 두 배 길이다.
+- The study suggests that sleep improves memory. | 그 연구는 수면이 기억력을 높인다는 점을 시사한다.
+- It was the cat, not the dog, that broke it. | 그것을 깬 것은 개가 아니라 고양이였다.
+- It is worth checking the date. | 날짜를 확인할 가치가 있다.
+x It is worth to read. | It is worth reading. | worth 뒤에는 -ing가 옵니다.
+
+@b2-u10-l8
+# 문제를 설명하는 구조
+The problem is that ~ 뒤에 원인이, so 뒤에 결과가 나옵니다. end up in/-ing는 '결국 ~하게 되다'로 의도하지 않은 결과입니다. keep showing은 '계속 보여 주다'입니다.
+# echo chamber
+echo는 '메아리', chamber는 '방'입니다. 비슷한 의견만 되돌아와 다른 생각을 듣지 못하는 상태를 비유합니다. algorithm은 [앨거리듬]으로 발음합니다.
+# 헤드라인 문법
+신문 제목에서 to + 동사는 미래(be going to), 현재형은 방금 일어난 과거의 일, 과거분사만 있으면 수동태입니다. Mayor to resign은 시장이 사임할 예정이라는 뜻입니다. 관사와 be동사는 빠집니다.
+# 부인하는 말
+deny + -ing는 '~하지 않았다고 말하다'입니다. deny 자체에 부정이 있어 뒤의 내용은 '하지 않았다고 주장하는 일'입니다. without permission은 '허락 없이'입니다.
+# 조언의 핵심
+If 뒤가 조건, 그 뒤의 명령문이 행동입니다. before you share it 같은 시간 순서도 들으세요. 조언이 두 가지면 and로 이어집니다. council은 '시의회'입니다.
+- She keeps sending me the same link. | 그녀는 계속 같은 링크를 보낸다.
+- I ended up buying both. | 결국 둘 다 샀다.
+- Airline to cut 200 jobs | 항공사, 일자리 200개 줄일 예정 | 헤드라인
+- He denied breaking the window. | 그는 창문을 깨지 않았다고 말했다.
+- Wait a day before you reply. | 답장하기 전에 하루를 기다리세요.
+x I ended up to stay. | I ended up staying. | end up 뒤에는 -ing가 옵니다.
+
+@b2-u10-l9
+# 요약이 하는 일
+요약은 글의 핵심만 내 말로 짧게 옮기는 것입니다. 의견을 넣지 않고, 세부 예시는 대부분 뺍니다. 80~120단어면 중심 생각, 근거 두세 가지, 결론 정도가 들어갑니다.
+# 첫 문장
+The article argues/explains/describes that ~으로 시작해 글 전체의 중심 생각을 말합니다. I think ~나 제목만 되풀이하는 문장, 작은 세부 사항으로 시작하는 문장은 피하세요.
+# 바꿔 쓰는 기술
+(1) 품사 바꾸기: increase sharply → a sharp increase, (2) 비슷한 말 쓰기, (3) 문장 구조 바꾸기(능동 ↔ 수동), (4) 두 문장 합치기입니다. 단어 하나만 바꾸면 베낀 것과 같습니다. 숫자와 고유 명사는 그대로 두어도 됩니다.
+# 품사 바꾸기의 짝
+동사 + 부사는 형용사 + 명사가 됩니다. fell slightly → a slight fall, grew steadily → steady growth, rose sharply → a sharp rise입니다. 증가한 대상 앞에는 in을 씁니다.
+# 출처와 마무리
+According to the researchers, The authors suggest ~로 누구의 말인지 밝히고 In short, Overall로 끝냅니다. 읽은 글을 덮고 기억나는 대로 먼저 써 보면 베끼지 않게 됩니다.
+- The article explains why people sleep badly. | 이 기사는 사람들이 잠을 잘 못 자는 이유를 설명한다.
+- There was a slight fall in sales. | 판매가 약간 줄었다.
+- According to the author, habits matter most. | 저자에 따르면 습관이 가장 중요하다.
+- The researchers found a clear link. | 연구자들은 뚜렷한 관련성을 발견했다.
+- In short, small steps work best. | 요컨대 작은 단계가 가장 효과적이다.
+x There was a sharply rise in prices. | There was a sharp rise in prices. | 명사 앞에는 형용사를 씁니다.
+
+@b2-u11-l4
+# 지난 일 추측하기
+must have + 과거분사(~했음이 틀림없다), might/may/could have + 과거분사(~했을지도 모른다), can't have + 과거분사(~했을 리가 없다)입니다. 주어가 he나 she여도 항상 have를 씁니다.
+# 근거를 함께
+Judging by the + 명사(~로 보아), because + 문장으로 단서를 말합니다. judging by는 눈에 보이는 증거를 앞에 내세울 때 좋습니다.
+# 가장 그럴듯한 설명
+plausible은 '그럴듯한'입니다. The most likely explanation is that ~으로 답하세요. 여러 가능성을 말할 때는 Or maybe ~로 이어 갑니다.
+# 잘못과 대안
+It wasn't his fault(그의 잘못이 아니다), could have + 과거분사(~할 수도 있었다)는 피할 방법이 있었다는 뜻입니다. 지금 해야 할 일은 should + 동사원형으로 구별하세요. dent는 '움푹 들어간 자국', reverse는 '후진하다'입니다.
+# 발음
+must have는 [머스터브], might have는 [마이터브], can't have는 [캔터브]로 줄어듭니다. have를 또박또박 말하지 않고 과거분사에 힘을 주세요.
+- Judging by his face, he must have failed. | 표정을 보니 떨어진 게 틀림없어요.
+- She might have missed the bus. | 버스를 놓쳤을지도 몰라요.
+- They can't have finished already. | 벌써 끝냈을 리 없어요.
+- The most likely explanation is that he forgot. | 가장 그럴듯한 설명은 그가 잊었다는 거예요.
+- You could have called me. | 나한테 전화할 수도 있었잖아.
+x He must has left. | He must have left. | 조동사 뒤에는 항상 have입니다.
+x She mustn't have seen it. (추측) | She can't have seen it. | '~했을 리 없다'는 can't have입니다.
+
+@b2-u11-l7
+# 미스터리 글의 두 층
+확인된 사실(날짜, 물건, 기록)과 이론(might have, may have)을 나누어 표시하세요. FACT를 고르는 문제에서는 조동사가 붙은 문장을 모두 지우면 됩니다.
+# 이론을 지지하거나 약하게 하는 증거
+Because nothing valuable ~, pirates are unlikely to have ~처럼 증거가 이론을 약하게 만드는 문장을 찾으세요. are unlikely to have + 과거분사는 '~했을 것 같지 않다'입니다. One theory is based on ~은 새 이론의 시작입니다.
+# 확신의 세기 읽기
+must have(틀림없이) > may/might/could have(가능성)입니다. 어느 정도 확신하는지 묻는 문제가 나옵니다. 뒤에 however나 no one knows가 있으면 결론이 나지 않은 것입니다.
+# 더 먼저 일어난 일
+had left, had disappeared, had been written은 배가 발견되기 전의 일입니다. 사건의 순서를 정리할 때 had가 기준이 됩니다.
+# 배와 관련된 어휘
+crew(선원), vessel(배), cargo(화물), barrel(통), lifeboat(구명보트), log(항해 일지), spot(발견하다), unload(짐을 내리다), fumes(유독한 증기), leak(새다)를 알아 두세요.
+- The thieves are unlikely to have used the front door. | 도둑들이 정문을 썼을 것 같지는 않다.
+- The letter had been written a week earlier. | 그 편지는 일주일 전에 쓰인 것이었다.
+- She may have changed her mind. | 그녀는 마음을 바꿨을지도 모른다.
+- One theory is based on an old map. | 한 이론은 오래된 지도에 근거한다.
+- Three boxes were found to be empty. | 상자 세 개가 비어 있는 것으로 밝혀졌다.
+x The captain may ordered them to leave. | The captain may have ordered them to leave. | 과거의 추측에는 have + 과거분사가 필요합니다.
+
+@b2-u11-l8
+# 신문 장면에서 들을 것
+시간(between eight and ten), 장소, 누가 무엇을 봤는지, 형사가 의심하는 점을 나누어 들으세요. alibi는 '사건 시간에 다른 곳에 있었다는 증명', suspect는 '용의자', witness는 '목격자'입니다.
+# 모순 잡기
+목격자의 말 → so you can't have ~로 이어지면 용의자의 말이 거짓이라고 의심하는 것입니다. can't have been at home은 '집에 있었을 리 없다'입니다. can't의 t가 약해 can처럼 들리지만 뒤의 have가 단서입니다.
+# 확실하지 않은 증언
+might have been, but I'm not sure는 목격자 자신도 확신하지 못한다는 뜻입니다. 들은 것(loud bang)은 사실이고 그 정체는 추측입니다.
+# 틀림없다는 판단
+must have opened는 형사의 추론입니다. [머스터브오픈드]처럼 이어집니다. from the inside는 '안쪽에서'이므로 어떤 사람이 의심되는지 생각해 보세요.
+# should have로 꾸짖기
+You should have checked는 '확인했어야지'라는 꾸짖음입니다. 실제로는 확인하지 않았습니다. footage는 '녹화 영상', let ~ go는 '풀어 주다', burglar는 '빈집털이'입니다.
+- Where were you at midnight? | 자정에 어디 있었습니까?
+- He can't have walked there. It's too far. | 거기까지 걸어갔을 리 없다. 너무 멀다.
+- It might have been the wind. | 바람 소리였을지도 모른다.
+- You should have told me the truth. | 나에게 사실을 말했어야지.
+- Someone must have seen him. | 누군가 그를 본 게 틀림없다.
+x Between eight to ten | between eight and ten | between은 and와 짝입니다. from은 to와 짝입니다.
+
+@b2-u11-l9
+# 추론 보고서의 구조
+사건 개요(사실) → 단서와 해석(하나씩) → 가장 그럴듯한 설명 → 남은 의문입니다. 단서마다 '그래서 무엇을 알 수 있나'를 한 문장으로 붙이세요.
+# 사실과 추측의 경계
+사실은 과거시제, 추측은 must/may/can't have + 과거분사로 씁니다. 한 문장에 '사실, so 추측'의 형태로 묶으면 둘이 분명히 나뉩니다. 추측을 과거시제로 단정하면 보고서로서 약해집니다.
+# 단서로 시작하는 문장
+Since + 문장(~이므로), Judging by + 명사, The fact that ~ suggests that ~(~라는 사실은 ~을 시사한다)를 쓰세요. 창문이 멀쩡하다, 경보가 꺼져 있다 같은 단서에서 '내부 사정을 아는 사람인가'처럼 연결해 보세요.
+# 더 조심스럽게
+It is possible that + 문장, It is likely that + 문장으로 확신을 조절합니다. that 뒤에는 주어와 동사가 모두 필요합니다.
+# 결론
+The most likely explanation is that ~, However, further evidence is needed.로 끝냅니다.
+- The alarm did not ring. | 경보는 울리지 않았다. | 사실
+- Since the lock was not damaged, someone may have used a key. | 자물쇠가 멀쩡하므로 누군가 열쇠를 썼을 수 있다.
+- The fact that nothing else was taken suggests a plan. | 다른 것이 없어지지 않았다는 사실은 계획이 있었음을 시사한다.
+- It is likely that two people were involved. | 두 사람이 관련되었을 가능성이 크다.
+- Further evidence is needed. | 추가 증거가 필요하다.
+x It is possible that the thief having a key. | It is possible that the thief had a key. | that 뒤에는 완전한 문장이 와야 합니다.
+
+@b2-u12-l4
+# 사진 묘사의 순서
+In the foreground(앞쪽에), In the background(뒤쪽에), On the left/right, In the middle로 위치를 먼저 말합니다. 큰 것에서 작은 것으로 옮겨 가면 듣는 사람이 그림을 그리기 쉽습니다.
+# 동작 두 개를 겹치기
+주된 동작 + , -ing(~하면서)로 말합니다. A woman is standing by the door, holding a cup.처럼 주어가 같을 때 두 번째 동사를 -ing로 바꿉니다. be동사는 다시 쓰지 않습니다.
+# 분위기를 전하는 형용사
+bustling(북적이는), tranquil(고요한), lively(활기찬), vivid(생생한), deserted(인적이 없는)를 쓰면 nice, good보다 훨씬 구체적입니다.
+# 과거의 장면
+Arriving at ~, I ~는 '도착해서 ~했다'입니다. All I could hear was ~(들리는 것이라고는 ~뿐이었다)는 조용한 곳을 묘사하는 좋은 표현입니다.
+# 끊어 읽기
+위치 뒤에서 한 번, -ing 앞에서 한 번 짧게 쉽니다. 이 쉼이 쉼표 역할을 합니다. on my own은 '혼자서'입니다.
+- In the background, you can see some mountains. | 뒤쪽에 산이 보여요.
+- A boy is running, chasing a ball. | 한 남자아이가 공을 쫓아 달리고 있어요.
+- The market was bustling with shoppers. | 시장은 장 보는 사람들로 북적였어요.
+- Hearing the music, we stopped to listen. | 음악 소리를 듣고 우리는 멈춰서 들었어요.
+- All I could see was snow. | 보이는 것이라고는 눈뿐이었어요.
+x Walking down the street, the rain started. | Walking down the street, I felt the rain start. | 걷는 사람이 주어가 되어야 합니다.
+
+@b2-u12-l7
+# 분사구문의 주인 찾기
+문장 맨 앞의 Rising ~, Covered in ~, Formed by ~, Having climbed ~는 모두 쉼표 뒤의 주어를 꾸밉니다. 무엇이 그런지 묻는 문제는 쉼표 바로 뒤의 명사를 보세요.
+# -ing와 과거분사의 차이
+-ing는 주어가 스스로 하는 일(Walking along the shore, you ~), 과거분사는 주어가 당한 일이나 상태(Covered in snow, the hill ~)입니다. Having + 과거분사는 먼저 끝낸 일입니다.
+# 명사 뒤에 붙은 분사
+Their tradition, passed down from ~, was ~처럼 쉼표 사이에 낀 분사는 앞 명사를 설명합니다. 빼고 읽으면 뼈대가 보입니다. an island created by ~도 '~가 만든 섬'입니다.
+# 도치된 문장
+At its centre stands + 산 이름은 장소를 앞에 내세우느라 동사와 주어가 바뀐 문장입니다. 진짜 주어는 동사 뒤에 있습니다.
+# 어휘
+volcanic eruption(화산 폭발), peninsula(반도), mist(안개), steeply(가파르게), lava tube(용암 동굴), shellfish(조개류), seaweed(해초), oxygen tank(산소통), heritage(유산)를 알아 두세요.
+- Built on a hill, the castle can be seen from far away. | 언덕 위에 지어진 그 성은 멀리서도 보인다.
+- Having finished lunch, we went for a swim. | 점심을 먹고 나서 우리는 수영하러 갔다.
+- a story passed down for generations | 대대로 전해 내려온 이야기
+- In the square stands an old clock tower. | 광장에는 오래된 시계탑이 서 있다.
+- Surrounded by trees, the lake is very quiet. | 나무로 둘러싸인 그 호수는 아주 조용하다.
+x Covering in snow, the roof looked white. | Covered in snow, the roof looked white. | 지붕은 눈에 덮이는 것이므로 과거분사입니다.
+
+@b2-u12-l8
+# 오디오 가이드의 말투
+작품 정보(언제, 누가) → 보아야 할 곳(Look closely at, Notice) → 작품의 역사 → 이동 안내입니다. 명령문이 나오면 그림의 어느 부분인지 상상하며 들으세요.
+# 앞에 놓인 과거분사
+Painted in ~, Built in ~으로 시작하면 연도나 세기가 바로 나옵니다. 주어는 쉼표 뒤에 있으니 처음 들은 분사를 기억해 두세요. the eighteenth century는 1700년대입니다.
+# Having been의 순서
+Having been + 과거분사는 '~된 뒤에'라는 뜻으로 먼저 일어난 일입니다. for over a hundred years 같은 기간과 rediscovered 같은 나중의 일을 순서대로 놓으세요. re-는 '다시'입니다.
+# 사람을 구별하는 -ing
+the man on the right, wearing a hat처럼 위치 + -ing로 누구인지 알려 줍니다. on the left와 on your left가 그림 속인지 전시장인지도 구별하세요.
+# 이동 안내
+walk through(~을 지나가다), pass(지나치다), until you see(~이 보일 때까지)를 듣습니다. passing the shop은 가게에 들어가라는 말이 아니라 지나가라는 말입니다. portrait는 '초상화', merchant는 '상인'입니다.
+- Written in 1890, the letter is still easy to read. | 1890년에 쓰인 그 편지는 아직도 읽기 쉽다.
+- Look at the child in the corner, playing with a dog. | 개와 놀고 있는 구석의 아이를 보세요.
+- Having been repaired, the clock now works again. | 수리된 뒤 그 시계는 이제 다시 작동한다.
+- Notice the dark clouds above the ship. | 배 위의 먹구름을 눈여겨보세요.
+- Go down the stairs, passing the café. | 카페를 지나 계단을 내려가세요.
+x Having hidden for years, the painting was found. | Having been hidden for years, the painting was found. | 그림은 숨겨진 것이므로 수동입니다.
+
+@b2-u12-l9
+# 설명하지 말고 보여 주기
+The place was beautiful은 읽는 사람이 아무것도 떠올리지 못합니다. 빛, 소리, 냄새, 움직임을 구체적으로 쓰면 아름답다고 말하지 않아도 전해집니다.
+# 감각을 나누어 쓰기
+눈(색, 빛), 귀(소리), 코(냄새), 피부(온도)에서 두세 가지를 고릅니다. The smell of ~ filled the air(~ 냄새가 가득했다), You can hear ~ in the distance(멀리서 ~이 들린다)를 활용하세요.
+# 분사구문으로 묶기
+주어가 같은 두 문장은 두 번째 동사를 -ing로 바꾸고 쉼표로 연결합니다. She stood at the door. She was waving. → She stood at the door, waving. 주어와 be동사는 뺍니다.
+# 주어를 맞추기
+Sitting by the window, the garden looked ~는 정원이 앉아 있는 것이 됩니다. 분사구문 뒤의 주어가 실제로 그 동작을 하는 사람인지 확인하세요.
+# 문단의 흐름
+어디인지 → 한눈에 보이는 모습 → 작은 부분 → 내 느낌과 의미로 좁혀 가며 쓰면 자연스럽습니다.
+- Sunlight fell through the leaves, warming the stones. | 햇빛이 나뭇잎 사이로 내려와 돌을 데웠다.
+- The smell of fresh coffee filled the room. | 갓 내린 커피 향이 방을 채웠다.
+- Old boats rocked gently in the harbour. | 낡은 배들이 항구에서 천천히 흔들렸다.
+- Lying on the grass, I watched the clouds. | 풀밭에 누워 나는 구름을 바라보았다.
+- It is the one place where I can think clearly. | 그곳은 내가 맑게 생각할 수 있는 유일한 곳이다.
+x Opening the door, the room was cold. | Opening the door, I found the room cold. | 문을 연 사람이 주어가 되어야 합니다.
+
+@b2-u13-l4
+# 말한 내용보다 의도를 전하기
+said만 쓰면 무슨 뜻으로 말했는지 드러나지 않습니다. suggest(제안하다), recommend(권하다), insist(고집하다), object(반대하다), agree(동의하다), promise(약속하다)를 쓰면 한 문장으로 회의가 요약됩니다.
+# 동사마다 다른 뒤 모양
+suggest/recommend + -ing 또는 that + 문장, insist on -ing 또는 that, object to -ing, agree/refuse/promise to + 동사, ask/tell/urge + 사람 + to + 동사입니다. 동사와 뒤 모양을 한 덩어리로 외우세요.
+# that 뒤의 동사원형
+insist, suggest, recommend that 뒤에서 '~해야 한다'는 뜻이면 주어가 3인칭이어도 동사원형을 씁니다. She suggested that he wait.처럼 -s가 없습니다.
+# 요약의 순서
+제안 → 반대 → 결정 → 부탁받은 일 순으로 말합니다. in case it rained(비가 올 경우를 대비해)처럼 이유를 덧붙이면 충분합니다.
+# 걱정하는 사람 안심시키기
+Don't worry. I'm sure ~ because ~로 이유를 함께 말하세요. 발음에서는 object가 동사일 때 obJECT로 뒤에 강세가 옵니다.
+- Sam suggested meeting online. | 샘은 온라인으로 만나자고 제안했어요.
+- She insisted that everyone be on time. | 그녀는 모두 제시간에 와야 한다고 했어요.
+- He objected to changing the date. | 그는 날짜를 바꾸는 데 반대했어요.
+- They agreed to share the cost. | 비용을 나누기로 했어요.
+- Lena asked me to send the file. | 레나가 저에게 파일을 보내 달라고 했어요.
+x He objected to change the plan. | He objected to changing the plan. | object to의 to는 전치사입니다.
+x She recommended me to go. | She recommended that I go. | recommend는 that절이나 -ing로 쓰는 것이 안전합니다.
+
+@b2-u13-l7
+# 사건 기사 정리하기
+사고 → 처음의 요구와 답 → 재판에서 나온 주장과 증거 → 배심원의 결정 → 그 뒤 → 글쓴이의 생각 순입니다. 금액이 여러 번 나오니 누가 누구에게 무엇의 대가로 준다는 것인지 함께 적으세요.
+# 전달 동사로 태도 읽기
+argue는 근거를 들어 주장하다, reveal은 몰랐던 사실을 밝히다, admit은 불리한 사실을 인정하다입니다. 주장인지 드러난 사실인지 동사로 구별됩니다.
+# 책임의 비율
+mainly responsible(주로 책임이 있는), 20% to blame(20퍼센트의 책임이 있는)처럼 책임이 나뉠 수 있습니다. be to blame은 '책임이 있다, 탓이다'입니다.
+# 글쓴이의 핵심
+마지막 문단에서 널리 알려진 이야기와 실제 사실을 비교합니다. 글쓴이가 어느 쪽에 무게를 두는지 보세요.
+# 법률 어휘
+sue(고소하다), trial(재판), jury(배심원단), award(지급하라고 판결하다), punitive damages(징벌적 손해 배상금), settlement(합의), lawyer(변호사), complaint(불만 신고), third-degree burn(3도 화상)을 알아 두세요.
+- He admitted that he had been careless. | 그는 부주의했다고 인정했다.
+- The report revealed several mistakes. | 그 보고서는 몇 가지 실수를 밝혀냈다.
+- The driver was partly to blame. | 운전자에게도 일부 책임이 있었다.
+- She decided to sue the company. | 그녀는 회사를 고소하기로 했다.
+- The two companies reached an agreement. | 두 회사는 합의에 이르렀다.
+x She was responsible of the accident. | She was responsible for the accident. | responsible 뒤에는 for를 씁니다.
+
+@b2-u13-l8
+# 협상 이야기의 두 편
+management(경영진)와 union(노조), we와 they를 구별하며 들으세요. 말하는 사람이 어느 쪽인지 알면 they가 누구인지 풀립니다. mediator는 '중재자'입니다.
+# 태도의 변화
+at first(처음에는) → Then → In the end(결국)를 따라가면 입장이 어떻게 바뀌었는지 보입니다. 처음의 입장을 최종 결과로 착각하지 마세요.
+# 전달 동사와 뒤 모양
+refuse to(거절하다), persuade + 사람 + to(설득해서 ~하게 하다), accuse + 사람 + of -ing(~했다고 비난하다), agree to + 명사/동사(동의하다), promise to(약속하다)입니다. persuaded는 실제로 성공했다는 뜻입니다.
+# accuse 문장의 방향
+They accused us of ~에서 비난하는 쪽은 they, 그런 행동을 했다고 지적받은 쪽은 us입니다. but 뒤에서 우리 쪽의 대응이 나옵니다. exaggerate는 '과장하다', figures는 '수치'입니다.
+# 숫자와 약속
+percent increase, pay rise(임금 인상), review working hours(근무 시간을 검토하다)를 들으세요. review는 바꾸겠다는 확정이 아니라 검토하겠다는 뜻입니다.
+- The bank refused to help at first. | 은행은 처음에 도와주기를 거절했다.
+- She persuaded him to stay. | 그녀는 그가 남도록 설득했다.
+- He accused me of lying. | 그는 내가 거짓말했다고 비난했다.
+- In the end, everyone agreed to the plan. | 결국 모두 계획에 동의했다.
+- They promised to reply soon. | 그들은 곧 답하겠다고 약속했다.
+x They accused him for stealing. | They accused him of stealing. | accuse는 of와 짝입니다.
+
+@b2-u13-l9
+# 대화를 요약문으로
+말을 하나하나 옮기지 않고 '누가 어떤 의도로 무엇을 했나'로 바꿉니다. 원래 말의 느낌표, 강한 표현, 부탁하는 말투를 보고 동사를 고르세요.
+# 의도와 동사 짝짓기
+Let's ~ → suggested -ing, No way → objected to / rejected, I was wrong → admitted -ing/that, Please ~ → asked + 사람 + to, Don't ~ → told/warned + 사람 + not to, We really must → insisted that, 간절한 부탁 → urged + 사람 + to입니다.
+# urge와 warn
+urge는 강하게 권하는 것, warn은 위험이나 문제를 알려 막는 것입니다. 둘 다 목적어(사람)가 필요합니다. 부정은 not to입니다.
+# 시점 바꾸기
+by Monday는 그대로 두어도 되지만 this plan → the plan, my → his/her로 바꿉니다. 직접 인용은 넣지 않습니다.
+# 매끄럽게 잇기
+At first, However, After some discussion, Finally로 순서를 보여 주고 whereas, although로 의견 차이를 한 문장에 담으세요. 결정되지 않은 것은 결정된 것처럼 쓰지 않습니다.
+- Mia suggested opening on Sundays. | 미아는 일요일에 문을 열자고 제안했다.
+- Leo rejected the idea because of the cost. | 레오는 비용 때문에 그 생각을 거부했다.
+- She admitted that she had made an error. | 그녀는 실수했다고 인정했다.
+- The manager warned them not to be late. | 관리자는 늦지 말라고 경고했다.
+- He urged everyone to check the numbers. | 그는 모두에게 숫자를 확인하라고 촉구했다.
+x The director urged to finish early. | The director urged us to finish early. | urge 뒤에는 사람이 필요합니다.
+
+@b2-u14-l4
+# 내가 하고 싶은 것
+I'd rather + 동사원형 + than + 동사원형입니다. I'd prefer to + 동사 (rather than + 동사)와 뜻은 같지만 to가 있고 없고가 다릅니다. To be honest를 앞에 두면 다른 의견을 부드럽게 꺼낼 수 있습니다.
+# 다른 사람에게 바라는 것
+I'd rather + 다른 주어 + 과거형입니다. I'd rather you came alone은 '혼자 와 주면 좋겠다'로 지금이나 앞일의 바람입니다. 하지 않기를 바라면 I'd rather you didn't ~입니다. if that's OK를 붙이면 공손합니다.
+# 꼭 하는 게 좋은 일
+We'd better + 동사원형은 '~하는 게 좋겠다, 안 하면 문제가 생긴다'는 느낌입니다. should보다 급하고 구체적입니다. 부정은 had better not입니다. 윗사람에게는 명령처럼 들릴 수 있어 조심하세요.
+# 이제 할 때
+It's time + 주어 + 과거형은 '이제 ~할 때가 됐다(벌써 늦었다)'입니다. It's time to + 동사는 단순히 때가 되었다는 말입니다.
+# 대안 내기
+거절만 하지 말고 How about + 명사/-ing?나 Let's로 다른 안을 붙이세요. rather를 강하게 말하면 선호가 분명해집니다.
+- I'd rather walk than take a taxi. | 택시를 타느니 걷겠어요.
+- I'd rather you didn't smoke here. | 여기서 담배를 안 피우셨으면 해요.
+- We'd better book a table. | 자리를 예약하는 게 좋겠어요.
+- We'd better not be late. | 늦지 않는 게 좋겠어요.
+- It's time we went home. | 이제 집에 갈 시간이야.
+x I'd rather you come tomorrow. | I'd rather you came tomorrow. | 다른 사람에 대한 바람에는 과거형을 씁니다.
+x You'd better to call her. | You'd better call her. | had better 뒤에는 동사원형입니다.
+
+@b2-u14-l7
+# 주장, 설명, 비판 나누기
+책과 방법 소개 → 운동의 주장(Minimalists argue that) → 우리가 많이 사는 이유 → 비판(critics) → 글쓴이의 결론입니다. 누구의 생각인지 문장마다 확인하세요.
+# keep it only if
+only if는 '~할 때만'입니다. only가 있어 조건이 엄격해집니다. If it doesn't 뒤에는 반대 경우의 행동이 옵니다. let it go는 '놓아주다, 버리다'입니다.
+# 옛이야기의 역할
+18세기 작가의 이야기는 오늘날의 소비를 설명하는 예입니다. 한 물건이 다음 물건을 부르는 과정을 순서대로 따라가면 '~ 효과'의 뜻이 나옵니다. compared with는 '~와 비교하면'입니다.
+# 비판의 논리
+a luxury는 '아무나 누릴 수 없는 것'이라는 비판입니다. '왜 그렇게 말하나'는 if you can afford to ~ 부분에서 답을 찾습니다.
+# not A but B
+결론의 not to ~, but to ~는 'A가 아니라 B'입니다. 글쓴이의 답은 but 뒤입니다. 어휘로는 tidy up(정리하다), item(물건), spark(불러일으키다), dressing gown(실내 가운), shabby(낡아 초라한), in debt(빚진)를 알아 두세요.
+- Buy it only if you really need it. | 정말 필요할 때만 사세요.
+- Compared with last year, prices are higher. | 작년과 비교하면 가격이 더 높다.
+- The aim is not to win but to learn. | 목표는 이기는 것이 아니라 배우는 것이다.
+- One small change can lead to another. | 작은 변화 하나가 또 다른 변화로 이어질 수 있다.
+- She can afford to travel twice a year. | 그녀는 일 년에 두 번 여행할 여유가 있다.
+x Owning fewer things save money. | Owning fewer things saves money. | -ing 주어는 단수로 취급합니다.
+
+@b2-u14-l8
+# 상담 코너의 구조
+고민(My friends want ~, but ~) → 속마음(I'd rather ~) → 진행자의 조언(you'd better, it's time)입니다. but 뒤가 진짜 고민입니다.
+# 'd의 정체
+I'd rather의 'd는 would, you'd better의 'd는 had입니다. 뒤에 rather가 오는지 better가 오는지로 구별하면 됩니다. 두 표현 모두 바로 뒤에 동사원형이 옵니다.
+# 다른 사람에게 바라는 말
+I'd rather she didn't ~에서 didn't는 과거의 일이 아니라 지금 계속되는 행동이 멈추기를 바라는 것입니다. 바로 앞의 I love her, but처럼 부드럽게 꺼내는 말을 단서로 쓰세요.
+# 조언의 세기
+you'd better ~, or ~는 '~하는 게 좋다, 안 그러면 ~'으로 경고가 담긴 조언입니다. It's time you + 과거형은 '이제 정말 ~해야 한다'입니다.
+# 소비에 관한 말
+spend + 돈 + on(~에 돈을 쓰다), salary(월급), can't afford to(~할 여유가 없다), impulse buy(충동구매), make a budget(예산을 짜다)을 알아 두세요.
+- I'd rather eat at home tonight. | 오늘 밤은 집에서 먹고 싶어.
+- I'd rather he didn't use my laptop. | 그가 내 노트북을 안 썼으면 좋겠어.
+- You'd better apologise, or she'll be upset. | 사과하는 게 좋아, 안 그러면 그녀가 속상해할 거야.
+- It's time you learned to cook. | 이제 너도 요리를 배울 때가 됐어.
+- He spent a fortune on shoes. | 그는 신발에 큰돈을 썼다.
+x It's time you go to bed. | It's time you went to bed. | it's time + 주어 뒤에는 과거형입니다.
+
+@b2-u14-l9
+# 제안 이메일의 흐름
+문제 상황(눈에 보이는 사실) → 행동할 때라는 말 → 구체적인 제안 두세 가지 → 기대 효과 → 의견을 구하며 마무리합니다. 동료를 꾸짖는 글이 되지 않게 we를 주어로 쓰세요.
+# 공손하게 하지 말자고 하기
+I'd rather we didn't + 동사는 Don't나 You must not보다 부드럽습니다. unless it's really necessary처럼 예외를 두면 받아들이기 쉽습니다. 모양은 과거지만 앞으로의 행동에 관한 말입니다.
+# 이제 ~하자
+It's time we + 과거형입니다. started, stopped, thought about처럼 과거형을 쓰되 뜻은 '지금부터'입니다. 글의 앞부분에서 한 번 쓰면 힘이 있습니다.
+# 제안을 다양하게
+We could ~, I'd prefer to ~, How about -ing?, It might be a good idea to ~를 섞으세요. had better는 경고처럼 들리므로 동료 모두에게 보내는 글에서는 We'd better 정도로만 조심해서 씁니다.
+# 효과와 마무리
+This would save ~, help us ~로 좋은 점을 쓰고 Let me know what you think.로 끝냅니다.
+- I've noticed that we throw away a lot of paper. | 종이를 많이 버리고 있다는 것을 알게 되었습니다.
+- It's time we changed our habits. | 이제 습관을 바꿀 때입니다.
+- I'd rather we didn't buy bottled water. | 생수를 사지 않으면 좋겠습니다.
+- We could bring our own cups. | 각자 컵을 가져올 수도 있습니다.
+- Let me know what you think. | 의견을 알려 주세요.
+x I'd rather we don't use plastic. | I'd rather we didn't use plastic. | would rather + 주어 뒤에는 과거형입니다.
+
+@b2-u15-l4
+# 극단 형용사와 부사
+furious(몹시 화난), starving(배고파 죽겠는), exhausted(녹초가 된), brilliant(훌륭한), freezing(몹시 추운)은 이미 '매우'가 들어 있어 very와 쓰지 않습니다. absolutely, completely, utterly와 어울립니다. 보통 형용사 good, tired에는 very, really를 씁니다.
+# so와 such
+so + 형용사/부사 + that, such + (a/an) + 형용사 + 명사 + that은 '너무 ~해서 ~하다'입니다. 뒤에 명사가 있으면 such입니다. so many, so much는 예외적으로 so를 씁니다.
+# 강조의 do
+일반동사 앞에 do/does/did를 넣으면 '정말 ~한다'입니다. 상대가 오해하거나 의심할 때 바로잡는 느낌입니다. 뒤의 동사는 원형이고 do를 가장 크게 말합니다.
+# 감정을 이야기로
+감정 형용사 하나만 말하지 말고 왜 그런지 사실을 붙이세요. We waited for ~처럼 상황을 말하면 감정이 전달됩니다.
+# 강세
+absolutely는 [앱설룯리]로 첫 부분과 세 번째 부분을 살리고, such와 so를 길게 끌면 감정이 살아납니다.
+- I was absolutely exhausted. | 완전히 녹초가 됐어요.
+- It was such a good meal that I ate too much. | 정말 맛있어서 너무 많이 먹었어요.
+- The test was so easy that everyone passed. | 시험이 너무 쉬워서 모두 붙었어요.
+- I do like your idea! | 네 생각 정말 마음에 들어!
+- The staff were incredibly kind. | 직원들이 엄청 친절했어요.
+x It was very freezing. | It was absolutely freezing. | 극단 형용사에는 very를 쓰지 않습니다.
+x It was so a nice day. | It was such a nice day. | 명사가 있으면 such를 씁니다.
+
+@b2-u15-l7
+# 리뷰의 구성
+첫인상 → 기본 정보와 줄거리 → 칭찬할 점(영상, 인물) → 수상과 비판 → 추천입니다. 줄거리는 현재시제로 소개하는 것이 리뷰의 관습입니다.
+# 사실과 의견
+연도, 감독, 수상 내역은 확인할 수 있는 사실입니다. stunning, memorable, the best처럼 평가하는 말이나 I love가 있으면 의견입니다. 한 문장에 둘이 섞이기도 합니다.
+# 강조 표현의 효과
+so full of ~ that you could ~, such a ~ that, 강조의 does, absolutely, What I love most is ~는 리뷰어의 열정을 보여 줍니다. does grow처럼 does 뒤에 동사원형이 오면 '정말로 그렇다'고 힘주는 것입니다.
+# 비판과 답
+Some viewers find ~ slow처럼 다른 사람의 의견을 빌려 단점을 말한 뒤 but으로 자기 생각을 붙입니다. find + 목적어 + 형용사는 '~을 ~하다고 느끼다'입니다.
+# 어휘
+sulky(뾰로통한), wander into(헤매다 들어가다), abandoned(버려진), bathhouse(목욕탕), spirit(정령), witch(마녀), frame(화면 한 장), released(개봉된), recommend(추천하다)를 알아 두세요.
+- The view was so beautiful that I took fifty photos. | 경치가 너무 아름다워서 사진을 쉰 장 찍었다.
+- He does look like his father. | 그는 정말 아버지를 닮았다.
+- What I like most is the music. | 내가 가장 좋아하는 것은 음악이다.
+- I found the ending a little sad. | 나는 결말이 조금 슬프다고 느꼈다.
+- The film was released in 2001. | 그 영화는 2001년에 개봉했다.
+x She does looks tired. | She does look tired. | 강조의 does 뒤에는 동사원형을 씁니다.
+
+@b2-u15-l8
+# 강연자의 이야기 구조
+공감(I know you're tired) → 자신의 초라한 시작 → 힘들었지만 값진 경험 → 교훈 → 행동 촉구입니다. but이 나올 때마다 힘을 주는 쪽으로 방향이 바뀝니다.
+# 강조의 do 듣기
+평서문에서 do가 또렷하고 크게 들리면 강조입니다. 평소라면 필요 없는 자리에 있는 do를 놓치지 마세요. 명령문 앞의 Do는 '꼭 ~하세요'라는 권유입니다.
+# so ~ that으로 정도 알기
+so unfit that I couldn't ~에서 that 뒤의 내용이 얼마나 심했는지 보여 줍니다. that은 [덭]으로 약하게 들립니다. unfit은 '체력이 약한'입니다.
+# such a + 명사
+such a ~는 '정말 ~한'이라는 감탄입니다. so와 달리 뒤에 명사까지 와야 문장이 끝납니다. utterly exhausting의 -ing는 '지치게 하는' 경험이고, 사람이 지쳤으면 exhausted입니다.
+# 조언의 핵심
+don't wait until ~(~할 때까지 기다리지 마라), even if it's only ~(~뿐이라도)를 들으세요. 완벽히 준비된 때는 없다는 말의 뜻을 생각해 보세요. finish line은 '결승선'입니다.
+- You do have a choice. | 당신에게는 분명 선택권이 있습니다.
+- I was so nervous that I forgot my name. | 너무 긴장해서 내 이름도 잊었다.
+- It was such a surprise! | 정말 놀라운 일이었어!
+- Do try it, even if it seems hard. | 어려워 보여도 꼭 해 보세요.
+- The climb was utterly exhausting. | 등산은 완전히 진을 뺐다.
+x I was exhausting after the race. | I was exhausted after the race. | 사람이 느끼는 상태는 -ed 형용사입니다.
+
+@b2-u15-l9
+# 추천글의 다섯 단계
+무엇을 추천하는지 → 간단한 소개(결말은 말하지 않기) → 가장 좋은 점 → 아쉬운 점 하나 → 누구에게 추천하는지로 씁니다.
+# 열정을 문법으로
+so + 형용사 + that, such + a + 형용사 + 명사 + that으로 정도를 보여 주세요. '너무 재미있어서 새벽까지 읽었다'처럼 that 뒤의 구체적인 행동이 설득력을 만듭니다. 강조의 do와 absolutely는 한두 번만 씁니다.
+# 두 문장 합치기
+The film was funny. I watched it twice. → The film was so funny that I watched it twice. very를 so로 바꾸고 결과를 that으로 이으면 됩니다.
+# 단점 넣기
+The only drawback is that ~(유일한 단점은 ~), Although ~, ~로 하나만 짧게 말하면 오히려 믿음이 갑니다.
+# recommend 쓰기
+highly recommend + 명사 + to + 사람입니다. 사람을 바로 뒤에 두지 않습니다. 누구에게 맞을지 anyone who ~로 좁히면 마무리가 자연스럽습니다. a must-read, well worth a visit도 좋습니다.
+- If you visit one café this year, make it this one. | 올해 카페를 한 곳만 간다면 여기로 하세요.
+- It was such a moving story that I cried. | 너무 감동적인 이야기라 울었다.
+- The only drawback is the price. | 유일한 단점은 가격이다.
+- It is well worth a visit. | 충분히 가 볼 만하다.
+- I highly recommend it to anyone who loves food. | 음식을 좋아하는 모든 사람에게 적극 추천한다.
+x I recommend you this book. | I recommend this book to you. | recommend + 물건 + to + 사람 순서입니다.
+
+@b2-u16-l4
+# 협상은 조건의 교환
+그냥 깎아 주지 말고 '당신이 ~하면 우리가 ~하겠다'로 주고받습니다. If you can ~, we'll ~은 현실적인 제안, If we + 과거형, would you ~?는 조심스럽게 떠보는 제안입니다.
+# 완곡하게 말하기
+Your price is too high 대신 That's a little higher than we expected라고 하면 관계를 해치지 않습니다. Would you be able to ~?(~해 주실 수 있을까요?), We could accept ~(~은 받아들일 수 있습니다)도 익히세요.
+# 조건 붙이기
+provided that, as long as는 '~한다는 조건으로'입니다. 뒤에는 현재시제를 쓰고 will을 쓰지 않습니다. We could agree to that, provided that ~으로 양보와 요구를 함께 냅니다.
+# 거절을 듣고 역제안하기
+We can't go below ~(~ 아래로는 안 됩니다)는 상대의 한계선입니다. 가격이 막히면 배송, 결제 기간, 수량 같은 다른 항목을 바꿔 제안하세요. per unit은 '한 개당'입니다.
+# 합의 확인
+So, just to confirm: 뒤에 항목을 차례로 말하고 메일로 남기겠다고 합니다. 조건을 말할 때는 if 부분을 올리고 결과를 내려 끝맺으세요.
+- If you order 500, we'll give you a discount. | 500개를 주문하시면 할인해 드리겠습니다.
+- That's a bit more than our budget allows. | 저희 예산보다 조금 높네요.
+- We could agree, as long as you deliver on time. | 제때 배송해 주신다면 동의할 수 있습니다.
+- If we signed today, would you lower the price? | 오늘 계약하면 가격을 낮춰 주시겠어요?
+- Just to confirm, that's 200 units by June. | 확인하자면 6월까지 200개입니다.
+x provided that you will pay early | provided that you pay early | 조건절에는 현재시제를 씁니다.
+
+@b2-u16-l7
+# 개념의 정의부터
+position과 interest처럼 글의 중심 개념은 줄표(—)나 콜론 뒤에서 정의됩니다. what they say they want(원한다고 말하는 것)와 why they want it(원하는 이유)의 차이를 자기 말로 정리해 보세요.
+# 이야기가 보여 주는 것
+예화는 바로 앞의 원칙을 설명합니다. 겉보기에 공평한 결과가 왜 최선이 아니었는지, 무엇을 물어봤어야 했는지 생각하세요. If they had ~, each could have ~는 실제로는 그렇게 하지 않아 놓친 결과입니다.
+# 원칙 세기
+First, Second, Third, Finally로 네 가지가 나옵니다. NOT을 묻는 문제는 하나씩 확인하며 지우세요. 명령문의 동사(separate, focus, invent, insist)가 핵심입니다.
+# BATNA
+약자가 처음 나오면 바로 옆에 풀어 쓴 말이 있습니다. 합의가 안 될 때 택할 최선의 다른 길이라는 뜻입니다. 이것을 알면 언제 물러날지 정할 수 있습니다. provided that 뒤에는 조심할 점이 나옵니다.
+# 어휘
+negotiation(협상), peel(껍질), mutual gain(서로의 이익), objective criteria(객관적 기준), threat(위협), walk away from(~에서 물러나다), insist on(~을 고집하다), illustrate(예로 보여 주다)를 알아 두세요.
+- Ask why they want it, not just what they want. | 무엇을 원하는지만이 아니라 왜 원하는지 물으세요.
+- If we had talked, we could have found a solution. | 이야기했다면 해결책을 찾을 수 있었을 것이다.
+- She insisted on using fair rules. | 그녀는 공정한 규칙을 쓰자고 고집했다.
+- It may be wiser to walk away. | 물러나는 것이 더 현명할 수 있다.
+- The story illustrates the point well. | 그 이야기는 요점을 잘 보여 준다.
+x He insisted to pay. | He insisted on paying. | insist on + -ing입니다.
+
+@b2-u16-l8
+# 숫자가 움직이는 대화
+회사의 첫 제안 → 지원자의 희망 → 회사의 거절과 대안 → 지원자의 조건부 수락 순서로 금액이 바뀝니다. 금액마다 누가 말했는지 적으세요. forty-two thousand는 42,000입니다.
+# 완곡한 희망
+I was hoping for something closer to ~는 과거진행형이지만 지금의 희망을 부드럽게 말하는 표현입니다. closer to는 '~에 더 가까운'이니 뒤의 숫자가 원하는 금액입니다.
+# 거절 속의 가능성
+We can't ~ right now, but we could ~에서 but 뒤가 대안입니다. review your salary는 '급여를 다시 검토하다'이지 반드시 올려 준다는 약속이 아닙니다. provided that 뒤에 조건이 있습니다. meet targets는 '목표를 달성하다'입니다.
+# 가정으로 한 제안
+If you were able to ~, I'd be happy to ~는 '~해 주신다면 ~하겠습니다'라는 정중한 조건입니다. 금액 외의 조건(재택근무, 휴가)도 함께 들으세요.
+# 희망 급여 말하기
+I was hoping for something around ~, given my ~(제 ~을 고려하면)로 근거를 붙입니다. win-win은 '양쪽 모두에게 이로운 결과'입니다.
+- We'd like to offer you the job. | 귀하에게 이 자리를 제안하고 싶습니다.
+- I was hoping for a little more. | 조금 더 받기를 바랐습니다.
+- We could offer more holidays instead. | 대신 휴가를 더 드릴 수 있습니다.
+- I'd accept if you were able to pay for training. | 교육비를 내주신다면 받아들이겠습니다.
+- Given my experience, I think that's fair. | 제 경력을 고려하면 적절하다고 생각합니다.
+x forty-two thousands pounds | forty-two thousand pounds | 숫자 뒤의 thousand에는 -s를 붙이지 않습니다.
+
+@b2-u16-l9
+# 후속 이메일의 목적
+말로 합의한 내용을 글로 남겨 오해를 막는 것입니다. 감사 → 합의 내용 확인 → 남은 문제와 제안 → 다음 단계 → 끝인사 순으로 씁니다.
+# 첫 문장
+Thank you for + -ing/명사로 시작합니다. Thank you for your time yesterday.처럼요. 바로 요구부터 꺼내거나 How are you doing? 같은 친구 말투로 시작하지 않습니다.
+# 합의 내용 정리하기
+I am writing to confirm ~ 뒤에 가격, 수량, 날짜를 짧은 문장이나 목록으로 씁니다. As agreed(합의한 대로), As discussed(논의한 대로)를 활용하세요. 숫자와 날짜는 다시 확인합니다.
+# 조건과 완곡한 제안
+provided that, as long as로 조건을 붙입니다. if보다 '반드시 충족되어야 한다'는 느낌이 강합니다. 남은 문제는 Would it be possible to ~?, We could ~ if ~로 부드럽게 제안합니다.
+# 끝맺기
+Please let me know if I have missed anything.(빠진 것이 있으면 알려 주세요), I look forward to working with you.가 무난합니다.
+- Thank you for your time on Monday. | 월요일에 시간을 내주셔서 감사합니다.
+- As agreed, the price will be $12 per unit. | 합의한 대로 가격은 개당 12달러입니다.
+- We will pay early provided that the goods arrive on time. | 상품이 제때 도착한다면 일찍 결제하겠습니다.
+- Would it be possible to deliver in two stages? | 두 번에 나누어 배송하는 것이 가능할까요?
+- Please let me know if I have missed anything. | 빠진 것이 있으면 알려 주십시오.
+x I look forward to work with you. | I look forward to working with you. | look forward to 뒤에는 -ing입니다.
+
+@b2-u1-l1
+# 이야기를 이루는 부분
+anecdote는 실제로 겪은 짧고 재미있는 이야기, plot은 소설이나 영화의 줄거리입니다. twist는 예상을 뒤집는 반전으로 a twist at the end라고 하고, flashback은 과거로 돌아가는 장면입니다. 돌아가는 방향이 있으므로 뒤에 오는 전치사도 '~로'의 뜻을 가집니다.
+# 평가하고 놀라움을 전하는 말
+gripping은 grip(꽉 쥐다)에서 나온 말로 '눈을 뗄 수 없는'입니다. 책이나 영화에 쓰고 사람에게는 쓰지 않습니다. unexpectedly는 '예상치 못하게'라는 부사이며, 구어에서는 맑은 하늘의 번개를 떠올리게 하는 관용구로 바꿔 말할 수 있습니다. I didn't see it coming은 '그럴 줄 몰랐다'입니다.
+- She told us an anecdote about her first job. | 그녀는 첫 직장에 얽힌 일화를 들려줬다.
+- The plot is simple, but the twist is brilliant. | 줄거리는 단순하지만 반전이 훌륭하다.
+x a reversal at the end of the film | a twist at the end of the film | 이야기의 반전은 twist입니다.
+
+@b2-u1-l5
+# 보는 방법이 다른 동사
+glance는 잠깐 흘끗 보는 것, stare는 오래 빤히 보는 것입니다. 둘 다 보는 대상 앞에 at을 씁니다. gaze는 감탄하며 바라보는 느낌입니다. 이야기에서 look 대신 이런 동사를 쓰면 부사 없이도 장면이 살아납니다.
+# 갑작스러운 움직임
+grab은 재빨리 움켜잡는 것, rush는 급히 가는 것, scream은 높은 소리로 비명을 지르는 것입니다. collapse는 사람이면 기운이 빠져 '쓰러지다', 건물이면 '무너지다'입니다. 모두 규칙 동사이고 grab은 과거형에서 b를 한 번 더 씁니다. grab a coffee는 '간단히 커피 한잔하다'라는 일상 표현입니다.
+- He grabbed his coat and ran out. | 그는 외투를 움켜쥐고 뛰어나갔다.
+- The old bridge collapsed in the storm. | 폭풍에 오래된 다리가 무너졌다.
+x She glanced to the clock. | She glanced at the clock. | 보는 대상 앞에는 at을 씁니다.
+
+@b2-u2-l1
+# 결정과 그 뒤에 오는 것
+결정은 do가 아니라 make와 함께 make a decision입니다. consequence는 행동 뒤에 따라오는 결과로 대개 좋지 않은 일에 쓰며, '결과들'을 뭉뚱그려 말할 때 복수로 씁니다. result는 좋고 나쁨이 없는 중립적인 말입니다. reconsider는 re-(다시) + consider(생각하다)입니다.
+# 인생의 갈림길
+at a crossroads는 어느 쪽으로 갈지 정해야 하는 때입니다. 모양은 -s로 끝나지만 앞에 a가 옵니다. turning point는 이미 방향이 바뀐 순간입니다. hindsight는 일이 지난 뒤에야 보이는 깨달음으로 with나 in과 함께 쓰고 관사를 붙이지 않습니다. life-changing은 명사 앞에서 하이픈으로 잇습니다.
+- We have to live with the consequences. | 우리는 그 결과를 감당해야 한다.
+- In hindsight, it was the right choice. | 돌이켜 보면 옳은 선택이었다.
+x I did an important decision. | I made an important decision. | decision은 make와 짝입니다.
+
+@b2-u2-l5
+# 운, 운명, 우연
+luck은 '운'으로 셀 수 없습니다. '행운 하나'라고 하려면 a piece of luck이나 a stroke of luck이라고 합니다. fate는 정해진 운명, coincidence는 서로 상관없는 두 일이 겹친 우연의 일치입니다. coincidence는 셀 수 있어 a가 붙습니다.
+# 부사로 말하기
+by chance는 '계획 없이 우연히'이고 on purpose(일부러)의 반대입니다. narrowly는 avoid, escape, miss와 함께 '아슬아슬하게'라는 뜻입니다. fortunate는 lucky보다 격식 있는 말로 be fortunate to + 동사로 씁니다. be meant to는 '~할 운명이다'라는 표현으로 fate와 잘 어울립니다.
+- We met by chance on a train. | 우리는 기차에서 우연히 만났다.
+- He narrowly escaped injury. | 그는 간신히 부상을 면했다.
+x I had a good luck. | I had good luck. | luck에는 a를 붙이지 않습니다.
+
+@b2-u3-l1
+# 책임지지 않고 전하는 말
+뉴스는 확인되지 않은 일을 단정하지 않습니다. allegedly는 범죄나 잘못의 혐의가 있을 때, reportedly는 보도로 전해졌을 때 쓰는 부사입니다. claim은 '~라고 주장하다'로, 말한 사람이 옳은지 쓰는 사람은 모른다는 거리를 둡니다. 한국어의 '클레임(불만 제기)'은 complaint입니다.
+# 출처를 밝히는 말
+according to 뒤에는 다른 사람이나 자료가 옵니다. 내 생각에는 쓸 수 없습니다. source는 정보가 나온 곳, spokesperson은 회사나 기관을 대신해 말하는 대변인입니다. rumour는 근거가 불확실한 소문으로 spread(퍼지다)와 함께 씁니다. 이름을 밝히지 않은 출처는 an anonymous source입니다.
+- The singer is reportedly planning a new album. | 그 가수는 새 앨범을 준비 중이라고 전해진다.
+- He claims to be a doctor. | 그는 자신이 의사라고 주장한다.
+x According to my opinion, it's true. | In my opinion, it's true. | 내 의견에는 according to를 쓰지 않습니다.
+
+@b2-u3-l5
+# 맡겨서 하는 일
+수리나 설치를 남에게 맡길 때는 have + 물건 + 과거분사를 씁니다. have my car repaired는 '차를 수리 맡기다'입니다. repair, install, deliver, dry-clean 같은 동사가 이 자리에 자주 옵니다. 내가 직접 했다면 I repaired my car라고 해야 하니 뜻이 달라집니다.
+# 누구에게 맡길까
+plumber는 물과 관을 고치는 배관공으로 b가 소리 나지 않아 [플러머]입니다. mechanic은 자동차나 기계의 정비사, electrician은 전기 기사입니다. 세탁소는 물 없이 빠는 곳이라는 뜻이며, 가게 이름이라 's가 붙습니다. beyond repair의 beyond는 '~의 범위를 넘은'입니다.
+- I had my bike repaired yesterday. | 어제 자전거를 수리 맡겼다.
+- They delivered the sofa this morning. | 오늘 아침에 소파가 배달되었다.
+x I cut my hair at the salon. (남이 잘라 줌) | I had my hair cut at the salon. | 남이 해 준 일에는 have + 목적어 + 과거분사입니다.
+
+@b2-u4-l1
+# 뜻에 따라 고르는 연결어
+더할 때는 furthermore와 moreover, 결과는 consequently와 therefore, 예상과 다를 때는 nevertheless, 두 가지를 나란히 견줄 때는 whereas입니다. 뜻이 비슷해 보여도 앞뒤 문장의 관계를 먼저 따져야 합니다. 더하는 말과 뒤집는 말을 바꾸면 글의 논리가 거꾸로 됩니다.
+# 접속사와 부사의 구두점
+whereas는 접속사라서 쉼표 하나로 두 절을 잇습니다. 나머지는 부사여서 두 문장을 쉼표만으로 붙일 수 없습니다. 마침표로 끊고 새 문장을 시작하거나 세미콜론을 쓰고, 부사 뒤에 쉼표를 찍습니다. 모두 글에서 쓰는 격식 있는 말이라 대화에서는 also, so, but이 자연스럽습니다.
+- He likes tea, whereas I prefer coffee. | 그는 차를 좋아하는 반면 나는 커피가 더 좋다.
+- The plan is cheap. Moreover, it is simple. | 그 계획은 싸다. 게다가 간단하다.
+x It rained, nevertheless we went. | It rained. Nevertheless, we went. | 부사로 두 문장을 이을 때 쉼표만으로는 부족합니다.
+
+@b2-u4-l5
+# 원인에서 결과로, 결과에서 원인으로
+A leads to B는 원인이 앞, due to는 결과가 앞에 오고 원인이 뒤에 옵니다. due to 뒤에는 문장이 아니라 명사가 옵니다. 문장을 쓰려면 because를 씁니다. lead to와 contribute to의 to는 전치사라서 뒤에 명사나 -ing가 옵니다. 동사원형을 쓰면 틀립니다.
+# 원인의 크기와 성격
+factor는 여러 원인 가운데 하나, trigger는 총의 방아쇠처럼 일을 갑자기 터지게 하는 계기입니다. contribute to는 '일부 원인이 되다'라 lead to보다 책임을 약하게 말합니다. impact는 큰 영향으로 have an impact on의 꼴로 씁니다. effect on과 전치사가 같습니다.
+- The mistake led to a long delay. | 그 실수는 긴 지연으로 이어졌다.
+- Cost was the main factor. | 비용이 주된 요인이었다.
+x due to it rained | due to the rain | due to 뒤에는 명사를 씁니다.
+
+@b2-u5-l1
+# 앞날을 말하는 단어
+trend는 오래 이어지는 변화의 방향으로 a trend towards/in으로 씁니다. forecast는 자료를 바탕으로 한 예측이고 weather forecast가 대표적입니다. foresee는 fore-(미리) + see로 '내다보다'입니다. 과거형은 foresaw이고, 부정문에서 문제나 어려움과 함께 자주 나옵니다.
+# 일어날 일의 성격
+inevitable은 막을 수 없는 일, emerge는 숨어 있거나 없던 것이 드러나는 것입니다. emerge는 스스로 나타나는 동사라 수동태로 쓰지 않습니다. long-term은 명사 앞에 하이픈으로 붙는 형용사이고, '장기적으로'라는 부사구는 in the long term으로 띄어 씁니다. 반대말은 short-term입니다.
+- New problems have emerged. | 새로운 문제들이 생겨났다.
+- Change is inevitable. | 변화는 피할 수 없다.
+x A new trend was emerged. | A new trend emerged. | emerge는 수동태로 쓰지 않습니다.
+
+@b2-u5-l5
+# 기술이 바꾸는 사회
+automation은 사람이 하던 일을 기계가 저절로 하게 하는 것, AI는 기계가 판단하고 배우는 기술입니다. innovation은 새로운 생각이나 방법인 '혁신'입니다. 동사는 innovate, 형용사는 innovative이니 명사 앞에 오는 자리에는 형용사를 고르세요. 세 단어 모두 셀 수 없는 뜻으로 많이 씁니다.
+# 편리함의 다른 면
+privacy는 남에게 보이지 않을 권리, surveillance는 지켜보는 감시입니다. under surveillance는 '감시를 받는'입니다. divide는 명사일 때 '격차, 틈'으로 the digital divide는 기술을 쓸 수 있는 사람과 없는 사람의 차이를 말합니다. privacy는 영국에서 [프리버시], 미국에서 [프라이버시]로 읽습니다.
+- Automation has changed factory work. | 자동화는 공장 일을 바꾸었다.
+- People worry about their privacy online. | 사람들은 온라인 사생활을 걱정한다.
+x an innovation idea | an innovative idea | 명사 앞에는 형용사 innovative입니다.
+
+@b2-u6-l1
+# 토론의 흐름
+motion은 오늘 찬반을 가릴 안건입니다. '움직임'이라는 뜻만 알면 헷갈립니다. 한쪽이 argument를 내면 다른 쪽이 counterargument로 맞섭니다. counter-는 '맞서는'이라는 뜻입니다. rebut은 그 주장이 틀렸음을 이유를 들어 보이는 것이고, 단순히 반대한다고 말하는 disagree보다 강합니다.
+# 인정하면서 버티기
+concede는 이기고 싶지만 어쩔 수 없이 '인정하다'이고, valid는 이치에 맞는 '타당한'입니다. a valid point를 인정한 다음 반박하면 말에 힘이 생깁니다. point of view 앞에는 from을 써서 '~의 관점에서'라고 합니다. in my opinion과 전치사가 섞이지 않게 덩어리로 외우세요. valid는 여권이나 표가 '유효한'도 됩니다.
+- I concede that the cost is high. | 비용이 높다는 점은 인정한다.
+- From a student's point of view, it's unfair. | 학생 관점에서는 불공평하다.
+x That's a counterargue. | That's a counterargument. | '반론'은 명사 counterargument입니다.
+
+@b2-u6-l5
+# 옳고 그름을 말하는 단어
+moral은 개인이 느끼는 선악, ethical은 직업이나 사회가 정한 옳음의 기준에 가깝습니다. ethical 앞에 un-을 붙이면 '비윤리적인'입니다. 명사는 ethics로 -s가 붙습니다. moral이 명사면 이야기가 주는 '교훈'입니다. morale(사기)과 철자와 강세가 다릅니다.
+# 판단이 어려울 때
+dilemma는 어느 쪽을 골라도 문제가 남는 상황으로, 단순히 어려운 문제에는 쓰지 않습니다. justify는 '정당한 이유를 대다'이며 뒤에 동사가 오면 -ing를 씁니다. consent는 허락하는 '동의'로 give consent, without consent라고 합니다. controversial은 사람마다 의견이 크게 갈리는 것입니다.
+- It was a moral dilemma. | 그것은 도덕적 딜레마였다.
+- She gave her consent in writing. | 그녀는 서면으로 동의했다.
+x How can you justify to lie? | How can you justify lying? | justify 뒤에는 -ing가 옵니다.
+
+@b2-u7-l1
+# 증거의 세기를 나누는 동사
+demonstrate는 분명히 '입증하다', indicate는 '그런 것 같다고 나타내다'로 더 조심스럽습니다. suggest도 약한 쪽입니다. 연구 결과를 말할 때 증거보다 센 동사를 쓰면 과장이 됩니다. prove는 거의 완전한 증명이라 학술 글에서도 아껴 씁니다.
+# 글에서 하는 일을 말하는 동사
+analyse는 부분으로 나누어 살피는 것, assess는 가치나 정도를 따지는 것, illustrate는 예나 그림으로 보여 주는 것, highlight는 중요한 점이 눈에 띄게 하는 것입니다. assess는 s가 두 번씩 네 개입니다. 미국식은 analyze, 명사는 analysis입니다. 모두 바로 뒤에 목적어가 오고 about을 쓰지 않습니다.
+- The results demonstrate a clear link. | 결과는 분명한 연관성을 보여 준다.
+- We need to assess the damage. | 피해를 평가해야 한다.
+x This essay analyses about crime. | This essay analyses crime. | analyse 뒤에 about이 없습니다.
+
+@b2-u7-l5
+# 셀 수 없는 학술 명사
+research, evidence, data는 셀 수 없는 것으로 다룹니다. a research, evidences라고 하지 않고 some research, a piece of evidence라고 합니다. 연구 한 건은 a study입니다. data는 전통적으로 복수라 격식 있는 글에서는 The data show도 보이지만, a를 붙이지 않는 것은 같습니다.
+# 자료를 모으고 밝히기
+do나 conduct와 함께 do research, conduct a survey라고 합니다. survey는 여러 사람에게 묻는 설문, statistics는 숫자로 정리한 통계, findings는 연구로 알아낸 결과로 보통 복수입니다. cite는 출처를 밝히며 인용하는 것이고 [싸잇]으로 site, sight와 소리가 같습니다.
+- Several studies support this idea. | 여러 연구가 이 생각을 뒷받침한다.
+- She cited three recent reports. | 그녀는 최근 보고서 세 편을 인용했다.
+x many researches | a lot of research | research는 셀 수 없습니다.
+
+@b2-u8-l1
+# 일을 진행하는 구동사
+draw up은 계약서나 계획을 '작성하다', carry out은 조사나 계획을 '실행하다', follow up은 끝난 뒤 '이어서 챙기다'입니다. put forward는 의견이나 안을 앞으로 내놓는 그림이라 '제안하다'입니다. 격식 있는 한 단어로는 각각 prepare, conduct, propose가 됩니다.
+# 맡고 물러나기
+take on은 책임이나 일을 '떠맡다', step down은 높은 자리에서 '물러나다'입니다. step down은 목적어가 없고 from + 직책으로 말합니다. carry out, draw up, take on, put forward는 it이 가운데로 들어갑니다. follow up은 on과 함께 follow up on the email처럼 씁니다. carry의 과거형은 y가 i로 바뀝니다.
+- They carried out the plan on time. | 그들은 계획을 제때 실행했다.
+- He stepped down as chairman. | 그는 의장직에서 물러났다.
+x We carried out it. | We carried it out. | it은 두 단어 사이에 넣습니다.
+
+@b2-u8-l5
+# 일정이 어디쯤인지
+on track은 기차가 선로 위에 있듯 '계획대로', behind schedule은 '늦은', ahead of schedule은 '예정보다 빠른'입니다. behind에는 of가 없고 ahead에는 of가 있습니다. milestone은 길가의 거리 표석에서 나온 말로 큰 진전이 있는 단계입니다.
+# 무엇에 힘을 쓸지
+prioritise는 '먼저 할 일을 정하다'라는 동사이고 명사는 priority입니다. my 뒤나 형용사 뒤에는 명사가 와야 합니다. allocate는 돈, 시간, 사람을 '배정하다'로 allocate A to B라고 합니다. deliverable은 정해진 날까지 넘겨주어야 하는 결과물로 주로 복수로 씁니다. 미국식 철자는 prioritize입니다.
+- We're two weeks behind schedule. | 일정보다 2주 늦었다.
+- Let's prioritise the urgent tasks. | 급한 일부터 우선 처리하자.
+x We are behind of schedule. | We are behind schedule. | behind 뒤에는 of가 없습니다.
+
+@b2-u9-l1
+# 모험이냐 안전이냐
+take the plunge는 차가운 물에 뛰어드는 그림으로, 오래 망설이던 일을 '드디어 저지르다'입니다. play it safe는 반대로 위험을 피하는 것입니다. 관용구 안의 the와 it은 바꾸거나 빼지 않습니다. follow your heart는 계산보다 마음을 따르라는 말로 your를 my, her로 바꿀 수 있습니다.
+# 선택의 대가
+commitment는 오래 책임지겠다는 약속으로 m이 둘, t는 하나씩입니다. make a commitment라고 하며, 연애에서는 진지한 관계를 뜻하기도 합니다. sacrifice는 소중한 것을 내놓는 '희생'으로 make sacrifices for라고 합니다. gap year는 진학이나 취업 전에 쉬거나 경험을 쌓는 한 해로 take a gap year라고 합니다.
+- She took a gap year before university. | 그녀는 대학 가기 전에 1년을 쉬었다.
+- Marriage is a serious commitment. | 결혼은 진지한 약속이다.
+x I'll play safe it. | I'll play it safe. | it은 play와 safe 사이에 옵니다.
+
+@b2-u9-l5
+# 일하는 방식
+freelance는 회사에 속하지 않고 일감마다 계약하는 것으로 형용사, 부사, 동사로 모두 씁니다. 사람은 freelancer입니다. entrepreneur는 스스로 사업을 일으키는 사람으로 프랑스어에서 와 강세가 맨 뒤 [너]에 있습니다. '프리터'나 '프리' 같은 줄임말은 통하지 않습니다.
+# 배우면서 준비하기
+apprenticeship은 기술을 현장에서 돈을 받으며 여러 해 배우는 과정, internship은 비교적 짧은 실무 체험입니다. qualification은 시험이나 교육으로 얻은 자격입니다. vocation은 '하늘이 준 일'이라는 느낌의 천직으로, 글자 하나가 다른 vacation과 뜻이 전혀 다릅니다.
+- He works freelance from home. | 그는 집에서 프리랜서로 일한다.
+- She did an internship at a bank. | 그녀는 은행에서 인턴을 했다.
+x I'm a freelance. | I'm a freelancer. | 사람을 말할 때는 freelancer입니다.
+
+@b2-u10-l1
+# 뉴스를 만드는 말
+headline은 기사 제목이고, 크게 보도되는 것은 make headlines로 관사 없이 복수입니다. breaking news는 방금 들어온 속보입니다. news는 -s로 끝나도 셀 수 없는 단수라 The news is ~, some news라고 합니다. coverage는 어떤 일을 다루는 보도로 역시 셀 수 없습니다.
+# 누가, 어떻게 전하는가
+correspondent는 해외나 한 분야를 맡은 기자입니다. tabloid는 크고 자극적인 제목으로 유명인의 사생활을 주로 다루는 대중지입니다. 반대로 진지한 신문은 quality newspaper라고 합니다. bias는 '편향'이라는 명사이고 be동사 뒤에는 형용사 biased가 옵니다. against와 쓰면 불리하게, towards와 쓰면 유리하게 치우친 것입니다.
+- The news is good today. | 오늘은 좋은 소식이 있다.
+- The article shows clear bias. | 그 기사는 뚜렷한 편향을 보인다.
+x The report is bias. | The report is biased. | be 뒤에는 형용사 biased를 씁니다.
+
+@b2-u10-l5
+# 퍼지는 것과 따르는 사람
+go viral은 바이러스처럼 짧은 시간에 퍼지는 것으로 과거형은 went viral입니다. follower는 계정을 따르는 사람, influencer는 그 많은 팔로워에게 영향을 주는 사람입니다. follow는 바로 목적어가 와서 follow me라고 하고, 'SNS'는 영어로 social media라고 해야 통합니다.
+# 보이지 않는 거름망
+algorithm은 무엇을 보여 줄지 정하는 계산 규칙입니다. 그 결과 비슷한 의견만 되돌아오는 방이 echo chamber, 즉 메아리 방입니다. misinformation은 information처럼 셀 수 없습니다. 잘못 알고 퍼뜨리는 것이고, 일부러 속이려고 만든 것은 disinformation이라고 구별합니다.
+- Her song went viral last year. | 그녀의 노래는 작년에 급속히 퍼졌다.
+- I found it on social media. | 소셜 미디어에서 찾았어.
+x I saw it on SNS. | I saw it on social media. | SNS는 영어권에서 잘 통하지 않습니다.
+
+@b2-u11-l1
+# 추측의 근거
+speculate는 정보가 부족한 채 '이럴까 저럴까' 하는 것으로 speculate about이라고 합니다. assumption은 확인하지 않고 사실로 여기는 것이며 make와 짝을 이룹니다. presumably는 '상황을 보니 아마'로, 근거가 있어 maybe보다 확신이 큽니다. 문장 앞이나 동사 앞에 놓습니다.
+# 그럴듯함과 성급함
+plausible은 이야기가 '그럴듯한'이지 '사실인'이 아닙니다. 반대말은 implausible입니다. jump to conclusions는 충분히 알아보지 않고 결론으로 뛰어넘는 것으로 conclusions를 복수로 씁니다. likelihood는 likely의 명사로, in all likelihood는 '십중팔구'라는 굳은 표현입니다.
+- It's a plausible explanation. | 그럴듯한 설명이다.
+- Don't jump to conclusions. | 성급하게 결론 내리지 마.
+x It has a high likely. | There is a high likelihood. | 명사는 likelihood입니다.
+
+@b2-u11-l5
+# 수사 드라마의 단어
+investigate는 '조사하다'로 뒤에 about 없이 바로 대상이 옵니다. 명사로 바꾸면 an investigation into가 됩니다. motive는 범행을 한 이유, alibi는 그 시간에 다른 곳에 있었다는 증명입니다. alibi는 [앨러바이]로 읽으며 have an alibi for + 시간이라고 합니다.
+# 범인과 은폐
+culprit은 잘못을 한 사람인데, 사람 말고도 문제의 원인에 the main culprit이라고 쓸 수 있습니다. suspect는 아직 의심만 받는 사람이라 culprit과 다릅니다. forensic은 과학으로 증거를 찾는 일을 꾸미는 형용사입니다. 숨기는 행동은 동사 cover up으로 띄우고, 그 사건은 명사 cover-up으로 하이픈을 넣습니다.
+- The culprit was never found. | 범인은 끝내 잡히지 않았다.
+- They tried to cover up the mistake. | 그들은 실수를 은폐하려 했다.
+x We investigated about the case. | We investigated the case. | investigate 뒤에는 about이 없습니다.
+
+@b2-u12-l1
+# 분위기를 고르는 형용사
+bustling은 사람과 활기가 넘치는 긍정적인 '북적이는'으로 with와 함께 씁니다. crowded는 답답하다는 느낌이 섞입니다. tranquil은 고요하고 평화로운 곳, picturesque는 엽서처럼 예쁜 마을이나 풍경에 씁니다. picturesque는 [픽처레스크]로 끝이 -que입니다.
+# 강한 인상을 주는 말
+dazzling은 눈이 부실 만큼 빛나거나 뛰어난 것, breathtaking은 숨이 멎을 만큼 아름다운 것입니다. 이런 -ing 형용사는 감동을 '주는' 쪽을 꾸밉니다. vivid는 기억, 색, 꿈, 묘사와 어울려 '생생한'입니다. 이미 강한 단어라 very 대신 absolutely나 truly를 씁니다.
+- I had a vivid dream last night. | 어젯밤 생생한 꿈을 꿨다.
+- It's a tranquil place by a lake. | 호숫가의 고요한 곳이다.
+x a very breathtaking view | an absolutely breathtaking view | 강한 형용사에는 absolutely가 어울립니다.
+
+@b2-u12-l5
+# 땅의 모양 그리기
+landscape는 넓은 땅의 전체 모습, valley는 산 사이의 낮은 땅, cliff는 바다나 땅 위로 깎아지른 절벽, meadow는 풀과 꽃이 있는 들판입니다. 하나씩 외우기보다 산에서 바다로 내려오는 그림을 그리며 놓아 보세요. scenery도 풍경이지만 셀 수 없습니다.
+# 거친 것과 차가운 것
+rugged는 바위가 많고 울퉁불퉁해 거친 땅에 씁니다. 사람 얼굴에 쓰면 '남성적으로 다부진'이라는 칭찬이 되기도 합니다. glacier는 천천히 움직이는 거대한 얼음으로 영국은 [글래시어], 미국은 [글레이셔]입니다. cliff는 f가 두 개입니다. '~의 끝, 가장자리'는 on the edge of로 말합니다.
+- Cows were eating grass in the meadow. | 소들이 풀밭에서 풀을 뜯고 있었다.
+- The glacier is melting quickly. | 빙하가 빠르게 녹고 있다.
+x beautiful sceneries | beautiful scenery | scenery는 셀 수 없습니다.
+
+@b2-u13-l1
+# 말한 사람의 태도가 담긴 동사
+allege는 증명되지 않은 잘못을 '주장하다', acknowledge는 사실을 '인정하다', insist는 물러서지 않고 '고집하다', dismiss는 들을 가치가 없다고 '일축하다'입니다. dismiss는 직원을 '해고하다'라는 뜻도 있고, 의견을 어떻게 여겼는지는 as로 덧붙입니다.
+# 동사마다 다른 뒷모양
+reassure와 persuade는 반드시 사람을 목적어로 씁니다. reassure + 사람 + that, persuade + 사람 + to + 동사입니다. insist는 on + -ing나 that절과 씁니다. acknowledge와 allege는 바로 that절이 옵니다. 말하는 내용만 외우지 말고 뒤에 누가 오는지까지 함께 익히세요.
+- She persuaded me to apply. | 그녀는 나를 설득해 지원하게 했다.
+- He insisted on going alone. | 그는 혼자 가겠다고 고집했다.
+x She persuaded to me to go. | She persuaded me to go. | persuade 뒤에 사람이 바로 옵니다.
+
+@b2-u13-l5
+# 다툼이 커지는 순서
+dispute는 의견이 맞서는 분쟁, lawsuit는 법원으로 가져간 소송입니다. 소송은 file a lawsuit against로 '제기'합니다. breach는 약속이나 법을 어기는 것으로 breach of contract라고 하며, 이미 '위반'이라는 뜻이라 break와 함께 쓰면 겹칩니다. 동사로 breach a contract도 됩니다.
+# 해결로 가는 길
+mediator는 양쪽 사이에서 돕는 중재자로 판결을 내리지는 않습니다. settlement는 돈이나 조건을 정해 끝내는 합의, consensus는 여러 사람의 생각이 하나로 모인 것입니다. 둘 다 reach와 어울립니다. consensus는 c가 앞에 하나뿐이고 가운데는 s입니다.
+- They settled the dispute out of court. | 그들은 법정 밖에서 분쟁을 해결했다.
+- We failed to reach a consensus. | 우리는 합의에 이르지 못했다.
+x They broke a breach of contract. | They breached the contract. | breach 자체가 '어기다'입니다.
+
+@b2-u14-l1
+# 적게 가지고 사는 말
+minimalism은 꼭 필요한 것만 남기는 생활 방식이고 사람은 minimalist입니다. declutter는 de-(없애다) + clutter(잡동사니)로 '안 쓰는 것을 치우다'입니다. downsize는 집이나 회사 규모를 줄이는 것인데, 회사에 쓰면 직원을 줄인다는 뜻이 될 때가 많습니다.
+# 아끼는 사람과 오래가는 방식
+frugal은 낭비하지 않는다는 좋은 뜻이고 stingy는 인색하다는 나쁜 뜻입니다. sustainable은 환경을 해치지 않고 오래 이어 갈 수 있는 것이며 명사가 sustainability입니다. '워라밸'은 work-life balance를 줄인 한국식 말이니 풀어서 말해야 합니다. have나 achieve와 함께 씁니다.
+- I decluttered my desk this morning. | 오늘 아침 책상을 정리했다.
+- Sustainable fashion is growing. | 지속 가능한 패션이 성장하고 있다.
+x good work-life-bal | a good work-life balance | 줄이지 않고 끝까지 말합니다.
+
+@b2-u14-l5
+# 돈을 쓰는 순간
+splurge on은 평소와 달리 큰맘 먹고 쓰는 것이라 후회보다 즐거움이 담깁니다. impulse buy는 계획 없이 산 물건으로 명사입니다. 행동은 buy something on impulse라고 합니다. bargain은 값에 비해 좋은 물건이고, 동사면 '흥정하다'입니다. '바겐세일'은 그냥 sale이라고 합니다.
+# 소비 습관을 설명하는 말
+subscription은 돈을 정기적으로 내는 구독이고 동사는 subscribe to입니다. brand loyalty는 늘 같은 상표를 사는 것입니다. materialistic은 물건과 돈을 가장 중요하게 여기는 태도로, 비판하는 느낌이 있습니다. 형용사는 끝에 -ic까지 붙여야 합니다.
+- I bought these shoes on impulse. | 이 신발은 충동적으로 샀다.
+- She cancelled her subscription. | 그녀는 구독을 취소했다.
+x There's a bargain sale today. | There's a sale today. | '바겐세일'은 sale이면 됩니다.
+
+@b2-u15-l1
+# 강조 부사에도 짝이 있다
+very로 다 해결하지 않고 어울리는 부사를 고르면 훨씬 자연스럽습니다. highly recommended/successful/unlikely, deeply moved/sorry/concerned, bitterly cold/disappointed처럼 굳은 짝으로 외우세요. bitterly는 아프고 쓰라린 느낌이라 좋은 일에는 쓰지 않습니다.
+# 정도가 꽉 찬 말
+absolutely와 utterly는 amazing, impossible처럼 이미 끝까지 간 형용사와 씁니다. utterly는 부정적인 말과 더 자주 만납니다. incredibly는 보통 형용사와 강한 형용사 모두에 쓸 수 있습니다. 부사 자리에 deep처럼 형용사를 쓰지 않도록 -ly를 확인하세요. highly는 '높게'가 아니라 '매우'입니다.
+- I'm deeply sorry for the mistake. | 실수에 대해 깊이 사과드립니다.
+- It's bitterly cold outside. | 밖은 살을 에는 듯 춥다.
+x very impossible | absolutely impossible | 끝까지 간 형용사에는 absolutely를 씁니다.
+
+@b2-u15-l5
+# 보통 말과 극단의 말
+angry → furious, scared → terrified, surprised → astonished, dirty → filthy, hungry → starving, funny → hilarious로 짝지어 외우세요. 오른쪽 단어에는 이미 '매우'가 들어 있습니다. 그래서 very 대신 absolutely나 completely를 쓰고, a bit이나 more와도 잘 쓰지 않습니다.
+# 어떻게 쓰이는지
+terrified of(~을 몹시 무서워하는), furious with + 사람, furious about + 일, astonished at/by처럼 전치사까지 붙여 익히세요. starving은 대화에서 '배고파 죽겠다'는 과장으로 씁니다. filthy는 매우 더럽다는 센 말이라 남의 물건에 쓰면 무례할 수 있습니다. hilarious는 가운데 [레]에 강세가 있습니다.
+- My boss was furious with me. | 상사는 나에게 몹시 화가 났다.
+- The film was absolutely hilarious. | 그 영화는 정말 배꼽 빠지게 웃겼다.
+x I'm very starving. | I'm absolutely starving. | 극단 형용사에는 very를 쓰지 않습니다.
+
+@b2-u16-l1
+# 협상에서 오가는 것
+negotiate는 '협상하다'로 negotiate a price처럼 바로 목적어를 쓰거나, negotiate with + 상대라고 합니다. 상대의 제안에 맞서 내는 새 제안이 counteroffer로, counter와 offer를 붙인 명사입니다. concession은 원하는 것을 조금 내주는 '양보'이고 make와 짝입니다.
+# 힘과 한계
+leverage는 지렛대에서 나온 말로 상대를 움직일 수 있는 힘입니다. deal-breaker는 이것 하나 때문에 거래를 그만둘 만큼 중요한 조건입니다. 반대로 양쪽 모두 얻는 것이 win-win입니다. win-win은 보통 situation이나 solution 앞에서 형용사로 씁니다. 사람을 고르는 이야기에도 deal-breaker를 자주 씁니다.
+- We negotiated a better price. | 우리는 더 좋은 가격으로 협상했다.
+- Having another offer gave her leverage. | 다른 제안이 있어서 그녀는 협상력이 생겼다.
+x We did some concessions. | We made some concessions. | concession은 make와 씁니다.
+
+@b2-u16-l5
+# 계약서를 읽는 단어
+clause는 번호가 붙은 조항 하나, terms는 계약 조건 전체로 '조건'일 때 항상 복수입니다. term이 단수면 '기간, 학기, 용어'가 됩니다. fine print는 작은 글씨로 적힌 불리한 내용을 가리킵니다. 여기서 fine은 '좋은'이 아니라 '가는, 작은'입니다.
+# 서명한 뒤의 책임
+binding은 bind(묶다)에서 나와 '반드시 지켜야 하는'이고 legally와 어울립니다. obligation은 법이나 약속 때문에 해야 하는 의무로 have an obligation to + 동사, under no obligation은 '의무가 없는'입니다. renegotiate는 이미 맺은 계약의 조건을 다시 협상하는 것입니다.
+- Please read the terms carefully. | 조건을 잘 읽어 보세요.
+- You are under no obligation to buy. | 꼭 사셔야 하는 것은 아닙니다.
+x I accept the term of the contract. (조건) | I accept the terms of the contract. | 계약 조건은 복수 terms입니다.
 `,`
+@c1-u1-l4
+# 연설 첫 문장의 도치
+부정이나 제한의 말(Never, Rarely, Not only, Only with ~)을 맨 앞에 놓으면 뒤가 의문문처럼 '조동사 + 주어' 순서로 바뀝니다. I have never seen → Never have I seen입니다. 청중은 끝까지 들어야 뜻을 알 수 있어 집중하게 됩니다.
+# 조동사 고르기
+have/be/can이 있으면 그것을 앞으로, 없으면 do/does/did를 씁니다. did를 쓰면 본동사는 원형으로 돌아갑니다. Not only did we win ~처럼요.
+# Not only A but also B
+앞부분만 도치하고 but 뒤는 보통 어순입니다. 성과 두 가지를 소개할 때 뒤쪽에 더 큰 성과를 둡니다.
+# Only + 부사구
+Only with your help, Only after years of work처럼 only가 부사구를 이끌면 뒤의 주절을 도치합니다. '~해야만 비로소'라는 뜻으로 감사를 전하기 좋습니다.
+# 말하는 속도
+도치는 한 연설에 두세 번이면 충분합니다. 맨 앞의 Never나 Not only를 강하게 말하고 잠깐 멈춘 뒤 이어 가세요. unprecedented(전례 없는), extraordinary(특별한)로 격식을 더합니다.
+- Rarely have I met such a dedicated team. | 이렇게 헌신적인 팀은 좀처럼 만나 보지 못했습니다.
+- Not only did we finish early, but we also saved money. | 일찍 끝냈을 뿐 아니라 돈도 아꼈습니다.
+- Only through hard work did they succeed. | 열심히 노력해서야 비로소 성공했습니다.
+- It is an honour to speak to you today. | 오늘 여러분께 말씀드리게 되어 영광입니다.
+x Never I have seen such courage. | Never have I seen such courage. | 부정어가 앞에 오면 조동사가 주어 앞으로 갑니다.
+x Not only did he won, but he broke the record. | Not only did he win, but he also broke the record. | did 뒤에는 동사원형입니다.
+
+@c1-u1-l7
+# 역사 글과 수사 분석
+이 글은 두 가지를 합니다. 앞에서는 배경(언제, 누가, 왜 위험했나)을, 뒤에서는 문장이 왜 강한지를 설명합니다. 문제도 사실을 묻는 것과 표현의 효과를 묻는 것으로 나뉩니다.
+# 도치가 만드는 효과
+Never나 Rarely를 앞에 두면 주어와 동사가 늦게 나와 듣는 사람이 기다리게 됩니다. By placing ~, the speaker ~(~을 앞에 둠으로써 화자는 ~)가 효과를 설명하는 문장입니다.
+# 주어가 뒤로 간 문장
+Defending the country were ~, On the wall hung ~처럼 배경 정보가 앞에, 새롭고 중요한 주어가 뒤에 옵니다. 영어는 중요한 새 정보를 문장 끝에 두는 경향이 있습니다.
+# Little did they know
+'그들은 전혀 몰랐다'입니다. little이 부정의 뜻이어서 did가 앞으로 나옵니다. 나중에 일어날 큰일을 암시할 때 씁니다.
+# 어휘
+pay tribute to(~에게 경의를 표하다), invasion(침략), airfield(비행장), address(~에게 연설하다), conflict(전투), owe(빚지다), solemn(엄숙한), prolific(다작하는)을 알아 두세요.
+- Little did she know that her life was about to change. | 그녀는 삶이 곧 바뀔 줄 전혀 몰랐다.
+- Standing by the gate was an old soldier. | 문 옆에는 노병이 서 있었다.
+- Seldom has a book caused such debate. | 책 한 권이 이런 논쟁을 일으킨 적은 드물다.
+- The mayor paid tribute to the firefighters. | 시장은 소방관들에게 경의를 표했다.
+x Little they knew about the danger. | Little did they know about the danger. | little이 앞에 오면 did가 필요합니다.
+
+@c1-u1-l8
+# 수상 소감의 흐름
+믿기지 않는 마음 → 오랜 노력 → 동료에 대한 감사 → 상의 의미 → 가족에 대한 감사입니다. 감정은 도치 문장에 실려 나오므로 맨 앞 단어에 집중하세요.
+# 도치를 듣고 바로 풀기
+Never did I ~ → I never ~, Only after ~ did we ~ → We ~ only after ~로 머릿속에서 되돌려 보세요. did가 들리면 과거의 일입니다. 받아쓸 때는 did 뒤가 동사원형입니다.
+# Only after의 시간 순서
+Only after A did B는 'A가 끝난 뒤에야 B'입니다. A가 먼저이고 길며, B가 드디어 이루어진 일입니다. experiment는 '실험'입니다.
+# So + 형용사로 시작하는 문장
+So happy was she that ~은 She was so happy that ~의 도치입니다. '너무 ~해서 ~할 정도'라는 매우 격식 있는 감정 표현입니다. cannot find the words는 '말로 표현할 수 없다'입니다.
+# 말하기
+Never have I felt so + 형용사, Not only is A, but it also ~로 짧게 두 문장을 말해 보세요. 상을 팀에게 돌리는 belong to(~의 것이다)가 겸손한 느낌을 줍니다.
+- Never did I expect such kindness. | 이런 친절은 전혀 기대하지 못했습니다.
+- Only after the third attempt did it work. | 세 번째 시도 만에야 성공했습니다.
+- So moved was he that he couldn't speak. | 그는 너무 감동해서 말을 하지 못했다.
+- This prize belongs to all of us. | 이 상은 우리 모두의 것입니다.
+x Only after years did we found the answer. | Only after years did we find the answer. | did 뒤에는 동사원형을 씁니다.
+
+@c1-u1-l9
+# 공식 성명의 순서
+사실 인정(무슨 일이 언제) → 영향과 사과 → 안전이나 피해 여부 확인 → 조치 → 재발 방지 약속입니다. 변명을 먼저 쓰면 신뢰를 잃습니다.
+# 단호함을 만드는 도치
+At no time(어느 때에도 ~않다), Under no circumstances(어떤 경우에도 ~않다), In no way(결코 ~않다)는 이미 부정이므로 not을 더하지 않고 뒤를 도치합니다. 안전이나 원칙을 분명히 할 때 씁니다.
+# 격식에 맞는 단어
+problem보다 incident나 disruption, fix보다 resolve, say sorry보다 apologise를 씁니다. Don't worry, totally 같은 말과 축약형은 피합니다.
+# 주어를 바꾸어 책임 있게
+we를 주어로 쓰면 책임을 받아들이는 느낌(We apologise), 수동태는 사실 전달(Service was restored)에 알맞습니다. 사과까지 수동태로 쓰면 회피하는 것처럼 보입니다.
+# 재발 방지
+Steps have been taken to ensure that ~(~하도록 조치를 취했다)과 앞으로의 연락처를 넣어 마무리하세요.
+- On 3 June, our service was unavailable for two hours. | 6월 3일 저희 서비스가 두 시간 동안 중단되었습니다.
+- We sincerely apologise for the inconvenience. | 불편을 드려 진심으로 사과드립니다.
+- In no way does this reflect our standards. | 이것은 결코 저희의 기준을 보여 주는 것이 아닙니다.
+- Service was fully restored by noon. | 정오까지 서비스가 완전히 복구되었습니다.
+x At no time staff were not informed. | At no time were staff left uninformed. | at no time 뒤에는 도치하고 부정어를 겹쳐 쓰지 않습니다.
+
+@c1-u2-l4
+# 오해를 푸는 분열문
+문장을 둘로 쪼개 중요한 부분에 빛을 비추는 것이 분열문입니다. It wasn't A that ~; it was B는 '~한 것은 A가 아니라 B다'로 잘못 안 부분을 정확히 짚어 바로잡습니다.
+# What으로 시작하기
+What I meant was that ~(내 말뜻은 ~였다), What I'd like you to do is + 동사원형(해 주었으면 하는 일은 ~이다)입니다. 상대가 잘못 들었다고 탓하지 않고 내 뜻을 다시 설명할 수 있습니다.
+# 이유를 밝히기
+The reason (why) + 문장 + was that ~입니다. 상대가 내 태도를 오해했을 때 실제 이유를 말해 줍니다. was because보다 was that이 정확합니다.
+# The thing is
+'사실은, 문제는 말이야' 하고 조심스럽게 핵심을 꺼내는 말입니다. 뒤에 바로 문장을 이어 갑니다.
+# 관계 회복하기
+No, not at all.로 먼저 안심시키고, 끝에는 앞으로의 방법을 제안합니다. miscommunication은 '의사소통 오류', check in은 '짧게 상황을 확인하다'입니다. meant와 not 뒤의 단어에 강세를 두어 대조를 살리세요.
+- It wasn't the price that worried me; it was the quality. | 걱정한 건 가격이 아니라 품질이었어요.
+- What I need is a clear answer. | 제게 필요한 건 분명한 답이에요.
+- The reason I left early was that I felt ill. | 일찍 간 이유는 몸이 안 좋아서였어요.
+- The thing is, we don't have much time. | 문제는 시간이 많지 않다는 거예요.
+x What I meant it was different. | What I meant was different. | What절이 주어이므로 it을 넣지 않습니다.
+
+@c1-u2-l7
+# 사설 읽는 법
+사설은 사실(언제, 몇 개 회사, 결과)로 시작해 필자의 해석으로 나아갑니다. 숫자가 있는 문장은 사실, often miss, should, seems to have가 있는 문장은 필자의 판단입니다.
+# 분열문이 가리키는 핵심
+It isn't A that matters, it's B / What critics miss is that ~ / It was X, not Y, that ~에서 필자가 가장 하고 싶은 말이 나옵니다. not이나 what으로 시작하는 문장에 밑줄을 그으세요.
+# 조건이 붙은 실험
+provided that ~은 '~한다는 조건으로'입니다. 무엇을 줄이고 무엇을 유지했는지 조건까지 챙겨야 참여자들이 부탁받은 내용을 정확히 고를 수 있습니다.
+# 한계와 조심스러움
+may not tell us ~(~은 알려 주지 못할 수도 있다), All we can say with confidence is that ~(확실히 말할 수 있는 것은 ~뿐이다)은 결론을 부풀리지 않으려는 태도입니다. 스스로 참여한 회사와 원치 않는 회사는 다를 수 있다는 점을 생각하세요.
+# 어휘
+pilot/trial(시범 사업), productivity(생산성), permanent(영구적인), interruption(방해), priority(우선순위), reluctant(내키지 않는), cope(대처하다)를 알아 두세요.
+- What people forget is that change takes time. | 사람들이 잊는 것은 변화에 시간이 걸린다는 점이다.
+- It was the teacher, not the book, that inspired me. | 나에게 영감을 준 것은 책이 아니라 선생님이었다.
+- You may borrow it provided that you return it. | 돌려준다는 조건으로 빌려도 좋다.
+- All we know is that it works. | 우리가 아는 것은 효과가 있다는 것뿐이다.
+x It was the cost that it surprised us. | It was the cost that surprised us. | that 뒤에 it을 또 넣지 않습니다.
+
+@c1-u2-l8
+# 무엇이 바로잡혔는지 듣기
+It was A that ~, not B / What I wrote was A, not B에서 맞는 정보는 A, 잘못 안 정보는 B입니다. 둘 다 들리기 때문에 not이 붙은 쪽을 지우는 것이 요령입니다.
+# 대조 강세
+바로잡는 단어가 가장 크고 높게 들립니다. twelfth와 twentieth, Tuesday와 Thursday처럼 소리가 비슷한 말은 강세와 끝소리를 함께 들으세요. twelfth는 [트웰프스], twentieth는 [트웬티어스]입니다.
+# 이유 듣기
+The reason I ~ was that ~에서 that 뒤가 답입니다. didn't reply처럼 상대가 서운했을 일이 앞에 나오고 뒤에 사정이 나옵니다.
+# All I'm asking is that
+'내가 부탁하는 건 ~뿐이다'로 요구를 작게 보이게 하는 말입니다. copy ~ in은 '이메일 참조에 넣다'입니다. different versions of the document는 '문서의 서로 다른 버전'입니다.
+# 말하기
+What I said was ~, but I can see how it was confusing(헷갈릴 만했다)으로 정정하면서 상대의 체면을 살려 주세요. mix-up은 '혼선'입니다.
+- It was Room 9 that I booked, not Room 5. | 내가 예약한 건 5호실이 아니라 9호실이에요.
+- What she said was fifteen, not fifty. | 그녀가 말한 건 쉰이 아니라 열다섯이에요.
+- All I want is that you listen. | 내가 원하는 건 들어 달라는 것뿐이에요.
+- Please copy me in on the next email. | 다음 메일에는 저도 참조로 넣어 주세요.
+x It was yesterday when I sent it, not today. (강조) | It was yesterday that I sent it, not today. | 강조하는 분열문에는 that이 표준입니다.
+
+@c1-u2-l9
+# 해명 이메일의 순서
+어떤 메일에 관한 것인지 → 무엇이 잘못 전달되었는지 → 맞는 정보 → 이유(짧게) → 사과와 다음 행동입니다. 읽는 사람이 맞는 정보를 한눈에 찾게 하는 것이 목적입니다.
+# 정정 문장 만들기
+It is A that ~, not B로 맞는 것과 틀린 것을 한 문장에 담습니다. What I meant to say was that ~은 내 표현이 부족했다는 뜻이라 정중합니다. You misunderstood처럼 상대를 주어로 쓰면 탓하는 말이 됩니다.
+# 이유는 한 문장으로
+The reason I moved it was that ~으로 짧게 씁니다. reason과 because를 함께 쓰지 않고, reason 뒤에 which를 쓰지 않습니다. venue는 '장소', unavailable은 '이용할 수 없는'입니다.
+# 바뀌지 않은 것도 알리기
+Everything else remains the same.(나머지는 그대로입니다)을 넣으면 추가 질문이 줄어듭니다.
+# 마무리
+I apologise for any confusion.(혼란을 드려 죄송합니다)과 If anything is still unclear, please let me know.로 끝냅니다.
+- I would like to clarify one point in my last email. | 지난 메일의 한 가지를 분명히 하고자 합니다.
+- It is the time that has changed, not the place. | 바뀐 것은 장소가 아니라 시간입니다.
+- Everything else remains the same. | 나머지는 그대로입니다.
+- I apologise for any confusion. | 혼란을 드려 죄송합니다.
+x The reason is because I was ill. | The reason is that I was ill. | reason과 because는 뜻이 겹칩니다.
+
+@c1-u3-l4
+# 신중함이 신뢰를 만든다
+연구 결과를 말할 때 prove, always, everyone 같은 강한 말은 피합니다. suggest(시사하다), appear to(~인 듯하다), tend to(~하는 경향이 있다), may(~일 수 있다)로 근거만큼만 말하세요.
+# 대략의 수
+roughly, around, just over(~을 조금 넘는), just under(~에 조금 못 미치는)를 씁니다. two thirds of + 복수 명사는 복수 동사와 함께 씁니다. data는 학술 글에서 복수로 써서 the data suggest가 됩니다.
+# 관련과 원인
+There may be a link(관련이 있을 수 있다)와 A causes B(A가 B를 일으킨다)는 다릅니다. 설문만으로는 원인을 말할 수 없으므로 Not necessarily(반드시 그렇지는 않습니다)로 답하는 연습이 필요합니다.
+# 한계 인정하기
+Our sample was ~(표본이 ~했습니다), All the participants were ~로 구체적으로 말합니다. 한계를 말하면 발표가 약해지는 것이 아니라 정직해집니다.
+# 확신의 정도 나누기
+fairly confident about A, but less sure about B처럼 어디까지 자신 있는지 나누어 말하세요. 완곡어는 약하게, 핵심 명사는 강하게 발음합니다.
+- Just over half of the people agreed. | 절반이 조금 넘는 사람이 동의했습니다.
+- The results suggest a possible link. | 결과는 관련 가능성을 시사합니다.
+- Children tend to copy their parents. | 아이들은 부모를 따라 하는 경향이 있습니다.
+- We can't say for certain why this happens. | 왜 그런지 확실히 말할 수는 없습니다.
+x It appears that students to be tired. | It appears that students are tired. | that 뒤에는 완전한 문장이 옵니다.
+
+@c1-u3-l7
+# 원래 연구와 다시 한 연구
+앞 문단은 유명한 실험과 알려진 결론, however 뒤는 그 약점, 연도가 바뀐 뒤는 새 연구의 결과입니다. original과 replication(재현 연구)을 구별하며 읽으세요.
+# 조심스러운 동사 찾기
+appeared to show(~을 보여 주는 듯했다), was taken to suggest(~을 뜻한다고 받아들여졌다)는 연구자의 말과 대중의 해석을 구별합니다. 단정하지 않는 표현을 고르는 문제가 나옵니다.
+# 다른 요인을 고려한 뒤
+controlling for ~는 '~의 영향을 빼고 비교하면'입니다. 가정 환경 같은 요인을 고려했을 때 관련성이 얼마나 줄었는지, reduced by(만큼)와 reduced to(까지)를 정확히 구별하세요.
+# 반대쪽 과장 막기
+마지막의 It would be wrong, though, to conclude that ~은 새 결과를 지나치게 해석하지 말라는 경고입니다. though는 문장 가운데에서 however처럼 쓰입니다.
+# 어휘
+self-control(자제력), predictor(예측 요인), sample(표본), nursery school(유치원), delay gratification(만족을 미루다), association(관련성), conceptual replication(개념적 재현)을 알아 두세요.
+- The study appeared to support the idea. | 그 연구는 그 생각을 뒷받침하는 듯했다.
+- The effect was reduced by half. | 효과가 절반만큼 줄었다.
+- Sleep is a good predictor of performance. | 수면은 수행 능력을 잘 예측하게 해 준다.
+- It would be wrong to ignore the evidence. | 증거를 무시하는 것은 잘못일 것이다.
+x The sample was drawn mainly by one school. | The sample was drawn mainly from one school. | '~에서 뽑다'는 draw from입니다.
+
+@c1-u3-l8
+# 토론자의 확신 정도 듣기
+내용보다 '얼마나 확신하는가'가 문제입니다. may well(아마 ~일 것이다: 가능성이 꽤 높음), There is some evidence that(어느 정도 증거가 있다), What is clearly true is that(분명한 사실은)을 세기 순으로 구별하세요.
+# may well은 '잘'이 아니다
+well이 붙으면 may보다 가능성이 높아집니다. '잘할지도 모른다'로 풀면 안 됩니다. particularly those that ~은 어떤 경우에 해당하는지 범위를 좁힙니다.
+# 증거의 질을 의심하기
+I'd be somewhat more cautious(저는 조금 더 조심스럽습니다)는 반대의 신호입니다. 뒤에 연구 기간이 짧다, 직원 스스로의 답에 의존한다 같은 이유가 이어집니다. rely on은 '~에 의존하다'입니다.
+# 사회자의 정리
+to some extent는 '어느 정도는'입니다. 완전한 동의가 아니라는 점을 놓치지 마세요. it depends on ~으로 조건을 달아 마무리하는 경우가 많습니다.
+# 단어와 말하기
+staff turnover(이직률), concentration(집중), flexibility(유연성), guidance(지도)를 알아 두세요. 말할 때는 clearly로 확실한 부분을, may로 불확실한 부분을 나누어 말합니다.
+- It may well rain this afternoon. | 오늘 오후에 아마 비가 올 것이다.
+- There is little evidence for that claim. | 그 주장에 대한 증거는 거의 없다.
+- I'd be a bit more careful here. | 여기서는 조금 더 신중하겠습니다.
+- To some extent, both sides are right. | 어느 정도는 양쪽 다 옳다.
+x I agree in some extent. | I agree to some extent. | extent는 to와 짝을 이룹니다.
+
+@c1-u3-l9
+# 근거만큼만 주장하기
+주장의 세기는 근거의 세기와 맞아야 합니다. 여러 연구가 같은 결과를 냈다면 The evidence strongly suggests, 몇몇 연구뿐이라면 There is some evidence that, 추측이면 It is possible that을 씁니다.
+# 거리를 두는 틀
+It has been suggested that ~(~라는 의견이 있다), It could be argued that ~(~라고 볼 수도 있다)는 내 단정이 아니라 논의되고 있는 내용임을 보입니다. I think, everybody knows는 학술 글에서 피합니다.
+# 일반화 줄이기
+Old people don't use ~ 같은 말은 모든 사람에게 해당하는 것처럼 들립니다. tend to, many, some, in some cases로 범위를 줄이고 결과에는 may를 씁니다. 하지만 완곡어를 한 문장에 세 개씩 쓰면 아무 말도 안 하는 글이 됩니다.
+# 문단의 흐름
+질문 소개 → 한쪽 근거(완곡하게) → 반대 근거 → 한계 → 조심스러운 결론입니다. However, On balance로 연결하세요.
+# 조건을 단 결론
+Rather than A, it may be more effective to B, On balance, ~ seems reasonable, provided that ~처럼 조건부로 끝냅니다.
+- It could be argued that rules are not enough. | 규칙만으로는 부족하다고 볼 수도 있다.
+- Younger children may benefit more. | 더 어린 아이들이 더 도움을 받을 수도 있다.
+- The effects are likely to vary from school to school. | 효과는 학교마다 다를 가능성이 크다.
+- On balance, limited use seems reasonable. | 종합하면 제한적인 사용이 합리적으로 보인다.
+x It may possibly perhaps help. | It may help. | 완곡 표현은 하나면 충분합니다.
+
+@c1-u4-l4
+# 뜻은 같아도 느낌은 다르다
+단어에는 사전의 뜻과 함께 느낌(connotation)이 있습니다. frank는 '솔직한'(긍정), blunt는 '무뚝뚝하게 직설적인'(부정에 가까움)입니다. 사람을 묘사할 때 느낌을 잘못 고르면 칭찬이 비난이 됩니다.
+# 짝으로 외우기
+긍정–부정 순서로 persistent–stubborn(끈기 있는–고집 센), slim–skinny(날씬한–깡마른), confident–arrogant(자신 있는–거만한), curious–nosy(호기심 많은–참견하는)를 묶어 두세요.
+# 차이를 설명하는 틀
+A is positive: + 설명. B is negative: + 설명. 또는 A sounds ~, but B usually sounds ~로 말합니다. sound 뒤에는 형용사가 옵니다. 이어서 예를 하나 들면 완벽합니다.
+# 어느 쪽에 가까운지
+persistent rather than stubborn처럼 A rather than B(B라기보다 A)로 고르고 이유를 붙입니다. 같은 행동도 목적과 태도에 따라 단어가 달라집니다.
+# 정도를 더하는 짝
+fiercely loyal(매우 의리 있는), genuinely funny(정말 재미있는)처럼 부사와 형용사의 짝을 쓰면 very보다 생생합니다. 비교하는 두 단어에 강세를 주세요.
+- Curious sounds positive, but nosy sounds negative. | curious는 긍정적이지만 nosy는 부정적으로 들려요.
+- He's confident rather than arrogant. | 그는 거만하다기보다 자신감이 있어요.
+- She's thrifty, not mean with money. | 그녀는 알뜰한 거지 인색한 게 아니에요.
+- It depends on how you say it. | 어떻게 말하느냐에 따라 달라요.
+x It sounds positively. | It sounds positive. | sound 뒤에는 형용사를 씁니다.
+
+@c1-u4-l7
+# 같은 사실, 다른 단어
+두 리뷰를 나란히 놓고 방, 주인, 소음, 아침 식사, 가격을 항목별로 비교하세요. 사실이 다른 것이 아니라 단어의 느낌이 다릅니다. 표를 만들면 짝이 보입니다.
+# 태도를 드러내는 짝
+cosy(아늑한)–cramped(비좁은), old-fashioned(예스러운)–dated(구식인), modest price(부담 없는 가격)–cheap(싸구려의)처럼 같은 대상을 긍정적으로도 부정적으로도 말할 수 있습니다.
+# 빠진 정보 찾기
+글쓴이는 단어만 고르는 것이 아니라 무엇을 말하지 않을지도 고릅니다. 한 리뷰에만 있는 내용을 찾고, 그것이 빠지면 인상이 어떻게 달라지는지 생각하세요.
+# 속뜻이 있는 관용 표현
+you get what you pay for는 '낸 만큼 얻는다'입니다. 싼 가격 이야기 뒤에 나오면 품질이 낮은 것도 당연하다는 비꼼이 됩니다.
+# 분석 문단
+마지막 문단은 두 리뷰가 얼마나 일치하는지, 독자가 무엇을 조심해야 하는지 말합니다. spotless(티 하나 없는), passionate(열정적인), wholeheartedly(진심으로), refreshingly(신선하게), leave out(빼다)을 알아 두세요.
+- The flat was small but charming. | 그 집은 작지만 매력적이었다. | 긍정적인 선택
+- The flat was tiny and badly lit. | 그 집은 코딱지만 하고 어두웠다. | 부정적인 선택
+- Both writers refer to the same facts. | 두 글쓴이는 같은 사실을 말한다.
+- He left out one important detail. | 그는 중요한 세부 사항 하나를 뺐다.
+x The two reviews agree about the facts are true. | The two reviews agree on the facts. | '~에 관해 일치하다'는 agree on + 명사입니다.
+
+@c1-u4-l8
+# 함께 다니는 단어, 연어
+연어(collocation)는 원어민이 습관적으로 붙여 쓰는 말입니다. 뜻이 통해도 짝이 다르면 어색합니다. '진한 커피'를 strong coffee라 하고 thick coffee라 하지 않는 것과 같습니다.
+# 설명 방식 듣기
+we say A, but never B에서 맞는 것은 A입니다. Instead of A, try B에서는 B를 쓰라는 뜻입니다. Learners often say A, but native speakers ~에서 A는 흔한 실수입니다. 세 틀 모두 추천하는 쪽의 위치가 다릅니다.
+# 동사 + 명사 짝
+deadline은 meet(지키다), miss(놓치다), extend(연장하다)와, conclusion은 draw나 reach와, awareness는 raise와 어울립니다. 명사를 외울 때 동사를 함께 적어 두세요.
+# 부사 + 형용사 짝
+absolutely certain, deeply concerned(깊이 우려하는), highly likely(매우 가능성이 높은)처럼 강조 부사도 짝이 있습니다.
+# 느낌의 차이
+compliment는 '칭찬', might not be는 '아닐 수도 있다'입니다. 말하기에서는 연어 하나를 소개하고 For example로 문장 예를 드세요.
+- We met the deadline with a day to spare. | 하루 남기고 마감을 지켰다.
+- I'm deeply grateful for your help. | 도와주셔서 깊이 감사합니다.
+- She paid me a nice compliment. | 그녀는 나에게 좋은 칭찬을 해 주었다.
+- The event raised money for the hospital. | 그 행사는 병원을 위해 돈을 모았다.
+x We made research on the topic. | We did some research on the topic. | research는 do나 conduct와 씁니다.
+
+@c1-u4-l9
+# 막연한 단어 찾기
+고쳐 쓸 글에서 big, very, good, bad, make, do, get, thing에 동그라미를 치세요. 이 단어들이 정확한 표현으로 바꿀 자리입니다. 어려운 단어로 바꾸는 것이 아니라 정확한 짝으로 바꾸는 것이 목표입니다.
+# big 바꾸기
+problem은 serious, change는 significant, difference는 considerable, number는 large와 어울립니다. very + 형용사는 exhausted, essential, spotless처럼 한 단어로 줄일 수 있습니다.
+# 동사 바꾸기
+do an experiment → conduct, make a decision → reach, give information → provide, get better → improve로 바꿉니다. 과거형으로 쓸 때 형태가 맞는지 확인하세요.
+# 환경과 교통의 짝
+heavy traffic(교통량이 많음), traffic congestion(교통 체증), pose a threat to(위협이 되다), protect the environment가 자연스럽습니다. strong traffic은 쓰지 않습니다. 가격은 high/low이고 물건이 expensive입니다.
+# 고친 뒤 점검
+한 문장에 격식 있는 단어를 몰아넣지 마세요. 소리 내어 읽었을 때 뜻이 바로 떠오르면 잘 고친 것입니다.
+- Heavy traffic is a daily problem here. | 이곳에서는 교통 체증이 매일의 문제다.
+- The team conducted a survey of residents. | 팀은 주민 설문을 실시했다.
+- Noise poses a risk to health. | 소음은 건강에 위험이 된다.
+- The cost of travel is high. | 이동 비용이 높다.
+x The price is expensive. | The price is high. | 가격은 높거나 낮고, 물건이 비싸거나 쌉니다.
+
+@c1-u5-l4
+# 연구를 설명하는 네 문장
+목적(wanted to find out whether), 방법(asked 36 students to), 결과(found that), 한계(However, only)를 한 문장씩 말하면 됩니다. 묻는 부분만 답하고 다른 부분을 섞지 마세요.
+# 출처 밝히기
+According to + 저자 + , 문장입니다. 저자를 주어로 쓰면 The authors found that ~입니다. 두 틀을 섞어 According to the authors found라고 하지 않습니다. and her colleagues는 '와 동료들'입니다.
+# 후속 연구 말하기
+subsequent studies(후속 연구), replicate(재현하다), meta-analysis(여러 연구를 합친 분석)를 씁니다. fail to + 동사는 '~하지 못하다', mostly를 붙이면 전부는 아니라는 뜻이 됩니다.
+# 학술적으로 평가하기
+It can be argued that ~은 I think를 대신하는 비인칭 표현입니다. modest finding(크지 않은 결과), exaggerate(과장하다)로 연구와 언론 보도의 차이를 말하세요.
+# 조심스러운 조언
+There's little evidence that ~, but if ~, it might ~처럼 증거와 개인의 경험을 나눕니다. little은 '거의 없다'이고 a little은 '조금 있다'입니다.
+- The study looked at how sleep affects memory. | 그 연구는 수면이 기억에 주는 영향을 살펴보았다.
+- According to the authors, the effect was small. | 저자들에 따르면 효과는 작았다.
+- Later studies failed to find the same result. | 후속 연구들은 같은 결과를 얻지 못했다.
+- It can be argued that the test was too short. | 시험이 너무 짧았다고 볼 수 있다.
+x According to Kim said, it works. | According to Kim, it works. | according to 뒤에는 이름만 씁니다.
+
+@c1-u5-l7
+# 원래 주장과 소문 비교하기
+한쪽에는 논문이 실제로 말한 것, 다른 쪽에는 사람들이 믿게 된 것을 적으세요. 대상(누구), 지속 시간, 무엇이 좋아졌는지가 어떻게 달라졌는지 보면 글의 핵심이 드러납니다.
+# Crucially, however
+'결정적으로 중요한 점은'이라는 뜻으로 가장 조심해서 읽을 정보를 알립니다. made no claims about은 '~에 대해서는 아무 주장도 하지 않았다'입니다.
+# 후속 연구에 대한 평가
+less encouraging(기대에 못 미치는)처럼 부드러운 말로 부정적인 결과를 전합니다. alternative explanation은 '다른 설명'이고 is better explained by 뒤에 나옵니다.
+# 바꿔 말한 문장 고르기
+좋은 paraphrase는 단어와 구조가 달라도 뜻이 같습니다. many attempts failed를 often unable to로 바꾸듯 정도(많은, 자주)까지 같은지 확인하세요. 너무 강하거나 약해지면 틀린 답입니다.
+# 어휘
+spatial reasoning(공간 추론), temporary(일시적인), arousal(각성), so-called(이른바), enormous(엄청난), general intelligence(일반 지능), modest(크지 않은)를 알아 두세요.
+- The authors made no claims about adults. | 저자들은 성인에 대해 어떤 주장도 하지 않았다.
+- The so-called miracle diet did not work. | 이른바 기적의 식단은 효과가 없었다.
+- The change is better explained by age. | 그 변화는 나이로 더 잘 설명된다.
+- The report attracted a great deal of attention. | 그 보고서는 큰 관심을 끌었다.
+x Subsequent of the study, sales rose. | Following the study, sales rose. | subsequent는 명사 앞에 쓰는 형용사입니다. subsequent to는 가능합니다.
+
+@c1-u5-l8
+# 바꿔 쓰기의 조건
+paraphrase는 단어도, 문장 구조도 바꾸되 뜻은 지키는 것입니다. 단어 몇 개만 비슷한 말로 바꾸면 표절로 볼 수 있습니다. both A and B, but C의 구조에서 세 가지 조건을 모두 들으세요.
+# 인용 표시
+citation은 출처 표시입니다. Even when ~, you must still ~은 '~할 때조차 여전히 ~해야 한다'로 예외가 없다는 뜻입니다. 내 말로 바꾸어도 생각의 주인은 그대로이기 때문입니다.
+# Not necessarily
+학생의 질문에 대한 '꼭 그런 것은 아니다'라는 답입니다. 뒤에 허용되는 경우와 피해야 할 경우가 차례로 나옵니다. acceptable(허용되는), avoid(피하다)로 나누어 적으세요.
+# sparingly
+'아껴서, 드물게'입니다. only when ~이 언제 써도 되는지 알려 줍니다. 직접 인용은 정확한 표현 자체가 중요할 때만 쓴다는 조언입니다.
+# 표절이 생기는 이유
+deliberate는 '일부러 한', carelessly는 '부주의하게'입니다. 대부분은 고의가 아니라 메모 습관 때문이라는 설명이니 해결책도 메모에서 찾게 됩니다. cite properly는 '제대로 출처를 밝히다'입니다.
+- Use your own words and sentence structure. | 자신의 단어와 문장 구조를 쓰세요.
+- Always note where an idea came from. | 생각의 출처를 항상 적어 두세요.
+- Use long quotations sparingly. | 긴 인용은 아껴 쓰세요.
+- Is it always wrong? Not necessarily. | 항상 틀린 건가요? 꼭 그렇지는 않아요.
+x You must to cite the source. | You must cite the source. | must 뒤에는 동사원형이 옵니다.
+
+@c1-u5-l9
+# 문헌 요약은 목록이 아니다
+'A는 이랬다. B는 저랬다'로 나열하지 말고 연구들이 서로 어떻게 이어지는지 쓰세요. 처음 발견 → 재현 실패 → 다른 설명 → 현재의 결론처럼 흐름을 만듭니다.
+# 저자와 연도 쓰기
+문장의 주어면 Author (year) + 동사, 문장 끝이면 (Author, year)입니다. 저자가 여러 명이면 첫 저자 et al.을 씁니다. 괄호 안에는 이름 전체가 아니라 성을 씁니다.
+# 전달 동사 고르기
+found/reported는 결과, argued/claimed는 주장, concluded는 결론, suggested는 조심스러운 해석입니다. 과거의 개별 연구는 과거시제, 지금까지의 흐름은 현재완료(has been questioned)를 씁니다.
+# 명사구를 주어로
+People have questioned whether it exists → The existence of ~ has been questioned처럼 동사를 명사로 바꾸면 학술적인 문체가 됩니다. increasingly(점점 더)는 has been과 과거분사 사이에 넣습니다.
+# 마무리
+Taken together, these studies suggest that ~(종합하면 이 연구들은 ~을 시사한다)으로 전체를 묶으세요. 읽기 지문에 나온 사실만 쓰고 숫자를 지어내지 않습니다.
+- Lee (2015) found no significant difference. | Lee(2015)는 유의미한 차이를 찾지 못했다.
+- Later research reached a different conclusion. | 이후 연구는 다른 결론에 도달했다.
+- The value of the method has been widely debated. | 그 방법의 가치는 널리 논의되어 왔다.
+- Taken together, the findings are mixed. | 종합하면 결과는 엇갈린다.
+x Lee (2015) was found that sleep helps. | Lee (2015) found that sleep helps. | 저자가 주어이면 능동태입니다.
+
+@c1-u6-l4
+# 1분 피치의 순서
+관심 끌기(질문이나 장면) → 문제 → 해결책과 이점 세 가지 → 나를 믿어야 할 이유 → 행동 촉구입니다. 투자자의 질문마다 이 순서의 한 부분을 말하면 됩니다.
+# 질문으로 시작하기
+Have you ever + 과거분사 ~?는 듣는 사람이 자기 경험을 떠올리게 합니다. 대부분 '네'라고 답할 만한 흔한 일을 고르세요. 답을 기다리지 않고 잠깐 멈춘 뒤 이어 갑니다.
+# 3의 법칙
+이점은 세 개가 기억에 가장 잘 남습니다. It + 동사, it + 동사, and it + 동사처럼 같은 문법 모양을 되풀이하는 것(병렬)이 핵심입니다.
+# 신뢰 얻기
+As someone who has + 과거분사 + for + 기간은 경험을 근거로 삼는 표현입니다. as someone who 뒤의 동사는 3인칭 단수(has)입니다.
+# 행동 촉구
+Join us today, Let's + 동사로 끝냅니다. make ~ a thing of the past는 '~을 옛일로 만들다'입니다. compelling reasons는 '강력한 이유'입니다. 셋을 나열할 때는 앞의 둘을 올리고 마지막을 내리세요.
+- Have you ever lost your keys? | 열쇠를 잃어버린 적 있으세요?
+- It's simple, it's cheap and it works. | 간단하고, 싸고, 효과가 있습니다.
+- As someone who has taught for years, I know this matters. | 오래 가르쳐 온 사람으로서 이것이 중요하다는 걸 압니다.
+- Together, we can change this. | 함께라면 바꿀 수 있습니다.
+x It saves time, cheap and helping people. | It saves time, costs little and helps people. | 나열할 때는 문법 모양을 맞춥니다.
+
+@c1-u6-l7
+# 사례 분석 글의 구조
+위기 상황 → 새 캠페인 → 문구의 유래 → 첫 광고 → 성공 이유 분석 → 비판입니다. 문제도 이 순서대로 나옵니다. in trouble, overtaken(추월당한)이 처음 상황을 알려 줍니다.
+# 질문으로 여는 문단
+Why did ~ work so well? First, ~ Second, ~ Third, ~는 필자가 묻고 스스로 답하는 구성입니다. 이 문단의 짜임을 묻는 문제가 나오니 순서어를 표시하세요.
+# appeal to
+appeal to emotion은 '감정에 호소하다'입니다. 광고가 제품의 기능 대신 무엇을 내세웠는지 찾는 단서입니다. feature는 명사로 '기능', 동사로 '출연시키다'입니다.
+# instead와 did not
+did not feature A. Instead, it showed B에서 B가 실제 내용입니다. 왜 예상과 다른 사람을 썼는지는 뒤의 The message was clear: 다음에 나옵니다. reportedly는 '전해지는 바로는'입니다.
+# 비판과 어휘
+마지막 문단의 says little about ~은 '~에 대해서는 거의 말하지 않는다'는 지적입니다. rival(경쟁사), boom(붐), slogan(구호), launch(시작하다), grim(암울한), invitation(초대), determination(의지)을 알아 두세요.
+- The company had been overtaken by its rival. | 그 회사는 경쟁사에 추월당해 있었다.
+- The song was inspired by a true story. | 그 노래는 실화에서 영감을 받았다.
+- The advert appeals to young parents. | 그 광고는 젊은 부모들에게 호소한다.
+- The label says little about the ingredients. | 상표에는 성분에 대한 설명이 거의 없다.
+x The advert appeals emotion. | The advert appeals to emotion. | appeal 뒤에는 to가 필요합니다.
+
+@c1-u6-l8
+# 모금 방송의 설득 기법
+감정(한 사람의 장면을 보여 줌), 구체적인 숫자(적은 돈으로 무엇이 가능한지), 긴급함(지금 당장), 행동 촉구(명령문)를 구별하며 들으세요. 문제는 '무엇을 말했나'보다 '왜 그렇게 말했나'를 묻습니다.
+# 한 사람의 이야기
+통계 대신 a mother, a child처럼 한 사람을 보여 주면 듣는 사람이 장면을 떠올립니다. go without은 '~ 없이 지내다', so that ~ can은 '~할 수 있도록'입니다.
+# 부담을 작게 만들기
+Just ten pounds처럼 just를 붙이면 금액이 작게 느껴지고, provide A with B(A에게 B를 제공하다)로 결과를 눈에 보이게 합니다.
+# 셋으로 끝내기
+명령문 세 개가 나란히 나오며 마지막이 가장 길고 강합니다. what you can은 '할 수 있는 만큼', in need는 '어려움에 처한'입니다. 덩어리 사이의 멈춤을 들으세요.
+# 단어
+appeal for donations(기부를 호소하다), tinned food(통조림), shelf–shelves(선반)를 알아 두세요. appeal for는 '~을 요청하다', appeal to는 '~에게 호소하다'로 전치사에 따라 뜻이 다릅니다.
+- Many families go without heating in winter. | 많은 가정이 겨울에 난방 없이 지낸다.
+- The school provides students with laptops. | 학교는 학생들에게 노트북을 제공한다.
+- Police are appealing for information. | 경찰이 정보를 요청하고 있다.
+- Give a little, change a lot. | 조금 주면 많은 것이 바뀝니다.
+x We provide families food. | We provide families with food. | provide + 사람 + with + 물건입니다.
+
+@c1-u6-l9
+# 설득하는 기사의 짜임
+질문이나 장면으로 시작 → 주장 → 근거(논리) → 짧은 사례나 감정 → 예상 반론에 답하기 → 행동 촉구입니다. 130~170단어면 문단 세 개가 알맞습니다.
+# 독자를 상황 속으로
+What would you do if + 과거형 ~?은 독자가 스스로 답을 떠올리게 합니다. 정의(First aid is ~)나 막연한 말(Many people think ~)로 시작하면 관심을 잃습니다. collapse는 '쓰러지다'입니다.
+# 세 가지를 나란히
+장점 세 개는 같은 품사로 맞춥니다. 형용사 셋(cheap, simple and effective)이나 동사 셋(save, protect and prepare)으로 쓰세요. 섞이면 리듬이 깨집니다. potentially(잠재적으로)로 과장을 막을 수 있습니다.
+# 논리와 감정의 균형
+비용이나 시간 같은 근거(logos)와 사람의 이야기(pathos)를 하나씩 넣습니다. 확인하지 않은 통계를 만들어 쓰지 마세요. Some people argue that there is no time. But ~으로 반론을 미리 다루면 강해집니다.
+# 마지막 문장
+Ask your school today, It's time to act처럼 독자가 당장 할 수 있는 일을 제시하세요.
+- Would you know what to do in an emergency? | 응급 상황에서 무엇을 해야 할지 알겠는가?
+- A few hours of training could save a life. | 몇 시간의 교육이 생명을 구할 수 있다.
+- Some say there is no time. But can we afford to wait? | 시간이 없다고들 한다. 하지만 기다릴 여유가 있을까?
+- Speak to your school today. | 오늘 학교에 이야기하세요.
+x The course is cheap, quick and saves lives time. | The course is cheap, quick and useful. | 나열하는 말의 품사를 맞추세요.
+
+@c1-u7-l4
+# 관용어는 한 대화에 한두 개
+관용어를 이어서 쏟아 내면 어색합니다. 상황에 꼭 맞을 때 하나만 넣고 나머지는 쉬운 말로 이어 가세요. 면접이나 공식 자리에서는 관용어 대신 평범하고 정확한 표현이 낫습니다.
+# 기쁠 때와 우울할 때
+over the moon은 '뛸 듯이 기쁜', on cloud nine도 비슷합니다. down in the dumps, feel blue는 '우울한'입니다. a bit을 붙이면 부담 없이 말할 수 있습니다.
+# 일이 잘 안될 때
+back to the drawing board는 '처음부터 다시'입니다. 설계도를 그리던 판으로 돌아간다는 그림에서 나왔습니다. I guess it's ~로 가볍게 받아들이는 느낌을 냅니다.
+# 소식을 나눌 때
+keep someone in the loop은 '계속 소식을 알려 주다', out of the loop은 '소식을 모르는'입니다. 사람은 keep과 in 사이에 넣습니다.
+# 형태를 바꾸지 않기
+관용어는 단어와 관사를 그대로 씁니다. over a moon이나 in a loop으로 바꾸면 뜻이 사라집니다. 바꿀 수 있는 것은 동사의 시제와 사람뿐입니다. 마지막 명사에 강세를 두세요.
+- She was over the moon about her results. | 그녀는 결과를 보고 뛸 듯이 기뻐했어요.
+- He's been down in the dumps all week. | 그는 일주일 내내 우울해해요.
+- The plan failed, so it's back to square one. | 계획이 실패해서 원점이에요.
+- Please keep us in the loop. | 저희에게도 계속 알려 주세요.
+x Keep in the loop me. | Keep me in the loop. | 사람은 keep 바로 뒤에 옵니다.
+
+@c1-u7-l7
+# 칼럼의 말투
+필자는 자기 경험을 농담처럼 말합니다. 처음의 기분 → 좋은 점 → 문제 → 결심으로 태도가 바뀌므로 문단마다 기분을 한 단어로 적으세요. Six months on은 '6개월이 지난 지금'입니다.
+# 관용어의 뜻 짐작하기
+앞뒤 상황이 뜻을 알려 줍니다. '하루 종일 아무와도 말하지 못해 대화에 굶주려 있다'는 문장 뒤의 표현이라면 어떤 행동일지 생각해 보세요. 글자 그대로의 당나귀나 그림판은 잊고 상황에 맞는 뜻을 고릅니다.
+# Don't get me wrong
+'오해하지 마세요'라는 뜻으로 반대되는 점을 인정할 때 씁니다. 이 뒤에 좋은 점, 다시 But 뒤에 진짜 하고 싶은 말이 나옵니다.
+# 유머 읽기
+no more A, no more B, no more C는 그동안 싫었던 일을 늘어놓는 웃음 장치입니다. but she didn't mean at midnight처럼 상식에서 벗어난 상황을 덧붙이는 문장은 스스로를 놀리는 유머입니다.
+# 표현
+for good(영원히), perk(좋은 점), ups and downs(좋을 때와 나쁠 때), one and the same(똑같은 것), ground rules(기본 규칙), get it off my chest(속 시원히 털어놓다)를 알아 두세요.
+- He has left the city for good. | 그는 도시를 아주 떠났다.
+- Every job has its perks. | 모든 일에는 좋은 점이 있다.
+- Don't get me wrong, I like him. | 오해하지 마, 난 그 사람 좋아해.
+- I needed to get it off my chest. | 속에 있는 말을 털어놓아야 했다.
+x I got off it my chest. | I got it off my chest. | it은 get 바로 뒤에 옵니다.
+
+@c1-u7-l8
+# 관용어에서 기분 듣기
+단어를 하나하나 옮기면 뜻이 통하지 않습니다. 덩어리로 듣고 '좋은 감정인가, 나쁜 감정인가'부터 정하세요. 상황(시험 전날, 설거지, 끝난 과제)이 가장 큰 단서입니다.
+# 긴장과 짜증
+on edge는 '신경이 곤두선', fed up with는 '~에 질린', drive someone up the wall은 '몹시 짜증 나게 하다', sick and tired of -ing는 '~하는 것이 지긋지긋한'입니다. 뒤로 갈수록 강합니다.
+# 격려와 안도
+with flying colours는 '아주 훌륭하게', a weight off my shoulders는 '어깨의 짐을 던 것'입니다. pass, finish 같은 동사와 함께 나옵니다.
+# 짝으로 굳은 말
+time and again(몇 번이고), sick and tired, safe and sound(무사히), ups and downs처럼 and로 묶인 표현은 순서를 바꾸지 않습니다. and는 [은]으로 약하게 들립니다.
+# 스트레스 푸는 법 말하기
+let off steam은 '쌓인 감정을 풀다'입니다. I usually go for ~ to + 동사로 답하세요. washing-up은 영국 영어로 '설거지'입니다.
+- I'm always on edge before an interview. | 면접 전에는 늘 신경이 곤두서요.
+- This noise is driving me up the wall. | 이 소음 때문에 미치겠어.
+- She passed the exam with flying colours. | 그녀는 시험을 훌륭하게 통과했다.
+- I've told him time and again. | 그에게 몇 번이고 말했어.
+x I'm fed up of to wait. | I'm fed up with waiting. | fed up with 뒤에는 명사나 -ing입니다.
+
+@c1-u7-l9
+# 이야기꾼의 첫 문장
+You'll never guess ~, So there I was, ~처럼 바로 말을 거는 문장이 블로그에 맞습니다. 보고서 같은 The purpose of this post is ~는 어울리지 않습니다.
+# 꼬이는 일을 쌓기
+작은 문제 → 더 큰 문제 → 최악의 순간 → 뜻밖의 해결로 갈수록 커지게 쓰세요. First, Then, To make matters worse(설상가상으로), Just when I thought ~(~라고 생각한 바로 그때)가 도움이 됩니다.
+# 감정을 관용어로
+I was very nervous 대신 on edge, very happy 대신 over the moon을 넣어 보세요. 120~160단어에 두세 개면 충분합니다. be on edge의 be동사만 시제에 맞게 바꿉니다.
+# 짝 표현 넣기
+safe and sound, sooner or later(조만간), in the end 같은 굳은 표현이 이야기의 리듬을 만듭니다. 순서를 바꾸지 마세요.
+# 시제와 말투
+사건은 과거형, 배경은 과거진행형, 이전 일은 과거완료입니다. 축약형, 짧은 문장, Honestly나 Anyway 같은 말로 친구에게 들려주는 느낌을 내고 마지막에 웃음이나 교훈을 한 줄 남깁니다.
+- So there I was, standing in the rain with no shoes. | 그렇게 나는 신발도 없이 빗속에 서 있었다.
+- To make matters worse, my phone died. | 설상가상으로 휴대폰까지 꺼졌다.
+- Just when I gave up, a taxi stopped. | 포기하려던 바로 그때 택시가 섰다.
+- We got home safe and sound. | 우리는 무사히 집에 도착했다.
+x We arrived sound and safe. | We arrived safe and sound. | 짝 표현은 순서가 정해져 있습니다.
+
+@c1-u8-l4
+# 전화의 다섯 단계
+인사와 소개 → 용건 → 요청 → 정보 확인 → 감사와 끝인사입니다. 전화에서 자기를 소개할 때는 I am이 아니라 This is + 이름 + from + 회사입니다. regarding은 '~에 관하여'입니다.
+# 바꿔 달라고 하기
+Could I speak to ~, please?가 기본입니다. 상대가 없으면 I'm afraid he's not available(지금 안 계십니다)이라고 합니다. I'd like to leave a message, Could you ask her to call me back?으로 이어 가세요.
+# 격식 있는 부탁
+at your earliest convenience는 '되도록 빨리'를 정중하게 말한 것입니다. as soon as possible보다 부드럽습니다. 남에게 전할 때는 at his/her earliest convenience로 바뀝니다.
+# 전화번호 말하기
+숫자를 하나씩 읽고 덩어리 사이에 쉽니다. 0은 영국에서 oh, 미국에서 zero입니다. 같은 숫자가 두 번이면 double five라고도 합니다. Let me repeat that으로 확인하세요.
+# 끝맺기
+That's everything, thank you.로 용건이 끝났음을 알립니다. Bye-bye보다 Goodbye나 Have a good day가 격식에 맞습니다. 문의할 때는 문장 끝을 내려 침착하게 말하세요.
+- This is Minho Lee from Hanbit Books. | 한빛북스의 이민호입니다.
+- I'm calling about an invoice. | 청구서 일로 전화드렸습니다.
+- Could you ask her to call me back? | 그분께 다시 전화해 달라고 전해 주시겠어요?
+- Could you repeat the last three digits? | 마지막 세 자리를 다시 말씀해 주시겠어요?
+x I am Minho from Hanbit. (전화에서) | This is Minho from Hanbit. | 전화에서는 This is로 이름을 밝힙니다.
+
+@c1-u8-l7
+# 항의 편지의 구조
+목적 한 문장 → 사실(날짜, 시각, 무슨 일) → 규정이나 근거 → 요구 사항과 동봉 서류 → 답이 없을 때의 조치 → 끝인사입니다. 문단마다 하는 일이 하나씩이라 무엇을 묻는지 보면 문단이 정해집니다.
+# 권리를 말하는 표현
+be entitled to + 명사는 '~을 받을 권리가 있다'입니다. unless 뒤가 예외이니 '언제 받을 수 없나'라는 질문의 답은 unless에서 찾습니다. extraordinary circumstances는 '특별한 사정'입니다.
+# Should I로 시작하는 조건
+물음표 없이 Should I not receive ~, 로 시작하면 If I should not receive ~의 도치입니다. 질문이 아니라 '혹시 ~하지 않으면'이라는 격식 있는 조건입니다.
+# 인사말의 짝
+이름을 모르면 Dear Sir or Madam – Yours faithfully, 이름을 알면 Dear Ms Kim – Yours sincerely로 짝을 맞춥니다.
+# 어휘
+delay(지연), depart(출발하다), voucher(쿠폰), insufficient(불충분한), compensation(보상), enclose(동봉하다), boarding pass(탑승권), regulation(규정), satisfactory(만족스러운)를 알아 두세요.
+- I am writing to complain about a faulty heater. | 고장 난 난방기에 대해 항의하고자 씁니다.
+- You are entitled to a full refund. | 귀하는 전액 환불을 받을 권리가 있습니다.
+- Should you need any help, please contact us. | 도움이 필요하시면 연락해 주십시오.
+- I enclose a copy of the receipt. | 영수증 사본을 동봉합니다.
+x Should I will not hear from you, I will write again. | Should I not hear from you, I will write again. | should가 이미 조동사이므로 will을 쓰지 않습니다.
+
+@c1-u8-l8
+# 음성 메시지에서 적을 것
+누구인지와 부서, 용건, 날짜와 시각, 준비물, 연락처, 답해야 할 기한의 여섯 가지입니다. 듣기 전에 칸을 만들어 두면 빠뜨리지 않습니다.
+# 격식 있는 요청 알아듣기
+Candidates are asked to ~는 수동태지만 결국 '~해 오세요'라는 요청입니다. I'd be grateful if you could ~는 '~해 주시면 감사하겠습니다'로 뒤의 동사가 내가 할 일입니다.
+# 전화번호와 시각
+번호는 세 자리나 네 자리씩 끊어 읽습니다. oh는 0입니다. ten thirty는 시각, thirteen은 뒤에, thirty는 앞에 강세가 있습니다. direct line은 '직통 번호'입니다.
+# 조건과 기한
+If that time isn't convenient ~ by Monday는 '시간이 안 맞을 때만, 월요일까지' 연락하라는 뜻입니다. 조건과 기한을 함께 적으세요. rearrange는 '일정을 다시 잡다'입니다.
+# 답 전화하기
+Thank you for your message로 시작하고 I'm calling to confirm that ~으로 요일과 시각을 되풀이합니다. qualification은 '자격증', application은 '지원'입니다. photo identification은 '사진이 있는 신분증'입니다.
+- Applicants are asked to arrive ten minutes early. | 지원자는 10분 일찍 와 주시기 바랍니다.
+- I'd be grateful if you could reply today. | 오늘 답해 주시면 감사하겠습니다.
+- I'm calling to confirm my appointment. | 예약을 확인하려고 전화드렸습니다.
+- Is there any chance of a later time? | 더 늦은 시간도 가능할까요?
+x I'd be grateful if you can call me. | I'd be grateful if you could call me. | I'd be grateful if 뒤에는 could를 씁니다.
+
+@c1-u8-l9
+# 보고서의 세 제목
+Introduction(목적과 조사 방법), Findings(알아낸 사실), Recommendations(권고)로 나눕니다. 사실과 의견을 섞지 않는 것이 핵심입니다. 의견은 마지막 부분에만 씁니다.
+# 목적 문장
+The aim of this report is to + 동사로 시작합니다. I want to tell you about ~ 같은 말투는 피합니다. This report is based on a survey of ~로 어떻게 조사했는지 밝히세요.
+# 비인칭 수동태
+It was found that ~, It was noted that ~은 조사자보다 결과를 앞세웁니다. that 뒤에는 완전한 문장이 옵니다. 숫자는 most, around half, a small number of로 표현할 수 있습니다.
+# 사실 정리
+Findings에서는 항목마다 한 문장으로 쓰고, The main complaint was ~(주된 불만은 ~), Several employees mentioned ~로 구체적으로 적습니다.
+# 권고
+It is recommended that + 주어 + (should) + 동사원형입니다. should는 빼도 됩니다. 문제 하나에 권고 하나를 짝지어 쓰면 읽는 사람이 바로 결정할 수 있습니다. canteen은 '구내식당'입니다.
+- This report is based on a survey of 50 employees. | 이 보고서는 직원 50명의 설문을 바탕으로 한다.
+- It was noted that queues are long at noon. | 정오에 줄이 길다는 점이 확인되었다.
+- The main complaint was the limited menu. | 주된 불만은 메뉴가 적다는 것이었다.
+- It is recommended that opening hours be extended. | 운영 시간을 늘릴 것을 권고한다.
+x It was found that the food is expensive for to buy. | It was found that the food was too expensive. | that 뒤를 단순하고 완전한 문장으로 쓰세요.
+
+@c1-u9-l4
+# 말할 차례 지키기
+영어 토론에서는 침묵이 '끝났다'는 신호로 들립니다. 아직 할 말이 있으면 If I could just finish ~, Let me just add ~로 자리를 지키세요. just가 부드러움을 더합니다.
+# 예의 있게 끼어들기
+Sorry to interrupt, but ~, Could I just add something?은 사과로 시작해 짧게 말하겠다는 약속을 담습니다. 끼어든 뒤에는 정말 짧게 말해야 합니다.
+# 하던 말로 돌아가기
+As I was saying(아까 말하던 대로), Anyway(아무튼), Going back to ~(~로 돌아가서)를 씁니다. 상대가 Sorry, go on이라고 하면 Thanks로 받고 이어 가세요.
+# 반대에 답하기
+Admittedly로 일부를 인정하고 but으로 내 근거를 말합니다. at first(처음에는)와 in the long run(길게 보면)을 대비시키면 설득력이 생깁니다.
+# 마무리
+Anyway, to sum up으로 정리한 뒤 the most + 형용사 + option으로 결론을 냅니다. 이런 표지는 조금 빠르고 낮게, 그 뒤의 내용은 또렷하게 말하세요.
+- Let me just finish this sentence. | 이 말만 마저 할게요.
+- Sorry to interrupt, but I have a question. | 말씀 중에 죄송한데 질문이 있어요.
+- Going back to the budget, we need more details. | 예산 얘기로 돌아가면 자세한 내용이 필요해요.
+- In the long run, it's cheaper. | 길게 보면 더 싸요.
+x As I was said, it's too late. | As I was saying, it's too late. | '말하던 대로'는 진행형입니다.
+
+@c1-u9-l7
+# 생각이 바뀐 과정 따라가기
+used to think(예전 생각) → what I saw(경험) → 다른 사례 → 한계 인정 → 새로운 결론입니다. 예전 생각과 지금 생각을 섞지 않도록 시제를 보세요.
+# 태도를 알리는 부사
+Frankly(솔직히), admittedly(인정하건대), interestingly(흥미롭게도), arguably(아마 틀림없이)는 내용이 아니라 글쓴이의 태도를 보여 줍니다. admittedly 뒤에는 자신에게 불리한 사실이 옵니다.
+# 방향을 바꾸는 표지
+Conversely는 '반대로'로 두 상황을 맞세우고, Mind you는 '그렇긴 해도'로 방금 한 말을 조금 되돌립니다. Mind you는 말하듯 쓰는 표현이라 격식 있는 글에는 쓰지 않습니다.
+# 풀어서 다시 말하기
+In other words 뒤에는 글의 핵심이 쉬운 말로 다시 나옵니다. not whether A or B, but when ~ 구조에서 but 뒤가 진짜 질문입니다.
+# 어휘
+overreaction(과잉 반응), distracted(주의가 흐트러진), doodle(낙서하다), single out(콕 집어내다), classroom assistant(보조 교사), guidance(지침), get in the way(방해가 되다)를 알아 두세요.
+- Frankly, I didn't enjoy the film. | 솔직히 그 영화는 별로였다.
+- The north is cold. Conversely, the south is warm. | 북쪽은 춥다. 반대로 남쪽은 따뜻하다.
+- It's expensive. Mind you, it's very good. | 비싸다. 그렇긴 해도 아주 좋다.
+- Why single out one group? | 왜 한 집단만 콕 집어 말하는가?
+x I used to thinking it was wrong. | I used to think it was wrong. | '예전에 ~했다'는 used to + 동사원형입니다.
+
+@c1-u9-l8
+# 작은 말이 길을 알려 준다
+대화에서 I mean, by the way, actually, mind you, anyway는 짧고 빠르지만 다음 내용의 방향을 정합니다. 들리는 순간 '정정? 화제 전환? 양보?'를 떠올리세요.
+# I mean과 actually
+I mean은 방금 한 말을 조금 고치거나 자세히 말할 때, Actually는 상대의 말이 사실과 다를 때 씁니다. Actually, no는 부드러운 정정입니다. 한국어의 '요즘, 현재'와는 관계없습니다.
+# mind you
+앞말과 반대되는 점을 뒤늦게 덧붙입니다. 가기 싫다는 말 뒤에 나오면 갈 이유가 생겼다는 뜻일 수 있습니다. 앞말만 듣고 결정을 단정하지 마세요.
+# by the way와 anyway
+by the way는 새 화제를 여는 말, anyway는 이야기를 정리하거나 대화를 끝내는 말입니다. I'd better get going은 '이제 가 봐야겠다'라는 작별 신호입니다.
+# 억양으로 구별하기
+이런 말은 뒤에 짧은 쉼이 있고 살짝 올라가거나 낮아집니다. double-check(다시 확인하다), for ages(아주 오랫동안), atmosphere(분위기)도 알아 두세요. 말하기에서는 동의한 뒤 Mind you로 좋은 점을 덧붙입니다.
+- It was fun. I mean, it was crowded, but fun. | 재미있었어. 그러니까, 붐비긴 했는데 재미있었어.
+- By the way, have you seen my keys? | 그런데 내 열쇠 봤어?
+- Actually, it starts at eight. | 실은 8시에 시작해.
+- Anyway, I'd better go. | 아무튼 이만 가 봐야겠다.
+x Actually I live in Seoul these days. ('현재'의 뜻으로) | Currently, I live in Seoul. | actually는 '실은'이고 '현재'는 currently입니다.
+
+@c1-u9-l9
+# 표지는 논리를 따라간다
+Furthermore를 넣었다고 근거가 더해지는 것은 아닙니다. 먼저 문장 사이의 관계(추가, 반대, 결과, 예, 풀이)를 정하고 그에 맞는 표지를 고르세요. 모든 문장에 붙이면 오히려 읽기 어렵습니다.
+# 반론을 다루는 짝
+Admittedly로 반대편의 옳은 점을 말하고 Nonetheless(그럼에도 불구하고)로 내 주장으로 돌아옵니다. By the way, Anyway, Mind you 같은 구어 표지는 에세이에 쓰지 않습니다.
+# 세미콜론과 부사
+nonetheless, therefore, hence는 접속사가 아니라 부사입니다. 문장 두 개를 쉼표만으로 이을 수 없으니 마침표나 세미콜론을 씁니다. hence는 특이하게 뒤에 명사구만 올 수도 있습니다. hence the delay(그래서 지연된 것)처럼요.
+# 태도 부사
+Arguably는 '~라고 볼 수 있다'로 의견임을 조심스럽게 밝힙니다. 문장 앞이나 be동사 뒤에 둡니다.
+# 결론
+To conclude 뒤에 양쪽을 저울질한 의견을 씁니다. abolish(폐지하다) 대신 reduce, change 같은 중간 해결책을 제안하면 균형이 있습니다.
+- The plan is cheap; nonetheless, it has risks. | 그 계획은 싸지만 그럼에도 위험이 있다.
+- Demand rose sharply; hence the higher prices. | 수요가 급증했고 그래서 가격이 올랐다.
+- This is arguably the most important point. | 이것이 아마 가장 중요한 점일 것이다.
+- In other words, quality matters more than quantity. | 다시 말해 양보다 질이 중요하다.
+x It was late, therefore we left. | It was late; therefore, we left. | therefore 앞에는 세미콜론이나 마침표가 필요합니다.
+
+@c1-u10-l4
+# 비평은 비난이 아니다
+좋은 비평은 요약 → 강점 → 약점 → 종합 판단 순서로 말합니다. 먼저 상대의 주장을 공정하게 요약하면 비판도 믿음을 얻습니다.
+# 전제 찾기
+premise는 주장이 서 있는 바탕, assumption은 말하지 않은 가정입니다. The argument rests on the premise that ~(그 주장은 ~라는 전제에 서 있다), It assumes that ~으로 드러내세요. 전제가 흔들리면 결론도 흔들립니다.
+# 강점과 약점
+One strength is that ~, However, it doesn't prove that ~으로 말합니다. '근거가 있다'와 '그 근거가 결론을 증명한다'는 다른 문제입니다.
+# 자주 나오는 논리 오류
+slippery slope(작은 일이 끝없이 커질 거라고 겁주기), straw man(상대 주장을 약하게 바꿔 공격하기), hasty generalisation(적은 예로 일반화하기)을 이름과 함께 이유까지 말하세요. there's no evidence that ~이 유용합니다.
+# 종합
+On balance(전체적으로 보아), I find A more convincing because ~, although ~로 끝냅니다. assume, prove, evidence에 강세를 두세요.
+- One strength is that the writer gives clear examples. | 한 가지 강점은 분명한 예를 든다는 점이에요.
+- It assumes that everyone has a car. | 모두 차가 있다고 가정하고 있어요.
+- The figures don't prove the main claim. | 수치가 핵심 주장을 증명하지는 못해요.
+- On balance, I agree with the second writer. | 전체적으로 보면 두 번째 필자에게 동의해요.
+x The argument rests in the premise that ~ | The argument rests on the premise that ~ | rest는 on과 짝입니다.
+
+@c1-u10-l7
+# 두 글을 같은 칸에 놓기
+주장, 근거, 전제, 약점의 네 칸을 만들어 A와 B를 채우세요. B는 A의 근거를 직접 공격하기도 하니 어떤 근거에 대한 말인지 연결합니다.
+# 숫자가 증명하는 것
+설탕 함량이 줄었다는 사실과 사람들이 더 건강해졌다는 결론 사이에는 거리가 있습니다. does not prove that ~은 바로 그 빈틈을 지적합니다. 근거가 틀렸다는 뜻이 아니라 결론까지 가지 못한다는 뜻입니다.
+# 지나친 일반화
+The evidence is clear, always, people처럼 범위가 넓은 말이 있으면 한두 사례로 모든 경우를 말하는지 의심하세요.
+# 오류 구별하기
+A를 허용하면 B, C까지 간다고 겁주면 미끄러운 비탈길(slippery slope), 상대의 말을 나쁘게 바꿔 놓으면 허수아비(straw man)입니다. as some claim과 따옴표는 남의 말을 옮기며 거부하는 표시입니다.
+# 추론과 어휘
+fall hardest on ~은 '~에게 가장 큰 부담이 되다'입니다. 필자가 직접 말하지 않은 태도를 이런 표현에서 끌어냅니다. levy(부과금), manufacturer(제조사), average(평균의), extend(확대하다), oppose(반대하다)를 알아 두세요.
+- Lower sales do not prove better health. | 판매 감소가 건강이 좋아졌음을 증명하지는 않는다.
+- The new fee falls hardest on students. | 새 요금은 학생들에게 가장 큰 부담이 된다.
+- He is not, as some say, against change. | 그는 일부가 말하듯 변화에 반대하는 것이 아니다.
+- One example is not enough to draw a conclusion. | 예 하나로 결론을 내리기에는 부족하다.
+x Those who oppose to the tax are wrong. | Those who oppose the tax are wrong. | oppose는 to 없이 바로 목적어를 씁니다. be opposed to는 to가 필요합니다.
+
+@c1-u10-l8
+# 칭찬 다음의 However
+서평은 보통 좋은 점을 먼저 말합니다. However가 들리면 진짜 평가가 시작됩니다. 무엇을 칭찬했는지(문체)와 무엇을 비판했는지(근거)를 나누어 적으세요.
+# 증거를 평가하는 말
+anecdotal은 '개인의 경험담에 기댄'입니다. cherry-pick은 '유리한 예만 골라 쓰다'라는 비판입니다. anecdotal은 [애넥도틀]로 가운데에 강세가 있습니다.
+# 상관관계와 인과관계
+correlation doesn't mean causation은 '함께 나타난다고 원인은 아니다'입니다. claims that ~, but of course ~에서 of course 뒤가 진행자의 반박입니다. 성공한 원인이 따로 있을 수 있다는 뜻입니다.
+# 비꼬는 말투 듣기
+느리고 평평한 억양, 과장된 every, 짧은 Obviously는 반대의 뜻일 수 있습니다. 내용이 상식과 맞지 않는데 동의하는 말이 나오면 비꼬는 것인지 의심하세요.
+# 추천 여부 말하기
+It's well written, but ~ so don't take it too seriously처럼 장점, 약점, 조언을 한 문장에 담습니다. bestseller는 '많이 팔린 책'입니다.
+- The evidence is mostly anecdotal. | 근거는 대부분 개인의 경험담이다.
+- You can't just cherry-pick the good results. | 좋은 결과만 골라서는 안 된다.
+- Two things can happen together by chance. | 두 가지 일이 우연히 함께 일어날 수 있다.
+- Oh great, another meeting. | 아, 좋네, 또 회의라니. | 비꼬는 말투
+x The two are correlation. | The two are correlated. | '관련이 있는'은 형용사 correlated입니다.
+
+@c1-u10-l9
+# 응답문의 네 단계
+공정한 요약 → 강점 인정 → 약점 지적(두 가지 정도) → 균형 잡힌 결론입니다. 요약에 이미 비판을 섞으면 공정하지 않으니 첫 부분에서는 필자의 말만 전하세요.
+# 요약하는 동사
+The writer argues/claims/suggests that ~으로 씁니다. 필자의 결론과 대안을 모두 담되 한두 문장으로 줄입니다. 원문을 그대로 베끼지 않고 바꿔 씁니다.
+# 학술적인 비판
+This is wrong 대신 This claim is not supported by ~, The writer fails to consider ~, It is unclear whether ~를 씁니다. 사람이 아니라 주장(claim)을 주어로 쓰면 차분해집니다. no와 any를 바꿔 쓸 때 부정이 겹치지 않는지 확인하세요.
+# 오류를 설명하기
+이름만 붙이지 말고 왜 문제인지 씁니다. 예를 들어 '한 단계가 다음 단계로 이어진다는 근거가 없다'까지 써야 비평이 됩니다.
+# 결론
+On balance로 시작해 받아들일 점과 부족한 점을 함께 말하고, would be stronger if ~로 어떻게 나아질 수 있는지 제안하세요.
+- The writer raises a fair point about cost. | 필자는 비용에 대해 타당한 점을 지적한다.
+- However, the writer fails to consider other causes. | 하지만 필자는 다른 원인을 고려하지 않는다.
+- It is unclear whether this would work elsewhere. | 다른 곳에서도 효과가 있을지는 분명하지 않다.
+- The argument would be more convincing with recent data. | 최근 자료가 있다면 주장이 더 설득력 있을 것이다.
+x This claim is not supported by no evidence. | This claim is not supported by any evidence. | not과 no를 겹쳐 쓰지 않습니다.
+
+@c1-u11-l4
+# 동사를 명사로 바꾸면 격식이 올라간다
+Exports increased sharply → There was a sharp increase in exports로 바꾸는 것이 명사화입니다. 부사는 형용사로 바뀌고 대상 앞에는 in을 씁니다. 발표에서 객관적이고 단정한 느낌을 줍니다.
+# 변화의 크기와 속도
+크기는 significant(상당한), slight(약간의), 속도는 sharp(급격한), gradual(점진적인)입니다. especially in the second half처럼 시기를 덧붙여 정확하게 말하세요.
+# 원인 말하기
+A can be attributed to B(A는 B 때문으로 볼 수 있다), be due to, result from을 씁니다. to 뒤에는 명사구가 옵니다. 방향이 바뀌지 않게 앞이 결과, 뒤가 원인임을 기억하세요.
+# 전망 말하기
+is expected to fall(내릴 것으로 예상된다), over the next six months(앞으로 여섯 달 동안)로 조심스럽게 예측합니다.
+# 강세와 쉬운 말
+increase, decrease, export, import는 명사일 때 앞, 동사일 때 뒤에 강세가 있습니다. 같은 내용을 직원에게 전할 때는 다시 동사를 살려 쉬운 문장으로 바꿀 줄 알아야 합니다.
+- There was a slight drop in sales. | 판매가 약간 줄었습니다.
+- The rise can be attributed to higher demand. | 상승은 수요 증가 때문으로 볼 수 있습니다.
+- Prices are expected to stay stable. | 가격은 안정될 것으로 예상됩니다.
+- We sold more because the weather was good. | 날씨가 좋아서 더 많이 팔았어요. | 쉬운 말
+x There was a sharp increase of exports. | There was a sharp increase in exports. | 늘어난 대상 앞에는 in을 씁니다.
+
+@c1-u11-l7
+# 긴 명사구 풀기
+the combination of A, B and C led to D처럼 주어가 길면 led to를 먼저 찾아 원인(앞)과 결과(뒤)로 나누세요. 원인이 세 개면 번호를 붙입니다. 명사화된 말은 동사로 풀어 읽습니다. the collapse of the bank → the bank collapsed.
+# 경제 위기의 흐름
+시작(다른 나라) → 확산 → 원인 → 구제 금융과 조건 → 국민에게 준 영향 → 회복 → 남은 영향입니다. 날짜를 따라 화살표를 그려 보세요.
+# 양보문 읽기
+Although A made only a modest contribution, it became B에서 필자가 강조하는 것은 뒤입니다. 금전적 효과와 상징적 의미를 나누어 평가하고 있습니다.
+# 조건과 일정
+conditions attached to(~에 붙은 조건)에는 여러 항목이 나열됩니다. ahead of schedule은 '예정보다 일찍'이고 앞에 기간을 붙이면 얼마나 빨랐는지 나타냅니다.
+# 어휘
+borrowing(차입), corporate debt(기업 부채), foreign currency reserves(외환 보유액), rescue package(구제 금융), restructuring(구조 조정), conglomerate(대기업 집단), go bankrupt(파산하다), repayment(상환), solidarity(연대), reluctance(꺼림)를 알아 두세요.
+- Heavy rain led to a shortage of vegetables. | 폭우가 채소 부족으로 이어졌다.
+- The loss of jobs caused great concern. | 일자리 감소는 큰 우려를 낳았다.
+- The project was finished a year ahead of schedule. | 그 사업은 예정보다 1년 일찍 끝났다.
+- Although small, the change was important. | 작았지만 그 변화는 중요했다.
+x The crisis led a shortage of money. | The crisis led to a shortage of money. | lead to의 to를 빠뜨리지 마세요.
+
+@c1-u11-l8
+# 경제 뉴스의 문장 틀
+지표 + 변화 동사 + 수치 + 비교(its lowest level in ~ years) 순으로 나옵니다. 숫자만 듣지 말고 올랐는지 내렸는지, to(도달한 값)인지 by(변화한 폭)인지 함께 적으세요.
+# 소수 읽기
+2.4 per cent는 two point four per cent입니다. 점 뒤의 숫자는 하나씩 읽습니다. 3.15는 three point one five입니다.
+# 명사와 동사의 강세
+increase, decrease, import, export는 명사면 앞(IMport), 동사면 뒤(imPORT)에 강세가 옵니다. a나 the, 형용사 뒤에 나오면 명사입니다. 강세로 문장 구조를 짐작할 수 있습니다.
+# while과 despite
+while은 두 지표를 비교하고, Despite + 명사는 '~에도 불구하고'로 뒤에 여전히 남은 문제가 나옵니다. 앞의 좋은 소식만 듣지 마세요.
+# 어휘와 말하기
+inflation(물가 상승률), tariff(관세), come into effect(시행되다), budget deficit(재정 적자), factor(요인)를 알아 두세요. 요약할 때는 The main news was + 명사구, mainly due to ~로 가장 중요한 하나만 말합니다.
+- Unemployment rose to five point two per cent. | 실업률이 5.2퍼센트로 올랐다.
+- Imports fell by three per cent. | 수입이 3퍼센트만큼 줄었다.
+- The rule comes into effect next month. | 그 규칙은 다음 달에 시행된다.
+- Despite higher sales, profits fell. | 판매가 늘었는데도 이익은 줄었다.
+x Despite sales rose, profits fell. | Although sales rose, profits fell. | despite 뒤에는 명사나 -ing만 옵니다.
+
+@c1-u11-l9
+# 메모를 보고서로 바꾸는 세 단계
+(1) 비격식 단어 찾기: lots of, a bit, went down, think. (2) 동사와 문장을 명사구로 바꾸기. (3) so, because로 이은 문장을 led to, resulted in, was due to로 잇기. 뜻은 더하거나 빼지 않습니다.
+# 명사화의 짝
+go up → a rise/an increase in, go down → a decline/reduction in, lose jobs → unemployment, can't adapt → failure to adapt, open → the opening of입니다. 명사 앞에는 형용사(sharp, slight)를 씁니다.
+# failure to
+the failure of + 주체 + to + 동사 또는 주체's failure to + 동사는 '~가 ~하지 못한 것'입니다. 이 덩어리를 주어로 쓰고 뒤에 led to를 붙이면 원인과 결과가 한 문장이 됩니다.
+# 의견을 권고로
+We think we should ~ → It is recommended that ~ 또는 The company should consider + -ing로 바꿉니다. a bit은 slightly나 a modest ~, more online ads는 increased online advertising이 됩니다.
+# 너무 무겁지 않게
+한 문장에 명사화를 두 개 정도만 쓰세요. 원인이 두 가지면 Firstly, Secondly로 나누면 읽기 쉽습니다.
+- The increase in rent led to several closures. | 임대료 상승이 여러 곳의 폐업으로 이어졌다.
+- This was partly due to the opening of a rival shop. | 이는 부분적으로 경쟁 가게의 개점 때문이었다.
+- The team's failure to plan caused delays. | 팀이 계획하지 못한 것이 지연을 낳았다.
+- The company should consider lowering its prices. | 회사는 가격 인하를 고려해야 한다.
+x The reduce in sales was serious. | The reduction in sales was serious. | 명사형은 reduction입니다.
+
+@c1-u12-l4
+# 다 말하지 않는 것이 자연스럽다
+질문에 나온 말을 되풀이하지 않고 조동사나 so, not으로 줄입니다. Can you help? I can. Have you eaten? I have. 이때 마지막 조동사는 줄이지 않습니다. I've나 I'll로 끝낼 수 없습니다.
+# so와 not
+생각이나 바람을 답할 때 I think so, I hope so, I guess so를 씁니다. 부정은 I hope not, I guess not이지만 think는 I don't think so가 자연스럽습니다. I doubt it은 '아닐걸'입니다.
+# to만 남기기
+I'd love to, I want to, I used to처럼 동사 없이 to에서 멈춥니다. 앞에 나온 동작을 뜻합니다. to까지는 말해야 한다는 점이 중요합니다.
+# one으로 대신하기
+셀 수 있는 명사의 반복은 one/ones로 피합니다. the black one처럼 형용사 뒤에 씁니다. 셀 수 없는 명사에는 some이나 생략을 씁니다.
+# 가볍게 받아 주기
+Fair enough는 '그럴 만하네, 알겠어'입니다. can't make it은 '못 가다'입니다. 짧은 대답에서는 love, hope, can't처럼 남은 핵심어에 강세가 옵니다.
+- Will it rain? I hope not. | 비 올까? 안 왔으면 좋겠다.
+- Do you play golf? I used to. | 골프 쳐? 예전엔 쳤지.
+- Have you met her? Yes, I have. | 그녀를 만나 봤어? 응.
+- I'd like the smaller one. | 더 작은 걸로 할게요.
+x Yes, I've. | Yes, I have. | 문장 끝에서는 축약형을 쓰지 않습니다.
+x I hope it not. | I hope not. | 부정의 바람은 I hope not으로 굳어 있습니다.
+
+@c1-u12-l7
+# 희곡 읽기
+지문(괄호나 이탤릭)은 동작과 침묵을, 대사는 관계를 보여 줍니다. (Beat.)와 (Pause.)는 잠깐의 침묵으로, 말하지 않은 감정이 담긴 자리입니다. 누가 누구에게 하는 말인지 이름을 꼭 확인하세요.
+# 생략된 말 되살리기
+일상 대화에서는 문장 앞의 조동사와 주어가 빠집니다. Seen my phone?은 Have you seen my phone?, Ready?는 Are you ready?입니다. 과거분사로 시작하면 have you, -ing면 are you를 떠올리세요.
+# 조동사로 끝난 문장
+I might have, Either you have or you haven't는 앞 문장의 동사구가 생략된 것입니다. 바로 앞의 질문을 끼워 넣으면 뜻이 풀립니다. might는 확실히 답하기를 피하는 느낌을 줍니다.
+# one과 which
+one은 앞에 나온 물건을, 문장 앞의 Which는 앞 문장 전체를 받습니다. 무엇을 가리키는지 묻는 문제는 바로 앞 대사를 보세요.
+# 짜증과 태연함
+Typical은 '그럼 그렇지', You did what?은 '뭘 했다고?'라는 놀람과 화입니다. unbelievable은 여기서 칭찬이 아닙니다. lend는 '빌려주다', as it happens는 '마침'입니다.
+- Finished already? | 벌써 끝났어? | Have you가 생략됨
+- I haven't told her, but I will. | 아직 말 안 했는데 할 거야.
+- Which bag? The one by the door. | 어떤 가방? 문 옆에 있는 거.
+- He forgot again. Typical. | 또 잊었네. 그럼 그렇지.
+x I lent from him a key. | I lent him a key. | lend + 사람 + 물건이며 '빌리다'는 borrow from입니다.
+
+@c1-u12-l8
+# 사라진 소리 채우기
+짧은 대화에서는 Would you like a, Do you, Yes 같은 앞부분이 통째로 빠집니다. 명사 하나만 올려 말하면 권유나 질문입니다. 장소와 상황으로 문장을 복원하세요.
+# 줄어든 소리
+do you want to는 [쥬워너], got to는 [가러], going to는 [거너]로 들립니다. 받아쓸 때는 원래 철자로 적습니다. grab은 '간단히 먹다, 집다'입니다.
+# doubt와 might
+I doubt it은 '아닐 것 같다', She said she might는 '올지도 모른다고 했다'입니다. 그 뒤의 but이 어느 쪽으로 기우는지 알려 줍니다. 모두 합쳐 가능성을 판단하세요.
+# No wonder
+'~한 것도 당연하네'입니다. It is가 생략된 말이며 뒤에 이유가 되는 문장이 이어집니다. No를 '아니요'로 듣지 않도록 주의하세요.
+# Fair enough와 되묻기
+Fair enough는 상대의 말이 타당하다고 받아들이는 말입니다. Have you?는 '너는?'이고 Yes, I have, once.처럼 조동사로 답합니다. petrol은 영국 영어로 '휘발유'입니다.
+- More tea? – Please. | 차 더 줄까? – 응, 부탁해.
+- Will he win? – I doubt it. | 그가 이길까? – 아닐걸.
+- No wonder it's cold. The window's open. | 추울 만하네. 창문이 열려 있어.
+- I can't lend you more money. – Fair enough. | 돈을 더 빌려줄 수 없어. – 그럴 만하지.
+x No wonder that why you're late. | No wonder you're late. | no wonder 뒤에는 바로 문장이 옵니다.
+
+@c1-u12-l9
+# 간결함은 짧음이 아니다
+필요한 정보를 남기고 되풀이만 없애는 것이 목표입니다. 고칠 글에서 같은 단어가 두 번 이상 나오는 곳에 모두 표시한 뒤 하나씩 해결하세요.
+# 되풀이를 없애는 네 도구
+(1) 대명사 it, they, (2) one/ones, that/those(the quality of A is better than that of B), (3) do so, did not처럼 동사 대신하기, (4) this로 앞 문장 전체 받기입니다.
+# 문장 합치기
+이유는 because나 as, 대조는 but, while로 묶습니다. The supplier said that the supplier would → They had promised to처럼 동사를 바꾸면 말이 줄어듭니다.
+# 세미콜론과 생략
+Some chose A; others, B처럼 뒤에서 되풀이되는 동사를 쉼표로 대신할 수 있습니다. 두 부분의 구조가 같을 때만 씁니다. 뜻이 헷갈리면 줄이지 마세요.
+# this의 주의점
+this가 무엇을 가리키는지 분명해야 합니다. 앞에 내용이 둘 이상이면 this change, this decision처럼 명사를 붙입니다. 다 고친 뒤 원래 정보가 빠지지 않았는지 확인하세요.
+- The new model is lighter than the old one. | 새 모델은 옛것보다 가볍다.
+- He was asked to resign and did so. | 그는 사임하라는 요청을 받고 그렇게 했다.
+- The climate of Busan is milder than that of Seoul. | 부산의 기후는 서울보다 온화하다.
+- They cut costs. This decision saved the company. | 그들은 비용을 줄였다. 이 결정이 회사를 살렸다.
+x The price of tea is lower than coffee. | The price of tea is lower than that of coffee. | 가격과 가격을 비교해야 합니다.
+
+@c1-u13-l4
+# 과정을 설명하는 순서
+First → Then → Once ~ → Finally로 이어 갑니다. 사용자가 하는 일은 you를 주어로(you tap your card), 시스템이 하는 일은 수동태로(the fare is calculated) 말하면 구분이 됩니다.
+# once
+Once + 현재(완료), 는 '일단 ~하면'입니다. 앞 단계가 끝나야 다음으로 넘어간다는 것을 보여 주는 가장 쓸모 있는 연결어입니다.
+# 전치사 + which
+the process by which ~는 '~하는 과정', the way in which ~는 '~하는 방식'입니다. by which 뒤에는 완전한 문장이 옵니다. whereby는 by which를 한 단어로 줄인 격식 있는 말입니다.
+# 앞 문장 전체를 받는 which
+You get a discount, which makes it ~에서 which는 할인받는다는 사실 전체입니다. 쉼표를 반드시 쓰고 that으로 바꿀 수 없습니다.
+# 교통카드에 쓰는 말
+top up(충전하다), tap(찍다), transfer(갈아타다), fare(요금), based on(~에 따라), scheme(제도)을 알아 두세요. 긴 문장은 which나 by which 앞에서 한 번 끊어 읽습니다.
+- Once you have registered, you get a password. | 등록하면 비밀번호를 받습니다.
+- This is the way in which votes are counted. | 이것이 표를 세는 방식입니다.
+- It's a system whereby neighbours share cars. | 이웃끼리 차를 함께 쓰는 제도예요.
+- It's free after six, which is great for students. | 6시 이후에는 무료라서 학생에게 아주 좋아요.
+x It's cheap, that makes it popular. | It's cheap, which makes it popular. | 앞 문장 전체는 which로 받습니다.
+
+@c1-u13-l7
+# 제도를 설명하는 글
+단위(선거구) → 뽑는 방식 → 절차 → 정부 구성 → 실제 사례 → 비판과 대안입니다. 용어가 처음 나올 때마다 바로 뒤에 설명이 붙으니 용어와 뜻을 짝지어 적으세요.
+# 관계절의 네 가지 모습
+each of which(그 각각은), under which(그 제도에서는), where(그곳에서), 쉼표 + which(그 사실은)가 나옵니다. 앞의 무엇을 받는지 화살표를 그어 보세요. , which is why ~의 which는 명사 하나가 아니라 앞 내용 전체입니다.
+# 최다 득표와 과반
+the most votes(가장 많은 표)와 a majority(절반을 넘는 표)는 다릅니다. 후보가 여럿이면 과반이 아니어도 1등이 될 수 있습니다. even if가 이 차이를 알려 줍니다.
+# that is
+at least 326, that is처럼 that is는 '즉'으로 앞말을 정확한 수나 다른 말로 풀어 줍니다.
+# 어휘
+constituency(선거구), seat(의석), ballot paper(투표용지), polling station(투표소), dissolve(해산하다), hung parliament(과반 정당이 없는 의회), coalition(연립), proportional(비례의), rank(순위를 매기다), in order of preference(선호하는 순서로)를 알아 두세요.
+- There are ten rooms, each of which has a bath. | 방이 열 개 있고 각 방에 욕조가 있다.
+- the law under which he was arrested | 그가 체포된 근거가 된 법
+- It rained all day, which is why we stayed in. | 종일 비가 왔고, 그래서 집에 있었다.
+- Voters rank the candidates from one to five. | 유권자는 후보에 1부터 5까지 순위를 매긴다.
+x ten rooms, each of them has a bath | ten rooms, each of which has a bath | 쉼표로 이을 때는 관계대명사가 필요합니다.
+
+@c1-u13-l8
+# 핵심과 덧붙임 나누기
+쉼표로 묶인 관계절은 앞뒤에 멈춤이 있고 소리가 조금 낮습니다. 그 부분은 추가 정보이고, 앞의 주어와 뒤의 동사를 이으면 핵심이 됩니다. The plan … will help ~처럼 이어 들으세요.
+# whereby 듣기
+[웨어바이]로 뒤에 강세가 있습니다. a system whereby 뒤에 제도의 작동 방식이 나옵니다. up to twenty per cent는 '최대 20퍼센트까지'입니다.
+# most of whom
+사람은 most of whom, 사물은 most of which입니다. 전체가 아니라 '대부분'이라는 점에 주의하세요. 가운데 정보와 별도로 뒤에는 자격 조건이 이어질 수 있습니다. must have lived는 '살았어야 한다'라는 조건입니다.
+# 문장 끝의 which
+~, which critics say is too much에서 critics say는 끼어든 말입니다. 빼면 which is too much가 됩니다. 정책 자체의 내용이 아니라 비판하는 사람의 평가입니다.
+# 어휘와 요약
+applicant(신청자), first-time buyer(생애 첫 구매자), panel(위원단), accountability(책임성), independent(독립적인)를 알아 두세요. 요약은 시작 시기, 대상, 내용, 비판을 관계절로 한두 문장에 묶습니다.
+- The course, which is free, lasts six weeks. | 무료인 그 강좌는 6주 동안 진행된다.
+- The members, some of whom are doctors, meet monthly. | 일부가 의사인 회원들은 매달 모인다.
+- a plan whereby workers share profits | 노동자가 이익을 나누는 계획
+- It costs a lot, which many people say is unfair. | 비용이 많이 드는데 많은 사람이 불공평하다고 말한다.
+x applicants, most of who are young | applicants, most of whom are young | 전치사 of 뒤에는 whom을 씁니다.
+
+@c1-u13-l9
+# 설명하는 글의 태도
+의견이 아니라 순서와 역할을 분명히 알리는 글입니다. 현재시제로 쓰고, 처음 나오는 용어(bill, committee)는 바로 풀어 줍니다. bill은 아직 통과되지 않은 '법안', act는 통과된 '법'입니다.
+# 첫 문장
+무엇에서 시작해 어디에서 끝나는지 한 문장으로 보여 주면 좋습니다. 질문만 던지거나 의견을 말하면 설명문의 도입으로 약합니다.
+# 단계 이어 쓰기
+begins as, is introduced in, then moves to, is examined, is voted on, finally receives를 쓰세요. 대체로 첫 번째 읽기(소개), 두 번째 읽기(토론), 위원회(자세한 검토), 보고와 세 번째 읽기를 거쳐 다른 의회로 가고, 마지막에 국왕의 승인(Royal Assent)을 받습니다.
+# during which
+앞 문장의 the committee stage를 which로 받고 전치사 during을 앞에 둡니다. During this stage, ~로 쓰던 두 문장이 하나가 됩니다. at which(그때), after which(그 뒤에)도 같은 방식입니다.
+# 마무리
+comes into force는 '시행되다'입니다. 통과된 날과 시행되는 날이 다를 수 있다고 덧붙이면 정확합니다.
+- A bill is a proposal for a new law. | 법안은 새 법에 대한 제안이다.
+- There is a debate, after which members vote. | 토론이 있고 그 뒤에 의원들이 투표한다.
+- Changes may be made at several points. | 여러 단계에서 수정될 수 있다.
+- The act then comes into force. | 그 법은 그 뒤 시행된다.
+x a stage which during members debate | a stage during which members debate | 전치사는 which 앞에 옵니다.
+
+@c1-u14-l4
+# 2분 발표의 뼈대
+관심 끌기 → 개요 → 핵심 내용과 자료 → 한 줄 메시지입니다. 시간이 짧을수록 시작과 끝을 외워 두고 가운데는 말하듯 풀어 가세요.
+# 첫 10초
+Imagine you ~, Did you know that ~?, 짧은 이야기가 좋습니다. 이름과 제목을 늘어놓거나 긴장된다고 사과하며 시작하면 집중을 잃습니다.
+# 개요 알리기
+I've divided my talk into three parts, First I'll ~, then I'll ~으로 길을 보여 줍니다. 듣는 사람은 지금 어디쯤인지 알면 편하게 들을 수 있습니다.
+# 자료 소개하기
+As you can see from this chart, ~라고 말한 뒤 자료의 핵심 하나만 말합니다. 숫자를 다 읽지 마세요. over two hours a day처럼 대표 수치 하나면 충분합니다.
+# 마무리
+To wrap up, the key takeaway is this: 뒤에 짧은 문장을 놓습니다. add up to는 '모여서 ~이 되다'입니다. 콜론 자리에서 1초 쉬고, 마지막 문장은 천천히 내려 말하세요.
+- Imagine a city without cars. | 차가 없는 도시를 상상해 보세요.
+- First, I'll explain the problem. | 먼저 문제를 설명하겠습니다.
+- As you can see here, the number has doubled. | 여기 보시다시피 수가 두 배가 되었습니다.
+- If you remember one thing, remember this. | 하나만 기억하신다면 이것을 기억하세요.
+x I've divided my talk in three part. | I've divided my talk into three parts. | '~로 나누다'는 divide into입니다.
+
+@c1-u14-l7
+# 안내문의 논리
+나쁜 예 → 원칙(슬라이드는 돕는 것) → 쉬운 규칙 → 연구 근거 → 실천 방법입니다. 문단마다 '무엇을 하라'와 '왜'를 짝지어 적으세요.
+# 숫자 규칙 읽기
+no more than(~을 넘지 않는), no longer than(~보다 길지 않은), no font smaller than(~보다 작지 않은)은 모두 한계선입니다. smaller than의 부정이라 '적어도 그 크기'가 됩니다.
+# 필자의 평가
+The numbers are not magic, but ~는 규칙을 그대로 믿으라는 말이 아니라 그 뒤의 원리에 공감한다는 뜻입니다. sound는 여기서 '타당한'이라는 형용사입니다. rule of thumb은 '경험에서 나온 대략의 규칙'입니다.
+# 중복 원리
+같은 말을 화면으로도 보고 귀로도 들으면 두 가지가 서로 주의를 빼앗는다(compete for attention)는 내용입니다. 그래서 글자를 줄이고 그림과 말을 짝지으라는 조언으로 이어집니다.
+# 어휘
+sit through(끝까지 앉아 견디다), bullet point(글머리표), pitch(짧은 제안 발표), font(글꼴), headline(제목), handout(유인물), memorable(기억에 남는)을 알아 두세요.
+- The talk should last no longer than ten minutes. | 발표는 10분을 넘지 않아야 한다.
+- As a rule of thumb, use one idea per slide. | 대략의 규칙으로 슬라이드 하나에 생각 하나를 쓰세요.
+- That is a sound argument. | 그것은 타당한 주장이다.
+- Two sounds compete for our attention. | 두 소리가 우리의 주의를 두고 다툰다.
+x a rule of the thumb | a rule of thumb | 굳은 표현이라 the를 넣지 않습니다.
+
+@c1-u14-l8
+# 강연자의 초대에 응하기
+Close your eyes, picture ~로 시작하면 청중을 장면 속으로 불러들이는 것입니다. picture는 여기서 '떠올리다'라는 동사입니다. 뒤의 질문은 답을 바라기보다 생각하게 하는 장치입니다.
+# 자료를 말하는 신호
+As you can see from this map 뒤에 자료의 핵심이 나옵니다. the + 최상급, the + 최상급이 함께 나오면 두 특징이 같은 곳에 나타난다는 뜻입니다.
+# 추세 듣기
+steadily(꾸준히), sharply(급격히), gradually(서서히)가 속도를, fell과 rose가 방향을 알려 줍니다. and then이 전환점입니다. 간단한 선 그래프를 그리며 들으면 확실합니다.
+# 큰 수
+fifteen thousand는 만 오천입니다. thousand 앞의 수를 먼저 적고 0을 세 개 붙이세요. fifteen은 뒤에 강세, fifty는 앞에 강세가 있습니다.
+# 핵심 메시지
+if there's one thing I'd like you to take away, it's this: 뒤가 강연 전체의 결론입니다. take away는 '얻어 가다', count는 '중요하다'입니다. 긴 멈춤 뒤에 나오므로 놓치지 마세요.
+- Picture a quiet beach at sunrise. | 해 뜰 무렵의 조용한 해변을 떠올려 보세요.
+- Numbers rose steadily until 2015. | 2015년까지 수가 꾸준히 늘었습니다.
+- Then they fell sharply. | 그 뒤 급격히 줄었습니다.
+- Every vote counts. | 모든 표가 중요합니다.
+x The price was risen sharply. | The price rose sharply. | rise는 목적어가 없는 동사라 수동태가 되지 않습니다.
+
+@c1-u14-l9
+# 원고는 말하기 위한 글
+눈이 아니라 귀로 읽는 글입니다. 문장을 짧게, 축약형을 쓰고, 한 문장에 정보 하나만 넣으세요. 다 쓴 뒤 소리 내어 읽으며 숨이 차는 곳을 나눕니다.
+# 도입과 개요
+질문이나 장면 → 주제 한 문장 → I've divided my talk into three parts: A, B and C로 이어 갑니다. 콜론 뒤의 세 항목은 같은 모양의 명사구로 맞춥니다.
+# 자료 말하기
+글의 The graph shows that ~을 말로 바꾸면 As you can see, there has been ~입니다. 지금까지 이어진 변화는 현재완료, 특정 해의 변화는 과거시제로 씁니다.
+# 추세 표현
+there has been a steady increase in ~(명사형)과 has increased steadily(동사형)를 번갈아 쓰면 지루하지 않습니다. 확인하지 않은 수치는 쓰지 말고 more than, almost로 조심스럽게 표현하세요.
+# 무대 지시
+(pause), (next slide) 같은 표시를 괄호로 넣어 두면 실제로 발표할 때 도움이 됩니다. 핵심 메시지는 짧게, 되도록 열 단어 안에서 끝내세요.
+- How did you get here this morning? | 오늘 아침에 여기 어떻게 오셨나요?
+- Let's look at the numbers. (next slide) | 숫자를 봅시다. (다음 슬라이드)
+- As you can see, there has been a slight fall in car use. | 보시다시피 자동차 이용이 약간 줄었습니다.
+- Why does this matter? | 이것이 왜 중요할까요?
+x There has been increased in cycling. | There has been an increase in cycling. | There has been 뒤에는 명사가 옵니다.
+
+@c1-u15-l4
+# 권고에 쓰는 동사원형
+recommend, propose, suggest, insist, demand 뒤의 that절에서는 주어가 무엇이든 동사원형을 씁니다. that he go, that the plan be changed처럼요. 이것을 가정법 현재라고 합니다. 부정은 that he not go입니다.
+# 필요를 말하는 형용사
+It is essential/vital/important that + 주어 + 동사원형도 같은 규칙입니다. '사실'이 아니라 '그래야 한다'는 요구이기 때문입니다.
+# 수동으로 말하기
+be allowed to, be given, be approved처럼 수동이면 that ~ be + 과거분사입니다. is나 are가 아니라 be라는 점이 핵심입니다.
+# 의견 수렴 밝히기
+We consulted all key stakeholders, including ~(~을 포함한 주요 이해관계자의 의견을 들었습니다)로 신뢰를 얻습니다. stakeholder는 결정에 영향을 받는 사람입니다.
+# 마무리
+We therefore propose that the board approve ~으로 바라는 결정을 분명히 하고 끝냅니다. '생각해 보세요' 정도로 끝내면 공식 권고로 약합니다. 동사원형을 또렷하게 발음하세요.
+- We suggest that the office close at five. | 사무실을 5시에 닫을 것을 제안합니다.
+- It is vital that everyone be informed. | 모두에게 알리는 것이 매우 중요합니다.
+- We propose that the fee not be raised. | 요금을 올리지 않을 것을 제안합니다.
+- We have spoken to all the staff involved. | 관련된 모든 직원과 이야기했습니다.
+x We recommend that the company introduces a new rule. | We recommend that the company introduce a new rule. | 격식 있는 권고에서는 동사원형을 씁니다.
+
+@c1-u15-l7
+# 약관 읽는 요령
+제목(Payment, Cancellation)으로 해당 조항을 찾고, 누가(you/we) 무엇을 할 수 있는지(may), 해야 하는지(must), 할 수 없는지(may not)를 구별합니다. may not은 '아닐지도 모른다'가 아니라 '해서는 안 된다'입니다.
+# 격식 있는 조건
+In the event that ~(~할 경우), Should you wish to ~(~하기를 원하면), Unless otherwise stated(달리 명시되지 않는 한), provided that은 모두 if의 격식 표현입니다. unless가 있는 문장은 예외를 묻는 문제로 이어집니다.
+# subject to
+be subject to + 명사는 '~의 적용을 받다'입니다. 최소 기간이나 수수료 같은 조건이 뒤에 옵니다. reserve the right to + 동사는 '~할 권리를 갖는다'로, 회사가 할 수 있는 조치입니다.
+# 동사원형이 나온 이유
+It is essential that every member + 동사원형은 가정법 현재입니다. 3인칭 단수인데 -s가 없어도 틀린 것이 아닙니다.
+# 어휘
+hereby(이로써), in advance(미리), direct debit(자동 이체), suspend(정지하다), outstanding(미납된), notice(통지), pursuant to(~에 따라), negligence(과실), statutory rights(법으로 정한 권리), belongings(소지품)를 알아 두세요.
+- In the event of rain, the match will be cancelled. | 비가 올 경우 경기는 취소된다.
+- All prices are subject to change. | 모든 가격은 바뀔 수 있다.
+- We reserve the right to refuse entry. | 저희는 입장을 거부할 권리가 있습니다.
+- You must give two weeks' notice in writing. | 2주 전에 서면으로 알려야 한다.
+x The price is subject to be changed. | The price is subject to change. | subject to 뒤에는 명사가 옵니다.
+
+@c1-u15-l8
+# 이사회에서 들을 것
+누가 권고했는지, 결정이 끝났는지 조건이 남았는지, 이익이 왜 달라졌는지를 들으세요. has recommended that은 아직 권고 단계이고 결정이 아닙니다.
+# that ~ be held
+that the dividend be held에서 be가 원형 그대로 들립니다. hold at은 '~에 유지하다'이므로 올리지도 내리지도 않는다는 뜻입니다. dividend는 '배당금'입니다.
+# 조건이 붙은 거래
+be subject to approval은 '승인을 받아야 확정된다'입니다. approval 뒤의 by가 누가 승인하는지 알려 줍니다. acquisition(인수), regulator(규제 기관), scrutiny(면밀한 조사)를 알아 두세요.
+# Were it not for
+If it were not for의 도치로 '~이 없다면, ~이 아니라면'입니다. 뒤의 결과와 반대가 사실입니다. 이익이 더 높았을 것이라면 실제로는 그것 때문에 낮아졌다는 뜻입니다.
+# were to
+If A were to + 동사는 '혹시라도 ~한다면'으로 가능성이 낮다고 보는 가정입니다. 예상하는 일이 아니라 대비하는 말입니다. 말하기에서는 I propose that the board + 동사원형 ~으로 안건을 냅니다. motion은 '안건'입니다.
+- The offer is subject to a medical check. | 그 제안은 건강 검진을 조건으로 한다.
+- Were it not for the traffic, we'd be there now. | 교통 체증만 아니라면 지금 도착했을 것이다.
+- If prices were to rise, we would need a new plan. | 혹시 가격이 오른다면 새 계획이 필요할 것이다.
+- She proposed that the vote be delayed. | 그녀는 투표를 미루자고 제안했다.
+x Was it not for your help, I'd fail. | Were it not for your help, I'd fail. | 가정법 도치에는 were를 씁니다.
+
+@c1-u15-l9
+# 제안서의 네 부분
+배경(현재의 문제) → 제안(누가 무엇을) → 조건과 시행 방법 → 기대 효과입니다. 목적 문장을 맨 앞에 두면 바쁜 독자도 바로 이해합니다.
+# 목적과 대상 분명히
+The purpose of this proposal is to recommend that + 주체 + 동사원형 + 대상으로 씁니다. '더 좋은 환경을 원한다'처럼 막연한 말 대신 무엇을 누구에게 적용할지 밝히세요.
+# 비인칭 권고
+It is recommended that, It is proposed that 뒤에는 동사원형입니다. We think the trial should last ~를 바꿀 때 should를 빼고 원형을 남기면 됩니다. 단수 주어에도 -s를 붙이지 않습니다.
+# 조건 쓰기
+provided that ~, on condition that ~, subject to + 명사로 걱정을 미리 덜어 주세요. 시범 기간(a six-month trial)과 평가 방법을 제안하면 받아들이기 쉽습니다.
+# 효과와 마무리
+This would enable staff to ~(직원이 ~할 수 있게 할 것이다), is expected to reduce ~로 씁니다. 확정된 결과가 아니므로 would와 expected로 조절하세요. 마지막에 승인을 요청합니다.
+- At present, many employees report high levels of stress. | 현재 많은 직원이 높은 스트레스를 호소한다.
+- It is proposed that a small pilot be carried out. | 소규모 시범 운영을 실시할 것을 제안한다.
+- This would be subject to approval by each manager. | 이는 각 관리자의 승인을 조건으로 한다.
+- The change is expected to improve morale. | 이 변화는 사기를 높일 것으로 기대된다.
+x It is recommended that the plan is starting in May. | It is recommended that the plan start in May. | 권고의 that절에는 동사원형을 씁니다.
+
+@c1-u16-l4
+# STAR로 답하기
+Situation(상황) → Task(해야 했던 일) → Action(내가 한 행동) → Result(결과)입니다. 듣는 사람이 가장 궁금한 것은 '당신이 무엇을 했나'이므로 Action에서는 we가 아니라 I를 쓰세요.
+# 결과로 잇기
+, which resulted in + 명사/-ing(그 결과 ~하게 되었다)로 행동과 결과를 한 문장에 묶습니다. 뒤에 주어가 따로 있으면 resulted in every order being sent ~처럼 '명사 + -ing'가 됩니다.
+# 장점은 증거와 함께
+I'm proactive(앞장서서 행동하는)라고만 하지 말고 For example, I often ~으로 보여 주세요. have a track record of -ing는 '~해 온 실적이 있다'입니다. record는 명사라 앞에 강세가 있습니다.
+# 질문의 뜻 확인하기
+모르는 용어가 나오면 When you say ~, do you mean ~?으로 되묻습니다. 내 이해를 덧붙여 물으면 준비된 사람으로 보입니다.
+# 약점 말하기
+I used to find it hard to ~, but I've learned to ~처럼 과거의 약점 → 노력 → 나아진 결과로 말합니다. '너무 완벽주의자다'나 '약점이 없다'는 진심으로 들리지 않습니다. delegate는 '일을 맡기다'입니다.
+- I noticed the problem and suggested a new system. | 문제를 알아차리고 새 방식을 제안했습니다.
+- I trained two new staff, which saved us a lot of time. | 신입 두 명을 교육했고, 덕분에 시간을 많이 아꼈습니다.
+- When you say flexible, do you mean the working hours? | 유연하다는 건 근무 시간을 말씀하시는 건가요?
+- I used to avoid public speaking, but I've joined a club. | 예전엔 발표를 피했지만 모임에 들어갔습니다.
+x I have a track record of manage teams. | I have a track record of managing teams. | of 뒤에는 -ing를 씁니다.
+
+@c1-u16-l7
+# 리더 프로필 읽기
+목표 → 위기 → 바뀐 목표 → 행동 → 결과 → 평가의 순서입니다. original goal(원래 목표)과 나중의 목표를 구별하는 것이 가장 중요합니다. never even reached는 '도착조차 못 했다'입니다.
+# 결정과 이유 짝짓기
+kept strict routines, shared out the worst jobs fairly, kept troublemakers close처럼 행동이 나열됩니다. 이유는 where he could ~, so that ~에 나옵니다. 행동마다 '왜?'를 붙여 보세요.
+# Having + 과거분사
+Having landed ~, three of them then crossed ~는 앞의 일이 끝난 뒤에 다음 일이 일어났음을 보여 줍니다. 순서를 묻는 문제의 단서입니다.
+# 실패와 성공의 평가
+failed to achieve ~. Yet ~에서 Yet 뒤가 필자의 평가입니다. 목표는 이루지 못했지만 왜 훌륭한 리더로 연구되는지 정리하세요.
+# 어휘
+expedition(원정), set out to(~하려고 나서다), pack ice(바다에 떠 있는 얼음 덩어리), crush(부수다), drift(떠다니다), crew(대원), uninhabited(사람이 살지 않는), adapt(적응하다), case study(사례 연구)를 알아 두세요.
+- They set out to climb the mountain in winter. | 그들은 겨울에 그 산을 오르려고 나섰다.
+- Having repaired the boat, they left the island. | 배를 고친 뒤 그들은 섬을 떠났다.
+- The plan failed. Yet the team had learned a great deal. | 계획은 실패했다. 그러나 팀은 많은 것을 배웠다.
+- She shared out the food equally. | 그녀는 음식을 똑같이 나누었다.
+x Having lost his ship, the goal changed. | Having lost his ship, he changed the goal. | 배를 잃은 사람이 주어가 되어야 합니다.
+
+@c1-u16-l8
+# 외교적으로 반대하는 말
+I take your point about ~, but ~은 '말씀은 알겠지만'입니다. I'm not entirely convinced(완전히 납득되지는 않습니다)는 부드럽지만 분명한 반대입니다. not entirely를 '조금 동의한다'로만 듣지 마세요.
+# 되물어 확인하기
+When you say X, do you mean A or B?는 상대의 말을 정확히 하려는 질문입니다. A는 올리고 B는 내리는 선택 의문문의 억양이 들립니다.
+# 질문 모양의 제안
+Wouldn't it make more sense to ~?는 '~하는 편이 낫지 않을까요?'라는 제안입니다. 정보를 묻는 것이 아니므로 Yes/No의 사실을 찾지 마세요. first가 붙으면 순서를 바꾸자는 말입니다.
+# 결정의 신호
+Right, let's be decisive(자, 결정합시다) 뒤에 최종 결정이 나옵니다. 날짜가 여러 개면 각 날짜에 무엇을 하는지 짝지으세요. pilot은 '시범 운영', launch는 '출시', delegate A to B는 'A를 B에게 맡기다'입니다.
+# 말하기
+I take your point로 받고 but wouldn't it be risky to ~?로 걱정을 질문처럼 말하세요. just before ~(~ 직전에)로 이유를 구체적으로 붙입니다.
+- I take your point, but we need more time. | 말씀은 알겠지만 시간이 더 필요합니다.
+- Wouldn't it be better to wait? | 기다리는 편이 낫지 않을까요?
+- When you say soon, do you mean this week? | 곧이라면 이번 주를 말씀하시는 건가요?
+- Let's test it first and decide later. | 먼저 시험해 보고 나중에 결정합시다.
+x Wouldn't it make more sense to testing first? | Wouldn't it make more sense to test first? | make sense to 뒤에는 동사원형이 옵니다.
+
+@c1-u16-l9
+# 커버레터의 네 문단
+지원하는 자리와 어디서 봤는지 → 가장 중요한 성과와 경험 → 왜 이 회사인지 → 마무리와 면접 희망입니다. 이력서를 되풀이하지 말고 공고의 요구에 맞는 두세 가지만 고르세요.
+# 첫 문장
+I am writing to apply for the position of ~, as advertised on ~가 안전합니다. My name is ~로 시작하거나 '무슨 일이든 좋다'고 쓰면 약해 보입니다.
+# Having으로 경험 묶기
+Having worked ~, I ~는 '~한 경험이 있어서 ~하다'입니다. 앞뒤 주어가 모두 I여야 합니다. 경험만 쓰지 말고 그래서 무엇을 할 수 있는지까지 이으세요.
+# 성과를 숫자로
+동작 동사(led, organised, reduced, streamlined) + 결과(which resulted in a 10% increase)로 씁니다. 실제로 해 낸 일과 확인할 수 있는 수치만 씁니다. responsible for만 되풀이하면 성과가 보이지 않습니다.
+# 마무리
+I would welcome the opportunity to discuss ~(~에 대해 이야기할 기회를 주시면 감사하겠습니다), I look forward to hearing from you.로 끝내고 Yours sincerely나 Kind regards를 씁니다.
+- In my current role, I manage a team of four. | 현재 직무에서 네 명의 팀을 관리합니다.
+- I organised a festival for 300 visitors. | 방문객 300명 규모의 축제를 기획했습니다.
+- I am particularly drawn to your work with schools. | 귀사의 학교 관련 활동에 특히 끌립니다.
+- I would welcome the chance to meet you. | 만나 뵐 기회를 주시면 감사하겠습니다.
+x I am writing to apply the position of manager. | I am writing to apply for the position of manager. | '~에 지원하다'는 apply for입니다.
+
+@c1-u1-l1
+# 이미 부정이 들어 있는 부사
+seldom, scarcely, by no means, on no account에는 '아니다'가 들어 있어 not을 더하지 않습니다. seldom은 rarely보다 격식 있는 말이고, scarcely는 '거의 ~않다'이면서 when과 함께 '~하자마자'도 됩니다. by no means의 means는 '방법, 수단'으로 언제나 -s가 붙습니다.
+# 문장 앞에 놓으면 순서가 바뀐다
+이 말들을 강조하려고 문장 앞에 두면 의문문처럼 조동사가 주어 앞으로 나옵니다. Seldom have I ~, On no account should you ~처럼요. '~하자마자'에서 짝이 다릅니다. no sooner는 비교급이라 than과, scarcely와 hardly는 when과 어울립니다. on no account는 강한 금지로 안내문에 씁니다.
+- Seldom does he admit a mistake. | 그는 좀처럼 실수를 인정하지 않는다.
+- This is by no means a simple task. | 이것은 결코 간단한 일이 아니다.
+x Seldom I eat meat. | Seldom do I eat meat. | 부정 부사가 앞에 오면 조동사가 주어 앞으로 갑니다.
+
+@c1-u1-l5
+# '드물다'의 여러 얼굴
+unprecedented는 전에 한 번도 없었던 일로 좋은 일과 나쁜 일에 모두 씁니다. precedent(선례)에 un-이 붙은 말입니다. unparalleled는 견줄 상대가 없을 만큼 뛰어난 것이며, 끝의 -ed를 빠뜨리지 않아야 형용사가 됩니다. extraordinary는 '보통을 벗어난'으로 extra와 ordinary를 이어 읽지 않고 [익스트로더너리]라고 합니다.
+# 현상과 획기적인 일
+phenomenon은 단수, phenomena가 복수입니다. once-in-a-lifetime은 명사 앞에서 하이픈으로 묶어 형용사처럼 씁니다. landmark는 눈에 띄는 건물이라는 뜻에서 나아가 a landmark case처럼 '역사에 남을'이라는 뜻으로 명사 앞에 옵니다.
+- The country faced an unprecedented crisis. | 그 나라는 전례 없는 위기를 맞았다.
+- These phenomena are hard to explain. | 이 현상들은 설명하기 어렵다.
+x a strange phenomena | a strange phenomenon | 하나일 때는 phenomenon입니다.
+
+@c1-u2-l1
+# 초점을 좁히는 부사
+specifically는 '바로 이것을 위해', primarily는 '주로', particularly는 '여럿 중에서도 특히'입니다. notably는 눈에 띄는 예를 들 때 쉼표 뒤에 두고 이름을 이어 말합니다. 뜻이 모두 '특히'로 번역되지만, 예를 드는지 목적을 좁히는지에 따라 고르세요.
+# 대답과 순서에서
+precisely는 '정확히'이며 상대가 내 생각을 딱 맞혔을 때 한 단어 대답으로 씁니다. above all은 여러 가지를 늘어놓은 뒤 가장 중요한 하나를 말할 때 씁니다. 순서상 '우선'인 first of all과 다릅니다. 동사나 과거분사를 꾸밀 때는 specific이 아니라 -ally가 붙은 부사가 필요합니다.
+- The book is primarily about trust. | 그 책은 주로 신뢰에 관한 것이다.
+- Above all, be honest with yourself. | 무엇보다 자신에게 솔직하라.
+x I particular like this one. | I particularly like this one. | 동사 앞에는 부사를 씁니다.
+
+@c1-u2-l5
+# 일이 많고 사람이 적을 때
+workload는 한 사람이 맡은 일의 양이라 heavy나 light와 씁니다. 하나의 양을 말하므로 '많은 업무량'을 many로 세지 않습니다. understaffed는 under-(부족한) + staff + -ed로 '직원이 모자란'입니다. overworked(과로한)와 원인과 결과로 이어집니다. staff는 직원 전체를 가리켜 보통 -s를 붙이지 않습니다.
+# 사람 사이의 문제
+micromanage는 작은 일까지 하나하나 간섭하는 것, miscommunication은 뜻이 잘못 전해진 것입니다. morale[머랠]은 팀의 사기로 low, high, boost와 어울립니다. moral(도덕적인)과 철자와 강세가 다릅니다. burnout은 명사이고 동사로는 burn out처럼 띄어 씁니다.
+- Her workload has doubled. | 그녀의 업무량은 두 배가 되었다.
+- A small bonus boosted morale. | 작은 보너스가 사기를 높였다.
+x The team's moral is low. | The team's morale is low. | '사기'는 끝에 e가 있는 morale입니다.
+
+@c1-u3-l1
+# 단정하지 않는 기술
+학술 글은 증거만큼만 주장합니다. arguably는 '그렇게 주장할 만하다'로 뒤에 최상급이 자주 옵니다. '논란이 있다'가 아니라 오히려 약한 찬성입니다. seemingly는 겉으로는 그래 보이지만 다를 수 있다는 뜻을 풍깁니다. suggest는 prove보다 훨씬 조심스러운 동사입니다.
+# 문법에서 놓치기 쉬운 것
+be likely to + 동사원형에서 to를 빠뜨리지 마세요. tend to도 뒤에 동사원형이 오고, 일반적인 경향이라 현재시제로 씁니다. to some extent는 완전한 동의가 아닌 '어느 정도'이며, 범위를 넓히면 to a large extent가 됩니다. suggest 뒤에 결과를 말할 때는 that절을 씁니다.
+- Prices tend to rise in summer. | 가격은 여름에 오르는 경향이 있다.
+- The seemingly simple task took hours. | 간단해 보이던 일이 몇 시간 걸렸다.
+x It is likely rain. | It is likely to rain. | likely 뒤에는 to + 동사원형입니다.
+
+@c1-u3-l5
+# 연구의 뼈대
+hypothesis는 검증할 예상, variable은 값이 달라지는 요소, sample은 실제로 조사한 일부 사람이나 자료입니다. hypothesis의 복수는 hypotheses로 끝소리가 [시즈]가 됩니다. test, support, reject a hypothesis처럼 말하고, 증명했다고 단정하는 prove는 피하는 편입니다.
+# 상관과 믿을 만함
+correlation은 두 가지가 함께 움직이는 관계로 between A and B로 씁니다. 하나가 다른 하나의 원인이라는 causation과는 다릅니다. methodology는 연구 방법의 전체 설계입니다. peer review는 같은 분야 전문가의 심사이고, 논문이 심사를 '받은' 것이므로 동사는 수동태로 씁니다.
+- The data support our hypothesis. | 자료는 우리의 가설을 뒷받침한다.
+- There is a weak correlation between the two. | 둘 사이에는 약한 상관관계가 있다.
+x two hypothesises | two hypotheses | 복수형은 hypotheses입니다.
+
+@c1-u4-l1
+# 동사가 정해져 있는 명사
+영어에는 뜻이 통해도 원어민이 쓰지 않는 조합이 있습니다. threat는 pose, deadline은 meet, awareness는 raise, conclusion은 draw나 reach, research는 conduct나 do입니다. '만들다', '하다'로 번역된다고 make나 do를 넣으면 어색해집니다. 새 명사를 배울 때 동사를 함께 적어 두세요.
+# 짝을 넓혀 가기
+pose는 threat 외에 problem, risk, challenge와도 어울립니다. raise는 money, a question, concerns와도 씁니다. 전치사까지 함께 익히면 pose a threat to, raise awareness of, conduct research into가 됩니다. bear in mind는 뒤에 that절이 오거나, 짧은 목적어를 가운데에 넣어 bear it in mind라고 합니다.
+- The virus poses a risk to children. | 그 바이러스는 아이들에게 위험이 된다.
+- What conclusion can we draw from this? | 여기서 어떤 결론을 낼 수 있을까?
+x We made a research. | We conducted research. | research는 conduct나 do와 씁니다.
+
+@c1-u4-l5
+# 같은 행동, 다른 평가
+assertive는 예의를 지키며 분명히 말하는 좋은 태도, pushy는 상대를 밀어붙이는 나쁜 태도입니다. persistent는 포기하지 않는 것으로 칭찬도 되고, 끈질긴 기침처럼 '없어지지 않는'도 됩니다. stubborn은 틀려도 바꾸지 않는 고집입니다. 사람을 소개할 때 단어 하나로 평가가 뒤집힙니다.
+# economical과 economic
+economical은 돈이나 연료를 아끼는 '경제적인', economic은 '경제에 관한'입니다. an economic crisis는 경제 위기, an economical car는 연료가 적게 드는 차입니다. stingy는 써야 할 돈도 안 쓰는 인색함이라 칭찬이 될 수 없습니다. thrifty나 frugal은 긍정적으로 쓰입니다.
+- She's assertive without being rude. | 그녀는 무례하지 않으면서 당당하다.
+- The country faces economic problems. | 그 나라는 경제 문제에 직면해 있다.
+x an economical crisis | an economic crisis | '경제에 관한'은 economic입니다.
+
+@c1-u5-l1
+# 글과 연구를 평가하는 형용사
+empirical은 이론이 아니라 관찰과 실험에 근거한 것, coherent는 생각이 앞뒤로 잘 이어지는 것입니다. comprehensive는 '빠짐없이 다루는'인데, comprehensible은 '이해할 수 있는'이라 끝만 다른 전혀 다른 말입니다. comprehend(이해하다)와 묶어 두면 헷갈리지 않습니다.
+# 관계를 나타내는 말
+inherent는 원래부터 안에 들어 있는 것으로 in과 함께 씁니다. subsequent는 '그 뒤에 이어진'이라 명사 앞에 오고, '~의 뒤에'는 subsequent to입니다. consequent(결과로 생긴)와 달리 단순히 시간이 뒤라는 뜻입니다. paradigm은 한 시대의 생각의 틀로 g가 소리 나지 않아 [패러다임]입니다.
+- The essay is clear and coherent. | 그 글은 명확하고 일관성이 있다.
+- We offer comprehensive training. | 우리는 종합적인 교육을 제공한다.
+x a comprehensible guide (빠짐없는 안내) | a comprehensive guide | '빠짐없이 다루는'은 comprehensive입니다.
+
+@c1-u5-l5
+# 남의 말을 쓰는 세 가지 방법
+quotation은 그대로 옮기고 따옴표를 붙이는 것, paraphrase는 뜻을 살려 내 말로 바꾸는 것, summary는 줄이는 것입니다. 어느 쪽이든 citation, 곧 출처 표기가 있어야 합니다. 없으면 plagiarism이 됩니다. 단어 몇 개만 바꾼 것도 충분한 paraphrase가 아닙니다.
+# 형태와 전치사
+attribute A to B는 'A를 B가 했다고, B 때문이라고 보다'이고 수동태로 자주 씁니다. 동사는 뒤쪽 [트리]에, '속성'이라는 명사는 앞에 강세가 있습니다. bibliography는 글 끝에 싣는 참고문헌 목록입니다. '따옴표'는 여는 것과 닫는 것이 있어 복수로 말하며 quotation을 명사 앞에 그대로 씁니다.
+- Always cite the original source. | 항상 원래 출처를 밝히세요.
+- She attributes her success to luck. | 그녀는 성공을 운 덕분이라고 한다.
+x He attributed it on stress. | He attributed it to stress. | attribute는 to와 짝입니다.
+
+@c1-u6-l1
+# 설득의 세기를 조절하는 말
+persuasive는 말이나 사람이 설득력 있는 것, compelling은 거부하기 힘들 만큼 강한 것입니다. compelling은 이야기가 '눈을 뗄 수 없는'이라는 뜻도 됩니다. undeniable은 un- + deny + -able로 '부정할 수 없는'이니, 정말 확실한 사실에만 써야 반박당하지 않습니다.
+# 행동을 부르는 말
+urge는 ask보다 훨씬 강하게 '촉구하다'로 urge + 사람 + to + 동사입니다. vital은 '생명에 꼭 필요한'에서 온 말로 for나 to와 쓰고, It is vital that ~으로도 말합니다. appeal은 사람에게 호소할 때 to가 필요하고, 무엇을 구하는지는 for로 말합니다. 명사로는 '매력'도 됩니다.
+- She made a persuasive case. | 그녀는 설득력 있는 주장을 폈다.
+- Police appealed for information. | 경찰은 제보를 호소했다.
+x They urged to people to vote. | They urged people to vote. | urge 뒤에는 사람이 바로 옵니다.
+
+@c1-u6-l5
+# 광고를 만드는 단어
+slogan은 짧고 기억에 남는 문구, jingle은 광고에 쓰는 짧은 노래입니다. catchy는 catch(붙잡다)에서 나와 귀와 기억을 붙잡는 노래나 문구에 씁니다. catching은 병이 '옮는'이라는 다른 뜻이니 주의하세요. campaign은 목표를 정해 일정 기간 벌이는 활동으로 launch나 run과 어울리고 g가 소리 나지 않습니다.
+# 누가 누구에게
+target audience는 광고가 겨냥한 사람들입니다. '타깃'만 말하지 않고 두 단어로 씁니다. consumer는 물건을 쓰고 소비하는 일반 사람, customer는 특정 가게의 손님입니다. endorse는 유명인이 돈을 받고 제품을 추천하거나, 정치인을 공개적으로 지지하는 것입니다.
+- The slogan is short and catchy. | 그 문구는 짧고 귀에 쏙 들어온다.
+- Who is our target audience? | 우리의 목표 고객은 누구인가?
+x a catching tune | a catchy tune | 기억에 남는 노래는 catchy입니다.
+
+@c1-u7-l1
+# 회의에서 자주 나오는 그림
+back to the drawing board는 도면을 다시 펴는 그림이라 '처음부터 다시', get the ball rolling은 공을 굴리기 시작하는 그림이라 '일을 시작하다'입니다. rolling은 진행 중인 상태를 나타내므로 -ing를 바꾸지 않습니다. think outside the box는 정해진 틀 밖에서 생각하는 것입니다.
+# 정보와 품질
+a ballpark figure는 정확하지 않아도 되는 어림값으로, 정확한 금액을 약속하는 말이 아닙니다. keep someone in the loop는 진행 상황을 계속 알려 주는 것이고 반대는 out of the loop입니다. cut corners는 시간이나 돈을 아끼려고 해야 할 일을 빼먹는 것이라 항상 부정적입니다.
+- Can you give me a ballpark figure? | 대략적인 금액을 알려 주시겠어요?
+- I'll keep you in the loop. | 진행 상황을 계속 알려 드릴게요.
+x Let's get the ball roll. | Let's get the ball rolling. | 굳은 표현이라 rolling을 그대로 씁니다.
+
+@c1-u7-l5
+# 위와 아래로 그리는 기분
+기쁨은 over the moon처럼 높은 곳, 우울함은 down in the dumps처럼 낮은 곳으로 표현합니다. on edge는 벼랑 끝에 선 듯 '초조한'으로 the를 넣지 않습니다. on the edge of와 다른 말이니 조심하세요. 모두 be동사와 함께 쓰는 대화체라 격식 있는 글에는 어울리지 않습니다.
+# 쌓인 감정이 풀릴 때
+let off steam은 압력솥에서 김을 빼듯 스트레스를 푸는 것입니다. a weight off my shoulders는 어깨의 짐이 내려간 것으로 off 뒤에 from을 더하지 않습니다. my는 사람에 맞게 바꿉니다. be fed up with는 오래 참다가 '이제 질린'이고, with 뒤에 명사나 -ing가 옵니다.
+- She was over the moon about her new job. | 그녀는 새 직장 때문에 날아갈 듯 기뻤다.
+- I go running to let off steam. | 나는 스트레스를 풀려고 달린다.
+x I'm fed up of to wait. | I'm fed up with waiting. | with 뒤에는 -ing를 씁니다.
+
+@c1-u8-l1
+# 격식 이메일의 정해진 말
+regarding은 about의 격식체로 뒤에 바로 명사가 오고 to나 of를 붙이지 않습니다. enclose는 봉투에 함께 넣는 '동봉하다'라 종이 편지에 쓰고, 이메일 첨부는 attach입니다. forthcoming은 '곧 있을'로 upcoming보다 격식 있고 명사 앞에 옵니다. '정보를 잘 말해 주는'이라는 뜻도 있습니다.
+# 정중하게 부탁하기
+appreciate는 '고맙게 여기다'로 목적어가 꼭 필요합니다. 그래서 if절이 이어질 때는 중간에 자리를 채우는 단어를 넣어야 합니다. at your earliest convenience는 정중하지만 '되도록 빨리'라는 뜻입니다. inconvenience는 셀 수 없는 말로 apologise for와 짝을 이룹니다.
+- Thank you for your email regarding the course. | 강좌에 관한 이메일 감사합니다.
+- I would appreciate your help. | 도와주시면 감사하겠습니다.
+x regarding to your question | regarding your question | regarding 뒤에 to를 쓰지 않습니다.
+
+@c1-u8-l5
+# 보고서의 처음부터 끝까지
+outline으로 개요를 밝히고, objective로 목적을 세우고, 자료를 바탕으로 estimate(추정)한 뒤, feasible한지 따져 recommendation을 내고 implement(실행)합니다. objective는 명사로 '목표', 형용사로 '객관적인'입니다. feasible은 possible보다 '현실적인 조건으로 해낼 수 있는'에 가깝습니다.
+# 권고할 때의 문법
+recommend, recommendation, essential 뒤의 that절에서는 주어가 단수여도 동사원형을 쓰는 격식체가 있습니다. 영국에서는 should를 넣기도 합니다. estimate는 동사면 [에스티메잇], 명사면 [에스티밋]으로 끝소리가 달라집니다. 수동태 문장은 It is + 과거분사 + that으로 시작하면 객관적으로 들립니다.
+- The plan is ambitious but feasible. | 그 계획은 야심 차지만 실현 가능하다.
+- We recommend that he see a specialist. | 우리는 그가 전문의를 만날 것을 권한다.
+x I recommend him to see it. (권고) | I recommend that he see it. | recommend는 that절을 씁니다.
+
+@c1-u9-l1
+# 말의 방향을 알리는 신호
+by the way와 incidentally는 '생각난 김에' 다른 이야기를 꺼낼 때 씁니다. incidentally가 조금 더 격식 있습니다. anyway는 옆길로 샜다가 본론으로 돌아오거나 이야기를 마무리할 때 씁니다. as I was saying은 끊긴 말을 다시 잇는 말로, 진행형 모양 그대로 굳어 있습니다.
+# 말하면서 고치기
+I mean은 방금 한 말을 풀거나 바로잡는 신호입니다. mind you는 앞말과 반대되는 점을 덧붙여 '그렇긴 해도'라는 뜻이며, 영국 대화에서 자주 들립니다. 이런 말은 번역하면 뜻이 거의 없지만 빠지면 말이 딱딱하게 들립니다. 대신 글, 특히 격식 있는 글에는 쓰지 않습니다.
+- Anyway, let's get back to the plan. | 아무튼, 다시 계획 이야기로 돌아가죠.
+- By the way, did you call Mum? | 그런데 엄마한테 전화했어?
+x Mind to you, it was cheap. | Mind you, it was cheap. | 두 단어로 굳은 표현입니다.
+
+@c1-u9-l5
+# 글에서 쓰는 연결어
+nonetheless는 '그럼에도', conversely는 방향이 반대인 경우, in other words는 같은 뜻을 쉽게 다시 말할 때 씁니다. conversely는 단순한 '하지만'이 아니라 앞의 관계를 거꾸로 뒤집을 때 어울립니다. 이 셋은 문장을 잇는 부사라 뒤에 쉼표를 찍습니다.
+# 뒤에 오는 모양이 특별한 말
+hence에는 이미 '그래서 이런 이유로'가 들어 있어 why를 더하면 겹칩니다. 뒤에 명사만 올 수도 있습니다. thereby는 앞의 행동이 가져온 결과를 -ing로 덧붙입니다. notwithstanding은 전치사처럼 명사와 쓰는데, 특이하게 명사 뒤에 놓을 수도 있습니다. despite보다 훨씬 딱딱합니다.
+- He was ill; nonetheless, he came. | 그는 아팠지만 그래도 왔다.
+- They closed two shops, thereby saving money. | 그들은 가게 둘을 닫아 돈을 아꼈다.
+x thereby save money | thereby saving money | thereby 뒤에는 -ing가 옵니다.
+
+@c1-u10-l1
+# 논증을 뜯어보기
+premise는 논증이 딛고 선 전제로 rest on이나 be based on과 씁니다. 전제가 틀리면 결론도 흔들립니다. implication은 직접 말하지 않았지만 따라 나오는 뜻이나 앞으로의 영향입니다. '영향'일 때는 주로 복수입니다. imply(암시하다)는 말한 쪽, infer(추론하다)는 듣는 쪽의 일입니다.
+# 약점을 짚는 말
+flawed는 '결함이 있는'으로 seriously, deeply와 어울립니다. substantiate는 증거로 뒷받침하는 것, undermine은 밑을 파서 무너뜨리듯 약하게 하는 것입니다. 글자가 비슷한 underline은 '강조하다'라 방향이 반대입니다. sweeping generalisation은 몇몇 사례로 모두를 싸잡아 말하는 것입니다.
+- His argument is deeply flawed. | 그의 주장은 심각한 결함이 있다.
+- This has serious implications for schools. | 이것은 학교에 심각한 영향을 준다.
+x Are you inferring that I lied? (암시하다) | Are you implying that I lied? | 말하는 쪽이 넌지시 비치는 것은 imply입니다.
+
+@c1-u10-l5
+# 논리 대신 쓰는 속임수
+ad hominem은 주장 대신 사람을 공격하는 것, straw man은 상대의 말을 과장하거나 바꾼 뒤 그것을 공격하는 것, slippery slope는 작은 한 걸음이 반드시 재앙으로 이어진다고 하는 것입니다. 상대가 정말 한 말인지, 단계마다 근거가 있는지 물으면 구별할 수 있습니다.
+# 증거를 잘못 쓰는 오류
+anecdotal evidence는 한두 사람의 경험이라 전체를 보여 주지 못합니다. cherry-pick은 잘 익은 체리만 따듯 유리한 자료만 고르는 것입니다. fallacy는 이렇게 그럴듯하지만 잘못된 추론을 가리키며 복수는 fallacies입니다. 사람이 아닌 data나 report를 받는 관계대명사는 who가 아닙니다.
+- That's a common fallacy. | 그것은 흔한 오류다.
+- You're attacking a straw man. | 당신은 하지도 않은 주장을 공격하고 있어요.
+x He is a fallacy. | His argument is a fallacy. | fallacy는 사람이 아니라 논리의 잘못입니다.
+
+@c1-u11-l1
+# 동사와 형용사를 명사로 바꾸기
+emerge → emergence, rely → reliance, reluctant → reluctance, scarce → scarcity, prevalent → prevalence, deteriorate → deterioration입니다. 어떤 꼬리가 붙는지는 단어마다 달라, 모두 -ness로 만들 수는 없습니다. 이렇게 바꾸면 한 문장의 내용을 주어 하나에 담을 수 있어 학술 글에서 많이 씁니다.
+# 명사가 되면 전치사가 필요하다
+reliance on(~에 대한 의존), reluctance to + 동사(~하기를 꺼림), scarcity of, prevalence of, deterioration in(~의 악화)처럼 뒤가 정해져 있습니다. emergence와 emergency(비상사태)는 글자가 비슷하지만 뜻이 다릅니다. 명사를 너무 많이 쌓으면 글이 무거워지니 필요한 곳에만 쓰세요.
+- There was a deterioration in his health. | 그의 건강이 악화되었다.
+- Her reluctance to speak was obvious. | 그녀가 말하기를 꺼리는 것이 분명했다.
+x reliance of technology | reliance on technology | rely on처럼 on을 씁니다.
+
+@c1-u11-l5
+# 경제 뉴스의 핵심
+inflation은 물가가 계속 오르는 것, recession은 경제가 줄어드는 시기입니다. inflation은 관사 없이 쓰고 a recession은 셀 수 있습니다. deficit은 들어온 돈보다 나간 돈이 많은 적자이고 반대는 surplus(흑자)입니다. 해마다의 적자가 쌓인 것이 debt라서 둘은 다릅니다.
+# 정부의 수단
+fiscal은 세금과 정부 지출에 관한 것, monetary는 돈의 양과 금리에 관한 것으로 중앙은행이 맡습니다. subsidy는 정부가 주는 보조금이고 복수는 subsidies입니다. tariff는 수입품에 매기는 세금으로 impose a tariff on이라고 합니다. subsidy는 '주는 돈', tariff는 '걷는 돈'으로 기억하세요.
+- Inflation fell to two per cent. | 물가 상승률이 2퍼센트로 떨어졌다.
+- Farmers receive a government subsidy. | 농부들은 정부 보조금을 받는다.
+x The inflation is rising. | Inflation is rising. | 일반적인 물가 상승에는 the를 붙이지 않습니다.
+
+@c1-u12-l1
+# 말을 부드럽게 하는 채움말
+kind of와 sort of는 '좀, 약간'이라 단정하지 않게 해 줍니다. a kind of + 명사면 '일종의'라는 본래 뜻이 됩니다. or something은 하나를 예로 들면서 '그런 거 아무거나', and stuff는 비슷한 것을 더 말하지 않고 묶는 말입니다. or와 and를 바꾸지 마세요.
+# 시간을 벌고 이유를 꺼내기
+you see는 상대가 모르는 이유를 설명할 때, let me think는 생각할 시간을 벌 때 씁니다. let 뒤에는 동사원형이 옵니다. 침묵하거나 한국어로 '음, 그'를 넣는 대신 이런 말을 쓰면 대화가 끊기지 않습니다. 다만 면접이나 발표에서는 줄이고, 글에는 쓰지 않는 것이 좋습니다.
+- It's sort of a secret. | 그건 좀 비밀이야.
+- Do you want a coffee or something? | 커피나 뭐 좀 마실래?
+x Let me to think. | Let me think. | let 뒤에는 to 없이 동사원형이 옵니다.
+
+@c1-u12-l5
+# 맞장구에도 종류가 있다
+Tell me about it!은 '나한테 말해 줘'가 아니라 '내 말이!'라는 강한 공감으로, 주로 힘들고 짜증 나는 일에 씁니다. Same here는 '나도 그래'로 to나 me 없이 두 단어입니다. You bet!은 '물론이지!'라는 흔쾌한 대답입니다. 번역하지 말고 상황과 함께 외우세요.
+# 놀람과 받아들임
+No way!는 놀랄 때 '말도 안 돼!', 부탁에 답할 때는 '절대 싫어!'라 말투로 구별합니다. Fair enough는 완전히 찬성하지 않아도 상대의 이유를 인정하는 말입니다. No wonder 뒤에는 문장이 바로 와서 '~한 게 당연하다'가 됩니다. 모두 친한 사이의 말이라 윗사람이나 공식 자리에서는 조심하세요.
+- No wonder you're hungry! | 그러니까 배가 고프지!
+- 'Can you help?' 'You bet!' | '도와줄 수 있어?' '물론이지!'
+x Same to me! (나도 그래) | Same here! | '나도 그래'는 Same here입니다.
+
+@c1-u13-l1
+# 전체와 부분
+infrastructure는 도로, 전기, 수도처럼 사회를 받치는 바탕 시설로 셀 수 없습니다. infra라고 줄여 말하면 잘 통하지 않습니다. mechanism은 무엇이 작동하는 방식이나 장치, component는 전체를 이루는 부품이나 요소로 셀 수 있습니다. component는 가운데에 강세가 있습니다.
+# 차례를 나타내는 세 단어
+sequence는 정해진 순서, phase는 긴 과정의 한 단계, cycle은 끝나면 다시 처음으로 돌아오는 순환입니다. 되풀이되는지 아닌지로 cycle과 sequence를 가르세요. in sequence는 '차례대로'이고 끝은 -ce입니다. phase는 [페이즈]로 읽고 face와 소리가 다릅니다. 새로 시작하는 단계는 enter a new phase입니다.
+- The project is in its final phase. | 그 프로젝트는 마지막 단계에 있다.
+- The city invested in infrastructure. | 그 도시는 기반 시설에 투자했다.
+x new infrastructures | new infrastructure | 보통 셀 수 없는 명사로 씁니다.
+
+@c1-u13-l5
+# 표로 정하는 정치
+constituency는 의원 한 명을 뽑는 지역, referendum은 한 가지 문제를 국민이 직접 투표로 정하는 것입니다. 사람을 뽑는 투표인 election과 다릅니다. 과반을 얻은 당이 없으면 여러 당이 coalition을 이루며 form a coalition이라고 합니다. hold a referendum on도 짝으로 외우세요.
+# 다스리고 책임지기
+legislation은 '법률' 전체를 이르는 셀 수 없는 말이라 한 가지는 a piece of legislation입니다. law는 셀 수 있습니다. governance는 government(정부)보다 넓게 회사나 기관을 '운영하는 방식'입니다. accountable은 형용사, accountability는 명사로 '설명하고 책임질 의무'입니다. be accountable to + 사람, for + 일입니다.
+- The government passed new legislation. | 정부는 새 법을 통과시켰다.
+- Leaders must be accountable to the public. | 지도자는 대중에게 책임을 져야 한다.
+x a new legislation | a new law | legislation은 셀 수 없습니다.
+
+@c1-u14-l1
+# 발표 준비
+visual aid는 그림, 표, 슬라이드처럼 이해를 돕는 자료이고 handout은 나눠 주는 종이입니다. 한국어의 '프린트물'이나 '유인물'에 해당합니다. rehearse는 '실제처럼 연습하다'로 명사는 rehearsal입니다. '리허설하다'를 do rehearsal이라고 하기보다 동사 하나로 말하는 편이 자연스럽습니다.
+# 청중을 사로잡고 끝맺기
+captivate는 '마음을 붙잡다'로 capture와 뿌리가 같습니다. takeaway는 듣고 나서 가져갈 핵심으로 붙여 씁니다. 영국에서는 '포장 음식'도 됩니다. 동사는 take away로 띄어 씁니다. wrap up은 선물을 포장하듯 마무리하는 것이고, w는 소리 나지 않습니다.
+- Let's wrap up the meeting. | 회의를 마무리합시다.
+- I rehearsed in front of a mirror. | 나는 거울 앞에서 예행연습을 했다.
+x I'll give you a print. | I'll give you a handout. | 나눠 주는 자료는 handout입니다.
+
+@c1-u14-l5
+# 부분의 크기
+proportion은 전체에서 차지하는 비율, fraction은 '아주 작은 부분'입니다. a large proportion, a small fraction처럼 크기를 붙입니다. a proportion of 뒤에 복수 명사가 오면 동사도 복수로 맞추는 것이 보통입니다. approximately는 about의 격식체로 숫자 바로 앞에 옵니다.
+# 견주고 설명하기
+account for는 비율과 함께 쓰면 '차지하다', 이유와 함께 쓰면 '설명하다'입니다. 수동태로 바꾸지 않고 부분이 주어가 됩니다. outnumber는 '수가 더 많다'라는 동사 하나로 비교가 끝나 more를 더하지 않습니다. respondent는 설문에 답한 사람으로 participant보다 좁은 말입니다.
+- Rent accounts for half of my spending. | 월세가 내 지출의 절반을 차지한다.
+- Approximately 300 people took part. | 약 300명이 참여했다.
+x Women are more outnumbered than men. (여자가 더 많다) | Women outnumber men. | 많은 쪽이 outnumber의 주어입니다.
+
+@c1-u15-l1
+# 법률 문서의 굳은 말
+hereby는 '이 문서로써'라는 뜻으로 주어와 동사 사이에 옵니다. I hereby declare ~처럼 말하는 순간 효력이 생기는 문장에 씁니다. pursuant to는 '~에 따라'로 according to의 법률체입니다. 일상 이메일에 쓰면 지나치게 딱딱하니 알아보는 것을 목표로 하세요.
+# 의무와 책임
+stipulate는 계약이 조건을 '분명히 정하다'로 that절을 이끌며, 격식 글에서는 that을 생략하지 않습니다. provision은 법이나 계약의 조항입니다. comply는 with와 함께 '지키다', liable은 for와 함께 '법적으로 책임지는'입니다. liable to + 동사는 '~하기 쉬운'이라는 다른 뜻입니다.
+- We comply with all local laws. | 우리는 모든 현지 법을 준수한다.
+- You are liable for any damage. | 손상에 대한 책임은 당신에게 있다.
+x You must comply the rules. | You must comply with the rules. | comply에는 with가 필요합니다.
+
+@c1-u15-l5
+# 정책을 둘러싼 사람과 힘
+stakeholder는 결정에 영향을 받는 모든 사람으로, 주식을 가진 shareholder(주주)보다 넓습니다. mandate는 선거로 국민에게 받은 권한입니다. scrutiny는 꼼꼼히 따져 보는 것으로 under scrutiny, close scrutiny라고 하며 셀 수 없습니다. 동사는 scrutinise입니다.
+# 움직이게 하는 장치
+incentive는 하고 싶게 만드는 유인으로 뒤에 to + 동사가 옵니다. initiative는 새로 시작하는 계획이면서 take the initiative(먼저 나서다)처럼 '주도권'도 됩니다. statutory는 '법으로 정한'으로 휴가, 권리, 수당 앞에 씁니다. 철자가 비슷한 statuary는 '조각상들'이라 엉뚱한 뜻이 됩니다.
+- The plan came under close scrutiny. | 그 계획은 면밀한 검토를 받았다.
+- She took the initiative and called them. | 그녀가 먼저 나서서 그들에게 전화했다.
+x an incentive for work harder | an incentive to work harder | incentive 뒤에는 to + 동사원형입니다.
+
+@c1-u16-l1
+# 성과를 말하는 동사
+면접에서는 I was responsible for보다 무엇을 바꾸었는지 보여 주는 동사가 강합니다. spearhead는 창끝처럼 앞장서 '이끌다', streamline은 군더더기를 없애 '효율적으로 만들다'입니다. 뒤에 숫자로 결과를 붙이면 설득력이 커집니다. accomplishment는 이룬 일로 c가 두 개입니다.
+# 일하는 방식
+track record는 지금까지 쌓은 실적으로 proven, strong과 어울리고 of나 in이 뒤따릅니다. proactive는 문제가 생기기 전에 움직이는 것이고 반대는 reactive입니다. liaise는 부서나 회사 사이에서 '연락하고 조율하다'로 with + 상대, between A and B로 씁니다. i가 두 번 들어가는 철자에 주의하세요.
+- He has a strong track record in sales. | 그는 영업에서 뛰어난 실적이 있다.
+- I liaise with the design team. | 저는 디자인팀과 협력합니다.
+x I liaise the suppliers. | I liaise with the suppliers. | liaise에는 with가 필요합니다.
+
+@c1-u16-l5
+# 사람을 키우는 리더
+delegate는 일을 '맡기다'로 delegate A to B, empower는 스스로 결정할 힘을 주는 것으로 empower + 사람 + to + 동사입니다. mentor는 경험을 나누며 이끄는 것인데 바로 사람이 목적어로 옵니다. 도움을 받는 사람은 mentee입니다. delegate가 명사면 회의에 온 '대표'이고 끝소리가 [것]으로 약해집니다.
+# 어떤 자질인가
+visionary는 앞날을 그리는 사람, decisive는 망설이지 않고 정하는 사람입니다. decisive는 '승부를 가르는'이라는 뜻도 있습니다. resilient는 눌렸다가 다시 튀어 오르듯 어려움을 딛고 일어서는 것입니다. strong과 달리 '넘어졌다가 회복한다'는 뜻이 핵심이며 명사는 resilience입니다.
+- She delegates work to her team. | 그녀는 팀에게 일을 맡긴다.
+- Children are often remarkably resilient. | 아이들은 놀라울 만큼 회복력이 있다.
+x He empowered us deciding. | He empowered us to decide. | empower + 사람 + to + 동사원형입니다.
 `,`
+@c2-u1-l4
+# 같은 소식, 세 가지 목소리
+내용은 그대로 두고 단어, 문장 길이, 감정 표현을 상대에 맞춥니다. 말하기 전에 '친한가, 일로 아는가, 돈을 낸 손님인가'를 먼저 정하세요.
+# 친구에게
+짧은 문장, 축약형, 구동사를 씁니다. postpone 대신 push back, disappointed 대신 gutted(영국식, 너무 아쉬워)처럼요. 주어도 자주 빠집니다. are we still on?은 '약속 그대로야?'입니다.
+# 동료에게
+be rescheduled to + 날짜, because + 이유로 필요한 정보를 짧고 중립적으로 전합니다. 지나친 사과도 농담도 필요 없습니다.
+# 고객에게
+We regret to announce ~, Your ticket will remain valid(표는 그대로 유효합니다), We would be happy to offer ~로 말합니다. 고객은 이유보다 '그래서 나는 어떻게 되나'가 궁금하므로 선택지를 분명히 알려 주세요.
+# 어조 섞지 않기
+격식 있는 문장 안에 gutted나 sorry about that이 들어가면 어색합니다. 공식 발표는 천천히, 덩어리마다 끊어 읽고 끝을 내리세요. refund는 '환불'입니다.
+- Bad news, it's been pushed back again. | 안 좋은 소식인데 또 미뤄졌어. | 친구에게
+- The workshop has been moved to Friday. | 워크숍이 금요일로 옮겨졌습니다. | 동료에게
+- We regret to inform you that the concert has been cancelled. | 공연이 취소되었음을 알려 드리게 되어 유감입니다. | 고객에게
+- You may exchange your ticket or request a refund. | 표를 교환하거나 환불을 요청하실 수 있습니다.
+x We are really gutted to announce a delay. | We regret to announce a delay. | 공식 발표에는 속어를 섞지 않습니다.
+
+@c2-u1-l7
+# 대중지와 정론지
+같은 사건이라도 대중지(tabloid)는 감정과 사람을, 정론지(broadsheet)는 사실과 절차를 앞세웁니다. 제목, 동사, 숫자, 인물 소개, 마지막 문장을 항목별로 비교하세요.
+# 단어로 드러나는 격식
+storm out(화나서 뛰쳐나가다), drop a bombshell(폭탄선언을 하다), strapped for cash(돈에 쪼들리는), reckon(생각하다)은 비격식입니다. voice opposition(반대를 표하다), budget shortfall(예산 부족), permanently(영구적으로)는 격식입니다.
+# 인용 동사
+said는 중립, fumed(씩씩거렸다), blasted(맹비난했다)는 감정을 싣는 동사입니다. 동사 하나가 독자의 느낌을 정합니다.
+# 인물 소개 방식
+대중지는 나이와 자녀 수를 밝혀 친근하게, 정론지는 a local resident처럼 역할로 소개합니다.
+# 빠진 정보 찾기
+구체적인 금액, 앞으로의 일정, 반대쪽 입장이 어느 쪽에만 있는지 확인하세요. 확정된 일처럼 쓰는 글과 before a final decision처럼 여지를 남기는 글을 구별하는 것이 핵심입니다. disgrace는 '수치'입니다.
+- Bosses axed 200 jobs. | 윗선이 일자리 200개를 날렸다. | 대중지 말투
+- The company announced 200 redundancies. | 회사는 200명의 감원을 발표했다. | 정론지 말투
+- 'It's a joke,' he fumed. | "장난하나." 그는 씩씩거렸다.
+- Residents expressed concern about the plan. | 주민들은 계획에 우려를 나타냈다.
+x The council is strapped of cash. | The council is strapped for cash. | strapped for + 부족한 것입니다.
+
+@c2-u1-l8
+# 첫마디로 상대 알아내기
+인사와 부르는 말이 가장 큰 단서입니다. Good morning, Mr ~는 윗사람이나 거래 상대, Hiya와 Mum은 친구나 가족, Thank you for calling은 고객 응대입니다.
+# 나쁜 소식을 전하는 방식
+I'm afraid ~는 윗사람에게 늦어짐을 알리는 말, Honestly, I'm totally ~는 친구에게 바쁘다고 털어놓는 말입니다. swamped는 '일에 파묻힌'이고 원래 늪(swamp)에서 나온 말입니다.
+# 고객 응대의 격식
+How may I help you?는 can보다 정중합니다. endeavour to는 try to, resolve the matter는 fix the problem의 격식 표현입니다. endeavour는 [인데버]로 발음합니다.
+# 아주 편한 말의 특징
+주어가 빠지고(can't talk now), 끝에 yeah?가 붙고, in a bit(조금 있다가), ring ~ back(다시 전화하다) 같은 말이 나옵니다. 말이 짧다고 무례한 것이 아니라 가깝다는 표시입니다.
+# 고객에게 옮겨 말하기
+상사가 편하게 한 말을 고객에게 전할 때는 문장 전체를 바꿉니다. need another week 같은 말은 '일정이 일주일 늦어진다'로, 끝에는 사과를 붙입니다.
+- I'm afraid the meeting has run over. | 죄송하지만 회의가 길어지고 있습니다.
+- I'm up to my ears in work! | 일이 산더미야! | 친구에게
+- How may I direct your call? | 어디로 연결해 드릴까요?
+- Give me a ring later, yeah? | 이따 전화해, 응?
+x We will endeavour fixing it. | We will endeavour to fix it. | endeavour 뒤에는 to부정사가 옵니다.
+
+@c2-u1-l9
+# 단어만 바꾸면 안 된다
+격식 전환은 어휘, 문법, 정보 배열, 어조를 함께 바꾸는 일입니다. 먼저 메시지에서 정보를 목록으로 뽑으세요. 무엇이, 언제부터, 얼마 동안, 대신 무엇을, 누구에게 연락하는지입니다.
+# 비격식 신호 지우기
+Hey, like, cos, any probs, ping, Cheers를 없애고 축약형을 풉니다. 막연한 they는 구체적인 주체나 수동태로 바꿉니다. like two weeks는 approximately two weeks가 됩니다.
+# 격식의 틀
+Please be advised that ~(~을 알려 드립니다), will remain closed(계속 닫혀 있습니다), while repairs are carried out(보수가 진행되는 동안), Residents are kindly asked to ~(주민 여러분께서는 ~해 주시기 바랍니다)를 활용하세요.
+# If를 Should로
+If you have ~ → Should you have ~로 도치하면 더 격식 있습니다. please do not hesitate to contact ~는 '언제든 연락 주십시오'입니다.
+# 공지의 구성
+제목 → 핵심 사실과 날짜 → 대안 → 추가 변경 사항 → 사과와 문의처 순입니다. 격식이 있어도 문장은 짧고 분명해야 합니다. '무료' 같은 중요한 조건을 빠뜨리지 마세요.
+- Please be advised that the lift will be out of service on Monday. | 월요일에 승강기를 이용하실 수 없음을 알려 드립니다.
+- Residents may use the rear entrance during this period. | 이 기간에 주민께서는 뒷문을 이용하실 수 있습니다.
+- We apologise for any inconvenience caused. | 불편을 끼쳐 드려 죄송합니다.
+- Enquiries should be directed to the site office. | 문의는 현장 사무소로 해 주시기 바랍니다.
+x Please don't hesitate to ping us. | Please do not hesitate to contact us. | 격식 문장 안에 비격식 단어를 섞지 않습니다.
+
+@c2-u2-l4
+# 확률의 눈금
+bound to(틀림없이 ~한다) > likely to > may well / could well(아마 ~일 것이다) > might just(어쩌면) > a remote possibility(희박한 가능성) 순으로 약해집니다. 한 문장에 두 단계를 but으로 이으면 정밀하게 들립니다.
+# well과 just의 미묘함
+could well은 '충분히 그럴 수 있다'로 could보다 강합니다. might just는 '어쩌면 정말로'입니다. do well(잘되다)의 well과는 다른 말이라 could well do well도 바른 문장입니다.
+# 최악과 최선
+In the worst-case scenario, you'd ~, the odds of that are ~(그럴 확률은 ~하다)로 위험을 말하고 그 크기까지 알려 주세요. odds는 '승산, 확률'로 복수입니다.
+# 이미 정해진 일
+might as well + 동사원형은 '이왕 이렇게 된 거 ~하는 게 낫다'입니다. 더 나은 선택이 없을 때 씁니다. give it your best shot은 '최선을 다하다'입니다.
+# 지나친 확신 피하기
+wouldn't rule out(배제하지 않겠다)은 가능성을 열어 둡니다. definitely, no risk 같은 말은 전문가답지 않게 들립니다. 정도를 나타내는 말에 강세를 주세요.
+- Prices are bound to rise. | 가격은 틀림없이 오를 거예요.
+- It may well take longer than you think. | 생각보다 더 오래 걸릴 가능성이 커요.
+- The odds are against us. | 승산이 없어요.
+- We've missed the bus, so we might as well walk. | 버스를 놓쳤으니 걷는 게 낫겠어요.
+x She is bound to be passing the test. | She is bound to pass the test. | 앞일의 확신은 bound to + 동사원형입니다.
+
+@c2-u2-l7
+# 위험 평가서의 형식
+전체 평가 → 위험 요소별 가능성, 영향, 대책 → 남은 문제입니다. hazard(위험 요소), measure(조치), mitigate(완화하다), contingency plan(비상 계획)이 뼈대가 되는 단어입니다.
+# 확률 표현 정밀하게 읽기
+in all likelihood(십중팔구), be bound to(반드시 ~한다), be liable to / be apt to(~하기 쉽다), could conceivably(생각해 볼 수는 있다, 가능성은 낮음), far-fetched(터무니없는)를 눈금 위에 놓으세요. conceivably를 '아마'로 읽으면 가능성을 너무 높게 보는 것입니다.
+# 수로 나타낸 확률
+one in five는 '다섯 번에 한 번'입니다. put the odds at은 '확률을 ~로 보다'이고 roughly가 붙으면 대략의 값입니다.
+# 도치 조건
+Should this occur는 If this should occur입니다. 조건이 일어났을 때만 필요한 대책이 뒤에 나옵니다. 이미 결정된 일로 읽지 마세요.
+# 필자의 태도와 어휘
+소문을 언급하고 평가하는 형용사가 태도를 드러냅니다. foregone conclusion(뻔한 결말), prolonged(오래 계속되는), relocate(옮기다), congested(혼잡한), underestimate(과소평가하다)를 알아 두세요.
+- In all likelihood, the flight will be delayed. | 십중팔구 비행기가 연착될 것이다.
+- Old pipes are liable to leak. | 낡은 관은 새기 쉽다.
+- The plan could conceivably fail. | 그 계획은 실패할 수도 있기는 하다. | 가능성은 낮음
+- Should it rain, the match will be moved indoors. | 비가 오면 경기는 실내로 옮겨진다.
+x The odds is one in ten. | The odds are one in ten. | odds는 복수로 씁니다.
+
+@c2-u2-l8
+# 전문가는 단정하지 않는다
+예측의 내용과 확신의 정도를 따로 적으세요. may well fall, though I wouldn't expect ~처럼 첫 부분에서 가능성을 말하고 though 뒤에서 범위를 좁힙니다. '얼마나'까지 들어야 답을 고를 수 있습니다.
+# set to와 within
+be set to + 동사는 '~할 것으로 보인다, 곧 ~할 참이다'로 꽤 확실한 예측입니다. within a decade는 '10년 안에'이고 '10년 뒤'가 아닙니다.
+# 희박한 가능성
+a remote possibility at this stage는 '현재로서는 가능성이 거의 없다'입니다. possibility만 듣고 가능하다고 판단하지 마세요. remote가 핵심입니다.
+# 숫자로 말하기
+put the odds at fifty-fifty는 '반반으로 본다'입니다. seventy-thirty처럼 다른 비율도 나올 수 있습니다.
+# 강세가 바꾸는 뜻
+It COULD happen처럼 조동사를 유난히 강하게, 끝을 올려 말하면 '일어날 수는 있지만 글쎄'라는 의심입니다. I wouldn't bet on it은 '나라면 돈을 걸지 않겠다', 즉 그럴 것 같지 않다는 뜻입니다.
+- The new line is set to open in spring. | 새 노선은 봄에 개통될 것으로 보인다.
+- A strike is a remote possibility. | 파업 가능성은 희박하다.
+- I'd put the odds at three to one. | 확률은 3 대 1 정도로 봅니다.
+- He might win, but I wouldn't bet on it. | 그가 이길 수도 있지만 그럴 것 같진 않다.
+x Electric cars are set become cheaper. | Electric cars are set to become cheaper. | set 뒤에 to가 필요합니다.
+
+@c2-u2-l9
+# 좋은 전망에는 눈금이 있다
+모든 예측을 will로 쓰면 근거가 약해 보이고 모두 might로 쓰면 하고 싶은 말이 없어 보입니다. 확실한 추세는 is bound to, 가능성 높은 일은 is likely to, 낮은 일은 could conceivably로 나누세요.
+# 예측에 조건 달기
+A is likely to grow, although it could ~ if ~처럼 주된 예측, 예외, 조건을 한 문장에 담으면 섬세해집니다. 100퍼센트를 뜻하는 always, everyone, completely는 피합니다.
+# There is bound to be
+사물이나 상황이 틀림없이 생긴다고 할 때 There is bound to be + 명사를 씁니다. will definitely보다 자연스럽고 격식이 있습니다. resistance to는 '~에 대한 저항'입니다.
+# 두 시나리오
+In the best-case scenario, ~ would ~. In the worst case, ~ could ~. 두 경우를 짧게 견준 뒤 어느 쪽에 더 가까울지 말하세요.
+# 구성
+현재 추세(현재완료) → 확실한 변화 → 불확실한 변화 → 두 시나리오 → 조심스러운 결론입니다. remote는 '희박한', seem을 붙이면 단정을 누그러뜨립니다.
+- Demand for nurses is bound to increase. | 간호사 수요는 틀림없이 늘 것이다.
+- There are bound to be some delays. | 어느 정도의 지연은 있기 마련이다.
+- Class sizes could conceivably shrink. | 학급 규모가 줄어들 가능성도 없지는 않다.
+- In the worst case, small shops could disappear. | 최악의 경우 작은 가게들이 사라질 수 있다.
+x There is bound to being trouble. | There is bound to be trouble. | bound to 뒤에는 동사원형 be가 옵니다.
+
+@c2-u3-l4
+# 시에 대해 말하는 틀
+무엇을 말하는가(주제) → 어떻게 말하는가(비유, 소리, 구조) → 어떤 효과가 있는가 → 내 반응 순서로 말합니다. '좋다, 아름답다'에서 멈추지 말고 시 속의 근거를 대세요.
+# 소네트 18번 살짝 알기
+시인은 사랑하는 사람을 여름날에 견주다가 여름은 짧고 변하지만 시 속의 아름다움은 남는다고 말합니다. compare A to B는 '비유하다', compare A with B는 '비교하다'에 가깝습니다. beloved는 '사랑하는 이'입니다.
+# 비유의 이름
+metaphor(은유), simile(like나 as를 쓴 직유), personification(의인화: 사물이나 개념을 사람처럼)을 구별하세요. is personified when ~으로 어디서 그런지 말합니다.
+# 변화를 짚기
+The shift from A to B suggests that ~은 시의 단어가 바뀌는 지점에서 의미를 끌어내는 가장 분석적인 문장입니다.
+# 의견 말하기
+What strikes me is how ~(인상적인 것은 ~하다는 점이다), I find it moving, if a little + 형용사(감동적이지만 조금 ~하다)로 균형 있게 평가하세요. 주장하는 핵심어에 강세를 둡니다.
+- The wind is personified as an angry old man. | 바람은 화난 노인으로 의인화된다.
+- What strikes me is how simple the language is. | 인상적인 것은 언어가 아주 단순하다는 점이다.
+- The shift to the present tense makes it feel urgent. | 현재시제로 바뀌면서 절박하게 느껴진다.
+- I found it clever, if a little cold. | 재치 있지만 조금 차갑게 느껴졌다.
+x What strikes me is that how sad it is. | What strikes me is how sad it is. | that과 how를 함께 쓰지 않습니다.
+
+@c2-u3-l7
+# 문학 해설문 읽기
+줄거리 요약, 작품 인용, 해설자의 해석이 섞여 있습니다. 따옴표 안은 작품의 말, Chopin uses ~ to ~는 해석입니다. 문제가 무엇이 일어났는지 묻는지 왜 그렇게 썼는지 묻는지 구별하세요.
+# 이미지의 역할
+imagery는 감각으로 그리는 장면입니다. 계절, 날씨, 빛은 인물의 마음을 미리 보여 주는 경우가 많습니다. 봄이 흔히 무엇을 상징하는지 떠올리고 인물의 상황과 견주어 보세요.
+# 간접적으로 보여 주기
+We are never told directly ~; instead, ~는 작가가 설명 대신 인물의 속생각을 보여 준다는 뜻입니다. 독자가 스스로 알아내게 하는 서술 방식입니다.
+# 극적 아이러니
+등장인물은 모르고 독자만 아는 사실이 있을 때 생깁니다. 인물들이 내린 결론과 독자가 아는 진실을 나란히 적으면 아이러니가 보입니다.
+# 매달린 분사와 어휘
+Knowing ~, great care was taken처럼 아는 사람이 주절에 없는 문장을 매달린 분사(dangling participle)라고 합니다. afflicted with(병을 앓는), break the news(소식을 전하다), weep(울다), renewal(새로워짐), glimpse(언뜻 보다)를 알아 두세요.
+- The storm mirrors the character's anger. | 폭풍은 인물의 분노를 비춘다.
+- The reader knows the truth; the guests do not. | 독자는 진실을 알지만 손님들은 모른다.
+- We learn about him only through her letters. | 우리는 그녀의 편지를 통해서만 그를 알게 된다.
+- He caught a glimpse of the sea. | 그는 바다를 언뜻 보았다.
+x Walking into the room, the lamp was on. | Walking into the room, she saw that the lamp was on. | 걸어 들어간 사람이 주어여야 합니다.
+
+@c2-u3-l8
+# 분위기를 만드는 묘사
+문장이 its windows dark, its gate swinging처럼 이어지면 with가 생략된 부대 상황입니다. 동사 없이 그림을 하나씩 덧붙이는 방식입니다. 색, 소리, 움직임을 모아 어떤 느낌인지 한 단어로 말해 보세요.
+# 직유
+as + 형용사 + as + 명사는 '~만큼 ~한'입니다. as는 둘 다 약하고 형용사와 명사가 강합니다. 추상적인 것(침묵, 슬픔)을 만질 수 있는 물건에 비유하면 무게가 느껴집니다.
+# 자유 간접 화법
+따옴표도 she thought도 없이 인물의 생각이 서술에 스며듭니다. So he was not coming ~, Well, ~처럼 구어적인 말이 3인칭 과거로 나오면 인물의 속마음입니다. 사실의 설명으로 듣지 마세요.
+# lest
+lest + 주어 + (should) 동사원형은 '~하지 않도록, ~할까 봐'입니다. 아주 문어적인 말로 뒤에 be가 그대로 나오는 것이 특징입니다. spell은 여기서 '마법'입니다.
+# 단어와 말하기
+luminous(은은히 빛나는), ominous(불길한), desolate(황량한), lane(좁은 길), swing(흔들리다)을 알아 두세요. The imagery of ~ creates a ~ mood로 근거와 분위기를 함께 말합니다.
+- The room was as cold as a cellar. | 방은 지하실처럼 추웠다.
+- She sat by the fire, her eyes closed. | 그녀는 눈을 감은 채 불가에 앉아 있었다.
+- So this was the end. How strange it felt. | 그래, 이게 끝이었다. 얼마나 이상한 기분인지. | 자유 간접 화법
+- He hid the letter lest she find it. | 그는 그녀가 찾을까 봐 편지를 숨겼다.
+x He whispered lest the baby didn't wake. | He whispered lest the baby wake. | lest에 이미 부정의 뜻이 있습니다.
+
+@c2-u3-l9
+# 분석은 줄거리가 아니다
+무슨 일이 있었는지가 아니라 작가가 어떻게 의미를 만들었는지 씁니다. 한 가지 측면(이미지, 서술, 아이러니)만 골라야 150~190단어 안에서 깊이가 생깁니다.
+# 논지문의 세 요소
+작품과 작가 + 기법 + 드러나는 의미입니다. uses A and B to reveal ~의 틀이 좋습니다. '이 이야기는 슬프다'나 '이 글에서는 ~에 대해 쓰겠다'는 논지가 아닙니다.
+# 인용 다루기
+한 단어나 짧은 구절만 따와 내 문장 속에 넣습니다. 인용 뒤에는 반드시 This suggests ~로 해석을 붙이세요. 긴 인용만 있고 설명이 없으면 분석이 되지 않습니다. 확인하지 않은 구절을 기억으로 지어내지 마세요.
+# 분석 동사
+suggests(암시하다), conveys(전달하다), highlights(두드러지게 하다), implies(넌지시 뜻하다), undermines(약화시키다)를 씁니다. shows만 되풀이하지 않습니다. 작품 이야기는 현재시제로 씁니다.
+# 결론
+기법에서 더 큰 의미로 넓히세요. 이 장치 때문에 독자가 당시 사회에 대해 무엇을 깨닫게 되는지로 끝내면 설득력이 있습니다.
+- The closed door conveys her isolation. | 닫힌 문은 그녀의 고립을 전달한다.
+- The word 'free' is repeated, which highlights her relief. | '자유로운'이라는 말의 반복은 그녀의 해방감을 두드러지게 한다.
+- The calm narration undermines the characters' certainty. | 차분한 서술은 인물들의 확신을 약화시킨다.
+- This implies that the family sees only what it expects. | 이는 가족이 보고 싶은 것만 본다는 점을 암시한다.
+x The author shows about freedom. | The author explores the idea of freedom. | show는 about 없이 목적어를 바로 씁니다.
+
+@c2-u4-l4
+# 논증을 검토하는 네 질문
+(1) 숨은 전제는? (2) 범위는 전부인가 일부인가? (3) 원인이라는 근거는? (4) 필요조건인가 충분조건인가? 반박하기 전에 이 가운데 무엇이 문제인지 고르세요.
+# 전제 드러내기
+Your argument rests on the assumption that ~(당신의 주장은 ~라는 가정에 기대고 있다)로 상대가 말하지 않은 믿음을 꺼냅니다. 전제가 틀리면 결론을 따로 반박할 필요가 없습니다.
+# 범위 묻기
+Studies show, Everyone knows 같은 말에는 Which studies, exactly?, By what measure ~?(어떤 기준으로?), According to whom?으로 묻습니다. to what extent는 '어느 정도까지'입니다. 정밀한 질문은 '틀렸다'보다 강합니다.
+# It does not follow that
+앞이 사실이라도 뒤의 결론이 나오지 않는다는 지적입니다. A 다음에 B가 일어났다고 A가 B의 원인은 아닙니다.
+# 필요와 충분
+necessary는 '없으면 안 되는', sufficient는 '그것만으로 되는'입니다. 물은 식물에 필요하지만 물만으로 자라지는 않습니다. assumption, follow, sufficient에 강세를 두고 차분하게 말하세요.
+- Does that apply to everyone, or only to some? | 모두에게 해당합니까, 일부에게만입니까?
+- By what standard is it better? | 어떤 기준으로 더 낫다는 건가요?
+- It doesn't follow that the plan is useless. | 그렇다고 계획이 쓸모없다는 결론이 나오지는 않습니다.
+- Money is necessary but not sufficient for success. | 돈은 성공에 필요하지만 충분하지는 않습니다.
+x It is not followed that he lied. | It does not follow that he lied. | follow는 이 뜻에서 수동태로 쓰지 않습니다.
+
+@c2-u4-l7
+# 사고 실험 읽기
+thought experiment는 실제 사건이 아니라 원칙을 시험하려고 만든 상황입니다. 상황마다 '몇 명이 죽고 사는가', '내가 직접 무엇을 하는가'를 표로 적으세요. 결과가 같아도 행동이 다르다는 점이 핵심입니다.
+# 입장 이름 정리하기
+utilitarian(공리주의적)은 결과로 옳고 그름을 판단하는 입장입니다. according to which ~가 바로 뒤에서 정의합니다. 이와 맞서는 생각은 사람을 수단(means)으로만 써서는 안 된다는 것입니다. intrinsic dignity는 '본래의 존엄'입니다.
+# 변형된 상황의 역할
+같은 결론을 내야 할 것 같은데 사람들의 직관이 달라집니다. 필자는 이 차이로 처음 원칙이 충분한지 묻습니다. '무엇이 다른가'를 묻는 문제는 행동의 방식을 비교하세요.
+# 논증 속 신호
+At first sight(언뜻 보기에는)는 곧 뒤집힐 생각, It does not follow, of course, that ~은 반대쪽 과장을 막는 말, if nothing else(적어도)는 필자가 자신 있게 말하는 최소한의 결론입니다.
+# 어휘
+runaway(제어가 안 되는), lever(레버), divert(방향을 돌리다), straightforward(간단한), violate(침해하다), intuition(직관), reliable(믿을 만한)을 알아 두세요.
+- At first sight, the two cases look the same. | 언뜻 보기에 두 경우는 같아 보인다.
+- She was treated merely as a means to an end. | 그녀는 단지 목적을 위한 수단으로 취급되었다.
+- the view according to which rules never change | 규칙은 결코 변하지 않는다는 견해
+- If nothing else, the test taught us patience. | 적어도 그 시험은 인내를 가르쳐 주었다.
+x a mean to an end | a means to an end | '수단'은 단수일 때도 means입니다.
+
+@c2-u4-l8
+# 주장의 범위 듣기
+By and large(대체로), at least once ~(적어도 ~한 뒤에는)가 주장을 좁힙니다. 이런 말을 놓치면 '언제나'라고 들은 것이 됩니다. once the technology matures는 '기술이 성숙하고 나면'입니다.
+# 전제를 공격하는 신호
+That argument rests on the assumption that ~이 들리면 that 뒤가 비판의 대상입니다. 화자가 그 내용을 믿는다는 뜻이 아니라 믿기 어렵다고 보는 것입니다.
+# 극단으로 몰고 가기
+A purely utilitarian ~ would ~. Would anyone ~?는 상대의 원칙을 끝까지 따르면 받아들이기 어려운 결과가 나온다고 보여 주는 반박입니다. 끝의 질문은 대답이 '아니요'라고 보는 수사 의문문입니다.
+# necessary but not sufficient
+'필요하지만 그것만으로는 부족하다'입니다. not이 약하게 지나가니 뒤의 sufficient 앞을 잘 들으세요. public trust는 '대중의 신뢰'입니다.
+# 강세로 바로잡기
+I didn't say ALL ~. I said MANY ~처럼 수량사가 강하면 주장의 크기를 바로잡는 것입니다. 말하기에서는 While it is true that ~, it does not follow that ~으로 인정과 반박을 한 문장에 담습니다.
+- By and large, the system works well. | 대체로 그 제도는 잘 돌아간다.
+- I said it MIGHT fail, not that it WILL. | 실패할 수도 있다고 했지 실패한다고 하지 않았다.
+- Would anyone really agree to that? | 정말 누가 거기에 동의할까?
+- While it is cheap, it does not follow that it is good. | 싸기는 하지만 그렇다고 좋다는 결론이 나오지는 않는다.
+x By and the large, I agree. | By and large, I agree. | 굳은 표현이라 관사를 넣지 않습니다.
+
+@c2-u4-l9
+# 공정하게 시작하기
+반박은 상대의 가장 강한 주장을 상대로 해야 합니다. Supporters of this view point out, with some justification, that ~(일리 있게도 ~라고 지적한다)로 인정할 점을 먼저 적으세요. 약하게 바꿔 놓고 공격하면 허수아비 오류가 됩니다.
+# always를 공략하기
+주장에 always가 있으면 반례 하나로도 흔들립니다. 하지만 '그러니 항상 불행하게 한다'고 뒤집으면 같은 실수를 하게 됩니다. 내 결론도 in many cases, under certain conditions로 한정하세요.
+# 숨은 전제 밝히기
+편리함과 행복이 같은 것인지, 짧은 즐거움과 오래가는 만족이 같은 것인지 물어보세요. The argument assumes that ~, Yet ~으로 전제와 빈틈을 짝지어 씁니다.
+# 인과 살피기
+기술과 행복이 함께 늘었다고 해도 하나가 다른 하나의 원인인지는 다른 문제입니다. It does not follow that ~을 한 번 쓰면 논리가 분명해집니다.
+# 결론의 정밀함
+Technology can ~, but only when ~처럼 언제, 누구에게 그런지 밝혀 끝내세요. 150~190단어에는 반박 두 가지가 알맞습니다.
+- This view is not without merit. | 이 견해에 장점이 없는 것은 아니다.
+- Yet comfort is not the same as contentment. | 그러나 편안함이 만족과 같은 것은 아니다.
+- In some cases, new tools add to our stress. | 어떤 경우에는 새 도구가 스트레스를 더한다.
+- The claim holds only under certain conditions. | 그 주장은 특정 조건에서만 성립한다.
+x Technology always doesn't make us happy. (일부 부정) | Technology does not always make us happy. | '항상 ~인 것은 아니다'는 not always입니다.
+
+@c2-u5-l4
+# 설정, 전개, 반전
+웃음은 기대를 만들었다가 어긋내는 데서 나옵니다. 평범한 상황을 짧게 깔고(설정), 문제를 키우고(전개), 마지막 단어에 뜻밖의 내용을 놓으세요(반전).
+# 장면으로 끌어들이기
+So there I was, ~는 이야기꾼의 시작 신호입니다. 뒤에 장소와 난처한 상태를 with ~로 붙입니다. all over는 '~ 여기저기에 온통'입니다.
+# 과장과 절제
+for what felt like ~(~처럼 느껴지는 동안)는 과장이고, Let's just say ~(그냥 ~라고만 해 두죠), not exactly my ~(딱히 내 ~는 아니었다)는 일부러 줄여 말하는 절제(understatement)입니다. 영국식 유머는 절제를 특히 좋아합니다. finest hour는 '가장 빛나는 순간'입니다.
+# 스스로를 놀리기
+남이 아니라 나를 웃음거리로 삼으면 듣는 사람이 편하게 웃습니다. On the bright side, at least ~로 억지로 좋은 점을 찾는 것도 좋은 마무리입니다.
+# 타이밍
+반전 바로 앞에서 잠깐 멈추고, 웃긴 단어를 문장 맨 끝에 둡니다. 다 말한 뒤 왜 웃긴지 설명하지 마세요. stain은 '얼룩'입니다.
+- So there I was, locked out in my pyjamas. | 그래서 나는 잠옷 바람으로 문밖에 갇혀 있었어요.
+- We waited for what felt like a century. | 한 백 년은 기다린 것 같았어요.
+- Let's just say dinner did not go to plan. | 저녁이 계획대로 되지는 않았다고만 해 두죠.
+- On the bright side, nobody was hurt. | 그래도 다친 사람은 없었어요.
+x I was very exactly not happy. | I wasn't exactly happy. | 절제 표현은 not exactly + 형용사 순서입니다.
+
+@c2-u5-l7
+# 풍자의 두 목소리
+글 속 화자(narrator)와 작가를 구별하세요. 화자는 끔찍한 말을 진지하게 하고, 작가는 그 화자를 통해 다른 누군가를 비판합니다. 화자의 제안이 작가의 의견이라고 읽으면 안 됩니다.
+# 누구를 공격하는가
+target(풍자의 대상)을 찾는 것이 핵심입니다. 화자가 쓰는 말투가 누구의 말투와 닮았는지 보세요. 사람을 비용과 이익으로 계산하는 언어가 단서입니다.
+# 무표정한 어조
+deadpan은 웃기는 말을 아무렇지 않게 하는 것입니다. 농담이라고 밝히지 않아서 더 불편하고 더 우스워집니다. '왜 중요한가'를 묻는 문제는 독자에게 주는 효과를 답합니다.
+# only slightly more extreme
+'아주 조금 더 극단적일 뿐'이라는 말은 현실이 이미 그만큼 나쁘다는 비판입니다. 비교 대상이 무엇인지 확인하세요.
+# 표현과 어휘
+with a straight face(정색하고), shorthand for(~을 간단히 이르는 말), pamphlet(소책자), poverty(빈곤), landlord(지주), outrageous(터무니없는), scheme(계획)을 알아 두세요. modest가 '겸손한'인데 내용은 전혀 그렇지 않다는 점도 아이러니입니다.
+- He told the joke with a straight face. | 그는 정색하고 농담을 했다.
+- The real target of the film is greed. | 그 영화가 진짜 겨냥하는 것은 탐욕이다.
+- 'Fine' is often shorthand for 'I'm annoyed'. | '괜찮아'는 흔히 '짜증 난다'를 줄인 말이다.
+- The report was written in the dry language of a lawyer. | 그 보고서는 변호사의 건조한 말투로 쓰였다.
+x The writer satires politicians. | The writer satirises politicians. | satire는 명사, 동사는 satirise입니다.
+
+@c2-u5-l8
+# 웃음의 자리는 멈춤 뒤
+스탠드업에서는 평범한 문장 → 멈춤 → 짧은 반전입니다. 멈춤 뒤의 몇 단어가 앞 문장의 뜻을 뒤집으니 그 부분에 집중하세요. 날짜 하나가 농담이 되기도 합니다.
+# 말장난
+영어 말장난(pun)은 소리가 비슷한 두 단어를 겹칩니다. tearable은 '찢어질 수 있는'인데 terrible(끔찍한)과 소리가 거의 같습니다. 이상하게 들리는 단어가 나오면 비슷한 소리의 단어를 떠올려 보세요.
+# 말하지 않은 뜻
+똑같은 질문을 slowly 다시 했다는 것은 대답이 만족스럽지 않았다는 뜻입니다. 이렇게 행동으로 드러나는 뜻을 함축(implication)이라고 합니다.
+# I'm not saying ~, but
+겉으로는 부정하지만 but 뒤에서 사실이라고 인정하는 틀입니다. 뒤쪽이 과장될수록 웃깁니다. unfit은 '체력이 형편없는'입니다.
+# 반어
+Nothing says A like B는 원래 'A 하면 B가 최고'입니다. B에 끔찍한 것을 넣으면 정반대의 뜻이 됩니다. 말하기에서는 It was lovely처럼 칭찬한 뒤 끔찍한 사실을 태연하게 붙여 보세요. landlord는 '집주인'입니다.
+- I'm not saying he's old, but he knew my great-grandfather. | 그가 늙었다는 건 아닌데 우리 증조할아버지를 알더라고.
+- Nothing says 'good morning' like a fire alarm. | '좋은 아침'에는 화재경보만 한 게 없지. | 반어
+- He'll be ready 'in five minutes'. See you tomorrow. | 그는 '5분이면' 준비된대. 내일 봐.
+- What a lovely day. It only snowed twice. | 정말 멋진 날이야. 눈이 두 번밖에 안 왔어.
+x Nothing says summer than ice cream. | Nothing says summer like ice cream. | 이 틀에서는 like를 씁니다.
+
+@c2-u5-l9
+# 작은 불편을 크게
+유머 칼럼은 누구나 겪는 사소한 일을 지나치게 심각하게 다룰 때 재미있습니다. 하나의 불편만 골라 처음부터 끝까지 물고 늘어지세요.
+# 첫 문장의 반전
+There are two kinds of people: A, and ~처럼 익숙한 틀을 쓰고 마지막 단어에서 비틉니다. '이 글에서는 ~에 대해 쓰겠다'는 웃음을 죽입니다.
+# 과장의 기술
+a million, for the rest of my life, since the dawn of time(태초부터)처럼 믿을 수 없이 크게 말합니다. 어중간한 과장(quite a lot)은 재미가 없습니다. 반대로 큰일을 mildly annoying처럼 줄여 말해도 웃깁니다.
+# 자기 비하와 반어
+잘난 척하는 사람보다 실수하는 내가 재미있습니다. Nothing says ~ like ~에 어울리지 않는 것을 넣어 반어를 만드세요. 특정한 사람이나 집단을 깎아내리지 않도록 합니다.
+# 세 번째에서 비틀기
+두 개는 평범하게, 세 번째는 엉뚱하게 나열하는 규칙이 잘 통합니다. 결말에서 첫 문장의 소재로 돌아가면(callback) 짜임새 있게 끝납니다.
+- My alarm and I are no longer on speaking terms. | 알람과 나는 이제 말도 안 하는 사이다.
+- I have been on hold since the dawn of time. | 나는 태초부터 통화 대기 중이다.
+- I packed water, snacks and unrealistic hopes. | 물과 간식과 비현실적인 희망을 챙겼다. | 세 번째에서 비틀기
+- It was, shall we say, a learning experience. | 뭐랄까, 배움의 기회였다.
+x I have waited since a million years. | I have been waiting for a million years. | 기간에는 for를 씁니다.
+
+@c2-u6-l4
+# 전문가의 말을 이웃의 말로
+듣는 사람이 모르는 단어를 하나라도 남기면 설명은 거기서 끊깁니다. In simple terms, Basically, Put simply로 시작해 짧은 문장으로 풀어 주세요. 전문 용어를 또 다른 전문 용어로 설명하지 않는 것이 규칙입니다.
+# 풀이의 틀
+A is a B that ~(~하는 B입니다), It means ~, like ~(~ 같은)로 정의와 익숙한 예를 붙입니다. 의학 용어 chronic은 '심한'이 아니라 '오래가는'이고, acute는 '갑자기 시작된', benign은 '해롭지 않은(양성)'입니다.
+# 비유 고르기
+Think of it as ~(~라고 생각하세요)로 듣는 사람이 이미 아는 것에 빗댑니다. 요리법, 우편, 교통처럼 누구나 아는 소재가 좋고, 비유 뒤에는 어떤 점이 닮았는지 한마디 덧붙이세요.
+# 확인 질문
+Does that make sense so far?, Which part shall I explain again?은 '이해했어요?'보다 부담이 적습니다. 못 알아들은 책임을 설명한 사람에게 두기 때문입니다.
+# 말하는 방식
+핵심 단어 앞에서 쉬고, 숫자는 which means ~로 의미를 풀어 줍니다. 겁을 주지 않으면서도 사실을 숨기지 않는 균형이 필요합니다.
+- Basically, inflation means things cost more over time. | 쉽게 말해 인플레이션은 시간이 지나며 물건값이 오르는 거예요.
+- Think of a firewall as a security guard. | 방화벽을 경비원이라고 생각하세요.
+- Your iron is low, which means you may feel tired. | 철분이 낮아서 피곤하실 수 있어요.
+- Shall I go over that again? | 다시 설명해 드릴까요?
+x Think of it like as a pump. | Think of it as a pump. | think of A as B이며 like와 as를 겹치지 않습니다.
+
+@c2-u6-l7
+# 백서의 구조
+Executive summary(핵심 요약) → Background(배경과 원인) → Recommendations(권고) → Limitations(한계) → Conclusion(결론)입니다. 질문이 목적을 물으면 요약에서, 이유를 물으면 배경에서 찾으세요.
+# 원인을 나누는 말
+Some ~. Others ~. A smaller group, often those with ~처럼 환자를 집단으로 나누어 원인을 연결합니다. those with ~는 '~이 있는 사람들'입니다. 집단과 원인을 짝지어 적으세요.
+# 숫자가 있는 권고
+three interventions라고 했으니 세 가지를 찾아 번호를 붙입니다. NOT을 묻는 문제는 이 목록에 없는 것을 고르면 됩니다. few(거의 없는)와 a few(몇몇)의 차이도 살피세요.
+# 결론의 틀
+not primarily A but B는 '주로 A가 아니라 B'입니다. 필자가 문제를 어떻게 다시 정의하는지 보여 주는 문장입니다. Crucially 뒤에는 중요한 단서가 옵니다.
+# 어휘
+outpatient(외래 환자), diagnosis(진단), intervention(개입 조치), non-attendance(불참), remote consultation(원격 진료), pilot(시범 사업), roll-out(전면 시행), trust는 여기서 '병원 재단'입니다. 약어는 처음 나올 때 풀이를 확인하세요.
+- Few people read the whole report. | 보고서 전체를 읽는 사람은 거의 없다.
+- those with young children | 어린 자녀가 있는 사람들
+- The issue is not primarily cost but time. | 문제는 주로 비용이 아니라 시간이다.
+- A three-month pilot is planned before the full roll-out. | 전면 시행 전에 3개월의 시범 운영이 예정되어 있다.
+x those who with children | those with children | who 뒤에는 동사가 오며, 전치사구는 those에 바로 붙습니다.
+
+@c2-u6-l8
+# 용어 다음에 풀이가 온다
+전문가는 청취자를 위해 바로 풀어 줍니다. that's ~, or ~, put simply 뒤를 기다리세요. 용어를 못 알아들어도 풀이를 들으면 답할 수 있습니다.
+# 비교로 정의하기
+A ~, whereas B ~는 두 용어의 차이를 한 문장에 담습니다. 시작이 갑작스러운지, 얼마나 오래가는지처럼 기준이 무엇인지 들으세요. come on은 여기서 '(병이) 시작되다'입니다.
+# 약어 읽기
+MRI처럼 글자를 하나씩 읽는 약어는 마지막 글자에 강세가 옵니다. NASA처럼 단어로 읽는 것도 있습니다. 풀어 쓴 말은 각 단어의 첫 글자와 맞추어 확인합니다.
+# -osis와 강세
+diagnosis(진단), prognosis(예후)는 -no-에 강세가 있습니다. 진단은 지금 무슨 병인지, 예후는 앞으로 어떻게 될지입니다. 복수는 diagnoses로 끝소리가 [시즈]입니다. -ic으로 끝나는 말은 바로 앞 음절에 강세가 옵니다.
+# 조심스러운 희망
+I can't promise ~, but ~에서 but 뒤가 실제 전망입니다. encouraging은 '희망적인'입니다. 말하기에서는 Put simply로 시작해 한 문장으로 풀어 말하세요. soft tissue는 '근육이나 인대 같은 연한 조직'입니다.
+- A virus is tiny, whereas a cell is much larger. | 바이러스는 아주 작은 반면 세포는 훨씬 크다.
+- Put simply, the heart is a pump. | 쉽게 말해 심장은 펌프입니다.
+- We use CPR, that's cardiopulmonary resuscitation. | 우리는 CPR, 즉 심폐 소생술을 합니다.
+- The outlook is encouraging. | 전망이 희망적입니다.
+x The two diagnosis were different. | The two diagnoses were different. | 복수형은 diagnoses입니다.
+
+@c2-u6-l9
+# 쉬운 영어의 원칙
+한 문장에 생각 하나, 익숙한 단어, you와 we, 능동태입니다. 수준을 낮추는 것이 아니라 읽는 사람이 바로 행동할 수 있게 하는 글입니다.
+# 명사를 동사로 되돌리기
+give notification of → tell, make a payment → pay, upon completion of → when you finish로 바꿉니다. -tion으로 끝나는 말에 표시하면 고칠 곳이 보입니다.
+# 누가 무엇을 하는지 드러내기
+Patients are required to ~ → You must ~, Notification will be sent → We will send you ~로 주어를 밝힙니다. must와 should를 구별해 꼭 해야 하는 일과 권하는 일을 헷갈리지 않게 하세요.
+# 용어와 약어 처리
+꼭 필요한 용어는 남기되 바로 뒤에 In other words나 괄호로 풀이를 붙입니다. 약어는 처음에 풀어 씁니다. 뜻을 쉽게 바꾸다가 조건이나 예외가 빠지면 정확하지 않은 글이 됩니다.
+# 배열
+가장 중요한 행동 → 이유 → 자세한 내용 → 도움받을 곳 순서로 놓습니다. 의료, 법률, 금융 내용이라면 '자세한 것은 전문가에게 문의하라'는 안내를 넣는 것이 좋습니다.
+- You can cancel at any time. | 언제든 취소할 수 있습니다.
+- We will call you if anything changes. | 바뀌는 것이 있으면 저희가 전화드립니다.
+- In other words, you pay only for what you use. | 다시 말해 쓴 만큼만 냅니다.
+- Ask your pharmacist if you are not sure. | 확실하지 않으면 약사에게 물어보세요.
+x Notification must be given to us by you prior to attendance. | Please tell us before you come. | 수동태와 명사 나열을 풀어 쓰세요.
+
+@c2-u7-l4
+# 유창함은 멈추지 않는 것
+원어민도 말하면서 생각합니다. 침묵 대신 That's a good question, Let me see, Where do I start? 같은 말로 시간을 벌면 됩니다. 단, 매 문장마다 쓰면 답을 피하는 것처럼 들립니다.
+# 준비 없이 답하기
+Off the top of my head, I'd say ~는 '지금 바로 떠오르는 대로 말하면'입니다. 완벽한 답이 아니라는 신호라 부담이 줄어듭니다. 하나를 고르고 이유와 장면을 붙이면 1분이 채워집니다.
+# 머리말과 꼬리말
+My uncle, he's a pilot처럼 화제를 먼저 던지거나(head), It's lovely, that place처럼 뒤에 덧붙이는(tail) 구조는 말할 때 자연스러운 문법입니다. 글에서는 쓰지 않습니다.
+# 고치고 지나가기
+실수하면 I mean ~, or rather ~로 짧게 고치고 계속합니다. 사과하거나 문장을 처음부터 되풀이하면 흐름이 끊깁니다.
+# 돌아오기
+이야기가 샜을 때는 Anyway, where was I?, What was I saying? Oh yes, ~로 돌아옵니다. let me는 [레미]로 이어 말하고, 시간을 버는 말은 조금 느리게, 내용은 평소 속도로 말하세요.
+- Hmm, let me think about that for a second. | 음, 잠깐 생각해 볼게요.
+- Off the top of my head, maybe around fifty. | 바로 떠오르는 대로 말하면 쉰 정도요.
+- We met in May, I mean June. | 5월, 아니 6월에 만났어요.
+- He's really funny, my brother. | 정말 웃겨요, 우리 형은. | 꼬리말
+x On the top of my head, I'd say ten. | Off the top of my head, I'd say ten. | 전치사는 off입니다.
+
+@c2-u7-l7
+# 녹취록은 틀린 글이 아니다
+말은 글과 다른 문법을 가집니다. 반복, 생략, 순서 바꿈이 나와도 실수가 아니라 구어의 특징입니다. 누가 무엇을 제안하고 누가 결정하는지 내용도 함께 따라가세요.
+# 머리말과 꼬리말 찾기
+문장 앞에 명사가 먼저 나오고 it으로 다시 받으면 머리말(head), 문장이 끝난 뒤 명사가 붙으면 꼬리말(tail)입니다. 꼬리말은 it이 무엇인지 알려 주면서 느낌을 더합니다.
+# 모호하게 말하는 이유
+or so, -ish, give or take(더하거나 빼거나), and whatnot(그런 것들), thingy(그거)는 정확할 필요가 없다는 신호입니다. 정확한 수가 아니라 '약'으로 이해하세요. quid는 '파운드'입니다.
+# 말의 기능 읽기
+, shall I?는 '내가 할까?'라는 제안, Go on, then은 '그럼 그렇게 해'라는 동의입니다. come to think of it은 '생각해 보니'로 방금 떠오른 사실을 꺼냅니다. actually는 상대의 예상과 다를 때 붙습니다.
+# 그 밖의 표현
+be on about(~에 대해 계속 떠들다), umpteen(셀 수 없이 많은), have ~ serviced(정비받다), Shame(아쉽다), Fair enough(그럴 만하네), be in(참여하다)을 알아 두세요.
+- My neighbour, she's got four dogs. | 우리 이웃 있잖아, 개를 네 마리 키워. | 머리말
+- It'll take an hour, give or take. | 한 시간쯤 걸릴 거야.
+- Come to think of it, I've seen him before. | 생각해 보니 그 사람 본 적 있어.
+- I'll drive, shall I? – Go on, then. | 내가 운전할까? – 그래, 그럼.
+x I'll drive, will I? (제안) | I'll drive, shall I? | 제안하는 꼬리 질문은 shall I입니다.
+
+@c2-u7-l8
+# 줄어드는 소리의 규칙
+빠른 말에서는 약한 단어가 앞뒤에 붙어 사라집니다. what do you → whaddaya, want to → wanna, got to → gotta, don't know → dunno입니다. 한 덩어리의 소리로 외워 두면 들립니다.
+# 원래 말로 되돌리기
+받아쓸 때는 소리가 아니라 문장을 적습니다. gotta 앞의 've, wanna 앞의 do처럼 거의 안 들리는 말도 문법으로 채우세요. haven't의 t와 it의 t도 뒤에 자음이 오면 삼켜집니다.
+# 대략의 시각
+-ish는 어디에나 붙습니다. eightish(8시쯤), reddish(불그스름한), longish(좀 긴)입니다. the usual은 '늘 가던', 끝의 yeah?는 확인하는 꼬리말입니다.
+# 따라 말하며 놀라기
+상대의 말을 받아 You've what?, He did what?이라고 하면 못 들은 것이 아니라 놀랐다는 뜻입니다. what이 높이 올라갑니다. quit one's job은 '일을 그만두다'입니다.
+# 관심 보이기
+I've just ~라는 말에 Have you?, He's leaving에 Is he?처럼 조동사로 되물으면 '정말?'이라는 맞장구가 됩니다. 동사와 시제를 상대의 문장에 맞추고 이어서 질문 하나를 더하세요.
+- What are you gonna do? | 뭐 할 거야? | gonna = going to
+- I'll be there around tennish. | 10시쯤 갈게.
+- She's moved out. – She's what? | 그녀가 이사 나갔어. – 뭐라고?
+- We went to Peru. – Did you? What was it like? | 페루에 갔었어. – 그래? 어땠어?
+x I've bought a car! – Do you? | I've bought a car! – Have you? | 맞장구의 조동사는 상대의 문장과 같아야 합니다.
+
+@c2-u7-l9
+# 의도적으로 말하듯 쓰기
+대충 쓰는 것이 아니라 구어의 특징을 골라 넣는 글입니다. 듣는 사람이 앞에 있다고 생각하고 반응을 상상하세요. 보고서 투(Furthermore, I would like to inform you)가 한 번만 섞여도 분위기가 깨집니다.
+# 시작하는 법
+So, 화제, right, 하고 던진 뒤 you won't believe ~, guess what으로 궁금증을 만듭니다. 화제를 앞에 떼어 놓는 머리말이 말의 느낌을 줍니다.
+# 꼬리말 만들기
+The hotel was awful → It was awful, that hotel. 주어를 it으로 바꾸고 원래 명사를 that/this와 함께 끝에 붙입니다. 쉼표를 꼭 찍으세요. 평가하는 말과 특히 잘 어울립니다.
+# 모호함과 꼬리 질문
+about ten or so, and stuff, sort of, isn't it?, you know?를 섞습니다. 그러나 한 문장에 하나 정도가 적당합니다. 너무 많으면 읽기 힘든 흉내가 됩니다.
+# 흐름과 마무리
+사건 → 옆길로 새기(Oh, and by the way) → 돌아오기(Anyway) → 답장을 부르는 말(Call me back, yeah?) 순으로 가면 진짜 음성 메시지 같습니다. wonky는 '비뚤어진'입니다.
+- So, my flatmate, right, she's bought a drum kit. | 있잖아, 내 룸메이트, 걔가 드럼을 샀어.
+- It was massive, that spider. | 엄청 컸어, 그 거미.
+- There were like twenty people or so. | 한 스무 명쯤 있었어.
+- Anyway, ring me when you get this, yeah? | 아무튼 이거 들으면 전화해, 응?
+x It was awful, that the hotel. | It was awful, that hotel. | that 뒤에 관사를 겹쳐 쓰지 않습니다.
+
+@c2-u8-l4
+# 피드백은 글을 위한 것
+사람이 아니라 글에 대해 말합니다. You're confusing이 아니라 This part is a little hard to follow라고 하세요. 목적은 평가가 아니라 다음 원고를 좋게 만드는 것입니다.
+# 좋은 점은 구체적으로
+It's good은 도움이 되지 않습니다. the opening ~, the example about ~처럼 어디가 왜 좋은지 말하면 글쓴이가 무엇을 살려야 할지 압니다. grab one's attention은 '주의를 사로잡다'입니다.
+# 부드럽게 제안하기
+I wonder if ~ could be ~(~하면 어떨까 싶어요), You might want to ~, Have you thought about -ing?를 씁니다. slightly, a bit으로 강도를 낮추세요.
+# 해결책까지
+문제를 말하면 방법도 함께 말합니다. cut(빼다), combine(합치다), move(옮기다), swap(바꾸다) 같은 동사로 바로 실행할 수 있게 하세요. 한 번에 고칠 점은 두세 가지가 적당합니다.
+# 끝맺기
+You're nearly there(거의 다 됐어요), It's a strong piece로 힘을 줍니다. 정직하게 말하되 마지막은 앞으로 나아가게 하는 말로 끝내세요. Overall 뒤에서 한 번 쉬면 부드럽게 들립니다.
+- The ending really stayed with me. | 결말이 정말 마음에 남았어요.
+- I got a bit lost in the third paragraph. | 세 번째 문단에서 조금 헷갈렸어요.
+- Have you thought about starting with the question? | 질문으로 시작하는 건 생각해 보셨어요?
+- You could swap these two sentences. | 이 두 문장의 순서를 바꿔도 좋겠어요.
+x I wonder if could you cut this. | I wonder if you could cut this. | if 뒤는 주어 + 조동사 순서입니다.
+
+@c2-u8-l7
+# 문체 지침 읽기
+필자의 배경 → 문제 의식 → 규칙 목록 → 해설과 비판 → 오늘날의 의미입니다. 규칙 번호와 내용을 짝지어 두면 어느 규칙인지 묻는 문제를 빨리 풉니다.
+# 모호한 언어의 위험
+did not merely A; it also B는 'A일 뿐 아니라 B이기도 하다'입니다. 흐린 생각이 흐린 글을 낳고, 흐린 글이 다시 생각을 흐린다는 순환을 말합니다. Worse 뒤에는 더 심각한 문제가 이어집니다.
+# 규칙을 자기 말로
+비유(metaphor), 직유(simile), figure of speech(비유적 표현)에 관한 규칙은 어떤 비유를 피하라는 것인지, 길이에 관한 규칙은 단어 길이인지 문장 길이인지 구별하세요. where a short one will do의 will do는 '충분하다'입니다.
+# 마지막 규칙의 역할
+앞의 규칙을 기계적으로 지키지 말라는 안전장치입니다. tools, not laws라는 해설과 연결됩니다. 규칙을 만든 사람도 어겼다는 비판이 왜 치명적이지 않은지 생각해 보세요.
+# 어휘
+vague(모호한), ready-made(이미 만들어진), cliché(상투어), jargon(전문가들끼리 쓰는 말), barbarous(형편없는), redundant(군더더기의), mechanically(기계적으로)를 알아 두세요.
+- A simple word will do. | 간단한 단어면 충분하다.
+- The rule does not merely save space; it also helps the reader. | 그 규칙은 지면을 아낄 뿐 아니라 독자도 돕는다.
+- Avoid ready-made phrases. | 이미 굳은 문구를 피하라.
+- Treat these as tools, not laws. | 이것들을 법이 아니라 도구로 여겨라.
+x Cut out it if you can. | Cut it out if you can. | 대명사는 cut과 out 사이에 넣습니다.
+
+@c2-u8-l8
+# 짧은 조언 속 비유
+편집자는 비유로 말합니다. warm up(몸을 풀다)은 본론 전에 머뭇거리는 글, earn its place(자리값을 하다)는 필요한 문장만 남긴다는 뜻입니다. 비유를 글쓰기 상황으로 바꿔 이해하세요.
+# 이유는 다음 문장에
+The first thing I cut is ~ 뒤에 Writers ~로 이유가 나옵니다. 조언과 이유를 짝지으면 문제를 풀 수 있습니다. get to the point는 '본론으로 들어가다'입니다.
+# 대구를 이루는 문장
+Your ear catches what your eye misses처럼 짝이 맞는 문장은 두 부분을 비교하며 들으세요. 읽을 때는 안 보이던 문제가 소리로 드러난다는 뜻입니다. aloud는 '소리 내어'입니다.
+# 문장 길이와 리듬
+Mix A with B는 'A와 B를 섞으세요'입니다. 같은 길이의 문장이 계속되면 단조로워집니다. sentence variety(문장의 다양성)가 왜 필요한지 It keeps ~에서 들을 수 있습니다.
+# 상투어를 의심하기
+comes to you too easily는 '너무 쉽게 떠오르다'이고 be suspicious는 '의심하라'입니다. cliché는 [클리셰이]로 뒤에 강세가 있습니다. 말하기에서는 조언 하나와 이유 하나를 짧게 말하세요. ruthlessly는 '가차 없이'입니다.
+- Get to the point sooner. | 본론에 더 빨리 들어가세요.
+- Every scene has to earn its place. | 모든 장면은 제 몫을 해야 한다.
+- Read it aloud and listen for bumps. | 소리 내어 읽고 걸리는 곳을 찾으세요.
+- If in doubt, leave it out. | 확신이 없으면 빼라.
+x Read loudly your work. | Read your work aloud. | '소리 내어'는 aloud이며 목적어 뒤에 둡니다.
+
+@c2-u8-l9
+# 편집의 세 번 읽기
+첫 번째는 내용(필요 없는 문장), 두 번째는 문장(길이와 구조), 세 번째는 단어(상투어와 군더더기)를 봅니다. 한꺼번에 고치려 하면 놓치는 것이 많습니다.
+# 군더더기 줄이기
+due to the fact that → because, in order to → to, at this point in time → now, in the process of + -ing → 진행형, there are many people who → many people입니다. 진행형과 currently처럼 뜻이 겹치는 말도 하나만 남깁니다.
+# 병렬 맞추기
+and로 이은 항목은 같은 모양이어야 합니다. 동사면 모두 동사, 명사면 모두 명사입니다. 첫 항목의 모양을 기준으로 나머지를 고치세요.
+# 문장 리듬
+긴 문장 두 개 뒤에 짧은 문장 하나를 놓으면 힘이 생깁니다. 모든 문장이 The나 It is로 시작하지 않게 부사구나 종속절로 시작하는 문장을 섞습니다.
+# 상투어 바꾸기
+at the end of the day, think outside the box 같은 말 대신 눈에 보이는 사실을 쓰세요. '숨 막히는 도시' 대신 아이들이 어디로 걷는지 보여 주는 식입니다. 줄이다가 근거까지 지우지 않았는지 마지막에 확인합니다.
+- Many people cycle because it is cheap. | 많은 사람이 싸기 때문에 자전거를 탄다.
+- The plan is simple, fair and affordable. | 그 계획은 단순하고 공평하며 부담이 적다.
+- Streets belong to everyone. | 거리는 모두의 것이다. | 짧은 문장의 힘
+- Before the change, the square was a car park. | 바뀌기 전 광장은 주차장이었다.
+x It is quick, cheap and saves space. | It is quick, cheap and compact. | 나열하는 말의 품사를 맞추세요.
+
+@c2-u9-l4
+# 문화 설명의 네 걸음
+정의(무엇인가) → 비교(상대가 아는 것) → 예(실제 장면) → 나에게 주는 의미입니다. 정의만 말하면 딱딱하고 예만 말하면 무엇인지 모릅니다.
+# 비교하되 똑같다고 하지 않기
+a bit like ~, similar to ~, something between A and B로 가까운 것을 대고, but ~으로 다른 점을 덧붙입니다. exactly the same as라고 하면 틀린 정보가 됩니다.
+# 번역되지 않는 말
+There's no exact word for it, ~ is the closest, but it doesn't quite capture it(그 느낌을 다 담지는 못해요)으로 말합니다. capture는 '담아내다'입니다. 정(jeong)은 사랑보다 오래 함께하며 쌓이는 애착, 눈치(nunchi)는 분위기를 읽는 힘으로 풀 수 있습니다.
+# 예는 장면으로
+people are kind보다 a neighbour brings you soup when you're ill처럼 눈에 보이는 장면이 좋습니다. side dish는 '반찬', harvest festival은 '추수 명절'입니다.
+# 주의할 점
+All Koreans ~라고 말하기보다 many, tend to를 쓰세요. 한국어 단어는 또렷하게 한 번 말하고 바로 풀이를 붙입니다.
+- Kimjang is when families make kimchi together for the winter. | 김장은 겨울을 앞두고 가족이 함께 김치를 담그는 일이에요.
+- It's a bit like a family reunion, but with more food. | 가족 모임 같은 건데 음식이 더 많아요.
+- There's no exact word for it in English. | 영어에는 딱 맞는 말이 없어요.
+- For me, it means feeling at home. | 저에게는 집 같은 편안함을 뜻해요.
+x It is similar with Halloween. | It is similar to Halloween. | similar는 to와 짝입니다.
+
+@c2-u9-l7
+# 언어가 단어를 빌리는 이야기
+다른 언어에서 온 옛 단어 → 최근 사전에 실린 한국어 → 번역하기 어려운 개념 → 빌려 쓰는 일의 의미 → 학습자에게 주는 뜻으로 이어집니다. borrow는 여기서 '차용하다'입니다.
+# 괄호와 콤마의 풀이
+한국어 단어마다 괄호 안에 영어 풀이가 있습니다. 우리에게 익숙한 말이라도 글이 어떻게 풀이했는지를 기준으로 답하세요. most likely가 있으면 확정이 아니라 유력한 설명입니다.
+# 말의 짜임으로 뜻 설명하기
+made from A and B는 두 부분의 뜻을 합쳐 설명하는 방식입니다. 직역은 어원을 보여 주지만 실제 쓰임과는 다를 수 있습니다.
+# 글이 뒷받침하는 내용만
+even in ~(~에서조차) 같은 말이 정(jeong)의 범위를 알려 줍니다. 내가 아는 상식이 아니라 본문이 말한 것을 고르는 연습이 필요합니다.
+# 핵심 주장과 어휘
+a sign of contact는 '교류의 표시'입니다. 약해지는 신호가 아니라 경험을 나누기 시작했다는 뜻입니다. adopt(받아들이다), origin(기원), reflect(반영하다), tycoon(거물), from the inside(안에서 느끼는 대로)를 알아 두세요.
+- English borrowed the word 'piano' from Italian. | 영어는 'piano'를 이탈리아어에서 빌려 왔다.
+- The change reflects a growing interest in food. | 그 변화는 음식에 대한 관심이 커졌음을 반영한다.
+- It can happen even among strangers. | 그것은 낯선 사람들 사이에서도 일어날 수 있다.
+- Loanwords are evidence of cultural contact. | 차용어는 문화 교류의 증거다.
+x English borrowed to Korean some words. | English borrowed some words from Korean. | borrow A from B입니다.
+
+@c2-u9-l8
+# 억양에는 맞고 틀림이 없다
+accent는 발음의 특징, dialect는 단어와 문법까지 다른 방언입니다. 강의는 지역별 특징과 태도에 대한 생각을 함께 말하니 사실과 주장을 나누어 들으세요.
+# r을 발음하는 억양
+모음 뒤의 r을 발음하면 rhotic, 발음하지 않으면 non-rhotic입니다. 대부분의 미국, 캐나다, 스코틀랜드 억양은 전자이고, 잉글랜드 남부와 호주 억양은 대체로 후자입니다. most가 붙은 말은 전부가 아닙니다.
+# 끝을 올리는 평서문
+rising tone at the end of statements는 질문이 아닌데도 끝이 올라가는 것입니다. outsiders에게 어떻게 들릴 수 있는지와 화자의 실제 의도를 구별하세요.
+# no such thing as
+There is no such thing as ~는 '~라는 것은 없다'입니다. 억양 없이 말하는 사람은 없다는 뜻이니 표준 발음도 하나의 억양입니다. heritage는 '유산'입니다.
+# 무엇이 더 중요한가
+A matters far more than B에서 A가 필자의 주장입니다. far는 비교급을 강하게 합니다. clarity(명료함)를 위해 강세와 끊어 읽기를 연습하라는 조언으로 이어집니다. 말하기에서는 I find ~ easiest, probably because ~로 답하세요.
+- There is no such thing as a perfect accent. | 완벽한 억양이라는 것은 없다.
+- She speaks with a Scottish accent. | 그녀는 스코틀랜드 억양으로 말한다.
+- Listening matters far more than speed. | 속도보다 듣기가 훨씬 더 중요하다.
+- I find British accents harder to follow. | 나는 영국 억양이 더 알아듣기 어렵다.
+x There is no such a thing as luck. | There is no such thing as luck. | no such 뒤에는 관사를 쓰지 않습니다.
+
+@c2-u9-l9
+# 비교의 기준부터
+명절, 식사, 선물 중 하나를 고르고 기준을 두세 개 정하세요(목적, 누구와, 무엇을 하는지). 기준이 있어야 두 나라 이야기가 나란히 놓입니다. 한 나라를 다 쓰고 다른 나라를 쓰기보다 기준별로 엮는 편이 좋습니다.
+# 대조를 잇는 말
+whereas와 while은 한 문장 안에서, In contrast와 By comparison은 새 문장에서 씁니다. Similarly, Both ~ and ~로 공통점도 꼭 하나 넣으세요.
+# 일반화 누그러뜨리기
+All, always, never 대신 many, tend to, it is common to, in some families를 씁니다. 관습은 세대와 지역에 따라 다르므로 이런 말이 있어야 공정합니다.
+# 문화 용어 소개
+한국어 단어는 처음 나올 때 풀이를 붙입니다. charye, a ceremony to honour ancestors처럼 쉼표로 동격을 만드세요. 그 뒤로는 풀이 없이 써도 됩니다.
+# 결론
+어느 쪽이 낫다는 판단보다 관습 뒤에 있는 가치가 무엇인지 말하면 깊이가 생깁니다. 겉모습은 달라도 바라는 것은 비슷하다는 식의 마무리도 좋습니다.
+- In Korea, it is common to eat rice cake soup on New Year's Day. | 한국에서는 설날에 떡국을 먹는 것이 일반적이다.
+- In contrast, many Spanish families eat twelve grapes. | 이와 달리 많은 스페인 가정은 포도 열두 알을 먹는다.
+- Both customs express a wish for good luck. | 두 관습 모두 행운을 비는 마음을 나타낸다.
+- Customs vary from family to family. | 관습은 집집마다 다르다.
+x Whereas in Korea people take off their shoes. | In Korea people take off their shoes, whereas in some countries they keep them on. | whereas절만으로는 문장이 되지 않습니다.
+
+@c2-u10-l4
+# 1분 연설의 세 부분
+이미지나 사실로 여는 시작 → 반복으로 쌓는 본론 → 구체적인 행동으로 끝나는 결론입니다. 메시지는 하나만 담으세요.
+# 시작은 구체적으로
+Imagine a ~ where ~(~한 곳을 상상해 보세요)나 짧은 실제 사건이 좋습니다. 자기소개나 주제 예고보다 듣는 사람의 마음을 먼저 움직입니다. 실제 사건을 말한다면 사실이어야 합니다.
+# 반복과 셋
+같은 말로 시작하는 문장을 세 번 되풀이하는 것이 두어 반복(anaphora)입니다. 가까운 이유에서 큰 이유로 점점 넓어지게 배열하세요. 매번 바뀌는 단어에 강세를 줍니다.
+# 질문을 뒤집기
+The question is not whether A, but whether B는 반론의 틀 자체를 바꿉니다. afford not to는 '~하지 않을 여유가 있다'로, 하지 않는 대가가 더 크다는 뜻입니다.
+# 행동 촉구
+Sign, join, vote처럼 바로 할 수 있는 동사로 끝냅니다. petition은 '청원서'입니다. 마지막 문장은 천천히, 끝을 내려 말한 뒤 1초 침묵하세요.
+- Imagine a street where you can hear birds. | 새소리가 들리는 거리를 상상해 보세요.
+- We need time. We need trust. We need each other. | 시간이 필요합니다. 믿음이 필요합니다. 서로가 필요합니다.
+- Can we afford not to act? | 행동하지 않을 여유가 있을까요?
+- So call your school today. | 그러니 오늘 학교에 전화하세요.
+x We can't afford to not acting. | We can't afford not to act. | afford 뒤에는 (not) to부정사가 옵니다.
+
+@c2-u10-l7
+# 연설의 배경과 짜임
+전투와 묘지 헌정식 → 두 연설의 비교 → 첫 문장의 뜻 → 수사 장치 → 예언과 결과 → 다른 연설자의 평가입니다. 길이를 비교하는 숫자는 분, 시간, 단어 수의 단위를 구별하세요.
+# 옛말 풀기
+score는 20을 뜻하는 옛 단위입니다. 곱하고 더해 몇 년 전인지 계산해 보세요. brought forth(낳았다), conceived in(~ 속에서 잉태된), proposition(명제)은 성서 같은 엄숙한 느낌을 줍니다.
+# 반복과 점층
+같은 틀에 비슷한 뜻의 동사를 세 번 넣되 점점 신성한 단어로 올라가면 점층(climax)입니다. dedicate(바치다), consecrate(봉헌하다), hallow(신성하게 하다)의 차이를 느껴 보세요.
+# 대조법
+antithesis는 반대되는 두 생각을 같은 구조에 넣는 것입니다. we와 they, say와 did, forget와 remember가 짝을 이룹니다. 대명사가 누구인지 앞뒤에서 확인하세요.
+# 아이러니와 어휘
+예언과 실제 결과가 정반대인 것이 아이러니입니다. orator(연설가), cemetery(묘지), dedicated(헌정된), little note(거의 주목하지 않다), reportedly(전해지기로는)를 알아 두세요. wish + had는 이루지 못한 바람입니다.
+- a dozen years ago | 12년 전
+- We came, we saw, we stayed. | 우리는 왔고, 보았고, 머물렀다. | 세 요소
+- They promised much and delivered little. | 그들은 많이 약속하고 거의 지키지 않았다. | 대조
+- Ironically, the short speech is the one we remember. | 역설적이게도 우리가 기억하는 것은 짧은 연설이다.
+x four scores and seven years | four score and seven years | 수 뒤의 score는 단수형 그대로 씁니다.
+
+@c2-u10-l8
+# 축사에서 메시지 찾기
+축사는 장치가 곧 메시지입니다. 대조(not A, B), 셋(be, be, and be), 되풀이(You will)가 들리면 그 문장이 핵심입니다. 비유를 풀어 '그래서 졸업생에게 무엇을 하라는가'를 정리하세요.
+# 부정 다음의 긍정
+Today is not A. It is B에서 B가 연설자의 생각입니다. commencement는 '졸업식'이면서 '시작'이라는 뜻이라 이런 대조가 자주 나옵니다.
+# 뒤집은 문장
+Don't measure A by B. Measure B by A처럼 단어 순서를 뒤집는 기법을 교차 배열(chiasmus)이라고 합니다. 빨리 지나가지만 두 번째 문장이 가르치려는 내용입니다. measure는 '재다, 평가하다'입니다.
+# 스스로 묻고 답하기
+So what should you do next? 뒤에는 긴 멈춤이 있고 세 가지 조언이 이어집니다. 형용사 세 개를 놓치지 말고 적으세요.
+# 넘어짐과 일어남
+짧은 문장이 세 번 이어지며 마지막에 And와 강한 will이 나옵니다. 앞의 둘은 피할 수 없는 일, 마지막은 믿음입니다. 말하기에서는 어떤 장치가 왜 효과적이었는지 하나만 골라 평가하세요.
+- It is not a wall; it is a door. | 그것은 벽이 아니라 문이다.
+- Work to live; don't live to work. | 살기 위해 일하라, 일하기 위해 살지 말고. | 순서 뒤집기
+- What will you do with your freedom? | 여러분은 자유로 무엇을 하겠습니까?
+- The speaker's use of contrast was powerful. | 연설자의 대조 활용이 강렬했다.
+x Be curious, be kind, and to be brave. | Be curious, be kind, and be brave. | 세 요소의 모양을 맞춥니다.
+
+@c2-u10-l9
+# 축사의 설계
+인상적인 첫마디 → 짧은 개인 이야기 → 거기서 얻은 생각 하나 → 졸업생을 향한 바람 → 기억될 마지막 문장입니다. 150~190단어면 이야기는 서너 문장으로 줄여야 합니다.
+# 진짜 이야기 하나
+크게 성공한 이야기보다 작은 실패담이 마음을 움직입니다. 날짜나 물건 하나처럼 구체적인 것을 넣고, 그 일이 가르쳐 준 것을 한 문장으로 말하세요.
+# not A but B로 압축하기
+Success isn't -ing. It's -ing. 두 문장을 not about -ing, but about -ing 한 문장으로 묶으면 기억에 남습니다. not과 but 뒤의 모양을 똑같이 맞추는 것이 조건입니다.
+# 반복은 의도적으로
+You will ~을 세 번, 또는 형용사 세 개를 씁니다. 같은 구조를 되풀이하되 매번 뜻이 커지게 하세요. 네 번을 넘기면 지루해집니다.
+# 마지막 문장
+Thank you for listening이나 '이상입니다'로 끝내지 말고, 졸업생에게 건네는 짧은 명령문으로 끝내세요. 소리 내어 읽었을 때 한 숨에 말할 수 있는 길이가 좋습니다.
+- Ten years ago, I sat where you are sitting now. | 10년 전 저는 여러분이 앉은 그 자리에 앉아 있었습니다.
+- I failed my first exam, and it was the best thing that happened to me. | 저는 첫 시험에 떨어졌고, 그것은 제게 일어난 가장 좋은 일이었습니다.
+- Learning is not about being right, but about being curious. | 배움은 옳은 것이 아니라 궁금해하는 것입니다.
+- Go and surprise us. | 가서 우리를 놀라게 하십시오.
+x It is not about winning, but to learn. | It is not about winning, but about learning. | 대조하는 두 부분의 모양을 맞춥니다.
+
+@c2-u11-l4
+# 단어를 조각으로 나누기
+접두사(뜻의 방향), 어근(중심 뜻), 접미사(품사)로 나눕니다. mis-understand-ing이면 '잘못 + 이해 + 명사'입니다. 끝에서부터 떼어 내면 품사를 먼저 알 수 있습니다.
+# 자주 나오는 조각
+un-/in-/im-(아닌), re-(다시), over-(지나치게), under-(부족하게), -able(~할 수 있는), -less(~이 없는), -ness(명사), -ify(~하게 만들다)입니다. un-과 -able이 함께 있으면 '~할 수 없는'이 됩니다.
+# 문맥으로 확인하기
+조각만으로는 틀릴 수 있습니다. 앞뒤 문장에서 원인과 결과를 보세요. 그래서 무엇을 했는지 나오면 단어의 뜻이 좁혀집니다. deem은 '여기다', demolish는 '철거하다', salvage는 '구해 내다'입니다.
+# 추론을 말로 하기
+From the context, it must mean ~, because ~(문맥상 ~라는 뜻일 거예요, 왜냐하면 ~)와 It probably means ~를 씁니다. 근거가 강하면 must, 약하면 probably나 might입니다.
+# 마지막 확인
+I can't be completely sure라고 인정하고 사전으로 확인합니다. work out은 '알아내다'이고 it은 가운데에 넣어 work it out이라고 합니다. OUT에 강세가 옵니다.
+- Re- means 'again', so 'rewrite' means 'write again'. | re-는 '다시'이므로 rewrite는 '다시 쓰다'예요.
+- 'Harmless' is made up of 'harm' and '-less'. | harmless는 harm과 -less로 이루어져 있어요.
+- From the context, it must be a kind of tool. | 문맥상 도구의 한 종류일 거예요.
+- I worked it out from the ending. | 끝부분을 보고 알아냈어요.
+x I can work out it. | I can work it out. | 대명사는 work와 out 사이에 넣습니다.
+
+@c2-u11-l7
+# 분류하는 글 읽기
+The most common method, almost as productive, A third method처럼 방법이 차례로 나옵니다. 방법의 이름, 정의, 예를 세 칸으로 정리하세요.
+# 다섯 가지 방법의 이름
+derivation(파생: 접사 붙이기), compounding(합성: 단어 둘 잇기), conversion(전환: 모양 그대로 품사 바꾸기), blending(혼성: 두 단어의 일부를 섞기), clipping(절단: 짧게 자르기)입니다. 합성은 두 단어가 온전히 남고 혼성은 일부만 남습니다.
+# 이름의 유래
+portmanteau는 두 칸으로 나뉜 여행 가방입니다. 왜 이 이름을 빌렸는지는 가방의 구조와 단어의 구조가 어떻게 닮았는지에서 답이 나옵니다.
+# 사전에 오르는 조건
+used widely, by many people, over a period of time처럼 쉼표로 나열된 조건을 모두 확인하세요. 유명해진 단어가 바로 실리는 것은 아닙니다.
+# 어휘
+from nothing(무에서), a handful of(몇 안 되는), predictable(예측할 수 있는), prefix/suffix(접두사/접미사), word class(품사), compartment(칸), dramatically(급격히)를 알아 두세요. productive는 여기서 '새 단어를 많이 만들어 내는'입니다.
+- 'Kindness' is formed by adding a suffix. | kindness는 접미사를 붙여 만든다.
+- 'Toothbrush' is a compound. | toothbrush는 합성어다.
+- We 'water' the plants. | 우리는 식물에 물을 준다. | 명사가 동사로 전환
+- 'Lab' is short for 'laboratory'. | lab은 laboratory를 줄인 말이다.
+x 'Motel' is a blend from motor and hotel. | 'Motel' is a blend of motor and hotel. | a blend of A and B입니다.
+
+@c2-u11-l8
+# 예를 들어 설명하는 방식
+언어학자는 단어를 말한 뒤 you take the beginning of A and the end of B처럼 만드는 과정을 풀어 줍니다. 용어를 몰라도 예의 과정을 들으면 무엇을 말하는지 알 수 있습니다.
+# 변화에 대한 관점
+Language change is not A; it is B에서 B가 화자의 태도입니다. decay는 '썩음, 쇠퇴'입니다. 새말을 걱정하는 사람들과 화자의 생각을 구별하세요.
+# 오래된 습관
+People who complain about ~ are fighting a very old habit은 불평하는 사람들을 부드럽게 반박하는 말입니다. 셰익스피어 이야기는 그 근거입니다. 명사를 동사로 쓰는 일이 새롭지 않다는 점을 보여 줍니다.
+# 잘려 나간 단어
+once는 여기서 '한때'입니다. have no idea that은 '~인 줄 전혀 모르다'입니다. 긴 단어의 끝이나 앞부분만 남는 것을 절단이라고 하는데, 어느 부분이 남았는지 들어 보세요.
+# 살아남는 단어
+die young은 '일찍 죽다'로 사람에게 쓰는 말을 단어에 쓴 비유입니다. Only the ~ ones survive long enough to ~는 '~할 만큼 오래 살아남는 것은 ~뿐'입니다. 말하기에서는 최근 쓰는 새말을 a blend of나 short for로 소개해 보세요.
+- 'Phone' was once 'telephone'. | phone은 한때 telephone이었다.
+- I had no idea that it was so old. | 그렇게 오래된 줄 전혀 몰랐다.
+- Few new words last. | 오래가는 새말은 거의 없다.
+- 'Fridge' is short for 'refrigerator'. | fridge는 refrigerator를 줄인 말이다.
+x Only the useful ones survive enough long. | Only the useful ones survive long enough. | enough는 부사와 형용사 뒤에 둡니다.
+
+@c2-u11-l9
+# 사전식 정의의 구조
+큰 종류 + 구별되는 특징입니다. a holiday that ~, a person who ~, a feeling of ~처럼 먼저 무엇의 한 종류인지 말하고 관계절로 좁히세요. '재미있는 것', 'it is when ~' 같은 말은 정의가 되지 못합니다.
+# 정의에 쓰는 틀
+refers to + 명사(~을 가리킨다), is used to describe + 명사(~을 묘사할 때 쓴다), is a verb meaning + to 동사(~라는 뜻의 동사다)를 씁니다. 품사에 맞는 틀을 고르세요. 형용사를 명사처럼 정의하면 어긋납니다.
+# 만든 방식 설명하기
+a blend of A and B, formed by adding ~, a shortened form of ~, short for ~를 씁니다. 낱말을 말할 때는 따옴표로 묶습니다. hungry와 angry처럼 어느 부분이 남았는지 보여 주면 이해가 쉽습니다.
+# 예문의 조건
+예문은 뜻이 드러나는 상황이어야 합니다. I am hangry보다 '점심을 거른 뒤 회의에서 어떻게 행동했는지'를 넣는 편이 낫습니다.
+# 글의 구성
+짧은 도입 → 단어 셋(각각 형성, 품사와 뜻, 예) → 한 문장 마무리입니다. 정말 쓰이는 단어인지 확인하고, 비슷한 짜임을 되풀이하되 첫 문장은 조금씩 다르게 쓰세요.
+- 'Podcast' is a noun formed from 'iPod' and 'broadcast'. | podcast는 iPod과 broadcast에서 만들어진 명사다.
+- It refers to a series of audio programmes. | 그것은 연속 오디오 프로그램을 가리킨다.
+- The word is used to describe a person who shops too much. | 그 말은 쇼핑을 너무 많이 하는 사람을 묘사할 때 쓴다.
+- For example: 'I skipped lunch and got hangry.' | 예: "점심을 걸렀더니 배고파서 짜증이 났다."
+x It is used for describe a feeling. | It is used to describe a feeling. | be used to + 동사원형으로 용도를 말합니다.
+
+@c2-u12-l4
+# 모호함은 누구의 잘못도 아니다
+this Friday, later, soon, ASAP은 사람마다 다르게 이해합니다. 나중에 고치는 것보다 지금 한 번 묻는 것이 쌉니다. 묻는 말이 따지는 것처럼 들리지 않게 Sorry나 Just to clarify로 시작하세요.
+# 두 해석을 내놓기
+Do you mean A or B?, Is it A, or are we ~?는 어디가 헷갈리는지 정확히 보여 줍니다. What?이나 I don't understand보다 상대가 답하기 쉽습니다. A는 올리고 B는 내려 말합니다.
+# 구조 때문에 생기는 모호함
+Let's meet after the meeting with the client in the café에서 in the café는 meet에도, the meeting에도 걸릴 수 있습니다. 어느 말을 꾸미는지 나누어 다시 물어보세요.
+# 내 말 바로잡기
+That's not what I meant. What I meant was that ~으로 오해를 먼저 부정하고 바른 뜻을 말합니다. 상대가 잘못 들었다고 하지 않는 것이 예의입니다.
+# 시간과 마감 확인
+When exactly do you need it by?처럼 by를 끝에 남겨 마감을 묻고, End of today?처럼 구체적인 선택지를 주세요. 이해하지 못했을 때는 I'm not sure I follow. Could you ~?가 정중합니다.
+- Just to clarify, are you coming alone? | 확인차 여쭤보는데 혼자 오시나요?
+- Do you mean the old office or the new one? | 옛 사무실 말인가요, 새 사무실 말인가요?
+- What I meant was that we should wait. | 제 말은 기다려야 한다는 뜻이었어요.
+- Could you give me an example? | 예를 하나 들어 주시겠어요?
+x Until when do you need it? (마감) | When do you need it by? | 마감을 물을 때는 by를 씁니다.
+
+@c2-u12-l7
+# 쉼표 하나로 갈린 재판
+법의 내용 → 문제가 된 구절 → 두 가지 읽기 → 법원의 판단 → 고친 법 → 교훈입니다. 누가 무엇을 원했는지 먼저 정리한 뒤 문장 구조로 들어가세요.
+# 두 가지로 읽기
+A, B, packing for shipment or distribution에서 or가 shipment와 distribution만 이으면 '포장'이라는 한 가지 일입니다. or가 packing과 distribution을 이으면 두 가지 일입니다. 쉼표가 있었다면 하나로 정해졌을 것입니다.
+# 배달이 어디에 드는가
+운전사는 포장을 하지 않고 배송(distribution)을 합니다. 배송이 예외 목록에 따로 들어 있는지가 돈을 받느냐를 정합니다. exempt는 '면제되는, 적용에서 빠지는'입니다.
+# 판단의 근거
+법원은 문장이 어느 쪽인지 확실히 알 수 없다고 보고, 모호할 때 누구에게 유리하게 풀어야 하는지로 결정했습니다. in favour of는 '~에게 유리하게'입니다.
+# 어휘
+overtime(초과 근무), exemption(면제), canning(통조림 만들기), processing(가공), preserving(보존), shipment(발송), dairy(유제품), serial comma(나열 끝의 쉼표), ambiguity(중의성), semicolon(세미콜론), resolve(해결하다)를 알아 두세요.
+- I thank my parents, Anna and God. | 부모님인 애나와 신께 감사한다? | 쉼표가 없어 생기는 모호함
+- I thank my parents, Anna, and God. | 부모님과 애나, 그리고 신께 감사한다. | 분명한 문장
+- The judge ruled in favour of the tenant. | 판사는 세입자에게 유리하게 판결했다.
+- Small firms are exempt from the tax. | 작은 회사들은 그 세금을 면제받는다.
+x Drivers are exempt of the rule. | Drivers are exempt from the rule. | exempt는 from과 짝입니다.
+
+@c2-u12-l8
+# 오해가 생긴 지점 찾기
+대화마다 모호한 말이 하나씩 있습니다. 시각(six), 날짜(this/next), 대명사(he), 범위(everyone), 평가(different) 가운데 무엇인지 고르면 답이 보입니다.
+# I thought you meant
+이 말은 과거에 잘못 이해했음을 알립니다. 뒤에 나오는 내용은 틀린 이해이고, 실제 뜻은 상대의 말에 있습니다. 둘을 바꾸어 적지 않도록 하세요.
+# not everyone
+Not everyone ~은 '모두가 ~한 것은 아니다'로 일부는 했다는 뜻입니다. Everyone didn't ~는 '아무도 안 했다'로도 들릴 수 있어 모호합니다. 뒤의 수가 실제 상황을 알려 줍니다.
+# 대조 강세로 바로잡기
+I didn't say it was BAD. I said it was DIFFERENT처럼 강한 두 단어가 오해와 진짜 뜻입니다. 억양만 들어도 무엇을 고치는지 알 수 있습니다.
+# 확인하며 답하기
+부탁이 막연하면 Just to clarify, do you mean ~, to ~, by ~?처럼 무엇을, 누구에게, 언제까지를 한꺼번에 되물으세요. it과 them이 무엇인지 드러내는 것이 요령입니다.
+- I thought you meant the other door. | 다른 문을 말하는 줄 알았어요.
+- Not all the shops are open. | 모든 가게가 연 것은 아니다. | 일부는 열려 있음
+- When Mia called Jane, Jane was asleep. | 미아가 제인에게 전화했을 때 제인은 자고 있었다. | 이름으로 분명하게
+- Just to be clear, is that a yes? | 분명히 하자면, 좋다는 뜻이죠?
+x I thought you mean Monday. | I thought you meant Monday. | 앞 시제에 맞춰 meant를 씁니다.
+
+@c2-u12-l9
+# 읽는 사람은 물어볼 수 없다
+글에는 억양도 되묻기도 없습니다. 그래서 누가, 무엇을, 언제, 어디서를 글 안에 모두 넣어야 합니다. 먼저 원문에서 두 가지로 읽히는 곳에 물음표를 치세요.
+# 날짜와 시간
+next Friday, soon, last time 대신 요일 + 날짜 + 시각 + 장소를 씁니다. 두 표현을 함께 쓰면(Friday 21 March) 틀린 날짜도 발견하기 쉽습니다. 마감은 by로 적습니다.
+# 대명사 바꾸기
+he, she, it, them이 가리킬 수 있는 대상이 둘 이상이면 명사를 되풀이하세요. 문체보다 정확함이 먼저입니다. When A called B, B said ~처럼 이름을 다시 쓰면 해결됩니다.
+# 부정과 수식의 범위
+Everyone didn't ~는 Not everyone ~이나 No one ~ 중 하나로 고칩니다. staff with dietary needs and visitors처럼 with가 어디까지 걸리는지 모호하면 순서를 바꾸거나 목록으로 나눕니다. Bring your charger if it's not working처럼 if가 이상한 곳에 붙은 문장도 살피세요.
+# 정리하는 형식
+핵심 정보를 맨 위에 모으고, 할 일은 번호를 붙이고, 담당자와 마감을 적습니다. 다 쓴 뒤 처음 보는 사람의 눈으로 다시 읽어 보세요.
+- Please bring your laptop and a charger. | 노트북과 충전기를 가져오세요.
+- Not everyone returned the form. | 모든 사람이 양식을 낸 것은 아니다.
+- Lunch will be provided for visitors and for staff with allergies. | 방문객과 알레르기가 있는 직원에게 점심이 제공된다.
+- Reply to Jin by noon on Monday 3 June. | 6월 3일 월요일 정오까지 진에게 답해 주세요.
+x Tell her soon. | Tell Ms Park by Friday. | 누구에게 언제까지인지 밝히세요.
+
+@c2-u13-l4
+# 속담은 끼워 넣는 기술
+속담만 툭 던지면 가르치는 것처럼 들립니다. As they say, You know what they say, There's a saying ~으로 문을 열고, 바로 상대의 상황에 맞는 말을 덧붙이세요.
+# 상황과 짝짓기
+오래 걸리는 일에는 Rome ~, 나쁜 일 속의 좋은 점에는 Every cloud ~, 사람이 너무 많을 때는 Too many cooks ~, 말보다 행동에는 Actions ~를 씁니다. 겉뜻이 아니라 쓰이는 상황을 외우는 것이 중요합니다.
+# 반만 말하기
+널리 알려진 속담은 앞부분만 말하고 멈춥니다. 상대가 나머지를 떠올리게 해서 더 자연스럽고 가볍습니다. 끝을 내리지 않고 흐리듯 말하세요.
+# 믿는 속담 설명하기
+because in my experience, ~로 경험을 근거로 대고, 누군가의 행동을 짧게 예로 듭니다. 속담 자체는 '일반적인 진리'라 현재시제로 말합니다.
+# 쓰지 말아야 할 때
+큰 슬픔이나 심각한 일에 속담을 쓰면 상대의 고통을 가볍게 여기는 것처럼 들립니다. bereavement(사별) 앞에서는 I'm so sorry for your loss처럼 꾸밈없는 말이 맞습니다.
+- As they say, better late than never. | 흔히 말하듯 늦더라도 안 하는 것보다 낫지.
+- You know what they say: practice makes perfect. | 그런 말 있잖아, 연습이 완벽을 만든다고.
+- There's a saying: don't judge a book by its cover. | 겉만 보고 판단하지 말라는 말이 있어요.
+- I'm so sorry for your loss. | 삼가 위로의 말씀을 드립니다. | 속담을 쓰지 않는 상황
+x Rome is not built in a day. | Rome wasn't built in a day. | 이 속담은 과거형으로 굳어 있습니다.
+
+@c2-u13-l7
+# 비교하는 글의 뼈대
+속담의 정의 → 같은 뜻, 다른 그림의 예들 → 옮기기 어려운 속담 → 번역의 방법입니다. 예마다 '공통된 뜻 / 영어의 그림 / 한국어의 그림'을 세 칸으로 정리하세요.
+# 무엇이 같고 무엇이 다른가
+The message is the same; only the picture changes가 글 전체의 중심 생각입니다. 세미콜론은 대조되는 두 문장을 이어 줍니다. 부엌, 배, 동물처럼 바뀐 이미지가 무엇인지 확인하세요.
+# replace A with B
+'A를 B로 바꾸다'입니다. 어느 언어의 무엇이 무엇으로 바뀌었는지 방향을 틀리기 쉽습니다. Speak of ~ 뒤에는 이야기하던 사람이 나타났을 때 쓰는 표현이 옵니다.
+# 전문가도 실수한다
+Homer는 고대 그리스의 시인이고 nod는 '꾸벅꾸벅 졸다'입니다. 위대한 사람도 이럴 때가 있다는 뜻인데, 비슷한 한국 속담에서는 누가 어디서 떨어지는지 떠올려 보세요.
+# 번역 용어와 어휘
+functional equivalent는 단어가 달라도 같은 역할을 하는 표현입니다. do the same job은 '같은 역할을 하다', travel well은 '다른 곳에서도 잘 통하다'입니다. broth(국물), boatman(사공), wisdom(지혜), striking(눈에 띄는), pass on(전하다)을 알아 두세요.
+- The two sayings do the same job. | 두 속담은 같은 역할을 한다.
+- Some jokes don't travel well. | 어떤 농담은 다른 문화에서 통하지 않는다.
+- She replaced the lion with a fox. | 그녀는 사자를 여우로 바꾸었다.
+- These stories were passed on by grandparents. | 이 이야기들은 조부모를 통해 전해졌다.
+x They replaced the devil by with a ghost. | They replaced the devil with a ghost. | 전치사는 with 하나만 씁니다.
+
+@c2-u13-l8
+# 잘린 속담 듣기
+Every cloud, eh?처럼 앞부분만 나오면 나머지를 스스로 채워야 합니다. 말하는 사람은 듣는 사람이 안다고 믿습니다. 앞 이야기가 나쁜 일에서 좋은 일로 바뀌었는지 살펴보면 뜻이 확인됩니다.
+# 경고하는 속담
+Don't count your chickens before they hatch는 알이 깨기 전에 병아리를 세지 말라는 말로 우리말의 '김칫국부터 마시지 마라'에 해당합니다. Well, 하고 끝을 흐리면 부드러운 경고입니다. hatch는 '부화하다'입니다.
+# 말과 행동
+talk a good game은 '말은 그럴듯하게 하다'로 뒤에 but이 오면 비판입니다. 칭찬으로 듣기 쉬우니 but 뒤까지 들으세요.
+# 속담의 시제
+Time flies, Money talks처럼 현재시제는 언제나 참인 일을 말합니다. 짧은 두 단어 속담은 주어와 동사 모두에 강세가 있습니다. History repeats itself의 -s도 놓치지 마세요.
+# 속담으로 답하기
+지나치게 서두르는 친구에게는 I admire your ambition, but ~처럼 먼저 인정하고 속담을 붙인 뒤, 구체적인 조언으로 끝내면 잔소리처럼 들리지 않습니다. ambition은 '포부', one step at a time은 '한 걸음씩'입니다.
+- When in Rome… Let's use chopsticks. | 로마에 가면… 젓가락을 쓰자. | 줄인 속담
+- He talks a good game, but he never shows up. | 말은 잘하는데 나타나는 법이 없어.
+- Walls have ears. | 벽에도 귀가 있다. | 낮말은 새가 듣는다
+- I admire your energy, but take your time. | 그 열정은 멋지지만 천천히 해.
+x Don't count your chickens before they will hatch. | Don't count your chickens before they hatch. | before 뒤에는 현재시제를 씁니다.
+
+@c2-u13-l9
+# 속담을 '따져 보는' 글
+뜻풀이로 끝나면 에세이가 되지 않습니다. 의미 → 예 → 한계나 반대 속담 → 내 판단으로 나아가야 합니다. 첫 문장은 사전식 정의보다 속담이 말하는 상황을 짧게 보여 주는 편이 힘이 있습니다.
+# 속담 소개하기
+As the saying goes, + 속담(문장 그대로)입니다. According to the proverb ~, The proverb reminds us that ~도 좋습니다. 속담은 단어를 바꾸지 않고 정확히 씁니다.
+# 예는 하나를 자세히
+여러 예를 얕게 늘어놓기보다 한 사람의 한 장면을 구체적으로 쓰고, 그 일이 왜 속담과 맞는지 한 문장으로 연결하세요.
+# 반대 속담 활용하기
+Many hands make light work(백지장도 맞들면 낫다)와 Too many cooks ~, Look before you leap(돌다리도 두들겨 보고)과 He who hesitates is lost(망설이면 늦는다)처럼 서로 어긋나는 속담이 많습니다. Yet, However로 연결하면 언제 옳고 언제 틀린지 말할 수 있습니다.
+# 결론
+Perhaps the wisest view is that ~처럼 단정을 피하며 두 생각을 합치세요. 속담은 법칙이 아니라 상황에 맞춰 고르는 조언이라는 관점이 좋은 마무리가 됩니다.
+- As the saying goes, look before you leap. | 속담에 이르듯 뛰기 전에 살펴보라.
+- The proverb reminds us that haste has a price. | 그 속담은 서두름에는 대가가 있음을 일깨운다.
+- Yet there are moments when waiting is the greater risk. | 그러나 기다리는 것이 더 큰 위험인 순간도 있다.
+- Perhaps both sayings are right at different times. | 어쩌면 두 속담은 서로 다른 때에 옳은지도 모른다.
+x As the saying is going, time flies. | As the saying goes, time flies. | 굳은 표현이므로 goes로 씁니다.
+
+@c2-u14-l4
+# 단어가 아니라 의도를 옮기기
+통역사는 '이 사람이 이 말로 무엇을 하려는가'를 옮깁니다. 겸손, 인사, 완곡한 거절은 글자 그대로 옮기면 오해가 됩니다. 듣는 사람이 같은 느낌을 받는 영어를 고르세요.
+# 겸손한 인사말
+음식을 차려 놓고 차린 것이 없다고 하는 말은 실제로 음식이 부족하다는 뜻이 아닙니다. 영어권 손님에게는 환영과 권유로 바꾸는 것이 자연스럽습니다. help yourself는 '마음껏 드세요'입니다.
+# 약속처럼 들리는 인사
+언제 밥 한번 먹자는 말은 대개 호감의 표시입니다. 통역한 뒤 It's a friendly expression처럼 문화적인 뜻을 짧게 덧붙이면 상대가 날짜를 기다리는 일이 없습니다.
+# 주어 채우기와 전달 틀
+한국어에서 빠진 주어를 앞뒤로 판단해 I, we, he 가운데 고릅니다. 남의 말을 전할 때는 She says ~, What she means is that ~, My manager says that ~을 써서 누구의 말인지 밝히세요. 내 의견과 섞이면 안 됩니다.
+# 업무 통역의 조건
+as long as(~하기만 하면), by Friday처럼 조건과 날짜는 하나도 빠뜨리지 않습니다. push the deadline back은 '마감을 미루다'입니다. 회의를 마치는 인사는 노고에 감사하는 말로 옮기세요. 말하는 속도는 고르게, 숫자는 또렷하게 합니다.
+- He says he'll do his best. | 최선을 다하겠다고 하십니다.
+- What she means is that it might be difficult. | 그분 말씀은 어려울 수도 있다는 뜻이에요. | 완곡한 거절
+- It's a polite way of saying goodbye. | 공손하게 헤어지는 인사예요.
+- She'd like to know when you'll arrive. | 언제 도착하시는지 궁금해하십니다.
+x She is saying me that it's fine. | She says that it's fine. | say 뒤에는 사람이 바로 오지 않습니다.
+
+@c2-u14-l7
+# 상과 연도 정리하기
+작가, 번역가, 작품, 상, 연도를 표로 만드세요. translated by 뒤가 번역가입니다. 상이 어떻게 나뉘는지(shared equally)가 번역가의 지위를 말해 줍니다. Five years later처럼 계산이 필요한 표현도 있습니다.
+# 논쟁의 양쪽
+비판하는 쪽(오류, 원문보다 화려한 문장)과 옹호하는 쪽(효과를 살린 번역)을 나누세요. ornate는 '장식이 많은, 화려한'입니다. 필자가 어느 편을 드는지가 아니라 어떻게 균형을 잡는지 보는 문제가 나옵니다.
+# 한국어 번역이 어려운 이유
+주어 생략, 높임말, 어순처럼 우리에게는 당연한 특징이 문제로 설명됩니다. omit은 '생략하다'입니다. 이 가운데 본문이 실제로 말한 것만 고르세요.
+# 충실함이란
+stay close to the words(말에 가깝게)와 recreate its effect(효과를 되살리기) 사이의 선택이 모든 번역가의 질문입니다. A or B로 제시된 두 길을 정확히 이해하세요.
+# 필자의 태도와 어휘
+without + 명사, ~ would never have + 과거분사는 '~이 없었다면 ~못했을 것이다'로 고마움을 나타냅니다. faithful(충실한), debate(논쟁), award(상), readership(독자층), significant(중요한)를 알아 두세요.
+- The prize is shared between the writer and the translator. | 상은 작가와 번역가가 나누어 받는다.
+- The subject is often omitted in Korean. | 한국어에서는 주어가 자주 생략된다.
+- Without her help, I would never have finished. | 그녀의 도움이 없었다면 결코 끝내지 못했을 것이다.
+- The new version is more ornate than the original. | 새 판은 원본보다 더 화려하다.
+x The book was translated from Smith. | The book was translated by Smith. | 번역한 사람은 by, 원래 언어는 from입니다.
+
+@c2-u14-l8
+# 두 가지 통역
+simultaneous(동시)는 말하는 사람과 거의 같은 시간에, consecutive(순차)는 말이 끝난 뒤에 합니다. 장비(booth, headphones)와 메모(notes)가 어느 쪽에 딸린 말인지 구별하며 들으세요. simultaneous는 [사이멀테이니어스]로 발음합니다.
+# 한국어의 특징을 영어로 듣기
+leave out the subject는 '주어를 빼다'이고 who did what은 '누가 무엇을 했는지'입니다. 통역사가 빈 주어를 정해야 하는 까닭을 생각하며 들으면 쉽습니다.
+# 동사가 끝에 온다는 것
+영어는 동사가 앞쪽에 나와야 하는데 한국어는 문장이 끝나야 동사를 알 수 있습니다. 그래서 어떤 전략 두 가지를 쓰는지 or로 이어진 부분을 들으세요. predict는 '예측하다'입니다.
+# 근무 방식
+in pairs(둘씩), swap(교대하다), every twenty to thirty minutes(20~30분마다)를 들으세요. every + 시간은 되풀이되는 간격입니다. 집중력이 오래가지 않기 때문입니다.
+# 농담이 통하지 않을 때
+won't work는 '통하지 않다'입니다. 옮기는 대신 무엇을 하는지, 왜 그것이 요령(trick)인지 들어 보세요. 말하기에서는 I'd love to ~, because ~, but ~로 하고 싶은 점과 걱정되는 점을 함께 말합니다. exhausting은 '진을 빼는'입니다.
+- The two events happened simultaneously. | 두 사건이 동시에 일어났다.
+- He left out an important word. | 그는 중요한 단어를 빠뜨렸다.
+- We swap seats every hour. | 우리는 한 시간마다 자리를 바꾼다.
+- Some jokes don't work in translation. | 어떤 농담은 번역하면 통하지 않는다.
+x We change every thirty minute. | We change every thirty minutes. | every 뒤에 수가 오면 복수 명사를 씁니다.
+
+@c2-u14-l9
+# 번역 해설은 선택의 기록
+번역만 내놓는 것이 아니라 어떤 문제가 있었고 왜 그렇게 골랐는지 씁니다. 짧은 문장 하나를 깊이 다루는 것이 여러 문장을 얕게 다루는 것보다 낫습니다.
+# 문제가 되는 네 가지
+빠진 주어(누구의 일인가), 높임말(영어에는 높임 어미가 없음), 시제(한국어의 '-았/었-'은 과거일 수도, 완료일 수도 있음), 문화 표현(글자 그대로 옮기면 어색함)입니다. 고른 문장에 무엇이 있는지 찾으세요.
+# 높임말 옮기기
+진지, 드시다 같은 말은 영어 단어 하나로 옮길 수 없습니다. 자연스러운 영어로 쓰고, 존중의 느낌은 호칭이나 말투로 살리거나 해설에서 설명합니다. 억지로 honourable 같은 말을 넣으면 더 어색합니다.
+# 해설의 틀
+I translated X as Y because ~, A literal translation would be ~, but ~, I considered ~, but decided to ~를 씁니다. 버린 번역까지 보여 주면 선택의 이유가 분명해집니다. literal은 '글자 그대로의'입니다.
+# 마무리
+무엇을 잃고 무엇을 얻었는지로 끝내세요. less literal but more faithful(덜 직역이지만 더 충실한)처럼 비교하는 문장이 잘 어울립니다. 원문의 한국어는 그대로 적고 필요하면 발음을 덧붙입니다.
+- The original does not say who is speaking. | 원문은 누가 말하는지 밝히지 않는다.
+- A literal translation would confuse English readers. | 직역은 영어 독자를 혼란스럽게 할 것이다.
+- I considered 'elder brother', but it sounded unnatural. | elder brother도 고려했지만 어색하게 들렸다.
+- The politeness is lost, but the warmth remains. | 공손함은 사라지지만 따뜻함은 남는다.
+x I translated it to 'thanks' because of it sounds natural. | I translated it as 'thanks' because it sounds natural. | translate A as B, 문장 앞에는 because입니다.
+
+@c2-u15-l4
+# 종합은 요약의 합이 아니다
+자료 A 소개, B 소개, C 소개로 끝내면 종합이 아닙니다. 어디서 일치하고, 어디서 갈리며, 어느 쪽이 더 믿을 만한지를 말해야 합니다. Taken together(종합하면)가 그 시작입니다.
+# 일치와 차이 말하기
+broadly agree that ~(대체로 ~에 동의한다)의 broadly가 작은 차이를 인정합니다. Not entirely로 받고 Source A reports ~, whereas Source B finds ~로 갈리는 지점을 짚으세요.
+# 증거의 세기
+longitudinal(오랜 기간 따라간), control group(비교 집단), sample size(표본 크기), self-reported(스스로 답한)를 근거로 평가합니다. '더 최신이라서'나 '내 생각과 같아서'는 좋은 이유가 아닙니다.
+# 넓은 질문에 답하기
+'모두 그래야 하나?'에는 Not necessarily. It may depend on ~으로 범위를 좁힙니다. 청중이 단순한 답을 바라도 자료가 말하는 만큼만 답하세요.
+# 마무리와 발음
+promising but not conclusive(희망적이지만 확정적이지는 않은)처럼 두 형용사로 균형을 잡습니다. broadly, not entirely 같은 정도 표현에 강세를 주면 신중함이 전해집니다.
+- Taken together, these findings point in one direction. | 종합하면 이 결과들은 한 방향을 가리킵니다.
+- The studies differ on one key point. | 연구들은 한 가지 핵심에서 갈립니다.
+- I trust this study more because it was larger. | 규모가 더 커서 이 연구를 더 신뢰합니다.
+- It may depend on the age of the workers. | 직원의 나이에 따라 다를 수 있습니다.
+x Not all the sources are agree. | Not all the sources agree. | agree는 동사이므로 be동사를 쓰지 않습니다.
+
+@c2-u15-l7
+# 자료를 읽는 표 만들기
+자료마다 대상, 기간, 방법, 결과(행복감, 생산성), 약점의 칸을 채우세요. 답은 거의 모두 이 표에서 나옵니다. 마지막 문단은 세 자료를 묶어 해석합니다.
+# 방법이 결과의 무게를 정한다
+self-reported(스스로 보고한 자료)는 실제로 잰 것이 아니고, volunteered(자원한) 회사는 처음부터 호의적일 수 있습니다. control group이 있으면 다른 원인을 걸러 낼 수 있고, longitudinal이면 시간에 따른 변화를 봅니다.
+# 의견과 측정
+설문이 '생산성이 떨어질 것 같은가'를 물었다면 실제로 떨어졌는지는 알 수 없습니다. expectations rather than evidence가 바로 이 차이입니다. 누가 답했는지(직원인지 관리자인지)도 확인하세요.
+# 일치와 분기
+agree broadly that ~과 diverge on ~(~에서 갈린다)을 구별합니다. 한 자료만 말한 것을 모두가 말한 것으로 넓히지 않도록 조심하세요.
+# 어휘
+trial(시험 운영), enthusiastic(열의가 있는), measurable(측정할 수 있는), significant(유의미한), survey(설문), benefit(이점), vary(다양하다), reflect(반영하다)를 알아 두세요. no measurable change는 '측정될 만한 변화가 없음'입니다.
+- The data was self-reported, so we should be careful. | 스스로 보고한 자료이므로 조심해야 한다.
+- The two reports diverge on the cost. | 두 보고서는 비용에서 갈린다.
+- The results reflect hopes rather than facts. | 그 결과는 사실보다 희망을 반영한다.
+- There was no measurable difference. | 측정될 만한 차이는 없었다.
+x The study compared them to with a control group. | The study compared them with a control group. | 연구에서 비교할 때는 compare A with B를 씁니다.
+
+@c2-u15-l8
+# 동사 하나로 입장이 갈린다
+다른 연구에는 claimed(주장했다), 자기 연구에는 demonstrates(입증한다)를 쓰면 앞은 의심하고 뒤는 믿는다는 뜻입니다. however가 둘 사이에 있는지도 들으세요. universal(보편적인)과 vary(다르다)는 반대 개념입니다.
+# 한계 인정하기
+We acknowledge that ~은 '~을 인정합니다'로 약점을 먼저 말합니다. relatively small은 '비교적 작은'입니다. 이것을 듣고 연구 전체를 부정한다고 생각하면 안 됩니다.
+# 재현과 뒷받침
+replicate는 같은 방법으로 다시 해서 같은 결과를 얻는 것, corroborate는 다른 증거로 뒷받침하는 것입니다. corroborate는 [커라버레이트]로 두 번째 음절에 강세가 있습니다. Not yet은 '아직 아니다'입니다.
+# 예의 있는 비판
+With respect(외람되지만), isn't ~?는 정중한 형식의 강한 지적입니다. 발표자가 That's a fair point로 받으면 비판을 받아들인 것입니다. generalise는 '일반화하다'이고 how far we can ~은 '어디까지 ~할 수 있는지'입니다.
+# 질문하기
+감사 → I was wondering + 의문사 + 주어 + 동사 순서로 질문합니다. 질문 하나만 짧게 하세요. findings는 '연구 결과', participants는 '참가자'입니다.
+- Critics claimed that the test was unfair. | 비판자들은 시험이 불공평하다고 주장했다.
+- We acknowledge that more work is needed. | 연구가 더 필요하다는 점을 인정합니다.
+- Another team replicated the result. | 다른 팀이 그 결과를 재현했다.
+- I was wondering why you chose this method. | 왜 이 방법을 택하셨는지 궁금했습니다.
+x I was wondering how did you choose them. | I was wondering how you chose them. | 간접 의문문은 주어 + 동사 순서입니다.
+
+@c2-u15-l9
+# 주제별로 엮기
+자료별 문단(A 문단, B 문단, C 문단)은 요약의 나열입니다. 행복감, 생산성, 증거의 질처럼 주제로 문단을 나누고 그 안에 세 자료를 함께 넣으세요. 문단마다 최소 두 자료가 등장해야 합니다.
+# 한 문장에 두 자료
+Whereas Source A ~, Source B ~, Both A and B ~, but only B ~처럼 묶습니다. whereas가 있으면 but을 또 쓰지 않습니다. 결과를 말하는 현재시제(finds, reports)를 통일하세요.
+# 차이가 나는 까닭
+갈린다는 사실만 적지 말고 이유를 짚습니다. This difference may be explained by ~(이 차이는 ~로 설명될 수 있다)로 측정 방법이나 대상의 차이를 연결하면 분석이 됩니다.
+# 무게를 달리하기
+세 자료를 똑같이 다루지 않습니다. more weight should be given to ~(~에 더 무게를 두어야 한다)로 방법이 튼튼한 자료를 앞세우고, 약한 자료에는 suggest나 according to managers처럼 거리를 두세요.
+# 결론
+가장 강한 증거가 말하는 것 + 아직 모르는 것 + 필요한 후속 연구로 끝냅니다. 자료에 없는 숫자나 주장을 보태지 않습니다.
+- On well-being, the sources are in agreement. | 행복감에 대해서는 자료들이 일치한다.
+- This difference may be explained by the methods used. | 이 차이는 사용한 방법으로 설명될 수 있다.
+- More weight should be given to the longer study. | 더 긴 연구에 더 무게를 두어야 한다.
+- Further research is needed in larger companies. | 더 큰 회사들을 대상으로 한 추가 연구가 필요하다.
+x Whereas A finds a gain, but B finds none. | Whereas A finds a gain, B finds none. | whereas와 but은 함께 쓰지 않습니다.
+
+@c2-u16-l4
+# 길게 말하기의 설계
+입장 → 이유 → 구체적인 예 → 인정 → 다시 내 주장 → 결론입니다. 시험관의 질문마다 이 가운데 어느 부분을 요구하는지 알아차리면 자연스럽게 길어집니다.
+# 복잡함을 인정하며 시작
+It's more nuanced than ~, It depends on ~, I'd argue that ~으로 엽니다. nuanced는 '미묘한 차이가 있는'입니다. 단, 복잡하다고만 하고 입장을 안 밝히면 안 됩니다. 바로 다음 문장에서 방향을 정하세요.
+# 예는 하나를 또렷하게
+Take ~, for example: 뒤에 누구나 아는 장면을 하나 듭니다. '많은 장점이 있다'보다 한 가지 사례가 훨씬 강합니다.
+# 인정하고 되돌리기
+Granted, some people do. That said, ~(그렇긴 해도)는 두 단계입니다. 상대 말의 어느 부분이 맞는지 정확히 인정한 뒤, 문제가 무엇이고 무엇이 아닌지 나눕니다. the problem is A, not B가 유용합니다.
+# 한 문장으로 닫기
+On balance로 시작해 짧고 대조적인 문장으로 끝냅니다. 세미콜론 자리에서 쉬고 마지막 단어를 강하게 내리세요. 처음의 입장과 어긋나지 않았는지 확인합니다.
+- I'd argue that it depends on the child. | 아이에 따라 다르다고 봅니다.
+- Take libraries, for example: they do far more than lend books. | 도서관을 예로 들면 책을 빌려주는 것 이상을 합니다.
+- That said, there are limits. | 그렇긴 해도 한계는 있습니다.
+- On balance, the benefits win. | 종합하면 이점이 더 큽니다.
+x That is said, I still disagree. | That said, I still disagree. | 굳은 표현 That said에는 is를 넣지 않습니다.
+
+@c2-u16-l7
+# 역사와 평가가 함께 있는 글
+예외적인 특징 → 만든 이유 → 글자의 원리 → 반대 → 늦은 확산 → 평가입니다. 우리에게 익숙한 내용이라도 배경지식이 아니라 글이 말한 근거로 답하세요.
+# 진화와 설계
+evolve gradually(서서히 발전하다)와 be deliberately designed(의도적으로 설계되다)의 대비가 글 전체의 출발점입니다. a rare exception이 무엇에 대한 예외인지 앞 절에서 확인하세요.
+# 목적과 원리
+so that ~ could(~할 수 있도록)는 목적을, be modelled on(~을 본떠 만들어지다)은 원리를 알립니다. speech organs는 혀, 입술, 목구멍 같은 '발음 기관'입니다.
+# It was not until ~ that
+'~이 되어서야 비로소'로 얼마나 늦었는지를 강조합니다. 그전에는 널리 쓰이지 않았다는 뜻도 담겨 있습니다. 반대한 사람들의 걱정(cut off from)은 필자의 의견이 아닙니다.
+# 마지막 평가와 어휘
+arguably는 '아마 틀림없이'라는 조심스러운 칭찬입니다. script(문자), scribe(필경사), promulgate(반포하다), preserve(전유물), elite(소수 상류층), preface(서문), consonant(자음), abandon(버리다)을 알아 두세요.
+- The design was modelled on a bird's wing. | 그 설계는 새의 날개를 본뜬 것이었다.
+- It was not until 1950 that the road was built. | 1950년이 되어서야 그 길이 만들어졌다.
+- The village was cut off from the outside world. | 그 마을은 바깥세상과 단절되어 있었다.
+- She is arguably the best player in the team. | 그녀는 아마 팀에서 가장 뛰어난 선수일 것이다.
+x It was not until 1990 when it changed. | It was not until 1990 that it changed. | 이 강조 구문에는 that을 씁니다.
+
+@c2-u16-l8
+# 말과 뜻 사이
+C2 듣기는 단어보다 태도를 묻습니다. 문장이 긍정인지 부정인지, 억양이 내용과 맞는지, but이 어디에 있는지를 함께 들으세요.
+# 양쪽으로 끌리는 마음
+A는 fantastic, but B ~. I can't decide처럼 장단점이 맞서고 결론이 없으면 ambivalent(마음이 엇갈리는)입니다. 관심이 없는 것(indifferent)과 다릅니다.
+# 칭찬의 옷을 입은 불평
+Oh, brilliant처럼 평평하게 내려가는 억양 뒤에 나쁜 일이 줄줄이 나오면 비꼬는 말입니다. 내용과 평가가 맞지 않으면 반어를 의심하세요.
+# 강조 구조 듣기
+Rarely has ~ had such ~는 도치된 강조문입니다. 부정어와 조동사가 앞에 와도 뜻은 '이런 일은 드물다'입니다. far-reaching은 '영향이 멀리 미치는', exacerbate는 '악화시키다'로 [이그재서베이트]라고 읽습니다. only가 붙어 '악화시킬 뿐'이라는 경고가 됩니다.
+# 이상에서 현실로
+In an ideal world, ~ would ~. We don't live in ~ so ~에서 진짜 주장은 so 뒤입니다. pragmatic은 '현실적인'입니다. 말하기에서는 It's not that simple로 열고 On the one hand ~; on the other, ~로 두 면을 나누어 말하세요.
+- I love the city, but I miss the sea. I'm torn. | 도시가 좋지만 바다가 그리워. 마음이 갈려.
+- Oh, wonderful. The lift's broken again. | 아, 훌륭하네. 승강기가 또 고장이야. | 비꼼
+- Seldom has a law changed so much so fast. | 법 하나가 이렇게 빨리 많은 것을 바꾼 적은 드물다.
+- Shouting will only make things worse. | 소리치면 일이 더 나빠질 뿐이다.
+x In an ideal world, everyone will be happy. | In an ideal world, everyone would be happy. | 현실이 아닌 상상이므로 would를 씁니다.
+
+@c2-u16-l9
+# to what extent에 답하기
+'동의한다/아니다'가 아니라 '어디까지'를 묻는 문제입니다. 어떤 부분은 맞고 어떤 부분은 아닌지 경계를 그으세요. 전부 찬성이나 전부 반대보다 분명한 조건이 있는 입장이 강합니다.
+# 논지문
+While + 인정하는 점, + 내 주장입니다. 앱이 잘하는 일과 못하는 일을 한 문장에 담으면 글의 두 문단이 자연스럽게 정해집니다. '장단점이 있다'로 끝나는 문장은 논지가 아닙니다.
+# 근거를 깊게
+'교사가 더 낫다'에서 멈추지 말고 무엇을 할 수 있는지(표정 읽기, 의욕 살피기, 문화 설명) 구체적으로 쓰세요. 통계를 지어내지 말고 관찰할 수 있는 예를 듭니다.
+# 효과를 위한 문법
+Rarely/Seldom + 조동사 + 주어 + 동사원형, What ~ is ~, It is ~ that ~을 한 글에 한두 번 씁니다. 가장 중요한 문장에만 써야 강조가 됩니다. does가 앞에 오면 본동사에 -s를 붙이지 않습니다.
+# 결론을 다시 세우기
+Ultimately, the question is not whether A, but how B로 질문 자체를 바꾸면 여운이 남습니다. 새 근거를 넣지 말고, 논지에서 한 걸음 나아간 생각으로 끝내세요. 마지막에 단어 수와 시제, 병렬을 점검합니다.
+- While machines are fast, they cannot judge what matters. | 기계는 빠르지만 무엇이 중요한지는 판단하지 못한다.
+- What a good coach offers is honest feedback. | 좋은 코치가 주는 것은 솔직한 피드백이다.
+- Seldom does progress come without effort. | 노력 없이 발전이 오는 일은 드물다.
+- Ultimately, tools are only as good as their users. | 결국 도구는 쓰는 사람만큼만 좋다.
+x Rarely does a tool replaces a person. | Rarely does a tool replace a person. | does 뒤에는 동사원형을 씁니다.
+
+@c2-u1-l1
+# 같은 뜻, 다른 격식
+start와 commence, try와 endeavour, find out과 ascertain, consider와 deem은 뜻이 거의 같지만 쓰는 자리가 다릅니다. 오른쪽 말은 공문, 보고서, 법률 글에 어울리고 친구에게 쓰면 농담처럼 들립니다. 한 글 안에서 격식 수준을 섞지 않는 것이 더 중요합니다.
+# 문법과 낱말의 이름
+endeavour는 to + 동사가 뒤에 오고, deem은 deem + 목적어 + 형용사로 쓰며 수동태가 흔합니다. ascertain은 강세가 맨 뒤에 있습니다. colloquial은 '일상 대화체의'라는 형용사이고 속어인 slang과는 다릅니다. jargon은 한 분야 사람들끼리 통하는 말로 셀 수 없으며, 밖의 사람에게 쓰면 배려가 없다는 느낌을 줍니다.
+- The work was deemed satisfactory. | 그 작업은 만족스럽다고 판단되었다.
+- The report is full of legal jargon. | 그 보고서는 법률 용어로 가득하다.
+x Hey, shall we commence lunch? | Hey, shall we have lunch? | 친한 사이에 격식체를 쓰면 어색합니다.
+
+@c2-u1-l5
+# 배려하는 완곡어
+pass away는 die를 부드럽게 한 말로 위로할 때 씁니다. senior citizen은 old person보다 정중하고, between jobs는 직장이 없다는 말을 '다음 일을 기다리는 중'으로 바꿉니다. '두 일 사이'라는 그림이므로 전치사를 다른 것으로 바꿀 수 없습니다. 유족에게 dead나 die를 바로 쓰면 차갑게 들립니다.
+# 책임을 흐리는 완곡어
+let someone go는 해고를 '보내 주다'처럼 들리게 하고, collateral damage는 민간인 피해를 기술 용어로 가립니다. economical with the truth는 진실을 '아껴 쓴다'는 비꼬는 말로, 거짓말을 돌려 말합니다. 누가 왜 이 표현을 골랐는지 물어보면 배려인지 회피인지 구별할 수 있습니다.
+- Her father passed away in May. | 그녀의 아버지는 5월에 돌아가셨다.
+- The company had to let me go. | 회사는 나를 내보내야 했다.
+x My dog passed out last week. (죽었다) | My dog passed away last week. | pass out은 '기절하다'입니다.
+
+@c2-u2-l1
+# 확신의 눈금
+undoubtedly(의심 없이) > in all likelihood(십중팔구) > conceivably(어쩌면 가능은 한) > a remote possibility(거의 없음)로 내려갑니다. conceivably는 '상상은 할 수 있다'는 말이라 could와 함께 낮은 가능성을 나타냅니다. likelihood는 관용구 안에서 관사 없이 all과 씁니다.
+# 뻔한 것과 억지스러운 것
+foregone conclusion은 해 보기 전부터 정해진 결과로, forgone(포기한)과 철자가 다릅니다. far-fetched는 '멀리서 끌어온'이라는 그림으로 믿기 힘든 이야기에 씁니다. possibility가 희박할 때는 distance를 나타내는 far가 아니라 remote나 slim을 씁니다. 반대는 strong이나 real possibility입니다.
+- She is undoubtedly the best candidate. | 그녀는 의심할 여지 없이 최고의 후보다.
+- His excuse was rather far-fetched. | 그의 변명은 꽤 억지스러웠다.
+x a high possibility of a win (꽤 높음) | a strong possibility of a win | possibility는 strong, real과 어울립니다.
+
+@c2-u2-l5
+# 확률을 말하는 두 단어
+probability는 수학적인 확률로 high나 low와 쓰고, odds는 내기에서 온 '승산'으로 항상 복수입니다. the odds are against us는 '우리에게 불리하다', against all the odds는 '모든 불리함을 이기고'입니다. 숫자로 말할 때는 The odds are ten to one처럼 읽습니다.
+# 위험에 대비하기
+hazard는 다칠 수 있는 구체적인 위험 요소이고 risk는 그 일이 일어날 가능성입니다. a fire hazard, a health hazard처럼 앞에 명사를 붙입니다. mitigate는 위험이나 피해를 '줄이다'이지 없애는 것은 아닙니다. contingency plan은 일이 틀어졌을 때의 예비 계획이고, worst-case는 명사 앞에서 하이픈으로 잇습니다.
+- The odds are in our favour. | 승산은 우리 쪽에 있다.
+- Loose wires are a hazard. | 늘어진 전선은 위험 요소다.
+x The odd is low. (승산) | The odds are low. | '승산'은 항상 복수 odds입니다.
+
+@c2-u3-l1
+# 누가 이야기하고 누가 겪는가
+protagonist는 이야기의 중심인물, narrator는 이야기를 들려주는 목소리입니다. 둘이 같을 수도 다를 수도 있고, narrator를 author(작가)와 같게 보면 안 됩니다. narration은 '서술'이라는 행위나 방식이라 사람을 가리키지 못합니다. an unreliable narrator는 믿을 수 없는 화자입니다.
+# 숨은 뜻을 만드는 장치
+metaphor는 A를 B라고 바로 말하는 은유이고, like나 as를 쓰면 simile입니다. motif는 작품 곳곳에 되풀이되는 이미지, allegory는 이야기 전체가 다른 뜻을 나타내는 것입니다. irony는 기대와 실제가 어긋나는 것이지 단순한 불운이나 우연이 아닙니다. ironic을 '신기한' 정도로 쓰지 않도록 하세요.
+- The narrator is a ten-year-old girl. | 화자는 열 살 소녀다.
+- The novel is an allegory of power. | 그 소설은 권력에 대한 우화다.
+x It's ironic that we have the same name. | It's a coincidence that we have the same name. | 단순한 우연은 irony가 아닙니다.
+
+@c2-u3-l5
+# 빛과 어둠의 형용사
+luminous는 스스로 빛을 내는 듯 환한 것, serene은 잔잔하고 평온한 것입니다. desolate는 사람도 생기도 없는 쓸쓸함, ominous는 나쁜 일이 올 것 같은 불길함입니다. 날씨나 풍경에 쓰면 인물의 감정까지 비추게 됩니다. ominous는 앞에 강세가 있어 [아머너스]입니다.
+# 감각을 부르는 글
+imagery는 글이 만드는 이미지 전체로 셀 수 없고, image는 하나하나입니다. evocative는 evoke(불러일으키다)의 형용사로 of와 함께 무엇을 떠올리게 하는지 말합니다. be동사 뒤에 serenity 같은 명사를 놓지 않도록 형용사 꼴을 확인하세요. bleak and desolate처럼 비슷한 말을 겹쳐 분위기를 짙게 하기도 합니다.
+- There was an ominous silence. | 불길한 침묵이 흘렀다.
+- The poem is rich in imagery. | 그 시는 심상이 풍부하다.
+x The song is evocative to summer. | The song is evocative of summer. | evocative는 of와 짝입니다.
+
+@c2-u4-l1
+# 추론의 두 방향
+deduction은 일반 원칙에서 개별 결론으로 내려가며, 전제가 참이면 결론도 반드시 참입니다. induction은 여러 사례에서 일반 규칙으로 올라가며, 반례 하나로 무너질 수 있습니다. 문제를 볼 때는 출발점이 규칙인지 관찰인지 먼저 확인하세요. induction은 신입 교육이라는 뜻도 있습니다.
+# 논리의 다른 이름들
+axiom은 증명 없이 받아들이는 출발점, corollary는 이미 증명된 것에서 곧바로 따라 나오는 결과입니다. non sequitur는 라틴어로 '따라 나오지 않는다'이며 앞말과 상관없는 결론입니다. tautology는 같은 말을 되풀이해 새 정보가 없는 것입니다. sequitur는 [세퀴터]로 읽습니다.
+- By deduction, he must be the owner. | 연역해 보면 그가 주인임이 틀림없다.
+- It is a corollary of the first law. | 그것은 첫 번째 법칙의 당연한 귀결이다.
+x a new innovation (동어반복) | an innovation | innovation에 이미 '새로운'이 들어 있습니다.
+
+@c2-u4-l5
+# 생각의 갈래
+ethics는 학문 이름일 때 -s가 붙어도 단수 동사를 씁니다. physics, politics와 같습니다. 사람들이 지키는 윤리 원칙을 말할 때는 복수로 보기도 합니다. utilitarian은 가장 많은 사람에게 가장 큰 행복을 주는 행동이 옳다는 입장이고, 건물이나 물건에 쓰면 '실용 위주의'입니다. determinism은 모든 일이 앞선 원인으로 정해져 있다는 생각입니다.
+# 가치와 판단
+intrinsic은 그 자체로 가진 것, extrinsic은 밖에서 온 것입니다. subjective는 사람마다 다른 '주관적인', objective는 '객관적인'입니다. paradox는 모순처럼 보이지만 생각할 거리가 있는 말로, 단순한 모순인 contradiction과 다릅니다. 이런 말은 largely, purely 같은 부사와 함께 정도를 조절합니다.
+- Beauty is subjective. | 아름다움은 주관적이다.
+- Learning has intrinsic value. | 배움은 그 자체로 가치가 있다.
+x Ethics are my favourite subject. | Ethics is my favourite subject. | 학문 이름은 단수로 취급합니다.
+
+@c2-u5-l1
+# 웃음을 만드는 방식
+slapstick은 넘어지고 부딪치는 몸개그, satire는 권력이나 사회를 비꼬는 풍자, deadpan은 아주 진지한 얼굴로 하는 농담입니다. self-deprecating은 자기를 낮추어 웃기는 것으로 영국 유머의 특징으로 꼽힙니다. 남을 깎아내리는 것과 방향이 반대입니다.
+# 농담의 구조와 단어 모양
+농담은 상황을 깔고(set-up) 마지막 punchline에서 터집니다. 웃음을 얻지 못하면 fall flat이라고 합니다. wit는 '재치'라는 명사, witty는 형용사이니 소유격 뒤에 무엇이 와야 하는지 보세요. satire는 [새타이어], 형용사는 satirical입니다. humor와 달리 wit는 빠른 머리에서 나오는 말솜씨입니다.
+- She gave a witty reply. | 그녀는 재치 있게 대답했다.
+- I didn't get the punchline. | 나는 그 농담의 핵심을 못 알아들었다.
+x He is a satire writer. | He is a satirical writer. | 형용사는 satirical입니다.
+
+@c2-u5-l5
+# 소리로 만드는 농담
+pun은 소리나 뜻이 겹치는 단어로 만드는 말장난이고 play on words와 같습니다. 여기서 play는 '놀이'이고 단어를 '가지고' 논다는 뜻이라 전치사가 정해져 있습니다. double entendre는 한 문장에 순한 뜻과 야한 뜻이 함께 있는 것으로, 자리를 가려 써야 합니다.
+# 실수에서 나온 웃음
+malapropism은 비슷한 소리의 엉뚱한 단어를 쓰는 것, spoonerism은 두 단어의 첫소리를 서로 바꾸는 것입니다. 단어 전체가 틀렸는지, 첫소리만 맞바뀌었는지로 가르세요. tongue-in-cheek은 혀를 볼에 대고 웃음을 참는 그림으로 '진지한 척하는 농담의'입니다. 이를 진담으로 받아들이면 대화가 어긋납니다.
+- That was a terrible pun! | 정말 썰렁한 말장난이었어!
+- His comment was tongue-in-cheek. | 그의 말은 반농담이었다.
+x It's a word play with 'bank'. | It's a play on the word 'bank'. | a play on + 단어로 말합니다.
+
+@c2-u6-l1
+# 병을 알아 가는 순서
+symptom은 환자가 느끼는 증상, diagnosis는 의사가 내리는 병의 이름, prognosis는 앞으로 어떻게 될지에 대한 전망입니다. dia-와 pro-의 차이로 '지금'과 '앞날'을 구별하세요. diagnosis의 복수는 diagnoses이고 make a diagnosis of라고 합니다. 동사는 diagnose A with B입니다.
+# 병의 성격
+acute는 갑자기 심하게 오는 급성, chronic은 오래 가는 만성입니다. chronic이 '심한'을 뜻하는 것은 아닙니다. benign은 해가 적은 '양성의', 반대는 malignant(악성의)입니다. benign은 [비나인]으로 g가 소리 나지 않습니다. symptom은 p가 있고 끝이 m임을 확인하세요.
+- He suffers from chronic back pain. | 그는 만성 허리 통증을 앓는다.
+- She was diagnosed with diabetes. | 그녀는 당뇨병 진단을 받았다.
+x The doctor diagnosed me as flu. | The doctor diagnosed me with flu. | diagnose + 사람 + with + 병입니다.
+
+@c2-u6-l5
+# 법정의 두 편
+plaintiff는 소송을 건 쪽, defendant는 소송을 당했거나 혐의를 받는 쪽입니다. 형사 사건에서는 plaintiff 대신 prosecution(검찰)이 맞은편에 섭니다. defendant는 -ant로 끝납니다. verdict는 배심원이 유죄인지 정하는 평결로 reach와 쓰고, 형량을 정하는 것은 sentence입니다.
+# 돈의 성격
+asset은 가진 재산이고 사람에게 쓰면 '귀한 인재'라는 칭찬입니다. 반대는 liability(부채)입니다. equity는 빚을 뺀 자기 몫이나 회사 지분이며, 다른 맥락에서는 '공정함'입니다. liquidity는 자산을 얼마나 빨리 현금으로 바꿀 수 있는지입니다. 부동산은 자산이지만 liquidity가 낮은 예입니다.
+- The verdict surprised everyone. | 그 평결은 모두를 놀라게 했다.
+- She is a real asset to the team. | 그녀는 팀의 귀중한 존재다.
+x The judge gave a verdict of five years. | The judge gave a sentence of five years. | 형량은 sentence입니다.
+
+@c2-u7-l1
+# 시간을 버는 말
+let me see와 where was I?는 생각하거나 끊긴 이야기를 찾을 때 침묵을 메워 줍니다. 원어민도 끊임없이 쓰므로 유창하지 않다는 표시가 아닙니다. you know는 상대의 공감을 구하는 말인데, 너무 자주 쓰면 자신 없어 보일 수 있습니다. 문장 끝을 올리지 않고 낮게 말하세요.
+# 뜻을 예고하는 말
+the thing is는 거절이나 문제를 꺼내기 직전의 신호입니다. come to think of it은 말하다가 방금 떠오른 생각을 덧붙이는 말이고, off the top of my head는 확인하지 않은 대략의 답임을 알립니다. '~에서 벗어나'라는 off로 시작하며, 정확히 알아보겠다는 말이 뒤에 따르면 더 책임감 있게 들립니다.
+- Come to think of it, you're right. | 생각해 보니 네 말이 맞아.
+- Off the top of my head, I don't know. | 당장은 모르겠어요.
+x The thing is that? | The thing is, I'm broke. | 쉼표 뒤에 문제를 바로 말합니다.
+
+@c2-u7-l5
+# 숫자를 흐리기
+-ish는 숫자나 시간, 형용사 뒤에 바로 붙여 '쯤, 약간'을 나타냅니다. greenish(푸르스름한), fortyish(마흔쯤)처럼 씁니다. or so는 수량 뒤에, give or take는 오차 범위를 덧붙일 때 씁니다. umpteen은 셀 수 없이 많다는 과장이라 뒤에 복수 명사가 오고, 짜증이 섞인 느낌입니다.
+# 이름을 대신하는 말
+thingy는 이름이 생각나지 않는 물건, and whatnot은 비슷한 것들을 묶는 말입니다. 모두 편한 자리의 말이라 보고서나 계약에는 쓸 수 없습니다. 혼자 Ish.라고 대답하면 '뭐, 대충'이 됩니다. 일부러 모호하게 말하는 것은 친근함과 여유를 주지만, 정확한 숫자가 필요한 자리에서는 무성의하게 들립니다.
+- He's tallish with dark hair. | 그는 키가 좀 크고 머리가 검다.
+- We waited twenty minutes or so. | 우리는 20분쯤 기다렸다.
+x about sevenish o'clock | sevenish | -ish에 '쯤'이 들어 있어 about과 겹칩니다.
+
+@c2-u8-l1
+# 길이에 대한 평가
+concise와 succinct는 짧으면서 할 말을 다 한 칭찬, verbose는 말만 많다는 비판입니다. brief는 단순히 짧다는 뜻이라 내용이 충분한지는 알 수 없습니다. succinct는 [석싱트]로 c 두 개가 다르게 소리 납니다. eloquent는 힘 있고 아름답게 말하는 것으로 길이와는 상관없습니다.
+# 진부함과 명료함
+cliché는 너무 많이 써서 힘을 잃은 표현입니다. 틀린 말은 아니지만 독자가 읽지 않고 지나갑니다. 구체적인 낱말로 바꾸면 살아납니다. clear의 명사는 clarity이고 clearness는 거의 쓰지 않습니다. concise의 명사는 concision이나 conciseness입니다. 형용사에서 명사를 만들 때 -ness를 무조건 붙이지 마세요.
+- He explained it with great clarity. | 그는 아주 명료하게 설명했다.
+- Avoid clichés in your writing. | 글에서 상투어를 피하세요.
+x a verbose compliment (칭찬으로) | an eloquent speech | verbose는 늘 부정적입니다.
+
+@c2-u8-l5
+# 빼도 되는 말 찾기
+redundant는 빼도 뜻이 달라지지 않는 말입니다. past history, end result처럼 뒤의 단어에 이미 앞의 뜻이 있는지 보세요. padding은 분량을 채우려고 넣은 말이고, wordy는 그런 말이 많은 문장입니다. the fact that이 보이면 대개 한 단어로 줄일 수 있습니다. 영국에서 사람이 redundant면 '정리 해고된'입니다.
+# 고치는 단계
+rephrase는 표현을 바꾸는 것, tighten up은 느슨한 곳을 조이는 것, proofread는 마지막에 오타와 문장 부호를 잡는 것입니다. 먼저 내용과 구조, 그다음 문장, 끝에 철자 순으로 하면 헛수고가 없습니다. proofread는 과거형도 철자가 같고 [프루프레드]로 소리만 바뀝니다.
+- Could you rephrase the question? | 질문을 바꿔서 말씀해 주시겠어요?
+- This paragraph is too wordy. | 이 단락은 너무 장황하다.
+x return back to the start | return to the start | return에 이미 back이 들어 있습니다.
+
+@c2-u9-l1
+# 직접 말하지 않고 떠올리게 하기
+allude to는 이름을 밝히지 않고 넌지시 언급하는 것이고, 이름을 대면 refer to나 mention입니다. 명사는 an allusion to입니다. 비슷하게 생긴 illusion(착각)과 elude(피하다)를 조심하세요. proverbial은 '그 유명한 말에 나오는'으로, 이미 다 아는 표현을 빌려 쓴다는 표시입니다.
+# 물려받은 문화
+heritage는 조상에게서 이어받은 유산으로 셀 수 없고, 개인이 물려받는 재산은 inheritance입니다. folklore는 사람들 사이에 전해지는 이야기와 믿음으로 역시 셀 수 없습니다. iconic은 한 시대나 장소를 대표할 만큼 상징적인 것입니다. 명사 icon을 형용사 자리에 쓰지 않도록 하고, '유명한'의 뜻으로 아무 데나 쓰면 힘을 잃습니다.
+- The film alludes to a famous myth. | 그 영화는 유명한 신화를 넌지시 언급한다.
+- We must protect our heritage. | 우리는 유산을 보호해야 한다.
+x an optical allusion | an optical illusion | '착시'는 illusion입니다.
+
+@c2-u9-l5
+# 책에서 나온 말
+Catch-22는 어느 쪽으로도 풀 수 없게 규칙이 서로 물린 상황, Big Brother는 조지 오웰 소설에 나오는 감시하는 권력, Scrooge는 디킨스 소설의 구두쇠입니다. quixotic은 돈키호테에서 와 '이룰 수 없는 이상을 좇는'이며 [퀵소틱]으로 읽습니다. 사람 이름에서 온 말은 대문자를 지키지만 quixotic은 소문자입니다.
+# 전쟁에서 나온 말
+Pyrrhic victory는 이겼지만 손해가 더 큰 승리로, 큰 희생을 치른 피로스 왕의 이야기입니다. meet one's Waterloo는 늘 이기던 사람이 결정적으로 지는 것으로 나폴레옹에서 왔습니다. 단순한 한 번의 패배에는 쓰지 않습니다. 듣는 사람이 배경을 모르면 통하지 않으니 상대를 보고 쓰세요.
+- It's a Catch-22 situation. | 이러지도 저러지도 못하는 상황이다.
+- My uncle is a real Scrooge. | 삼촌은 정말 구두쇠다.
+x a pyrrhic loss | a Pyrrhic victory | 이겼지만 손해가 큰 '승리'에 쓰는 말입니다.
+
+@c2-u10-l1
+# 연설과 연설가
+orator는 말을 잘하는 연설가, podium은 연사가 서는 단, rhetoric은 말로 설득하는 기술입니다. rhetoric은 요즘 empty나 mere와 함께 '알맹이 없는 말'이라는 비판으로 자주 쓰입니다. a rhetorical question은 대답을 바라지 않고 던지는 물음입니다. rhetoric은 앞에, rhetorical은 가운데에 강세가 있습니다.
+# 사람을 움직이는 힘
+rousing은 듣는 사람을 들뜨게 하는 연설이나 노래에 씁니다. galvanise는 전기 충격을 주듯 갑자기 행동하게 만드는 것으로 galvanise + 사람 + into + 행동입니다. inspire보다 급하고 강합니다. posterity는 아직 태어나지 않은 후세로 관사 없이 쓰며 for posterity가 굳은 표현입니다.
+- She stepped up to the podium. | 그녀는 연단에 올랐다.
+- The news galvanised us into action. | 그 소식은 우리를 행동하게 했다.
+x for the posterity | for posterity | 관사 없이 씁니다.
+
+@c2-u10-l5
+# 말을 포장하는 기술
+spin은 나쁜 소식을 좋게 보이도록 돌려 놓는 것으로 put a positive spin on이라고 합니다. soundbite는 방송에 잘라 쓰기 좋은 짧은 말입니다. euphemism은 듣기 싫은 것을 부드럽게 바꾼 이름이고, 거짓은 아니어도 진실을 흐립니다. 뉴스를 읽을 때 쉬운 말로 되돌려 보면 숨은 뜻이 보입니다.
+# 국민 쪽의 단어
+electorate는 유권자 '전체'를 한 덩어리로 말하는 집합 명사라, 한 나라 안에서는 복수로 만들지 않습니다. 한 사람은 a voter입니다. grassroots는 지도부가 아니라 일반 사람들에서 시작된 것으로 명사 앞에 자주 옵니다. U-turn은 정책을 정반대로 바꾸는 것으로 비판하는 느낌이 있고 do나 make와 씁니다.
+- It began as a grassroots movement. | 그것은 풀뿌리 운동으로 시작되었다.
+- That's just political spin. | 그건 정치적 포장일 뿐이다.
+x Ten electorates voted. | Ten voters voted. | 한 사람 한 사람은 voter입니다.
+
+@c2-u11-l1
+# 접두사가 바꾸는 뜻
+mis-는 잘못, over-는 지나치게, under-는 부족하게, inter-는 서로, counter-는 반대로, pseudo-는 가짜입니다. 처음 보는 단어도 접두사와 뿌리를 나누면 짐작할 수 있습니다. 대부분 하이픈 없이 붙여 씁니다. pseudo-는 p가 소리 나지 않아 [수도]입니다.
+# 뜻이 엇갈리는 짝
+underrate는 가치를 낮게 보는 것, underestimate는 크기나 능력을 적게 어림잡는 것입니다. 누가 underrated라면 실제로는 평가보다 훌륭하다는 칭찬입니다. counterproductive는 효과가 없는 정도가 아니라 오히려 나빠지게 하는 것입니다. misinterpret A as B, interdependent와 independent(독립적인)의 차이도 확인하세요.
+- Don't underestimate your opponent. | 상대를 과소평가하지 마라.
+- Astrology is often called a pseudoscience. | 점성술은 흔히 사이비 과학이라 불린다.
+x It was unproductive and made things worse. (역효과) | It was counterproductive. | '역효과를 낳는'은 counterproductive입니다.
+
+@c2-u11-l5
+# 두 단어를 합친 말
+staycation은 stay + vacation, hangry는 hungry + angry입니다. 이렇게 앞뒤를 잘라 붙인 단어를 blend라고 합니다. brunch와 smog도 같은 방식입니다. 처음 보는 말도 어떤 두 단어가 들어 있는지 찾으면 뜻이 보입니다. selfie는 self에 작고 친근한 느낌의 -ie를 붙였고 take a selfie라고 합니다.
+# 새 말도 문법을 따른다
+binge-watch는 규칙 동사라 -ed는 뒤쪽 동사에만 붙습니다. ghost는 원래 '유령'인데 연락을 끊고 사라지는 동사가 되어 ghost + 사람으로 씁니다. doomscrolling은 doom(파멸)과 scroll을 합친 말입니다. 신조어는 대화와 소셜 미디어에 어울리고, 격식 있는 글에서는 풀어 쓰는 편이 안전합니다.
+- We took a selfie on the bridge. | 우리는 다리 위에서 셀카를 찍었다.
+- She ghosted him after a month. | 그녀는 한 달 만에 그와 연락을 끊었다.
+x I took a selca. | I took a selfie. | '셀카'는 영어로 selfie입니다.
+
+@c2-u12-l1
+# 모호함에도 의도가 있다
+ambiguous는 두 가지 이상으로 읽히는 것으로 실수일 수도 있습니다. equivocal은 일부러 분명히 하지 않는다는 느낌이 있어 정치인의 답변에 자주 씁니다. 반대말은 unambiguous와 unequivocal입니다. open-ended는 정해진 답이나 끝이 없는 것으로 질문이나 계약에 씁니다. 나쁜 뜻이 아닙니다.
+# 오해를 막는 말
+misconstrue는 말이나 행동의 뜻을 잘못 받아들이는 것으로 as와 함께 '~로 오해하다'가 됩니다. wording은 어떤 단어를 골랐는지를 가리키며 보통 단수로 씁니다. clarify는 '분명히 하다'라 clarify about이 아니라 바로 목적어나 what절이 옵니다. Could you clarify ~?는 못 알아들었다는 말보다 세련된 질문입니다.
+- The wording of the question is confusing. | 질문의 표현이 헷갈린다.
+- Let me clarify one point. | 한 가지를 분명히 하겠습니다.
+x Please clarify about the rule. | Please clarify the rule. | clarify 뒤에는 바로 목적어가 옵니다.
+
+@c2-u12-l5
+# 대답하지 않고 대답하기
+noncommittal은 찬성도 반대도 밝히지 않는 것, evasive는 숨기는 것이 있는 듯 피하는 것이라 더 나쁘게 들립니다. sidestep은 옆으로 비켜서듯 질문을 피하는 동사로 뒤에 바로 목적어가 옵니다. hedge는 말에 조건을 달아 빠져나갈 길을 두는 것이고, hedge your bets는 '양다리를 걸치다'입니다.
+# 약속처럼 들리지만 약속이 아닌 말
+in due course는 '때가 되면'으로 날짜를 말하지 않습니다. under review는 검토 중이라는 뜻이지 바꾸겠다는 뜻이 아닙니다. 업무 메일에서 이런 답을 받으면 By when ~?처럼 날짜를 물으세요. evasion은 명사이므로 become이나 be 뒤에서는 -ive로 끝나는 형용사를 고릅니다.
+- He gave a noncommittal shrug. | 그는 확답 없이 어깨만 으쓱했다.
+- She sidestepped the issue. | 그녀는 그 문제를 피해 갔다.
+x He sidestepped from the question. | He sidestepped the question. | sidestep 뒤에는 목적어가 바로 옵니다.
+
+@c2-u13-l1
+# 속담이 전하는 충고
+The early bird ~는 서두르면 이득이라는 말, Rome wasn't built in a day는 조급해하지 말라는 말입니다. Too many cooks ~는 참견하는 사람이 많으면 망친다는 뜻이고, Every cloud ~는 나쁜 일에도 좋은 면이 있다는 위로입니다. 뜻이 비슷한 한국 속담과 짝지으면 쉽게 기억됩니다.
+# 자연스럽게 쓰는 법
+원어민은 속담을 끝까지 말하지 않고 앞부분만 꺼낼 때가 많습니다. Well, too many cooks…처럼요. 단어를 바꾸면 어색하니 비교급이나 관사까지 그대로 외우세요. better late than never는 늦은 사람을 너그럽게 받아 주는 말인데, 내가 늦었을 때 쓰면 뻔뻔하게 들릴 수 있습니다.
+- Better late than never! | 늦더라도 안 하는 것보다 낫지!
+- Remember, Rome wasn't built in a day. | 기억해, 로마는 하루아침에 세워지지 않았어.
+x Many cooks spoil the soup. | Too many cooks spoil the broth. | 속담의 낱말은 바꾸지 않습니다.
+
+@c2-u13-l5
+# as … as로 비유하기
+simile은 as나 like를 써서 닮은 것에 빗대는 표현입니다. as + 형용사 + as + 명사가 기본이며, 두 번째 as를 like로 바꾸지 않습니다. cucumber와 cool, bee와 busy처럼 첫소리가 같아 외우기 쉽습니다. 대화에서는 앞의 as를 빼기도 합니다. 왜 오이인지 따지기보다 덩어리로 외우세요.
+# 반어와 상황
+as clear as mud는 진흙처럼 맑다고 해서 사실은 '전혀 모르겠다'는 농담입니다. like a fish out of water는 낯선 자리에서 어색한 사람을 말하며 as가 아니라 like를 씁니다. fiddle은 바이올린을 편하게 부르는 말로, 건강한 어르신을 말할 때 자주 등장합니다. fit은 여기서 '몸이 좋은'입니다.
+- You look as cool as a cucumber. | 너 정말 침착해 보인다.
+- He's as busy as a bee today. | 그는 오늘 몹시 바쁘다.
+x as clear like mud | as clear as mud | as … as의 짝을 지킵니다.
+
+@c2-u14-l1
+# 영어처럼 보이는 한국어
+notebook은 공책, sharp는 '날카로운', health는 '건강'이라 노트북, 샤프, 헬스의 뜻으로는 통하지 않습니다. 원어민은 laptop, mechanical pencil, gym이라고 합니다. 아르바이트는 독일어 Arbeit에서 온 말이라 영어에서는 part-time job이라고 합니다. have나 get과 함께 씁니다.
+# 만들어진 표현 바꾸기
+아이쇼핑은 '눈'이 아니라 가게의 '창문'을 보며 걷는 그림으로 말하고, go window-shopping이라고 합니다. 스킨십은 영어에 없는 말이라 physical affection이나 physical contact로 풀어야 합니다. Konglish는 틀린 한국어가 아니라 한국어 단어가 된 외래어입니다. 영어로 말할 때만 바꾸면 됩니다.
+- I left my laptop at the office. | 노트북을 사무실에 두고 왔어요.
+- She has a part-time job at a bakery. | 그녀는 빵집에서 아르바이트를 해요.
+x I go to health every day. | I go to the gym every day. | '헬스장'은 gym입니다.
+
+@c2-u14-l5
+# 뜻이 달라진 외래어
+false friend는 모양이 비슷해 아는 단어 같지만 뜻이 다른 말입니다. sign은 '서명하다'나 '표지판'이고 유명인에게 받는 사인은 다른 단어를 씁니다. 계약서의 서명은 signature입니다. meeting은 업무 회의라 소개팅이나 단체 미팅은 blind date나 group date라고 해야 오해가 없습니다.
+# 가게와 집에서
+호치키스는 상표 이름이라 영어로는 staple(철하다)에서 나온 말을 씁니다. villa는 바닷가나 시골의 고급 주택이라, 한국의 빌라를 villa라고 하면 부자로 들립니다. small apartment building이라고 설명하세요. '서비스로 드려요'의 service도 통하지 않고, 가게(house)가 낸다는 그림으로 말합니다.
+- Please sign here. | 여기에 서명해 주세요.
+- We met on a blind date. | 우리는 소개팅으로 만났어요.
+x Can I have your sign? (유명인에게) | Can I have your autograph? | sign은 '표지판'으로 들립니다.
+
+@c2-u15-l1
+# 자료가 서로 만나는 방식
+corroborate는 다른 증거로 '뒷받침하다', converge는 여러 길이 한 점으로 모이는 것, concur는 의견이 같은 것입니다. concur는 with + 사람이나 의견과 씁니다. discrepancy는 같아야 할 두 자료가 어긋난 '차이'라서 단순한 difference보다 문제가 있다는 느낌을 줍니다. between과 함께 씁니다.
+# 종합은 요약이 아니다
+synthesise는 여러 자료를 한 줄씩 늘어놓는 것이 아니라, 관계를 찾아 하나의 새로운 설명으로 엮는 것입니다. 'A는 이렇고 B는 저렇다'에서 그치지 말고 어디서 만나고 어긋나는지 말하세요. in line with는 '~와 같은 방향인'으로 결과나 정책에 씁니다. 명사는 synthesis이고 복수는 syntheses입니다.
+- The witness corroborated his story. | 목격자가 그의 말을 뒷받침했다.
+- I concur with the committee. | 저는 위원회와 의견이 같습니다.
+x a discrepancy of the two reports | a discrepancy between the two reports | 두 가지의 차이는 between으로 말합니다.
+
+@c2-u15-l5
+# 믿을 만한 연구의 조건
+sample size는 조사한 사람의 수로 large나 small과 씁니다. 크기를 말하므로 little이나 few와는 어울리지 않습니다. control group은 처치를 받지 않아 비교 기준이 되는 집단입니다. longitudinal은 같은 사람을 오래 따라가는 연구이고, 한 시점에서 견주는 것은 cross-sectional입니다.
+# 한계를 밝히는 말
+self-reported data는 참가자가 스스로 답한 것이라 기억이나 체면 때문에 틀릴 수 있습니다. limitation은 연구의 한계로 보통 복수로 말하고, 숨기기보다 먼저 밝히는 것이 좋은 글입니다. replicate는 같은 방법으로 다시 해서 같은 결과가 나오는지 보는 것입니다. 단순히 베끼는 copy와 다릅니다.
+- Our study has several limitations. | 우리 연구에는 몇 가지 한계가 있다.
+- The results were replicated twice. | 그 결과는 두 번 재현되었다.
+x The sample size was few. | The sample size was small. | size는 small이나 large로 말합니다.
+
+@c2-u16-l1
+# 주장과 증거를 평가하는 말
+cogent는 논리가 단단해 설득되는 주장에, tenuous는 거미줄처럼 가늘어 끊어질 듯한 연결이나 근거에 씁니다. 서로 반대쪽에 있는 말입니다. salient는 여러 가지 중 가장 두드러져 중요한 것으로 points, features와 어울립니다. nuanced는 흑백으로 나누지 않고 미묘한 차이까지 살핀 것입니다.
+# 사람과 사물을 묘사하는 말
+meticulous는 작은 것까지 꼼꼼한 것으로 칭찬입니다. 까다롭다는 fussy와 느낌이 다르고 전치사는 about이나 in을 씁니다. ubiquitous는 '어디에나 있는'으로 이미 끝까지 간 말이라 very를 붙이지 않습니다. [유비쿼터스]로 y 소리로 시작하니 앞에 an이 아니라 a를 씁니다.
+- She keeps meticulous records. | 그녀는 꼼꼼하게 기록한다.
+- He offered a nuanced view of the war. | 그는 전쟁을 섬세하게 바라보는 견해를 내놓았다.
+x an ubiquitous logo | a ubiquitous logo | [유] 소리 앞에는 a를 씁니다.
+
+@c2-u16-l5
+# 문제의 성격을 가르는 말
+pervasive는 곳곳에 스며 퍼진 것으로 주로 나쁜 영향이나 냄새, 태도에 씁니다. intractable은 아무리 애써도 풀리지 않는 갈등이나 문제에, exacerbate는 이미 나쁜 상황을 '더 나쁘게 하다'에 씁니다. 좋은 상황에는 쓸 수 없고 목적어도 문제나 긴장 같은 말이 옵니다. [이그재서베잇]으로 읽습니다.
+# 태도와 접근
+pragmatic은 원칙보다 실제로 통하는 것을 택하는 태도입니다. ambivalent는 관심이 없는 것이 아니라 좋고 싫은 마음이 함께 있는 것으로 about이나 towards와 씁니다. indifferent(무관심한)와 구별하세요. scrutinise는 examine보다 꼼꼼히 살피는 것이며, 동사이므로 전치사 없이 바로 목적어가 옵니다.
+- We need a pragmatic approach. | 우리는 현실적인 접근이 필요하다.
+- Stress can exacerbate the condition. | 스트레스는 그 병을 악화시킬 수 있다.
+x I'm ambivalent. I don't care at all. | I'm indifferent. I don't care at all. | ambivalent는 두 마음이 함께 있는 것입니다.
 `,`
+@x-toeic-u1-l1
+# 사진 문장의 뼈대는 현재진행형
+사람 사진의 보기는 거의 모두 주어 + is/are + -ing입니다. 먼저 주어(a man, one of the women, some people)로 누구인지, 다음에 -ing 동사로 무엇을 하는지 듣습니다. 마지막에 오는 장소나 물건까지 맞아야 정답입니다. 동작은 맞는데 물건이 틀린 문장이 흔한 오답입니다.
+# 자주 나오는 자세와 손동작
+leaning against(기대어), reaching for(손을 뻗어), facing(마주 보며), holding(들고), pointing at(가리키며), pouring(따르며)을 그림과 함께 외우세요. 컴퓨터 앞에 있다고 해서 꼭 타자를 치는 것은 아닙니다. 장소에서 떠오르는 동작이 아니라 손이 지금 하는 일을 보세요.
+x She's wearing a coat. (지금 팔을 넣는 중) | She's putting on a coat. | 입는 동작은 putting on입니다.
+
+@x-toeic-u1-l2
+# 세 가지 수동태를 소리로 구별하기
+are stacked(쌓여 있다)와 have been stacked(쌓아 놓았다)는 둘 다 끝난 상태라 사람 없는 사진에 맞습니다. are being stacked는 지금 누가 쌓는 중입니다. have been은 [해브빈], are being은 [아 비잉]으로 being이 두 마디로 들립니다. 이 차이 하나로 여러 문제가 풀립니다.
+# 물건을 묶어 부르는 단어
+vehicle(차량), merchandise(상품), equipment(장비), furniture(가구)처럼 넓은 말이 구체적인 이름 대신 나옵니다. stack(쌓다), arrange(배열하다), line up(줄지어 놓다), park(주차하다), place(놓다)는 물건 사진의 단골 동사입니다. 위치는 문장 끝에서 나오니 끝까지 들으세요.
+x The boxes are being stacked. (사람이 없음) | The boxes are stacked. | being이 있으면 지금 하는 사람이 있어야 합니다.
+
+@x-toeic-u1-l3
+# 의문사마다 기대하는 답
+Who는 사람이나 부서, When은 시점, Where는 장소나 찾아볼 곳, Why는 이유, How long은 기간, How often은 횟수입니다. When과 Where는 빠르게 말하면 비슷하게 들립니다. When은 입을 다문 [웬], Where는 길게 [웨어]로 끝난다는 점을 확인하세요.
+# 답의 모양에 속지 않기
+Why에 꼭 Because로 답하는 것은 아닙니다. 이유가 되는 문장만 말해도 됩니다. Who에 '제가 할게요'나 '다니엘이 하겠다고 했어요'처럼 문장으로 답할 수도 있습니다. 질문을 한 단어로 줄여 '언제? 누가?' 하고 속으로 되풀이하면서 응답을 하나씩 대 보세요.
+x 'Who is the manager?' 'At nine.' | 'Who is the manager?' 'Ms. Lee is.' | Who에는 사람으로 답합니다.
+
+@x-toeic-u1-l4
+# 질문처럼 들리지만 제안인 문장
+Why don't we ~?와 How about ~?는 이유나 방법을 묻는 것이 아니라 '~하자'는 제안입니다. 그래서 '좋은 생각이에요'나 '저는 다른 약속이 있어요'가 어울립니다. Why don't we에 Because로 시작하는 응답이 나오면 함정일 가능성이 큽니다.
+# 평서문에는 반응을 고르기
+'프린터가 또 고장 났어요'처럼 질문이 아닌 문장도 나옵니다. 이때는 상대가 원하는 것이 무엇인지 생각하세요. 문제를 알리면 해결책, 소식을 전하면 반응이나 되묻기가 자연스럽습니다. Do you know who ~?처럼 질문이 안에 들어 있으면 뒤의 의문사에 답하면 됩니다.
+x 'Haven't you eaten?' 'Yes, I haven't.' | 'Haven't you eaten?' 'No, I haven't.' | 안 했으면 무조건 No입니다.
+
+@x-toeic-u1-l5
+# 파트 1에서 확인할 것
+주어 → 동사 → 물건과 장소 순으로 듣고, 하나라도 사진과 다르면 지웁니다. 사람이 없으면 being이 들리는 문장부터 의심하세요. 정답은 '수프를 젓다'를 '음식을 준비하다'로 말하듯 조금 넓은 표현인 경우가 많습니다.
+# 파트 2에서 확인할 것
+첫 단어를 듣고 답의 종류를 정합니다. 의문사 질문에 Yes/No가 나오거나 질문의 단어가 그대로 되풀이되면 지웁니다. 남은 것 가운데 대화가 이어지는 쪽을 고르세요. '~에 달려 있어요', '아직 몰라요'처럼 돌려 말하는 답도 정답이 될 수 있습니다. How did ~ go?는 '어떻게 되었나요?'로 결과를 묻습니다.
+x 'Where is the file?' 'Yes, I filed it.' | 'Where is the file?' 'On your desk.' | 비슷한 소리의 단어에 끌리지 마세요.
+
+@x-toeic-u2-l1
+# 장소를 알려 주는 단어들
+장소 이름은 직접 나오지 않고 관련 단어로 드러납니다. prescription은 약국, room과 check out은 호텔, table과 order는 식당, battery와 laptop은 전자 제품 매장입니다. 단어 하나가 아니라 두세 개가 가리키는 곳을 고르세요.
+# 전화한 목적 듣기
+I'm calling about ~, I'd like to ~, I was wondering if ~ 뒤에 목적이 나옵니다. 인사와 회사 이름이 먼저 지나가니 이 신호까지 집중을 유지하세요. We were scheduled to ~, but ~이 들리면 원래 계획이 아니라 but 뒤가 용건입니다. 정답은 move, change, reschedule처럼 서로 바뀌어 나옵니다.
+x I'm calling about to my reservation. | I'm calling about my reservation. | about 뒤에는 바로 명사가 옵니다.
+
+@x-toeic-u2-l2
+# 부탁과 제안의 주인을 구별하기
+What does the man ask the woman to do?는 남자의 말에서, What does the woman offer to do?는 여자의 말에서 답이 나옵니다. 문제에 있는 man과 woman에 표시해 두세요. ask는 Could you ~?, offer는 I can ~, Let me ~, Would you like me to ~?로 들립니다.
+# 말한 의도를 찾는 법
+'보고서 마감이 내일이에요'는 사실을 말하지만 저녁 초대 뒤라면 '못 가요'가 됩니다. 인용문 앞의 질문이나 제안을 기억하고, 그 말이 예인지 아니오인지 판단하세요. Actually가 들리면 앞의 정보가 바뀌었다는 신호이니, 표에서 처음 고른 줄을 다시 확인합니다.
+x Would you mind to wait? | Would you mind waiting? | mind 뒤에는 -ing가 옵니다.
+
+@x-toeic-u2-l3
+# 종류를 알아차리는 첫마디
+Attention, passengers는 공항이나 역의 안내, You've reached ~는 회사의 자동 응답, This is ~ from ~은 남긴 메시지, Welcome to ~는 견학이나 행사입니다. 종류를 알면 이어질 순서도 짐작할 수 있습니다. 견학에서는 순서와 금지 사항, 공항 안내에서는 이유와 바뀐 시간이 나옵니다.
+# 이유와 요청을 듣는 신호
+due to, because of 뒤는 이유이고 now, instead 뒤는 바뀐 내용입니다. Please ~, Be sure to ~, Don't forget to ~는 듣는 사람이 할 일입니다. 전화 메시지에서 but I noticed ~가 나오면 전화한 진짜 이유가 거기 있습니다. at your earliest convenience는 '되도록 빨리'라는 정중한 말입니다.
+x Please call back me. | Please call me back. | 대명사는 call과 back 사이에 넣습니다.
+
+@x-toeic-u2-l4
+# 바꿔 말하기의 세 가지 방식
+첫째는 넓은 말로 바꾸기(sofa → furniture), 둘째는 비슷한 말(postpone → delay), 셋째는 풀어 쓰기(It's free → You don't have to pay)입니다. 정답 보기가 지문보다 두루뭉술한 것은 당연합니다. 단어가 다르다고 지우지 말고 뜻이 같은지 보세요.
+# 자주 틀리는 표현
+fill out은 서류 전체를 '작성하다', fill in은 빈칸을 '채우다'입니다. fill만 쓰면 그릇을 채운다는 느낌입니다. put off의 off는 뒤로 밀어낸다는 그림이고, complimentary(무료의)는 complementary(보완하는)와 철자가 다릅니다. be swamped는 늪에 빠지듯 일에 파묻힌 것입니다.
+x Please put off it. | Please put it off. | it은 두 단어 사이에 넣습니다.
+
+@x-toeic-u2-l5
+# 세 문제의 순서를 이용하기
+세트의 세 문제는 대체로 대화 순서와 같습니다. 첫 문제는 앞부분에서 주제나 장소, 둘째는 가운데에서 이유나 문제점, 셋째는 끝에서 다음 행동을 찾으세요. 하나를 고르는 동안 다음 문제의 단서가 지나가니, 들으면서 바로 표시합니다.
+# 말의 뜻보다 역할 보기
+대화 속 한 문장을 인용한 문제는 그 말이 반대인지, 격려인지, 별일 아니라는 뜻인지를 묻습니다. '주차장이 좁아요' 다음에 나온 말이라면 그 걱정에 대한 반응으로 읽어야 합니다. I'm sorry, but이나 Unfortunately 뒤에 나오는 문제와, 이어지는 I can ~의 해결책을 짝지어 들으세요.
+x What will happen next? (과거 내용을 고름) | What will happen next? | next week나 I'll이 붙은 말에서 답을 찾으세요.
+
+@x-toeic-u3-l1
+# 빈칸 양옆으로 결정하기
+a quick ___ 처럼 형용사 뒤에 비면 명사, was ___ reviewed처럼 be와 p.p. 사이면 부사입니다. 동사와 전치사 사이에 비어 있어도 부사입니다. 문장이 이미 완성되어 있으면 남은 자리는 대부분 부사 자리입니다. 뜻을 해석하기 전에 자리부터 정하세요.
+# 부사가 꾸미는 것들
+부사는 동사만이 아니라 형용사와 비교급도 꾸밉니다. surprisingly good, considerably easier처럼요. 비교급 앞에는 much, far, considerably, significantly가 올 수 있지만 very는 올 수 없습니다. be, become, seem 뒤에는 부사가 아니라 형용사가 온다는 점도 함께 확인하세요.
+x The new system is very easier. | The new system is much easier. | 비교급은 much로 강조합니다.
+
+@x-toeic-u3-l2
+# 능동인지 수동인지 가르기
+빈칸 뒤에 목적어(명사)가 있으면 능동, 없으면 수동일 때가 많습니다. 주어가 그 동작을 하는지 당하는지도 확인하세요. 배송품은 배달되고, 직원은 요구를 받습니다. be required to, be allowed to, be expected to처럼 사람이 주어인 수동태는 통째로 외워 두면 빠릅니다.
+# 특별한 규칙 두 가지
+suggest, recommend, request, insist 뒤 that절에서는 should가 생략되어 주어와 상관없이 동사원형이 옵니다. 또 the number of + 복수 명사는 '~의 수'로 단수 동사를, a number of는 '많은'으로 복수 동사를 씁니다. 모양은 비슷하지만 the와 a로 답이 갈립니다.
+x A number of guests has arrived. | A number of guests have arrived. | a number of는 복수 동사와 씁니다.
+
+@x-toeic-u3-l3
+# 뜻이 같은 짝을 모양으로 고르기
+'비록'은 although + 문장, despite + 명사입니다. '때문에'는 because + 문장, because of나 due to + 명사입니다. '동안'은 while + 문장, during + 명사입니다. 뜻만 보면 둘 다 맞아 보이므로 뒤에 동사가 있는지를 먼저 찾으세요. 동명사는 명사로 칩니다.
+# 조건과 시간의 연결어
+if는 '~하면', unless는 '~하지 않으면'이라 not을 더하지 않습니다. once는 '일단 ~하면', as soon as는 '~하자마자'입니다. 이런 시간과 조건의 절에서는 앞일이라도 현재시제를 씁니다. until further notice(별도 공지가 있을 때까지)는 공지문의 굳은 표현입니다.
+x Despite it rained, we went. | Although it rained, we went. | 뒤에 문장이 오면 although입니다.
+
+@x-toeic-u3-l4
+# 동사와 명사의 짝
+place an order(주문하다), meet a deadline(마감을 맞추다), conduct a survey(설문하다), address a concern(우려를 다루다), submit an application(지원서를 내다)처럼 외우세요. 한국어의 '하다'를 make나 do로 바꾸면 틀리는 일이 많습니다. order는 make가 아니라 다른 동사를 씁니다.
+# 형용사와 전치사의 짝
+eligible for(~의 자격이 있는), responsible for(책임지는), familiar with(~에 익숙한), aware of(~을 아는), capable of(~할 수 있는)입니다. eligible은 for + 명사와 to + 동사 둘 다 됩니다. prior to의 to는 전치사라서 뒤에 명사나 -ing가 옵니다.
+x comply the rules | comply with the rules | comply는 with가 꼭 필요합니다.
+
+@x-toeic-u3-l5
+# 보기를 보고 유형 정하기
+같은 뿌리의 단어들이면 품사, 한 동사의 여러 꼴이면 동사 문제, 뜻이 제각각이면 어휘, 짧은 연결어들이면 접속사와 전치사 문제입니다. 유형을 정하면 볼 곳이 줄어듭니다. 품사는 양옆, 동사는 주어와 시간 표현, 연결어는 뒤의 모양을 보세요.
+# 미니 테스트에서 떠올릴 규칙
+neither A nor B는 동사와 가까운 B에 수를 맞춥니다. 관계대명사는 앞의 명사가 사람인지, 뒤에 주어가 있는지로 고릅니다. if가 사라지고 조동사가 문장 앞에 나온 도치 문장도 있습니다. in response to처럼 앞뒤 전치사 사이에 낀 명사는 덩어리로 기억하면 바로 보입니다.
+x Neither the boss nor the workers was late. | Neither the boss nor the workers were late. | 가까운 workers에 맞춥니다.
+
+@x-toeic-u4-l1
+# 연결어는 앞뒤 관계로 고르기
+빈칸 앞 문장과 뒤 문장을 한국어로 짧게 요약하고, '그래서'인지 '하지만'인지 '게다가'인지 말해 보세요. 지원자가 많았고 답장을 못 한다면 결과입니다. 무료이지만 할 일이 있다면 반전입니다. Otherwise는 '그렇지 않으면'으로 지키지 않았을 때의 결과를 말합니다.
+# 알맞은 문장 넣기
+앞 문장의 내용을 이어받는지, 뒤 문장으로 자연스럽게 넘어가는지 둘 다 확인합니다. during this time, these changes, it 같은 말이 가리키는 것이 바로 앞에 있어야 합니다. 주제는 맞지만 갑자기 새 이야기를 꺼내는 보기는 오답입니다. 정해진 일정은 will be held처럼 미래 수동으로 씁니다.
+x The meeting will hold on Friday. | The meeting will be held on Friday. | 행사는 열리는 것이므로 수동태입니다.
+
+@x-toeic-u4-l2
+# 글의 종류로 목적 짐작하기
+공지는 알림과 부탁, 이메일은 문제 설명과 해결책, 광고는 혜택과 기한이 핵심입니다. 이메일은 받는 사람과 보내는 사람의 관계부터 확인하세요. We regret to inform you나 Unfortunately 뒤에 나쁜 소식이 오고, 그 뒤에 however나 as an apology로 보상이 나옵니다.
+# NOT 문제와 바꿔 쓴 답
+What will ~ NOT have to pay for?처럼 not이 있으면 지문에서 '면제, 무료'라는 말을 찾습니다. waive는 '받을 수 있는 돈이나 권리를 받지 않다'이고 at no additional cost는 '추가 비용 없이'입니다. 날짜가 여러 개 나오면 어떤 날이 무엇의 날짜인지 옆에 적어 두세요.
+x We will waive you the fee. | We will waive the fee for you. | waive 뒤에는 돈이나 규칙이 먼저 옵니다.
+
+@x-toeic-u4-l3
+# 두 글의 관계부터 파악하기
+첫 글과 둘째 글이 문의와 답장인지, 공고와 지원서인지, 주문과 확인인지 먼저 보세요. 보낸 사람이 바뀌었으면 답장입니다. 답장에서는 첫 글의 내용을 길게 되풀이하지 않고 the alternative, your offer처럼 짧게 부르므로, 그 말의 정체를 첫 글에서 찾아야 합니다.
+# 두 조각을 더해 답 만들기
+수량 문제는 원래 주문에 추가 주문을 더하는 식으로 나옵니다. 이유 문제는 한 글의 날짜와 다른 글의 사정을 견주어야 풀립니다. closest in meaning 문제는 단어의 첫 번째 뜻이 아니라 그 문장에서의 뜻을 고릅니다. go ahead with는 '그대로 진행하다'로 승낙을 나타냅니다.
+x Please go ahead the order. | Please go ahead with the order. | go ahead 뒤에 with가 필요합니다.
+
+@x-toeic-u4-l4
+# 추론은 한 걸음만
+지문에 '한 시간 만에 다 팔렸다'가 있으면 '인기가 많았다'까지는 말할 수 있지만 '가장 맛있다'는 지나칩니다. 보기를 하나씩 지문의 문장과 연결하고, 연결할 문장이 없으면 지우세요. all, only, never가 들어 있는 보기는 특히 꼼꼼히 확인합니다.
+# 문장이 들어갈 자리
+주어진 문장에서 가리키는 말(these, the sessions, however)에 표시하고, 그 말의 짝이 바로 앞에 있는 자리를 찾습니다. 넣은 뒤 다음 문장까지 이어 읽어 흐름이 끊기지 않는지 보세요. no longer accepted는 '더 이상 받지 않는', keep up with는 '뒤처지지 않다'입니다.
+x keep up the demand (수요를 따라가다) | keep up with the demand | 따라간다는 뜻은 keep up with입니다.
+
+@x-toeic-u4-l5
+# 짧은 글에서 빨리 찾기
+문자 메시지는 왜 이 말을 했는지, 광고는 포함된 것과 포함되지 않은 것, 편지는 요구 사항과 함께 보낸 것을 묻습니다. include와 not included, enclosed(동봉된)에 표시하면서 읽으세요. 엘리베이터가 없고 3층이라는 두 정보를 합쳐야 풀리는 문제처럼, 단서가 떨어져 있기도 합니다.
+# 끝까지 확인할 것
+빈칸 문제에서는 within ten days처럼 앞으로의 기간인지, last week처럼 지난 때인지로 시제를 정합니다. 문장을 고르는 문제는 앞 문장의 문제에 대한 해결책이 되는지 보세요. 불만 편지는 칭찬으로 시작해도 however 뒤가 목적입니다. 확신이 없어도 답은 비우지 않습니다.
+x Your order arrives within three days. (앞일 공지) | Your order will arrive within three days. | 앞으로의 일은 will로 씁니다.
+
+@x-opic-u1-l1
+# 답변 틀을 실제로 채워 보기
+'여가에 무엇을 하나요?'라면 I usually go hiking(한 줄 답) → There's a mountain near my place, so I go there every Sunday(자세히) → It really clears my head(느낌)로 이어집니다. 세 칸을 채우면 서너 문장이 됩니다. 질문의 단어를 첫 문장에 다시 쓰면 바로 답하고 있다는 인상을 줍니다.
+# 자연스럽게 시간을 버는 법
+필러는 문장 앞에서 한 번이면 충분합니다. 그 뒤에는 질문을 되풀이하며 생각하세요. My favorite place? Hmm, I'd say ~처럼요. 말을 고칠 때는 What I mean is ~, 끝낼 때는 That's pretty much it이라고 하면 갑자기 멈춘 느낌이 나지 않습니다.
+x Let me thinking. | Let me think. | let me 뒤에는 동사원형이 옵니다.
+
+@x-opic-u1-l2
+# 네 문장으로 만드는 소개
+이름 → 하는 일 → 사는 곳과 함께 사는 사람 → 요즘 빠진 것 순으로 한 문장씩 말하면 30초가 됩니다. work in은 분야나 부서, work for/at은 회사, major in은 전공과 씁니다. 학생이라면 I'm a junior majoring in ~처럼 학년과 전공을 한 번에 말할 수 있습니다.
+# 하나씩 셀 수 있는 신분에는 a/an
+나는 한 사람이므로 직업이나 신분 앞에는 a나 an이 필요합니다. 성격은 I'd describe myself as + 형용사로 말합니다. into는 '~에 빠져 있는'이라 뒤에 명사나 -ing가 옵니다. 이력서처럼 나열하지 말고 마지막에 취향 한 가지를 넣으면 사람 냄새가 납니다.
+x I'm majoring computer science. | I'm majoring in computer science. | major 뒤에는 in이 필요합니다.
+
+@x-opic-u1-l3
+# 위치를 말하는 표현
+on the left, in the corner, next to the window, right across from the bed처럼 위치를 먼저 말하고 물건을 놓으세요. as soon as you walk in, you'll see ~는 듣는 사람을 안으로 데리고 들어가는 표현입니다. within walking distance는 '걸어갈 수 있는 거리에'로 굳은 말입니다.
+# 구체적인 단어가 그림을 만든다
+nice나 good만으로는 장면이 보이지 않습니다. wooden tables, soft lighting, a big window처럼 재료, 빛, 소리를 하나씩 더하세요. 느낌은 cozy, spacious, quiet, relaxing으로 말합니다. 방이나 물건이 둘 이상이면 -s를 붙이는 것도 계속 신경 써야 합니다.
+x There is two chairs. | There are two chairs. | 여럿이면 there are입니다.
+
+@x-opic-u1-l4
+# 성격을 행동으로 보여 주기
+She's considerate라고 말한 뒤 She always remembers my birthday처럼 증거를 붙이세요. the kind of person who ~는 '~하는 그런 사람'으로 뒤 동사에 -s를 붙입니다. take after는 부모를 '닮다', look like는 겉모습이 '~처럼 생기다'라 쓰임이 다릅니다.
+# 관계와 물건의 역사 말하기
+알고 지낸 기간은 현재완료로 We've known each other for ten years라고 합니다. since 뒤에는 시작한 때, for 뒤에는 기간입니다. 물건은 I got it from ~, It's made of ~, I use it when ~으로 이어 가고, 마지막에 It reminds me of ~로 왜 소중한지 말해 보세요.
+x She is look like her mother. | She looks like her mother. | look은 동사라 is를 붙이지 않습니다.
+
+@x-opic-u2-l1
+# 습관을 말하는 뼈대
+얼마나 자주(twice a week) → 언제(after work) → 순서대로 무엇을(first, then, after that) → 얼마나 걸리는지 순으로 말하세요. 빈도 부사 usually, often은 일반동사 앞에 둡니다. The first thing I do is ~ 뒤에는 동사원형이 바로 올 수 있습니다.
+# 시간이 걸리다
+It takes me an hour to ~는 '내가 ~하는 데 한 시간이 걸린다'입니다. 주어는 it이고 사람은 take 뒤에 옵니다. once I'm done(다 끝나면)처럼 시간을 나타내는 절에서는 앞일이라도 현재시제를 씁니다. 가족의 습관을 말할 때는 -s를 끝까지 지키는지 스스로 들어 보세요.
+x I take one hour to clean my room. | It takes me an hour to clean my room. | 걸리는 시간은 it takes로 말합니다.
+
+@x-opic-u2-l2
+# 처음과 마지막을 여는 문장
+I first started ~ when I was ~는 처음, The last time I ~ was ~는 마지막입니다. '마지막으로 ~한 것은'이라는 한국어 구조와 같아 쉽지만, The last time I went의 went와 was를 모두 과거로 써야 합니다. get into는 '~에 빠지게 되다'로 과거는 got into입니다.
+# 뜻밖의 결과 말하기
+end up + -ing는 계획과 달리 '결국 ~하게 되다'입니다. 뒤에 동사원형이나 to를 쓰지 않습니다. have a blast는 '아주 신나게 놀다'라는 친근한 말입니다. 장소로 움직인 것은 went to, 머문 것은 stayed at, 함께한 사람은 with로 붙여 배경을 한 문장에 담으세요.
+x We ended up to order pizza. | We ended up ordering pizza. | end up 뒤에는 -ing가 옵니다.
+
+@x-opic-u2-l3
+# 장면은 진행형, 사건은 과거형
+We were driving(배경, 길게) when the car broke down(사건, 갑자기)처럼 두 시제를 나누어 씁니다. 배경에 쓰는 were/was를 빠뜨리지 마세요. suddenly, all of a sudden, that's when ~은 사건이 시작된다는 신호입니다.
+# 문제와 해결을 분명히
+문제는 but으로 시작해 무엇이 잘못됐는지 구체적으로 말합니다. 여권을 두고 왔다처럼 듣는 사람이 '어떡해!'라고 할 만한 일이면 좋습니다. 이미 그 전에 일어난 일은 had + p.p.로 말합니다. 해결은 So I ~, Luckily, ~로 잇고 마지막에 지금 돌아본 느낌을 한 문장 더하세요.
+x I realized I forget my wallet. | I realized I'd forgotten my wallet. | 깨달은 때보다 먼저 일어난 일은 had + p.p.입니다.
+
+@x-opic-u2-l4
+# 예전과 지금을 번갈아 말하기
+Back then(그때는)과 These days(요즘은)를 문장 앞에 두고, 앞에는 과거형이나 used to, 뒤에는 현재형을 씁니다. used to 뒤에는 동사원형이 옵니다. 부정은 didn't use to로 d가 사라집니다. '없었는데 생겼다'는 There didn't use to be ~로 말할 수 있습니다.
+# 변화를 말하는 문장
+become이나 get + 비교급이 변화를 나타냅니다. 이미 바뀌어 지금 그런 상태면 It has become much ~처럼 현재완료를 씁니다. 비교급 앞에는 very 대신 much나 a lot을 넣으세요. The biggest difference is that ~ 뒤에는 온전한 문장을 말합니다.
+x It has become very cheaper. | It has become much cheaper. | 비교급은 much로 강조합니다.
+
+@x-opic-u3-l1
+# 정중한 질문은 순서가 바뀐다
+Could you tell me나 I was wondering 뒤에서는 의문문 순서를 쓰지 않습니다. What time does it open?이 I was wondering what time it opens가 됩니다. do/does가 사라지고 주어 + 동사가 되는 것입니다. 예/아니요를 묻는 말은 if로 잇습니다.
+# 상대가 있는 것처럼 말하기
+첫 문장은 Hi, I'm calling to ask about ~으로 용건을 밝힙니다. 질문 사이에는 I see, That sounds great 같은 짧은 반응을 넣고 Also나 One more thing으로 다음 질문을 엽니다. 마지막에는 That's all I needed. Thanks for your help처럼 끝났다는 신호를 주세요.
+x I was wondering what time do you open. | I was wondering what time you open. | 간접의문문은 주어 + 동사 순서입니다.
+
+@x-opic-u3-l2
+# 나쁜 소식을 부드럽게 꺼내기
+I'm so sorry, but ~이나 I'm afraid ~로 시작하고 이유는 한 문장만 말합니다. something came up은 자세히 말하지 않아도 되는 '일이 생겼다'입니다. I can't make it은 약속에 '못 간다'라는 뜻으로 make 뒤에 it만 붙입니다.
+# 대안을 여는 네 가지 틀
+How about + -ing ~?, Why don't we + 동사원형 ~?, Would it be possible to + 동사 ~?, Another option would be to + 동사 ~로 바꿔 가며 말하세요. 뒤에 오는 동사 모양이 틀마다 다릅니다. 두 가지를 내놓은 뒤에는 어느 쪽이 좋은지 물어서 상대에게 선택을 넘깁니다.
+x Why don't we meeting on Friday? | Why don't we meet on Friday? | why don't we 뒤에는 동사원형입니다.
+
+@x-opic-u3-l3
+# 있었던 일을 순서대로
+Something similar happened to me last year로 시작해 언제, 무엇을 샀거나 예약했는지 말하고, 문제를 밝힙니다. It turned out to be ~는 '알고 보니 ~였다'로 뜻밖의 사실을 말할 때 쓰며, turned out that + 문장도 됩니다. happen은 수동태로 쓰지 않습니다.
+# 해결과 배운 점
+give는 사람을 바로 뒤에 두고 give me a refund라고 합니다. to를 넣으려면 give a refund to me처럼 순서를 바꿔야 합니다. It took + 기간 + to ~로 얼마나 걸렸는지, Since then, I always ~로 그 뒤의 습관을 말하면 이야기가 깔끔하게 끝납니다.
+x Something similar was happened to me. | Something similar happened to me. | happen은 수동태로 쓰지 않습니다.
+
+@x-opic-u3-l4
+# 한 상황의 세 가지 과제
+첫째는 질문하기, 둘째는 문제를 설명하고 대안 내기, 셋째는 내 경험 말하기입니다. 과제가 바뀌면 시제도 바뀝니다. 질문은 현재나 could, 문제 설명은 방금 일어난 일, 경험은 과거시제로 말하세요. 앞 문제에서 말한 내용과 이어지게 하면 더 자연스럽습니다.
+# 빠뜨리기 쉬운 것
+질문은 세 개 이상, 대안은 두 개 이상 내야 합니다. 손가락으로 세면서 말하면 놓치지 않습니다. if 뒤에서는 can I가 아니라 I can의 순서를 지키고, 끝에는 감사 인사를 붙입니다. 단어가 생각나지 않으면 the thing you use for ~처럼 쉬운 말로 돌려 설명하세요.
+x I'd like to know can I pay by card. | I'd like to know if I can pay by card. | if를 넣고 주어를 앞에 둡니다.
+
+@x-opic-u4-l1
+# 모를 때도 이어 가는 네 문장
+생각할 시간 벌기 → 내 주변 이야기 → 구체적인 예 하나 → 마무리입니다. 재활용이라면 I'm not an expert, but in my building we separate paper and plastic every Tuesday처럼 아는 것 하나로 시작하면 됩니다. 정확한 지식이 아니라 말하는 힘을 보여 주는 자리입니다.
+# 주제를 넓히는 표현
+It depends on ~은 '~에 따라 다르다'로 거의 모든 질문에 쓸 수 있고 뒤에 두 경우를 나누어 설명하면 됩니다. Most people around me ~, My parents usually ~, When I was younger, ~로 시선을 옮겨 보세요. 단어를 모르면 a kind of ~나 something you use to ~로 풀어 말합니다.
+x It's depend on the person. | It depends on the person. | depend는 동사라 is를 쓰지 않습니다.
+
+@x-opic-u4-l2
+# 의견에 살을 붙이는 법
+From what I've seen은 '내가 본 바로는'으로 단정하지 않으면서 의견을 엽니다. The main reason is that 뒤에는 문장이 오고, because를 겹쳐 쓰지 않습니다. 예는 나와 가족의 경험이면 충분합니다. outweigh는 '~보다 크다'로 장점과 단점을 견줄 때 씁니다.
+# 최근의 변화를 말하는 시제
+몇 년 전부터 지금까지 이어지는 흐름은 have been + -ing로 말합니다. more and more people have been ~처럼요. for 뒤에는 기간을 붙입니다. 반대쪽을 소개할 때는 on the other hand로 전치사가 on이고, 한 문장 뒤에는 다시 내 의견으로 돌아와 overall로 정리하세요.
+x The reason is because it's cheap. | The reason is that it's cheap. | reason과 because를 겹쳐 쓰지 않습니다.
+
+@x-opic-u4-l3
+# 앞말 전체에 느낌 붙이기
+쉼표 + which는 바로 앞 단어가 아니라 앞 문장 전체를 받을 수 있습니다. It rained all day, which ruined our plan처럼 결과나 느낌을 이어 말해 보세요. 이때 that은 쓸 수 없습니다. 문장을 새로 시작하지 않아도 되어 말이 끊기지 않습니다.
+# 반전과 결론을 잇는 말
+even though는 '~인데도'로 뒤에 문장이 오고, 뒤쪽 문장에 but을 다시 쓰지 않습니다. that's why는 앞이 원인, 뒤가 결과입니다. that's because는 방향이 반대입니다. What surprised me the most was ~는 가장 중요한 것을 뒤에 두어 강조하는 틀이라 이야기의 절정에 어울립니다.
+x Even though I was tired, but I went. | Even though I was tired, I went. | even though와 but을 함께 쓰지 않습니다.
+
+@x-opic-u4-l4
+# 질문마다 먼저 정할 것은 시제
+묘사와 루틴은 현재, 경험은 과거, 비교는 과거와 현재를 번갈아, 의견은 현재입니다. 질문을 듣고 '어떤 시제로 말할까'부터 정하면 실수가 크게 줄어듭니다. 묘사는 전체에서 부분으로, 경험은 배경에서 사건으로, 의견은 결론에서 이유로 나아갑니다.
+# 스스로 듣고 고치기
+녹음을 들을 때 세 가지만 확인하세요. 첫 문장이 질문에 바로 답했는지, 구체적인 예가 하나 이상 있는지, he/she의 -s와 과거형이 지켜졌는지입니다. 한 번에 하나씩만 고쳐 다시 말하면 부담이 적습니다. 내용이 진짜일 필요는 없지만 진짜일수록 막히지 않습니다.
+x Last summer I go to Jeju and I am happy. | Last summer I went to Jeju and I was happy. | 경험을 말할 때는 끝까지 과거형입니다.
+
+@x-ielts-u1-l1
+# 숫자와 철자를 받아 적는 요령
+thirteen은 뒤 [틴]을 길고 세게, thirty는 앞을 세게 말합니다. fifteen과 fifty도 같습니다. double은 같은 글자나 숫자가 두 번이라는 뜻입니다. E는 [이], I는 [아이], A는 [에이]이고 G는 [쥐], J는 [제이]입니다. 한국어의 '이'와 '에이'에 끌리지 않도록 소리 내어 연습하세요.
+# 조건과 문맥 확인하기
+NO MORE THAN TWO WORDS라면 관사까지 세어 두 단어를 넘지 않아야 합니다. 꼭 필요한 말만 남기세요. 빈칸 앞에 £나 Date가 있으면 어떤 답이 올지 알 수 있습니다. Oh, wait, Sorry, I mean이 들리면 앞에 적은 답을 바로 지우고 새 정보를 적습니다.
+x fourteen을 40으로 적음 | fourteen = 14 | -teen은 뒤를 길게, -ty는 앞을 세게 말합니다.
+
+@x-ielts-u1-l2
+# 길을 따라가는 표현
+go past(지나가다), go through(통과하다), turn left at(~에서 왼쪽으로), take the second turning(두 번째 길로 들어가다), follow the path(길을 따라가다)로 움직임을 듣습니다. on your left는 걷는 사람의 왼쪽이라, 방향을 바꾸면 지도에서의 왼쪽과 달라집니다. 연필로 직접 따라가세요.
+# 자리를 짚는 표현
+opposite(맞은편), beside와 next to(바로 옆), between(사이), in the corner(구석), at the far end(가장 먼 끝)를 구별합니다. 방위는 위가 north, 오른쪽이 east입니다. used to be ~는 예전 위치이니, now나 has moved to가 나오면 바뀐 자리를 고르세요.
+x opposite of the station | opposite the station | 위치를 말하는 opposite 뒤에는 of가 없습니다.
+
+@x-ielts-u1-l3
+# 누구의 의견인지 표시하기
+문제에 사람 이름이 있으면 그 사람의 말만 답이 됩니다. 한 사람이 좋다고 해도 상대가 동의하지 않으면 최종 결정이 아닙니다. That was my first idea, but ~처럼 과거로 말하면 이미 버린 생각입니다. 마지막에 두 사람이 함께 받아들인 것을 고르세요.
+# 부드러운 반대 알아듣기
+영국식 대화에서는 No라고 하지 않고 반대합니다. I suppose so는 힘없는 동의, It's not bad, but ~은 불만, I'm not entirely convinced는 거의 반대입니다. 장점을 먼저 말하면 뒤에 however나 the only thing is ~가 따라올 준비를 하세요. 문제는 대개 그 뒤를 묻습니다.
+x I'm not convinced about that he is right. | I'm not convinced that he is right. | that절 앞에는 전치사를 쓰지 않습니다.
+
+@x-ielts-u1-l4
+# 빈칸의 품사 예상하기
+앞에 a/an이 있으면 단수 명사, of 뒤에도 명사, to 뒤에는 동사원형일 가능성이 큽니다. 노트는 문장을 줄여 쓴 것이라 관사와 be동사가 빠지기도 합니다. 형용사가 올 자리인지 명사가 올 자리인지 미리 적어 두면 들었을 때 바로 고를 수 있습니다.
+# 예상을 뒤집는 문장
+You might expect ~, but in fact ~는 강의에서 자주 쓰는 틀입니다. 앞은 흔한 오해, 뒤가 진짜 정보입니다. lead to는 '~로 이어지다'로 앞이 원인, 뒤가 결과이고, be replaced by는 '~로 바뀌다'입니다. originally와 later가 나오면 시대 순서대로 정리하며 들으세요.
+x This lead to a decline last year. | This led to a decline last year. | lead의 과거형은 led입니다.
+
+@x-ielts-u1-l5
+# 파트마다 다른 귀
+파트 1은 숫자와 철자, 파트 2는 위치와 순서, 파트 3은 최종 의견, 파트 4는 강의의 흐름을 듣습니다. 어느 파트인지 알면 무엇을 적어야 할지 정해집니다. 고쳐 말하기와 뒤집기는 모든 파트에 나오니, but과 actually 뒤에서 집중을 놓지 마세요.
+# 답을 적을 때
+영국에서 ground floor는 1층, first floor는 2층입니다. 층을 묻는 문제에서 한국식으로 바꾸지 말고 들은 말 그대로 적습니다. 한 단어로 쓰라고 하면 관사도 뺄 수 있습니다. 단수인지 복수인지, 철자가 맞는지 마지막에 문장에 넣어 다시 읽어 보세요.
+x He is the first floor. | He is on the first floor. | 층 앞에는 on을 씁니다.
+
+@x-ielts-u2-l1
+# 중심 생각과 세부 가려내기
+문단을 읽고 '이 문단은 ~에 대해 ~라고 말한다'를 한 문장으로 만들어 보세요. 그 문장과 가장 가까운 것이 제목입니다. 예나 숫자, 이름은 중심을 받치는 세부입니다. 보기에 지문의 눈에 띄는 단어가 그대로 있으면 오히려 함정인지 확인합니다.
+# 문단의 방향 읽기
+첫 문장이 '~라고들 한다'로 시작하면 뒤에서 뒤집힐 가능성이 큽니다. Not everyone is convinced는 이제 반대 의견이 온다는 신호입니다. 제목의 명사가 spread(확산), advantages(장점), warning(경고), causes(원인) 가운데 무엇인지에 따라 문단의 태도가 드러납니다. in decline은 '줄어드는 중인'입니다.
+x Bees are in the decline. | Bees are in decline. | in decline에는 the를 쓰지 않습니다.
+
+@x-ielts-u2-l2
+# 판단하는 순서
+문제의 핵심 단어를 지문에서 찾고, 그 문장의 뜻이 문제와 같은지, 반대인지, 아니면 말이 없는지 묻습니다. 주제는 나왔지만 비교나 이유가 없다면 False가 아닙니다. '더 건강했다'라는 문제에 지문이 잠만 이야기한다면 건강에 대해서는 알 수 없는 것입니다.
+# 정도를 나타내는 말 맞추기
+지문의 some, may, often과 문제의 all, must, always가 다르면 뜻이 달라집니다. may have contributed는 가능성을 말하므로 문제도 may로 되어 있어야 일치합니다. be more cautious(더 신중하다)나 question the idea(의문을 제기하다)는 모두가 받아들인 것은 아니라는 증거입니다.
+x The passage doesn't mention it, so it's False. | The passage doesn't mention it, so it's Not Given. | 언급이 없으면 Not Given입니다.
+
+@x-ielts-u2-l3
+# 지문의 자리 찾기
+요약문의 문장을 동의어로 바꿔 지문에서 찾습니다. hardly any(거의 없는)는 almost vanished, continuous는 unbroken, a large number는 numerous와 이어집니다. 숫자, 시대, 이름처럼 바꿀 수 없는 단어가 있으면 거기부터 찾으면 빠릅니다.
+# 빈칸에 넣고 문법 확인하기
+앞에 a가 있으면 단수, 뒤에 are가 있으면 복수여야 합니다. 형용사 자리인지 명사 자리인지도 보세요. 지문의 단어를 고치지 않고 그대로 써야 하므로, 문법에 맞지 않으면 다른 단어를 고른 것입니다. 주어가 복수인데 is가 오지 않는지 마지막에 확인합니다.
+x There were hardly no records. | There were hardly any records. | hardly에 이미 부정이 있어 any를 씁니다.
+
+@x-ielts-u2-l4
+# 의미와 세기를 함께 외우기
+줄어드는 정도는 dip(살짝) < decline(꾸준히) < drop sharply < plummet(곤두박질)입니다. significant와 considerable은 '상당한'이고 slight는 '약간의'입니다. 60퍼센트가 떨어졌다면 약한 동사는 어울리지 않습니다. 숫자와 단어의 세기를 맞추는 연습을 하세요.
+# 문법까지 같은 짝
+evidence와 research는 셀 수 없어 -s를 붙이지 않고 동사도 단수로 씁니다. have an impact on, be in short supply, a rise in tourism처럼 전치사까지 묶어 외우세요. affect는 동사, effect와 impact는 주로 명사라서 자리가 다릅니다. scarce는 '드물고 모자란'으로 물이나 자원에 씁니다.
+x a significant rise of tourism | a significant rise in tourism | 무엇이 늘었는지는 in으로 말합니다.
+
+@x-ielts-u2-l5
+# 유형마다 다르게 읽기
+이유나 목적을 묻는 문제는 그 부분의 앞뒤 문장을 함께 읽어야 합니다. in order to ~로 묻는 문제는 예를 든 '목적'을 찾는 것이지 예의 내용을 묻는 것이 아닙니다. 예 바로 앞이나 뒤에 있는 일반적인 문장이 답의 근거입니다.
+# 글쓴이와 다른 사람을 나누기
+some teachers believe, researchers suggest, the writer thinks는 주인이 다릅니다. 문제가 누구의 생각을 묻는지 확인하세요. clearly, only, all이 들어간 문장은 지문도 그만큼 강하게 말하는지 봅니다. 요약문에는 문법에 맞는 한 단어를 지문 그대로 옮깁니다. 모르는 단어는 앞뒤로 짐작하고 넘어가세요.
+x The writer mentions it in order to showing an example. | The writer mentions it in order to show an example. | in order to 뒤에는 동사원형입니다.
+
+@x-ielts-u3-l1
+# 변화를 나타내는 단어
+오름은 rise, increase, grow, climb, 내림은 fall, decrease, decline, drop입니다. 유지는 remain stable이나 level off, 오르내림은 fluctuate, 꼭대기는 peak at입니다. 정도는 slightly, gradually, steadily, sharply로 말합니다. rise-rose-risen, fall-fell-fallen은 불규칙이니 꼭 외우세요.
+# 스스로 오르내리는 동사
+sales나 prices가 주어면 rise, fall, increase를 능동으로 씁니다. 누가 일부러 올린 것이 아니므로 were increased라고 하지 않습니다. 명사형으로 바꿀 때는 부사가 형용사가 됩니다. rose sharply는 a sharp rise입니다. 대상 앞에는 in, 양 앞에는 of를 씁니다. 지난 기간의 자료는 과거시제로 씁니다.
+x There was a sharply rise in prices. | There was a sharp rise in prices. | 명사 앞에는 형용사를 씁니다.
+
+@x-ielts-u3-l2
+# 개요에 담을 특징 고르기
+눈을 가늘게 뜨고 보아도 보이는 것, 곧 가장 크게 오른 것, 순서가 뒤바뀐 것, 처음부터 끝까지 가장 높은 것을 고르세요. 작은 오르내림이나 특정 연도의 숫자는 세부 문단으로 보냅니다. 특징 두 개를 while이나 whereas로 한 문장에 견주면 깔끔합니다.
+# 문제 문장 바꿔 쓰기
+shows는 illustrates나 compares로, the number of people who는 how many people로, from 2000 to 2020은 over a twenty-year period로 바꿀 수 있습니다. 단, 뜻이 달라지면 안 됩니다. the number는 단수로 취급하고, 스스로 늘어난 것은 능동태로 씁니다. 숫자를 확인하고 옮기세요.
+x The graph is illustrates sales. | The graph illustrates sales. | illustrate 앞에 is를 쓰지 않습니다.
+
+@x-ielts-u3-l3
+# 질문이 요구하는 것을 세어 보기
+discuss both views and give your opinion에는 할 일이 셋 있습니다. 첫째 견해, 둘째 견해, 내 의견입니다. 하나라도 빠지면 질문에 다 답한 것이 아닙니다. to what extent는 어느 정도로 동의하는지 분명한 입장을 원합니다. 쓰기 전에 할 일을 번호로 적으세요.
+# 입장을 밝히는 서론
+While I accept that ~, I believe ~는 반대쪽을 인정하면서 내 입장을 세우는 문장입니다. while절만으로 문장을 끝내지 않도록 하세요. mainly because ~로 이유까지 예고하면 본문의 길이 보입니다. many people은 복수이므로 think에 -s를 붙이지 않습니다. It depends로만 끝나면 입장이 흐려집니다.
+x While I accept that cars are useful. I believe we need fewer. | While I accept that cars are useful, I believe we need fewer. | while절은 쉼표로 뒷문장에 잇습니다.
+
+@x-ielts-u3-l4
+# 주제문은 너무 넓지도 좁지도 않게
+주제문은 그 문단이 증명할 주장 하나입니다. '자전거는 좋다'는 너무 넓고, '내 친구는 자전거를 탄다'는 예일 뿐입니다. '무엇이 어떤 점에서 어떠하다'까지 말하면 뒤에 설명할 것이 생깁니다. 두 가지 장점을 넣고 싶으면 문단을 나누세요.
+# 한 걸음씩 이어 가기
+This means that ~으로 뜻을 풀고, For instance, ~로 예를 들고, As a result, ~로 결과를 말합니다. 그리고 질문의 단어로 돌아와 닫습니다. 연결어가 많다고 좋은 글은 아니니 앞뒤가 정말 그 관계인지 확인하세요. 단정하는 말은 many, often, tend to로 낮추면 반박당하지 않습니다.
+x For example, Korea. | For example, many students in Korea study at night. | for example 뒤에도 온전한 문장을 씁니다.
+
+@x-ielts-u3-l5
+# Task 1과 Task 2의 경계
+Task 1은 보이는 숫자만 견주고 이유나 의견을 쓰지 않습니다. because나 I think가 나오면 지우세요. Task 2는 반대로 의견과 이유가 중심입니다. 두 글의 목적이 다르니 문장 틀도 나누어 외우는 것이 좋습니다. 판매량은 rose from ~ to ~, before falling to ~처럼 이어 말할 수 있습니다.
+# 마지막 5분에 볼 것
+a number of나 several 뒤의 명사에 -s가 있는지, 주어와 동사의 수가 맞는지, 지난 자료를 과거시제로 썼는지 봅니다. 결론은 새로운 생각을 더하지 않고 입장과 핵심 이유를 다른 말로 되풀이합니다. outweigh는 '~보다 더 크다'라서 뒤에 than이 오지 않습니다.
+x The benefits outweigh than the costs. | The benefits outweigh the costs. | outweigh 뒤에는 바로 목적어가 옵니다.
+
+@x-ielts-u4-l1
+# 짧지만 살아 있는 답
+Do you like cooking?에 Not really, to be honest. I usually order food because I get home late처럼 솔직한 답과 이유 하나면 됩니다. 거창한 단어보다 I'm not much of a ~, I can't stand ~, I'd say ~ 같은 말이 자연스럽습니다. I'm not much of a ~는 '~을 별로 좋아하거나 잘하지 않는다'입니다.
+# 기간을 말하는 시제
+지금까지 이어지는 일은 현재완료입니다. for + 기간, since + 시작한 때를 씁니다. 한국어로는 '10년째 살고 있다'라서 현재진행형을 쓰기 쉽지만 have lived나 have been living이 맞습니다. can't stand 뒤에는 명사나 -ing가 옵니다. 질문의 시제를 들으면 답의 시제도 정해집니다.
+x I can't stand to crowded buses. | I can't stand crowded buses. | can't stand 뒤에 바로 명사가 옵니다.
+
+@x-ielts-u4-l2
+# 카드의 질문을 길로 삼기
+무엇인지 → 언제, 어디서 → 어떻게 되었는지 → 왜 중요한지 순으로 메모한 단어를 하나씩 지우며 말합니다. As for the food, ~처럼 as for를 쓰면 다음 이야기로 부드럽게 넘어갑니다. 문장을 써 두면 읽게 되고, 읽으면 목소리가 굳어집니다.
+# 이야기를 넓히는 문장
+What made it special was ~는 가장 중요한 것을 강조하고, I still remember the moment when ~은 장면 하나를 확대합니다. 마지막에는 If I had the chance, I would ~로 상상해 보세요. if절에는 과거형, 뒤에는 would + 동사원형입니다. 지난 일을 말하는 동안에는 과거시제를 지킵니다.
+x If I would have the chance, I'd go again. | If I had the chance, I'd go again. | if절에는 would를 쓰지 않습니다.
+
+@x-ielts-u4-l3
+# 개인 이야기를 사회 이야기로
+'저는 여행을 좋아해서요'를 '항공료가 싸져서 많은 사람이 여행할 수 있게 되었습니다'로 넓히는 연습을 하세요. 주어를 people, young adults, governments로 바꾸면 시야가 넓어집니다. generally speaking, tend to로 일반적인 경향을 말하고 예 하나로 구체화합니다.
+# 비교와 예측의 문법
+compared with the past에서 the를 빠뜨리지 마세요. 셀 수 있는 hours에는 fewer, 셀 수 없는 time에는 less를 씁니다. It is likely that + 주어 + will ~과 주어 + is likely to ~는 같은 뜻입니다. This could lead to ~로 앞으로의 영향을 덧붙이면 답이 깊어집니다.
+x People have less friends now. | People have fewer friends now. | 셀 수 있는 명사에는 fewer를 씁니다.
+
+@x-ielts-u4-l4
+# 강세가 뜻을 바꾼다
+같은 문장도 어디를 세게 말하느냐에 따라 전하는 것이 달라집니다. 대조할 때는 견주는 두 단어를 세게 말합니다. 단어 안에서도 꼬리가 바뀌면 강세가 옮겨 갑니다. -graphy로 끝나면 그 앞 음절, -graphic으로 끝나면 바로 graph에 힘이 옵니다.
+# 이어지고 약해지는 소리
+been, for, to, of 같은 기능어는 짧고 약하게 지나갑니다. thinking about it은 앞 단어의 끝소리가 뒤의 모음에 붙어 [띵킨어바우릿]처럼 이어집니다. 쉬는 자리는 쉼표와 절의 경계입니다. 한 덩어리를 숨 한 번에 말하고, 덩어리의 마지막 중요한 단어에서 높낮이를 움직이세요.
+x I WENT TO THE MARKET. (모든 단어를 세게) | I WENT to the MARKet. | 뜻이 있는 단어만 세게 말합니다.
+
+@x-ielts-u4-l5
+# 파트마다 길이와 말투를 바꾸기
+파트 1은 두세 문장으로 가볍게, 파트 2는 이야기를 길게, 파트 3은 이유와 예를 들어 생각을 펼칩니다. 같은 길이로 답하면 파트 1은 지루하고 파트 3은 모자랍니다. 질문이 '당신'에 대한 것인지 '사람들'에 대한 것인지 듣고 주어를 정하세요.
+# 막혔을 때의 안전한 말
+질문을 못 들었으면 다시 말해 달라고 해도 됩니다. 단어 하나를 모르면 What do you mean by ~?라고 물으세요. '아주 좋아한다'는 very like가 아니라 부사 really나 a lot을 씁니다. very는 형용사와 부사 앞에만 옵니다. 틀린 곳은 한 번 고치고 바로 이어 가는 것이 좋습니다.
+x I very enjoy it. | I really enjoy it. | 동사는 very로 꾸미지 않습니다.
+
+@x-daily-u1-l1
+# 체크인에서 오가는 말
+직원은 여권 → 부칠 짐 → 좌석 순으로 묻습니다. Did you pack your bags yourself?는 '짐을 직접 싸셨나요?'라는 보안 질문이니 Yes, I did라고 답하면 됩니다. to check은 '부칠'이라는 뜻으로 a bag 뒤에 붙습니다. 창가는 window, 통로는 aisle로 s가 소리 나지 않습니다.
+# 입국 심사와 짐 찾기
+purpose of your visit은 방문 목적입니다. 관광이면 on vacation이나 for sightseeing, 일이면 on business, 가족을 만나면 to visit my family라고 합니다. 기간은 for five days처럼 for를 붙입니다. 짐이 나오지 않으면 baggage claim의 직원에게 가서 짐표를 보여 주세요.
+x I'm here for vacation in five days. (5일 동안) | I'm here on vacation for five days. | 머무는 기간은 for로 말합니다.
+
+@x-daily-u1-l2
+# 체크인할 때
+under 뒤에는 성만 말해도 되고 under the name of ~라고 해도 됩니다. 직원이 Could you spell that?이라고 하면 한 글자씩 불러 주세요. checkout은 나가는 시간입니다. 더 있고 싶으면 late checkout, 짐만 맡기고 싶으면 leave my bags here라고 합니다.
+# 고장과 부탁
+물건 이름 + isn't working이 기본이고, 물이 안 나오면 There's no hot water라고 할 수 있습니다. 사람을 보내 달라는 말은 send someone up입니다. someone은 send와 up 사이에 넣습니다. 수건이나 이불을 더 달라고 할 때는 extra를 앞에 붙이고 Could I get ~?으로 시작하면 정중합니다.
+x The TV is not work. | The TV isn't working. | 고장은 isn't working으로 말합니다.
+
+@x-daily-u1-l3
+# 길 묻는 문장의 순서
+How do I get to + 장소?가 가장 자연스럽습니다. how can I go to there는 to와 there가 겹쳐 틀립니다. there, here, home 앞에는 to를 쓰지 않습니다. 걸어갈 수 있는지는 Is it within walking distance? 또는 Can I walk there?로 물어보세요.
+# 안내를 그림으로 바꾸기
+block은 길과 길 사이의 한 구역이고, at the light는 '신호등에서'입니다. on your right는 내 오른쪽, across from은 길 건너 맞은편입니다. 장소의 이름보다 마지막에 나오는 옆 건물이 도움이 되니 끝까지 들으세요. You can't miss it은 놓칠 수 없을 만큼 눈에 잘 띈다는 뜻입니다.
+x How can I go to home? | How can I get home? | home 앞에는 to를 쓰지 않습니다.
+
+@x-daily-u1-l4
+# 표를 살 때
+Two tickets to Boston, please처럼 장수 → 목적지 순으로 말합니다. 갔다가 돌아오는 표인지 편도인지 꼭 덧붙이세요. 기차가 서는지는 Does this train stop at ~?으로 확인합니다. platform은 승강장이고, 방송에서 now나 not이 들리면 번호가 바뀐 것입니다.
+# 택시와 버스에서
+택시처럼 몸을 굽혀 들어가는 차에는 get in, 서서 걸을 수 있는 버스와 기차에는 get on을 씁니다. 내릴 때는 각각 get out of와 get off입니다. Where do I get off for ~?는 '~에 가려면 어디서 내려요?'입니다. Keep the change는 '잔돈은 가지세요'라는 팁 표현입니다.
+x I got on a taxi. | I got in a taxi. | 택시에는 get in을 씁니다.
+
+@x-daily-u2-l1
+# 한 문장에 다 담기
+크기 + 온도 + 음료 순서로 a small hot latte, a large iced tea처럼 말하면 직원이 다시 묻지 않습니다. 양을 줄이거나 빼 달라면 less ice, no sugar, 더 넣어 달라면 an extra shot을 씁니다. 커피는 원래 셀 수 없지만 주문할 때는 한 잔의 뜻으로 a coffee라고 합니다.
+# 들릴 말을 미리 알기
+For here or to go?는 빠르게 [포히얼투고]처럼 붙어 들립니다. 답은 For here나 To go만 해도 됩니다. Anything else?에 다 골랐으면 That's all이라고 하세요. Give me ~는 명령처럼 들리고 ice coffee는 iced로 -d를 붙여야 합니다. 주문을 마치면 thanks나 please를 더하세요.
+x I want ice americano. | Can I get an iced americano? | '차가운'은 iced입니다.
+
+@x-daily-u2-l2
+# 자리에 앉기 전과 후
+일행 수는 for two, for four로 말합니다. 메뉴를 더 보고 싶으면 a few more minutes를 부탁하세요. 주문은 I'll have ~가 가장 흔하고, 더 공손하게는 I'd like ~입니다. I want는 어린아이처럼 들릴 수 있습니다. 같은 것을 시킬 때는 I'll have the same입니다.
+# 함께 나오는 것과 못 먹는 것
+What comes with it?은 '곁들여 뭐가 나와요?'입니다. 직원이 fries or salad처럼 고르라고 하면 하나를 말합니다. 알레르기는 be allergic to + 음식으로, to 뒤에 명사가 옵니다. 고기의 굽기는 How would you like your steak?로 묻습니다. 여기서 how는 '어떻게 익힐까요'입니다.
+x I'm allergy to nuts. | I'm allergic to nuts. | be 뒤에는 형용사 allergic을 씁니다.
+
+@x-daily-u2-l3
+# 문제를 사실로 말하기
+You made a mistake보다 This isn't what I ordered처럼 음식을 주어로 하면 상대를 탓하지 않게 됩니다. I'm afraid는 무섭다는 뜻이 아니라 '죄송하지만, 안타깝게도'입니다. 앞에 붙이면 뒤의 나쁜 소식이 부드러워집니다. 이어서 Could you ~?로 원하는 해결책을 분명히 말하세요.
+# 기다린 시간 말하기
+조금 전부터 지금까지 기다리고 있으면 have been + -ing를 씁니다. for forty minutes처럼 기간을 붙입니다. 아직 안 나왔으면 Could you check on our order?라고 물으세요. under-는 '덜', over-는 '너무'라서 undercooked와 overcooked가 반대말이 됩니다. heat up은 '데우다'입니다.
+x I'm waiting since six. | I've been waiting since six. | 지금까지 이어진 일은 have been + -ing입니다.
+
+@x-daily-u2-l4
+# 누가 낼지 말하기
+It's on me와 Dinner's on me의 on은 '내가 낼게'라는 뜻입니다. 각자 내자고 할 때는 split을 쓰며, 똑같이 나누면 split it evenly라고 합니다. '더치페이'는 영어로 잘 통하지 않으니 split the bill이나 pay separately라고 하세요. 고맙다면 I'll get the next one이라고 답할 수 있습니다.
+# 계산서 읽기
+subtotal은 세금 전 금액, tax는 세금, total은 합계입니다. gratuity나 service charge가 있으면 팁이 포함된 것입니다. 틀린 곳이 있으면 We were charged for ~라고 합니다. be charged for는 '~ 값이 청구되다'입니다. 화내기보다 I think there's a mistake로 시작하면 대부분 바로 고쳐 줍니다.
+x Let's do Dutch pay. | Let's split the bill. | '더치페이'는 한국식 표현입니다.
+
+@x-daily-u3-l1
+# 전화 첫 문장의 틀
+Hello, this is + 이름 → 용건 순입니다. 사람을 바꿔 달라면 May I speak to ~?, 친한 사이면 Is Minji there?라고 합니다. 본인이면 Speaking 또는 This is she/he라고 답합니다. 상대가 누군지 물을 때는 Who's calling?을 쓰며 Who are you?는 따지는 말처럼 들립니다.
+# 기다림과 메시지
+Hold on은 '잠깐만 기다리세요'이고 hang up은 '전화를 끊다'라 정반대입니다. 상대가 없으면 Can I take a message?는 받는 쪽, Can I leave a message?는 거는 쪽의 말입니다. take와 leave의 방향을 기억하세요. 다시 전화해 달라면 Could you ask her to call me back?이라고 합니다.
+x I'm Minji speaking. | This is Minji speaking. | 전화에서는 this is로 이름을 말합니다.
+
+@x-daily-u3-l2
+# 약속의 종류에 맞는 명사
+make an appointment는 병원이나 미용실, make a reservation은 식당이나 호텔, have plans는 친구와의 약속입니다. promise는 '꼭 하겠다는 다짐'이라 약속 시간에는 쓰지 않습니다. book은 둘 다에 쓸 수 있는 편한 동사입니다. 취소는 cancel, 옮기기는 move나 reschedule입니다.
+# 시간을 맞추는 대화
+Would + 시간 + work for you?는 '~ 괜찮으세요?'입니다. work가 '시간이 맞다'라는 뜻입니다. opening은 비어 있는 시간입니다. 상대가 두 시간을 말하면 안 되는 이유를 하나 듣고 남은 쪽을 고르면 됩니다. noon은 낮 12시이고, until noon은 '낮 12시까지 계속'입니다.
+x I have a promise with my friend tonight. | I have plans with my friend tonight. | 만날 약속은 plans입니다.
+
+@x-daily-u3-l3
+# 원인에 맞는 말 고르기
+소리가 끊기면 You're breaking up, 너무 작으면 Could you speak up?, 너무 빠르면 speak more slowly, 한 단어를 놓쳤으면 I didn't catch ~입니다. 문제를 정확히 말하면 상대도 알맞게 도와줍니다. 여기서 break up은 '헤어지다'가 아니라 '소리가 끊기다'입니다.
+# 들은 것을 확인하기
+Let me read that back to you는 받아 적은 것을 다시 읽어 확인하겠다는 말입니다. 이메일의 @는 at, 점은 dot, 밑줄은 underscore, 하이픈은 dash라고 읽습니다. So that's ~?로 되짚고 상대가 고치면 끝까지 다시 확인하세요. 공손하게 부탁할 때는 could you 뒤에 동사원형입니다.
+x Please say slowly. | Could you speak more slowly? | say 뒤에는 말의 내용이 와야 합니다.
+
+@x-daily-u3-l4
+# 메시지의 네 칸
+Hi, this is ~ calling for ~(누가, 누구에게) → I'm calling about ~(왜) → Could you call me back?(부탁) → You can reach me at ~(번호)입니다. reach는 '연락이 닿다'이고 번호 앞에 at을 씁니다. Again, that's ~로 번호를 한 번 더 말하세요. 듣는 사람이 받아 적을 시간을 주는 것입니다.
+# 헷갈리는 to
+look forward to의 to는 전치사라서 뒤에 명사나 -ing가 옵니다. to 다음에 동사원형을 쓰는 버릇 때문에 많이 틀립니다. 예약 확인 메시지에서는 언제까지 전화하라는지를 by나 before 뒤에서 들으세요. call back은 다시 거는 것이고 return a call도 같은 뜻입니다.
+x You can reach me by 555-0142. | You can reach me at 555-0142. | 전화번호 앞에는 at을 씁니다.
+
+@x-daily-u4-l1
+# 증상을 말하는 세 가지 틀
+I have a + 증상(a cough), My + 부위 + hurts(My knee hurts), I feel + 형용사(I feel dizzy)입니다. dizzy, sick, weak는 형용사라서 have와 쓰지 않습니다. 콧물이 나면 runny, 코가 막히면 stuffy를 nose 앞에 붙입니다. throw up은 '토하다'이고 과거형은 threw up입니다.
+# 언제부터, 언제 아픈지
+지금까지 이어진 증상은 have had로 말합니다. since 뒤에는 시작한 때, for 뒤에는 기간입니다. 어떤 때 심해지는지는 It hurts when I ~, It gets worse when ~으로 설명하세요. My back is killing me는 진짜 죽는다는 말이 아니라 '허리가 아파 죽겠다'는 과장입니다.
+x I have a dizzy. | I feel dizzy. | dizzy는 형용사라 feel과 씁니다.
+
+@x-daily-u4-l2
+# 질문에 바로 답하기
+How long ~?에는 For three days나 Since Monday, 약을 먹는지에는 Just vitamins처럼 짧게 답하면 됩니다. on a scale of one to ten은 1이 거의 안 아픔, 10이 가장 아픔이라는 뜻입니다. 숫자 앞에 about을 붙이면 '7 정도요'가 됩니다. 알레르기는 allergic to로 말합니다.
+# 지시와 약 설명 듣기
+roll up(걷어 올리다), lie down(눕다), breathe in/out(들이쉬다/내쉬다)은 몸과 함께 익히세요. antibiotic(항생제)은 증상이 좋아져도 끝까지 먹으라는 말이 자주 따라옵니다. even if you feel better가 그 신호입니다. 약은 eat이 아니라 take이고 과거형은 took입니다.
+x Please lay down. (환자에게) | Please lie down. | '눕다'는 lie, lay는 '눕히다'입니다.
+
+@x-daily-u4-l3
+# 약국에서 묻는 말
+Do you have anything for ~?의 for 뒤에는 증상을 넣습니다. a headache, a cough, an upset stomach처럼요. fill a prescription은 처방전대로 약을 '조제받다'입니다. 부작용은 side effects로 보통 복수입니다. 졸리는지 걱정되면 Will it make me sleepy?라고 물어보세요.
+# 라벨의 숫자 읽기
+two tablets every six hours는 '6시간마다 두 알'입니다. 먹은 시각에 여섯 시간을 더하면 다음 시각이 나옵니다. do not take more than ~은 하루 최대량입니다. drowsiness는 졸음이라 이 말이 있으면 기계나 차를 다루지 말라는 뜻입니다. twice a day는 하루 두 번, with food는 식사와 함께입니다.
+x Take the medicine for every six hours. | Take the medicine every six hours. | '~마다'는 every만 씁니다.
+
+@x-daily-u4-l4
+# 신고 전화의 순서
+위치 → 무슨 일 → 다친 사람의 상태 순으로 말합니다. There's been an accident는 방금 사고가 났다는 뜻이고, at the corner of A and B는 두 길이 만나는 모퉁이입니다. 의식이 있으면 He's awake, 없으면 He's unconscious, 숨을 못 쉬면 He's not breathing이라고 하세요.
+# 도난과 지시 듣기
+물건은 훔쳐지는 것이므로 was stolen이라는 수동태를 씁니다. steal-stole-stolen입니다. 잃어버렸으면 I lost my ~입니다. 상담원이 Don't move him, Stay on the line(끊지 마세요), Help is on the way(구조대가 가는 중입니다)라고 하면 그대로 따르세요. 영어가 막히면 한국어를 하는 사람이 있는지 물어도 됩니다.
+x I was stolen my bag. | My bag was stolen. | 도둑맞은 물건이 주어입니다.
+
+@x-daily-u5-l1
+# 옷이 맞는지 말하기
+fit은 크기, suit는 어울림입니다. It doesn't fit과 It doesn't suit me는 전혀 다른 이유입니다. 크기 문제는 too tight(꽉 끼는), too loose(헐렁한), too long으로 말하고 around the shoulders처럼 부위를 붙입니다. 다른 크기는 in a larger size, 다른 색은 in blue처럼 in으로 묻습니다.
+# 입어 보고 사기까지
+try on의 this나 it은 가운데에 넣어 try this on이라고 합니다. 탈의실은 fitting room입니다. 사기로 했으면 I'll take it, 안 살 때는 I'll think about it이라고 하면 부드럽습니다. on sale은 할인 중, for sale은 판매 중이라는 뜻이라 전치사 하나로 달라집니다.
+x This color fits you well. (어울린다) | This color suits you well. | 어울리는 것은 suit입니다.
+
+@x-daily-u5-l2
+# 물건은 return, 돈은 refund
+손님이 하는 일은 물건을 return하는 것이고, 가게가 돈을 refund해 줍니다. 그래서 내가 셔츠를 refund한다고 하면 어색합니다. get a refund(환불받다), exchange A for B(A를 B로 바꾸다)의 for에 주의하세요. store credit은 그 가게에서 쓸 수 있는 금액입니다.
+# 이유와 조건
+고장은 It stopped working처럼 stop + -ing로, 마음이 바뀐 것은 I changed my mind로 말합니다. 영수증이 없으면 가게가 다른 방법을 내놓을 수 있습니다. I can't give you ~, but I can ~에서 but 뒤가 실제로 받을 수 있는 것입니다. receipt의 p는 소리 나지 않습니다.
+x Can I exchange this to a bigger one? | Can I exchange this for a bigger one? | exchange는 for와 짝입니다.
+
+@x-daily-u5-l3
+# 첫 메시지에 세 가지
+주문 번호(My order number is ~) → 문제(One item is missing) → 원하는 것(Could you send a replacement?)입니다. missing은 '빠져 있는', damaged는 '파손된', wrong item은 '다른 물건'입니다. replacement는 새로 보내 주는 물건이고 refund는 돈입니다.
+# 아직 안 왔을 때의 시제
+기다리는 중이면 hasn't arrived yet처럼 현재완료 부정에 yet을 붙입니다. has 뒤에는 과거분사가 와야 합니다. '배송 완료라고 뜨는데 못 받았어요'는 It says ~, but I haven't ~로 말하세요. 답장에서 either ~ or ~가 보이면 둘 중 하나를 골라 회신하라는 뜻입니다.
+x My package didn't come yet. | My package hasn't come yet. | yet에는 현재완료가 잘 어울립니다.
+
+@x-daily-u5-l4
+# 부탁의 크기와 말의 길이
+펜을 빌릴 때는 Can I ~?, 사진을 부탁할 때는 Could you ~?, 오래 걸리는 일은 I was wondering if you could ~가 어울립니다. do me a favor는 '부탁 하나 들어주다'이고 favor 앞에 a를 붙입니다. 모르는 사람에게는 Excuse me로 먼저 주의를 끄세요.
+# mind 뒤의 -ing와 대답
+Would you mind 다음에는 동사의 -ing가 옵니다. '~하는 것을 꺼리시나요?'라고 묻는 셈이라, 괜찮으면 부정으로 답합니다. Not at all이나 Of course not입니다. 도와줄 때는 Do you need a hand with that?이라고 묻습니다. appreciate 뒤에는 고마운 일을 바로 말합니다. I really appreciate your help처럼요.
+x I appreciate you for your help. | I appreciate your help. | appreciate 뒤에는 고마운 '일'이 옵니다.
+
+@x-daily-u6-l1
+# 말을 거는 세 가지 방법
+날씨나 장소에 대한 말, 상대에 대한 가벼운 칭찬, 공통으로 아는 사람 이야기가 안전합니다. How do you know Emily?는 파티에서 아주 좋은 시작입니다. 직업은 What is your job?보다 부드러운 표현으로 묻습니다. do를 두 번 쓰는 그 문장을 통째로 외워 두세요.
+# 부가 의문문 만들기
+앞 문장이 긍정이면 뒤는 부정, 앞이 부정이면 뒤는 긍정입니다. be동사면 isn't it?, 일반동사면 don't you?, 과거면 didn't it?으로 앞 동사에 맞춥니다. 끝을 내리면 동의를 구하는 말, 올리면 진짜 질문입니다. 말을 걸 때는 끝을 내려 '그렇죠?' 하는 느낌을 주세요.
+x You like coffee, isn't it? | You like coffee, don't you? | 앞 동사 like에 맞춰 don't를 씁니다.
+
+@x-daily-u6-l2
+# 반응 하나, 질문 하나
+That sounds fun!, That must have been hard처럼 반응하고 How was it?, What was the best part?로 묻습니다. sound 뒤에는 형용사, sound like 뒤에는 명사가 옵니다. 되묻는 질문은 상대의 시제와 동사에 맞추세요. went였으면 did, 've been이었으면 have를 씁니다.
+# 나도, 나도 아니야
+긍정에 맞장구칠 때는 Me too, 부정에 맞장구칠 때는 다른 말을 씁니다. 상대가 I've never ~나 I don't ~라고 했다면 부정 쪽입니다. 질문은 what이나 how로 열면 길게 답할 수 있습니다. What do you like most about ~?의 about 뒤에 도시나 일, 음식을 바꿔 넣어 보세요.
+x That sounds like fun and like interesting. | That sounds fun and interesting. | 형용사 앞에는 like를 쓰지 않습니다.
+
+@x-daily-u6-l3
+# 칭찬을 받고 이어 가기
+Thank you 다음에 언제 샀는지, 어떻게 연습했는지 한 문장을 더하면 대화가 이어집니다. 겸손하게 말하고 싶으면 Thanks, I'm still learning 정도가 알맞습니다. 칭찬할 때는 I love your ~, You did a great job on ~처럼 구체적으로 말하세요.
+# 초대와 거절
+Would you like to + 동사 ~?로 초대하고 I'd love to로 받습니다. I'd love to, but ~은 '정말 그러고 싶은데'라는 거절입니다. I'd love to 뒤의 동사는 생략할 수 있지만 to는 남깁니다. rain check는 비로 취소된 경기의 표에서 나온 말로, 지금은 안 되지만 다음에 하자는 뜻입니다.
+x I'd love, but I can't. | I'd love to, but I can't. | to를 남겨야 '그러고 싶다'가 됩니다.
+
+@x-daily-u6-l4
+# 끝내는 신호를 부드럽게
+Well이나 Anyway로 방향을 바꾸고 I should get going이라고 합니다. should는 '아쉽지만 가야겠어요'라는 느낌을 줍니다. 전화에서는 상대를 배려하는 척 I'll let you go라고도 합니다. '당신을 놓아줄게요'이지만 실제로는 이제 끊자는 뜻입니다.
+# 만남과 헤어짐의 시제
+처음 만났을 때는 앞으로 만나게 되어 반갑다는 to meet, 헤어질 때는 지금까지 만나서 반가웠다는 -ing를 씁니다. keep in touch는 '연락하고 지내다', Say hi to ~ for me는 '~에게 안부 전해 줘'입니다. Take care는 See you보다 따뜻하고, 언제 다시 볼지 모를 때도 쓸 수 있습니다.
+x Say hi Mina for me. | Say hi to Mina for me. | 안부를 받을 사람 앞에 to를 씁니다.
+
+@x-work-u1-l1
+# 첫 줄과 끝 줄 짝 맞추기
+Dear Ms. Green,으로 시작했으면 Sincerely나 Best regards로, Hi Laura,로 시작했으면 Best나 Thanks로 끝내는 것이 어울립니다. Ms.는 결혼 여부와 상관없이 쓰고, Mr./Ms. 뒤에는 이름이 아니라 성을 씁니다. Hello Mr. 민수처럼 이름을 붙이지 않도록 하세요.
+# 제목과 첫 문장
+제목은 읽지 않고도 내용을 알 수 있게 '무엇이 어떻게 됐는지'까지 씁니다. Hello나 Question만으로는 부족합니다. 첫 문장의 I'm writing to 뒤에는 동사원형이 와서 ask about, confirm, let you know로 이어집니다. let me know는 let + 사람 + 동사원형이라 to가 없습니다.
+x Dear Ms. Laura, | Dear Ms. Green, | Ms. 뒤에는 성을 씁니다.
+
+@x-work-u1-l2
+# 기한을 나타내는 말
+by Wednesday는 수요일까지 '끝내서' 보내라는 뜻이고, until Wednesday는 수요일까지 '계속'입니다. 파일을 보내 달라면 by를 씁니다. before noon, by the end of the day처럼 시각까지 말하면 서로 편합니다. 급하지 않으면 No rush라고 덧붙이세요.
+# 공손한 틀의 문법
+I'd appreciate it if you could ~에서 it을 빠뜨리지 마세요. could 뒤에는 동사원형입니다. follow up on은 이전 연락에 이어 '확인차 연락하다'입니다. reminder는 '알림'이라는 명사이고 remind는 동사로 remind + 사람 + about/that으로 씁니다. just를 넣으면 재촉하는 느낌이 줄어듭니다.
+x I remind you the meeting. | I'd like to remind you about the meeting. | remind + 사람 + about입니다.
+
+@x-work-u1-l3
+# 사과하는 문장의 모양
+sorry for 뒤에는 명사나 -ing가 옵니다. the late reply, the delay, replying late처럼요. sorry to + 동사는 지금 하는 일에 씁니다. Sorry to bother you처럼요. 문제를 숨기지 말고 on page 3처럼 정확히 밝힌 뒤, 이미 한 조치를 I've + 과거분사로 말하면 믿음이 갑니다.
+# 거절하고 대안 주기
+be unable to는 can't의 격식체입니다. Unfortunately로 시작해 한 문장으로 거절하고, However, we can ~이나 As an alternative, we could ~로 길을 열어 주세요. make sure 뒤에는 문장이 옵니다. I'll make sure it doesn't happen again은 약속이므로 정말 지킬 수 있을 때 씁니다.
+x We apologize the delay. | We apologize for the delay. | apologize 뒤에는 for + 일입니다.
+
+@x-work-u1-l4
+# 부드러운 말의 진짜 세기
+might, maybe, a few, small, a bit은 말을 작게 만들지만 부탁은 작지 않을 수 있습니다. It's a great start 뒤에 오는 문장들이 실제로 고칠 내용입니다. 칭찬 → 우려 → 구체적인 요청의 순서로 읽고, 동사와 기한만 골라 할 일 목록으로 바꿔 보세요.
+# 약자와 자동 응답
+EOD는 end of day로 오늘 안에, TBD는 아직 정해지지 않음, OOO는 부재중입니다. 자동 응답에서는 언제부터 언제까지 없는지, 급하면 누구에게 연락할지를 찾습니다. from A to B면 B 다음 날부터 답을 기대하세요. take this offline은 인터넷을 끊자는 말이 아니라 자리를 옮겨 이야기하자는 뜻입니다.
+x Send it until EOD. | Send it by EOD. | 마감은 by로 말합니다.
+
+@x-work-u2-l1
+# 의견의 세기 조절하기
+We should ~는 분명한 주장, I'd suggest ~는 제안, What if we ~?는 함께 생각해 보자는 말입니다. suggest 뒤에는 -ing나 that절이 옵니다. What if we tried ~?처럼 과거형을 쓰면 더 조심스러운 가정이 됩니다. from a cost perspective처럼 어느 관점인지 밝히면 논의가 쉬워집니다.
+# 인정하고 반대하기
+I see your point는 '말씀하시는 뜻은 알겠습니다'이지 동의가 아닙니다. 그 뒤의 but이 진짜 의견입니다. couldn't agree more는 부정처럼 보이지만 '이보다 더 동의할 수 없다', 즉 완전한 동의입니다. 반대로 I couldn't disagree more는 완전한 반대이니 끝까지 들으세요.
+x I suggest to wait. | I suggest waiting. | suggest 뒤에는 -ing가 옵니다.
+
+@x-work-u2-l2
+# 끼어들 때의 신호
+상대가 숨을 쉬는 틈에 Sorry나 이름을 먼저 말하고 이어 갑니다. jump in은 대화에 '뛰어들다'라는 그림입니다. 허락을 기다리며 오래 멈추지 말고 바로 용건으로 들어가세요. 다시 말차례를 돌려줄 때는 Sorry, please go on이라고 하면 됩니다.
+# 설명을 부탁하는 문법
+walk me through는 '차근차근 안내하다'로 사람이 가운데에 옵니다. explain은 사람을 바로 뒤에 둘 수 없어 explain it to me라고 합니다. elaborate on은 '더 자세히 말하다'입니다. soon, some, later처럼 흐린 말은 When you say ~, do you mean ~?으로 날짜와 숫자로 바꿔 확인하세요.
+x Can you elaborate that? | Can you elaborate on that? | elaborate 뒤에는 on이 필요합니다.
+
+@x-work-u2-l3
+# 회의를 움직이는 구동사
+move on to(다음으로 넘어가다), run out of(다 써 버리다), go over(검토하다), take on(맡다), wrap up(마무리하다)이 회의의 처음부터 끝까지를 이끕니다. move on 뒤의 to와 run out 뒤의 of를 빠뜨리지 마세요. 시간이 없을 때는 We're running ~ 진행형으로 '점점 없어지고 있다'고 말합니다.
+# 할 일을 남기는 문장
+좋은 할 일에는 사람, 행동, 기한이 모두 있습니다. '디자인을 챙기자'가 아니라 누가 무엇을 언제까지 하는지 말해야 합니다. 다른 사람의 의견을 들을 때는 Let's hear from ~이라고 하고, 의견을 낸 뒤에는 이름을 불러 고마움을 표하세요. let's 뒤에는 동사원형입니다.
+x Let's discuss about the budget. | Let's discuss the budget. | discuss 뒤에는 about을 쓰지 않습니다.
+
+@x-work-u2-l4
+# 연결 상태를 말하는 표현
+소리가 안 나면 on mute, 끊기면 breaking up, 화면이 멈추면 You're frozen이라고 합니다. 나갔다 들어올 때는 drop off and rejoin입니다. on mute는 상태라서 You're on mute로 be동사와 쓰고, 동작은 mute/unmute yourself입니다. 직접 지적하기 미안하면 I think를 앞에 붙이세요.
+# 화면과 시간
+share my screen은 '내 화면을 공유하다'입니다. 이미 보이는지 물을 때는 my screen만 말하면 됩니다. a hard stop at three는 3시에 반드시 나가야 한다는 뜻이고 관사 a가 붙습니다. 말이 겹치면 서로 Go ahead라고 양보하는데, 두 번째에는 받아들여 바로 말하는 것이 매끄럽습니다.
+x You are mute. | You're on mute. | on이 없으면 '말을 못 하는'으로 들립니다.
+
+@x-work-u3-l1
+# 첫 30초의 네 문장
+관심을 끄는 질문이나 숫자 → 주제(Today I'd like to talk about ~) → 순서(I've divided my talk into ~) → 질문은 언제 받을지입니다. 듣는 사람에게 무슨 도움이 되는지를 빨리 말할수록 집중합니다. 인사와 소개는 한 문장으로 줄이세요.
+# 전치사가 정해진 동사
+talk는 about + 주제, to + 사람입니다. 둘을 함께 쓰면 talk to you about ~이 됩니다. divide는 into와 만나 '~로 나누다'가 됩니다. feel free to + 동사는 '편하게 ~하세요'입니다. present는 이미 '발표하다'라서 present about보다 give a presentation on이 자연스럽습니다.
+x Today I will talk my project. | Today I will talk about my project. | 주제 앞에 about이 필요합니다.
+
+@x-work-u3-l2
+# 큰 수를 영어로 읽기
+영어는 세 자리마다 thousand, million, billion으로 끊습니다. 한국어의 만은 ten thousand, 백만은 a million, 억은 a hundred million입니다. 쉼표를 보고 앞에서부터 읽으면 됩니다. 소수점은 point라고 하고 그 뒤는 숫자를 하나씩 읽습니다. two point five zero처럼요.
+# 숫자에서 뜻으로
+by 20 percent는 늘어난 만큼, to 20 percent는 도착한 값입니다. double(두 배가 되다), three times higher(세 배 더 높은)도 자주 씁니다. As you can see from ~ 뒤에는 사실을, What this means is that ~ 뒤에는 해석을 말하세요. draw your attention to의 to 뒤에는 볼 곳이 옵니다.
+x three hundreds people | three hundred people | 숫자 뒤의 hundred에는 -s를 붙이지 않습니다.
+
+@x-work-u3-l3
+# 질문을 되짚는 문법
+So you're asking 뒤에는 의문문이 아니라 주어 + 동사 순서가 옵니다. 예/아니요 질문이면 whether나 if로, 의문사가 있으면 그 의문사로 잇습니다. asking when it starts처럼요. 되짚는 동안 질문이 맞는지 확인되고 답을 정리할 시간도 생깁니다.
+# 모를 때와 끝낼 때
+get back to you는 '나중에 답을 드리다'이고 by tomorrow처럼 기한을 붙여야 약속이 됩니다. I don't know로 끝내지 말고 누가, 언제 알려 줄지 말하세요. 답한 뒤 Does that answer your question?으로 확인합니다. answer는 바로 목적어가 와서 to가 필요 없습니다. reply는 반대로 to가 필요합니다.
+x You're asking when does it start? | You're asking when it starts? | 간접의문문은 주어가 먼저 옵니다.
+
+@x-work-u3-l4
+# 발표의 연결 고리
+시작 → 본론 1 → 본론 2 → 요약 → 질문으로 이어지는 자리에 신호를 하나씩 둡니다. Let's start with ~, That brings me to ~, As I mentioned earlier ~, To sum up ~입니다. 신호를 말할 때 잠깐 쉬고 목소리를 조금 높이면 듣는 사람이 새 부분인 줄 압니다.
+# 요약과 끝인사의 문법
+need 뒤에 동사가 오면 to를 넣습니다. need to hire, need to change처럼요. thank you for 뒤에는 명사나 -ing가 옵니다. 질문을 받을 때는 Do you have any questions?라고 하며 복수로 씁니다. 요약에서는 새로운 정보를 더하지 말고 기억할 것 한 가지를 다시 말하세요.
+x Thank you for listen. | Thank you for listening. | for 뒤에는 -ing가 옵니다.
+
+@x-work-u4-l1
+# 진행 상태를 나타내는 표현
+on track(계획대로), ahead of schedule(빠르게), behind schedule(늦게), on hold(잠시 멈춤), almost done(거의 끝)입니다. on hold는 취소된 것이 아니라 멈춘 것입니다. How's it coming along?은 '어떻게 돼 가요?'라는 질문이니 이 표현들 가운데 하나로 답하면 됩니다.
+# 끝난 일과 하는 일의 시제
+어제 끝낸 일은 과거형, 방금 끝나 지금 결과가 있으면 현재완료, 하는 중이면 현재진행형입니다. '아직'은 haven't ~ yet으로 말합니다. done은 I'm done 또는 It's done처럼 be동사와 씁니다. catch up은 뒤처진 것을 '따라잡다'이고, hear back from은 '~의 답을 받다'입니다.
+x I almost done. | I'm almost done. | done 앞에 be동사가 필요합니다.
+
+@x-work-u4-l2
+# 묻고 나서 부탁하기
+Do you have a minute?으로 시간을 확인한 뒤 Could you take a look at ~?으로 용건을 말합니다. take a look at의 at을 빠뜨리지 마세요. I could use ~는 '~이 있으면 좋겠다'라는 뜻이라, a hand나 a break를 넣어 부드럽게 필요를 말할 수 있습니다. a hand는 '손'이 아니라 '도움'입니다.
+# 바쁠 때 관계를 지키며 답하기
+tied up은 묶인 듯 '바쁜', in the middle of something은 '한창 뭔가 하는 중인'입니다. 바쁘다고만 하지 말고 until three처럼 언제 풀리는지 알려 주세요. Can it wait?은 '급하지 않아도 되나요?'이고 it은 기다릴 일입니다. Leave it to me는 '저한테 맡기세요'라는 든든한 대답입니다.
+x Could you take a look this? | Could you take a look at this? | look 뒤에 at이 필요합니다.
+
+@x-work-u4-l3
+# 고칠 점을 말하는 틀
+One thing I'd suggest is + -ing, It might be clearer if we + 과거형, How about + -ing?가 부드럽습니다. might와 if we changed는 '바꾼다면 더 나을지도'라는 가정이라 명령처럼 들리지 않습니다. 무엇이 왜 불편한지 사실로 말하고 대안을 하나 붙이세요.
+# 칭찬도 구체적으로
+Good job만으로는 무엇을 계속해야 할지 모릅니다. I like how you + 동사 ~로 잘된 점을 짚어 주세요. 피드백을 받을 때는 고맙다고 한 뒤 예를 부탁하면 배울 것이 더 분명해집니다. feedback은 셀 수 없어 a feedback이나 feedbacks라고 하지 않고 some feedback이라고 합니다.
+x Thank you for your feedbacks. | Thank you for your feedback. | feedback은 셀 수 없습니다.
+
+@x-work-u4-l4
+# 한 메시지에 용건까지
+이름 + quick question + 질문이면 상대가 바로 답할 수 있습니다. 상대의 기다림을 줄이려면 필요한 때도 함께 쓰세요. 상태를 알릴 때는 I'm working from home, I'm in a meeting till ~, I'll be back at ~처럼 씁니다. till은 until을 편하게 쓴 말로 l이 두 개입니다.
+# 약자와 짧은 말
+heads-up은 '고개 들어!'에서 나온 말로 미리 알려 주는 소식입니다. Just a heads-up: 뒤에 알릴 내용을 씁니다. LGTM은 문서나 디자인을 확인했다는 승인입니다. Got it은 알아들었다는 뜻이고 No worries는 괜찮다는 뜻입니다. 약자는 팀 안에서만 쓰고, 처음 연락하는 사람에게는 풀어서 쓰세요.
+x I'm work from home today. | I'm working from home today. | 오늘의 상황은 진행형입니다.
+
+@x-work-u5-l1
+# 현재 → 과거 → 미래의 시제
+지금 하는 일은 I'm currently ~ing나 I lead ~, 경험은 I was responsible for ~나 I've worked ~, 지원 이유는 That's why ~로 말합니다. 시제가 바뀌면 이야기의 흐름도 분명해집니다. 직함만 말하지 말고 맡은 일을 동사로 보여 주세요.
+# 경력을 말하는 문법
+경력을 뜻하는 experience는 셀 수 없으니 -s를 붙이지 않고, 연수는 years of를 앞에 붙입니다. responsible for 뒤에는 명사나 -ing가 옵니다. excited는 내가 느끼는 감정이고 about과 씁니다. 회사가 유명해서가 아니라 하는 일과 내 경험이 만나는 곳을 말하면 지원 동기가 살아납니다.
+x I have experience of work in sales. | I have experience in sales. | 분야 앞에는 in을 씁니다.
+
+@x-work-u5-l2
+# 강점에 증거 붙이기
+강점 단어 → 예 → 결과의 순서입니다. For example 뒤에 내가 만든 것이나 바꾼 것을 과거형으로 말하고, 시간이나 돈, 실수가 얼마나 줄었는지 덧붙이세요. one of my 뒤에는 복수 명사가 오고 동사는 one에 맞춰 단수입니다. attention to detail은 '꼼꼼함'입니다.
+# 약점을 정직하게
+used to struggle with는 '예전에는 어려워했다'로 지금은 나아졌다는 뜻이 담깁니다. 이어서 I've been working on it by + -ing로 노력을 보여 주세요. have been + -ing는 전부터 지금까지 하고 있다는 뜻입니다. under pressure는 '압박을 받는 상황에서'이고 quick learner는 '빨리 배우는 사람'입니다.
+x One of my strength are teamwork. | One of my strengths is teamwork. | 복수 명사에 단수 동사를 씁니다.
+
+@x-work-u5-l3
+# 네 부분의 길이 나누기
+상황과 역할은 한두 문장, 행동은 서너 문장, 결과는 한두 문장이 알맞습니다. My job was to ~로 역할을, So I ~로 행동을, As a result, ~로 결과를 엽니다. 행동 부분에서는 suggested, organized, called처럼 내가 한 일이 보이는 동사를 고르세요.
+# 결과와 배운 점 말하기
+drop by 30 percent의 by는 줄어든 만큼입니다. 사람이 만족하면 satisfied, 결과가 만족스러우면 satisfying입니다. 느끼는 쪽이 -ed라는 규칙을 기억하세요. What I learned was ~로 마무리하면 단순한 자랑이 아니라 성장한 이야기가 됩니다. 갈등 이야기에서는 누구도 나쁘게 말하지 않는 것이 좋습니다.
+x The customers were very satisfying. | The customers were very satisfied. | 느끼는 사람은 -ed입니다.
+
+@x-work-u5-l4
+# 좋은 질문의 방향
+이미 홈페이지에 있는 것 대신 하루의 모습, 팀의 분위기, 기대하는 성과, 다음 절차를 물으세요. What does a typical day look like?에서 does가 이미 -s를 가졌으므로 look은 원형입니다. How do you measure success ~?는 무엇을 잘해야 하는지 알려 주는 좋은 질문입니다.
+# 연봉과 감사 메일
+숫자를 먼저 말하는 대신 the salary range를 물어볼 수 있습니다. Could you share ~?는 부드럽게 정보를 청하는 말입니다. 감사 메일은 고마움 → 인상 깊었던 이야기 하나 → 관심과 기여 → 끝인사로 씁니다. 받는 사람의 이름을 정확히 쓰고, Thank you for 뒤에는 명사나 -ing를 붙이세요.
+x What does the team does? | What does the team do? | does 뒤에는 동사원형입니다.
+
+@x-natural-u1-l1
+# 하루의 순서로 외우기
+wake up(깨다) → get up(일어나다) → put on(입다) → turn off(끄다) → head out(나가다) → take off(벗다) → lie down(눕다)처럼 하루에 넣어 보세요. on은 붙거나 켜지는 느낌, off는 떨어지거나 꺼지는 느낌이라 put on/take off, turn on/turn off가 짝이 됩니다.
+# 나눌 수 있는 것과 없는 것
+turn off, put on, take off는 목적어를 가운데에 넣을 수 있고, it이나 them은 반드시 가운데입니다. run out of는 나눌 수 없습니다. '우유가 떨어졌다'는 사람을 주어로 해서 I ran out of milk라고 합니다. wear는 입고 있는 상태이고 put on은 입는 동작이라는 점도 기억하세요.
+x Take off them. | Take them off. | 대명사는 가운데에 옵니다.
+
+@x-natural-u1-l2
+# 약속의 흐름
+set up으로 잡고, put off로 미루고, call off로 없애고, show up으로 나타납니다. off가 붙으면 멀어지거나 없어지는 느낌입니다. put off 뒤에 동사가 오면 -ing를 씁니다. 약속에 안 나타난 사람은 didn't show up 또는 stood me up(바람맞혔다)이라고 합니다.
+# 사람과 만나는 구동사
+hang out with는 어른들이 '놀다', run into는 '우연히 마주치다', get along with는 '잘 지내다'입니다. 모두 with나 into까지가 한 덩어리입니다. 그냥 두 사람이 주어면 We get along처럼 with가 필요 없습니다. hang의 과거형은 hung, run은 ran입니다.
+x I ran into with Tom. | I ran into Tom. | run into 뒤에는 바로 사람이 옵니다.
+
+@x-natural-u1-l3
+# 문제에서 해결까지
+break down(고장 나다) → look into(조사하다) → figure out(알아내다) → deal with(처리하다) → work out(잘 풀리다)로 이어 외우세요. give up은 도중에 '포기하다'입니다. break down은 기계에 쓰고, 사람에게 쓰면 '무너져 울다'가 됩니다. 과거형은 broke down입니다.
+# 알게 되는 것과 알아내는 것
+find out은 물어보거나 읽어서 정보를 '알게 되다', figure out은 머리를 써서 답이나 방법을 '알아내다'입니다. 지도를 보며 생각했다면 어느 쪽인지 떠올려 보세요. figure out 뒤에는 how to나 where we were 같은 말도 옵니다. look into와 deal with는 나눌 수 없어 it이 맨 뒤에 옵니다.
+x Let me look it into. | Let me look into it. | look into는 나누지 않습니다.
+
+@x-natural-u1-l4
+# 중심 그림에서 뜻으로
+take off의 그림은 '떨어져 나가다'입니다. 옷이 몸에서 떨어지면 벗는 것, 비행기가 땅에서 떨어지면 이륙, 사업이 땅을 박차고 오르면 '갑자기 잘되다'입니다. go off는 조용하던 것이 갑자기 터지는 느낌이라 알람이나 폭죽에 씁니다. 그림을 알면 새 뜻도 짐작할 수 있습니다.
+# 목적어를 보고 뜻 고르기
+pick up 뒤에 사람이 오면 데리러 가는 것, 언어나 습관이면 저절로 배우는 것, 물건이면 사거나 찾아오는 것, 전화면 받는 것입니다. 그래서 문장을 끝까지 들어야 합니다. 사람을 me, him으로 말하면 가운데에 들어갑니다. 한 대화에 다른 뜻의 pick up이 두 번 나올 수도 있습니다.
+x Pick up me at the station. | Pick me up at the station. | me는 가운데에 넣습니다.
+
+@x-natural-u1-l5
+# 문맥에서 구동사 고르기
+빈칸 뒤의 전치사와 목적어가 힌트입니다. of가 있으면 run out of, on이나 with가 있으면 catch up on/with, into 뒤에 사람이면 run into입니다. 작은 단어까지 한 덩어리인지 확인하세요. catch up on은 밀린 잠이나 일, catch up with는 오랜만에 만난 사람과 씁니다.
+# 시제와 자리 확인하기
+구동사도 앞의 동사만 시제가 바뀝니다. went off, put off, woke up, hung out처럼요. put은 과거형도 put입니다. it이 어디에 오는지는 나눌 수 있는지에 달려 있습니다. give up, put off, turn off는 가운데, run into, look into는 뒤입니다. 헷갈리면 소리 내어 두 순서를 견주어 보세요.
+x I have to catch up my work. | I have to catch up on my work. | 밀린 일 앞에는 on이 필요합니다.
+
+@x-natural-u2-l1
+# 쉽다는 말과 겸손한 격려
+a piece of cake는 '식은 죽 먹기', It's not rocket science는 '그렇게 어려운 일은 아니야'입니다. 뒤의 말은 상대가 어려워할 때 잘못 쓰면 '이것도 못 해?'처럼 들릴 수 있으니 말투에 주의하세요. 둘 다 be동사 뒤에 그대로 씁니다.
+# 어려운 결정과 경험
+a tough call의 call은 전화가 아니라 '판단'입니다. 고르기 힘들 때는 sleep on it으로 하룻밤 생각할 시간을 청할 수 있습니다. on it까지 붙여야 합니다. learn the hard way는 고생하며 배우는 것입니다. 비가 많이 올 때는 pouring을 쓰며, 이미 '퍼붓는'이라 heavily를 더하지 않아도 됩니다.
+x Let me sleep about it. | Let me sleep on it. | 굳은 표현이라 on을 씁니다.
+
+@x-natural-u2-l2
+# 몸 상태와 마음 상태
+under the weather는 가벼운 감기처럼 몸이 조금 안 좋을 때 씁니다. 심하게 아픈 사람에게는 어울리지 않습니다. on edge는 신경이 날카로운 것, over the moon은 아주 기쁜 것입니다. over the moon에는 뒤에 about + 이유를 붙일 수 있습니다. 전치사와 the를 바꾸지 마세요.
+# 겁이 나거나 지쳤을 때
+get cold feet은 하기로 한 일을 앞두고 갑자기 겁이 나는 것입니다. 발이 정말 차가운 것과는 상관없습니다. 과거형은 got입니다. burned out은 오랫동안 무리해 의욕까지 사라진 상태로 하루 피곤한 tired보다 훨씬 심합니다. worn out은 그 사이쯤으로 신발처럼 닳은 느낌입니다.
+x I have a cold feet. (겁이 난다) | I'm getting cold feet. | get cold feet에는 a가 없습니다.
+
+@x-natural-u2-l3
+# 숨기고, 돌리고, 털어놓기
+spill the beans는 콩을 쏟듯 비밀이 새는 것, beat around the bush는 덤불 주위만 두드리듯 중요한 말을 피하는 것입니다. get straight to the point는 그 반대입니다. 관용구 안의 단수와 복수는 정해져 있습니다. beans는 늘 여럿, bush는 늘 하나입니다.
+# 농담과 부탁
+pull someone's leg는 악의 없이 놀리는 것이고 someone 자리에 my, your, his를 넣습니다. 믿기 힘든 말을 들으면 진행형으로 물어보세요. Keep it to yourself는 '혼자만 알고 있어'로 yourself까지 써야 합니다. 비밀을 지키겠다는 대답은 My lips are sealed라고 합니다.
+x He spilled the bean. | He spilled the beans. | beans는 항상 복수입니다.
+
+@x-natural-u2-l4
+# 비싸다, 싸다를 넘어서
+cost an arm and a leg는 팔다리를 내줄 만큼 비싼 것, rip-off는 값에 비해 형편없는 바가지입니다. 비싸도 값어치를 하면 rip-off가 아닙니다. steal은 '훔친 것이나 다름없이 싼 것'이라는 좋은 뜻으로 What a steal!처럼 감탄합니다. cost는 과거형도 cost입니다.
+# 드물게, 아슬아슬하게
+once in a blue moon은 거의 하지 않는 일에, in the nick of time은 큰일 나기 직전에 맞춘 것에 씁니다. at the last minute는 꼭 성공했다는 뜻이 아니라 '마지막 순간에야'입니다. 세 표현의 전치사가 in, in, at으로 정해져 있으니 통째로 소리 내어 외우세요.
+x It costed me a fortune. | It cost me a fortune. | cost의 과거형은 cost입니다.
+
+@x-natural-u2-l5
+# 분위기로 뜻 짐작하기
+처음 보는 표현이라도 말하는 사람이 웃고 있는지, 앞에 but이 있는지로 좋은 뜻인지 알 수 있습니다. 거의 겁먹을 뻔했다가 once I started로 바뀌면 결과는 좋은 쪽입니다. almost는 실제로는 일어나지 않았다는 신호이니 놓치지 마세요.
+# 때에 맞는 한마디
+Break a leg!는 무대나 발표를 앞둔 사람에게 하는 '잘해!'입니다. 운동 경기나 병문안에는 쓰지 않습니다. Better late than never는 늦었다고 미안해하는 사람을 달랠 때, Long story short는 긴 설명을 줄이고 결과만 말할 때 문장 앞에 둡니다. 세 표현 모두 단어를 바꾸지 않습니다.
+x Long story shortly, I won. | Long story short, I won. | 굳은 표현이라 short를 그대로 씁니다.
+
+@x-natural-u3-l1
+# 짧은 말의 정확한 뜻
+I'm down은 우울하다는 뜻이 아니라 '나도 할래'입니다. 우울할 때는 I'm feeling down이라고 합니다. My bad는 작은 실수에만 쓰는 가벼운 사과라서 큰 잘못에는 I'm really sorry가 맞습니다. Fair enough는 '그 이유라면 이해해'입니다.
+# 맞장구의 강도 조절하기
+놀라면 No way!나 For real?, 같은 마음이면 Same here, 안타까우면 That sucks나 조금 점잖게 That's too bad라고 합니다. 반응 뒤에 질문이나 제안을 붙이면 대화가 이어집니다. Me too는 긍정에, Same here는 상태나 주문 등 더 넓게 쓸 수 있습니다.
+x I'm down to going. | I'm down to go. | down to 뒤에는 동사원형, for 뒤에는 명사입니다.
+
+@x-natural-u3-l2
+# 칭찬인지 불만인지
+chill은 느긋해서 편하다는 칭찬, picky는 고르는 것이 많다는 약한 불만, sketchy는 믿으면 안 될 것 같다는 경고입니다. cheesy는 너무 뻔하고 느끼한 것, overrated는 소문만큼 좋지 않은 것입니다. 사람에게 쓰면 상처가 될 수 있는 말은 상황이나 물건에만 쓰세요.
+# awkward의 주어
+awkward는 '어색한' 분위기나 순간에 쓰는 말이라 That was awkward처럼 it이나 that을 주어로 합니다. 내가 느꼈다면 I felt awkward라고 합니다. I was awkward는 '내 행동이 서툴렀다'로 들립니다. a picky eater처럼 형용사 + 하는 사람(-er)으로 사람을 말하는 방식도 익혀 두세요.
+x My uncle is so cheap. (알뜰하다는 칭찬) | My uncle is good with money. | cheap은 사람에게 '짠돌이'입니다.
+
+@x-natural-u3-l3
+# 소리가 줄어드는 원리
+자주 쓰는 말일수록 가운데 소리가 약해지고 붙습니다. going to의 [잉투]가 [너]로, want to의 t 두 개가 사라져 [워너]가 됩니다. 뒤에 동사가 올 때만 줄어든다는 점이 중요합니다. 장소로 가는 going to는 줄이지 않습니다. 듣고 나서 원래 문장으로 되돌려 보는 연습을 하세요.
+# 주어에 맞게 쓰기
+wanna는 want to이므로 he, she에는 쓸 수 없고 wants to라고 해야 합니다. gonna 앞에는 be동사가 필요해 I'm gonna라고 합니다. gotta는 have got to가 줄어든 것이라 I've gotta 또는 I gotta입니다. 글에서는 정식 표기를 쓰고, 말할 때도 억지로 줄일 필요는 없습니다.
+x I gonna call you. | I'm gonna call you. | gonna 앞에 be동사를 씁니다.
+
+@x-natural-u3-l4
+# 왜 통하지 않을까
+콩글리시는 영어 단어로 만들었지만 영어권에서 쓰지 않는 조합입니다. cunning은 '교활한'이라는 형용사이고 시험 부정행위는 다른 동사를 씁니다. fighting은 싸움이라 응원으로 들리지 않습니다. one room은 '방 하나'라는 말일 뿐 집의 종류가 아닙니다.
+# 문장으로 바꿔 익히기
+단어만 바꾸지 말고 함께 쓰는 동사까지 익히세요. take a selfie, go window shopping, live in a studio, go on a blind date, cheat on a test입니다. on the house는 가게가 공짜로 주는 것이라 가게 주인이 하는 말입니다. 손님이 '서비스 주세요'라고 할 때는 Can we get this for free?처럼 풀어야 합니다.
+x I saw a movie by my handphone. | I watched a movie on my phone. | '핸드폰으로'는 on my phone입니다.
+
+@x-natural-u3-l5
+# 공손함을 만드는 세 가지
+첫째 조동사(can보다 could, would), 둘째 길이(짧은 명령보다 긴 질문), 셋째 완곡한 틀(Would it be possible to ~?, I was wondering if ~)입니다. 여기에 please와 이유를 더하면 충분합니다. give me는 상사에게 명령처럼 들리지만 could you를 앞에 붙이면 부탁이 됩니다.
+# 같은 내용, 다른 자리
+친구에게는 Can't make it tonight, 교수나 상사에게는 I'm afraid I won't be able to attend가 어울립니다. What's up?은 정말 무슨 일인지 묻는 것이 아니라 가벼운 인사라 Not much 정도로 답합니다. 단어만 바꾸지 말고 인사와 끝맺음까지 같은 온도로 맞추세요.
+x Dear professor, what's up? | Dear Professor Kim, I hope you are well. | 한 글 안에서 격식을 맞춥니다.
+
+@x-natural-u4-l1
+# 줄임말을 읽는 방법
+단어마다 첫 글자를 딴 것(omw, idk, btw)과 소리를 딴 것(u = you, r = are, 2 = to)이 있습니다. 처음 보면 단어를 하나씩 풀어 문장에 넣어 보세요. till이 til이나 't로 짧아지고 주어 I가 사라지는 일도 많습니다. 문맥상 누가 하는 일인지 채워 읽습니다.
+# 친근하지만 분명하게
+늦을 때는 어디인지와 몇 분 걸릴지를 함께 보내세요. be there in ten은 '10분 뒤 도착'입니다. in은 '~ 뒤에'라는 뜻입니다. tbh는 솔직한 의견 앞에 놓아 말을 부드럽게 하고, lmk는 답을 재촉하지 않는 느낌을 줍니다. 처음 보는 사람이나 어른에게는 풀어서 쓰는 것이 안전합니다.
+x I'll be there after 5 minutes. | I'll be there in 5 minutes. | 지금부터 걸리는 시간은 in입니다.
+
+@x-natural-u4-l2
+# 글자에 없는 표정 더하기
+문자에는 목소리가 없어 짧을수록 차갑게 보입니다. 느낌표 하나, 이모지 하나, 또는 see you then 같은 덧말이 표정 역할을 합니다. 그렇다고 느낌표를 문장마다 세 개씩 쓰면 부담스럽습니다. 평소 상대가 쓰는 말투에 맞추는 것이 가장 자연스럽습니다.
+# 마음을 전하는 표현
+고마울 때 That's so sweet/kind of you처럼 of를 쓰고, 아픈 친구에게는 Hope you feel better soon, 약속이 취소되었을 때는 No worries at all이라고 하면 상대가 미안해하지 않습니다. 문자에서는 I나 I'm을 빼기도 합니다. 어른 세대는 마침표를 습관으로 찍으니 화났다고 단정하지 마세요.
+x That's so sweet for you. | That's so sweet of you. | 상대의 친절에는 of를 씁니다.
+
+@x-natural-u4-l3
+# 축하와 칭찬의 문법
+congratulations는 항상 -s를 붙이고 on + 축하할 일을 씁니다. 짧게는 Congrats!입니다. So happy for you!는 I'm이 생략된 말로 '네 일로 내가 기쁘다'입니다. You deserve it!은 '그럴 자격이 있어'라는 따뜻한 칭찬입니다. 생일에는 congratulations가 아니라 Happy birthday를 씁니다.
+# 사진과 다른 의견에 댓글 달기
+무엇이 좋은지 하나를 고르고 질문을 붙이면 답글이 달립니다. The colors are amazing! Where is this?처럼요. 의견이 다르면 먼저 흥미롭다고 한 뒤 I see it a bit differently로 내 생각이라고 밝히세요. though는 문장 끝에 붙여 '그렇지만'을 부드럽게 만듭니다. 사람이 아니라 내용에 답하는 것이 핵심입니다.
+x Congratulations for your new job! | Congratulations on your new job! | 축하할 일 앞에는 on입니다.
+
+@x-natural-u4-l4
+# 후기의 속뜻 읽기
+It does the job은 '할 일은 한다'로 칭찬도 불평도 아닌 만족입니다. decent for the price는 가격을 생각하면 괜찮다는 조건부 평가입니다. hit or miss는 갈 때마다 다르다는 뜻입니다. 별 개수보다 but이나 just 뒤에 나오는 단점이 내게 중요한지 보세요.
+# 내 후기 쓰기
+무엇을 샀는지 → 좋은 점 → 아쉬운 점 → 누구에게 맞는지 순으로 쓰면 도움이 됩니다. lasts all day, runs small(작게 나온다), easy to use처럼 구체적인 말을 넣으세요. would definitely buy again은 강한 추천입니다. TL;DR은 '너무 길어서 안 읽을 사람을 위한 요약'으로 글의 맨 앞이나 끝에 옵니다.
+x I'd recommend you this bag. | I'd recommend this bag. | recommend 뒤에는 추천하는 물건이 옵니다.
+
+@x-natural-u4-l5
+# 듣고 고르는 네 갈래
+구동사는 작은 단어와 자리, 관용 표현은 통째의 뜻, 슬랭은 쓰는 상대, 문자는 말투를 확인합니다. 같은 뜻이라도 고객에게는 풀어서, 친구에게는 짧게 말합니다. 약자나 슬랭이 있는지, 사과와 이유가 갖추어졌는지로 어느 쪽에 맞는 메시지인지 가려 보세요.
+# 정하지 못했을 때의 표현
+on the fence는 울타리 위에 앉아 어느 쪽으로도 내려가지 못한 모습으로 '아직 못 정한'입니다. play it by ear는 악보 없이 귀로 연주하듯 '그때그때 상황을 보고 정하다'입니다. a good call은 '좋은 판단'입니다. catch의 과거형은 caught로 규칙을 따르지 않으니 구동사에서도 바꾸어 씁니다.
+x Let's play by ear it. | Let's play it by ear. | it은 play 바로 뒤에 옵니다.
+
+@x-stories-u1-l1
+# 이 장에서 만날 말
+get on은 버스에 타는 것, get off는 내리는 것입니다. leave는 '떠나다'이면서 물건을 '두고 오다'도 됩니다. from her grandmother는 '할머니에게서 받은'입니다. bus stop은 정류장, seat은 자리입니다. 물건이 누구의 것인지, 지금 어디에 있는지 찾으며 읽으세요.
+# 현재시제로 쓴 이야기
+이 이야기는 지금 눈앞에서 일어나는 것처럼 현재시제로 되어 있습니다. She, he, it이 주어면 동사에 -s가 붙습니다. closes, hears, gets처럼요. have는 has가 됩니다. then은 '그다음에'로 일이 이어진다는 신호이니, then이 나올 때마다 장면을 하나씩 떠올려 보세요.
+x She get off the bus. | She gets off the bus. | 주어가 she면 -s를 붙입니다.
+
+@x-stories-u1-l2
+# 장소를 따라가며 읽기
+bakery는 빵집, wall은 벽, note는 짧은 쪽지입니다. 새 장소가 나오면 there is ~로 소개합니다. 물건이나 사람이 하나면 there is, 둘 이상이면 there are입니다. next to, between, behind가 보이면 작은 지도를 그려 보세요. 문제는 이 위치를 자주 묻습니다.
+# 이름에 속지 않기
+글 속의 he나 this가 누구를 가리키는지 바로 앞에서 찾으세요. 이름만 보고 어른인지 아이인지, 사람인지 아닌지 정하지 말고 끝까지 읽어야 합니다. 미나의 기분을 나타내는 sad, happy도 표시해 보세요. 무슨 일이 기분을 바꾸었는지 말할 수 있으면 이 장을 다 이해한 것입니다.
+x There are a note on the wall. | There is a note on the wall. | 하나면 there is입니다.
+
+@x-stories-u1-l3
+# 지난 일이 섞인 대화
+샘은 어제 있었던 일을 말하므로 과거형이 나옵니다. find는 found, see는 saw, take는 took으로 모양이 바뀝니다. yesterday가 보이면 과거형을 기대하세요. 반대로 every day, every morning이 있으면 늘 하는 일이라 현재형입니다. 두 시제를 나누면 이야기의 순서가 보입니다.
+# 도움과 요일
+need는 '필요하다'로 need some help처럼 명사가 바로 오거나 need to + 동사로 씁니다. 요일 앞에는 on을 쓰고, 요일에 -s를 붙이면 '~마다'입니다. on Saturdays는 토요일마다입니다. closed는 '문을 닫은'이라는 상태로 is와 함께 씁니다. 누가 누구에게 무엇을 부탁하는지 찾아보세요.
+x He find it yesterday. | He found it yesterday. | yesterday가 있으면 과거형입니다.
+
+@x-stories-u1-l4
+# 마지막 장을 읽는 법
+첫 장의 물건과 날씨가 다시 나옵니다. 처음과 지금 무엇이 달라졌는지 견주어 보세요. not anymore는 '이제는 아니다'로 변화를 나타냅니다. customer는 가게 손님, laugh는 소리 내어 웃는 것으로 smile과 다릅니다. at two o'clock처럼 시각이 나오면 하루의 흐름을 따라가세요.
+# 이야기를 다시 말하기
+요약할 때는 누가 → 무슨 일이 → 그래서 → 마지막에 순으로 네 문장이면 됩니다. First, Then, After that, In the end를 앞에 두면 순서가 분명해집니다. 현재시제로 시작했으면 끝까지 현재시제로 쓰세요. 작은 일은 빼고, 빠지면 이야기가 안 되는 일만 고릅니다.
+x Mina help Sam in the bakery. | Mina helps Sam in the bakery. | 요약에서도 -s를 지킵니다.
+
+@x-stories-u2-l1
+# 짐과 출장에 관한 말
+suitcase는 여행 가방, suit는 정장이라 모양이 비슷합니다. unlock은 '자물쇠를 열다'로 lock의 반대입니다. It didn't work는 '되지 않았다'입니다. 대니얼이 여는 데 실패하는 장면에서 try가 몇 번 나오는지 세어 보세요. baggage는 셀 수 없는 '수하물'입니다.
+# 단서를 모으며 읽기
+글쓴이는 처음부터 이상한 점을 조금씩 보여 줍니다. 무게, 번호, 모양 같은 작은 정보를 지나치지 마세요. 왜 그랬는지 묻는 문제의 답은 대개 그 행동 바로 앞에 있습니다. take-took, run-ran, think-thought 같은 불규칙 과거형이 이어지니 원형을 떠올리며 읽습니다. 영업시간은 from A to B로 나옵니다.
+x He tried open it. | He tried to open it. | try 뒤에는 to + 동사원형입니다.
+
+@x-stories-u2-l2
+# 찾고 전화하는 표현
+look for는 '찾아다니다', find는 '찾아내다'입니다. 전화로 사람을 찾을 때도 look for를 쓰며 for를 빼면 안 됩니다. sheet music은 악보, at least는 '적어도'입니다. relieved는 걱정하던 일이 풀려 '안심한' 기분입니다. 누가 더 급한 상황인지 생각하며 읽으세요.
+# 시간을 계산하며 읽기
+지금 시각과 공연 시각이 함께 나오면 남은 시간을 셈해야 하는 문제가 나올 수 있습니다. 글에서 시각이 나올 때마다 옆에 적으세요. 그리고 과거보다 더 앞선 일은 had + 과거분사로 씁니다. someone had written은 대니얼이 보기 전에 이미 적혀 있었다는 뜻입니다.
+x I'm looking my keys. | I'm looking for my keys. | '찾다'는 look for입니다.
+
+@x-stories-u2-l3
+# 서두르는 장면의 말
+traffic은 교통량이고 셀 수 없습니다. block은 길 하나 사이의 구역, stage는 무대입니다. in time은 '늦지 않게'이고 on time은 '정각에'입니다. just가 붙으면 거의 늦을 뻔했다는 느낌이 됩니다. 달리고, 문을 열고, 건네는 동작이 짧은 문장으로 이어지니 빠르게 읽어 보세요.
+# 마음을 보여 주는 행동
+이 장은 '사랑한다', '놀랐다'라고 바로 말하지 않고 행동으로 보여 줍니다. 인물이 물건을 어떻게 다루는지, 틀렸을 때 어떻게 하는지 보세요. couldn't leave는 갈 수 없었던 것이 아니라 가고 싶지 않았다는 뜻일 수 있습니다. 음악 이야기 속에 다음 장의 열쇠가 되는 생각이 들어 있습니다.
+x I arrived just on time, one second before the door closed. | I arrived just in time, one second before the door closed. | 아슬아슬하게 늦지 않은 것은 in time입니다.
+
+@x-stories-u2-l4
+# 면접 장면의 표현
+spill은 '엎지르다', mix up은 '뒤바꾸다, 헷갈리다', manager는 책임자입니다. in front of three managers는 '세 명 앞에서'입니다. laugh는 분위기가 어떻게 바뀌었는지 보여 주는 단어이니 누가 왜 웃는지 확인하세요. 앞 장에서 들은 말이 여기서 어떻게 쓰이는지가 핵심입니다.
+# while로 두 장면 잇기
+while은 '~하는 동안'으로 같은 시간에 일어난 두 일을 한 문장에 담습니다. while 뒤에는 주어 + 동사가 오고, 문장 앞에 두면 쉼표를 찍습니다. 요약을 쓸 때는 가방이 바뀐 일 → 공연 → 면접 순으로 과거시제를 지키고, 대니얼이 배운 점 한 가지로 끝맺으세요.
+x While the dinner, we talked. | During dinner, we talked. | 명사 앞에는 during을 씁니다.
+
+@x-stories-u3-l1
+# 빵집과 마을의 낱말
+loaf는 빵 한 덩어리로 복수는 loaves입니다. rye bread는 호밀빵, rent는 가게를 빌리는 값, retire는 나이가 들어 일을 그만두는 것입니다. on purpose는 '일부러'로 by accident의 반대입니다. 홀리스 씨가 왜 그렇게 했는지 직접 말하지 않는 부분에 주목하세요.
+# 말하지 않은 이유 읽기
+작은 글씨로 쓴 안내문처럼 행동이 마음을 드러냅니다. 겉으로 말한 이유와 속마음이 같은지 생각해 보세요. so ~ that은 '너무 ~해서 ~하다'로 정도를 보여 주는 문장입니다. can't stop + -ing는 '자꾸 ~하게 되다'입니다. 화자가 무엇에 마음을 빼앗겼는지가 다음 장으로 이어집니다.
+x I couldn't stop to think about it. | I couldn't stop thinking about it. | '계속 생각났다'는 stop + -ing입니다.
+
+@x-stories-u3-l2
+# 부엌에서 쓰는 말
+flour는 밀가루로 flower와 소리가 같습니다. dough는 반죽이고 [도우]로 읽습니다. a handful of는 '한 줌의', measure는 '재다'입니다. 홀리스 씨의 대답이 얼마나 짧고 흐린지 보세요. enough, until it's right 같은 말은 숫자가 아니라 느낌으로 만든다는 것을 보여 줍니다.
+# 인물의 태도가 바뀌는 순간
+stubborn은 '고집 센'입니다. 에이바가 방법을 바꾸자 홀리스 씨의 행동도 조금씩 달라집니다. pretend to + 동사는 '~인 척하다'로, 겉으로 보이는 것과 진심이 다르다는 표시입니다. pretend, decide, refuse 뒤에는 to가 온다는 점도 익혀 두세요. 말보다 손이 하는 일을 따라 읽으면 마음이 보입니다.
+x He pretended sleeping. | He pretended to sleep. | pretend 뒤에는 to + 동사원형입니다.
+
+@x-stories-u3-l3
+# 지금은 하지 않는 일
+used to + 동사원형은 예전에 되풀이하던 일로, 지금은 그렇지 않다는 뜻을 담습니다. 그래서 이 장에서는 그리움이 느껴지는 말이 됩니다. be used to + -ing(~에 익숙하다)와 구별하세요. missing은 '빠진'이면서 miss는 '그리워하다'도 되니, 두 뜻이 겹치는 자리를 찾아보세요.
+# 물건에 담긴 마음
+작은 물건 하나를 꺼내는 장면이 길게 나오면 그것이 중요하다는 신호입니다. 누구의 것이었는지, 왜 서랍에 있었는지, 홀리스 씨가 왜 바로 말하지 못했는지 생각해 보세요. when I wasn't looking은 '내가 안 볼 때'입니다. 숫자가 맞는데도 맛이 다르다는 점이 이 장의 수수께끼입니다.
+x I am used to live here. (예전에 살았다) | I used to live here. | 지난 습관은 be 없이 used to입니다.
+
+@x-stories-u3-l4
+# 마지막 날의 장면
+line과 queue는 모두 '줄'이고 영국에서는 queue를 많이 씁니다. pour는 붓다, frame은 액자에 넣다, print는 인쇄하다입니다. had stood처럼 had + 과거분사가 나오면 토요일 새벽, 곧 사람들이 오기 전의 일입니다. 시간의 순서를 바로잡으며 읽으세요.
+# 주제와 의견 말하기
+주제는 줄거리가 아니라 이야기가 보여 주는 생각입니다. 빵, 조리법, 나누는 행동을 묶어 한 문장으로 말해 보세요. 의견을 쓸 때는 I think ~ because ~로 입장을 밝히고, 이야기 속 장면 하나를 근거로 듭니다. 반대로 생각할 수도 있는 점을 한 문장 넣으면 글이 깊어집니다.
+x The story tells about that love is important. | The story shows that love is important. | that절 앞에는 about을 쓰지 않습니다.
+
+@x-stories-u4-l1
+# 외로움을 그리는 낱말
+static은 무전기의 '지지직' 잡음, frequency는 주파수, supply boat는 물건을 실어 오는 배입니다. out of habit은 '습관적으로'입니다. 사람이 아닌 무전기에 인사하는 행동이 이나의 상태를 말해 줍니다. '외로웠다'라고 쓰지 않은 까닭을 생각하며 읽으세요.
+# 사물이 사람처럼 움직일 때
+이 이야기는 소리나 바람이 사람처럼 행동하는 의인법을 자주 씁니다. clear one's throat는 말하기 전에 '헛기침하다'인데, 그것을 잡음이 한다면 무엇을 예고할까요? every two weeks는 '2주마다'로 every 뒤에 숫자와 복수가 올 수 있습니다. 보고에 빠진 정보가 무엇인지도 살펴보세요.
+x The boat comes each two weeks. | The boat comes every two weeks. | 숫자와 함께 '~마다'는 every입니다.
+
+@x-stories-u4-l2
+# 의심과 호기심 사이
+hoax는 누가 꾸민 장난, sensible은 '분별 있는'입니다. sensitive(예민한)와 헷갈리지 마세요. log와 logbook은 날마다 적는 기록입니다. keep someone company는 '곁에 있어 주다'로 회사와는 상관없습니다. 이나가 무전에 대답한 것이 왜 뜻밖의 선택인지 문장의 말투에서 찾아보세요.
+# would have + 과거분사
+A sensible person would have ~는 '분별 있는 사람이라면 ~했을 것이다'로, 실제로는 그러지 않았다는 뜻입니다. would 뒤에 바로 과거형을 쓰지 않고 have + 과거분사를 씁니다. 두 사람의 말에 나오는 연도와 이름을 견주면서, 누가 무엇을 모르고 있는지 정리하면 다음 장이 더 잘 읽힙니다.
+x I would called you. | I would have called you. | would 뒤에는 have + 과거분사입니다.
+
+@x-stories-u4-l3
+# 알고 있는 사람의 긴장
+이나는 일지를 읽어 상대가 모르는 것을 알게 됩니다. 독자도 함께 알기 때문에 평범한 대화가 긴장되게 들립니다. warn은 '경고하다', drown은 '물에 빠져 숨지다', hold one's breath는 '숨을 죽이다'입니다. loose(풀린)는 [루스]로 lose(잃다)와 철자와 소리가 다릅니다.
+# 후회와 의도 읽기
+should have + 과거분사는 '~했어야 했는데 하지 않았다'는 후회입니다. 방금 읽은 글에서 이나가 멈추지 못한 이유를 떠올려 보세요. be meant to는 '~하기로 되어 있다'입니다. 상관없어 보이는 질문을 할 때는 그 질문이 시간을 어떻게 쓰게 하는지 살피면 진짜 목적이 보입니다.
+x She should stopped. | She should have stopped. | 지난 일의 후회는 should have + 과거분사입니다.
+
+@x-stories-u4-l4
+# 결말을 이루는 단어들
+over는 무전에서 '이상, 말씀하세요'라는 신호이고 일상에서는 '끝난'입니다. 두 뜻이 함께 울리는 자리를 찾아보세요. make up은 '지어내다'로, 화해하거나 화장한다는 뜻도 있으니 목적어를 보고 고릅니다. dawn은 새벽, faint는 '희미한', ink는 잉크입니다.
+# 열린 결말을 해석하기
+마지막에 글자가 달라진 까닭을 이야기는 단정하지 않습니다. 정답은 하나가 아니지만 근거는 필요합니다. I believe ~, because the logbook ~처럼 장면을 들어 말하세요. 다른 설명도 가능하다면 It is also possible that ~으로 덧붙입니다. If he had gone ~, he would have ~는 일어나지 않은 과거를 상상하는 문장입니다.
+x If he went down, he would have died. (지난 일) | If he had gone down, he would have died. | 지난 일의 가정은 if + had + 과거분사입니다.
+
+@x-stories-u5-l1
+# 통역과 협상의 언어
+render는 말을 다른 언어로 '옮기다', impartial은 어느 편도 들지 않는 '공정한', concession은 '양보', deadlock과 stalemate는 '교착 상태'입니다. verbatim은 한 단어도 바꾸지 않은 그대로를 뜻합니다. 수아가 자기 일을 무엇에 비유하는지 보고, 그 비유의 좋은 점과 한계를 함께 생각해 보세요.
+# 절제된 유머와 도치
+화자는 웃기려고 하지 않으면서 건조하게 비꼽니다. 심각한 협상과 하찮은 물건이 나란히 놓이면 아이러니를 의심하세요. only when ~을 문장 앞에 두어 강조하면, 뒤의 주절에서 do/does/did가 주어 앞으로 나옵니다. only when절 안의 순서는 바뀌지 않습니다. 이 구문은 격식 있는 글에 어울립니다.
+x Only then I understood. | Only then did I understand. | only + 때가 앞에 오면 조동사가 주어 앞으로 나옵니다.
+
+@x-stories-u5-l2
+# 한 문장이 담은 것
+insult는 '모욕', in good faith는 '선의로', storm out은 화가 나서 '박차고 나가다', deliberate는 '의도적인'입니다. 수아는 내용을 바꾸지만 목소리는 바꾸지 않습니다. 원래 말과 옮긴 말을 나란히 놓고, 무엇이 남고 무엇이 빠졌는지 표시해 보세요. 글이 느려지는 자리에 결심이 있습니다.
+# 묻는 말이 문장 안으로 들어갈 때
+she knew what would follow처럼 의문사가 문장 안에 들어가면 의문문 순서를 쓰지 않습니다. what이 주어면 바로 동사가 옵니다. it을 더하면 주어가 겹칩니다. precisely는 '정확히'로, 몰라서 한 실수가 아니라는 점을 강조합니다. ambiguous는 두 가지로 읽히는 말에 씁니다.
+x I knew what was he thinking. | I knew what he was thinking. | 문장 안에서는 주어가 동사 앞에 옵니다.
+
+@x-stories-u5-l3
+# 커지는 거짓말의 언어
+baffled는 '어리둥절한', compound는 '점점 더 나쁘게 쌓이다', draft는 '초안(을 쓰다)', conscience는 '양심'입니다. conscious(의식하는)와 철자가 비슷하니 주의하세요. beet(비트)라는 소박한 채소가 되풀이해서 나옵니다. 처음에는 무엇이었고 나중에는 무엇이 되는지 따라가 보세요.
+# 비유와 고백 읽기
+돌과 꽃처럼 반대되는 물건이 한 문장에 나오면 두 사람의 태도를 견주는 것입니다. 누가 던지고 누가 받았는지 확인하세요. That may even be true. But ~은 스스로 변명을 인정한 뒤 뒤집는 구조입니다. but 뒤가 수아의 진짜 생각입니다. 좋은 결과와 옳은 행동이 같은지 묻는 장이라고 할 수 있습니다.
+x It's on my conscious. | It's on my conscience. | '양심'은 conscience입니다.
+
+@x-stories-u5-l4
+# 시간이 지난 뒤의 언어
+suspend는 '자격을 정지하다', be entitled to는 '~할 권리가 있다', all along은 '처음부터 내내'입니다. fluent라는 단어가 새로운 사실을 알려 주는 자리에 주의하세요. 5년이라는 시간이 지난 뒤 같은 사건을 다른 사람의 눈으로 다시 보게 됩니다. 앞 장의 침묵과 표정을 떠올리며 읽으세요.
+# 결말이 앞을 바꿀 때
+마지막 정보가 앞의 장면을 새로 읽게 만드는 구성입니다. '누가 언제부터 알고 있었나'를 기준으로 지난 장들을 되짚어 보세요. It was the first time (that) 뒤에는 had + 과거분사를 써서 그때까지의 경험을 말합니다. 창문의 비유에 찬성하든 반대하든, 이야기 속 행동 두 가지를 근거로 드세요.
+x It was the first time I saw him smile. (격식체) | It was the first time I had seen him smile. | 과거의 '처음'에는 had + 과거분사를 씁니다.
+
+@x-stories-u6-l1
+# 보관소의 낱말
+accession은 자료를 정식으로 '등록하다', obsolete는 '더는 쓰이지 않는', bequeath는 유언으로 '남기다'입니다. tacit은 말하지 않아도 서로 아는 것, wry는 씁쓸하게 웃기는 말투입니다. 어렵고 공식적인 단어와 사소한 부엌 소리가 나란히 놓일 때 생기는 느낌을 살펴보세요.
+# 문장의 결 읽기
+세미콜론으로 이어진 문장은 뒤쪽이 앞쪽을 살짝 비틀 때가 많습니다. 편지에서는 쓰인 부탁과 정말 원하는 것이 다를 수 있습니다. 분사구문 Having + 과거분사는 '~하고 나서'로 먼저 한 일을 압축하며, 주절의 주어와 같은 사람이 한 일이어야 합니다. in favour of는 '~을 택하고'라는 뜻입니다.
+x Having finished the work, the lights were turned off. | Having finished the work, she turned off the lights. | 분사구문의 주어는 주절의 주어와 같아야 합니다.
+
+@x-stories-u6-l2
+# 듣는 일에 관한 말
+hum은 콧노래이면서 기계의 낮은 울림이라, 이 장에서는 두 뜻이 겹칩니다. scrupulous는 지나칠 만큼 '양심적이고 꼼꼼한', concede는 마지못해 '인정하다', discrepancy는 '어긋남'입니다. 이디스가 확실하다고 말하지 않으려고 어떤 단어를 고르는지 보세요. 거의, 아마 같은 작은 말이 큰 역할을 합니다.
+# 의인법과 도치
+사람에게 쓰는 동사가 냉장고 같은 물건에 붙으면 조용한 방이 살아 있는 듯 느껴집니다. 셋을 나란히 놓은 동사의 리듬도 소리 내어 읽어 보세요. scarcely를 앞에 두면 had가 주어 앞으로 나오고 뒤에 when이 따라옵니다. 숨기고 싶은 감정은 대사가 아니라 손의 움직임으로 드러납니다.
+x Hardly I had sat down when it began. | Hardly had I sat down when it began. | hardly가 앞에 오면 had가 주어보다 먼저 옵니다.
+
+@x-stories-u6-l3
+# 제도의 언어
+provenance는 물건이 어디서 왔는지에 대한 기록, shortfall은 예산의 부족분, deaccession은 소장품에서 '빼다'입니다. 부드러운 전문 용어가 실제로 하는 일을 쉬운 말로 바꿔 보세요. 버린다는 말을 하지 않으려고 고른 단어라면 완곡어입니다. the way one says ~는 '마치 ~라고 말하듯'이라는 비교입니다.
+# 논쟁의 두 쪽
+관장은 나쁜 사람으로 그려지지 않습니다. 그가 옳은 점과 놓친 점을 하나씩 적어 보세요. 이디스의 반박은 규칙 자체가 아니라 규칙이 전제하는 것을 건드립니다. notwithstanding은 '~에도 불구하고'로 명사 앞에도 뒤에도 올 수 있는 드문 말입니다. 뒤에 올 때 더 법률 문서처럼 들립니다.
+x Despite of his objections, it passed. | Despite his objections, it passed. | despite 뒤에는 of를 쓰지 않습니다.
+
+@x-stories-u6-l4
+# 마지막 장의 낱말
+in lieu of는 '~ 대신에', tentative는 '조심스럽고 확실하지 않은', in unison은 '한목소리로', linger는 '쉽게 사라지지 않고 머물다'입니다. catch oneself + -ing는 '~하고 있는 자신을 문득 발견하다'라서, 스스로 뜻하지 않은 행동에 씁니다. 1장의 단어가 다시 나오면 뜻이 어떻게 달라졌는지 보세요.
+# 말하지 않고 전하는 글
+기록 카드처럼 짧고 건조한 문장이 오히려 감정을 크게 만듭니다. 공식적인 이유가 사실이면서도 전부가 아닌 문장을 찾아보세요. It was not until ~ that ~은 '~가 되어서야 비로소'로 that 뒤는 평서문 순서입니다. 직접 쓸 때도 날짜, 장소, 들리는 것만 적고 감정의 이름은 빼 보세요. 읽는 사람이 채우게 됩니다.
+x It was not until midnight that did she sleep. | It was not until midnight that she slept. | that 뒤에는 도치하지 않습니다.
 `].map(function(e){let t={},n;for(let r of e.split(`
-`)){let e=r.trim();if(!e)continue;if(e.startsWith(`@`)){let r=e.slice(1);if(t[r])throw Error(`Two explanations for ${r}`);n=t[r]={points:[],phrases:[]};continue}if(!n)throw Error(`Text before the first lesson: ${e}`);let i=()=>e.slice(2).split(` | `).map(e=>e.trim());if(e.startsWith(`# `))n.points.push({heading:e.slice(2),body:``});else if(e.startsWith(`- `)){let[t,r,a]=i();if(!r)throw Error(`No Korean: ${e}`);n.phrases.push(a?{en:t,ko:r,note:a}:{en:t,ko:r})}else if(e.startsWith(`x `)){let[t,r,a]=i();if(!a)throw Error(`No reason: ${e}`);(n.mistakes??=[]).push({wrong:t,right:r,why:a})}else{let t=n.points[n.points.length-1];if(!t)throw Error(`Text before the first heading: ${e}`);t.body+=(t.body?` `:``)+e}}return t}));Object.keys(t1);var n1={bag:`/bæɡ/`,bed:`/bed/`,pig:`/pɪɡ/`,pan:`/pæn/`,mom:`/mɑːm/`,ten:`/ten/`,top:`/tɑːp/`,dad:`/dæd/`,desk:`/desk/`,net:`/net/`,sun:`/sʌn/`,sit:`/sɪt/`,six:`/sɪks/`,zoo:`/zuː/`,zero:`/ˈzɪroʊ/`,cup:`/kʌp/`,car:`/kɑːr/`,cold:`/koʊld/`,gum:`/ɡʌm/`,gas:`/ɡæs/`,cat:`/kæt/`,hat:`/hæt/`,map:`/mæp/`,man:`/mæn/`,pen:`/pen/`,fan:`/fæn/`,fun:`/fʌn/`,five:`/faɪv/`,van:`/væn/`,vest:`/vest/`,big:`/bɪɡ/`,milk:`/mɪlk/`,fish:`/fɪʃ/`,in:`/ɪn/`,hand:`/hænd/`,hot:`/hɑːt/`,hen:`/hen/`,help:`/help/`,wet:`/wet/`,win:`/wɪn/`,box:`/bɑːks/`,stop:`/stɑːp/`,job:`/dʒɑːb/`,clock:`/klɑːk/`,lip:`/lɪp/`,leg:`/leɡ/`,lamp:`/læmp/`,red:`/red/`,run:`/rʌn/`,rain:`/reɪn/`,bus:`/bʌs/`,cut:`/kʌt/`,lunch:`/lʌntʃ/`,up:`/ʌp/`,doctor:`/ˈdɑːktər/`,jam:`/dʒæm/`,jump:`/dʒʌmp/`,just:`/dʒʌst/`,yes:`/jes/`,yellow:`/ˈjeloʊ/`,bad:`/bæd/`,web:`/web/`,kid:`/kɪd/`,hop:`/hɑːp/`,mud:`/mʌd/`,shop:`/ʃɑːp/`,ship:`/ʃɪp/`,shoe:`/ʃuː/`,wash:`/wɑːʃ/`,sad:`/sæd/`,chair:`/tʃer/`,cheese:`/tʃiːz/`,chicken:`/ˈtʃɪkən/`,teach:`/tiːtʃ/`,shirt:`/ʃɜːrt/`,three:`/θriː/`,bath:`/bæθ/`,this:`/ðɪs/`,table:`/ˈteɪbəl/`,duck:`/dʌk/`,sock:`/sɑːk/`,back:`/bæk/`,sing:`/sɪŋ/`,long:`/lɔːŋ/`,king:`/kɪŋ/`,cake:`/keɪk/`,make:`/meɪk/`,late:`/leɪt/`,day:`/deɪ/`,play:`/pleɪ/`,bike:`/baɪk/`,nice:`/naɪs/`,time:`/taɪm/`,night:`/naɪt/`,light:`/laɪt/`,home:`/hoʊm/`,phone:`/foʊn/`,note:`/noʊt/`,boat:`/boʊt/`,coat:`/koʊt/`,see:`/siː/`,sleep:`/sliːp/`,green:`/ɡriːn/`,eat:`/iːt/`,tea:`/tiː/`,book:`/bʊk/`,good:`/ɡʊd/`,food:`/fuːd/`,moon:`/muːn/`,cool:`/kuːl/`,arm:`/ɑːrm/`,star:`/stɑːr/`,park:`/pɑːrk/`,fork:`/fɔːrk/`,short:`/ʃɔːrt/`,sister:`/ˈsɪstər/`,butter:`/ˈbʌtər/`,winter:`/ˈwɪntər/`,morning:`/ˈmɔːrnɪŋ/`,card:`/kɑːrd/`,stand:`/stænd/`,student:`/ˈstuːdənt/`,tree:`/triː/`,train:`/treɪn/`,blue:`/bluː/`,know:`/noʊ/`,knife:`/naɪf/`,write:`/raɪt/`,what:`/wʌt/`,white:`/waɪt/`,hello:`/həˈloʊ/`,hi:`/haɪ/`,bye:`/baɪ/`,goodbye:`/ˌɡʊdˈbaɪ/`,welcome:`/ˈwelkəm/`,afternoon:`/ˌæftərˈnuːn/`,evening:`/ˈiːvnɪŋ/`,today:`/təˈdeɪ/`,tomorrow:`/təˈmɑːroʊ/`,everyone:`/ˈevriwʌn/`,"thank you":`/ˈθæŋk juː/`,thanks:`/θæŋks/`,sorry:`/ˈsɑːri/`,"excuse me":`/ɪkˈskjuːz miː/`,please:`/pliːz/`,no:`/noʊ/`,okay:`/ˌoʊˈkeɪ/`,sure:`/ʃʊr/`,right:`/raɪt/`,maybe:`/ˈmeɪbi/`,name:`/neɪm/`,friend:`/frend/`,teacher:`/ˈtiːtʃər/`,boy:`/bɔɪ/`,girl:`/ɡɜːrl/`,nurse:`/nɜːrs/`,cook:`/kʊk/`,driver:`/ˈdraɪvər/`,singer:`/ˈsɪŋər/`,farmer:`/ˈfɑːrmər/`,Korea:`/kəˈriːə/`,Japan:`/dʒəˈpæn/`,China:`/ˈtʃaɪnə/`,America:`/əˈmerɪkə/`,country:`/ˈkʌntri/`,happy:`/ˈhæpi/`,tired:`/ˈtaɪərd/`,angry:`/ˈæŋɡri/`,busy:`/ˈbɪzi/`,fine:`/faɪn/`,kind:`/kaɪnd/`,tall:`/tɔːl/`,smart:`/smɑːrt/`,young:`/jʌŋ/`,old:`/oʊld/`,school:`/skuːl/`,work:`/wɜːrk/`,office:`/ˈɔːfɪs/`,city:`/ˈsɪti/`,people:`/ˈpiːpəl/`,one:`/wʌn/`,two:`/tuː/`,four:`/fɔːr/`,seven:`/ˈsevən/`,eight:`/eɪt/`,nine:`/naɪn/`,eleven:`/ɪˈlevən/`,twelve:`/twelv/`,number:`/ˈnʌmbər/`,count:`/kaʊnt/`,thirteen:`/ˌθɜːrˈtiːn/`,fourteen:`/ˌfɔːrˈtiːn/`,fifteen:`/ˌfɪfˈtiːn/`,sixteen:`/ˌsɪksˈtiːn/`,nineteen:`/ˌnaɪnˈtiːn/`,twenty:`/ˈtwenti/`,thirty:`/ˈθɜːrti/`,forty:`/ˈfɔːrti/`,fifty:`/ˈfɪfti/`,hundred:`/ˈhʌndrəd/`,many:`/ˈmeni/`,half:`/hæf/`,first:`/fɜːrst/`,last:`/læst/`,again:`/əˈɡen/`,family:`/ˈfæməli/`,mother:`/ˈmʌðər/`,father:`/ˈfɑːðər/`,brother:`/ˈbrʌðər/`,baby:`/ˈbeɪbi/`,grandmother:`/ˈɡrænmʌðər/`,grandfather:`/ˈɡrænfɑːðər/`,son:`/sʌn/`,daughter:`/ˈdɔːtər/`,parents:`/ˈperənts/`,husband:`/ˈhʌzbənd/`,wife:`/waɪf/`,children:`/ˈtʃɪldrən/`,woman:`/ˈwʊmən/`,who:`/huː/`,love:`/lʌv/`,miss:`/mɪs/`,live:`/lɪv/`,together:`/təˈɡeðər/`,house:`/haʊs/`,key:`/kiː/`,wallet:`/ˈwɑːlɪt/`,umbrella:`/ʌmˈbrelə/`,notebook:`/ˈnoʊtbʊk/`,pencil:`/ˈpensəl/`,door:`/dɔːr/`,window:`/ˈwɪndoʊ/`,computer:`/kəmˈpjuːtər/`,TV:`/ˌtiːˈviː/`,picture:`/ˈpɪktʃər/`,watch:`/wɑːtʃ/`,glasses:`/ˈɡlæsɪz/`,towel:`/ˈtaʊəl/`,soap:`/soʊp/`,bottle:`/ˈbɑːtəl/`,mine:`/maɪn/`,yours:`/jʊrz/`,here:`/hɪr/`,there:`/ðer/`,new:`/nuː/`,black:`/blæk/`,brown:`/braʊn/`,orange:`/ˈɔːrɪndʒ/`,pink:`/pɪŋk/`,gray:`/ɡreɪ/`,small:`/smɔːl/`,little:`/ˈlɪtəl/`,round:`/raʊnd/`,heavy:`/ˈhevi/`,fast:`/fæst/`,clean:`/kliːn/`,dirty:`/ˈdɜːrti/`,beautiful:`/ˈbjuːtɪfəl/`,easy:`/ˈiːzi/`,hard:`/hɑːrd/`,slow:`/sloʊ/`,warm:`/wɔːrm/`,dry:`/draɪ/`,wrong:`/rɔːŋ/`,same:`/seɪm/`,bird:`/bɜːrd/`,horse:`/hɔːrs/`,cow:`/kaʊ/`,rabbit:`/ˈræbɪt/`,animal:`/ˈænɪməl/`,shoes:`/ʃuːz/`,socks:`/sɑːks/`,pants:`/pænts/`,gloves:`/ɡlʌvz/`,scissors:`/ˈsɪzərz/`,kitchen:`/ˈkɪtʃən/`,plate:`/pleɪt/`,spoon:`/spuːn/`,glass:`/ɡlæs/`,bowl:`/boʊl/`,store:`/stɔːr/`,bank:`/bæŋk/`,hospital:`/ˈhɑːspɪtəl/`,hotel:`/hoʊˈtel/`,restaurant:`/ˈrestərɑːnt/`,men:`/men/`,women:`/ˈwɪmən/`,feet:`/fiːt/`,teeth:`/tiːθ/`,person:`/ˈpɜːrsən/`,apple:`/ˈæpəl/`,banana:`/bəˈnænə/`,grape:`/ɡreɪp/`,strawberry:`/ˈstrɔːberi/`,lemon:`/ˈlemən/`,rice:`/raɪs/`,bread:`/bred/`,soup:`/suːp/`,meat:`/miːt/`,egg:`/eɡ/`,potato:`/pəˈteɪtoʊ/`,tomato:`/təˈmeɪtoʊ/`,onion:`/ˈʌnjən/`,salt:`/sɔːlt/`,sugar:`/ˈʃʊɡər/`,delicious:`/dɪˈlɪʃəs/`,sweet:`/swiːt/`,spicy:`/ˈspaɪsi/`,sour:`/ˈsaʊər/`,salty:`/ˈsɔːlti/`,breakfast:`/ˈbrekfəst/`,dinner:`/ˈdɪnər/`,water:`/ˈwɔːtər/`,coffee:`/ˈkɔːfi/`,juice:`/dʒuːs/`,menu:`/ˈmenjuː/`,sandwich:`/ˈsændwɪtʃ/`,salad:`/ˈsæləd/`,"ice cream":`/ˈaɪs kriːm/`,cookie:`/ˈkʊki/`,medium:`/ˈmiːdiəm/`,large:`/lɑːrdʒ/`,more:`/mɔːr/`,only:`/ˈoʊnli/`,with:`/wɪð/`,money:`/ˈmʌni/`,dollar:`/ˈdɑːlər/`,cash:`/kæʃ/`,pay:`/peɪ/`,bill:`/bɪl/`,order:`/ˈɔːrdər/`,hungry:`/ˈhʌŋɡri/`,thirsty:`/ˈθɜːrsti/`,full:`/fʊl/`,ready:`/ˈredi/`,face:`/feɪs/`,eye:`/aɪ/`,nose:`/noʊz/`,mouth:`/maʊθ/`,ear:`/ɪr/`,head:`/hed/`,hair:`/her/`,finger:`/ˈfɪŋɡər/`,foot:`/fʊt/`,stomach:`/ˈstʌmək/`,sick:`/sɪk/`,fever:`/ˈfiːvər/`,cough:`/kɔːf/`,medicine:`/ˈmedɪsən/`,rest:`/rest/`,excited:`/ɪkˈsaɪtɪd/`,scared:`/skerd/`,bored:`/bɔːrd/`,worried:`/ˈwɜːrid/`,proud:`/praʊd/`,hurt:`/hɜːrt/`,brush:`/brʌʃ/`,walk:`/wɔːk/`,drink:`/drɪŋk/`,careful:`/ˈkerfəl/`,room:`/ruːm/`,bedroom:`/ˈbedruːm/`,bathroom:`/ˈbæθruːm/`,floor:`/flɔːr/`,garden:`/ˈɡɑːrdən/`,sofa:`/ˈsoʊfə/`,fridge:`/frɪdʒ/`,wall:`/wɔːl/`,mirror:`/ˈmɪrər/`,shelf:`/ʃelf/`,"next to":`/ˈnekst tuː/`,behind:`/bɪˈhaɪnd/`,"in front of":`/ɪn ˈfrʌnt əv/`,near:`/nɪr/`,between:`/bɪˈtwiːn/`,station:`/ˈsteɪʃən/`,library:`/ˈlaɪbreri/`,market:`/ˈmɑːrkɪt/`,airport:`/ˈerpɔːrt/`,street:`/striːt/`,go:`/ɡoʊ/`,come:`/kʌm/`,open:`/ˈoʊpən/`,close:`/kloʊz/`,put:`/pʊt/`,"get up":`/ɡet ʌp/`,shower:`/ˈʃaʊər/`,dress:`/dres/`,start:`/stɑːrt/`,leave:`/liːv/`,read:`/riːd/`,listen:`/ˈlɪsən/`,music:`/ˈmjuːzɪk/`,study:`/ˈstʌdi/`,movie:`/ˈmuːvi/`,always:`/ˈɔːlweɪz/`,usually:`/ˈjuːʒuəli/`,sometimes:`/ˈsʌmtaɪmz/`,never:`/ˈnevər/`,"every day":`/ˈevri deɪ/`,finish:`/ˈfɪnɪʃ/`,talk:`/tɔːk/`,call:`/kɔːl/`,relax:`/rɪˈlæks/`,homework:`/ˈhoʊmwɜːrk/`,"wake up":`/weɪk ʌp/`,wait:`/weɪt/`,ask:`/æsk/`,answer:`/ˈænsər/`,use:`/juːz/`,Monday:`/ˈmʌndeɪ/`,Tuesday:`/ˈtuːzdeɪ/`,Wednesday:`/ˈwenzdeɪ/`,Thursday:`/ˈθɜːrzdeɪ/`,Friday:`/ˈfraɪdeɪ/`,Saturday:`/ˈsætərdeɪ/`,Sunday:`/ˈsʌndeɪ/`,weekend:`/ˈwiːkend/`,week:`/wiːk/`,now:`/naʊ/`,January:`/ˈdʒænjueri/`,February:`/ˈfebrueri/`,March:`/mɑːrtʃ/`,April:`/ˈeɪprəl/`,May:`/meɪ/`,June:`/dʒuːn/`,July:`/dʒuˈlaɪ/`,August:`/ˈɔːɡəst/`,September:`/sepˈtembər/`,October:`/ɑːkˈtoʊbər/`,November:`/noʊˈvembər/`,December:`/dɪˈsembər/`,month:`/mʌnθ/`,year:`/jɪr/`,birthday:`/ˈbɜːrθdeɪ/`,weather:`/ˈweðər/`,sunny:`/ˈsʌni/`,cloudy:`/ˈklaʊdi/`,rainy:`/ˈreɪni/`,windy:`/ˈwɪndi/`,spring:`/sprɪŋ/`,summer:`/ˈsʌmər/`,fall:`/fɔːl/`,snow:`/snoʊ/`,sky:`/skaɪ/`,clothes:`/kloʊz/`,jacket:`/ˈdʒækɪt/`,skirt:`/skɜːrt/`,jeans:`/dʒiːnz/`,cap:`/kæp/`,wear:`/wer/`,swim:`/swɪm/`,dance:`/dæns/`,smile:`/smaɪl/`,cry:`/kraɪ/`,boots:`/buːts/`,scarf:`/skɑːrf/`,take:`/teɪk/`,outside:`/ˌaʊtˈsaɪd/`,inside:`/ˌɪnˈsaɪd/`,subway:`/ˈsʌbweɪ/`,taxi:`/ˈtæksi/`,plane:`/pleɪn/`,ticket:`/ˈtɪkɪt/`,drive:`/draɪv/`,left:`/left/`,straight:`/streɪt/`,turn:`/tɜːrn/`,corner:`/ˈkɔːrnər/`,far:`/fɑːr/`,exit:`/ˈeksɪt/`,push:`/pʊʃ/`,pull:`/pʊl/`,danger:`/ˈdeɪndʒər/`,closed:`/kloʊzd/`,"get on":`/ɡet ɑːn/`,"get off":`/ɡet ɔːf/`,next:`/nekst/`,minute:`/ˈmɪnɪt/`,line:`/laɪn/`,passport:`/ˈpæspɔːrt/`,suitcase:`/ˈsuːtkeɪs/`,travel:`/ˈtrævəl/`,trip:`/trɪp/`,lost:`/lɔːst/`,buy:`/baɪ/`,sell:`/sel/`,price:`/praɪs/`,cheap:`/tʃiːp/`,expensive:`/ɪkˈspensɪv/`,size:`/saɪz/`,color:`/ˈkʌlər/`,"try on":`/traɪ ɑːn/`,sale:`/seɪl/`,gift:`/ɡɪft/`,paper:`/ˈpeɪpər/`,toothbrush:`/ˈtuːθbrʌʃ/`,flower:`/ˈflaʊər/`,toy:`/tɔɪ/`,list:`/lɪst/`,choose:`/tʃuːz/`,need:`/niːd/`,favorite:`/ˈfeɪvərɪt/`,different:`/ˈdɪfrənt/`,free:`/friː/`,speak:`/spiːk/`,draw:`/drɔː/`,piano:`/piˈænoʊ/`,soccer:`/ˈsɑːkər/`,understand:`/ˌʌndərˈstænd/`,English:`/ˈɪŋɡlɪʃ/`,Korean:`/kəˈriːən/`,word:`/wɜːrd/`,question:`/ˈkwestʃən/`,learn:`/lɜːrn/`,yesterday:`/ˈjestərdeɪ/`,great:`/ɡreɪt/`,party:`/ˈpɑːrti/`,visit:`/ˈvɪzɪt/`,think:`/θɪŋk/`,and:`/ænd/`,but:`/bʌt/`,because:`/bɪˈkʌz/`,then:`/ðen/`,very:`/ˈveri/`},r1=(e,t,n=t)=>e.trim().split(`
+`)){let e=r.trim();if(!e)continue;if(/^@[a-z]/.test(e)){let r=e.slice(1);if(t[r])throw Error(`Two explanations for ${r}`);n=t[r]={points:[],phrases:[]};continue}if(!n)throw Error(`Text before the first lesson: ${e}`);let i=()=>e.slice(2).split(` | `).map(e=>e.trim());if(e.startsWith(`# `))n.points.push({heading:e.slice(2),body:``});else if(e.startsWith(`- `)){let[t,r,a]=i();if(!r)throw Error(`No Korean: ${e}`);n.phrases.push(a?{en:t,ko:r,note:a}:{en:t,ko:r})}else if(e.startsWith(`x `)){let[t,r,a]=i();if(!a)throw Error(`No reason: ${e}`);(n.mistakes??=[]).push({wrong:t,right:r,why:a})}else{let t=n.points[n.points.length-1];if(!t)throw Error(`Text before the first heading: ${e}`);t.body+=(t.body?` `:``)+e}}return t}));Object.keys(t1);var n1={bag:`/bæɡ/`,bed:`/bed/`,pig:`/pɪɡ/`,pan:`/pæn/`,mom:`/mɑːm/`,ten:`/ten/`,top:`/tɑːp/`,dad:`/dæd/`,desk:`/desk/`,net:`/net/`,sun:`/sʌn/`,sit:`/sɪt/`,six:`/sɪks/`,zoo:`/zuː/`,zero:`/ˈzɪroʊ/`,cup:`/kʌp/`,car:`/kɑːr/`,cold:`/koʊld/`,gum:`/ɡʌm/`,gas:`/ɡæs/`,cat:`/kæt/`,hat:`/hæt/`,map:`/mæp/`,man:`/mæn/`,pen:`/pen/`,fan:`/fæn/`,fun:`/fʌn/`,five:`/faɪv/`,van:`/væn/`,vest:`/vest/`,big:`/bɪɡ/`,milk:`/mɪlk/`,fish:`/fɪʃ/`,in:`/ɪn/`,hand:`/hænd/`,hot:`/hɑːt/`,hen:`/hen/`,help:`/help/`,wet:`/wet/`,win:`/wɪn/`,box:`/bɑːks/`,stop:`/stɑːp/`,job:`/dʒɑːb/`,clock:`/klɑːk/`,lip:`/lɪp/`,leg:`/leɡ/`,lamp:`/læmp/`,red:`/red/`,run:`/rʌn/`,rain:`/reɪn/`,bus:`/bʌs/`,cut:`/kʌt/`,lunch:`/lʌntʃ/`,up:`/ʌp/`,doctor:`/ˈdɑːktər/`,jam:`/dʒæm/`,jump:`/dʒʌmp/`,just:`/dʒʌst/`,yes:`/jes/`,yellow:`/ˈjeloʊ/`,bad:`/bæd/`,web:`/web/`,kid:`/kɪd/`,hop:`/hɑːp/`,mud:`/mʌd/`,shop:`/ʃɑːp/`,ship:`/ʃɪp/`,shoe:`/ʃuː/`,wash:`/wɑːʃ/`,sad:`/sæd/`,chair:`/tʃer/`,cheese:`/tʃiːz/`,chicken:`/ˈtʃɪkən/`,teach:`/tiːtʃ/`,shirt:`/ʃɜːrt/`,three:`/θriː/`,bath:`/bæθ/`,this:`/ðɪs/`,table:`/ˈteɪbəl/`,duck:`/dʌk/`,sock:`/sɑːk/`,back:`/bæk/`,sing:`/sɪŋ/`,long:`/lɔːŋ/`,king:`/kɪŋ/`,cake:`/keɪk/`,make:`/meɪk/`,late:`/leɪt/`,day:`/deɪ/`,play:`/pleɪ/`,bike:`/baɪk/`,nice:`/naɪs/`,time:`/taɪm/`,night:`/naɪt/`,light:`/laɪt/`,home:`/hoʊm/`,phone:`/foʊn/`,note:`/noʊt/`,boat:`/boʊt/`,coat:`/koʊt/`,see:`/siː/`,sleep:`/sliːp/`,green:`/ɡriːn/`,eat:`/iːt/`,tea:`/tiː/`,book:`/bʊk/`,good:`/ɡʊd/`,food:`/fuːd/`,moon:`/muːn/`,cool:`/kuːl/`,arm:`/ɑːrm/`,star:`/stɑːr/`,park:`/pɑːrk/`,fork:`/fɔːrk/`,short:`/ʃɔːrt/`,sister:`/ˈsɪstər/`,butter:`/ˈbʌtər/`,winter:`/ˈwɪntər/`,morning:`/ˈmɔːrnɪŋ/`,card:`/kɑːrd/`,stand:`/stænd/`,student:`/ˈstuːdənt/`,tree:`/triː/`,train:`/treɪn/`,blue:`/bluː/`,know:`/noʊ/`,knife:`/naɪf/`,write:`/raɪt/`,what:`/wʌt/`,white:`/waɪt/`,hello:`/həˈloʊ/`,hi:`/haɪ/`,bye:`/baɪ/`,goodbye:`/ˌɡʊdˈbaɪ/`,welcome:`/ˈwelkəm/`,afternoon:`/ˌæftərˈnuːn/`,evening:`/ˈiːvnɪŋ/`,today:`/təˈdeɪ/`,tomorrow:`/təˈmɑːroʊ/`,everyone:`/ˈevriwʌn/`,"thank you":`/ˈθæŋk juː/`,thanks:`/θæŋks/`,sorry:`/ˈsɑːri/`,"excuse me":`/ɪkˈskjuːz miː/`,please:`/pliːz/`,no:`/noʊ/`,okay:`/ˌoʊˈkeɪ/`,sure:`/ʃʊr/`,right:`/raɪt/`,maybe:`/ˈmeɪbi/`,name:`/neɪm/`,friend:`/frend/`,teacher:`/ˈtiːtʃər/`,boy:`/bɔɪ/`,girl:`/ɡɜːrl/`,nurse:`/nɜːrs/`,cook:`/kʊk/`,driver:`/ˈdraɪvər/`,singer:`/ˈsɪŋər/`,farmer:`/ˈfɑːrmər/`,Korea:`/kəˈriːə/`,Japan:`/dʒəˈpæn/`,China:`/ˈtʃaɪnə/`,America:`/əˈmerɪkə/`,country:`/ˈkʌntri/`,happy:`/ˈhæpi/`,tired:`/ˈtaɪərd/`,angry:`/ˈæŋɡri/`,busy:`/ˈbɪzi/`,fine:`/faɪn/`,kind:`/kaɪnd/`,tall:`/tɔːl/`,smart:`/smɑːrt/`,young:`/jʌŋ/`,old:`/oʊld/`,school:`/skuːl/`,work:`/wɜːrk/`,office:`/ˈɔːfɪs/`,city:`/ˈsɪti/`,people:`/ˈpiːpəl/`,one:`/wʌn/`,two:`/tuː/`,four:`/fɔːr/`,seven:`/ˈsevən/`,eight:`/eɪt/`,nine:`/naɪn/`,eleven:`/ɪˈlevən/`,twelve:`/twelv/`,number:`/ˈnʌmbər/`,count:`/kaʊnt/`,thirteen:`/ˌθɜːrˈtiːn/`,fourteen:`/ˌfɔːrˈtiːn/`,fifteen:`/ˌfɪfˈtiːn/`,sixteen:`/ˌsɪksˈtiːn/`,nineteen:`/ˌnaɪnˈtiːn/`,twenty:`/ˈtwenti/`,thirty:`/ˈθɜːrti/`,forty:`/ˈfɔːrti/`,fifty:`/ˈfɪfti/`,hundred:`/ˈhʌndrəd/`,many:`/ˈmeni/`,half:`/hæf/`,first:`/fɜːrst/`,last:`/læst/`,again:`/əˈɡen/`,family:`/ˈfæməli/`,mother:`/ˈmʌðər/`,father:`/ˈfɑːðər/`,brother:`/ˈbrʌðər/`,baby:`/ˈbeɪbi/`,grandmother:`/ˈɡrænmʌðər/`,grandfather:`/ˈɡrænfɑːðər/`,son:`/sʌn/`,daughter:`/ˈdɔːtər/`,parents:`/ˈperənts/`,husband:`/ˈhʌzbənd/`,wife:`/waɪf/`,children:`/ˈtʃɪldrən/`,woman:`/ˈwʊmən/`,who:`/huː/`,love:`/lʌv/`,miss:`/mɪs/`,live:`/lɪv/`,together:`/təˈɡeðər/`,house:`/haʊs/`,key:`/kiː/`,wallet:`/ˈwɑːlɪt/`,umbrella:`/ʌmˈbrelə/`,notebook:`/ˈnoʊtbʊk/`,pencil:`/ˈpensəl/`,door:`/dɔːr/`,window:`/ˈwɪndoʊ/`,computer:`/kəmˈpjuːtər/`,TV:`/ˌtiːˈviː/`,picture:`/ˈpɪktʃər/`,watch:`/wɑːtʃ/`,glasses:`/ˈɡlæsɪz/`,towel:`/ˈtaʊəl/`,soap:`/soʊp/`,bottle:`/ˈbɑːtəl/`,mine:`/maɪn/`,yours:`/jʊrz/`,here:`/hɪr/`,there:`/ðer/`,new:`/nuː/`,black:`/blæk/`,brown:`/braʊn/`,orange:`/ˈɔːrɪndʒ/`,pink:`/pɪŋk/`,gray:`/ɡreɪ/`,small:`/smɔːl/`,little:`/ˈlɪtəl/`,round:`/raʊnd/`,heavy:`/ˈhevi/`,fast:`/fæst/`,clean:`/kliːn/`,dirty:`/ˈdɜːrti/`,beautiful:`/ˈbjuːtɪfəl/`,easy:`/ˈiːzi/`,hard:`/hɑːrd/`,slow:`/sloʊ/`,warm:`/wɔːrm/`,dry:`/draɪ/`,wrong:`/rɔːŋ/`,same:`/seɪm/`,bird:`/bɜːrd/`,horse:`/hɔːrs/`,cow:`/kaʊ/`,rabbit:`/ˈræbɪt/`,animal:`/ˈænɪməl/`,shoes:`/ʃuːz/`,socks:`/sɑːks/`,pants:`/pænts/`,gloves:`/ɡlʌvz/`,scissors:`/ˈsɪzərz/`,kitchen:`/ˈkɪtʃən/`,plate:`/pleɪt/`,spoon:`/spuːn/`,glass:`/ɡlæs/`,bowl:`/boʊl/`,store:`/stɔːr/`,bank:`/bæŋk/`,hospital:`/ˈhɑːspɪtəl/`,hotel:`/hoʊˈtel/`,restaurant:`/ˈrestərɑːnt/`,men:`/men/`,women:`/ˈwɪmən/`,feet:`/fiːt/`,teeth:`/tiːθ/`,person:`/ˈpɜːrsən/`,apple:`/ˈæpəl/`,banana:`/bəˈnænə/`,grape:`/ɡreɪp/`,strawberry:`/ˈstrɔːberi/`,lemon:`/ˈlemən/`,rice:`/raɪs/`,bread:`/bred/`,soup:`/suːp/`,meat:`/miːt/`,egg:`/eɡ/`,potato:`/pəˈteɪtoʊ/`,tomato:`/təˈmeɪtoʊ/`,onion:`/ˈʌnjən/`,salt:`/sɔːlt/`,sugar:`/ˈʃʊɡər/`,delicious:`/dɪˈlɪʃəs/`,sweet:`/swiːt/`,spicy:`/ˈspaɪsi/`,sour:`/ˈsaʊər/`,salty:`/ˈsɔːlti/`,breakfast:`/ˈbrekfəst/`,dinner:`/ˈdɪnər/`,water:`/ˈwɔːtər/`,coffee:`/ˈkɔːfi/`,juice:`/dʒuːs/`,menu:`/ˈmenjuː/`,sandwich:`/ˈsændwɪtʃ/`,salad:`/ˈsæləd/`,"ice cream":`/ˈaɪs kriːm/`,cookie:`/ˈkʊki/`,medium:`/ˈmiːdiəm/`,large:`/lɑːrdʒ/`,more:`/mɔːr/`,only:`/ˈoʊnli/`,with:`/wɪð/`,money:`/ˈmʌni/`,dollar:`/ˈdɑːlər/`,cash:`/kæʃ/`,pay:`/peɪ/`,bill:`/bɪl/`,order:`/ˈɔːrdər/`,hungry:`/ˈhʌŋɡri/`,thirsty:`/ˈθɜːrsti/`,full:`/fʊl/`,ready:`/ˈredi/`,face:`/feɪs/`,eye:`/aɪ/`,nose:`/noʊz/`,mouth:`/maʊθ/`,ear:`/ɪr/`,head:`/hed/`,hair:`/her/`,finger:`/ˈfɪŋɡər/`,foot:`/fʊt/`,stomach:`/ˈstʌmək/`,sick:`/sɪk/`,fever:`/ˈfiːvər/`,cough:`/kɔːf/`,medicine:`/ˈmedɪsən/`,rest:`/rest/`,excited:`/ɪkˈsaɪtɪd/`,scared:`/skerd/`,bored:`/bɔːrd/`,worried:`/ˈwɜːrid/`,proud:`/praʊd/`,hurt:`/hɜːrt/`,brush:`/brʌʃ/`,walk:`/wɔːk/`,drink:`/drɪŋk/`,careful:`/ˈkerfəl/`,room:`/ruːm/`,bedroom:`/ˈbedruːm/`,bathroom:`/ˈbæθruːm/`,floor:`/flɔːr/`,garden:`/ˈɡɑːrdən/`,sofa:`/ˈsoʊfə/`,fridge:`/frɪdʒ/`,wall:`/wɔːl/`,mirror:`/ˈmɪrər/`,shelf:`/ʃelf/`,"next to":`/ˈnekst tuː/`,behind:`/bɪˈhaɪnd/`,"in front of":`/ɪn ˈfrʌnt əv/`,near:`/nɪr/`,between:`/bɪˈtwiːn/`,station:`/ˈsteɪʃən/`,library:`/ˈlaɪbreri/`,market:`/ˈmɑːrkɪt/`,airport:`/ˈerpɔːrt/`,street:`/striːt/`,go:`/ɡoʊ/`,come:`/kʌm/`,open:`/ˈoʊpən/`,close:`/kloʊz/`,put:`/pʊt/`,"get up":`/ɡet ʌp/`,shower:`/ˈʃaʊər/`,dress:`/dres/`,start:`/stɑːrt/`,leave:`/liːv/`,read:`/riːd/`,listen:`/ˈlɪsən/`,music:`/ˈmjuːzɪk/`,study:`/ˈstʌdi/`,movie:`/ˈmuːvi/`,always:`/ˈɔːlweɪz/`,usually:`/ˈjuːʒuəli/`,sometimes:`/ˈsʌmtaɪmz/`,never:`/ˈnevər/`,"every day":`/ˈevri deɪ/`,finish:`/ˈfɪnɪʃ/`,talk:`/tɔːk/`,call:`/kɔːl/`,relax:`/rɪˈlæks/`,homework:`/ˈhoʊmwɜːrk/`,"wake up":`/weɪk ʌp/`,wait:`/weɪt/`,ask:`/æsk/`,answer:`/ˈænsər/`,use:`/juːz/`,Monday:`/ˈmʌndeɪ/`,Tuesday:`/ˈtuːzdeɪ/`,Wednesday:`/ˈwenzdeɪ/`,Thursday:`/ˈθɜːrzdeɪ/`,Friday:`/ˈfraɪdeɪ/`,Saturday:`/ˈsætərdeɪ/`,Sunday:`/ˈsʌndeɪ/`,weekend:`/ˈwiːkend/`,week:`/wiːk/`,now:`/naʊ/`,January:`/ˈdʒænjueri/`,February:`/ˈfebrueri/`,March:`/mɑːrtʃ/`,April:`/ˈeɪprəl/`,May:`/meɪ/`,June:`/dʒuːn/`,July:`/dʒuˈlaɪ/`,August:`/ˈɔːɡəst/`,September:`/sepˈtembər/`,October:`/ɑːkˈtoʊbər/`,November:`/noʊˈvembər/`,December:`/dɪˈsembər/`,month:`/mʌnθ/`,year:`/jɪr/`,birthday:`/ˈbɜːrθdeɪ/`,weather:`/ˈweðər/`,sunny:`/ˈsʌni/`,cloudy:`/ˈklaʊdi/`,rainy:`/ˈreɪni/`,windy:`/ˈwɪndi/`,spring:`/sprɪŋ/`,summer:`/ˈsʌmər/`,fall:`/fɔːl/`,snow:`/snoʊ/`,sky:`/skaɪ/`,clothes:`/kloʊz/`,jacket:`/ˈdʒækɪt/`,skirt:`/skɜːrt/`,jeans:`/dʒiːnz/`,cap:`/kæp/`,wear:`/wer/`,swim:`/swɪm/`,dance:`/dæns/`,smile:`/smaɪl/`,cry:`/kraɪ/`,boots:`/buːts/`,scarf:`/skɑːrf/`,take:`/teɪk/`,outside:`/ˌaʊtˈsaɪd/`,inside:`/ˌɪnˈsaɪd/`,subway:`/ˈsʌbweɪ/`,taxi:`/ˈtæksi/`,plane:`/pleɪn/`,ticket:`/ˈtɪkɪt/`,drive:`/draɪv/`,left:`/left/`,straight:`/streɪt/`,turn:`/tɜːrn/`,corner:`/ˈkɔːrnər/`,far:`/fɑːr/`,exit:`/ˈeksɪt/`,push:`/pʊʃ/`,pull:`/pʊl/`,danger:`/ˈdeɪndʒər/`,closed:`/kloʊzd/`,"get on":`/ɡet ɑːn/`,"get off":`/ɡet ɔːf/`,next:`/nekst/`,minute:`/ˈmɪnɪt/`,line:`/laɪn/`,passport:`/ˈpæspɔːrt/`,suitcase:`/ˈsuːtkeɪs/`,travel:`/ˈtrævəl/`,trip:`/trɪp/`,lost:`/lɔːst/`,buy:`/baɪ/`,sell:`/sel/`,price:`/praɪs/`,cheap:`/tʃiːp/`,expensive:`/ɪkˈspensɪv/`,size:`/saɪz/`,color:`/ˈkʌlər/`,"try on":`/traɪ ɑːn/`,sale:`/seɪl/`,gift:`/ɡɪft/`,paper:`/ˈpeɪpər/`,toothbrush:`/ˈtuːθbrʌʃ/`,flower:`/ˈflaʊər/`,toy:`/tɔɪ/`,list:`/lɪst/`,choose:`/tʃuːz/`,need:`/niːd/`,favorite:`/ˈfeɪvərɪt/`,different:`/ˈdɪfrənt/`,free:`/friː/`,speak:`/spiːk/`,draw:`/drɔː/`,piano:`/piˈænoʊ/`,soccer:`/ˈsɑːkər/`,understand:`/ˌʌndərˈstænd/`,English:`/ˈɪŋɡlɪʃ/`,Korean:`/kəˈriːən/`,word:`/wɜːrd/`,question:`/ˈkwestʃən/`,learn:`/lɜːrn/`,yesterday:`/ˈjestərdeɪ/`,great:`/ɡreɪt/`,party:`/ˈpɑːrti/`,visit:`/ˈvɪzɪt/`,think:`/θɪŋk/`,and:`/ænd/`,but:`/bʌt/`,because:`/bɪˈkʌz/`,then:`/ðen/`,very:`/ˈveri/`},r1=(e,t,n=t)=>e.trim().split(`
 `).map(e=>{let r=e.split(`|`).map(e=>e.trim());if(r.length<t||r.length>n)throw Error(`Starter content: expected ${t}-${n} fields in "${e.trim()}"`);return r}),i1=e=>e.split(`;`).map(e=>e.trim()).filter(Boolean).map(e=>{let t=e.indexOf(`: `);if(t<0)throw Error(`Starter content: no note in "${e}"`);return{text:e.slice(0,t),why:e.slice(t+2)}}),a1=e=>r1(e,6,7).map(([e,t,n,r,i,a,o])=>({en:e,ko:t,sound:n,note:r,ex:i,exKo:a,focus:o})),o1=e=>r1(e,3).map(([e,t,n])=>({en:e,ko:t,note:n})),s1=(e,t,n)=>r1(e,4).map(([e,r,i,a])=>{let o=e.match(/\{(.+?)\}/);if(!o)throw Error(`Starter content: no {gap} in "${e}"`);return{en:e.replace(o[0],o[1]),gap:o[1],frame:e.replace(o[0],`___`),ko:r,note:i,rule:t,tip:n,wrong:i1(a).map(e=>({text:e.text.replace(/^!/,``),why:e.why,broken:e.text.startsWith(`!`)}))}});function c1(e){let t=7;for(let n of e)t=t*31+n.charCodeAt(0)>>>0;return Math.imul(t^t>>>15,0x9e3779b1)>>>0}var l1=(e,t,n)=>[...e].sort((e,r)=>c1(n(e)+t)-c1(n(r)+t)),u1=(e,t)=>e.filter((n,r)=>e.findIndex(e=>t(e)===t(n))===r),d1=(e,t)=>e[(t%e.length+e.length)%e.length];function f1(e,t,n){let r=[...e].reverse().find(e=>/[가-힣]/.test(e));return r&&(r.charCodeAt(0)-44032)%28>0?t:n}var p1=[[`은`,`는`],[`이`,`가`],[`을`,`를`],[`과`,`와`],[`이라고`,`라고`],[`이라는`,`라는`],[`이라서`,`라서`],[`이었습니다`,`였습니다`]],m1=e=>e.replace(/\[([^\]]*[가-힣])\](은|는|이|가|을|를|과|와|이라고|라고|이라는|라는|이라서|라서|이었습니다|였습니다)(?![가-힣])/g,(e,t,n)=>{let[r,i]=p1.find(e=>e.includes(n));return`[${t}]${f1(t,r,i)}`}),h1=e=>typeof e==`string`?m1(e):Array.isArray(e)?e.map(h1):e&&typeof e==`object`?Object.fromEntries(Object.entries(e).map(([e,t])=>[e,h1(t)])):e,g1=e=>`‘${e.en}’[${e.sound}]`,_1=e=>e.replace(/[.,!?]+$/g,``),v1=e=>e.split(` `).length,y1=e=>e.replace(/[.*+?^${}()|[\]\\]/g,`\\$&`),b1=e=>v1(e)>=2&&v1(e)<=6&&!/\s(?!I\b|I')[A-Z]/.test(e)&&!/[0-9:"]/.test(e),x1={zero:`0`,one:`1`,two:`2`,three:`3`,four:`4`,five:`5`,six:`6`,seven:`7`,eight:`8`,nine:`9`,ten:`10`,eleven:`11`,twelve:`12`,fifteen:`15`,twenty:`20`,thirty:`30`},S1=e=>{let t=e.replace(/\b[A-Za-z]+\b/g,e=>x1[e.toLowerCase()]??e);return t===e?[]:[t]},C1=e=>`a0-${e.en.toLowerCase().replace(/[^a-z]+/g,`-`).replace(/^-|-$/g,``)}`,w1=e=>`${g1(e)}${f1(e.sound,`은`,`는`)} ‘${e.ko}’${f1(e.ko,`이라는`,`라는`)} 뜻입니다. ${e.note}`,T1={ear:(e,t)=>t.en[0].toLowerCase()===e.en[0].toLowerCase()?`‘${t.en}’도 같은 글자로 시작합니다. 첫소리만 듣지 말고 [${e.sound}] 끝까지 들으세요.`:`첫소리에 집중하세요. [${e.sound}]와 [${t.sound}]는 시작부터 다릅니다.`,eye:(e,t)=>e.en[0].toLowerCase()===t.en[0].toLowerCase()?`‘${e.en}’와 ‘${t.en}’는 첫 글자가 같습니다. 두 번째 글자부터 끝까지 비교하며 [${e.sound}]라고 읽어 보세요.`:`‘${e.en}’의 첫 글자는 ${e.en[0]}, ‘${t.en}’의 첫 글자는 ${t.en[0]}입니다. 글자를 손으로 짚으며 [${e.sound}]${f1(e.sound,`이라고`,`라고`)} 읽어 보세요.`,hand:e=>`${[...e.en].join(`-`)} 순서로 글자를 하나씩 말하면서 종이에 세 번 써 보세요.`,line:e=>`낱말만 외우지 말고 ‘${e.ex}’ 문장을 통째로 소리 내어 말해 보세요.`},E1=(e,t)=>({explain:w1(e),rule:`${e.en} = ${e.ko}`,tip:t,extra:{en:e.ex,ko:e.exKo}});function e0(e,t,n,r,i){let a=t=>t.en.toLowerCase()!==e.en.toLowerCase()&&t.ko!==e.ko&&t.sound!==e.sound;return u1(u1([...l1(t.filter(a),r,e=>e.en),...l1(n.filter(a),r,e=>e.en)],e=>e.en.toLowerCase()),e=>e.ko).slice(0,i)}var t0=e=>({tags:[`vocab:${C1(e)}`]}),n0=(e,t)=>({type:`listen`,mode:`choose`,audio:e.en,question:`들은 낱말은 무슨 뜻일까요?`,options:[e.ko,...t.map(e=>e.ko)],answers:[e.ko],...t0(e),notes:Object.fromEntries(t.map(t=>[t.ko,`‘${t.ko}’${f1(t.ko,`은`,`는`)} 영어로 ${g1(t)}입니다. 들린 소리는 [${e.sound}]였습니다.`])),feedback:E1(e,T1.ear(e,t[0]))}),r0=(e,t)=>({type:`listen`,mode:`choose`,audio:e.en,question:`들은 낱말을 고르세요.`,options:[e.en,...t.map(e=>e.en)],answers:[e.en],...t0(e),notes:Object.fromEntries(t.map(t=>[t.en,`${g1(t)}${f1(t.sound,`은`,`는`)} ‘${t.ko}’입니다. 들린 낱말은 [${e.sound}], 글자로는 ${e.en}입니다.`])),feedback:E1(e,T1.eye(e,t[0]))}),i0=(e,t)=>({type:`mcq`,prompt:e.en,promptKo:`무슨 뜻일까요?`,answer:0,...t0(e),options:[{text:e.ko,why:`${g1(e)}의 뜻입니다.`},...t.map(e=>({text:e.ko,why:`‘${e.ko}’${f1(e.ko,`은`,`는`)} 영어로 ${g1(e)}입니다.`}))],feedback:E1(e,T1.line(e))}),a0=(e,t)=>({type:`mcq`,prompt:e.ko,promptKo:`영어로 무엇일까요?`,answer:0,...t0(e),options:[{text:e.en,why:`[${e.sound}]${f1(e.sound,`이라고`,`라고`)} 읽습니다.`},...t.map(e=>({text:e.en,why:`${g1(e)}${f1(e.sound,`은`,`는`)} ‘${e.ko}’${f1(e.ko,`이라는`,`라는`)} 뜻입니다.`}))],feedback:E1(e,T1.eye(e,t[0]))}),o0=e=>/^[A-Za-z]{3,8}$/.test(e.en),s0=e=>({type:`order`,spell:!0,ko:`${e.ko} [${e.sound}]`,words:[...e.en],answers:[[...e.en].join(` `)],...t0(e),feedback:E1(e,T1.hand(e))}),c0=e=>{let t=RegExp(`(^|[^A-Za-z])(${y1(e.en)})(?![A-Za-z'])`,`i`);return t.test(e.ex)&&e.ex.length>e.en.length+2?{sentence:e.ex.replace(t,`$1___`),word:e.ex.match(t)[2]}:null},l0=(e,t)=>({type:`mcq`,prompt:c0(e).sentence,promptKo:e.exKo,answer:0,...t0(e),options:[{text:e.en,why:`‘${e.ko}’${f1(e.ko,`이`,`가`)} 들어갈 자리입니다.`},...t.map(e=>({text:e.en,why:`${g1(e)}${f1(e.sound,`은`,`는`)} ‘${e.ko}’${f1(e.ko,`이라서`,`라서`)} 이 문장의 뜻과 맞지 않습니다.`}))],feedback:E1(e,T1.line(e))}),u0=e=>({type:`fill`,sentence:c0(e).sentence,hint:`${e.exKo} · ${e.en[0].toLowerCase()}로 시작해요 (${e.en.length}글자)`,answers:[e.en,...S1(e.en)],...t0(e),feedback:E1(e,T1.hand(e))}),d0=(e,t,n)=>({type:`order`,ko:t,words:e.split(` `),answers:[e],feedback:n}),f0=(e,t)=>({type:`speak`,mode:`repeat`,target:e,tags:[`speaking`],feedback:t});function p0(e,t,n){let r=(n,r=3)=>e0(n,e,t.words,t.id+n.en,r),i=n=>d1(e,n+t.n),a=e.filter(c0),o=e=>d1(a,e+t.n),s=e.filter(e=>v1(e.ex)>=3),c=[n0(i(0),r(i(0),2)),i0(i(1),r(i(1))),r0(i(2),r(i(2)))],l=e.filter(o0);l.length&&c.push(s0(d1(l,t.n+3))),c.push(a0(i(4),r(i(4)))),a.length&&c.push(l0(o(3),r(o(3),2)));let u=d1(s,t.n+1);s.length&&c.push(d0(u.ex,u.exKo,{explain:`영어는 한국어와 말의 순서가 다릅니다. ${u.ex} = ${u.exKo} ${u.note}`,rule:u.ex,tip:T1.line(u),extra:{en:d1(s,t.n+2).ex,ko:d1(s,t.n+2).exKo}})),n&&a.length>1&&c.push(u0(o(1)));let d=d1(s.length?s:e,t.n+3);return c.push(f0(d.ex,{explain:`${d.exKo} ${d.note}`,rule:`${d.en} [${d.sound}]`,tip:`먼저 천천히 듣기로 두 번 듣고, 끊지 말고 한 번에 말해 보세요.`,extra:{en:d.ex,ko:d.exKo}})),c}var m0=(e,t)=>({explain:e.note,rule:e.rule,tip:e.tip,extra:{en:t.en,ko:t.ko}}),h0=(e,t)=>({type:`mcq`,prompt:e.frame,promptKo:e.ko,answer:0,tags:[`grammar`],options:[{text:e.gap,why:e.note},...e.wrong.map(({text:e,why:t})=>({text:e,why:t}))],feedback:m0(e,t)}),g0=(e,t)=>({type:`fill`,sentence:e.frame,hint:e.ko,answers:[e.gap,...S1(e.gap)],traps:Object.fromEntries(e.wrong.map(e=>[e.text,e.why])),tags:[`grammar`],feedback:m0(e,t)}),_0=(e,t)=>{let n=e.wrong.find(e=>e.broken);return n?{type:`correct`,sentence:e.frame.replace(`___`,n.text),answers:[e.en,...S1(e.en)],tags:[`grammar`],feedback:{...m0(e,t),explain:`${e.ko} ${n.why}`}}:null},v0=(e,t,n)=>({type:`listen`,mode:`choose`,audio:e.en,question:`들은 문장은 무슨 뜻일까요?`,options:[e.ko,...t.map(e=>e.ko)],answers:[e.ko],tags:[`listening`],notes:Object.fromEntries(t.map(t=>[t.ko,`그 뜻이라면 영어로는 ‘${t.en}’입니다. 들린 문장은 ‘${e.en}’입니다.`])),feedback:{explain:e.note,rule:`${_1(e.en)} = ${_1(e.ko)}`,tip:n,extra:{en:t[0].en,ko:t[0].ko}}}),y0=(e,t,n)=>({type:`listen`,mode:`type`,audio:e.en,answers:[e.en,...S1(e.en)],tags:[`listening`],feedback:{explain:`${e.ko} ${e.note}`,rule:e.en,tip:n,extra:{en:t.en,ko:t.ko}}}),b0=(e,t,n,r=2)=>u1(l1(t.filter(t=>t.ko!==e.ko&&t.en!==e.en),n,e=>e.en),e=>e.ko).slice(0,r);function x0(e,t,n){let r=t=>d1(e,t),i=e.map(e=>e),a=[r(3),...e].map(e=>_0(e,r(0))).find(Boolean),o=i.filter(e=>b1(e.en)),s=[h0(r(0),r(1)),v0(r(1),b0(r(1),i,t.id),r(1).tip),d0(r(2).en,r(2).ko,m0(r(2),r(3))),h0(r(3),r(4)),n?g0(r(4),r(0)):v0(r(4),b0(r(4),i,t.id),r(4).tip)];if(n&&a&&s.push(a),n&&o.length){let e=d1(o,t.n);s.push(y0(e,r(1),e===r(4)?r(0).tip:`들린 낱말 수를 먼저 손가락으로 세고, 그 수만큼 적었는지 확인하세요.`))}else s.push(d0(r(4).en,r(4).ko,m0(r(4),r(2))));return s.push(f0(r(1).en,m0(r(1),r(2)))),s}var S0=(e,t,n,r,i,a=!0)=>{let o=a1(i);return{kind:`vocabulary`,title:e,titleKo:t,objective:n,points:r,words:o,notebook:!0,listen:[],make:e=>p0(o,e,a)}},C0=(e,t,n,r,i,a,o,s=!0)=>{let c=s1(o,i,a);return{kind:`grammar`,title:e,titleKo:t,objective:n,points:r,mistakes:c,frame:{rule:i,tip:a},sentences:c,phrases:c,listen:c.map(e=>[e.en,e.ko,e.note]),make:e=>x0(c,e,s)}},w0=(e,t)=>{let n=u1([...e,...t.letters],e=>e.cap),r=(r,i)=>u1([...l1(e.filter(e=>e.cap!==r.cap),t.id+r.cap,e=>e.cap),...l1(n.filter(e=>e.cap!==r.cap),t.id+r.cap,e=>e.cap)],e=>e.cap).slice(0,i),i=n=>d1(e,n+t.n),a=(e,t)=>({explain:`${e.cap}의 이름은 [${e.name}], 소문자는 ${e.low}입니다. ${e.note}`,rule:`${e.cap} ${e.low} = [${e.name}]`,tip:t,extra:{en:e.word,ko:`${e.wordKo} [${e.sound}]`}}),o=e=>({type:`listen`,mode:`choose`,audio:e.cap,question:`들은 글자를 고르세요.`,options:[e.cap,...r(e,3).map(e=>e.cap)],answers:[e.cap],tags:[`listening`],notes:Object.fromEntries(r(e,3).map(t=>[t.cap,`${t.cap}의 이름은 [${t.name}]입니다. 들린 이름은 [${e.name}]였습니다.`])),feedback:a(e,`[${e.name}]와 [${r(e,1)[0].name}]를 번갈아 소리 내어 말해 보면 차이가 분명해집니다.`)}),s=e=>({type:`mcq`,prompt:e.cap,promptKo:`소문자를 고르세요.`,answer:0,options:[{text:e.low,why:`${e.cap}의 소문자입니다.`},...r(e,3).map(e=>({text:e.low,why:`${e.cap}[${e.name}]의 소문자입니다.`}))],feedback:a(e,`대문자와 소문자를 나란히 한 쌍으로 써 보세요. 짝으로 외우면 훨씬 빨리 익숙해집니다.`)}),c=e=>({type:`mcq`,prompt:e.low,promptKo:`대문자를 고르세요.`,answer:0,options:[{text:e.cap,why:`${e.low}의 대문자입니다.`},...r(e,3).map(e=>({text:e.cap,why:`${e.cap}의 소문자는 ${e.low}입니다.`}))],feedback:a(e,`대문자는 문장의 첫 글자와 사람 이름, 나라 이름의 첫 글자에 씁니다.`)}),l=e=>({type:`mcq`,prompt:`___${e.word.slice(1)}`,promptKo:`${e.wordKo} [${e.sound}]의 첫 글자는?`,answer:0,options:[{text:e.word[0],why:`${e.word}[${e.sound}]는 ${e.cap}[${e.name}]로 시작합니다.`},...r(e,2).map(t=>({text:e.word[0]===e.cap?t.cap:t.low,why:`[${t.name}]입니다. ${t.word}[${t.sound}]의 첫 글자입니다.`}))],feedback:a(e,`${e.word}[${e.sound}]라는 낱말과 함께 기억하면 글자의 소리까지 같이 익힐 수 있습니다.`)}),u=e=>({type:`mcq`,prompt:e.low,promptKo:`이 글자의 이름은?`,answer:0,options:[{text:e.name,why:`대문자 ${e.cap}, 소문자 ${e.low} 모두 [${e.name}]라고 읽습니다.`},...r(e,3).map(e=>({text:e.name,why:`[${e.name}]는 ${e.cap} ${e.low}의 이름입니다.`}))],feedback:a(e,`글자를 볼 때마다 이름을 소리 내어 말하세요.`)}),d=d1(e.filter(e=>/^[A-Za-z]{2,7}$/.test(e.word)),t.n+1);return[o(i(0)),s(i(1)),o(i(2)),l(i(3)),c(i(4)),u(i(5)),{type:`order`,spell:!0,ko:`${d.wordKo} [${d.sound}]`,words:[...d.word],answers:[[...d.word].join(` `)],feedback:a(d,`${[...d.word].join(`-`)} 순서로 글자 이름을 하나씩 말하면서 눌러 보세요.`)},o(i(e.length===4?3:6%e.length||1))]},T0=(e,t,n,r,i)=>{let a=r1(i,5).map(([e,t,n,r,i])=>{let[a,o]=i.split(`/`).map(e=>e.trim());return{cap:e,low:e.toLowerCase(),name:t,note:n,word:r,wordKo:a,sound:o}});return{kind:`pronunciation`,title:e,titleKo:t,objective:n,points:r,letters:a,listen:a.flatMap(e=>[[e.cap,`소문자 ${e.low} · 이름은 [${e.name}]`,e.note],[e.word,`${e.wordKo} [${e.sound}]`]]),make:e=>w0(a,e)}},E0=(e,t,n,r,i)=>({kind:`listening`,title:e,titleKo:t,objective:n,points:r,listen:[],again:i,make:e=>{let t=[...i].map(t=>e.letters.find(e=>e.cap===t));return[...w0(t,e),...w0(t,{...e,n:e.n+4,id:`${e.id}b`}).slice(0,2)]}}),ev=(e,t,n,r,i,a)=>{let o=r1(i,3).map(([e,t,n])=>({spell:e,ko:t,note:n})),s=a1(a);for(let e of s)if(!o.some(t=>t.spell===e.focus))throw Error(`Starter content: ${e.en} has no sound ${e.focus}`);return{kind:`pronunciation`,title:e,titleKo:t,objective:n,points:r,words:s,notebook:!0,sounds:o,listen:[],make:e=>{let t=t=>d1(s,t+e.n),n=(t,n=3)=>e0(t,s,e.words,e.id+t.en,n),r=e=>o.find(t=>t.spell===e.focus),i=t=>u1([...o,...l1(e.sounds,e.id,e=>e.spell)].filter(e=>e.spell!==t.focus&&e.ko!==r(t).ko&&!a(t,e)),e=>e.spell).slice(0,3),a=(e,t)=>s.some(n=>n.focus===t.spell&&n.en===l(e).replace(`___`,c(t.spell))),c=e=>e.replace(/_.*/,``),l=e=>e.en.replace(c(e.focus),`___`),u=(e,t)=>({explain:`${g1(e)}의 ${e.focus} 글자는 ${r(e).ko}에 가까운 소리입니다. ${r(e).note}`,rule:`${e.focus} = [${r(e).ko}]`,tip:t,extra:{en:e.ex,ko:e.exKo}}),d=e=>({type:`listen`,mode:`choose`,audio:e.en,question:`‘${e.ko}’입니다. 이 낱말에 들어 있는 글자는?`,options:[e.focus,...i(e).map(e=>e.spell)],answers:[e.focus],tags:[`listening`,`vocab:${C1(e)}`],notes:Object.fromEntries(i(e).map(t=>[t.spell,`${t.spell} 글자는 ${t.ko}에 가까운 소리입니다. 들린 낱말 [${e.sound}]에는 ${r(e).ko} 소리가 있습니다.`])),feedback:u(e,`[${e.sound}]${f1(e.sound,`을`,`를`)} 천천히 듣고, 그 소리가 날 때 ${e.focus} 글자를 손으로 짚어 보세요.`)}),f=e=>({type:`mcq`,prompt:l(e),promptKo:`${e.ko} [${e.sound}]. 빈칸에 들어갈 글자는?`,answer:0,tags:[`vocab:${C1(e)}`],options:[{text:c(e.focus),why:`${r(e).ko} 소리를 내는 글자입니다.`},...u1(i(e).map(t=>({text:c(t.spell),why:`${t.spell} 글자는 ${t.ko}에 가까운 소리라서 [${e.sound}]${f1(e.sound,`이`,`가`)} 되지 않습니다.`})),e=>e.text).filter(t=>t.text!==c(e.focus))],feedback:u(e,`완성된 낱말 ‘${e.en}’[${e.sound}]를 소리 내어 세 번 읽어 보세요.`)}),p=s.filter(e=>v1(e.ex)>=2),m=s.filter(o0),h=d1(p,e.n+2),g=[d(t(0)),r0(t(1),n(t(1))),f(t(2)),i0(t(3),n(t(3))),s0(d1(m,e.n+4)),d(t(3)),n0(t(4),n(t(4),2)),s0(d1(m,e.n+1))];return g.push(f0(h.ex,u(h,`한국어 받침이나 ‘으’ 소리를 붙이지 말고 짧게 끊어 말해 보세요.`))),g.filter(e=>!(e.type===`mcq`&&e.options.length<2))}}},tv=e=>r1(e,4).map(([e,t,n,r])=>({q:e,right:t,wrong:i1(n),note:r})),nv=e=>e.trim()?r1(e,5).map(([e,t,n,r,i])=>({line:e,ko:t,right:n,wrong:i1(r),note:i})):[],rv=(e,t,n,r)=>({type:`mcq`,prompt:e.line,promptKo:`${e.ko} 알맞은 대답을 고르세요.`,answer:0,tags:[`speaking`],options:[{text:e.right,why:e.note},...e.wrong],feedback:{explain:e.note,rule:n,tip:r,extra:{en:t.en,ko:t.ko}}}),iv=(e,t,n,r)=>({explain:e.note,rule:n,tip:r,extra:{en:t.en,ko:t.ko}}),av=(e,t,n,r,i,a,o,s,c,l)=>{let u=r1(o,3).map(([e,t])=>`${e}: ${t}`).join(`
 `),d=o1(s),f=tv(c),p=nv(l);return{kind:`listening`,title:e,titleKo:t,objective:n,points:r,frame:{rule:i,tip:a},phrases:d,listen:d.map(e=>[e.en,e.ko,e.note]),make:e=>[v0(d1(d,e.n),b0(d1(d,e.n),d,e.id),a),...f.map((e,t)=>({type:`listen`,mode:`choose`,audio:u,question:e.q,options:[e.right,...e.wrong.map(e=>e.text)],answers:[e.right],tags:[`listening`],notes:Object.fromEntries(e.wrong.map(e=>[e.text,e.why])),feedback:{explain:e.note,rule:i,tip:a,extra:{en:d1(d,t).en,ko:d1(d,t).ko}}})),...p.map((e,t)=>rv(e,d1(d,t+1),i,a)),...[2,3,1,0].map(t=>d1(d,e.n+t)).filter(e=>v1(e.en)>=3).slice(0,1).map(t=>d0(t.en,t.ko,iv(t,d1(d,e.n+1),i,a))),f0(d1(d,e.n+1).en,iv(d1(d,e.n+1),d1(d,e.n+2),i,a))]}},ov=(e,t,n,r,i,a,o,s,c,l=!0)=>{let u=o1(s),d=tv(c),f=o.trim();return{kind:`reading`,title:e,titleKo:t,objective:n,points:r,frame:{rule:i,tip:a},phrases:u,listen:u.map(e=>[e.en,e.ko,e.note]),make:e=>{let t=u.filter(e=>b1(e.en)),n=u.filter(e=>v1(e.en)>=3);return[...d.map((e,t)=>({type:`read`,passage:f,question:e.q,answer:0,options:[{text:e.right,why:e.note},...e.wrong],tags:[`reading`],feedback:{explain:e.note,rule:i,tip:a,extra:{en:d1(u,t).en,ko:d1(u,t).ko}}})),v0(d1(u,e.n),b0(d1(u,e.n),u,e.id),a),...n.length?[d0(d1(n,e.n+1).en,d1(n,e.n+1).ko,iv(d1(n,e.n+1),d1(u,e.n),i,a))]:[],...l&&t.length?[y0(d1(t,e.n+3),d1(u,e.n),a)]:[],f0(d1(u,e.n+2).en,iv(d1(u,e.n+2),d1(u,e.n),i,a))]}}},sv=e=>e.split(`;`).map(e=>{let[t,n]=e.split(`=>`).map(e=>e.trim());if(!n)throw Error(`Starter content: no label in "${e}"`);return{pattern:`(^|[^a-z])(${t.split(`,`).map(e=>y1(e.trim()).replace(/ /g,`\\s+`)).join(`|`)})(?![a-z])`,label:n}}),cv=(e,t,n,r,i,a,o,s,c)=>{let l=o1(o),u=nv(s),d=c.trim()?r1(c,6):[];return{kind:`speaking`,title:e,titleKo:t,objective:n,points:r,frame:{rule:i,tip:a},phrases:l,listen:l.map(e=>[e.en,e.ko,e.note]),make:e=>[f0(d1(l,0).en,iv(d1(l,0),d1(l,1),i,a)),v0(d1(l,1),b0(d1(l,1),l,e.id),a),...u.map((e,t)=>rv(e,d1(l,t),i,a)),f0(d1(l,2).en,iv(d1(l,2),d1(l,0),i,a)),...l.filter(e=>v1(e.en)>=3).slice(-1).map(e=>d0(e.en,e.ko,iv(e,d1(l,2),i,a))),...d.map(([e,t,n,r,o,s])=>({type:`speak`,mode:`respond`,target:e,promptKo:t,requirements:sv(n),tags:[`speaking`],feedback:{explain:s,rule:i,tip:a,extra:{en:r,ko:o}}}))]}},lv=(e,t,n,r,i,a,o,s,c)=>{let l=s1(o,i,a),u=r1(s,3).map(([e,t,n])=>({ko:e,answers:t.split(` / `),note:n})),[d,f,p,m,h,g]=r1(c,6)[0],ee=[...l,...u.map(e=>({en:e.answers[0],ko:e.ko,note:e.note}))];return{kind:`writing`,title:e,titleKo:t,objective:n,points:r,mistakes:l,frame:{rule:i,tip:a},phrases:ee,listen:ee.map(e=>[e.en,e.ko,e.note]),make:()=>[d0(l[0].en,l[0].ko,m0(l[0],l[1])),...l.slice(1).map(e=>g0(e,l[0])),...u.map((e,t)=>({type:`translate`,direction:`ko-en`,source:e.ko,answers:[...e.answers,...e.answers.flatMap(S1)],tags:[`writing`],feedback:{explain:e.note,rule:i,tip:a,extra:{en:d1(ee,t).en,ko:d1(ee,t).ko}}})),{type:`write`,prompt:d,promptKo:f,minWords:Number(p),requirements:sv(m),sample:h,tags:[`writing`],feedback:{explain:g,rule:i,tip:a,extra:{en:ee[0].en,ko:ee[0].ko}}}]}},uv=e=>({kind:`listening`,title:`Unit ${e} review`,titleKo:`단원 복습`,objective:`이 단원에서 배운 소리, 낱말, 문장을 섞어서 다시 연습합니다.`,points:`잊는 것은 당연합니다: 새로 배운 낱말은 며칠만 지나도 흐려집니다. 그래서 다시 만나는 것이 새로 배우는 것만큼 중요합니다.
 시험 전 마지막 연습: 틀린 문제는 끝에 한 번 더 나옵니다. 여기서 틀린 것은 시험에서 맞히면 됩니다.`,listen:[],make:e=>fv(e,0,!0)}),dv=e=>({kind:`exam`,title:`Unit ${e} exam`,titleKo:`${e}단원 시험`,objective:`이 단원에서 배운 내용을 확인합니다. 통과하면 다음 단원이 열립니다.`,points:`시험 보는 법: 75% 이상 맞히면 통과합니다. 통과하지 못해도 괜찮습니다. 틀린 부분을 다시 보고 언제든 또 볼 수 있습니다.
