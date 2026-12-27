@@ -121,6 +121,17 @@ export function diagnoseText(input: string, answers: string[], opt: Options = {}
   return { compare, open: opt.open, mistakes: issues.slice(0, MAX).map(tidy) };
 }
 
+/** Letter tiles: point at the first letter that is out of place. */
+function diagnoseSpelling(given: string[], letters: string[]): Diagnosis {
+  const word = letters.join("");
+  const i = letters.findIndex((c, k) => given[k] !== c);
+  const fix = `‘${word}’의 순서는 ${letters.join("-")}입니다. 글자 이름을 하나씩 소리 내어 말하면서 다시 놓아 보세요.`;
+  const mistake: Mistake = given.length <= i
+    ? { title: "글자가 남음", why: `여기까지는 맞았지만 글자 ${letters.length - given.length}개를 놓지 않았습니다. 다음 글자는 ${letters[i]}입니다.`, fix }
+    : { title: `${i + 1}번째 글자`, why: `${i + 1}번째 자리에는 ${letters[i]} 글자가 와야 하는데 ${given[i]} 글자를 놓았습니다.${i > 0 ? ` 그 앞의 ${letters.slice(0, i).join("-")}까지는 맞았습니다.` : ""}`, fix };
+  return { compare: { given: [{ text: given.join(""), mark: true }], right: [{ text: word, mark: false }] }, mistakes: [mistake] };
+}
+
 const UNCHANGED: Mistake = { title: "아직 고치지 않음", why: "주어진 문장을 그대로 냈습니다.", fix: "" };
 
 function requirementFix(pattern: string, sample: string): string | null {
@@ -184,7 +195,7 @@ export function diagnose(ex: Exercise, r: Response, result: GradeResult): Diagno
     case "listen": {
       if (r.kind !== "choice") return diagnoseText(text, ex.answers, { listening: true });
       const picked = ex.options?.[r.index] ?? "";
-      const note = listenNotes[ex.id]?.[picked];
+      const note = ex.notes?.[picked] ?? listenNotes[ex.id]?.[picked];
       if (note) return { mistakes: [{ title: picked, why: note, fix: "그 부분만 느린 재생으로 한 번 더 들어 보세요." }] };
       if (hangul.test(picked) || !matchesAny(ex.audio, ex.answers)) return null;
       return diagnoseText(picked, ex.answers, { listening: true });
@@ -233,6 +244,7 @@ export function diagnose(ex: Exercise, r: Response, result: GradeResult): Diagno
     case "translate":
       return diagnoseText(text, ex.answers, { open: true });
     case "order": {
+      if (ex.spell) return diagnoseSpelling(text.split(" "), ex.words);
       const d = diagnoseText(text, ex.answers);
       const left = ex.words.length - text.trim().split(/\s+/).length;
       if (left > 0 && ex.words.every((w) => !w.includes(" ")) && !d.mistakes.some((m) => m.title === "문장이 끝나지 않음")) d.mistakes.unshift({ title: "남은 단어", why: `단어 ${left}개를 쓰지 않았습니다.`, fix: "이 문제는 주어진 단어를 모두 써야 합니다. 확인을 누르기 전에 남은 단어가 있는지 보세요." });

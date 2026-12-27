@@ -540,5 +540,7 @@
  "들려준 내용": "Söylenen metin",
  "이 브라우저에서는 이 소리를 재생할 수 없어요. Chrome이나 Safari에서 열어 보세요.": "Bu tarayıcı bu sesi çalamıyor. FluentPath'i Chrome veya Safari'de açmayı dene.",
  "시험 전 총정리": "Sınav öncesi tekrar",
- "시험에는 이 단원에서 배운 내용이 나와요. 아래 내용을 훑어보고 시작하세요.": "Sınavda bu ünitede öğrendiklerin çıkar. Bu sayfaya göz at, sonra başla."
+ "시험에는 이 단원에서 배운 내용이 나와요. 아래 내용을 훑어보고 시작하세요.": "Sınavda bu ünitede öğrendiklerin çıkar. Bu sayfaya göz at, sonra başla.",
+ "글자를 순서대로 눌러 단어를 만드세요": "Kelimeyi oluşturmak için harflere sırayla dokunun",
+ "영어가 처음이라면 여기서. 알파벳부터 첫 대화까지": "İngilizceye sıfırdan mı başlıyorsunuz? Buradan başlayın: alfabeden ilk konuşmaya"
 }

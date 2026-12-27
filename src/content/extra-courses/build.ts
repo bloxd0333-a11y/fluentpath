@@ -83,7 +83,7 @@ interface UnitDraft {
 }
 export const unit = (level: CEFR, title: string, titleKo: string, objective: string, lessons: LessonDraft[]): UnitDraft => ({ level, title, titleKo, objective, lessons });
 
-const DIFFICULTY: Record<CEFR, Lesson["difficulty"]> = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 5 };
+const DIFFICULTY: Record<CEFR, Lesson["difficulty"]> = { A0: 1, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 5 };
 
 export function course(id: string, group: CourseGroup, title: string, titleKo: string, description: string, units: UnitDraft[]): { course: ExtraCourse; lessons: Lesson[] } {
   const lessons: Lesson[] = [];

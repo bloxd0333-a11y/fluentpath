@@ -1,5 +1,6 @@
 import type { FillExercise, McqExercise } from "./types";
 import { courses, lessonById } from "./courses";
+import { starterUnits } from "./starter";
 
 /**
  * Level test questions, picked by hand from the unit exams: only ones that make sense
@@ -7,6 +8,8 @@ import { courses, lessonById } from "./courses";
  * Written as unit id -> question numbers of that unit's exam.
  */
 const PICKS: Record<string, number[]> = {
+  // The starter exams are built with three questions that need no sound first.
+  ...Object.fromEntries(starterUnits.map((u) => [u.id, [1, 2, 3]])),
   "a1-u1": [3, 8], "a1-u2": [1, 8], "a1-u3": [2, 6], "a1-u4": [1, 5],
   "a1-u5": [2, 4, 5], "a1-u6": [1, 2, 5], "a1-u7": [1, 2, 6], "a1-u8": [2, 5],
   "a1-u9": [1, 2, 5], "a1-u10": [2, 5, 6], "a1-u11": [2, 5], "a1-u12": [2, 5],
@@ -39,7 +42,7 @@ export const UNITS_PER_BAND = 4;
 export interface PlacementItem {
   ex: McqExercise | FillExercise;
   unitId: string;
-  /** Group of four units the question belongs to, counted from A1 unit 1. */
+  /** Group of four units the question belongs to, counted from the first starter unit. */
   band: number;
 }
 

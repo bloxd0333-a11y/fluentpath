@@ -1,5 +1,6 @@
 import type { VocabEntry } from "./types";
 import { extraVocab } from "./extra";
+import { starterVocab } from "./starter";
 
 export const vocabulary: VocabEntry[] = [
   // ── A1 · Unit 1: Greetings & introductions ─────────────────────────────
@@ -6998,5 +6999,6 @@ export const vocabulary: VocabEntry[] = [
     usage: "자신의 생각과 같은 의견만 듣게 되어 생각이 더 굳어지는 상황.",
   },
   ...extraVocab,
+  ...starterVocab,
 ];
 export const vocabById = Object.fromEntries(vocabulary.map((v) => [v.id, v]));

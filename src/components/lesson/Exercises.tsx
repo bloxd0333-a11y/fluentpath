@@ -31,6 +31,7 @@ export function exerciseTitle(ex: Exercise) {
 function exerciseTitleKo(ex: Exercise) {
   if (ex.type === "translate") return ex.direction === "ko-en" ? "영어로 번역하세요" : "한국어로 번역하세요";
   if (ex.type === "speak") return ex.mode === "repeat" ? "듣고 따라 말해 보세요" : "질문에 영어로 답해 보세요";
+  if (ex.type === "order" && ex.spell) return "글자를 순서대로 눌러 단어를 만드세요";
   if (ex.type === "listen") return ex.mode === "type" ? "듣고 들리는 문장을 쓰세요" : "들리는 것을 고르세요";
   return TITLES[ex.type];
 }
@@ -131,7 +132,11 @@ function shuffle<T>(arr: T[], seed: string): T[] {
 }
 
 function OrderAnswer({ ex, setResponse, locked }: { ex: Extract<Exercise, { type: "order" }>; setResponse: Props["setResponse"]; locked: boolean }) {
-  const bank = useMemo(() => shuffle(ex.words.map((w, i) => ({ w, i })), ex.id), [ex]);
+  const bank = useMemo(() => {
+    const tiles = shuffle(ex.words.map((w, i) => ({ w, i })), ex.id);
+    // A short word can come out of the shuffle already in order.
+    return tiles.map((t) => t.w).join(" ") === ex.words.join(" ") ? tiles.reverse() : tiles;
+  }, [ex]);
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => setPicked([]), [ex.id]);
   const update = (p: number[]) => {
@@ -140,9 +145,9 @@ function OrderAnswer({ ex, setResponse, locked }: { ex: Extract<Exercise, { type
   };
   return (
     <div>
-      <div className="four-line mb-6 flex min-h-[4em] flex-wrap content-start gap-x-2 text-2xl" aria-label={tr("만든 문장")}>
+      <div className={cn("four-line mb-6 flex min-h-[4em] flex-wrap content-start text-2xl", !ex.spell && "gap-x-2")} aria-label={tr("만든 문장")}>
         {picked.map((i) => (
-          <button key={i} disabled={locked} onClick={() => update(picked.filter((x) => x !== i))} className="animate-pop h-[2em] rounded-[3px] px-1 hover:line-through">
+          <button key={i} disabled={locked} onClick={() => update(picked.filter((x) => x !== i))} className={cn("animate-pop h-[2em] rounded-[3px] hover:line-through", !ex.spell && "px-1")}>
             {ex.words[i]}
           </button>
         ))}

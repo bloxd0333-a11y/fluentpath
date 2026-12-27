@@ -65,9 +65,14 @@ export function nextQuestion(answers: PlacementAnswer[], seed: string): Placemen
   const left = placementItems.filter((i) => !used.has(i.ex.id));
   // Prefer units that have not come up yet, so one weak topic does not decide the result.
   const rank = (i: PlacementItem) => (usedUnits.has(i.unitId) ? 2 ** 32 : 0) + hash(i.ex.id + seed);
+  const first: { item: PlacementItem; rank: number }[] = [];
+  for (const item of left) {
+    const r = rank(item);
+    if (!first[item.band] || r < first[item.band].rank) first[item.band] = { item, rank: r };
+  }
   let best: { item: PlacementItem; left: number } | null = null;
   for (const b of BANDS) {
-    const item = left.filter((i) => i.band === b).sort((x, y) => rank(x) - rank(y))[0];
+    const item = first[b]?.item;
     if (!item) continue;
     const right = p.reduce((sum, x, s) => sum + x * likelihood(s, item, true, false), 0);
     const expected = right * entropy(update(p, item, true, false)) + (1 - right) * entropy(update(p, item, false, false));
