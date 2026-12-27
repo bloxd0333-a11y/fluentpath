@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-26 (extra courses added; all 1,028 curriculum lessons are written)
+Last updated: 2026-12-27 (accounts, sync, leagues and friends live)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -25,18 +25,17 @@ Last updated: 2026-12-26 (extra courses added; all 1,028 curriculum lessons are 
 | Spaced repetition | new words and missed questions scheduled now → 1 → 3 → 7 → 14 → 30 days; review session | unit test + browser run |
 | Profile & stats | level, XP, streak, lessons, words, accuracy, study time, 7-day XP chart, weekly report vs last week, accuracy per skill, achievements, settings (theme, level, goal, challenge mode, private ranking, reminders) | browser run |
 | Persistence | guest progress survives reloads (localStorage) | browser run |
+| Accounts, cloud sync, leagues, friends (live 2026-12-27) | Email + password sign-up, guest progress kept at sign-in, progress combined across devices by three-way merge (`src/lib/merge.ts`), weekly league, friend codes. Supabase project `fluentpath` (`cazfgttimtkrxzgbcust`, Seoul, free plan) | sign-up, sync, offline changes, league, friends and account switching run in browsers against the online database; promotion, access rules and lost replies tested on a local copy of the server |
 | Database | full schema with RLS, triggers, league settle / league board / friends RPCs, seed of all content | ran against a local Postgres (PGlite) |
 | Build | `next build` passes, TypeScript strict, 28 tests pass, no console errors across pages | |
 | Published link | `npm run build:artifact` builds a single-page version (hash routes, same code, `artifact/`) that runs as a claude.ai artifact. Progress is saved in the browser. AI tutor, sign-in, leagues and microphone input are unavailable there; speaking exercises fall back to typing | every page opened headlessly in the built version, plus a headless play-through of all 200 patch lessons in order: 200/200 passed, 0 correct answers rejected, no console errors. Second batch: website build, A1 + A2 U1–U7 (230 lessons) and A2 U8–U16 (94 lessons) played through, 0 rejected, no console errors |
 
 ## Built but not yet verified live
-- **Supabase sign-in, cloud sync, leagues, friends (2026-12-24, branch `accounts-sync`, not live yet):** tested end to end on a local copy of the server (Postgres, Supabase Auth, PostgREST) with the website build in three browsers: sign-up, guest progress kept, two devices merged, friends, leagues, promotion, access rules. The online Supabase project `fluentpath` (`cazfgttimtkrxzgbcust`, Seoul, free plan) exists but is empty. Left: apply `supabase/migrations/0001` and `0002` there, turn off "Confirm email" (or set up an email provider), repeat the test online, then publish.
-- Sync works by three-way merge (`src/lib/merge.ts`), so devices add to each other's progress instead of overwriting it. The app reads lessons from its own code, so `supabase/seed.sql` is not needed for accounts.
 - **AI tutor:** route and UI are done; needs `ANTHROPIC_API_KEY` on the server. Without it the page explains what is missing.
 - **Speech recognition:** works in Chrome/Edge/Safari; Firefox falls back to typing. Scoring compares recognised words, not individual phonemes.
 
 ## Remaining work
-1. Connect Supabase project, apply migration + seed, test sign-up, sync across two browsers, leagues.
+1. Accounts: "Confirm email" is off because the built-in Supabase email only reaches the project team. Add an email provider (SMTP), then turn it on and add password reset. The free plan pauses a project after about a week without use.
 2. Push code to a GitHub repo and deploy on Vercel.
 3. Content: the curriculum is complete. Early batch log:
    - Batch 1 (2026-12-18): A1 U1 l5–l9, A1 U2 l4–l6, l8 → 26/1,028.
