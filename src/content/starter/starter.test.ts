@@ -39,6 +39,10 @@ describe("starter level", () => {
     ];
     expect(bad).toEqual([]);
   });
+  it("keeps Korean out of the English that is read aloud, ordered or typed", () => {
+    const mixed = all.flatMap((e) => [e.feedback.extra.en, ...(e.type === "order" ? e.answers : []), ...(e.type === "listen" ? [e.audio] : []), ...(e.type === "speak" ? [e.target] : [])]).filter((t) => /[가-힣]/.test(t));
+    expect(mixed).toEqual([]);
+  });
   it("does not ask the same question twice in a lesson", () => {
     const key = (e: Exercise) => JSON.stringify({ ...e, id: 0, tags: 0, feedback: 0 });
     expect(starterLessons.flatMap((l) => repeats(l.exercises.map(key)).map((k) => `${l.id} ${k}`))).toEqual([]);

@@ -550,8 +550,8 @@ picture|그림, 사진|픽쳐|손으로 그린 것과 찍은 것에 모두 씁�
       `손이 닿으면 this, 멀면 that: this는 ‘이것’, that은 ‘저것, 그것’입니다. 거리만 생각하면 됩니다.
 사람에게도 씁니다: This is my friend.는 ‘이쪽은 제 친구예요’라는 소개입니다.`,
       "This is … (가까이) / That is … (멀리)", "말하면서 손으로 가리키세요. 가까우면 this, 멀면 that입니다.",
-      `{This} is my phone. (손에 들고)|이것은 제 전화기예요.|손에 든 가까운 물건은 this입니다.|That: that은 멀리 있는 것을 가리킵니다.; !He: he는 사람에게 씁니다.
-{That} is my car. (멀리 가리키며)|저것은 제 차예요.|멀리 있는 것은 that입니다.|This: this는 가까이 있는 것을 가리킵니다.; !She: she는 사람에게 씁니다.
+      `{This} is my phone.|(손에 들고) 이것은 제 전화기예요.|손에 든 가까운 물건은 this입니다.|That: that은 멀리 있는 것을 가리킵니다.; !He: he는 사람에게 씁니다.
+{That} is my car.|(멀리 가리키며) 저것은 제 차예요.|멀리 있는 것은 that입니다.|This: this는 가까이 있는 것을 가리킵니다.; !She: she는 사람에게 씁니다.
 This {is} a window.|이것은 창문이에요.|this는 하나이므로 is와 씁니다.|!are: are는 여러 개일 때 씁니다.; !am: am은 I와만 씁니다.
 {Is} this your bag?|이것이 당신의 가방인가요?|is를 앞으로 보내면 질문이 됩니다.|!Are: this는 하나이므로 is입니다.; !Do: 무엇인지 물을 때는 is로 시작합니다.
 That is {not} my key.|저것은 제 열쇠가 아니에요.|is 뒤에 not을 놓습니다.|!no: 문장 안에서는 not을 씁니다.; !don't: is가 있는 문장에는 don't를 쓰지 않습니다.`),
