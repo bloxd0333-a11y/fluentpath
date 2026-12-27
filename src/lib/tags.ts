@@ -1,8 +1,8 @@
-import { lessons } from "@/content/courses";
+import { lessons, unitById } from "@/content/courses";
 import { grammarById } from "@/content/grammar";
 import { vocabById } from "@/content/vocabulary";
 import { pronunciationById } from "@/content/pronunciation";
-import { getLang, tr } from "./i18n";
+import { getLang, pick, tr } from "./i18n";
 
 const SKILL_KO: Record<string, string> = { reading: "읽기", listening: "듣기", speaking: "말하기", writing: "쓰기" };
 
@@ -93,6 +93,7 @@ const LABELS: Record<string, string> = {
 
 export function tagLabel(tag: string): string {
   const [kind, id] = tag.split(":");
+  if (kind === "course" && unitById[id]) return pick(unitById[id].titleKo, unitById[id].title);
   if (getLang() !== "ko") {
     if (kind === "grammar" && grammarById[id]) return grammarById[id].title;
     if (kind === "pron" && pronunciationById[id]) return `${tr("발음")}: ${pronunciationById[id].title}`;

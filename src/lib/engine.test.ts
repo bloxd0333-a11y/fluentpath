@@ -60,7 +60,7 @@ describe("grading", () => {
   it("order exercises use exactly the given words", () => {
     for (const l of lessons)
       for (const ex of l.exercises)
-        if (ex.type === "order") expect([...ex.words].sort().join(" "), ex.id).toBe(ex.answers[0].split(" ").sort().join(" "));
+        if (ex.type === "order") expect(ex.words.join(" ").split(" ").sort().join(" "), ex.id).toBe(ex.answers[0].split(" ").sort().join(" "));
   });
 });
 
@@ -218,8 +218,8 @@ describe("curriculum blueprint", () => {
   });
   it("every authored lesson sits in a planned slot of the same kind", async () => {
     const { plannedById } = await import("@/content/blueprint");
-    const { lessons } = await import("@/content/courses");
-    for (const l of lessons) {
+    const { coreLessons } = await import("@/content/courses");
+    for (const l of coreLessons) {
       expect(plannedById[l.id], l.id).toBeDefined();
       expect(plannedById[l.id].kind, l.id).toBe(l.kind);
     }

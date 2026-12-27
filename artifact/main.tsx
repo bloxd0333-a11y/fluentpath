@@ -5,6 +5,8 @@ import { ProgressProvider } from "@/lib/store";
 import { AppShell } from "@/components/AppShell";
 import { hashToPath, useHash } from "./router";
 import Home from "@/app/page";
+import Courses from "@/app/courses/page";
+import CoursePage from "@/app/courses/[id]/page";
 import Practice from "@/app/practice/page";
 import Profile from "@/app/profile/page";
 import Shop from "@/app/shop/page";
@@ -18,6 +20,7 @@ import SessionPage from "@/app/session/[kind]/page";
 
 const PAGES: Record<string, ComponentType> = {
   "/": Home,
+  "/courses": Courses,
   "/practice": Practice,
   "/profile": Profile,
   "/shop": Shop,
@@ -31,6 +34,7 @@ const PAGES: Record<string, ComponentType> = {
 function Routes() {
   const path = hashToPath(useHash());
   if (path.startsWith("/lesson/")) return <LessonPage key={path} />;
+  if (path.startsWith("/courses/")) return <CoursePage key={path} />;
   if (path.startsWith("/session/")) return <SessionPage key={path} />;
   const Page = PAGES[path] ?? Home;
   return <Page key={path} />;

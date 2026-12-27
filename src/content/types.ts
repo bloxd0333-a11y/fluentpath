@@ -149,6 +149,8 @@ export interface ListenExercise extends ExerciseBase {
   /** Text spoken with text-to-speech. */
   audio: string;
   mode: "type" | "choose";
+  /** What to listen for ("choose"). Without one, the learner picks what they heard. */
+  question?: string;
   options?: string[];
   answers: string[];
 }
@@ -202,6 +204,12 @@ export type LessonKind =
   | "speaking"
   | "exam";
 
+/** Short study page shown before the exercises of an extra-course lesson. */
+export interface LessonGuide {
+  points: { heading: string; body: string }[];
+  phrases: { en: string; ko: string }[];
+}
+
 export interface Lesson {
   id: string;
   unitId: string;
@@ -213,6 +221,7 @@ export interface Lesson {
   grammarTopicId?: string;
   vocabIds?: string[];
   pronunciationId?: string;
+  guide?: LessonGuide;
   exercises: Exercise[];
   /** Completion criterion: minimum accuracy (0–1) to pass. */
   passAccuracy: number;

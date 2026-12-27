@@ -170,7 +170,7 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
   if (!item) return null;
 
   return (
-    <div className="flex min-h-dvh flex-col pb-40 pt-4">
+    <div className={cn("flex min-h-dvh flex-col pt-4", result ? "pb-[72dvh]" : "pb-40")}>
       <div className="mb-6 flex items-center gap-3">
         <button onClick={() => (tally.total > 0 ? setConfirmExit(true) : onExit())} className="rounded-xl p-2 text-[var(--muted)] hover:bg-[var(--surface-2)]" aria-label={tr("나가기")}><X /></button>
         <div className="flex h-2.5 flex-1 gap-[3px]" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={firstPassTotal} aria-label={tr("진행도")}>

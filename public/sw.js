@@ -1,7 +1,7 @@
 /* FluentPath service worker: makes the app installable and usable offline.
    Pages: network first, falling back to the last copy saved.
    Scripts, styles, icons and fonts: served from the cache, refreshed in the background. */
-const CACHE = "fluentpath-v2";
+const CACHE = "fluentpath-v3";
 const START = new URL("./", self.registration.scope).href;
 
 self.addEventListener("install", (event) => {
