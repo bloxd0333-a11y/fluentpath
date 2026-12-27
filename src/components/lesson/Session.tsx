@@ -134,9 +134,12 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
   };
 
   const finish = useCallback(() => {
-    const summary = onFinish(tally);
-    setDone({ summary });
-  }, [onFinish, tally]);
+    // Out of hearts: the questions that were not reached count as wrong.
+    const missing = outOfHearts ? items.filter((i) => !answered.has(i.ex.id)).length : 0;
+    const final = { ...tally, total: tally.total + missing };
+    setTally(final);
+    setDone({ summary: onFinish(final) });
+  }, [onFinish, tally, outOfHearts, items, answered]);
 
   const next = () => {
     setResult(null);

@@ -74,6 +74,12 @@ export default function LearnPage() {
           )}
 
           <CourseSwitch active="core" />
+          {!state.placement && (
+            <Link href="/placement" className="mb-6 flex items-center gap-3 border-y border-[var(--border)] py-3 hover:bg-[var(--surface-2)]">
+              <span className="keep-all">{tr("이미 아는 내용이 있나요?")} <b>{tr("레벨 테스트로 시작 지점 찾기")}</b></span>
+              <ChevronRight size={18} className="ml-auto shrink-0" />
+            </Link>
+          )}
           <div className="mb-3 grid grid-cols-6 border-b border-[var(--border)]" role="tablist" aria-label={tr("CEFR 레벨")}>
             {courses.map((c) => (
               <button

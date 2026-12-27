@@ -5,7 +5,7 @@ import { ChevronDown, Lock } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { lessonById } from "@/content/courses";
 import type { Lesson, Unit } from "@/content/types";
-import { isLessonUnlocked, isUnitUnlocked, type ProgressState } from "@/lib/progress";
+import { isLessonUnlocked, isSkipTest, isUnitUnlocked, unitSkip, type ProgressState } from "@/lib/progress";
 import { ButtonLink, cn } from "@/components/ui";
 import { KIND_META } from "@/components/learn/LessonIcon";
 import { PenRing } from "@/components/pen";
@@ -31,6 +31,8 @@ export function UnitChapter({ unit: u, state, nextId, open, onToggle, onPick }: 
   const unlocked = isUnitUnlocked(state, u.id);
   const passed = u.lessonIds.filter((id) => state.lessons[id]?.passed).length;
   const authored = u.lessonIds.length > 0;
+  const skipped = unitSkip(state, u.id) !== null;
+  const exam = u.lessonIds.map((id) => lessonById[id]).find((l) => l.kind === "exam");
   return (
     <section aria-labelledby={`${u.id}-t`} className="border-t border-[var(--text)] last:border-b">
       <button onClick={onToggle} aria-expanded={open} aria-controls={`${u.id}-l`} className="group grid w-full grid-cols-[3rem_1fr_auto] items-start gap-x-3 py-5 text-left sm:grid-cols-[4.5rem_1fr_auto]">
@@ -41,13 +43,20 @@ export function UnitChapter({ unit: u, state, nextId, open, onToggle, onPick }: 
           <span className="keep-all mt-1 block text-sm text-[var(--muted)]">{u.objective}</span>
         </span>
         <span className="flex items-center gap-2 pt-1 text-sm tabular-nums text-[var(--muted)]">
-          {authored ? `${passed}/${u.lessonIds.length}` : tr("준비 중")}
+          {skipped ? tr("건너뜀") : authored ? `${passed}/${u.lessonIds.length}` : tr("준비 중")}
           <ChevronDown size={18} className={cn("transition-transform", open && "rotate-180")} />
         </span>
       </button>
       {open && (
         <div id={`${u.id}-l`} className="pb-6 sm:pl-[4.5rem]">
           {authored && !unlocked && <p className="keep-all mb-2 text-sm text-[var(--muted)]"><Lock size={14} className="mr-1 inline align-[-0.1em]" />{tr("이전 단원을 마치면 열려요.")}</p>}
+          {skipped && <p className="keep-all mb-3 text-sm text-[var(--muted)]">{tr("이 단원을 건너뛰었어요. 레슨은 언제든 다시 볼 수 있어요.")}</p>}
+          {!skipped && exam && isSkipTest(state, exam) && (
+            <div className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-xl bg-[var(--surface-2)] p-4">
+              <p className="keep-all min-w-52 flex-1 text-sm">{tr("이미 아는 단원인가요? 시험에 통과하면 단원 전체를 건너뛸 수 있어요.")}</p>
+              <ButtonLink href={`/lesson/${exam.id}`} variant="secondary" className="px-4 py-2 text-sm">{tr("시험 보고 건너뛰기")}</ButtonLink>
+            </div>
+          )}
           <ol>
             {u.planned.map((p, i) => {
               const l = lessonById[p.id];
@@ -102,6 +111,7 @@ export function LessonPreview({ lesson }: { lesson: Lesson }) {
         {tr(KIND_META[lesson.kind].label)} · {tr("{n}문제", { n: lesson.exercises.length })} · +{xp} XP · {tr("난이도")} {lesson.difficulty}/5
       </p>
       <p className="mt-1 text-sm text-[var(--muted)]">{tr("통과 기준: 정답률 {n}% 이상", { n: Math.round(lesson.passAccuracy * 100) })}</p>
+      {isSkipTest(state, lesson) && <p className="keep-all mt-1 text-sm text-[var(--muted)]">{tr("지금 통과하면 이 단원을 건너뛰어요. 하트는 줄지 않아요.")}</p>}
       {rec && <p className="mt-1 text-sm text-[var(--muted)]">{tr("최고 정답률 {pct}% · 시도 {n}회", { pct: Math.round(rec.bestAccuracy * 100), n: rec.attempts })}</p>}
       <div className="mt-5 flex flex-col gap-2">
         {can ? (

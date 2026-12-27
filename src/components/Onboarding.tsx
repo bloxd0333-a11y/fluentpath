@@ -8,6 +8,8 @@ import type { CEFR } from "@/content/types";
 import { Button, cn } from "./ui";
 import { pick, tr } from "@/lib/i18n";
 import { DoodleArt } from "./art";
+import { applyPlacement } from "@/lib/progress";
+import { PlacementTest } from "./PlacementTest";
 
 const GOALS = [
   { xp: 30, label: "가볍게", desc: "하루 5분" },
@@ -17,14 +19,39 @@ const GOALS = [
 ];
 
 export function Onboarding() {
-  const { update, cloud, session } = useStore();
+  const { state, update, cloud, session } = useStore();
   const [step, setStep] = useState(0);
   const [name, setName] = useState("");
   const [level, setLevel] = useState<CEFR>("A1");
   const [goal, setGoal] = useState(50);
+  const [testing, setTesting] = useState(false);
+  /** Starting unit found by the level test. */
+  const [startAt, setStartAt] = useState<string | null>(state.placement?.unitId ?? null);
 
   const finish = () =>
-    update((s) => ({ ...s, profile: { ...s.profile, displayName: name.trim() || "Learner", cefr: level, dailyGoalXp: goal, onboarded: true } }));
+    update((s) => {
+      const next = { ...s, profile: { ...s.profile, displayName: name.trim() || "Learner", cefr: level, dailyGoalXp: goal, onboarded: true } };
+      return startAt ? applyPlacement(next, startAt) : next;
+    });
+
+  if (testing) {
+    const leave = (unitId: string | null) => {
+      setStartAt(unitId);
+      setTesting(false);
+      setStep(2);
+    };
+    return (
+      <div className="fixed inset-0 z-50 overflow-y-auto bg-[var(--bg)]">
+        <div className="mx-auto max-w-2xl px-4">
+          <PlacementTest
+            onExit={() => setTesting(false)}
+            onStart={leave}
+            decline={{ label: tr("처음부터 시작하기"), onClick: () => { setLevel("A1"); leave(null); } }}
+          />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-[var(--bg)]">
@@ -67,7 +94,12 @@ export function Onboarding() {
           <div className="animate-rise flex flex-1 flex-col">
             <h1 className="text-2xl font-black">{tr("지금 영어 실력은 어느 정도인가요?")}</h1>
             <p className="keep-all mt-2 text-sm text-[var(--muted)]">{tr("언제든 프로필에서 바꿀 수 있어요. 다른 레벨의 첫 단원도 항상 열려 있습니다.")}</p>
-            <div className="mt-6 flex flex-col gap-2">
+            <button onClick={() => setTesting(true)} className="panel mt-6 rounded-xl px-5 py-4 text-left transition hover:opacity-90">
+              <span className="block text-lg font-extrabold">{tr("레벨 테스트로 시작 지점 찾기")}</span>
+              <span className="keep-all mt-1 block text-sm">{tr("약 5분이면 내 실력에 맞는 단원을 찾아 드려요.")}</span>
+            </button>
+            <p className="keep-all mt-6 font-bold">{tr("또는 직접 고르세요")}</p>
+            <div className="mt-2 flex flex-col gap-2">
               {courses.map((c) => (
                 <button
                   key={c.level}
@@ -86,7 +118,7 @@ export function Onboarding() {
               ))}
             </div>
             <div className="flex-1" />
-            <Button className="mt-8 w-full" onClick={() => setStep(2)}>{tr("계속하기")}</Button>
+            <Button className="mt-8 w-full" onClick={() => { setStartAt(null); setStep(2); }}>{tr("계속하기")}</Button>
           </div>
         )}
 
