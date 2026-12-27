@@ -1,4 +1,4 @@
-/** Explanations for the A2 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the A2 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const a2 = `
 @a2-u1-l4
 # 여행 이야기의 네 가지 재료
@@ -1161,4 +1161,292 @@ unless는 '~가 아니라면'이므로 뒤에 긍정문이 옵니다. Don't add 
 - If the leaves turn brown, move it into the shade. | 잎이 갈색으로 변하면 그늘로 옮긴다.
 - Don't move it unless it needs more light. | 빛이 더 필요한 게 아니면 옮기지 않는다.
 x How to making tea | How to make tea | how to 뒤에는 동사원형을 씁니다.
+
+@a2-u1-l1
+# trip, travel, visit
+trip은 다녀오는 여행 한 번을 세는 명사로 go on a trip이라고 합니다. travel은 주로 '여행하다'라는 동사입니다. visit는 바로 뒤에 장소나 사람이 오고 to를 쓰지 않습니다. '~에 묵다'는 stay at + 숙소, stay in + 도시입니다.
+# amazing과 amazed
+대단한 것은 amazing, 놀란 사람은 amazed입니다. view는 창문이나 산에서 보이는 '경치'이고 '견해'라는 뜻도 있습니다. 해변의 모래 위에 있는 것이라 on the beach라고 합니다.
+- We stayed in a small hotel. | 우리는 작은 호텔에 묵었다.
+- The view from the top was amazing. | 정상에서 본 경치는 놀라웠다.
+x We visited at the museum. | We visited the museum. | visit 뒤에는 전치사가 없습니다.
+
+@a2-u1-l5
+# 여행 단어의 짝
+pack a bag(짐을 싸다), book a flight(항공편을 예약하다), rent a car(차를 빌리다), buy souvenirs(기념품을 사다)처럼 동사와 함께 외우세요. 비행기를 놓치는 것은 miss로, lose(잃어버리다)와 다릅니다.
+# go + -ing
+관광하러 가는 것은 go sightseeing입니다. go와 -ing 사이에 to를 넣지 않습니다. go shopping, go hiking과 같은 모양입니다. rent는 돈을 내고 빌리는 것, borrow는 공짜로 빌리는 것입니다. rent가 명사면 '집세'입니다. sightseeing과 luggage는 셀 수 없습니다.
+- We rented bikes for the day. | 우리는 하루 동안 자전거를 빌렸다.
+- I missed the last bus. | 마지막 버스를 놓쳤다.
+x I lost my flight. | I missed my flight. | 시간을 놓친 것은 miss입니다.
+
+@a2-u2-l1
+# 인생의 순서대로
+dream(꿈) → goal(이루려고 정한 목표) → graduate(졸업하다) → career(직업 경력) → retire(은퇴하다)로 이어집니다. goal은 dream보다 구체적입니다. career는 오래 쌓아 가는 일의 길이고 job은 지금 하는 일자리 하나입니다.
+# 전치사 확인
+graduate는 바로 뒤에 학교가 올 수 없고 from이 필요합니다. save는 '돈을 모으다'일 때 save money, 무엇을 위해 모으는지는 for로 말합니다. save에는 '구하다', '저장하다'라는 뜻도 있습니다. 목표를 이루는 것은 reach나 achieve a goal입니다.
+- She graduated from high school in 2020. | 그녀는 2020년에 고등학교를 졸업했다.
+- I want a career in medicine. | 의료 분야에서 일하고 싶다.
+x I'm saving money to a car. | I'm saving money for a car. | 모으는 목적은 for로 말합니다.
+
+@a2-u2-l5
+# 확신의 크기
+definitely(틀림없이) > probably(아마 그럴 것이다) > perhaps(어쩌면) 순입니다. probably는 꽤 높은 가능성이라 '글쎄'와는 다릅니다. perhaps는 문장 맨 앞에 두는 일이 많습니다.
+# 부사의 자리
+probably와 definitely는 will 뒤에 옵니다. 하지만 won't가 있으면 그 앞에 둡니다. 한국어처럼 아무 데나 넣지 않도록 하세요. hope 뒤에는 앞일이라도 보통 현재시제를 쓰고, predict는 근거를 가지고 '예측하다'입니다. in the future는 '앞으로'입니다.
+- She'll probably be late. | 그녀는 아마 늦을 것이다.
+- Perhaps it will snow. | 어쩌면 눈이 올지도 모른다.
+x I will come definitely not. | I definitely won't come. | won't 앞에 둡니다.
+
+@a2-u3-l1
+# 도시를 견주는 형용사
+modern(현대적인), crowded(붐비는), noisy(시끄러운), convenient(편리한), safe(안전한), dangerous(위험한)는 모두 비교급으로 자주 쓰입니다. safe는 safer, y로 끝나는 noisy는 y를 i로 바꾸고 -er, 긴 단어는 앞에 more를 붙입니다. modern도 more를 씁니다.
+# convenient의 주어
+convenient는 물건이나 위치, 시간에 쓰는 말입니다. 사람을 주어로 쓰면 어색하므로 It's convenient for me처럼 it으로 말하세요. crowded는 사람이 많아 빽빽한 것이고 noisy는 소리가 큰 것입니다. safe의 반대가 dangerous입니다.
+- The market is more crowded at weekends. | 시장은 주말에 더 붐빈다.
+- Is this area safe at night? | 이 동네는 밤에 안전한가요?
+x more safe than | safer than | 짧은 단어에는 -er를 붙입니다.
+
+@a2-u3-l5
+# 도시와 시골의 짝
+도시에는 traffic(교통량)과 pollution(오염)이, countryside에는 nature(자연)와 peaceful한 분위기가 어울립니다. '시골에'는 in the countryside로 the가 꼭 붙습니다. country만 쓰면 '나라'로도 읽힙니다.
+# 셀 수 없는 세 단어
+traffic, pollution, nature는 셀 수 없어 -s를 붙이지 않고 a lot of, less와 씁니다. nature는 '자연'이라는 뜻일 때 the 없이 씁니다. neighbor는 이웃 사람이고 동네는 neighborhood입니다. 영국식 철자는 neighbour입니다. peaceful은 '조용하고 평화로운'입니다.
+- Our neighbors are very kind. | 우리 이웃들은 아주 친절하다.
+- There was less traffic today. | 오늘은 차가 덜 막혔다.
+x There were many traffics. | There was a lot of traffic. | traffic은 셀 수 없습니다.
+
+@a2-u4-l1
+# 유명함과 인기
+famous는 많은 사람이 아는 것, popular는 많은 사람이 좋아하는 것입니다. 전치사도 다릅니다. famous for + 이유, popular with + 좋아하는 사람들입니다. 유명해도 인기가 없을 수 있습니다.
+# 크기와 시간의 끝
+huge는 very big, tiny는 very small, ancient는 very old와 같습니다. 이미 강한 뜻이라 very를 붙이지 않습니다. ancient는 사람 나이가 아니라 아주 오래된 문명이나 건물에 씁니다. record는 명사일 때 앞, 동사일 때 뒤에 힘을 주며 '기록을 세우다'는 set, '깨다'는 break입니다.
+- Paris is famous for its art. | 파리는 예술로 유명하다.
+- The café is popular with students. | 그 카페는 학생들에게 인기가 있다.
+x a very huge building | a huge building | huge에 이미 '아주'가 들어 있습니다.
+
+@a2-u4-l5
+# 지형 이름과 the
+강, 대양, 사막 이름에는 the를 붙이고(the Nile, the Pacific Ocean, the Sahara Desert), 산 하나와 섬 하나의 이름에는 붙이지 않습니다(Mount Everest, Jeju Island). 여러 산이 이어진 산맥에는 the가 붙습니다.
+# 헷갈리는 철자와 소리
+desert(사막)는 s가 하나이고 앞에 힘을 줍니다. dessert(후식)는 s가 두 개이고 뒤에 힘을 줍니다. island의 s는 소리 나지 않아 [아일런드]입니다. population은 사람 수라서 many가 아니라 large나 small과 쓰고, climb 뒤에는 산이 바로 옵니다.
+- The city has a small population. | 그 도시는 인구가 적다.
+- We crossed the river by boat. | 우리는 배로 강을 건넜다.
+x the Mount Halla | Mount Halla | 산 하나의 이름에는 the가 없습니다.
+
+@a2-u5-l1
+# 아픈 곳 말하기
+My + 몸 부위 + hurts가 가장 쉽습니다. 부위가 둘이면 My knees hurt로 -s가 없어집니다. 목이 아플 때는 I have a sore throat라고 합니다. 겉의 목은 neck, 안쪽 목구멍은 throat입니다. back은 '등'과 '허리'를 모두 가리킵니다.
+# 소리와 표현
+knee의 k는 소리 나지 않아 [니]이고, stomach의 ch는 [ㅋ]로 읽습니다. 미용실에서 머리를 자르는 것은 head가 아니라 hair나 haircut을 씁니다. head는 목 위의 머리 전체이기 때문입니다. '무릎을 굽히다'는 bend one's knees입니다.
+- My shoulder hurts. | 어깨가 아파요.
+- He has a sore back. | 그는 허리가 아프다.
+x My neck is sore inside. (목감기) | I have a sore throat. | 목 안쪽은 throat입니다.
+
+@a2-u5-l5
+# have와 함께 쓰는 증상
+headache, fever, cough 앞에는 have a를 씁니다. I'm headache가 아니라 I have a ~입니다. sore는 '쓰라리고 쑤시는'이라는 형용사로 be동사 뒤나 명사 앞에 옵니다. 운동한 다음 날의 근육통에도 씁니다.
+# 약은 먹지 않고 take
+영어로 약은 take medicine이라고 합니다. eat이나 drink를 쓰지 않습니다. hurt는 현재와 과거의 모양이 같아 yesterday 같은 말로 시제를 구별합니다. headache는 [헤데이크], cough의 gh는 [프]로 소리 납니다. '기침하다'라는 동사도 cough입니다.
+- I have a bad cough. | 기침이 심해요.
+- Did you take your medicine? | 약 먹었어요?
+x I ate some medicine. | I took some medicine. | 약에는 take를 씁니다.
+
+@a2-u6-l1
+# 규칙을 말하는 짝
+규칙을 지키는 것은 follow the rules, 어기는 것은 break the rules입니다. be allowed는 '허락되다'이고 뒤에 동사가 오면 to를 씁니다. 표지판의 No + -ing는 '~ 금지'입니다. No smoking, No parking처럼요.
+# 콩글리시와 두 가지 뜻
+parking은 '주차하는 일'이라 장소를 말할 때는 parking lot(미국)이나 car park(영국)라고 합니다. fine은 '좋은' 말고 '벌금'이라는 명사도 됩니다. get a fine은 '벌금을 물다'입니다. sign은 '표지판'이면서 '서명하다'이고 g는 소리 나지 않습니다.
+- You are not allowed to eat here. | 여기서 먹으면 안 됩니다.
+- The sign says 'No parking'. | 표지판에 '주차 금지'라고 쓰여 있다.
+x It's not allowed smoking. | Smoking is not allowed. | 행동을 주어로 말합니다.
+
+@a2-u6-l5
+# 시간과 출석
+meet a deadline은 '마감을 지키다', miss a deadline은 '놓치다'입니다. on time은 정해진 시각에 딱 맞게, in time은 늦지 않게입니다. absent는 '결석한'으로 from과 함께 쓰고 반대말은 present입니다.
+# attend와 permission
+attend는 '참석하다'이고 to 없이 바로 행사나 학교가 옵니다. permission은 셀 수 없는 '허락'으로 ask for permission(허락을 구하다), get permission(허락을 받다)이라고 합니다. uniform은 u로 시작하지만 [유]로 소리 나서 관사에 주의해야 합니다.
+- She always arrives on time. | 그녀는 늘 제시간에 도착한다.
+- You must ask for permission first. | 먼저 허락을 구해야 한다.
+x I was absent at school. | I was absent from school. | absent는 from과 씁니다.
+
+@a2-u7-l1
+# 길 안내의 기본 동사
+turn left/right(좌/우회전하다), go straight on(곧장 가다), cross the road(길을 건너다), go along the street(길을 따라가다)만 알면 대부분 설명할 수 있습니다. 명령문으로 말해도 길 안내에서는 무례하지 않습니다.
+# 위치를 짚는 말
+at the traffic lights(신호등에서), on the corner(모퉁이에), along the river(강을 따라)로 전치사가 다릅니다. street(거리)와 straight(곧장)는 소리가 비슷하니 조심하세요. straight의 gh는 소리 나지 않습니다. 신호등은 불이 여러 개라 보통 lights로 복수입니다.
+- Turn right at the corner. | 모퉁이에서 오른쪽으로 도세요.
+- Cross the road at the lights. | 신호등에서 길을 건너세요.
+x Turn to left. | Turn left. | left 앞에 to를 쓰지 않습니다.
+
+@a2-u7-l5
+# 공항에서의 순서
+짐(luggage)을 맡기고 → passport와 boarding pass를 보여 주고 → gate로 가서 탑니다. '도착하다'는 공항처럼 한 지점이면 arrive at, 도시나 나라면 arrive in입니다.
+# 셀 수 없는 짐과 지연
+luggage는 셀 수 없어 -s를 붙이지 않고 a piece of luggage로 셉니다. suitcase는 셀 수 있습니다. delay는 '지연시키다'라서 비행기가 늦어진 것은 be delayed라는 수동태로 말합니다. boarding은 '탑승 중'이라 지금 게이트로 가야 한다는 신호입니다.
+- Where can I pick up my luggage? | 짐은 어디서 찾나요?
+- The flight is delayed by an hour. | 비행기가 한 시간 지연되었습니다.
+x I have three luggages. | I have three pieces of luggage. | luggage는 piece로 셉니다.
+
+@a2-u8-l1
+# 사고를 나타내는 동사
+slip은 미끄러지는 것, drop은 손에서 놓쳐 떨어뜨리는 것, crash는 세게 부딪치는 것입니다. 무엇에 부딪쳤는지는 crash into로 말합니다. fall은 사람이 넘어지거나 떨어지는 것이고 drop은 물건을 떨어뜨리는 것이라 주어가 다릅니다.
+# 철자와 표현
+slip과 drop은 짧은 모음 뒤에 자음 하나로 끝나 과거형에서 p를 한 번 더 씁니다. by accident는 '실수로, 우연히'이고 반대말은 on purpose(일부러)입니다. injured는 사고로 다친 것이며 be injured로 씁니다. suddenly는 d가 두 개입니다.
+- He dropped a glass in the kitchen. | 그는 부엌에서 유리잔을 떨어뜨렸다.
+- I called you by accident. | 실수로 전화했어요.
+x My phone was fallen. | I dropped my phone. | 내가 떨어뜨린 것은 drop입니다.
+
+@a2-u8-l5
+# 긴급할 때의 말
+Call an ambulance!(구급차를 불러 주세요!), Call the police!(경찰을 불러 주세요!)가 핵심입니다. emergency는 '응급 상황'으로 in an emergency라고 합니다. 두 단어 모두 모음으로 시작해 an이 붙습니다.
+# 문법에 주의할 단어
+police는 경찰 전체를 가리켜 are와 함께 씁니다. 한 사람은 a police officer입니다. '불이 났다'는 fire happened가 아니라 There was a fire라고 합니다. witness는 '목격자'이자 '목격하다', rescue는 위험에서 '구조하다'입니다.
+- There was a fire near my school. | 우리 학교 근처에 불이 났다.
+- They rescued a dog from the river. | 그들은 강에서 개를 구조했다.
+x The police is here. | The police are here. | police는 복수로 취급합니다.
+
+@a2-u9-l1
+# 직업에는 a/an
+영어는 직업을 말할 때 반드시 a나 an을 붙입니다. 한국어에는 없는 말이라 빠뜨리기 쉽습니다. accountant처럼 모음 소리로 시작하면 an입니다. chef는 식당의 전문 요리사로 [셰프], cook은 요리하는 사람 전체를 말합니다.
+# 일하는 곳
+in a factory, in an office, in a hospital처럼 건물 안에서 일하면 in을 씁니다. 회사 이름 앞에는 at이나 for를 써서 work for Samsung이라고 합니다. out of the office는 '사무실에 없는, 외근 중인'입니다. lawyer는 [로이어]로 읽습니다.
+- My aunt is a nurse. | 우리 이모는 간호사다.
+- He works in a small office. | 그는 작은 사무실에서 일한다.
+x He is engineer. | He is an engineer. | 직업 앞에는 a나 an이 필요합니다.
+
+@a2-u9-l5
+# 회사에서 만나는 사람
+colleague는 함께 일하는 동료, manager는 팀을 이끄는 상사, customer는 가게에서 물건을 사는 손님입니다. 집이나 행사에 온 손님은 guest라서 customer와 구별합니다. colleague는 [칼리그]로 뒤의 -ue는 소리 나지 않습니다.
+# 일과 돈
+have a meeting(회의하다), be in a meeting(회의 중이다)을 씁니다. '야근하다'는 night work가 아니라 work overtime입니다. salary는 매달이나 해마다 정해진 급여로 high나 low와 쓰고, 시간당 받는 돈은 wage라고 합니다.
+- I have a meeting at ten. | 10시에 회의가 있다.
+- She works overtime on Fridays. | 그녀는 금요일마다 야근한다.
+x My salary is expensive. | My salary is high. | 급여는 높거나 낮습니다.
+
+@a2-u10-l1
+# 셀 수 없는 것을 세는 그릇
+용기 + of + 내용물입니다. a bottle of water, a jar of jam, a packet of crisps, a carton of juice처럼 물건마다 어울리는 그릇이 있습니다. bottle은 목이 좁은 병, jar는 입구가 넓은 병입니다. 여러 개면 그릇에 -s를 붙입니다.
+# dozen과 slice
+dozen은 12개입니다. 앞에 숫자가 있으면 -s도 of도 붙이지 않습니다. dozens of는 '수십 개의'라는 다른 뜻입니다. slice는 얇게 썬 한 조각으로 빵, 치즈, 피자에 씁니다. a의 발음과 함께 a slice of를 [어슬라이서브]로 이어 말해 보세요.
+- Two bottles of water, please. | 물 두 병 주세요.
+- I ate a slice of pizza. | 피자 한 조각을 먹었다.
+x a dozen of eggs | a dozen eggs | dozen 뒤에 of를 쓰지 않습니다.
+
+@a2-u10-l5
+# 조리법을 나누는 동사
+boil은 끓는 물에 익히는 것, fry는 기름에 익히는 것입니다. '볶다'도 영어로는 stir-fry입니다. chop은 칼로 써는 것, mix는 섞는 것, add는 더 넣는 것입니다. 요리법에서는 명령문으로 바로 시작합니다.
+# 함께 쓰는 말과 철자
+무엇에 넣는지는 add A to B로 말합니다. into small pieces는 '작은 조각으로'입니다. fry는 y로 끝나 과거형에서 y를 i로 바꾸고, chop은 p를 한 번 더 씁니다. recipe는 마지막 e까지 읽어 세 마디로 소리 냅니다. cook의 뜻으로만 외우지 말고 재료와 함께 외우세요.
+- Boil the water first. | 먼저 물을 끓이세요.
+- Mix the eggs and milk. | 달걀과 우유를 섞으세요.
+x Add salt in the soup. | Add salt to the soup. | add는 to와 짝입니다.
+
+@a2-u11-l1
+# 행사와 사람
+wedding은 결혼식이라는 행사, marriage는 결혼 생활입니다. 행사에 초대받은 사람은 guest입니다. anniversary는 해마다 돌아오는 기념일이고 생일은 birthday라고 따로 말합니다. graduation은 졸업이나 졸업식입니다.
+# celebrate의 목적어
+celebrate는 '사람'이 아니라 '일이나 날'을 축하합니다. celebrate your birthday는 되지만 사람을 축하할 때는 Congratulations!나 congratulate를 씁니다. 집들이는 opening party가 아니라 새집을 따뜻하게 한다는 그림이 담긴 이름입니다. 결혼식에 가는 것은 go to a wedding입니다.
+- We celebrated his birthday at home. | 우리는 집에서 그의 생일을 축하했다.
+- There were eighty guests. | 하객이 여든 명 있었다.
+x Let's celebrate you! | Let's celebrate your birthday! | 축하하는 '일'을 목적어로 씁니다.
+
+@a2-u11-l5
+# 초대에 답하기
+accept는 받아들이는 것, decline은 정중하게 거절하는 것입니다. refuse보다 부드럽습니다. invitation은 invite의 명사입니다. 거절할 때 문장 앞에 부드러운 부사를 놓으면 아쉬운 마음이 전해집니다.
+# bring과 available
+bring은 말하는 곳이나 함께 갈 곳으로 '가져오다', take는 다른 곳으로 '가져가다'입니다. 과거형은 brought[브로트]로 buy의 과거형 bought와 r 하나가 다릅니다. available은 사람에게 쓰면 '시간이 되는', 물건에 쓰면 '구할 수 있는'입니다.
+- I'd love to accept your invitation. | 초대를 기꺼이 받아들일게요.
+- Are you available on Monday? | 월요일에 시간 되세요?
+x I can't come. I have a decline. | I'm sorry, I have to decline. | decline은 동사로 씁니다.
+
+@a2-u12-l1
+# 이야기를 움직이는 동사
+happen은 일이 '일어나다'이고 스스로 일어나므로 was happened처럼 쓰지 않습니다. decide는 뒤에 to + 동사가 와서 '~하기로 결정하다'입니다. realize는 몰랐던 사실을 문득 '깨닫다'로 that 문장이 자주 이어집니다.
+# '결국'의 두 표현
+in the end는 여러 일이 있은 뒤 마지막에, eventually는 오랜 시간이 걸려 마침내라는 느낌입니다. at the end는 '~의 끝에'라 of가 뒤에 붙습니다. character는 '등장인물'이면서 사람의 '성격'도 되며 앞에 힘을 줍니다. 영국에서는 realise로 씁니다.
+- What happened to your hand? | 손이 왜 그래요?
+- He decided to walk home. | 그는 집에 걸어가기로 했다.
+x In the end of the film, she leaves. | At the end of the film, she leaves. | of가 있으면 at the end입니다.
+
+@a2-u12-l5
+# 느끼는 사람과 일으키는 것
+scared, surprised, embarrassed, disappointed는 느끼는 사람에게 씁니다. 그 감정을 일으킨 것은 -ing형이고, scared만 scary로 모양이 다릅니다. proud(자랑스러운)와 relieved(안심한)도 사람의 기분입니다.
+# 뒤에 오는 전치사
+proud of, scared of(~을 무서워하는), surprised at/by, disappointed with로 외우세요. embarrassed는 남 앞에서 창피한 것이고 r과 s가 두 개씩입니다. 자기 잘못이 부끄러운 ashamed와는 다릅니다. relieved는 걱정이 사라져 '휴' 하는 기분입니다.
+- I'm scared of dogs. | 나는 개를 무서워한다.
+- She was relieved to hear the news. | 그녀는 소식을 듣고 안심했다.
+x I'm proud about my son. | I'm proud of my son. | proud는 of와 짝입니다.
+
+@a2-u13-l1
+# 횟수를 말하는 단어
+한 번은 one time보다 once, 두 번은 twice라고 합니다. 세 번부터는 three times입니다. once는 '예전에 한때'라는 뜻도 있습니다. o로 시작하지만 [원스]로 소리 납니다. ever는 질문에서 '한 번이라도'를 뜻합니다.
+# taste와 목록
+taste는 '맛이 나다'일 때 뒤에 형용사가 옵니다. look, smell, sound도 같은 규칙을 따릅니다. '맛보다'일 때는 taste the soup처럼 목적어가 옵니다. bucket list는 살면서 해 보고 싶은 일의 목록이라 그 '위에' 적혀 있다는 전치사를 씁니다.
+- I've been skiing three times. | 스키를 세 번 타 봤다.
+- This soup tastes strange. | 이 수프는 맛이 이상하다.
+x It smells well. | It smells good. | 감각 동사 뒤에는 형용사입니다.
+
+@a2-u13-l5
+# 세 번째 모양, 과거분사
+have 뒤에는 과거형이 아니라 과거분사가 옵니다. do-did-done, see-saw-seen, eat-ate-eaten, write-wrote-written, fly-flew-flown처럼 세 모양을 리듬 있게 소리 내어 외우세요. -en이나 -n으로 끝나는 것이 많습니다.
+# 경험을 말할 때
+Have you ever + 과거분사 ~?는 '~해 본 적 있어요?'이고, I've never + 과거분사는 '한 번도 안 해 봤다'입니다. been은 '가 본 적 있다'로 have been to + 장소로 씁니다. written은 t가 두 개입니다. saw나 ate를 have 뒤에 쓰지 않도록 조심하세요.
+- I've never flown before. | 비행기를 타 본 적이 없다.
+- Have you ever been to Japan? | 일본에 가 본 적 있어요?
+x I have saw it. | I have seen it. | have 뒤에는 과거분사가 옵니다.
+
+@a2-u14-l1
+# 성격 형용사와 반대말
+patient(참을성 있는)–impatient, polite(예의 바른)–rude, confident(자신 있는)–shy, generous(인심 좋은)–mean, hard-working–lazy로 짝지어 외우세요. im-이나 un-을 앞에 붙여 반대말을 만드는 단어가 많습니다.
+# 형용사와 명사
+confident는 '자신 있는'이라는 형용사, confidence는 '자신감'이라는 명사입니다. be 뒤에는 형용사, have 뒤에는 명사가 옵니다. patient는 '환자'라는 전혀 다른 뜻도 있습니다. 선물이나 도움에 고마울 때는 That's very + 형용사 + of you라고 합니다.
+- My grandmother is very patient. | 우리 할머니는 참을성이 많으시다.
+- He speaks with confidence. | 그는 자신 있게 말한다.
+x She is confidence. | She is confident. | be 뒤에는 형용사를 씁니다.
+
+@a2-u14-l5
+# 행동을 평가하는 말
+careful(조심하는)과 careless(부주의한)는 끝만 다릅니다. -ful은 '가득한', -less는 '없는'입니다. rude는 예의 없는 것, honest는 거짓말하지 않는 것입니다. honest의 h는 소리 나지 않아 관사는 an입니다.
+# behave와 부사
+behave는 '행동하다'라는 동사이므로 뒤에 형용사가 아니라 부사가 옵니다. good의 부사는 well, bad의 부사는 badly입니다. Behave yourself!는 '얌전히 굴어!'입니다. hard-working은 형용사이고 '열심히 일하다'는 work hard로 순서가 다릅니다. hardly는 '거의 ~않다'라 조심해야 합니다.
+- Be careful with that knife. | 그 칼 조심해.
+- He works hard every day. | 그는 매일 열심히 일한다.
+x He works hardly. (열심히) | He works hard. | hard는 그대로 부사로도 씁니다.
+
+@a2-u15-l1
+# 휴대폰 이야기
+battery가 다 되어 가면 is dying이나 is almost dead라고 사람처럼 말합니다. 충전하는 기계는 charger, 충전하다는 charge입니다. 화면 위에 보이는 것은 on the screen으로 on을 씁니다. 배터리 소리는 [배러리]에 가깝습니다.
+# 콩글리시 조심
+'핸드폰'은 phone이나 smartphone이고, '어플'은 app[앱]입니다. 다운로드하는 것은 '다운받다'처럼 줄이지 않고 download라고 합니다. 비밀번호는 password이며 forget과 자주 씁니다. 네 자리 숫자로 된 번호는 PIN이라고 합니다.
+- I need to charge my phone. | 휴대폰을 충전해야 해.
+- This app is free. | 이 앱은 무료야.
+x my hand phone | my phone | handphone은 한국식 표현입니다.
+
+@a2-u15-l5
+# 두 단어가 한 동사
+turn on/off(켜다/끄다), plug in(꽂다), set up(설치하다), back up(백업하다), log in(로그인하다)은 뒤의 작은 단어가 뜻을 정합니다. 전등은 open/close가 아니라 turn on/off입니다. 문만 열고 닫습니다.
+# 목적어의 자리와 과거형
+명사는 뒤에도 가운데에도 올 수 있지만(turn off the TV / turn the TV off), it은 꼭 가운데입니다. 로그인하는 곳은 log in to로 말합니다. plug는 g를 한 번 더 써 plugged, set은 과거형도 set입니다. password, login처럼 명사로 쓰면 붙여 쓰는 것도 있습니다.
+- Can you turn it off? | 그것 좀 꺼 줄래요?
+- I set up my new laptop. | 새 노트북을 설치했다.
+x Turn on it. | Turn it on. | it은 가운데에 넣습니다.
+
+@a2-u16-l1
+# 상태가 바뀌는 동사
+freeze는 액체가 얼어 고체가 되는 것, melt는 고체가 녹아 액체가 되는 것입니다. heat는 '열을 가하다'이고 물이 끓는 것은 boil입니다. 과학적 사실은 항상 참이라 현재시제로 말합니다. 주어가 water면 -s를 붙입니다.
+# 품사 구별
+heat는 명사나 동사, hot은 형용사입니다. '뜨겁다'에는 be hot을 씁니다. liquid와 solid는 '액체, 고체'라는 명사이며 '액체의, 단단한'이라는 형용사도 됩니다. float는 물에 뜨는 것이고 반대말은 sink(가라앉다)입니다. freeze의 과거형은 froze입니다.
+- Butter melts in a hot pan. | 버터는 뜨거운 팬에서 녹는다.
+- The lake froze last night. | 어젯밤 호수가 얼었다.
+x Ice melt in the sun. | Ice melts in the sun. | ice는 단수이므로 -s가 붙습니다.
+
+@a2-u16-l5
+# 사용 설명서의 동사
+press(누르다), remove(빼다), pour(붓다), fill(채우다)은 명령문의 첫 단어로 나옵니다. 정중하게는 앞에 Please를 붙입니다. push보다 press가 버튼에 자주 쓰입니다. remove의 반대는 put on이나 add입니다.
+# fill과 pour의 방향
+fill은 그릇이 목적어로 fill + 그릇 + with + 내용물, pour는 액체가 목적어로 pour + 액체 + into + 그릇입니다. 무엇을 먼저 말하는지가 다릅니다. warning은 위험을 알리는 '경고'이고, emergency exit은 불이 났을 때 나가는 문입니다. exit은 [엑싯]이나 [에그짓]으로 읽습니다.
+- Fill the bottle with water. | 병에 물을 채우세요.
+- Pour the juice into a glass. | 주스를 잔에 따르세요.
+x Fill water in the cup. | Fill the cup with water. | fill 뒤에는 그릇이 먼저 옵니다.
 `;

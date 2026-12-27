@@ -1,4 +1,4 @@
-/** Explanations for the A1 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the A1 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const a1 = `
 @a1-u1-l4
 # 자기소개는 세 가지 정보로 충분합니다
@@ -1143,4 +1143,292 @@ Let me know.는 '알려 줘'입니다. Let me know if you can come.이라고 하
 - Let me know if you can come. | 올 수 있는지 알려 줘.
 x Why don't we meeting at six? | Why don't we meet at six? | Why don't we 뒤에는 동사원형입니다.
 x Let me to know. | Let me know. | let me 뒤에는 to 없이 동사를 씁니다.
+
+@a1-u1-l1
+# 처음 만났을 때의 말
+hello는 언제, 누구에게나 쓸 수 있는 인사입니다. 처음 만난 사람에게는 Nice to meet you라고 합니다. 두 번째부터는 meet 대신 see를 써서 Nice to see you라고 합니다.
+# from과 나를 소개하는 틀
+I'm + 이름, I'm from + 나라, I'm a + 직업/신분입니다. student처럼 셀 수 있는 신분 앞에는 a를 붙이고, 나라 이름 앞에는 a를 붙이지 않습니다. '친구를 사귀다'는 make를 쓰고 friends를 복수로 말합니다. 나와 상대, 두 사람이 필요하기 때문입니다.
+- My name is Sora. | 제 이름은 소라예요.
+- I'm from Busan. | 저는 부산에서 왔어요.
+x I'm student. | I'm a student. | 신분 앞에는 a가 필요합니다.
+
+@a1-u1-l5
+# 나라 이름과 국적은 다른 단어
+Korea는 나라 이름이고 Korean은 '한국의, 한국 사람, 한국어'입니다. 나는 나라가 아니므로 '저는 한국인이에요'에는 Korean을 씁니다. from 뒤에는 나라 이름이 옵니다. 둘 다 첫 글자를 항상 대문자로 씁니다.
+# 직업 앞의 a와 an
+직업은 a teacher, a doctor처럼 a와 함께 말합니다. 첫소리가 모음(아, 에, 이, 오, 우)이면 an입니다. 직업을 물을 때 What is your job?도 맞지만 '무엇을 하세요?'라고 묻는 What do you ~?가 더 자연스럽습니다.
+- She's Japanese. She's from Japan. | 그녀는 일본인이에요. 일본에서 왔어요.
+- He's an artist. | 그는 화가예요.
+x I'm Korea. | I'm Korean. | 사람에게는 국적을 나타내는 말을 씁니다.
+
+@a1-u2-l1
+# 하루를 여는 단어
+wake up은 눈을 뜨는 것, get up은 침대에서 나오는 것입니다. 그래서 순서가 wake up 다음에 get up입니다. 아침 식사를 하는 것은 eat보다 have breakfast라고 많이 말하며, 식사 이름 앞에는 a나 the를 붙이지 않습니다.
+# live와 work
+live in + 도시, work in/at + 장소입니다. usually는 일반동사 앞에 놓습니다. work가 '일'이라는 명사일 때는 셀 수 없어서 -s를 붙이지 않고 a lot of work라고 합니다. in the morning(아침에)은 in과 the를 함께 외우세요.
+- I usually get up at seven. | 저는 보통 7시에 일어나요.
+- I live in Incheon. | 저는 인천에 살아요.
+x I live Incheon. | I live in Incheon. | 도시 앞에는 in이 필요합니다.
+
+@a1-u2-l5
+# 얼마나 자주인지 말하는 단어
+always(항상) → often(자주) → sometimes(가끔) → never(전혀) 순으로 횟수가 줄어듭니다. 이 단어들은 일반동사 앞, be동사 뒤에 옵니다. never에는 이미 '안'이라는 뜻이 있어 don't와 함께 쓰지 않습니다.
+# 시간 앞의 작은 단어
+시각 앞에는 at을 씁니다. o'clock은 정각에만 붙이고 '9시 30분'에는 쓰지 않습니다. weekend는 on the weekend나 at the weekend라고 하지만, this나 next가 앞에 있으면 on을 빼고 this weekend라고만 합니다.
+- She is never late. | 그녀는 절대 늦지 않아요.
+- I sometimes walk to school. | 저는 가끔 학교에 걸어가요.
+x I go always by bus. | I always go by bus. | 일반동사 앞에 놓습니다.
+
+@a1-u3-l1
+# 영어 가족 이름은 단순합니다
+aunt는 이모, 고모, 숙모를 모두 부르는 말이고 uncle도 삼촌, 외삼촌, 고모부에 다 씁니다. cousin은 남자든 여자든 사촌입니다. sibling은 형제자매를 한꺼번에 이르는 말이지만 대화에서는 brothers and sisters를 더 많이 씁니다.
+# 나이 차이 말하기
+오빠와 남동생이 모두 brother라서 나이를 밝히려면 older나 younger를 앞에 붙입니다. parents는 두 분이라 복수입니다. '~의'를 나타낼 때 -s로 끝난 복수에는 s 뒤에 점만 찍습니다. 한 사람이면 my mother's처럼 's입니다.
+- I have two cousins. | 저는 사촌이 둘 있어요.
+- My younger brother is six. | 제 남동생은 여섯 살이에요.
+x my old sister (누나, 언니) | my older sister | old는 '늙은'이고 비교하는 말은 older입니다.
+
+@a1-u3-l5
+# 겉모습과 성격
+tall, young과 hair는 겉모습이고 kind, funny, quiet는 성격입니다. 모두 be동사 뒤에 씁니다. hair는 전체를 하나로 보아 -s를 붙이지 않고 She has short hair처럼 has와 씁니다.
+# funny와 fun
+funny는 사람을 웃게 하는 '웃긴'이고, fun은 즐거운 시간이나 활동에 쓰는 '재미있는'입니다. 놀이공원은 fun, 농담은 funny입니다. 상대의 친절에 고마울 때는 That's kind of you처럼 of를 씁니다. young의 비교형은 younger(더 어린)로, 동생을 말할 때 씁니다.
+- My uncle is funny. | 우리 삼촌은 웃겨요.
+- He has brown hair. | 그는 머리가 갈색이에요.
+x The game was funny. (즐거웠다) | The game was fun. | 즐거운 활동에는 fun을 씁니다.
+
+@a1-u4-l1
+# 셀 수 없는 음식
+water, bread, meat, cheese는 영어에서 셀 수 없는 것으로 봅니다. a bread, two waters 대신 a glass of water, a slice of cheese처럼 그릇이나 조각을 셉니다. 여러 개면 slices of ~처럼 그릇과 조각 쪽에 -s를 붙입니다.
+# 채소와 과일
+vegetable은 하나씩 셀 수 있고 [베쥐터블]로 짧게 읽습니다. fruit는 보통 -s 없이 씁니다. 식당이나 집에서 부탁할 때는 Can I have ~?가 가장 쓸모 있습니다. 고기를 안 먹는 사람은 vegetarian입니다. pear는 '배'로 [페어]입니다.
+- Can I have some bread? | 빵 좀 주시겠어요?
+- I like fruit. | 저는 과일을 좋아해요.
+x a cheese | a slice of cheese | 치즈는 조각으로 셉니다.
+
+@a1-u4-l5
+# 식당에서의 순서
+menu를 보고 → order(주문)하고 → 먹은 뒤 bill(계산서)을 부탁합니다. order는 바로 뒤에 음식을 말하며 for가 필요 없습니다. waiter를 부를 때는 Hey!가 아니라 Excuse me라고 합니다.
+# menu의 진짜 뜻
+한국어의 '메뉴'는 음식 하나를 가리키기도 하지만 영어의 menu는 음식 목록 전체입니다. 음식 하나는 dish이고, 어떤 음식이 목록에 있는지는 on the menu로 말합니다. delicious에는 이미 '아주'가 들어 있어 very와 잘 쓰지 않습니다. spicy는 '매운'이고 hot은 '뜨거운'도 됩니다.
+- I'd like to order the soup. | 수프를 주문할게요.
+- This curry is spicy. | 이 카레는 매워요.
+x This menu is good. (음식이 맛있다) | This dish is good. | 음식 하나는 dish입니다.
+
+@a1-u5-l1
+# 장소와 하는 일을 짝지으세요
+bank에서는 돈을 찾고, library에서는 책을 빌리고, supermarket에서는 장을 보고, station에서는 기차나 지하철을 탑니다. library는 책을 파는 곳이 아닙니다. 파는 곳은 bookshop입니다. park는 '공원'이면서 '주차하다'라는 동사도 됩니다.
+# 한국어와 다른 점
+hospital은 크게 아플 때 가는 종합병원입니다. 감기 정도면 go to the doctor's라고 합니다. '마트'도 영어에서는 mart보다 supermarket이라고 합니다. 장소를 말할 때는 보통 go to the ~로 the를 붙입니다.
+- I go to the library on Sundays. | 저는 일요일마다 도서관에 가요.
+- Where is the bank? | 은행이 어디에 있어요?
+x I go to library. | I go to the library. | 동네의 장소에는 보통 the를 붙입니다.
+
+@a1-u5-l5
+# 그림으로 기억하는 위치
+next to는 바로 옆, between은 두 개의 사이, opposite는 길을 두고 마주 보는 자리, behind는 뒤, near는 가까운 곳입니다. between은 A and B와 함께 씁니다. opposite와 in front of는 다릅니다. in front of는 바로 앞에 있는 것입니다.
+# of가 붙는 것과 안 붙는 것
+in front of에는 of가 꼭 있어야 하고, behind, near, opposite 뒤에는 of나 to가 없습니다. next to의 to도 빠뜨리지 마세요. 짧은 단어라 자주 틀리니 덩어리째 소리 내어 외우는 것이 좋습니다.
+- The café is next to the school. | 카페는 학교 옆에 있어요.
+- My house is near the park. | 우리 집은 공원 근처예요.
+x It's next the bank. | It's next to the bank. | next 뒤에 to가 필요합니다.
+
+@a1-u6-l1
+# 전치사가 따라다니는 동사
+wait와 listen은 바로 뒤에 사람이나 음악이 올 수 없습니다. wait for + 기다리는 것, listen to + 듣는 것이고 talk to + 사람입니다. 반대로 watch, cook, clean은 바로 뒤에 말합니다. watch TV, clean the room처럼요.
+# 두 가지 뜻
+cook은 '요리하다'이면서 '요리사'입니다. cooker는 사람이 아니라 조리 기구입니다. clean은 '청소하다'와 '깨끗한', watch는 '보다'와 '손목시계'입니다. 문장에서 어디에 있는지 보면 뜻을 알 수 있습니다. watch는 움직이는 것을 지켜볼 때 씁니다.
+- Please wait for me. | 저를 기다려 주세요.
+- I'm talking to my mum. | 엄마랑 이야기하고 있어요.
+x I'm waiting the bus. | I'm waiting for the bus. | wait 뒤에 for를 씁니다.
+
+@a1-u6-l5
+# 입고 있는 상태는 wear 하나로
+한국어는 옷은 입고, 신발은 신고, 안경은 쓰지만 영어는 모두 wear입니다. 지금 걸치고 있으면 is wearing이라고 합니다. 입는 동작은 put on입니다. dress는 여자가 입는 원피스나 드레스이고, 와이셔츠는 그냥 shirt입니다.
+# 짝이 있는 물건
+jeans와 shoes는 다리와 발이 둘이라 항상 복수입니다. 그래서 are와 함께 쓰고, 하나를 셀 때는 a pair of jeans(청바지 한 벌), a pair of shoes(신발 한 켤레)라고 합니다. tight는 '꽉 끼는'입니다.
+- She's wearing a red jacket. | 그녀는 빨간 재킷을 입고 있어요.
+- These jeans are new. | 이 청바지는 새 거예요.
+x a jeans | a pair of jeans | 짝이 있는 옷은 pair로 셉니다.
+
+@a1-u7-l1
+# 좋아하는 정도
+enjoy(즐기다)와 hate(몹시 싫어하다)는 반대쪽 끝에 있습니다. enjoy 뒤에 동사가 오면 항상 -ing를 씁니다. hobby는 '취미'이고, 여가 시간에는 in my free time이라고 합니다.
+# interested in
+관심이 있는 사람은 interested, 관심을 끄는 물건은 interesting입니다. 내가 느끼면 -ed라고 기억하세요. 뒤에는 in이 옵니다. sport는 종류에 따라 동사가 달라 공으로 하면 play, -ing로 끝나면 go, 요가처럼 혼자 하는 운동은 do를 씁니다.
+- I enjoy cooking. | 저는 요리를 즐겨요.
+- He's interested in cars. | 그는 자동차에 관심이 있어요.
+x I play swimming. | I go swimming. | -ing로 끝나는 운동에는 go를 씁니다.
+
+@a1-u7-l5
+# music과 song
+music은 셀 수 없어 a music이라고 하지 않습니다. 한 곡씩 셀 때는 song을 씁니다. '노래를 하다'는 동사 sing이고 song은 노래라는 명사입니다. listen to music, sing a song을 통째로 외우세요.
+# 영화와 배우
+movie는 watch나 see와 함께 쓰고 영국에서는 film이라고도 합니다. actor는 모음 소리로 시작하니 an이 붙습니다. favourite은 그 자체가 '가장 좋아하는'이라서 most를 더하지 않습니다. 미국에서는 favorite로 씁니다. concert에 가는 것은 go to a concert입니다.
+- What's your favourite song? | 가장 좋아하는 노래가 뭐예요?
+- I went to a concert. | 콘서트에 갔어요.
+x I like this music very much. It's a good music. | It's good music. | music 앞에는 a를 쓰지 않습니다.
+
+@a1-u8-l1
+# 사고파는 단어
+buy는 돈을 내고 사는 것, sell은 돈을 받고 파는 것입니다. 손님은 I want to buy ~, 가게에는 Do you sell ~?이라고 묻습니다. buy의 과거형은 규칙에 맞지 않아 bought[보트]로 바뀝니다. 쇼핑하러 가는 것은 go shopping이고 to가 없습니다.
+# 비싸다와 높다
+물건은 expensive나 cheap이지만 price(가격)는 high나 low입니다. '가격이 비싸다'를 그대로 옮기지 않도록 주의하세요. too expensive는 '너무 비싼'이라 살 수 없다는 뜻이 들어 있습니다.
+- This hat is cheap. | 이 모자는 싸요.
+- They sell fresh fruit. | 그들은 신선한 과일을 팔아요.
+x I go to shopping. | I go shopping. | go와 -ing 사이에 to를 넣지 않습니다.
+
+@a1-u8-l5
+# 옷 가게에서 묻는 말
+색은 What colour ~?, 크기는 What size ~?로 묻습니다. What colour do you have?는 '무슨 색이 있어요?'입니다. 크기는 small, medium, large이고 더 큰 것은 a bigger size입니다. 미국에서는 color로 씁니다.
+# try on의 it 자리
+try on은 '입어 보다, 신어 보다'입니다. 옷 이름은 뒤에 와도 되지만 it이나 them은 try와 on 사이에 넣습니다. 계산할 때는 pay by card(카드로), pay in cash(현금으로)로 전치사가 다릅니다.
+- Can I try on this shirt? | 이 셔츠 입어 봐도 돼요?
+- I'd like to pay in cash. | 현금으로 계산할게요.
+x What is colour? | What colour is it? | what과 colour를 붙여서 묻습니다.
+
+@a1-u9-l1
+# '타다'와 '그리다'
+drive는 자동차를 운전하는 것, ride는 자전거나 말처럼 올라타는 것입니다. draw는 연필로 선을 그리는 것이고 물감으로 칠하면 paint입니다. '할 수 있다'는 can + 동사원형으로 말합니다.
+# 뒤에 바로 목적어
+climb은 뒤에 바로 산 이름이 오고 to가 없습니다. 마지막 b는 소리 나지 않아 [클라임]입니다. 언어를 하는 것은 speak + 언어 이름으로 in 없이 말합니다. swim에 -ing를 붙이면 m이 하나 더 생겨 swimming이 됩니다.
+- I can speak a little English. | 저는 영어를 조금 해요.
+- Can you drive? | 운전할 줄 아세요?
+x I can drive a bike. | I can ride a bike. | 자전거는 ride입니다.
+
+@a1-u9-l5
+# 교실에서 부탁하기
+Can you ~?는 상대에게 해 달라는 부탁이고 Can I ~?는 내가 해도 되는지 묻는 말입니다. 물건을 잠깐 쓰고 돌려줄 때는 borrow(빌리다)입니다. 상대가 나에게 빌려주는 것은 lend입니다.
+# 못 들었을 때와 모를 때
+다시 말해 달라면 repeat, 뜻을 알려 달라면 explain, 철자를 알려 달라면 spell입니다. explain은 '무엇을' 먼저 말하고 사람은 to와 함께 뒤에 둡니다. close는 문과 창문에 쓰는 '닫다'이고 [클로우즈]로 끝소리가 z입니다.
+- Can I open the door? | 문을 열어도 돼요?
+- Can you spell your name? | 이름 철자를 말해 주시겠어요?
+x Can I lend your pen? | Can I borrow your pen? | 내가 빌릴 때는 borrow입니다.
+
+@a1-u10-l1
+# 날짜는 순서로
+날짜는 first, second, third처럼 순서를 나타내는 말로 읽습니다. '12월 25일'은 the twenty-fifth of December입니다. date는 며칠인지, day는 무슨 요일인지 물을 때 씁니다. 월과 요일은 항상 대문자로 시작합니다.
+# 앞에 붙는 말
+요일과 날짜 앞에는 on, 달 앞에는 in입니다. tomorrow, today, next week 앞에는 아무것도 붙이지 않습니다. holiday는 '휴가'이고 '휴가를 가다'는 go on holiday입니다. calendar는 [캘린더]로 -ar로 끝나는 철자에 주의하세요.
+- My birthday is in April. | 제 생일은 4월에 있어요.
+- See you tomorrow! | 내일 봐요!
+x in Monday | on Monday | 요일 앞에는 on을 씁니다.
+
+@a1-u10-l5
+# 시각을 읽는 두 가지
+숫자를 그대로 읽거나(seven thirty) half past와 quarter를 씁니다. past는 '지난', to는 '전'입니다. quarter는 15분이라 quarter past nine은 9시 15분, quarter to가 붙으면 다음 시각의 15분 전입니다.
+# 늦음과 약속
+late는 늦은, early는 이른입니다. '10분 늦었다'는 ten minutes late로 숫자를 앞에 둡니다. '~분 뒤에'라는 앞일은 in ten minutes라고 합니다. appointment는 병원이나 업무 예약이고, 친구와 만나는 약속은 I'm meeting a friend라고 말합니다.
+- It's half past two. | 2시 반이에요.
+- The film starts in five minutes. | 영화가 5분 뒤에 시작해요.
+x I have an appointment with my friend. (놀 약속) | I'm meeting my friend. | appointment는 병원이나 업무에 씁니다.
+
+@a1-u11-l1
+# 방과 그 안의 물건
+kitchen에는 fridge가, bedroom에는 침대가, living room에는 sofa가 있습니다. 앞에 bed, bath처럼 하는 일이 붙어 방 이름이 됩니다. 방이 두 개 이상이면 -s를 붙입니다. fridge는 refrigerator를 줄인 말입니다.
+# 집에서 화장실 묻기
+집에서는 toilet이나 restroom보다 bathroom이 자연스럽습니다. Can I use ~?로 부탁하세요. 위치는 in the kitchen(부엌 안), on the sofa(소파 위), by the window(창가)로 말합니다. 소파에 앉거나 눕는 것은 위에 있는 것이라 on입니다.
+- There's a table in the kitchen. | 부엌에 식탁이 있어요.
+- Please open the window. | 창문을 열어 주세요.
+x The milk is on the fridge. (안에) | The milk is in the fridge. | 안에 있으면 in입니다.
+
+@a1-u11-l5
+# do와 함께 쓰는 집안일
+do the dishes(설거지하다), do the laundry(빨래하다)처럼 집안일에는 do를 많이 씁니다. laundry는 셀 수 없어 a lot of laundry라고 합니다. wash는 손이나 옷을 물로 씻는 것입니다.
+# 한 단어로 된 동사
+vacuum은 청소기로 청소하다, iron은 다림질하다, tidy는 어질러진 것을 정리하다입니다. tidy는 '깔끔한'이라는 형용사도 됩니다. 반대말은 messy(지저분한)입니다. iron의 r은 거의 들리지 않으니 글자대로 읽지 않도록 조심하세요. vacuum은 [배큐엄]입니다.
+- I wash my hands before dinner. | 저는 저녁 먹기 전에 손을 씻어요.
+- My desk is tidy. | 제 책상은 깔끔해요.
+x I make the laundry. | I do the laundry. | 집안일에는 do를 씁니다.
+
+@a1-u12-l1
+# 날씨의 주인은 it
+날씨를 말할 때는 항상 It's로 시작합니다. today나 weather를 주어로 바로 쓰기보다 It's windy today처럼 말하세요. sun, wind, cloud에 -y를 붙이면 sunny, windy, cloudy라는 형용사가 됩니다.
+# rain과 snow의 두 얼굴
+rain과 snow는 '비, 눈'이라는 명사이면서 '비가 오다, 눈이 오다'라는 동사입니다. 지금 내리고 있으면 It's snowing처럼 -ing를 씁니다. 명사일 때는 셀 수 없어 a lot of rain입니다. temperature는 숫자라서 hot이 아니라 high나 low와 씁니다.
+- It's cloudy and cold. | 흐리고 추워요.
+- It rains a lot in July. | 7월에는 비가 많이 와요.
+x Today is rain. | It's raining today. | 날씨는 it으로 시작합니다.
+
+@a1-u12-l5
+# 계절과 온도
+계절 앞에는 in을 씁니다. in spring, in winter처럼요. autumn은 영국식이고 미국에서는 fall이라고 합니다. 온도는 cold(추운), cool(시원한), warm(따뜻한), hot(더운) 순으로 올라가고 freezing은 '얼 만큼 추운'입니다.
+# cold의 두 뜻
+날씨나 물이 차가우면 It's cold, 사람이 추위를 느끼면 I'm cold입니다. 감기에 걸린 것은 I have a cold로 have와 a가 꼭 필요합니다. 관사 하나로 뜻이 달라지니 문장째 외우세요. come out은 꽃이 '피다'입니다.
+- It's warm in May. | 5월에는 따뜻해요.
+- I'm cold. Can you close the window? | 추워요. 창문을 닫아 줄래요?
+x I'm a cold. | I have a cold. | 감기는 have로 말합니다.
+
+@a1-u13-l1
+# how 뒤에 붙는 말이 질문을 바꿉니다
+how often은 횟수, how long은 걸리는 시간이나 길이, how far는 거리를 묻습니다. 대답도 Twice a week, Ten minutes, Two kilometres처럼 달라집니다. how long에 이미 시간의 뜻이 있어 time을 더 쓰지 않습니다.
+# which, whose, why
+which는 정해진 몇 개 가운데 고를 때, what은 범위가 없을 때 씁니다. whose는 '누구의'로 대답에 Mina's처럼 's가 나옵니다. who's(who is)와 소리가 같지만 다른 말입니다. why로 물으면 Because ~로 대답합니다.
+- Why are you happy? | 왜 기분이 좋아요?
+- How long is the film? | 영화가 얼마나 길어요?
+x How long time is it? | How long is it? | time을 빼고 묻습니다.
+
+@a1-u13-l5
+# 신청서에 나오는 단어
+surname은 성(Kim, Lee), first name은 이름입니다. 영어로는 이름을 먼저, 성을 나중에 말합니다. address는 d가 두 개이고 email address, home address 모두에 씁니다. 나이는 How old ~?로 묻고 I'm twenty처럼 be동사로 답합니다.
+# 번호와 이메일 읽기
+전화번호는 숫자를 하나씩 읽고, 같은 숫자가 이어지면 double을 씁니다. 이메일의 점은 dot, @는 at이라고 읽습니다. '~와 결혼한'은 한국어의 '와' 때문에 with를 쓰기 쉽지만 be married to가 맞습니다. '동갑'은 the same age입니다.
+- My surname is Park. | 제 성은 박이에요.
+- What's your email address? | 이메일 주소가 뭐예요?
+x I have twenty years. | I'm twenty years old. | 나이는 be동사로 말합니다.
+
+@a1-u14-l1
+# 지난 때를 가리키는 말
+yesterday(어제), last night(어젯밤), two days ago(이틀 전)는 모두 과거형 동사와 함께 씁니다. ago는 기간 뒤에 놓고, last 앞에는 on이나 at을 붙이지 않습니다. then은 '그때'이면서 '그다음에'도 됩니다.
+# born과 busy
+'태어났다'는 I was born으로 was가 꼭 필요합니다. 뒤에는 in + 장소나 연도가 옵니다. busy는 '바쁜'이고 무엇 때문에 바쁜지는 with로 말합니다. [비지]로 읽으니 철자의 u에 속지 마세요. 가게나 길이 붐빌 때도 busy를 씁니다.
+- I was at school yesterday. | 저는 어제 학교에 있었어요.
+- She was born in 2001. | 그녀는 2001년에 태어났어요.
+x ago three days | three days ago | ago는 기간 뒤에 옵니다.
+
+@a1-u14-l5
+# 느끼는 사람은 -ed
+bored, tired, excited, worried는 사람이 느끼는 기분입니다. 지루하게 만드는 수업은 boring, 신나게 하는 여행은 exciting입니다. I'm boring이라고 하면 '나는 재미없는 사람이다'가 되니 조심하세요.
+# 감정 뒤의 작은 단어
+worried about(~이 걱정되는), excited about(~에 들뜬), angry with + 사람(~에게 화난), nervous about(~ 때문에 긴장한)처럼 뒤에 오는 말을 함께 외웁니다. nervous는 '신경질적인'이 아니라 '긴장되고 떨리는'입니다.
+- I'm nervous about the test. | 시험 때문에 긴장돼요.
+- He was tired after work. | 그는 일이 끝난 뒤 피곤했어요.
+x I'm exciting! | I'm excited! | 내가 느끼는 감정은 -ed입니다.
+
+@a1-u15-l1
+# 주말에 하는 일
+relax는 편하게 쉬는 것, chat은 가볍게 수다 떠는 것, invite는 초대하는 것입니다. 소풍은 have a picnic이나 go on a picnic, 산책은 go for a walk라고 합니다. '집으로 초대하다'는 invite + 사람 + to my house입니다.
+# 과거형 철자
+invite는 -d만 붙이고, relax와 walk는 -ed를 붙입니다. chat처럼 짧은 모음 뒤에 자음 하나로 끝나는 단어는 마지막 글자를 한 번 더 쓰고 -ed를 붙입니다. relax는 뒤쪽 [랙스]에, museum은 가운데 [지]에 힘을 줍니다.
+- We relaxed at home. | 우리는 집에서 쉬었어요.
+- I went for a walk. | 저는 산책하러 갔어요.
+x I invited to Jun. | I invited Jun. | invite 뒤에는 사람이 바로 옵니다.
+
+@a1-u15-l5
+# 모양이 바뀌는 과거형
+자주 쓰는 동사일수록 -ed를 붙이지 않고 모양이 바뀝니다. go → went, see → saw, have → had, eat → ate, get → got, come → came입니다. ate는 [에잇], saw는 [쏘]로 읽습니다. 주어가 누구든 모양은 하나입니다.
+# 부정문과 질문에서는 원래대로
+didn't나 Did가 앞에 오면 동사는 원형으로 돌아갑니다. I didn't went가 아니라 I didn't go입니다. have a good time(즐겁게 보내다), get home(집에 도착하다)처럼 짝을 지어 외우면 문장이 쉽게 나옵니다. home 앞에는 to가 없습니다.
+- I saw a good film. | 좋은 영화를 봤어요.
+- We came by train. | 우리는 기차로 왔어요.
+x Did you saw it? | Did you see it? | Did 뒤에는 원형입니다.
+
+@a1-u16-l1
+# 약속을 만드는 단어
+free는 '시간이 있는'이면서 '무료의'입니다. 사람이 주어면 앞의 뜻입니다. join은 이미 하고 있는 사람들과 함께하는 것이고 뒤에 with 없이 사람이 바로 옵니다. together는 문장 끝에 두어 '함께'를 나타냅니다.
+# plan과 ticket
+계획이 있는지 물을 때는 보통 복수 plans를 씁니다. 표는 a ticket for/to + 행사나 장소입니다. 갈 때만 쓰는 표는 a single(미국은 one-way)이고, 갔다가 오는 표는 다른 이름이 있습니다. festival은 '축제'로 앞에 힘을 줍니다.
+- I'm free on Sunday. | 일요일에 시간 있어요.
+- Let's go together. | 같이 가요.
+x Do you want to join with us? (함께하자) | Do you want to join us? | join 뒤에 with를 쓰지 않습니다.
+
+@a1-u16-l5
+# by + 교통수단
+어떻게 가는지 말할 때 by bus, by train, by taxi처럼 a나 the 없이 씁니다. 걸어서 가는 것만 by가 아니라 on을 씁니다. 다리와 발을 떠올리며 on foot으로 외우세요. 지하철은 미국에서 subway입니다.
+# take, ride, drive
+버스, 지하철, 택시, 기차는 take를 씁니다. 자전거는 올라타서 가므로 ride, 자동차를 직접 몰면 drive입니다. take 뒤에는 a나 the가 붙습니다. take the bus, take a taxi처럼요. '회사에 걸어간다'는 walk to work로도 말합니다.
+- I go to school by train. | 저는 기차로 학교에 가요.
+- We took the subway. | 우리는 지하철을 탔어요.
+x by a car | by car | by 뒤에는 관사를 쓰지 않습니다.
 `;

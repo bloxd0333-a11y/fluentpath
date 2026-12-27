@@ -1,4 +1,4 @@
-/** Explanations for the B1 reading, listening, speaking and writing lessons. Format: see parse.ts. */
+/** Explanations for the B1 vocabulary, reading, listening, speaking and writing lessons. Format: see parse.ts. */
 export const b1 = `
 @b1-u1-l4
 # 의견은 '입장 → 이유 → 예' 순서로
@@ -1164,4 +1164,292 @@ Don't worry so much about ~, Try to + 동사, Spend more time with ~를 씁니�
 - Try to enjoy every day. | 하루하루를 즐기려고 해 봐.
 - You'll be fine. I'm proud of you. | 넌 괜찮을 거야. 네가 자랑스러워.
 x I wish I hadn't quitted. | I wish I hadn't quit. | quit의 과거분사는 quit입니다.
+
+@b1-u1-l1
+# 의견을 주고받는 동사
+agree with + 사람/의견, agree to + 제안, disagree with입니다. agree는 동사이므로 am을 붙이지 않습니다. believe that ~은 think보다 강한 믿음이고, argue는 이유를 들어 '주장하다'이면서 '말다툼하다'도 됩니다.
+# opinion과 point
+In my opinion은 문장 앞에 두고, 뒤에 I think를 겹치지 않습니다. point는 말의 '요점'입니다. You have a point(일리가 있네요), What's your point?(요점이 뭐예요?)처럼 씁니다. argue의 명사는 e가 빠집니다. 정중하게 반대할 때는 부드러운 말을 앞에 두고 quite를 넣으세요.
+- I disagree with that idea. | 저는 그 생각에 동의하지 않아요.
+- They argue about money a lot. | 그들은 돈 때문에 자주 다툰다.
+x I'm agree with him. | I agree with him. | agree 앞에 be동사를 쓰지 않습니다.
+
+@b1-u1-l5
+# 사회 문제의 짝 단어
+범죄는 do가 아니라 commit을 쓰고, 해결책은 find a solution to ~, 문제를 다루는 것은 deal with an issue입니다. issue는 의견이 갈리는 '쟁점', problem은 해결해야 할 '문제'라는 느낌입니다.
+# 품사와 강세
+homeless는 형용사라 혼자 '노숙자 한 명'이 될 수 없습니다. people이나 person을 붙이거나 the homeless(노숙자들)로 씁니다. unemployment와 equality는 셀 수 없습니다. -ity로 끝나는 단어는 바로 앞 음절에 강세가 옵니다. un-은 '~이 없는'이라 employment(고용)와 반대입니다.
+- The police say crime is falling. | 경찰은 범죄가 줄고 있다고 말한다.
+- There is no easy solution to this issue. | 이 쟁점에는 쉬운 해결책이 없다.
+x He did a crime. | He committed a crime. | 범죄에는 commit을 씁니다.
+
+@b1-u2-l1
+# 날씨와 기후
+weather는 오늘이나 이번 주의 날씨, climate는 한 지역의 오랜 평균입니다. 그래서 climate change라고 하고 하루의 날씨에는 climate를 쓰지 않습니다. environment는 the를 붙여 the environment라고 합니다.
+# waste, recycle, protect
+waste는 '낭비하다'이자 '낭비, 쓰레기'로 a waste of time처럼 씁니다. recycle은 다시 원료로 만드는 것이고 reuse는 그대로 다시 쓰는 것입니다. protect A from B는 'A를 B로부터 보호하다'입니다. '비닐'은 영어로 vinyl이 아니라 plastic이라고 합니다. environment의 가운데 n을 빠뜨리지 마세요.
+- Don't waste electricity. | 전기를 낭비하지 마세요.
+- This cream protects your hands from the cold. | 이 크림은 추위로부터 손을 보호한다.
+x a vinyl bag | a plastic bag | 비닐봉지는 plastic bag입니다.
+
+@b1-u2-l5
+# affect와 effect
+affect는 '영향을 주다'라는 동사, effect는 '영향'이라는 명사입니다. A affects B = A has an effect on B로 바꿔 쓸 수 있습니다. 관사 an이 있거나 형용사 뒤에 있으면 명사입니다. 소리가 비슷하니 자리로 구별하세요.
+# 원인, 결과, 예방
+cause는 '일으키다'이자 '원인'으로 the cause of ~라고 합니다. result는 나중에 나온 결과이고 As a result로 문장을 잇습니다. prevent는 뒤에 from + -ing가 와서 '~하지 못하게 막다'입니다. risk는 '위험'이며 '위험에 처한'은 전치사 하나로 표현합니다.
+- Stress affects everyone. | 스트레스는 모두에게 영향을 준다.
+- The rain had no effect on the match. | 비는 경기에 영향을 주지 않았다.
+x It effected my sleep. | It affected my sleep. | 동사는 affect입니다.
+
+@b1-u3-l1
+# 물건을 설명하는 순서
+무엇으로(material) → 어떤 모양(shape) → 어디에 쓰는지(for -ing)로 말하면 이름을 몰라도 통합니다. 재료가 보이면 made of, 모양은 in the shape of a circle처럼 말합니다. object는 물건 전체를 가리키는 가장 넓은 단어입니다.
+# device와 tool
+tool은 손으로 쓰는 도구, device는 전기나 기술로 움직이는 기기입니다. handle은 냄비나 문의 손잡이인데, 자동차의 '핸들'은 영어로 steering wheel입니다. handle이 동사면 '다루다'입니다. 용도는 a tool for cutting처럼 for + -ing로 말하세요.
+- The box is made of paper. | 그 상자는 종이로 만들어졌다.
+- What is this device for? | 이 기기는 어디에 쓰는 건가요?
+x the car handle (운전대) | the steering wheel | 운전대는 steering wheel입니다.
+
+@b1-u3-l5
+# invent와 discover
+없던 것을 만들면 invent, 원래 있던 것을 찾으면 discover입니다. 전화기는 invent, 섬이나 새로운 별은 discover입니다. develop은 오랜 시간 '개발하다', design은 모양과 구조를 '설계하다'입니다.
+# 명사와 소리
+invent의 명사는 invention(발명품), discover의 명사는 discovery, develop의 명사는 development입니다. electricity는 셀 수 없어 an을 붙이지 않습니다. run on은 '~로 작동하다'입니다. design은 [디자인]으로 sign과 같은 방식으로 읽습니다. 영어의 develop 끝에는 e가 없습니다.
+- Who invented the telephone? | 누가 전화를 발명했나요?
+- They discovered a new kind of fish. | 그들은 새로운 물고기 종을 발견했다.
+x He invented America. | He discovered America. | 이미 있던 것은 discover입니다.
+
+@b1-u4-l1
+# 현재완료와 함께 다니는 말
+already는 '벌써'로 have와 과거분사 사이에, yet은 부정문과 의문문의 끝에 옵니다. since 뒤에는 시작한 때, for 뒤에는 기간이 옵니다. recently는 '최근에'로 현재완료와 과거형 모두에 쓰입니다.
+# 여행과 경험
+abroad는 부사라서 to나 in 없이 go abroad, live abroad라고 합니다. trip은 다녀오는 짧은 여행, journey는 가는 길 자체나 긴 여정입니다. experience가 '경력, 경험 전체'면 셀 수 없고, '겪은 일 하나'면 셀 수 있습니다. achieve는 goal, success와 잘 어울립니다.
+- I've already eaten. | 벌써 먹었어요.
+- She lived abroad for two years. | 그녀는 2년 동안 해외에서 살았다.
+x I have many experiences in sales. (경력) | I have a lot of experience in sales. | 경력은 셀 수 없습니다.
+
+@b1-u4-l5
+# 인생의 큰 사건
+get a promotion(승진하다), get married to(~와 결혼하다), settle down(자리를 잡다), raise children(아이를 키우다)을 묶어 외우세요. '~와'라고 해서 married with를 쓰지 않습니다. turning point는 삶의 방향이 바뀐 '전환점'입니다.
+# raise와 rise
+raise는 '~을 올리다, 키우다'로 목적어가 필요하고, rise는 '오르다'로 목적어가 없습니다. raise-raised-raised, rise-rose-risen입니다. 가격이 스스로 오르면 rise입니다. promotion에는 '판촉 행사'라는 뜻도 있습니다. memorable은 '기억에 남을 만한'입니다.
+- The sun rises at six. | 해는 6시에 뜬다.
+- She raised three children. | 그녀는 아이 셋을 키웠다.
+x My salary raised. | My salary rose. | 목적어가 없으면 rise를 씁니다.
+
+@b1-u5-l1
+# 만드는 일의 가족
+produce(생산하다)는 넓은 말이고 manufacture는 공장에서 대량으로 만드는 것, assemble은 부품을 맞추어 조립하는 것입니다. product는 '제품'이라는 명사입니다. produce에 -ing를 붙이면 e가 빠집니다.
+# 나라 밖으로, 안으로
+ex-는 밖, im-은 안입니다. export는 내보내고 import는 들여옵니다. 두 단어 모두 명사일 때 앞, 동사일 때 뒤에 강세가 옵니다. '~에 수출하다'는 export to, '~에서 수입하다'는 import from입니다. 새 제품을 내놓는 것은 launch입니다. assemble은 사람이 '모이다'라는 뜻도 됩니다.
+- Korea exports cars to many countries. | 한국은 여러 나라에 자동차를 수출한다.
+- We import coffee from Brazil. | 우리는 브라질에서 커피를 수입한다.
+x a new produce (신제품) | a new product | 제품은 product입니다.
+
+@b1-u5-l5
+# steal과 rob
+steal은 훔친 물건이, rob은 피해를 본 사람이나 장소가 목적어입니다. steal a bag, rob a bank라고 합니다. steal의 과거형은 stole, 과거분사는 stolen입니다. robbery는 강도 '사건'이고 thief는 훔친 '사람'입니다.
+# 뉴스의 수동태
+be arrested for + 죄는 '~로 체포되다'입니다. victim은 피해자, suspect는 아직 확정되지 않은 용의자입니다. suspect는 명사면 앞, 동사 '의심하다'면 뒤에 강세가 있습니다. thief의 복수는 f가 v로 바뀝니다. knife, wife도 같은 방식입니다.
+- My bike was stolen last night. | 어젯밤 자전거를 도둑맞았다.
+- The victims are safe now. | 피해자들은 이제 안전하다.
+x Someone stole me. | Someone robbed me. | 사람이 목적어면 rob을 씁니다.
+
+@b1-u6-l1
+# 어린 시절을 말하는 표현
+grow up은 스스로 '자라다'이고 raise는 '키우다'입니다. childhood는 셀 수 없는 '어린 시절', memory는 하나하나 셀 수 있는 '추억'입니다. bring back memories는 '추억을 떠올리게 하다'입니다.
+# 사람을 묘사하기
+strict는 규칙에 '엄격한'으로 부모나 선생님에게 씁니다. naughty는 아이가 '말을 안 듣는'이고 어른에게 쓰면 다른 느낌이 되니 주의하세요. tease는 장난으로 '놀리다'이며 무엇을 놀리는지는 about으로 말합니다. 정도가 심하면 bully(괴롭히다)입니다.
+- I have happy memories of my childhood. | 어린 시절의 행복한 추억이 있다.
+- My teacher was strict but fair. | 선생님은 엄격했지만 공평했다.
+x I grew up two sons. | I raised two sons. | grow up은 '자라다'입니다.
+
+@b1-u6-l5
+# 옛날과 지금을 잇는 말
+nowadays는 '요즘'으로 현재시제와 씁니다. these days와 같습니다. no longer는 '더 이상 ~않다'로 이미 부정의 뜻이 있어 not과 함께 쓰지 않습니다. 일반동사 앞, be동사 뒤에 놓습니다. 끝에 두려면 not ~ any more를 씁니다.
+# 세대와 동네
+generation은 '세대'로 my parents' generation처럼 말합니다. 어포스트로피가 복수의 s 뒤에 옵니다. traditional은 오래 이어 온 '전통적인'입니다. neighborhood는 '동네', neighbor는 '이웃 사람'입니다. playground는 놀이터, ground만 쓰면 '땅'입니다.
+- Nowadays, few people write letters. | 요즘은 편지를 쓰는 사람이 거의 없다.
+- He no longer works here. | 그는 이제 여기서 일하지 않는다.
+x She doesn't no longer sing. | She no longer sings. | no longer에 not을 더하지 않습니다.
+
+@b1-u7-l1
+# 이루려는 마음
+ambition은 크게 품은 꿈, determined는 '꼭 하겠다고 마음먹은'입니다. be determined to + 동사로 씁니다. effort는 make와 함께 make an effort라고 하고, attempt는 '시도'로 결과는 성공할 수도 실패할 수도 있습니다.
+# succeed in, give up
+succeed 뒤에는 to가 아니라 in + -ing가 옵니다. 명사는 success, 형용사는 successful입니다. give up은 그만두는 것으로 뒤에 -ing가 오고 it은 가운데에 넣어 give it up이라고 합니다. 반대로 계속하는 것은 keep going입니다.
+- He made a great effort. | 그는 크게 노력했다.
+- Don't give up now! | 지금 포기하지 마!
+x I succeeded to find it. | I succeeded in finding it. | succeed in + -ing입니다.
+
+@b1-u7-l5
+# 공부에 관한 짝 단어
+make progress(발전하다), lose motivation(의욕을 잃다), concentrate on(~에 집중하다), be fluent in(~에 유창하다)을 덩어리로 외우세요. progress는 셀 수 없어 a를 붙이지 않습니다.
+# 명사와 동사
+motivate는 '의욕을 주다', motivation은 '의욕'입니다. 소유격 my 뒤에는 명사가 옵니다. revise는 영국에서 시험 전 '복습하다'이고 미국에서는 review를 씁니다. 글을 '고치다'라는 뜻도 있습니다. memorize는 통째로 외우는 것이고 remember는 기억하고 있는 상태입니다.
+- She's fluent in three languages. | 그녀는 세 언어에 유창하다.
+- I can't concentrate on my book. | 책에 집중할 수가 없다.
+x I made a big progress. | I made great progress. | progress에는 a를 쓰지 않습니다.
+
+@b1-u8-l1
+# 사건을 푸는 단어
+clue는 답으로 이끄는 작은 실마리, evidence는 사실임을 보여 주는 증거입니다. clue는 셀 수 있지만 evidence는 셀 수 없어 a piece of evidence라고 합니다. solve는 mystery, problem, crime과 어울립니다.
+# disappear와 suspicious
+disappear는 스스로 '사라지다'라서 수동태로 쓰지 않습니다. s는 하나, p는 두 개입니다. suspicious는 행동이 '수상한'이면서 사람이 '의심하는'도 됩니다. a suspicious man은 수상한 사람, I'm suspicious of him은 '나는 그를 의심한다'입니다. mystery는 [미스터리]로 y를 [ㅣ]로 읽습니다.
+- The police need more evidence. | 경찰은 증거가 더 필요하다.
+- My cat disappeared for two days. | 고양이가 이틀 동안 사라졌다.
+x My keys were disappeared. | My keys disappeared. | disappear는 수동태가 없습니다.
+
+@b1-u8-l5
+# be와 have로 나누기
+bald, slim, pale, middle-aged는 형용사라 be와 함께, a beard와 curly hair는 가지고 있는 것이라 have와 씁니다. hair 앞의 형용사는 길이 → 모양 → 색 순서입니다. long curly black hair처럼요.
+# 느낌과 소리
+slim은 칭찬에 가까운 '날씬한', thin은 중립, skinny는 '너무 마른'입니다. pale은 아파서 얼굴이 '창백한'이면서 색이 '옅은'입니다. pale blue는 연한 파랑입니다. beard[비어드]는 bird[버드]와 소리가 다르니 모음을 길게 내세요. 콧수염은 moustache입니다.
+- My uncle is bald and has a beard. | 삼촌은 대머리이고 턱수염이 있다.
+- She has short curly hair. | 그녀는 짧은 곱슬머리다.
+x He is beard. | He has a beard. | 수염은 have로 말합니다.
+
+@b1-u9-l1
+# say 대신 쓰는 동사
+admit(잘못을 인정하다), deny(아니라고 하다), complain(불평하다), announce(공식적으로 알리다), mention(잠깐 언급하다), whisper(속삭이다)는 '말했다'에 태도를 더합니다. admit과 deny는 반대말입니다.
+# 뒤에 오는 모양
+mention은 about 없이 바로 목적어가 오고, complain은 about + 일, to + 사람입니다. deny와 admit 뒤에 동사가 오면 -ing입니다. admit은 과거형에서 t를 한 번 더, deny는 y를 i로 바꿉니다. announce는 여러 사람에게 알리는 것이라 친구 사이의 잡담에는 어색합니다.
+- He denied breaking the cup. | 그는 컵을 깨지 않았다고 했다.
+- Did she mention my name? | 그녀가 내 이름을 말했어?
+x He complained me about it. | He complained to me about it. | 사람 앞에는 to를 씁니다.
+
+@b1-u9-l5
+# 소문과 비밀
+rumour는 사실인지 모르는 소문, gossip은 남의 사생활에 대한 이야기입니다. gossip은 셀 수 없고 '험담하다'라는 동사도 됩니다. apparently는 '듣자 하니'로 직접 확인하지 않았다는 뜻입니다. '분명히'가 아닙니다.
+# 관계의 변화
+get engaged(약혼하다) → get married(결혼하다) → split up(헤어지다)입니다. get은 상태가 바뀌는 것, be는 그 상태에 있는 것입니다. split은 과거형도 split입니다. 비밀은 keep a secret(지키다), tell a secret(말하다)로 씁니다. rumour의 미국식은 rumor입니다.
+- Apparently, they're moving to Busan. | 듣자 하니 부산으로 이사 간대.
+- My sister is engaged to a chef. | 언니는 요리사와 약혼했다.
+x Keep the secret to nobody. | Keep it a secret. | '비밀로 해'는 keep it a secret입니다.
+
+@b1-u10-l1
+# 큰돈에 관한 말
+win the lottery는 '복권에 당첨되다'로 lottery에 the가 붙습니다. fortune은 '큰돈'이면서 '운'입니다. cost a fortune(엄청 비싸다), make a fortune(큰돈을 벌다)을 외우세요. luxury는 꼭 필요하지 않은 '사치'입니다.
+# 나누는 일
+donate A to B는 'A를 B에 기부하다'입니다. charity는 자선이라는 뜻일 때 관사 없이 give to charity라고 하고, 자선 단체 하나는 a charity입니다. millionaire는 '백만장자'로 뒤에 강세가 있고 n은 하나입니다. If I won은 상상이라 과거형을 씁니다.
+- The holiday cost a fortune. | 그 휴가는 돈이 엄청 들었다.
+- She works for a small charity. | 그녀는 작은 자선 단체에서 일한다.
+x win a lottery ticket (당첨되다) | win the lottery | 당첨되는 것은 win the lottery입니다.
+
+@b1-u10-l5
+# 돈의 방향
+save는 모으고, invest in은 투자하고, take out a loan은 대출을 받고, owe는 갚아야 할 돈이 있는 것입니다. owe는 사람을 먼저 말해 I owe you ten dollars라고 합니다. borrow는 빌리는 동작이고 owe는 아직 갚지 않은 상태입니다.
+# savings, debt, budget
+savings는 모아 둔 돈으로 항상 -s를 붙입니다. debt의 b는 소리 나지 않고, be in debt는 '빚이 있다'입니다. budget은 쓸 수 있는 돈의 계획으로 on a budget은 '아껴 쓰는'입니다. tight가 붙으면 여유가 적다는 뜻입니다.
+- I owe my brother some money. | 형에게 갚을 돈이 있다.
+- We finally paid off our debts. | 마침내 빚을 다 갚았다.
+x I borrowed a loan. | I took out a loan. | 대출은 take out이나 get을 씁니다.
+
+@b1-u11-l1
+# 일을 해 나가는 단어
+project는 여러 일로 이루어진 큰 과제, task는 그 안의 일 하나입니다. work on은 '~을 하는 중이다'로 아직 끝나지 않은 작업에 씁니다. complete는 '끝내다'이자 '완전한'이라 자리로 구별합니다.
+# 고치기와 돕기
+renovate는 건물이나 방을 '고쳐 새롭게 하다'입니다. 한국어의 '리모델링'에 가깝습니다. reform은 제도를 바꾸는 말이라 집에는 쓰지 않습니다. volunteer는 '봉사자'이자 '봉사하다'이고 뒤에 강세가 있습니다. organize는 행사를 '준비하다', 물건을 '정리하다' 모두 됩니다. form(양식)과 from의 철자도 조심하세요.
+- We're renovating the kitchen. | 부엌을 고치고 있다.
+- She organized a party for him. | 그녀는 그를 위해 파티를 준비했다.
+x I'm reforming my house. | I'm renovating my house. | 집을 고칠 때는 renovate입니다.
+
+@b1-u11-l5
+# 피곤함의 단계
+tired < worn out < exhausted 순으로 강해집니다. exhausted는 이미 '완전히 지친'이라 very보다 completely와 어울립니다. worn out은 물건에 쓰면 '닳아서 못 쓰게 된'입니다. energetic은 반대로 '활기찬'입니다.
+# stress의 품사
+stress는 명사, stressed는 사람이 느끼는 상태, stressful은 스트레스를 주는 일입니다. feel/be/get stressed라고 합니다. struggle with는 '~에 애를 먹다'이고, catch up on + 밀린 일, catch up with + 사람으로 전치사가 달라집니다.
+- My job is stressful. | 내 일은 스트레스가 많다.
+- I need to catch up on my emails. | 밀린 메일을 처리해야 한다.
+x I'm very stress. | I'm very stressed. | be 뒤에는 형용사 stressed입니다.
+
+@b1-u12-l1
+# 가게에서 문제가 생겼을 때
+receipt(영수증)를 보여 주고 refund(환불)를 받거나 새것으로 replace(교체)합니다. '환불받다'는 get a refund, '환불을 요청하다'는 ask for a refund입니다. receipt의 p는 소리 나지 않습니다.
+# complain과 complaint
+complain은 동사, complaint는 명사입니다. make a 뒤에는 명사가 옵니다. faulty는 만들 때부터 '결함이 있는', damaged는 부딪치거나 떨어져 '손상된'입니다. broken은 넓게 '고장 난'입니다. replace A with B는 'A를 B로 바꾸다'입니다.
+- Do you have the receipt? | 영수증 있으세요?
+- The box was damaged. | 상자가 손상되어 있었다.
+x I want to complaint. | I want to complain. | 동사는 complain입니다.
+
+@b1-u12-l5
+# 호텔에서의 흐름
+make a reservation(예약하다) → check in(체크인) → reception(안내 데스크)에 문의 → check out(체크아웃)입니다. 이름은 under the name Kim처럼 under로 말합니다. 동사는 check in으로 띄고, 명사는 check-in으로 하이픈을 넣습니다.
+# facilities와 upgrade
+facilities는 수영장, 헬스장 같은 '시설'로 거의 항상 복수입니다. 한 개만 말할 때는 the pool처럼 이름을 직접 씁니다. upgrade ~ to는 '더 좋은 것으로 바꿔 주다'입니다. '서비스로 준다'는 service가 아니라 free나 on the house라고 해야 합니다.
+- I made a reservation for two nights. | 2박을 예약했습니다.
+- The hotel has great facilities. | 그 호텔은 시설이 훌륭하다.
+x It's service. (공짜로 줄 때) | It's on the house. | '서비스'는 영어로 on the house입니다.
+
+@b1-u13-l1
+# 약속이 바뀔 때
+postpone은 뒤로 미루는 것, cancel은 아예 없애는 것, reschedule은 다른 시간으로 다시 잡는 것입니다. postpone until은 언제까지, postpone to는 어느 날로입니다. confirm은 맞는지 '확인하고 확정하다'입니다.
+# 수동태와 agenda
+행사가 스스로 취소하지 않으므로 was cancelled처럼 수동태로 씁니다. 영국은 l을 두 번, 미국은 한 번 써도 됩니다. agenda는 회의에서 다룰 '안건 목록'이고 schedule은 시간표입니다. on schedule은 '예정대로'이며 schedule은 영국에서 [셰줄], 미국에서 [스케줄]로 읽습니다.
+- The match was postponed. | 경기가 연기되었다.
+- I'd like to confirm my booking. | 예약을 확인하고 싶습니다.
+x The class cancelled. | The class was cancelled. | 수업은 취소되는 것이므로 수동태입니다.
+
+@b1-u13-l5
+# 출장 준비
+itinerary는 비행편, 숙소, 회의 시간이 적힌 여행 일정표, agenda는 회의 안건입니다. accommodation은 숙소 전체를 가리키며 c와 m이 두 개씩입니다. 영국 영어에서는 셀 수 없어 -s를 붙이지 않습니다.
+# trip과 client
+'출장'은 a business trip이고 on과 함께 '출장 중'이 됩니다. travel은 셀 수 없어 a를 붙이지 않습니다. client는 전문가의 서비스를 받는 고객, customer는 가게 손님입니다. jet lag은 시차 때문에 피곤한 것이고 have jet lag이라고 합니다. conference는 여러 사람이 모이는 큰 회의입니다.
+- She's on a business trip this week. | 그녀는 이번 주에 출장 중이다.
+- We need accommodation for ten people. | 열 명이 묵을 숙소가 필요하다.
+x I went to a business travel. | I went on a business trip. | go on a business trip입니다.
+
+@b1-u14-l1
+# 고르는 일의 단어
+option은 고를 수 있는 것 하나, choice는 고르는 일이나 고른 것, alternative는 원래 것 대신 쓸 수 있는 '대안'입니다. preference는 '더 좋아하는 것'으로 have a preference for라고 합니다. '선택하다'는 do가 아니라 make a choice입니다.
+# suit와 compromise
+suit는 시간이나 옷이 '맞다, 어울리다'로 뒤에 사람이 바로 옵니다. 크기가 맞는 것은 fit입니다. compromise는 양쪽이 조금씩 양보하는 '타협'으로 reach와 씁니다. have no option but to + 동사는 '~할 수밖에 없다'입니다.
+- That colour suits you. | 그 색이 너한테 잘 어울려.
+- We have three options. | 우리에게는 세 가지 선택지가 있다.
+x These shoes don't suit me. They're too small. | These shoes don't fit me. | 크기는 fit입니다.
+
+@b1-u14-l5
+# 빌려주는 사람과 빌리는 사람
+landlord는 집을 빌려주는 집주인, tenant는 세 들어 사는 사람입니다. rent는 다달이 내는 월세이자 '빌리다'이고, deposit은 나갈 때 돌려받는 보증금입니다. pay the rent, get the deposit back을 익히세요.
+# 집을 묘사하는 말
+spacious는 넓은, cramped는 비좁아 답답한입니다. small은 중립적이고 cramped는 불만이 담깁니다. furnished는 가구가 있는 집에 쓰고 fully를 붙일 수 있습니다. furniture(가구)는 셀 수 없는 명사로 형용사와 모양이 다릅니다. estate agent는 '부동산 중개인'입니다.
+- The rent is due on the first. | 월세는 1일에 내야 한다.
+- Is the flat furnished? | 그 집에는 가구가 있나요?
+x I bought two furnitures. | I bought two pieces of furniture. | 가구는 piece로 셉니다.
+
+@b1-u15-l1
+# 하루에 쓰는 구동사
+wake up은 눈뜨기, tidy up은 정리하기, pick up은 데리러 가거나 집어 들기, drop off는 내려 주기입니다. pick up과 drop off는 반대로 쌍을 이룹니다. sort out은 문제를 '해결하다'입니다.
+# 나뉘는 것과 안 나뉘는 것
+대부분은 it이나 him을 가운데에 넣습니다. wake him up, drop her off처럼요. 하지만 run out of는 세 단어가 붙어 다녀 run out of it이라고만 합니다. 사람이 주어면 We've run out of ~, 물건이 주어면 The milk has run out입니다. pick up은 '물건을 찾아오다'도 됩니다.
+- Can you pick me up at six? | 6시에 데리러 올래?
+- We've run out of eggs. | 달걀이 다 떨어졌어.
+x Wake up me at seven. | Wake me up at seven. | 대명사는 가운데에 넣습니다.
+
+@b1-u15-l5
+# 관계의 좋고 나쁨
+get on with(잘 지내다), fall out with(사이가 틀어지다), make up(화해하다)이 관계의 흐름을 보여 줍니다. 미국에서는 get along with라고도 합니다. fall의 과거형은 fell, make는 made입니다. fall out은 싸운 뒤 말을 안 하게 되는 느낌입니다.
+# 세 단어를 다 말하기
+put up with는 '참다'로 하나라도 빠지면 다른 뜻이 됩니다. look after는 '돌보다'로 나눌 수 없고, ask out은 데이트를 신청하는 것으로 사람을 가운데에 넣습니다. look after와 look for(찾다)를 헷갈리지 마세요.
+- I get on well with my neighbours. | 나는 이웃들과 잘 지낸다.
+- Who looks after your dog? | 개는 누가 돌봐요?
+x I get on well my boss. | I get on well with my boss. | with를 빠뜨리지 않습니다.
+
+@b1-u16-l1
+# 후회와 용서
+regret + -ing는 지난 일을 후회하는 것이고, 하지 않은 일은 regret not + -ing입니다. blame은 for와 함께 blame me for the accident라고 합니다. 반대로 forgive A for B는 'A의 B를 용서하다'입니다.
+# 기회를 놓치다
+opportunity는 '좋은 기회'로 take(잡다), miss(놓치다)와 씁니다. miss out on은 즐거운 일을 '놓치고 못 하다'라는 느낌이 강합니다. look back on은 '되돌아보다'로 문장 앞의 Looking back은 '돌이켜 보면'이 됩니다. forgive의 과거형은 forgave입니다.
+- I regret selling my guitar. | 기타를 판 것을 후회한다.
+- She forgave him for lying. | 그녀는 거짓말한 그를 용서했다.
+x I regret to say that yesterday. (지난 일) | I regret saying that yesterday. | 지난 일은 regret + -ing입니다.
+
+@b1-u16-l5
+# 삶을 바꾸는 결정
+quit은 '그만두다'로 과거형도 quit입니다. retrain as는 '다시 배워 ~이 되다', career change는 직업 분야를 바꾸는 것입니다. emigrate는 자기 나라를 떠나는 것, immigrate는 다른 나라로 들어가는 것이라 보는 방향이 다릅니다.
+# 돈과 독립
+mortgage는 집을 사려고 은행에서 빌리는 돈으로 t가 소리 나지 않아 [모기지]입니다. take out a mortgage(받다), pay off(다 갚다)와 씁니다. independent는 '독립적인'으로 of나 from과 쓰고, 부사 financially가 붙으면 경제적 독립입니다. 철자 끝은 -ent입니다.
+- He quit smoking last year. | 그는 작년에 담배를 끊었다.
+- They emigrated to Canada in 1998. | 그들은 1998년에 캐나다로 이민 갔다.
+x She emigrated from Australia last year. (호주로 감) | She emigrated to Australia last year. | '~로' 떠나는 것은 to입니다.
 `;
