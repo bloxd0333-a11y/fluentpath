@@ -343,7 +343,7 @@ export const a1Unit10: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: CALENDAR, question: "What happens on sports day?",
         options: [
-          { text: "There are exams.", why: "시험은 4월입니다." },
+          { text: "There are exams.", why: "시험은 4월 21–25일입니다. 운동회 날에는 수업이 정오에 끝납니다." },
           { text: "Classes finish at noon.", why: "정답." },
           { text: "There is no school.", why: "no school은 어린이날입니다." },
         ],

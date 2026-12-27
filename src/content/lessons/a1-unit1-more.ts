@@ -146,7 +146,7 @@ export const a1Unit1More: Lesson[] = [
         options: [
           { text: "He studies Korean.", why: "본문에 주말 한국어 공부 이야기는 없습니다. 그의 한국어는 이미 아주 좋습니다." },
           { text: "He teaches the guitar.", why: "정답: 'he is also a guitar teacher on weekends.'" },
-          { text: "He visits Brazil.", why: "본문에 없는 내용입니다." },
+          { text: "He visits Brazil.", why: "브라질은 Lucas의 출신지로 나온 말입니다. 주말에 하는 일은 on weekends가 있는 문장에서 찾으세요." },
         ],
         answer: 1,
         feedback: fb("'a guitar teacher'는 '기타를 가르치는 사람'이므로 주말에 기타를 가르친다는 뜻입니다.", "a + 과목 + teacher = ~을 가르치는 사람", "본문 표현(teacher)이 선택지에서 동사(teaches)로 바뀌어 나오는 경우가 많습니다.", "She's a piano teacher.", "그녀는 피아노 선생님이다."),

@@ -42,8 +42,8 @@ export const b1Unit8: Lesson[] = [
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:suspicious"], prompt: "Which situation is suspicious?",
         options: [
           { text: "A man is checking every car door in a car park at 3 a.m.", why: "정답. 수상한 행동." },
-          { text: "A woman is buying bread in the morning.", why: "평범한 일상입니다." },
-          { text: "Children are walking to school.", why: "평범한 일상입니다." },
+          { text: "A woman is buying bread in the morning.", why: "아침에 빵을 사는 것은 평범한 일입니다. suspicious는 '수상한'이라는 뜻입니다." },
+          { text: "Children are walking to school.", why: "아이들이 학교에 걸어가는 것은 평범한 일입니다. suspicious는 '수상한'이라는 뜻입니다." },
         ],
         answer: 0,
         feedback: fb("suspicious = 수상한.", "suspicious behaviour", "be suspicious of = ~을 의심하다.", "Call the police if you see anything suspicious.", "수상한 것을 보면 경찰에 신고하세요."),
@@ -268,7 +268,7 @@ export const b1Unit8: Lesson[] = [
         options: [
           { text: "He will come probably.", why: "probably는 조동사 뒤, 동사 앞." },
           { text: "He will probably come.", why: "정답." },
-          { text: "He probably will come probably.", why: "중복입니다." },
+          { text: "He probably will come probably.", why: "probably를 두 번 썼습니다. 조동사 will과 동사 come 사이에 한 번만 넣습니다." },
         ],
         answer: 1,
         feedback: fb("will + probably + 동사.", "He will probably come.", "빈도부사와 같은 위치.", "She's probably at home.", "그녀는 아마 집에 있을 거야."),
@@ -286,7 +286,7 @@ export const b1Unit8: Lesson[] = [
       {
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:certainty-degrees"], prompt: "'I doubt he'll come.' What does the speaker think?",
         options: [
-          { text: "He will definitely come.", why: "반대입니다." },
+          { text: "He will definitely come.", why: "doubt는 '~일 것 같지 않다고 생각하다'입니다. 반드시 온다는 말과 반대입니다." },
           { text: "He probably won't come.", why: "정답. doubt = ~일 것 같지 않다." },
           { text: "He is lying.", why: "doubt는 '의심하다'처럼 보이지만 '그럴 것 같지 않다'는 뜻입니다." },
         ],
@@ -318,7 +318,7 @@ export const b1Unit8: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:deduction-present"], passage: PAINTING, question: "Why does the detective think the thief knows the building well?",
         options: [
-          { text: "Because the windows were broken", why: "손상은 없었습니다." },
+          { text: "Because the windows were broken", why: "창문은 멀쩡했습니다(no damage). 열쇠를 가진 사람만 경보를 끌 수 있다는 점이 근거입니다." },
           { text: "Because only someone with a key could turn off the alarm", why: "정답: 'Only someone with a key could turn off the alarm.'" },
           { text: "Because the cleaner saw the thief", why: "청소부는 그림이 없어진 것만 발견했습니다." },
         ],
@@ -348,7 +348,7 @@ export const b1Unit8: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:clue"], passage: PAINTING, question: "What was the biggest clue?",
         options: [
-          { text: "A broken window", why: "손상은 없었습니다." },
+          { text: "A broken window", why: "창문에는 손상이 없었습니다. The biggest clue was 뒤의 노란 페인트 자국이 답입니다." },
           { text: "A pale yellow paint mark on the wall", why: "정답: 'The biggest clue was a pale yellow paint mark on the wall.'" },
           { text: "A flight ticket", why: "그것은 관장의 알리바이입니다." },
         ],
@@ -489,7 +489,7 @@ export const b1Unit8: Lesson[] = [
         options: [
           { text: "Looks like the guy fell asleep.", why: "아주 구어적인 표현입니다." },
           { text: "The driver appears to have fallen asleep.", why: "정답. appear = 격식체." },
-          { text: "The driver seems kind of sleepy.", why: "일상 대화체입니다." },
+          { text: "The driver seems kind of sleepy.", why: "kind of와 sleepy는 친구와 말할 때 쓰는 표현입니다. 뉴스는 appears to have + p.p.처럼 씁니다." },
         ],
         answer: 1,
         feedback: fb("appear = 격식 있는 seem.", "The driver appears to have fallen asleep.", "뉴스, 보고서에서.", "There appears to be a problem.", "문제가 있는 것 같습니다."),
@@ -520,7 +520,7 @@ export const b1Unit8: Lesson[] = [
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:deduction-present"], prompt: "The phone is ringing but nobody's answering. They ___.",
         options: [
           { text: "must be out", why: "정답. 강한 추측." },
-          { text: "must to be out", why: "조동사 뒤 to ✗." },
+          { text: "must to be out", why: "조동사 must 뒤에는 to 없이 be가 바로 옵니다: must be out." },
           { text: "mustn't be in", why: "부정 추측은 can't." },
         ],
         answer: 0,

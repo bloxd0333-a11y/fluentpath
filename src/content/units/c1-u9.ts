@@ -19,7 +19,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "return to the main story after extra details", why: "정답. 곁가지 이야기를 끝내고 본론으로." },
             { text: "add a new argument", why: "추가가 아니라 복귀 신호입니다." },
-            { text: "disagree with someone", why: "반대 신호가 아닙니다." },
+            { text: "disagree with someone", why: "상대의 말에 반대하는 자리가 아닙니다. 버스 이야기라는 곁가지를 끝내고 본론으로 돌아갑니다." },
           ],
           answer: 0,
           feedback: fb("anyway = 어쨌든 (본론 복귀).", "Anyway, I got there in the end.", "대화를 마무리할 때도: Anyway, I'd better go.", "Anyway, I'd better go.", "아무튼, 이만 가 볼게."),
@@ -96,7 +96,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:stance-adverbs"], prompt: "What is the difference? (a) 'Honestly, he answered the question.' (b) 'He answered the question honestly.'",
           options: [
             { text: "(a) shows the speaker's attitude; (b) describes how he answered.", why: "정답. 위치에 따라 문장 부사 vs 방법 부사." },
-            { text: "They mean exactly the same.", why: "의미가 다릅니다." },
+            { text: "They mean exactly the same.", why: "자리가 뜻을 바꿉니다. 맨 앞의 Honestly는 '솔직히 말해서', 맨 뒤의 honestly는 '정직하게'입니다." },
             { text: "(b) is ungrammatical.", why: "(b)는 문법적으로 올바르며, 방법을 나타내는 부사입니다." },
           ],
           answer: 0,
@@ -125,7 +125,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "As a separate chunk with a falling tone, followed by a short pause", why: "정답. ANyway ↘ |" },
             { text: "Very quietly, joined to the next word", why: "전환 신호가 들리지 않습니다." },
-            { text: "With a high question rise", why: "질문처럼 들립니다." },
+            { text: "With a high question rise", why: "끝을 높이 올리면 질문처럼 들립니다. 화제를 되돌리는 Anyway는 내려 읽고 잠깐 쉽니다." },
           ],
           answer: 0,
           feedback: fb("전환 표지 = 하강조 + 멈춤.", "ANyway ↘ | where were we?", "표지를 독립 억양 단위로.", "Right ↘ | let's begin.", "자, 시작합시다."),
@@ -233,8 +233,8 @@ export const c1u9: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:in-other-words"], prompt: "Which marker introduces a simpler restatement?",
           options: [
             { text: "In other words", why: "정답. 즉, 다시 말해." },
-            { text: "However", why: "대조입니다." },
-            { text: "Moreover", why: "추가입니다." },
+            { text: "However", why: "However는 앞과 반대되는 내용을 꺼냅니다. 쉽게 바꿔 말할 때는 In other words입니다." },
+            { text: "Moreover", why: "Moreover는 새 내용을 덧붙입니다. 같은 말을 쉽게 바꿔 말할 때는 In other words입니다." },
           ],
           answer: 0,
           feedback: fb("in other words = 다시 말해.", "Sales fell by 40%. In other words, the product failed.", "that is (to say)도 비슷.", "that is to say", "즉"),
@@ -271,7 +271,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:signposting-talks"], prompt: "Which phrase signals moving to the next section of a talk?",
           options: [
             { text: "Moving on to the second point, …", why: "정답." },
-            { text: "As a matter of fact, …", why: "사실 강조입니다." },
+            { text: "As a matter of fact, …", why: "As a matter of fact는 '사실은'이라며 상대의 생각을 고치거나 강조합니다. 다음으로 넘어갈 때는 Moving on to입니다." },
             { text: "Needless to say, …", why: "말할 필요도 없이입니다." },
           ],
           answer: 0,
@@ -324,7 +324,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "That they were an overreaction", why: "정답." },
             { text: "That they were essential", why: "처음에는 반대였습니다." },
-            { text: "That phones should be banned everywhere", why: "본문에 없습니다." },
+            { text: "That phones should be banned everywhere", why: "처음부터 금지를 원한 것이 아닙니다. I used to think 뒤의 an overreaction이 원래 생각입니다." },
           ],
           answer: 0,
           feedback: fb("Frankly + 과거 의견.", "Frankly, I used to think that banning phones in schools was an overreaction.", "used to = 예전에는 ~했다.", "an overreaction", "과잉 반응"),
@@ -333,7 +333,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:conversely"], passage: BLOG, question: "What does 'Conversely' introduce in the second paragraph?",
           options: [
             { text: "The opposite situation: classes where phones stayed in bags", why: "정답." },
-            { text: "An example of the same situation", why: "반대 상황입니다." },
+            { text: "An example of the same situation", why: "Conversely는 '반대로'입니다. 앞은 휴대폰을 허용한 반, 뒤는 가방에 넣은 반입니다." },
             { text: "The writer's conclusion", why: "결론은 마지막 문단입니다." },
           ],
           answer: 0,
@@ -343,7 +343,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: BLOG, question: "What changed the writer's mind?",
           options: [
             { text: "Working as a classroom assistant for a term", why: "정답." },
-            { text: "Reading a government report", why: "본문에 없습니다." },
+            { text: "Reading a government report", why: "정부 지침은 다른 나라의 예로만 나옵니다. I've since spent a term working이 계기입니다." },
             { text: "Their own school experience", why: "어린 시절 경험은 반대 근거였습니다." },
           ],
           answer: 0,
@@ -353,7 +353,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:mind-you"], passage: BLOG, question: "What is the function of 'Mind you' in the third paragraph?",
           options: [
             { text: "To add a reservation: a ban is not a perfect solution", why: "정답. 앞 내용을 약간 수정." },
-            { text: "To give a command to the reader", why: "명령이 아닙니다." },
+            { text: "To give a command to the reader", why: "명령처럼 보이지만 Mind you는 '그렇긴 해도'라는 뜻의 굳은 표현입니다. 앞의 주장에 단서를 답니다." },
             { text: "To introduce more support for bans", why: "오히려 한계를 지적합니다." },
           ],
           answer: 0,
@@ -364,7 +364,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "When phones help learning and when they get in the way", why: "정답." },
             { text: "Whether phones are good or bad", why: "그것이 아니라고 했습니다." },
-            { text: "How expensive phones are", why: "본문에 없습니다." },
+            { text: "How expensive phones are", why: "가격은 나오지 않습니다. In other words 문장의 not whether … but when에서 but 뒤가 답입니다." },
           ],
           answer: 0,
           feedback: fb("not X but Y + in other words.", "the question is not whether phones are good or bad, but when they help learning", "재진술로 핵심 정리.", "get in the way", "방해가 되다"),
@@ -374,7 +374,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "An admission that the writer was also easily distracted at school", why: "정답. 자신의 경험을 인정하며 덧붙임." },
             { text: "The writer's final conclusion", why: "결론은 마지막 문단입니다." },
-            { text: "A statistic from a study", why: "통계가 아닙니다." },
+            { text: "A statistic from a study", why: "연구 수치가 아니라 자기 이야기입니다. 수학 시간의 절반을 낙서로 보냈다고 스스로 인정합니다." },
           ],
           answer: 0,
           feedback: fb("admittedly = 인정하건대.", "and, admittedly, I spent half of my own maths lessons doodling", "문중에 쉼표로 삽입.", "doodle", "낙서하다"),
@@ -435,7 +435,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "vocab:nonetheless"], prompt: "Which marker best introduces a counter-argument in a formal essay?",
           options: [
             { text: "Admittedly, …", why: "정답. 반대 의견을 인정하며 시작." },
-            { text: "Anyway, …", why: "구어 표지입니다." },
+            { text: "Anyway, …", why: "Anyway는 말할 때 화제를 되돌리는 표현입니다. 글에서 반대 의견을 인정할 때는 Admittedly입니다." },
             { text: "By the way, …", why: "구어의 화제 전환입니다." },
           ],
           answer: 0,
@@ -473,7 +473,7 @@ export const c1u9: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:changing-topic"], prompt: "A: 'I've just been to Busan.' B: '___ Busan, have you tried the fish market there?'",
           options: [
             { text: "Speaking of", why: "정답. 방금 나온 말과 연결해 화제 전환." },
-            { text: "Speaking about of", why: "형태가 틀렸습니다." },
+            { text: "Speaking about of", why: "about과 of를 함께 쓸 수 없습니다. '~ 얘기가 나온 김에'는 Speaking of입니다." },
             { text: "Spoken of", why: "고정 표현은 Speaking of입니다." },
           ],
           answer: 0,
@@ -525,7 +525,7 @@ export const c1u9: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:incidentally"], prompt: "Which is the most formal way to add an unrelated piece of information in an email?",
           options: [
             { text: "Incidentally, …", why: "정답." },
-            { text: "Oh, by the way, …", why: "구어적입니다." },
+            { text: "Oh, by the way, …", why: "Oh와 by the way는 말하는 투입니다. 이메일에서 격식 있게 덧붙일 때는 Incidentally입니다." },
             { text: "Anyway, …", why: "구어의 복귀·마무리 표지입니다." },
           ],
           answer: 0,
@@ -546,7 +546,7 @@ export const c1u9: UnitContent = {
           options: [
             { text: "I'll come back to that later.", why: "정답." },
             { text: "Moving on, …", why: "다음 주제로 이동입니다." },
-            { text: "To recap, …", why: "요약입니다." },
+            { text: "To recap, …", why: "To recap은 앞의 내용을 요약할 때 씁니다. 나중으로 미룰 때는 I'll come back to that later입니다." },
           ],
           answer: 0,
           feedback: fb("미루기 표현.", "That's a good question. I'll come back to that later.", "질문 처리에 유용.", "Bear with me.", "잠시만 기다려 주세요."),
@@ -560,8 +560,8 @@ export const c1u9: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: BLOG, question: "What is the writer's final position?",
           options: [
             { text: "Phones should normally be put away during lessons, with exceptions.", why: "정답." },
-            { text: "Phones should be allowed at all times.", why: "반대입니다." },
-            { text: "Phones should be banned with no exceptions.", why: "예외를 인정합니다." },
+            { text: "Phones should be allowed at all times.", why: "수업 중에는 기본이 'phones away'라고 했으므로 늘 허용하자는 말과 반대입니다." },
+            { text: "Phones should be banned with no exceptions.", why: "with clear exceptions라고 했습니다. 의료나 가정 사정은 예외로 인정합니다." },
           ],
           answer: 0,
           feedback: fb("결론 파악.", "the default should be 'phones away' during lessons, with clear exceptions", "default = 기본값.", "with exceptions", "예외를 두고"),
@@ -581,7 +581,7 @@ export const c1u9: UnitContent = {
           id: `${U}-ex-e9`, type: "mcq", tags: ["pron:marker-intonation"], prompt: "Why are discourse markers usually followed by a short pause?",
           options: [
             { text: "They form their own intonation unit and signal the direction of what follows.", why: "정답." },
-            { text: "Because speakers forget what to say next.", why: "망설임과 다릅니다." },
+            { text: "Because speakers forget what to say next.", why: "할 말을 잊어서 쉬는 것이 아닙니다. 담화 표지가 독립된 억양 단위라 뒤에 짧은 쉼이 옵니다." },
             { text: "Because grammar requires a full stop after them.", why: "문법 규칙이 아닙니다." },
           ],
           answer: 0,

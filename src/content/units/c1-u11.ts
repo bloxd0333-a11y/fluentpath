@@ -18,7 +18,7 @@ export const c1u11: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:emergence"], prompt: "The ___ of online shopping has changed city centres.",
           options: [
             { text: "emergence", why: "정답. emerge → emergence (출현)." },
-            { text: "emergency", why: "비상사태입니다." },
+            { text: "emergency", why: "emergency는 '비상사태'입니다. emerge(나타나다)의 명사 '등장'은 emergence입니다." },
             { text: "emerging", why: "명사 자리에 the + -ing보다 emergence가 자연스럽습니다." },
           ],
           answer: 0,
@@ -33,7 +33,7 @@ export const c1u11: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:reluctance"], prompt: "Choose the nominalised form: 'Banks were reluctant to lend.' → 'Banks' ___ to lend …'",
           options: [
             { text: "reluctance", why: "정답. reluctant → reluctance." },
-            { text: "reluctantly", why: "부사입니다." },
+            { text: "reluctantly", why: "reluctantly는 '마지못해'라는 부사입니다. Banks' 뒤에는 명사 reluctance가 옵니다." },
             { text: "reluct", why: "존재하지 않는 동사입니다." },
           ],
           answer: 0,
@@ -72,7 +72,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "The rapid increase in prices worried investors.", why: "정답. 동사 → 명사, 부사 → 형용사." },
             { text: "Prices increasing rapidly worried investors a lot.", why: "명사화가 불완전하고 비격식입니다." },
-            { text: "Investors were worried because prices increased.", why: "명사화가 아닙니다." },
+            { text: "Investors were worried because prices increased.", why: "동사 increased와 because절이 그대로 남았습니다. 명사화는 The rapid increase in prices처럼 동사를 명사로 바꿉니다." },
           ],
           answer: 0,
           feedback: fb("increase(v) rapidly → the rapid increase(n) in.", "The rapid increase in prices worried investors.", "부사 → 형용사로 함께 변환.", "a sharp rise in", "~의 급증"),
@@ -97,7 +97,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "analysis", why: "정답. 복수 analyses." },
             { text: "analysation", why: "존재하지 않는 단어입니다." },
-            { text: "analyst", why: "분석가(사람)입니다." },
+            { text: "analyst", why: "analyst는 분석하는 '사람'입니다. '분석'이라는 명사는 analysis입니다." },
           ],
           answer: 0,
           feedback: fb("analyse → analysis.", "A detailed analysis of the data …", "불규칙 명사형 주의.", "carry out an analysis", "분석을 수행하다"),
@@ -124,7 +124,7 @@ export const c1u11: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:noun-verb-stress-shift"], prompt: "'There was a sharp increase in sales.' How is 'increase' stressed here?",
           options: [
             { text: "INcrease (noun: first syllable)", why: "정답." },
-            { text: "inCREASE (verb stress)", why: "여기서는 명사입니다." },
+            { text: "inCREASE (verb stress)", why: "inCREASE는 동사일 때의 강세입니다. a sharp 뒤의 명사는 앞을 강하게 INcrease로 읽습니다." },
             { text: "Both syllables equally", why: "강세는 한 음절입니다." },
           ],
           answer: 0,
@@ -219,8 +219,8 @@ export const c1u11: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:recession"], prompt: "A period when the economy shrinks, usually for at least two quarters in a row, is a ___.",
           options: [
             { text: "recession", why: "정답. 흔히 쓰는 기준: 두 분기 연속 마이너스 성장." },
-            { text: "boom", why: "호황입니다." },
-            { text: "surplus", why: "흑자입니다." },
+            { text: "boom", why: "boom은 경제가 크게 성장하는 '호황'이라 반대입니다. 줄어드는 시기는 recession입니다." },
+            { text: "surplus", why: "surplus는 '흑자, 남는 것'입니다. 경제가 줄어드는 시기는 recession입니다." },
           ],
           answer: 0,
           feedback: fb("recession = 경기 침체.", "The country fell into recession.", "two consecutive quarters of negative growth는 흔한 기준.", "go into recession", "경기 침체에 빠지다"),
@@ -234,8 +234,8 @@ export const c1u11: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:deficit"], prompt: "When a government spends more than it receives in taxes, it has a budget ___.",
           options: [
             { text: "deficit", why: "정답. 적자." },
-            { text: "surplus", why: "흑자입니다." },
-            { text: "profit", why: "기업의 이익입니다." },
+            { text: "surplus", why: "surplus는 번 돈이 더 많은 '흑자'라 반대입니다. 쓴 돈이 더 많으면 deficit입니다." },
+            { text: "profit", why: "profit은 기업이 남긴 '이익'입니다. 정부가 더 많이 써서 생기는 적자는 deficit입니다." },
           ],
           answer: 0,
           feedback: fb("budget deficit = 재정 적자.", "The government has a budget deficit.", "반대 surplus.", "a trade deficit", "무역 적자"),
@@ -298,7 +298,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "the government's response to the crisis", why: "정답. response to." },
             { text: "the government's response of the crisis", why: "response to가 맞습니다." },
-            { text: "the government's response for the crisis", why: "전치사가 틀렸습니다." },
+            { text: "the government's response for the crisis", why: "'위기에 대한 대응'에서 response는 for가 아니라 to와 함께 씁니다: response to." },
           ],
           answer: 0,
           feedback: fb("response/reaction/solution to.", "the government's response to the crisis", "to + 대상.", "a solution to the problem", "문제의 해결책"),
@@ -325,7 +325,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "In Thailand, with the collapse of the baht", why: "정답." },
             { text: "In South Korea", why: "한국으로 확산되었습니다." },
-            { text: "In the United States", why: "본문에 없습니다." },
+            { text: "In the United States", why: "달러가 나오지만 미국에서 시작된 것은 아닙니다. began … with the collapse of the Thai baht입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "The crisis began in July 1997 with the collapse of the Thai baht", "collapse = 폭락.", "spread rapidly", "빠르게 확산되다"),
@@ -344,7 +344,7 @@ export const c1u11: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:fiscal"], passage: REPORT, question: "Which of these was a condition of the IMF package?",
           options: [
             { text: "Cuts in public spending", why: "정답. 긴축 재정." },
-            { text: "Lower interest rates", why: "금리 인상이었습니다." },
+            { text: "Lower interest rates", why: "금리는 내린 것이 아니라 올렸습니다(higher interest rates)." },
             { text: "A national gold campaign", why: "자발적 시민 운동입니다." },
           ],
           answer: 0,
@@ -374,8 +374,8 @@ export const c1u11: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:reluctance"], passage: REPORT, question: "What lasting effect does the report mention?",
           options: [
             { text: "Greater job insecurity and reluctance to rely on the state", why: "정답." },
-            { text: "A permanent ban on foreign borrowing", why: "본문에 없습니다." },
-            { text: "The end of all large companies", why: "과장입니다." },
+            { text: "A permanent ban on foreign borrowing", why: "외국에서 돈을 빌리는 것을 금지했다는 말은 없습니다. lasting legacy, including 뒤가 답입니다." },
+            { text: "The end of all large companies", why: "여러 대기업이 파산했을 뿐 모두 사라진 것은 아닙니다. lasting legacy, including 뒤가 답입니다." },
           ],
           answer: 0,
           feedback: fb("legacy = 남긴 영향.", "greater job insecurity and a widespread reluctance among households to rely on the state", "명사화 두 개.", "a lasting legacy", "지속적인 유산"),
@@ -436,8 +436,8 @@ export const c1u11: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:nominalisation"], prompt: "Informal: 'Lots of people lost their jobs, so they spent less.' Which is the best formal version?",
           options: [
             { text: "The rise in unemployment led to a reduction in consumer spending.", why: "정답. 명사화 + 인과." },
-            { text: "Loads of jobs went, so spending dropped a lot.", why: "여전히 비격식입니다." },
-            { text: "People were losing jobs and so were spending less money.", why: "명사화가 없습니다." },
+            { text: "Loads of jobs went, so spending dropped a lot.", why: "loads of와 went, a lot은 여전히 말하는 투입니다. 격식체는 The rise in unemployment처럼 명사로 압축합니다." },
+            { text: "People were losing jobs and so were spending less money.", why: "동사로 풀어 쓴 문장 그대로입니다. 격식체는 The rise in unemployment처럼 명사로 압축합니다." },
           ],
           answer: 0,
           feedback: fb("주어·동사 → 명사구 + led to.", "The rise in unemployment led to a reduction in consumer spending.", "격식 인과.", "a reduction in", "~의 감소"),
@@ -499,7 +499,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "It can hide who was responsible: 'There was a failure in communication.'", why: "정답. 행위자를 감춥니다." },
             { text: "It is always grammatically wrong.", why: "문법적으로는 맞습니다." },
-            { text: "It makes the text too short.", why: "오히려 길어집니다." },
+            { text: "It makes the text too short.", why: "명사화는 of와 전치사가 늘어 글이 길어지기 쉽습니다. 사과에서의 문제는 누가 잘못했는지 숨는 것입니다." },
           ],
           answer: 0,
           feedback: fb("명사화 = 행위자 숨김.", "We failed to tell you. (vs There was a failure in communication.)", "책임 인정에는 동사.", "take responsibility", "책임지다"),
@@ -525,8 +525,8 @@ export const c1u11: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:nominalisation"], prompt: "Choose the nominalised version: 'The economy grew slowly.'",
           options: [
             { text: "The slow growth of the economy", why: "정답." },
-            { text: "The slowly growing of economy", why: "형태가 틀렸습니다." },
-            { text: "The economy's slowly grow", why: "명사형이 아닙니다." },
+            { text: "The slowly growing of economy", why: "slowly는 부사라 명사 growth를 꾸밀 수 없습니다. The slow growth of the economy로 씁니다." },
+            { text: "The economy's slowly grow", why: "grow는 동사라 소유격 economy's 뒤에 올 수 없습니다. 명사 growth와 형용사 slow를 씁니다." },
           ],
           answer: 0,
           feedback: fb("grow slowly → slow growth.", "The slow growth of the economy …", "부사 → 형용사.", "economic growth", "경제 성장"),
@@ -582,7 +582,7 @@ export const c1u11: UnitContent = {
           options: [
             { text: "an increase of 5% in sales", why: "정답. of + 수치, in + 대상." },
             { text: "an increase in 5% of sales", why: "전치사 위치가 바뀌었습니다." },
-            { text: "an increase on 5% for sales", why: "전치사가 틀렸습니다." },
+            { text: "an increase on 5% for sales", why: "변화의 크기는 of, 변화한 대상은 in으로 말합니다: an increase of 5% in sales." },
           ],
           answer: 0,
           feedback: fb("increase of + 수치 + in + 대상.", "an increase of 5% in sales", "자주 시험에 나오는 구조.", "a fall of 3% in profits", "이익 3% 감소"),

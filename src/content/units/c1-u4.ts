@@ -145,7 +145,7 @@ export const c1u4: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:collocation-chunks"], prompt: "Why do fluent speakers say collocations as chunks?",
           options: [
             { text: "They store them as single units, so they come out quickly and smoothly.", why: "정답." },
-            { text: "Because collocations have no meaning", why: "의미가 있습니다." },
+            { text: "Because collocations have no meaning", why: "연어에도 뜻이 있습니다. 덩어리로 기억하기 때문에 끊지 않고 빠르게 나오는 것입니다." },
             { text: "To speak more slowly", why: "오히려 더 빨라집니다." },
           ],
           answer: 0,
@@ -236,7 +236,7 @@ export const c1u4: UnitContent = {
           options: [
             { text: "stubborn", why: "정답. 고집 센 (부정)." },
             { text: "persistent", why: "persistent는 목표를 향한 끈기(긍정)." },
-            { text: "economical", why: "뜻이 다릅니다." },
+            { text: "economical", why: "economical은 '알뜰한'입니다. 틀린 것을 인정하지 않는 고집은 stubborn입니다." },
           ],
           answer: 0,
           feedback: fb("stubborn = 고집불통.", "He's so stubborn.", "as stubborn as a mule.", "a stubborn stain", "잘 안 지워지는 얼룩"),
@@ -294,7 +294,7 @@ export const c1u4: UnitContent = {
           options: [
             { text: "deeply concerned", why: "정답." },
             { text: "heavily concerned", why: "heavily는 concerned와 쓰지 않습니다." },
-            { text: "strongly concerned", why: "부자연스럽습니다." },
+            { text: "strongly concerned", why: "한국어 '강하게'를 옮긴 말이지만 함께 쓰지 않습니다. concerned는 deeply와 짝입니다." },
           ],
           answer: 0,
           feedback: fb("deeply + 감정 형용사.", "We are deeply concerned about the situation.", "deeply moved / grateful.", "deeply grateful", "깊이 감사하는"),
@@ -355,8 +355,8 @@ export const c1u4: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:conduct-research"], passage: REVIEWS, question: "Which detail does Review A include that Review B leaves out?",
           options: [
             { text: "The owner offered a quieter room and the bread came from a local bakery.", why: "정답." },
-            { text: "The bar was noisy.", why: "B도 언급합니다." },
-            { text: "The hotel is cheap.", why: "B도 언급합니다." },
+            { text: "The bar was noisy.", why: "시끄러운 바는 B도 말합니다(the noise from the bar next door). A에만 있는 것은 더 조용한 방 제안과 동네 빵집의 빵입니다." },
+            { text: "The hotel is cheap.", why: "가격이 낮다는 점은 A도 modest로 말했습니다. A에만 있는 것은 더 조용한 방 제안과 동네 빵집의 빵입니다." },
           ],
           answer: 0,
           feedback: fb("선택적 정보 = 관점.", "offered us a quieter room … fresh bread from a local bakery", "leave out = 빼다.", "Don't leave anything out.", "아무것도 빼먹지 마."),
@@ -365,8 +365,8 @@ export const c1u4: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:connotation"], passage: REVIEWS, question: "'You get what you pay for' in Review B suggests that ___.",
           options: [
             { text: "the low price explains the low quality", why: "정답. 싼 게 비지떡." },
-            { text: "the hotel is excellent value", why: "반대 뜻입니다." },
-            { text: "the writer paid too much", why: "가격은 쌌습니다." },
+            { text: "the hotel is excellent value", why: "칭찬이 아니라 '싼 게 비지떡'이라는 뜻입니다. 바로 뒤에 다시 묵지 않겠다고 했습니다." },
+            { text: "the writer paid too much", why: "돈을 많이 냈다는 말이 아닙니다. 호텔은 cheap이고, 그만큼 질도 낮다는 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("관용 표현의 함축.", "The hotel is cheap, but you get what you pay for.", "부정적 평가.", "good value for money", "가격 대비 좋은"),
@@ -375,8 +375,8 @@ export const c1u4: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: REVIEWS, question: "What does the final paragraph advise readers to do?",
           options: [
             { text: "Notice word choices and ask what details are missing", why: "정답." },
-            { text: "Always trust positive reviews", why: "본문에 없습니다." },
-            { text: "Avoid small hotels", why: "본문에 없습니다." },
+            { text: "Always trust positive reviews", why: "좋은 후기를 무조건 믿으라는 말은 없습니다. A careful reader learns to 뒤가 조언입니다." },
+            { text: "Avoid small hotels", why: "작은 호텔을 피하라는 말은 없습니다. 단어 선택을 살피고 빠진 내용을 물으라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("비판적 읽기.", "A careful reader learns to notice these choices — and to ask which details each writer has decided to leave out.", "대시 뒤 추가 조언.", "read between the lines", "행간을 읽다"),
@@ -473,7 +473,7 @@ export const c1u4: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:connotation"], prompt: "Which word has the most POSITIVE connotation for a person who saves money?",
           options: [
             { text: "thrifty", why: "정답. 알뜰한 (긍정)." },
-            { text: "stingy", why: "인색한 (부정)." },
+            { text: "stingy", why: "stingy는 '인색한'으로 돈을 안 쓰는 것을 나쁘게 보는 말입니다. 좋게 말하면 thrifty(알뜰한)입니다." },
             { text: "cheap", why: "사람에게 쓰면 쩨쩨한 (부정)." },
           ],
           answer: 0,
@@ -493,8 +493,8 @@ export const c1u4: UnitContent = {
           id: `${U}-l10-e4`, type: "mcq", tags: ["grammar:connotation"], prompt: "A journalist who supports a protest calls the people 'demonstrators'. A critic might call them ___.",
           options: [
             { text: "a mob", why: "정답. 부정적 함축 (폭도)." },
-            { text: "citizens", why: "중립·긍정적입니다." },
-            { text: "campaigners", why: "긍정적입니다." },
+            { text: "citizens", why: "citizens는 '시민'이라는 중립적인 말입니다. 비판하는 사람은 '폭도'라는 느낌의 a mob을 씁니다." },
+            { text: "campaigners", why: "campaigners는 목적을 위해 활동하는 사람이라는 좋은 느낌입니다. 비판적인 말은 a mob입니다." },
           ],
           answer: 0,
           feedback: fb("단어 선택 = 관점.", "demonstrators (중립) / campaigners (긍정) / a mob (부정)", "뉴스 읽기에서 중요.", "freedom fighter vs rebel", "자유 투사 vs 반군"),
@@ -571,7 +571,7 @@ export const c1u4: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: REVIEWS, question: "Review A describes the prices as ___.",
           options: [
             { text: "modest", why: "정답." },
-            { text: "cheap", why: "B의 단어입니다." },
+            { text: "cheap", why: "cheap은 B가 쓴 단어입니다. A는 같은 가격을 The prices are modest라고 좋게 말했습니다." },
             { text: "expensive", why: "두 리뷰 모두 저렴하다고 합니다." },
           ],
           answer: 0,

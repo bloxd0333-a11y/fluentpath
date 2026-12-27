@@ -331,7 +331,7 @@ export const a2Unit11: Lesson[] = [
         options: [
           { text: "At 1 p.m.", why: "정답: 'The ceremony starts at 1 p.m.'" },
           { text: "At 2 p.m.", why: "2시는 점심 시간입니다." },
-          { text: "At 3 p.m.", why: "본문에 없습니다." },
+          { text: "At 3 p.m.", why: "3시는 나오지 않습니다. 예식은 1시, 점심이 2시입니다." },
         ],
         answer: 0,
         feedback: fb("초대장에서는 시간 정보가 여러 개 나오니 무엇의 시간인지 확인하세요.", "The ceremony starts at 1 p.m.", "ceremony = 식, 예식.", "The party starts at 7.", "파티는 7시에 시작해요."),
@@ -339,9 +339,9 @@ export const a2Unit11: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: CARD, question: "By when should guests reply?",
         options: [
-          { text: "16 May", why: "결혼식 날짜입니다." },
+          { text: "16 May", why: "5월 16일은 결혼식 날짜입니다. 답장 마감은 reply by 뒤의 30 April입니다." },
           { text: "30 April", why: "정답: 'Please reply by 30 April.'" },
-          { text: "1 May", why: "본문에 없습니다." },
+          { text: "1 May", why: "5월 1일은 나오지 않습니다. by 30 April은 4월 30일까지라는 뜻입니다." },
         ],
         answer: 1,
         feedback: fb("reply by + 날짜 = ~까지 회신하다.", "Please reply by …", "by는 기한(~까지)입니다.", "Please send it by Friday.", "금요일까지 보내 주세요."),
@@ -350,8 +350,8 @@ export const a2Unit11: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:present-continuous-future"], passage: CARD, question: "What is happening after lunch?",
         options: [
           { text: "A small party with music and games", why: "정답: 'After lunch, we're having a small party with music and games.'" },
-          { text: "A photo session", why: "본문에 없습니다." },
-          { text: "Everyone goes home", why: "파티가 있습니다." },
+          { text: "A photo session", why: "사진 촬영은 나오지 않습니다. After lunch 뒤의 a small party를 보세요." },
+          { text: "Everyone goes home", why: "점심 뒤에 바로 끝나지 않고 음악과 게임이 있는 파티가 이어집니다." },
         ],
         answer: 0,
         feedback: fb("we're having은 이미 정해진 행사 일정을 나타내는 현재진행형입니다.", "we're having a small party", "청첩장에 현재진행형이 자연스럽게 쓰였습니다.", "We're having a reception after the ceremony.", "예식 후에 피로연이 있습니다."),
@@ -361,7 +361,7 @@ export const a2Unit11: Lesson[] = [
         options: [
           { text: "By car", why: "'There is no parking at the hall'이라고 했습니다." },
           { text: "By subway", why: "정답: 'please take the subway (Hangangjin Station, exit 3).'" },
-          { text: "By taxi from the airport", why: "본문에 없습니다." },
+          { text: "By taxi from the airport", why: "택시나 공항은 나오지 않습니다. 주차장이 없으니 take the subway라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("주차가 안 되므로 지하철을 이용해 달라고 부탁합니다.", "There is no parking, so please take the subway.", "so 앞이 이유, 뒤가 결과입니다.", "There's no bus, so take a taxi.", "버스가 없으니 택시를 타세요."),
@@ -369,7 +369,7 @@ export const a2Unit11: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:guest"], passage: CARD, question: "What should you tell them in your reply?",
         options: [
-          { text: "Your favourite song", why: "본문에 없습니다." },
+          { text: "Your favourite song", why: "노래를 알려 달라는 말은 없습니다. 답장에 쓸 것은 동반 손님과 음식 알레르기입니다." },
           { text: "If you are bringing a guest and any food allergies", why: "정답: 'let us know if you are bringing a guest … tell us in your reply.'" },
           { text: "What gift you are bringing", why: "'No gifts, please.'라고 했습니다." },
         ],
@@ -436,7 +436,7 @@ export const a2Unit11: Lesson[] = [
         options: [
           { text: "I can't come.", why: "바로 거절하면 차갑게 들립니다." },
           { text: "Thank you so much for inviting me to your wedding!", why: "정답. 감사로 시작하면 거절이 부드러워집니다." },
-          { text: "Why is your wedding on a Saturday?", why: "불평처럼 들립니다." },
+          { text: "Why is your wedding on a Saturday?", why: "결혼식 날짜를 따지는 말처럼 들립니다. 거절할 때는 먼저 초대에 감사하는 말로 시작하세요." },
         ],
         answer: 1,
         feedback: fb("거절 메시지는 감사로 시작합니다.", "Thank you so much for inviting me …", "감사 → 아쉬움 → 거절 → 이유 → 축하·제안.", "Thanks a lot for the invitation.", "초대해 줘서 정말 고마워."),
@@ -515,9 +515,9 @@ export const a2Unit11: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: CARD, question: "Which exit should guests use at Hangangjin Station?",
         options: [
-          { text: "Exit 1", why: "본문에 없습니다." },
+          { text: "Exit 1", why: "1번 출구는 나오지 않습니다. 괄호 안에 exit 3이라고 적혀 있습니다." },
           { text: "Exit 3", why: "정답: 'Hangangjin Station, exit 3'" },
-          { text: "Exit 5", why: "본문에 없습니다." },
+          { text: "Exit 5", why: "5는 역에서 걷는 시간(five-minute walk)입니다. 출구 번호는 3입니다." },
         ],
         answer: 1,
         feedback: fb("교통 안내는 역 이름과 출구 번호를 함께 확인합니다.", "Hangangjin Station, exit 3", "It's a five-minute walk.(걸어서 5분)", "Take exit 2 and walk straight.", "2번 출구로 나와 직진하세요."),

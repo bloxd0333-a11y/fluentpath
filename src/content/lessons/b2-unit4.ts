@@ -46,8 +46,8 @@ export const b2Unit4: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:moreover", "vocab:furthermore"], prompt: "Which word does NOT add information?",
         options: [
-          { text: "moreover", why: "추가 연결어입니다." },
-          { text: "furthermore", why: "추가 연결어입니다." },
+          { text: "moreover", why: "moreover는 '게다가'로 정보를 더합니다. 더하지 않는 것은 대조의 nevertheless입니다." },
+          { text: "furthermore", why: "furthermore는 '더 나아가'로 정보를 더합니다. 더하지 않는 것은 대조의 nevertheless입니다." },
           { text: "nevertheless", why: "정답. 양보(그럼에도)를 나타냅니다." },
         ],
         answer: 2,
@@ -127,7 +127,7 @@ export const b2Unit4: Lesson[] = [
       {
         id: `${U}-l3-e1`, type: "mcq", tags: ["pron:pausing-linkers"], prompt: "Where is the stress in 'however'?",
         options: [
-          { text: "HOW-ev-er", why: "첫 음절이 아닙니다." },
+          { text: "HOW-ev-er", why: "첫 음절 HOW에 강세를 두었습니다. however는 가운데 EV를 강하게 읽습니다." },
           { text: "how-EV-er", why: "정답. /haʊˈevə(r)/." },
           { text: "how-ev-ER", why: "마지막 음절은 약하게." },
         ],
@@ -246,8 +246,8 @@ export const b2Unit4: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:trigger"], prompt: "'A single tweet triggered a huge argument online.' 'Triggered' means ___.",
         options: [
           { text: "suddenly started", why: "정답." },
-          { text: "slowly ended", why: "반대에 가깝습니다." },
-          { text: "prevented", why: "반대입니다." },
+          { text: "slowly ended", why: "trigger는 방아쇠를 당기듯 '갑자기 일으키다'입니다. 서서히 끝났다는 말과 반대입니다." },
+          { text: "prevented", why: "prevent는 '막다'입니다. trigger는 일어나게 만드는 것이라 반대입니다." },
         ],
         answer: 0,
         feedback: fb("trigger = (갑자기) 촉발하다.", "A single tweet triggered a huge argument.", "방아쇠를 당기듯.", "Dust can trigger an allergy.", "먼지는 알레르기를 일으킬 수 있다."),
@@ -275,7 +275,7 @@ export const b2Unit4: Lesson[] = [
         options: [
           { text: "for study", why: "for 뒤에 동사원형을 쓸 수 없습니다." },
           { text: "to study", why: "정답." },
-          { text: "for to study", why: "for to ✗." },
+          { text: "for to study", why: "목적은 to + 동사원형만으로 나타냅니다. for를 함께 쓰지 않습니다." },
         ],
         answer: 1,
         feedback: fb("목적 = to + 원형.", "I came to London to study English.", "for + 명사: for my studies.", "She went out to buy bread.", "그녀는 빵을 사러 나갔다."),
@@ -325,7 +325,7 @@ export const b2Unit4: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: REMOTE, question: "What happened in 2020, according to the article?",
         options: [
-          { text: "Most companies closed forever.", why: "본문에 없습니다." },
+          { text: "Most companies closed forever.", why: "회사가 문을 닫았다는 말은 없습니다. 직원들이 거의 하룻밤 사이에 재택근무를 시작했습니다." },
           { text: "Millions of office workers suddenly started working from home.", why: "정답: 'started working from home almost overnight.'" },
           { text: "The hybrid model was invented.", why: "하이브리드는 나중의 타협안입니다." },
         ],
@@ -365,9 +365,9 @@ export const b2Unit4: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:addition-result-linkers"], passage: REMOTE, question: "What have many companies done 'as a result'?",
         options: [
-          { text: "Banned remote work completely", why: "본문에 없습니다." },
+          { text: "Banned remote work completely", why: "재택근무를 완전히 금지한 것이 아니라 a compromise, 절충안을 골랐습니다." },
           { text: "Chosen a hybrid model with some office days and some home days", why: "정답." },
-          { text: "Moved all their staff to the countryside", why: "본문에 없습니다." },
+          { text: "Moved all their staff to the countryside", why: "시골로 옮겼다는 말은 없습니다. As a result 뒤의 'hybrid' model이 답입니다." },
         ],
         answer: 1,
         feedback: fb("As a result = 앞 단락들의 장단점 → 결과.", "As a result, many companies have chosen a compromise: a 'hybrid' model …", "compromise = 타협안.", "We reached a compromise.", "우리는 타협점에 도달했다."),
@@ -435,7 +435,7 @@ export const b2Unit4: Lesson[] = [
         options: [
           { text: "Moreover, …", why: "같은 방향의 정보를 추가합니다." },
           { text: "On the other hand, …", why: "정답. 반대 관점으로 전환." },
-          { text: "Therefore, …", why: "결론·결과입니다." },
+          { text: "Therefore, …", why: "Therefore는 앞말의 결과를 말할 때 씁니다. 반대 의견을 꺼낼 때는 On the other hand입니다." },
         ],
         answer: 1,
         feedback: fb("반대 관점 = On the other hand / However.", "On the other hand, there are some serious drawbacks.", "문단의 방향을 알리는 연결어.", "On the other hand, it is expensive.", "반면에 그것은 비싸다."),
@@ -492,7 +492,7 @@ export const b2Unit4: Lesson[] = [
         options: [
           { text: "Prices rose, therefore people bought less.", why: "쉼표만으로 두 절을 이을 수 없습니다." },
           { text: "Prices rose; therefore, people bought less.", why: "정답." },
-          { text: "Prices rose therefore, people bought less.", why: "구두점이 틀렸습니다." },
+          { text: "Prices rose therefore, people bought less.", why: "therefore는 접속사가 아니라 부사라서 앞에 세미콜론이나 마침표가 필요합니다." },
         ],
         answer: 1,
         feedback: fb("; therefore, 또는 . Therefore,", "Prices rose; therefore, people bought less.", "구어는 so.", "It was late; therefore, we stopped.", "늦어서 우리는 멈췄다."),
@@ -569,8 +569,8 @@ export const b2Unit4: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading", "vocab:moreover"], passage: REMOTE, question: "According to managers who are unconvinced, why is the office useful?",
         options: [
           { text: "New employees learn faster, and casual conversations lead to new ideas.", why: "정답: 'Moreover, casual conversations … often lead to new ideas.'" },
-          { text: "Offices are cheaper than homes.", why: "본문에 없습니다." },
-          { text: "Employees sleep better at the office.", why: "본문에 없습니다." },
+          { text: "Offices are cheaper than homes.", why: "사무실 비용은 나오지 않습니다. They argue that 뒤의 배우는 속도와 새 아이디어가 근거입니다." },
+          { text: "Employees sleep better at the office.", why: "수면 이야기는 없습니다. 관리자들의 근거는 They argue that과 Moreover 뒤에 있습니다." },
         ],
         answer: 0,
         feedback: fb("Moreover = 두 번째 근거 추가.", "They argue that new employees learn faster … Moreover, casual conversations … lead to new ideas.", "lead to = ~로 이어지다.", "Talking can lead to new ideas.", "대화는 새로운 아이디어로 이어질 수 있다."),

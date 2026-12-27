@@ -96,8 +96,8 @@ export const c2u5: UnitContent = {
           id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:understatement-overstatement"], prompt: "Which is an example of overstatement (hyperbole)?",
           options: [
             { text: "This bag weighs a ton!", why: "정답. 과장법." },
-            { text: "This bag is rather heavy.", why: "절제된 표현입니다." },
-            { text: "This bag weighs five kilos.", why: "사실 진술입니다." },
+            { text: "This bag is rather heavy.", why: "rather heavy는 오히려 차분하게 줄여 말한 표현입니다. 과장은 가방이 1톤이라고 하는 것입니다." },
+            { text: "This bag weighs five kilos.", why: "5킬로그램은 사실 그대로입니다. 과장은 가방이 1톤이라고 하는 것입니다." },
           ],
           answer: 0,
           feedback: fb("hyperbole = 과장.", "This bag weighs a ton!", "강조·유머 효과.", "weigh a ton", "엄청 무겁다"),
@@ -124,7 +124,7 @@ export const c2u5: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:comic-timing"], prompt: "Where should a short pause usually go when telling a joke?",
           options: [
             { text: "Just before the punchline", why: "정답. 기대감을 높임." },
-            { text: "After every word", why: "리듬이 깨집니다." },
+            { text: "After every word", why: "단어마다 쉬면 리듬이 깨집니다. 웃음이 터지는 말(punchline) 바로 앞에서 한 번만 쉬세요." },
             { text: "Nowhere; jokes should be told as fast as possible", why: "타이밍이 유머의 핵심입니다." },
           ],
           answer: 0,
@@ -236,7 +236,7 @@ export const c2u5: UnitContent = {
           options: [
             { text: "malapropism", why: "정답. 비슷한 소리의 엉뚱한 단어 사용." },
             { text: "pun", why: "의도된 말장난이 아니라 실수입니다." },
-            { text: "metaphor", why: "비유가 아닙니다." },
+            { text: "metaphor", why: "일부러 빗댄 은유가 아닙니다. 소리가 비슷한 pinnacle을 잘못 바꿔 쓴 말실수입니다." },
           ],
           answer: 0,
           feedback: fb("malapropism: 셰리든 희곡의 Mrs Malaprop에서.", "the pineapple (pinnacle) of politeness", "『The Rivals』(1775)의 대사.", "malapropism", "말 오용"),
@@ -274,7 +274,7 @@ export const c2u5: UnitContent = {
           options: [
             { text: "Not all of them passed", why: "정답. 'some'은 '전부는 아님'을 함축." },
             { text: "All of them passed", why: "전부라면 'yes'나 'all'이라고 했을 것입니다." },
-            { text: "Nobody passed", why: "일부는 통과했습니다." },
+            { text: "Nobody passed", why: "Some did라고 했으니 합격한 사람이 있습니다. all 대신 some을 골라 '모두는 아니다'를 암시합니다." },
           ],
           answer: 0,
           feedback: fb("양의 격률: 필요한 만큼 말하기.", "Some of them did. (→ not all)", "scalar implicature.", "implicature", "함축"),
@@ -326,7 +326,7 @@ export const c2u5: UnitContent = {
           options: [
             { text: "That the children of the poor be sold as food to the rich", why: "정답 (풍자적 제안)." },
             { text: "That the rich give money to the poor", why: "그것은 스위프트가 실제로 바랐을 수 있는 방향이지만 화자의 제안은 아닙니다." },
-            { text: "That poor families move to England", why: "본문에 없는 내용입니다." },
+            { text: "That poor families move to England", why: "이사하자는 말은 없습니다. offers his solution 뒤의 충격적인 제안이 답입니다." },
           ],
           answer: 0,
           feedback: fb("충격적 제안 = 풍자 장치.", "the children of the poor should be sold as food to the rich", "should be sold (가정법적 제안).", "a modest proposal", "겸손한 제안"),
@@ -376,7 +376,7 @@ export const c2u5: UnitContent = {
           options: [
             { text: "An outrageous suggestion made with a straight face", why: "정답." },
             { text: "A small, sensible idea", why: "문자적 의미와 반대로 쓰입니다." },
-            { text: "A marriage proposal", why: "본문과 다릅니다." },
+            { text: "A marriage proposal", why: "proposal에 청혼이라는 뜻도 있지만, 여기서는 진지한 얼굴로 내놓는 터무니없는 제안입니다." },
           ],
           answer: 0,
           feedback: fb("shorthand for = ~의 대명사.", "shorthand for any outrageous suggestion made with a straight face", "with a straight face = 진지한 얼굴로.", "with a straight face", "정색하고"),
@@ -438,7 +438,7 @@ export const c2u5: UnitContent = {
           options: [
             { text: "There are two kinds of people in this world: those who reply to group chats, and me.", why: "정답. 기대를 비트는 구조 + 자기 비하." },
             { text: "Group chats are a type of messaging service.", why: "사실 진술일 뿐 유머가 없습니다." },
-            { text: "I will now write a funny column.", why: "불필요한 예고입니다." },
+            { text: "I will now write a funny column.", why: "웃기겠다고 예고하면 기대만 높아지고 재미가 없습니다. 첫 줄부터 예상을 비트는 말로 시작하세요." },
           ],
           answer: 0,
           feedback: fb("there are two kinds of people … 비틀기.", "those who reply to group chats, and me.", "예상 밖 결말.", "two kinds of people", "두 종류의 사람"),

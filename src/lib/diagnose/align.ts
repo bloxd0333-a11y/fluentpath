@@ -10,6 +10,8 @@ export interface Token {
   show: string;
   /** Second reading of a contraction: 's is "is" or "has", 'd is "would" or "had". */
   alt?: string;
+  /** A comma, full stop or other mark follows, so the next word belongs to another phrase. */
+  end?: boolean;
 }
 
 export interface Tokens {
@@ -27,7 +29,7 @@ export function tokenize(text: string): Tokens {
     if (!word) return;
     const parts = expandContractions(word).split(/[^a-z0-9'.&]+/).filter(Boolean);
     const plain = raw.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, "");
-    parts.forEach((w, i) => tokens.push({ w, at, show: w === "i" ? "I" : parts.length === 1 && tokens.length ? plain : w, alt: i === 1 ? ALT.find(([end, x]) => word.endsWith(end) && w === x)?.[2] : undefined }));
+    parts.forEach((w, i) => tokens.push({ w, at, show: w === "i" ? "I" : parts.length === 1 && tokens.length ? plain : w, alt: i === 1 ? ALT.find(([end, x]) => word.endsWith(end) && w === x)?.[2] : undefined, end: i === parts.length - 1 && /[.,;:!?]['"”)]*$/.test(raw) }));
   });
   // Read 's and 'd as "has" and "had" when a past participle follows.
   tokens.forEach((t, i) => {

@@ -33,7 +33,7 @@ export const c1u5: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:subsequent"], prompt: "The first study was published in 1993. ___ studies failed to repeat the result.",
           options: [
             { text: "Subsequent", why: "정답. 그 이후의." },
-            { text: "Previous", why: "이전의입니다." },
+            { text: "Previous", why: "previous는 '이전의'입니다. 첫 연구(first)보다 앞선 연구는 있을 수 없으니 '이후의' subsequent입니다." },
             { text: "Consequent", why: "결과로 생긴이라는 뜻으로 여기서는 부자연스럽습니다." },
           ],
           answer: 0,
@@ -96,8 +96,8 @@ export const c1u5: UnitContent = {
           id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:paraphrasing-structures"], prompt: "Which change is NOT a good paraphrasing technique?",
           options: [
             { text: "Keeping the same sentence and changing one word", why: "정답. 이것은 '패치라이팅'으로 표절에 가깝습니다." },
-            { text: "Changing the word class (e.g. verb → noun)", why: "좋은 기법입니다." },
-            { text: "Changing the sentence structure and order", why: "좋은 기법입니다." },
+            { text: "Changing the word class (e.g. verb → noun)", why: "품사를 바꾸면 문장 구조도 함께 바뀌므로 좋은 방법입니다. NOT이 있으니 나쁜 방법을 골라야 합니다." },
+            { text: "Changing the sentence structure and order", why: "구조와 순서를 바꾸는 것은 좋은 방법입니다. NOT이 있으니 나쁜 방법을 골라야 합니다." },
           ],
           answer: 0,
           feedback: fb("단어 하나 바꾸기 = patchwriting.", "Combine several techniques.", "구조까지 바꾸기.", "in your own words", "자신의 말로"),
@@ -145,7 +145,7 @@ export const c1u5: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:academic-word-stress"], prompt: "Where is the stress in 'hypothesis'?",
           options: [
             { text: "hyPOthesis", why: "정답. /haɪˈpɒθəsɪs/." },
-            { text: "HYpothesis", why: "첫 음절이 아닙니다." },
+            { text: "HYpothesis", why: "-thesis로 끝나는 이 단어는 둘째 음절이 강합니다: hyPOthesis." },
             { text: "hypoTHEsis", why: "세 번째 음절이 아닙니다." },
           ],
           answer: 0,
@@ -218,8 +218,8 @@ export const c1u5: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:plagiarism"], prompt: "Copying someone's words without saying where they come from is ___.",
           options: [
             { text: "plagiarism", why: "정답. 표절." },
-            { text: "paraphrase", why: "바꿔 쓰기입니다." },
-            { text: "citation", why: "출처 표시입니다." },
+            { text: "paraphrase", why: "paraphrase는 자기 말로 바꿔 쓰는 것입니다. 그대로 베끼고 출처를 숨기면 plagiarism(표절)입니다." },
+            { text: "citation", why: "citation은 출처를 밝히는 것이라 반대입니다. 출처를 숨기면 plagiarism(표절)입니다." },
           ],
           answer: 0,
           feedback: fb("plagiarism = 표절.", "Copying without acknowledgement is plagiarism.", "동사 plagiarise.", "accused of plagiarism", "표절 혐의를 받는"),
@@ -233,8 +233,8 @@ export const c1u5: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:bibliography"], prompt: "The list of all the sources at the end of an essay is the ___.",
           options: [
             { text: "bibliography", why: "정답. 참고문헌 목록." },
-            { text: "biography", why: "전기입니다." },
-            { text: "abstract", why: "초록입니다." },
+            { text: "biography", why: "biography는 한 사람의 '전기'입니다. biblio-는 책을 뜻하므로 참고 문헌 목록은 bibliography입니다." },
+            { text: "abstract", why: "abstract는 논문 맨 앞의 요약입니다. 맨 끝의 출처 목록은 bibliography입니다." },
           ],
           answer: 0,
           feedback: fb("bibliography / reference list.", "List all sources in the bibliography.", "biography와 혼동 주의.", "reference list", "참고문헌 목록"),
@@ -271,7 +271,7 @@ export const c1u5: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:impersonal-academic-style"], prompt: "Which sentence is most appropriate for an academic essay?",
           options: [
             { text: "It could be argued that the policy has failed.", why: "정답. 비인칭 + 완곡." },
-            { text: "I think the policy totally failed.", why: "주관적이고 비격식." },
+            { text: "I think the policy totally failed.", why: "I think와 totally는 말하듯 쓰는 표현입니다. 학술 글에서는 It could be argued that으로 거리를 둡니다." },
             { text: "You can see the policy failed.", why: "you는 학술적 글에서 피합니다." },
           ],
           answer: 0,
@@ -296,8 +296,8 @@ export const c1u5: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:impersonal-academic-style"], prompt: "Which word is too informal for academic writing?",
           options: [
             { text: "a lot of", why: "정답. a considerable number of / substantial로." },
-            { text: "substantial", why: "학술적입니다." },
-            { text: "consequently", why: "학술적입니다." },
+            { text: "substantial", why: "substantial은 '상당한'이라는 학술적인 단어입니다. 말하듯 쓰는 표현은 a lot of입니다." },
+            { text: "consequently", why: "consequently는 '그 결과'라는 학술적인 연결어입니다. 말하듯 쓰는 표현은 a lot of입니다." },
           ],
           answer: 0,
           feedback: fb("a lot of → many / a considerable amount of.", "A considerable number of studies …", "비격식 피하기.", "numerous studies", "수많은 연구"),
@@ -343,7 +343,7 @@ export const c1u5: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:subsequent"], passage: ARTICLE, question: "What does 'Subsequent research has been far less encouraging' mean?",
           options: [
             { text: "Later studies mostly did not support the original result.", why: "정답." },
-            { text: "Later studies were more positive.", why: "반대입니다." },
+            { text: "Later studies were more positive.", why: "far less encouraging은 '훨씬 덜 고무적'입니다. 뒤에 재현 시도가 많이 실패했다고 나옵니다." },
             { text: "No later research was done.", why: "많은 연구가 있었습니다." },
           ],
           answer: 0,
@@ -353,8 +353,8 @@ export const c1u5: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: ARTICLE, question: "What alternative explanation have some researchers suggested?",
           options: [
             { text: "Any benefit comes from arousal and enjoyment, not Mozart specifically.", why: "정답." },
-            { text: "Only Mozart's music has the effect.", why: "반대입니다." },
-            { text: "Silence is better than any music.", why: "본문에 없습니다." },
+            { text: "Only Mozart's music has the effect.", why: "모차르트만의 효과라는 증거는 거의 없었습니다. better explained by 뒤의 arousal and enjoyment가 답입니다." },
+            { text: "Silence is better than any music.", why: "조용히 앉아 있는 것은 실험의 비교 조건일 뿐입니다. better explained by 뒤가 다른 설명입니다." },
           ],
           answer: 0,
           feedback: fb("대안적 설명.", "any short-term benefit is better explained by increased arousal and enjoyment", "arousal = 각성 상태.", "better explained by", "~으로 더 잘 설명되는"),
@@ -364,7 +364,7 @@ export const c1u5: UnitContent = {
           options: [
             { text: "Researchers were often unable to reproduce the first study's findings.", why: "정답. 구조와 단어를 모두 바꿈." },
             { text: "Many attempts to replicate the original result were failures.", why: "거의 그대로 베꼈습니다." },
-            { text: "The original result was replicated many times.", why: "뜻이 반대입니다." },
+            { text: "The original result was replicated many times.", why: "failed를 빠뜨리고 읽었습니다. 여러 번 시도했지만(attempts) 같은 결과가 나오지 않았다는 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("좋은 바꿔 쓰기 = 뜻 유지 + 구조 변경.", "Researchers were often unable to reproduce the first study's findings.", "replicate → reproduce.", "be unable to", "~할 수 없다"),
@@ -374,7 +374,7 @@ export const c1u5: UnitContent = {
           options: [
             { text: "The media exaggerated a study that was modest in its claims.", why: "정답." },
             { text: "The original researchers lied.", why: "원 연구는 신중했다고 말합니다." },
-            { text: "Journals should not publish small studies.", why: "본문에 없습니다." },
+            { text: "Journals should not publish small studies.", why: "작은 연구를 싣지 말라는 말은 없습니다. 과장된 것은 the popular version이라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("It-cleft로 결론 강조.", "it was the popular version that was not", "modest = (주장이) 신중한.", "modest claims", "조심스러운 주장"),
@@ -435,7 +435,7 @@ export const c1u5: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:avoiding-plagiarism"], prompt: "Which sentence correctly reports a source?",
           options: [
             { text: "Chabris (1999) concluded that any effect was small.", why: "정답. 저자 (연도) + 전달 동사." },
-            { text: "Any effect was small.", why: "출처가 없습니다." },
+            { text: "Any effect was small.", why: "누구의 결론인지 밝히지 않아 자기 주장처럼 보입니다. Chabris (1999) concluded that을 붙이세요." },
             { text: "Chabris says in 1999 any effect small.", why: "문법과 형식이 틀립니다." },
           ],
           answer: 0,
@@ -524,7 +524,7 @@ export const c1u5: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:impersonal-academic-style"], prompt: "Choose the most academic sentence.",
           options: [
             { text: "A considerable number of participants withdrew from the study.", why: "정답." },
-            { text: "Loads of people quit the study.", why: "비격식입니다." },
+            { text: "Loads of people quit the study.", why: "loads of와 quit은 말하듯 쓰는 표현입니다. 학술 글에서는 a considerable number of와 withdrew를 씁니다." },
             { text: "You'll see lots of people left.", why: "비격식이고 you를 씁니다." },
           ],
           answer: 0,
@@ -545,7 +545,7 @@ export const c1u5: UnitContent = {
           options: [
             { text: "Economic growth led to a fall in unemployment.", why: "정답. 명사화 + 원인-결과 동사." },
             { text: "Unemployment fell because the economy got bigger.", why: "단어 하나만 바꿨습니다." },
-            { text: "The economy fell because unemployment grew.", why: "뜻이 반대입니다." },
+            { text: "The economy fell because unemployment grew.", why: "원인과 결과는 물론 오르고 내린 것도 뒤바뀌었습니다. 경제가 성장해서 실업률이 떨어졌습니다." },
           ],
           answer: 0,
           feedback: fb("절 → 명사구 + led to.", "Economic growth led to a fall in unemployment.", "구조 변경.", "result in", "~을 초래하다"),
@@ -570,7 +570,7 @@ export const c1u5: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: ARTICLE, question: "Which piece of music was used in the 1993 study?",
           options: [
             { text: "Mozart's Sonata for Two Pianos in D major", why: "정답." },
-            { text: "A Mozart symphony", why: "본문과 다릅니다." },
+            { text: "A Mozart symphony", why: "교향곡(symphony)이 아니라 피아노 두 대로 연주하는 소나타(Sonata for Two Pianos)였습니다." },
             { text: "Relaxation music", why: "비교 조건 중 하나는 휴식 안내문이었습니다." },
           ],
           answer: 0,

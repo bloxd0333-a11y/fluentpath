@@ -76,7 +76,7 @@ export const b1Unit9: Lesson[] = [
         options: [
           { text: "will", why: "will → would로 바꿉니다." },
           { text: "would", why: "정답." },
-          { text: "helps", why: "조동사가 빠졌습니다." },
+          { text: "helps", why: "will이 있던 자리이므로 would help가 되어야 합니다. 현재형 helps로는 will의 뜻이 사라집니다." },
         ],
         answer: 1,
         feedback: fb("will → would.", "He said he would help me.", "can → could도 같음.", "She said she would call.", "그녀는 전화하겠다고 했다."),
@@ -240,7 +240,7 @@ export const b1Unit9: Lesson[] = [
         options: [
           { text: "Have you heard a gossip about Jin?", why: "gossip은 셀 수 없어 a를 쓰지 않습니다." },
           { text: "Have you heard the latest gossip about Jin?", why: "정답." },
-          { text: "Have you heard gossips about Jin?", why: "복수형 ✗." },
+          { text: "Have you heard gossips about Jin?", why: "gossip(소문)은 셀 수 없는 명사라 -s를 붙이지 않습니다." },
         ],
         answer: 1,
         feedback: fb("gossip (셀 수 없음).", "the latest gossip", "a gossip = 수다쟁이 (사람).", "Office gossip spreads fast.", "사내 소문은 빨리 퍼진다."),
@@ -292,7 +292,7 @@ export const b1Unit9: Lesson[] = [
         id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:say-tell"], prompt: "Choose the correct pair: 'He ___ goodbye and ___ us a funny story.'",
         options: [
           { text: "said / told", why: "정답. say goodbye, tell a story." },
-          { text: "told / said", why: "짝이 바뀌었습니다." },
+          { text: "told / said", why: "goodbye처럼 말의 내용 앞에는 said, us처럼 듣는 사람 앞에는 told입니다. 둘을 바꿔 썼습니다." },
           { text: "said / said", why: "story는 tell과 짝입니다." },
         ],
         answer: 0,
@@ -320,7 +320,7 @@ export const b1Unit9: Lesson[] = [
         options: [
           { text: "A chef", why: "그것은 박지우가 원한 것입니다." },
           { text: "A lawyer", why: "정답: 'her parents had wanted her to become a lawyer.'" },
-          { text: "A reporter", why: "본문에 없습니다." },
+          { text: "A reporter", why: "기자(reporter)는 인터뷰한 사람입니다. 부모가 바란 것은 wanted her to become a lawyer입니다." },
         ],
         answer: 1,
         feedback: fb("had wanted = 과거완료 (간접화법의 시제 후퇴).", "her parents had wanted her to become a lawyer", "want + 사람 + to.", "My parents wanted me to be a doctor.", "부모님은 내가 의사가 되길 원하셨다."),
@@ -329,7 +329,7 @@ export const b1Unit9: Lesson[] = [
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:admit"], passage: INTERVIEW, question: "What did Park admit?",
         options: [
           { text: "She had studied law for two years.", why: "정답: 'She admitted that she had studied law for two years.'" },
-          { text: "She didn't like cooking.", why: "본문과 반대입니다." },
+          { text: "She didn't like cooking.", why: "had always wanted to cook이므로 요리를 늘 하고 싶어 했습니다. admitted 뒤의 법학 공부가 답입니다." },
           { text: "She wanted to move to Seoul.", why: "서울로 가지 않겠다고 했습니다." },
         ],
         answer: 0,
@@ -339,8 +339,8 @@ export const b1Unit9: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:reported-questions"], passage: INTERVIEW, question: "What was the reporter's original question about Seoul?",
         options: [
           { text: "\"Are you planning to open a restaurant in Seoul?\"", why: "정답: 'We asked if she was planning to open a restaurant in Seoul.'" },
-          { text: "\"Why did you leave Seoul?\"", why: "본문에 없습니다." },
-          { text: "\"Do you live in Seoul?\"", why: "본문에 없습니다." },
+          { text: "\"Why did you leave Seoul?\"", why: "서울을 떠났다는 말은 없습니다. was planning to open을 직접 의문문으로 되돌리면 답이 됩니다." },
+          { text: "\"Do you live in Seoul?\"", why: "서울에 사는지는 묻지 않았습니다. We asked if 뒤의 planning to open a restaurant를 보세요." },
         ],
         answer: 0,
         feedback: fb("asked if + was planning ← Are you planning?", "asked if she was planning", "if = Yes/No 질문.", "They asked if I was ready.", "그들은 내가 준비됐는지 물었다."),
@@ -358,9 +358,9 @@ export const b1Unit9: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:say-tell"], passage: INTERVIEW, question: "What advice did Park give young cooks?",
         options: [
-          { text: "To study law first", why: "본문에 없습니다." },
+          { text: "To study law first", why: "법학은 자신의 과거 이야기입니다. She told them 뒤의 not to give up이 조언입니다." },
           { text: "Not to give up, and to taste everything", why: "정답: 'She told them not to give up, and to taste everything.'" },
-          { text: "To move to Seoul", why: "본문에 없습니다." },
+          { text: "To move to Seoul", why: "서울로 가라는 말은 없습니다. 자신도 전주를 떠나지 않겠다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("told + 사람 + (not) to.", "She told them not to give up", "명령·조언 전달.", "He told us to practise more.", "그는 우리에게 더 연습하라고 했다."),
@@ -462,7 +462,7 @@ export const b1Unit9: Lesson[] = [
         options: [
           { text: "where did I work", why: "질문 어순과 did를 없애야 합니다." },
           { text: "where I worked", why: "정답. 평서문 어순 + 시제 후퇴." },
-          { text: "where do I work", why: "질문 어순입니다." },
+          { text: "where do I work", why: "간접의문문은 의문문 순서를 쓰지 않습니다. do를 빼고 주어 + 동사(과거)인 where I worked로 씁니다." },
         ],
         answer: 1,
         feedback: fb("asked + 의문사 + 주어 + 동사.", "He asked me where I worked.", "do 삭제, work → worked.", "She asked what I did.", "그녀는 내가 무슨 일을 하는지 물었다."),
@@ -534,7 +534,7 @@ export const b1Unit9: Lesson[] = [
         options: [
           { text: "saw the shop close.", why: "직접 본 것이 아닙니다." },
           { text: "heard this from someone.", why: "정답. apparently = 들은 바로는." },
-          { text: "is sure it's not true.", why: "그런 뜻이 아닙니다." },
+          { text: "is sure it's not true.", why: "apparently는 '듣자 하니'입니다. 사실이 아니라고 확신한다는 뜻은 없습니다." },
         ],
         answer: 1,
         feedback: fb("apparently = (들은 바로는) ~라던데.", "Apparently, the shop is closing.", "소문 전달의 신호.", "Apparently, he's moving abroad.", "그가 해외로 이사 간대."),
@@ -552,9 +552,9 @@ export const b1Unit9: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: INTERVIEW, question: "What made Park's food special, according to her?",
         options: [
-          { text: "Her law studies", why: "본문에 없습니다." },
+          { text: "Her law studies", why: "법학은 요리사가 되기 전의 일입니다. 음식을 특별하게 한 것은 it was her grandmother's recipes입니다." },
           { text: "Her grandmother's recipes", why: "정답: 'she said it was her grandmother's recipes.'" },
-          { text: "Ingredients from Seoul", why: "본문에 없습니다." },
+          { text: "Ingredients from Seoul", why: "서울 재료는 나오지 않습니다. what made her food special의 답은 할머니의 요리법입니다." },
         ],
         answer: 1,
         feedback: fb("said it was ← \"It's …\"", "she said it was her grandmother's recipes", "is → was.", "He said it was his mum's idea.", "그는 그게 엄마의 아이디어였다고 했다."),

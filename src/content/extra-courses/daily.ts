@@ -74,7 +74,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["Keep the change.", "잔돈은 됐어요."],
       ]), [
         fill("Hurry! Let's get ___ the taxi. (타다)", ["in", "into"], f("승용차와 택시는 몸을 안으로 넣는 get in입니다.", "get in a taxi / get on a bus", "내릴 때는 get out of the taxi입니다.", "Get in the car!", "차에 타!"), { on: "버스·기차·비행기에 on을 씁니다." }),
-        mc("You want to go to Boston and come back. What do you ask for?", [["A round-trip ticket to Boston, please.", "왕복표입니다."], ["A one-way ticket to Boston, please.", "편도표입니다."], ["A two-way ticket to Boston, please.", "이렇게 말하지 않습니다."]],
+        mc("You want to go to Boston and come back. What do you ask for?", [["A round-trip ticket to Boston, please.", "왕복표입니다."], ["A one-way ticket to Boston, please.", "one-way는 가는 것만 되는 편도입니다. 돌아올 때도 타려면 round-trip(왕복)입니다."], ["A two-way ticket to Boston, please.", "이렇게 말하지 않습니다."]],
           f("왕복은 round-trip, 영국에서는 return입니다.", "round-trip = return", "one-way와 짝으로 외우세요.", "Is that one-way or round-trip?", "편도예요, 왕복이에요?")),
         ln("Attention, please. The 9:15 train to Chicago will now depart from Platform 6, not Platform 4. We expect a delay of ten minutes.", "승객은 어디로 가야 하나요?", ["6번 승강장", "4번 승강장", "9번 승강장", "10번 승강장"],
           f("now … from Platform 6, not Platform 4가 바뀐 정보입니다.", "now A, not B → A", "숫자가 여러 개면 무엇의 숫자인지 확인하세요.", "It leaves from Gate 3 now.", "이제 3번 탑승구에서 떠나요.")),
@@ -99,7 +99,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
           f("for here or to go는 매장/포장을 묻는 말입니다.", "for here or to go?", "영국에서는 eat in or take away?라고 합니다.", "To go, please.", "포장이요.")),
         ord("아이스 라테 중간 크기로 주세요.", "Can I get / a medium / iced latte, please", f("크기 → 온도 → 메뉴 순서입니다.", "a + 크기 + iced/hot + 음료", "ice latte가 아니라 iced latte입니다.", "A small hot tea, please.", "따뜻한 차 작은 거 하나요.")),
         fix("Give me ice coffee, please.", ["Can I get an iced coffee, please", "Can I have an iced coffee, please", "I'll have an iced coffee, please", "Could I get an iced coffee, please", "Could I have an iced coffee, please", "Give me an iced coffee, please", "I'd like an iced coffee, please"], f("Can I get이 더 공손하고, 한 잔은 an iced coffee입니다.", "Can I get an iced coffee?", "please만 붙인다고 Give me가 부드러워지지는 않습니다.", "I'll have an iced tea.", "아이스티로 할게요.")),
-        mc("The barista says, 'Anything else?' You are finished ordering.", [["No, that's all, thanks.", "주문이 끝났다는 자연스러운 답입니다."], ["Nothing. Stop.", "무례하게 들립니다."], ["Yes, I'm done.", "Yes는 더 주문하겠다는 뜻이 됩니다."]],
+        mc("The barista says, 'Anything else?' You are finished ordering.", [["No, that's all, thanks.", "주문이 끝났다는 자연스러운 답입니다."], ["Nothing. Stop.", "Nothing과 Stop은 화난 사람처럼 들립니다. No, that's all, thanks로 부드럽게 끝내세요."], ["Yes, I'm done.", "Yes는 더 주문하겠다는 뜻이 됩니다."]],
           f("Anything else?에 다 했으면 No로 시작합니다.", "No, that's all / That's it", "우리말 '네, 됐어요'와 반대입니다.", "That's it for me.", "저는 그게 다예요.")),
         sp("Hi, what can I get started for you today?", "음료, 크기, 매장/포장을 말하세요.", [["\\b(can i|could i|i'll have|i'd like|i'll get)\\b", "주문 표현"], ["\\b(small|medium|large|tall|grande|regular)\\b", "크기"], ["\\b(for here|to go|take away|takeaway)\\b", "매장·포장"]],
           f("한 문장에 다 말하면 질문이 줄어듭니다.", "Can I get a + 크기 + 음료 + to go?", "뒤에 줄이 길 때 특히 유용합니다.", "Can I get a large iced americano to go, please?", "아이스 아메리카노 큰 거 포장해 주세요.")),
@@ -116,7 +116,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["I'll have the same.", "저도 같은 걸로요."],
         ["What comes with it?", "뭐가 같이 나와요?"],
       ]), [
-        mc("The waiter asks, 'Are you ready to order?' You need more time.", [["Could we have a few more minutes, please?", "시간을 더 달라는 공손한 말입니다."], ["We are not ready. Go.", "무례합니다."], ["Please wait for us to be hungry.", "뜻이 이상합니다."]],
+        mc("The waiter asks, 'Are you ready to order?' You need more time.", [["Could we have a few more minutes, please?", "시간을 더 달라는 공손한 말입니다."], ["We are not ready. Go.", "Go는 가 버리라는 명령입니다. Could we have a few more minutes, please?로 시간을 부탁하세요."], ["Please wait for us to be hungry.", "배고파질 때까지 기다리라는 이상한 말입니다. 고를 시간이 필요하면 a few more minutes라고 하세요."]],
           f("시간이 필요할 때 쓰는 정해진 표현입니다.", "a few more minutes", "Not yet, sorry도 가볍게 쓸 수 있습니다.", "We need another minute.", "1분만 더 주세요.")),
         fill("I'm allergic ___ peanuts. (전치사)", ["to"], f("allergic to가 짝입니다.", "be allergic to + 음식", "안전과 관련되니 꼭 외우세요.", "She's allergic to milk.", "그녀는 우유 알레르기가 있어요."), { with: "allergic에는 to를 씁니다.", for: "allergic에는 to를 씁니다." }),
         ln("W: How would you like your steak?\nM: Medium-rare, please. And what comes with it?\nW: You can choose fries or a salad.\nM: I'll take the salad.", "남자가 고른 것은?", ["살짝 익힌 스테이크와 샐러드", "완전히 익힌 스테이크와 샐러드", "살짝 익힌 스테이크와 감자튀김", "샐러드만"],
@@ -155,7 +155,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["Is service included?", "봉사료가 포함되어 있나요?"],
         ["I think there's a mistake on the bill.", "계산서에 잘못된 게 있는 것 같아요."],
       ]), [
-        mc("Your friend says, 'Dinner's on me.' What does it mean?", [["Your friend will pay.", "내가 낸다는 뜻입니다."], ["Dinner fell on your friend.", "글자 그대로의 뜻이 아닙니다."], ["You should pay.", "반대입니다."]],
+        mc("Your friend says, 'Dinner's on me.' What does it mean?", [["Your friend will pay.", "내가 낸다는 뜻입니다."], ["Dinner fell on your friend.", "글자 그대로의 뜻이 아닙니다."], ["You should pay.", "on me의 me는 친구입니다. 친구가 내겠다는 말이므로 반대입니다."]],
           f("on me는 '내가 낼게'입니다.", "It's on me = I'll pay", "It's on the house는 '가게가 공짜로 준다'입니다.", "Coffee's on me today.", "오늘 커피는 제가 살게요.")),
         ke("계산서 좀 주시겠어요?", ["Could we get the check, please", "Can we get the check, please", "Could I get the check, please", "Can I get the check, please", "Could we have the check, please", "Could we have the bill, please", "Can we have the bill, please", "Could I have the bill, please", "Could I have the check, please", "Can we have the check, please", "Can I have the bill, please", "Can I have the check, please", "Check, please"], f("미국은 check, 영국은 bill입니다.", "Could we get the check?", "Give me the check은 명령처럼 들립니다.", "Check, please.", "계산이요.")),
         ln("M: Excuse me, I think there's a mistake. We only had two drinks, but we were charged for three.\nW: Oh, I'm so sorry about that. Let me fix it right away.", "무엇이 잘못되었나요?", ["음료 값이 한 잔 더 청구되었다", "음료가 나오지 않았다", "팁이 두 번 들어갔다", "음료가 잘못 나왔다"],
@@ -260,7 +260,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["It hurts when I swallow.", "삼킬 때 아파요."],
       ]), [
         fix("I have a fever since last night.", ["I have had a fever since last night", "I've had a fever since last night"], f("지금까지 계속되므로 현재완료입니다.", "have had + 증상 + since/for", "언제부터인지 말할 때마다 떠올리세요.", "I've had this cough for a week.", "일주일째 기침을 해요.")),
-        mc("Your nose keeps dripping. What do you say?", [["I have a runny nose.", "콧물이 난다는 표현입니다."], ["I have a running nose.", "코가 달리기를 하지는 않습니다."], ["My nose is walking.", "이런 말은 없습니다."]],
+        mc("Your nose keeps dripping. What do you say?", [["I have a runny nose.", "콧물이 난다는 표현입니다."], ["I have a running nose.", "코가 달리기를 하지는 않습니다."], ["My nose is walking.", "walking은 '걷다'입니다. 콧물이 흐르는 것은 runny를 써서 I have a runny nose라고 합니다."]],
           f("콧물은 runny nose, 코막힘은 stuffy nose입니다.", "runny ↔ stuffy", "두 단어를 짝으로 외우세요.", "My nose is stuffy.", "코가 막혔어요.")),
         fill("I feel ___ when I stand up quickly. (어지러운)", ["dizzy", "lightheaded", "light-headed"], f("dizzy는 빙글빙글 도는 느낌입니다.", "feel + 형용사", "feel dizzily라고 하지 않습니다.", "I felt dizzy on the boat.", "배에서 어지러웠어요.")),
         ke("삼킬 때 아파요.", ["It hurts when I swallow", "It hurts to swallow", "It is painful when I swallow", "It's painful to swallow"], f("It hurts when I…로 어떤 동작에서 아픈지 말합니다.", "It hurts when I + 동작", "동사만 바꾸면 모든 부위에 쓸 수 있습니다.", "It hurts when I bend my knee.", "무릎을 굽히면 아파요.")),
@@ -281,7 +281,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["Is it serious?", "심각한가요?"],
         ["You should get some rest.", "좀 쉬셔야 해요."],
       ]), [
-        mc("Doctor: 'On a scale of one to ten, how bad is the pain?' What do you say?", [["About a seven.", "숫자로 통증 정도를 말합니다."], ["Seven years.", "기간이 아닙니다."], ["I'm ten.", "나이처럼 들립니다."]],
+        mc("Doctor: 'On a scale of one to ten, how bad is the pain?' What do you say?", [["About a seven.", "숫자로 통증 정도를 말합니다."], ["Seven years.", "통증의 기간이 아니라 세기를 1에서 10 사이의 숫자로 물었습니다: About a seven."], ["I'm ten.", "I'm ten은 열 살이라는 말로 들립니다. 세기는 About a seven처럼 a를 붙여 말합니다."]],
           f("10이 가장 심한 통증입니다.", "on a scale of one to ten", "It's about a… 로 답하면 됩니다.", "It's about a four now.", "지금은 4 정도예요.")),
         ln("OK, I'd like you to roll up your sleeve, and I'll check your blood pressure. Then please lie down so I can examine your stomach.", "가장 먼저 해야 할 일은?", ["소매를 걷는다", "눕는다", "숨을 깊게 쉰다", "배를 누른다"],
           f("Then 앞의 동작이 먼저입니다.", "roll up your sleeve", "Then, after that으로 순서를 잡으세요.", "Please lie down.", "누워 주세요.")),
@@ -322,7 +322,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["My passport was stolen.", "여권을 도둑맞았어요."],
         ["Is there anyone here who speaks Korean?", "여기 한국어 하는 분 계세요?"],
       ]), [
-        mc("You call 911. What should you say first?", [["There's been an accident at the corner of Fifth and Main.", "무슨 일인지와 위치를 바로 말합니다."], ["Hello, nice to meet you. My name is Junho.", "시간이 없습니다."], ["I have a question about my insurance.", "긴급 상황이 아닙니다."]],
+        mc("You call 911. What should you say first?", [["There's been an accident at the corner of Fifth and Main.", "무슨 일인지와 위치를 바로 말합니다."], ["Hello, nice to meet you. My name is Junho.", "응급 전화에서 자기소개는 시간을 빼앗습니다. 무슨 일이 어디에서 났는지부터 말하세요."], ["I have a question about my insurance.", "긴급 상황이 아닙니다."]],
           f("사건과 위치가 가장 먼저입니다.", "There's been + 사건 + at + 위치", "전화가 끊겨도 위치만 알면 올 수 있습니다.", "There's a fire at 20 Oak Street.", "오크가 20번지에 불이 났어요.")),
         fix("My passport was stole on the subway.", ["My passport was stolen on the subway"], f("steal–stole–stolen, 수동태에는 stolen입니다.", "was stolen", "잃어버린 것은 I lost my passport입니다.", "My wallet was stolen.", "지갑을 도둑맞았어요.")),
         ln("M: 911, what's your emergency?\nW: My husband fell down the stairs. He's awake, but he can't move his leg.\nM: OK, what's your address?\nW: 48 Hill Road, apartment 2.\nM: An ambulance is on the way. Don't try to move him.", "여자가 해야 할 일은?", ["남편을 움직이지 않는다", "남편을 병원에 데려간다", "계단을 치운다", "남편을 깨운다"],
@@ -345,7 +345,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["I'll take it.", "이걸로 할게요."],
         ["Is this on sale?", "이거 할인 중인가요?"],
       ]), [
-        mc("The jacket is the right size, but the color looks bad on you. What do you say?", [["It fits, but it doesn't suit me.", "fit은 크기, suit은 어울림입니다."], ["It suits me, but it doesn't fit.", "반대입니다."], ["It doesn't match my size.", "크기에는 match를 쓰지 않습니다."]],
+        mc("The jacket is the right size, but the color looks bad on you. What do you say?", [["It fits, but it doesn't suit me.", "fit은 크기, suit은 어울림입니다."], ["It suits me, but it doesn't fit.", "둘이 바뀌었습니다. 크기가 맞는 것은 fit, 색이나 모양이 어울리는 것은 suit입니다."], ["It doesn't match my size.", "크기에는 match를 쓰지 않습니다."]],
           f("fit은 크기, suit은 어울림입니다.", "fit = 크기 / suit = 어울림", "사람과 옷이면 suit, 옷과 옷이면 match입니다.", "Blue suits you.", "파란색이 잘 어울려요.")),
         ord("이거 더 작은 사이즈로 있나요?", "Do you have / this / in a smaller size", f("크기와 색 앞에는 in을 씁니다.", "this in + 크기/색", "in black, in a medium처럼 바꿔 쓰세요.", "Do you have this in black?", "이거 검은색 있어요?")),
         fill("Can I try this ___? (입어 보다)", ["on"], f("try on은 '입어 보다'입니다.", "try + 목적어 + on", "음식은 try만 쓰고 on을 붙이지 않습니다.", "Try these shoes on.", "이 신발 신어 봐요."), { out: "try out은 '시험 삼아 써 보다'입니다." }),
@@ -366,7 +366,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["It stopped working after two days.", "이틀 만에 작동을 멈췄어요."],
         ["I'd prefer store credit.", "적립금으로 받는 게 좋겠어요."],
       ]), [
-        mc("You want your money back. What do you ask for?", [["A refund", "돈을 돌려받는 것입니다."], ["An exchange", "다른 물건으로 바꾸는 것입니다."], ["A discount", "할인입니다."]],
+        mc("You want your money back. What do you ask for?", [["A refund", "돈을 돌려받는 것입니다."], ["An exchange", "다른 물건으로 바꾸는 것입니다."], ["A discount", "discount는 값을 깎는 '할인'입니다. 낸 돈을 돌려받는 것은 refund입니다."]],
           f("refund = 돈을 돌려받음입니다.", "get a refund", "money back이라고 해도 통합니다.", "I got a full refund.", "전액 환불받았어요.")),
         ke("더 큰 걸로 바꿀 수 있을까요?", ["Could I exchange it for a bigger one", "Can I exchange it for a bigger one", "Could I exchange this for a bigger one", "Can I exchange this for a bigger one", "Could I exchange it for a larger one", "Can I exchange it for a larger one", "Could I exchange this for a larger one", "Can I exchange this for a larger one", "Could I exchange this for a bigger size", "Can I exchange this for a bigger size", "Can I exchange it for a bigger size", "Could I exchange it for a bigger size"], f("exchange A for B는 'A를 B로 바꾸다'입니다.", "exchange A for B", "to가 아니라 for입니다.", "I exchanged it for a blue one.", "파란색으로 바꿨어요.")),
         ln("M: I'd like to return these headphones. The left side doesn't work.\nW: Do you have the receipt?\nM: No, I'm afraid I lost it. But I paid by card.\nW: That's fine. I can look it up with your card. Would you like a refund or a new pair?\nM: A new pair, please.", "남자는 무엇을 받게 되나요?", ["새 헤드폰", "환불", "새 영수증", "적립금"],
@@ -408,7 +408,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["Do you need a hand with that?", "그거 좀 도와드릴까요?"],
         ["I really appreciate it.", "정말 감사합니다."],
       ]), [
-        mc("'Would you mind opening the window?' You are happy to do it. What do you say?", [["Not at all.", "꺼리지 않는다, 즉 해 주겠다는 뜻입니다."], ["Yes, I would.", "싫다는 뜻이 됩니다."], ["I don't have a mind.", "뜻이 통하지 않습니다."]],
+        mc("'Would you mind opening the window?' You are happy to do it. What do you say?", [["Not at all.", "꺼리지 않는다, 즉 해 주겠다는 뜻입니다."], ["Yes, I would.", "mind는 '꺼리다'라서 Yes는 싫다는 뜻이 됩니다. 기꺼이 해 줄 때는 Not at all입니다."], ["I don't have a mind.", "여기의 mind는 '정신'이 아니라 '꺼리다'라는 동사입니다. 기꺼이 해 줄 때는 Not at all입니다."]],
           f("mind는 '꺼리다'라서 No가 승낙입니다.", "Would you mind…? — Not at all.", "Sure라고 하면서 바로 해 줘도 됩니다.", "Would you mind? — No, go ahead.", "괜찮을까요? — 네, 그러세요.")),
         fix("Would you mind to take a picture of us?", ["Would you mind taking a picture of us"], f("mind 뒤에는 -ing가 옵니다.", "Would you mind + -ing", "enjoy, finish도 -ing와 씁니다.", "Would you mind waiting here?", "여기서 기다려 주시겠어요?")),
         fill("Could you do me a ___? (부탁)", ["favor", "favour"], f("do someone a favor는 '부탁을 들어주다'입니다.", "do me a favor", "부탁 내용을 말하기 전에 먼저 꺼내는 말입니다.", "Can I ask you a favor?", "부탁 하나 해도 될까요?")),
@@ -430,7 +430,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["So, what do you do?", "무슨 일 하세요?"],
         ["I love your jacket, by the way.", "그나저나 재킷 정말 멋져요."],
       ]), [
-        mc("You meet someone at a friend's party. Which is the best opening?", [["Hi, I'm Jun. How do you know Emily?", "공통점인 친구로 자연스럽게 시작합니다."], ["Hi. How old are you?", "처음 만난 사람에게 나이를 묻지 않습니다."], ["Are you married?", "너무 개인적입니다."]],
+        mc("You meet someone at a friend's party. Which is the best opening?", [["Hi, I'm Jun. How do you know Emily?", "공통점인 친구로 자연스럽게 시작합니다."], ["Hi. How old are you?", "처음 만난 사람에게 나이를 묻지 않습니다."], ["Are you married?", "결혼 여부는 처음 만난 사이에 너무 사적인 질문입니다. 두 사람이 함께 아는 친구 이야기로 시작하세요."]],
           f("둘의 공통점에서 시작하면 쉽습니다.", "How do you know + 이름?", "이름을 먼저 말하면 상대도 이름을 말합니다.", "We used to work together.", "예전에 같이 일했어요.")),
         fill("The food here is amazing, ___ it? (부가 의문문)", ["isn't"], f("앞이 is면 뒤는 isn't입니다.", "A is…, isn't it?", "끝을 내려 말하면 '그렇죠?'라는 동의 구하기가 됩니다.", "It's cold today, isn't it?", "오늘 춥네요, 그렇죠?"), { is: "앞이 긍정이면 꼬리는 부정입니다." }),
         fix("What is your job?", ["What do you do", "What do you do for a living", "What do you do for work"], f("문법은 맞지만 심문처럼 들립니다. What do you do?가 자연스럽습니다.", "What do you do?", "What are you doing?(지금 뭐 해?)과 구별하세요.", "So, what do you do?", "무슨 일 하세요?")),
@@ -452,7 +452,7 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["How about you?", "당신은요?"],
         ["Me neither.", "저도 안 그래요."],
       ]), [
-        mc("Friend: 'I've never been to Europe.' You also haven't been there.", [["Me neither.", "부정문에 동의할 때 씁니다."], ["Me too.", "긍정문에 동의할 때 씁니다."], ["Me either not.", "없는 표현입니다."]],
+        mc("Friend: 'I've never been to Europe.' You also haven't been there.", [["Me neither.", "부정문에 동의할 때 씁니다."], ["Me too.", "긍정문에 동의할 때 씁니다."], ["Me either not.", "either를 쓰려면 I haven't either라고 합니다. 짧게는 Me neither입니다."]],
           f("부정문에는 Me neither로 맞장구칩니다.", "긍정 + Me too / 부정 + Me neither", "never, not이 들리면 neither입니다.", "I don't like horror movies. — Me neither.", "공포 영화 안 좋아해. — 나도.")),
         fill("A: I went surfing last weekend. B: Oh, ___ you? That's cool! (되묻기)", ["did"], f("went는 과거이므로 did you?로 되묻습니다.", "과거 동사 → did you?", "I'm… → Are you?, I've… → Have you?입니다.", "I'm learning Thai. — Are you?", "태국어를 배우고 있어. — 그래?"), { do: "went는 과거형입니다.", were: "일반동사에는 did를 씁니다." }),
         ln("M: I took a cooking class on Saturday.\nW: Oh, nice! What did you make?\nM: Fresh pasta. It was harder than I expected.\nW: No way, I've always wanted to try that. Was it expensive?", "여자는 어떻게 대화를 이어 가고 있나요?", ["반응한 뒤 질문한다", "자기 이야기로 바꾼다", "주제를 바꾼다", "조언을 한다"],
@@ -472,10 +472,10 @@ export const daily = course("daily", "life", "Real-life conversations", "실생�
         ["Can I take a rain check?", "다음으로 미뤄도 될까요?"],
         ["Are you free this Saturday?", "이번 토요일에 시간 있어요?"],
       ]), [
-        mc("Someone says, 'Your English is really good!' What is the most natural reply?", [["Thank you! I've been practicing a lot.", "감사 인사 뒤에 짧게 덧붙였습니다."], ["No, no, no. It's terrible.", "칭찬한 사람이 무안해집니다."], ["I know.", "자랑처럼 들립니다."]],
+        mc("Someone says, 'Your English is really good!' What is the most natural reply?", [["Thank you! I've been practicing a lot.", "감사 인사 뒤에 짧게 덧붙였습니다."], ["No, no, no. It's terrible.", "칭찬한 사람이 무안해집니다."], ["I know.", "I know는 잘난 척으로 들립니다. Thank you로 받고 한마디 덧붙이세요."]],
           f("칭찬은 고맙게 받는 것이 예의입니다.", "Thank you + 한 문장", "겸손하고 싶다면 Thanks, I'm still learning이라고 하세요.", "Thanks! I'm still learning.", "고마워요! 아직 배우는 중이에요.")),
         ke("그러고 싶지만 일해야 해요.", ["I'd love to, but I have to work", "I would love to, but I have to work", "I'd like to, but I have to work", "I'd love to but I need to work", "I'd love to, but I've got to work"], f("I'd love to, but…은 부드러운 거절의 표준입니다.", "I'd love to, but + 이유", "to를 빠뜨리지 마세요.", "I'd love to, but I'm busy tonight.", "그러고 싶지만 오늘 밤은 바빠요.")),
-        mc("'Can I take a rain check?' What does it mean?", [["Can we do it another time?", "다음으로 미루자는 뜻입니다."], ["Is it going to rain?", "날씨와 관계없습니다."], ["Can I pay by check?", "수표와 관계없습니다."]],
+        mc("'Can I take a rain check?' What does it mean?", [["Can we do it another time?", "다음으로 미루자는 뜻입니다."], ["Is it going to rain?", "비가 오는지 묻는 말이 아닙니다. take a rain check은 약속을 다음으로 미루자는 표현입니다."], ["Can I pay by check?", "수표로 내겠다는 말이 아닙니다. take a rain check은 약속을 다음으로 미루자는 표현입니다."]],
           f("비로 취소된 야구 경기의 재입장권에서 나온 말입니다.", "take a rain check", "주로 미국에서 쓰는 표현입니다.", "I'm tired. Can I take a rain check?", "피곤해요. 다음에 해도 될까요?")),
         ord("저희와 저녁 같이 하실래요?", "Would you like / to join us / for dinner", f("join us for + 식사로 초대합니다.", "Would you like to join us for…?", "친구에게는 Want to join us?로 줄이세요.", "Want to join us for lunch?", "점심 같이 먹을래?")),
         sp("Hey, a few of us are going bowling on Friday. Do you want to come?", "고마움 + 이유 + 다음 기회의 순서로 거절해 보세요.", [["\\b(thanks|thank you|love to|sounds fun|sounds great|nice)\\b", "고마움"], ["\\b(but|unfortunately)\\b", "이유 전환"], ["\\b(next time|another time|rain check|some other time)\\b", "다음 기회"]],

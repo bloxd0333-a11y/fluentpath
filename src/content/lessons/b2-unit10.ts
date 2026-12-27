@@ -41,9 +41,9 @@ export const b2Unit10: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:tabloid"], prompt: "Which headline sounds most like a TABLOID?",
         options: [
-          { text: "Central bank holds interest rates at 3%", why: "정론지 스타일입니다." },
+          { text: "Central bank holds interest rates at 3%", why: "차분한 사실 전달이라 정론지(broadsheet) 제목입니다. 타블로이드는 SHOCK처럼 자극적인 단어와 느낌표를 씁니다." },
           { text: "STAR'S SECRET LOVE SHOCK!", why: "정답. 자극적인 연예 가십." },
-          { text: "Report examines rural school funding", why: "정론지 스타일입니다." },
+          { text: "Report examines rural school funding", why: "examines처럼 중립적인 동사를 쓴 정론지 제목입니다. 타블로이드는 자극적인 단어를 씁니다." },
         ],
         answer: 1,
         feedback: fb("tabloid = 자극적인 대중지.", "STAR'S SECRET LOVE SHOCK!", "broadsheet = 정론지.", "The tabloids loved the story.", "타블로이드 신문들이 그 이야기를 좋아했다."),
@@ -86,7 +86,7 @@ export const b2Unit10: Lesson[] = [
         options: [
           { text: "Two people were injured in a crash on the motorway.", why: "정답. 과거분사 단독 = 수동태." },
           { text: "Two people injured someone on the motorway.", why: "능동 과거로 잘못 읽은 것입니다." },
-          { text: "Two people will be injured.", why: "미래가 아닙니다." },
+          { text: "Two people will be injured.", why: "제목의 과거분사 INJURED는 were injured를 줄인 것입니다. 미래라면 TO BE INJURED처럼 to를 씁니다." },
         ],
         answer: 0,
         feedback: fb("과거분사만 = 수동.", "Two injured = Two people were injured.", "be동사 생략.", "Three arrested after protest.", "시위 후 3명 체포."),
@@ -100,8 +100,8 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:headline-grammar"], prompt: "In headlines, 'probe' usually means ___.",
         options: [
           { text: "an investigation", why: "정답." },
-          { text: "a celebration", why: "뜻이 다릅니다." },
-          { text: "a short trip", why: "뜻이 다릅니다." },
+          { text: "a celebration", why: "축하와는 관계가 없습니다. probe는 '파헤치다'에서 온 말로 제목에서는 조사, 수사입니다." },
+          { text: "a short trip", why: "여행과는 관계가 없습니다. probe는 '파헤치다'에서 온 말로 제목에서는 조사, 수사입니다." },
         ],
         answer: 0,
         feedback: fb("probe = 조사.", "Police launch probe into data leak.", "bid = 시도, vow = 맹세.", "PM vows to cut taxes.", "총리, 세금 인하 공약."),
@@ -225,7 +225,7 @@ export const b2Unit10: Lesson[] = [
         options: [
           { text: "went viral", why: "정답." },
           { text: "became a virus", why: "virus는 바이러스 자체입니다." },
-          { text: "went follower", why: "뜻이 맞지 않습니다." },
+          { text: "went follower", why: "go follower라는 말은 없습니다. 온라인에서 빠르게 퍼지는 것은 go viral입니다." },
         ],
         answer: 0,
         feedback: fb("go viral = 급속히 퍼지다.", "The video went viral.", "a viral video.", "The post went viral overnight.", "그 게시물은 하룻밤 사이에 퍼졌다."),
@@ -249,7 +249,7 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:echo-chamber"], prompt: "Which situation describes an 'echo chamber'?",
         options: [
           { text: "You only see posts from people who share your opinions.", why: "정답." },
-          { text: "You read news from many different sources.", why: "그 반대입니다." },
+          { text: "You read news from many different sources.", why: "다양한 곳에서 읽으면 echo chamber의 반대입니다. 같은 의견만 메아리처럼 되돌아오는 상태를 말합니다." },
           { text: "Your phone's speaker is very loud.", why: "문자 그대로의 뜻이 아닙니다." },
         ],
         answer: 0,
@@ -329,8 +329,8 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: FAKE, question: "What did the MIT researchers study?",
         options: [
           { text: "How true and false stories spread on Twitter", why: "정답." },
-          { text: "How newspapers choose their headlines", why: "본문에 없습니다." },
-          { text: "How schools teach history", why: "본문에 없습니다." },
+          { text: "How newspapers choose their headlines", why: "신문 제목 이야기는 없습니다. how news spreads online과 Twitter가 연구 대상입니다." },
+          { text: "How schools teach history", why: "학교는 마지막에 lateral reading을 가르친다는 내용에서 나옵니다. MIT 연구의 주제가 아닙니다." },
         ],
         answer: 0,
         feedback: fb("첫 문단의 주제.", "They looked at around 126,000 stories that had been shared on Twitter.", "compare A with B.", "The study looked at 2,000 people.", "그 연구는 2,000명을 조사했다."),
@@ -350,7 +350,7 @@ export const b2Unit10: Lesson[] = [
         options: [
           { text: "It is the researchers' careful explanation, not a proven fact.", why: "정답. suggest = 조심스러운 제안." },
           { text: "The researchers were angry.", why: "suggest에 그런 뜻은 없습니다." },
-          { text: "It is a command.", why: "명령이 아닙니다." },
+          { text: "It is a command.", why: "여기의 suggest는 제안이나 명령이 아니라 '~일 수 있다고 보다'라는 조심스러운 설명입니다." },
         ],
         answer: 0,
         feedback: fb("보도 동사 = 확실성의 정도.", "The researchers suggested that …", "suggest < argue < prove.", "The data suggests a link.", "그 자료는 관련성을 시사한다."),
@@ -360,7 +360,7 @@ export const b2Unit10: Lesson[] = [
         options: [
           { text: "Leaving a website to check what other sources say about it", why: "정답." },
           { text: "Reading a website slowly from top to bottom", why: "전문가들이 하지 않은 방식입니다." },
-          { text: "Reading only the headlines", why: "본문에 없습니다." },
+          { text: "Reading only the headlines", why: "제목만 읽는 것이 아닙니다. 새 탭을 열어 다른 출처가 뭐라고 하는지 확인하는 방법입니다." },
         ],
         answer: 0,
         feedback: fb("instead of A, B.", "the experts quickly left it and opened new tabs to find out what other sources said about it", "known as = ~로 알려진.", "This is known as lateral reading.", "이것을 수평적 읽기라고 한다."),
@@ -369,7 +369,7 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: FAKE, question: "'In other words, it was humans, not robots, who were mainly responsible.' 'In other words' introduces ___.",
         options: [
           { text: "the same idea explained more simply", why: "정답. 바꿔 말하기." },
-          { text: "an opposite idea", why: "반대는 however입니다." },
+          { text: "an opposite idea", why: "반대 내용을 꺼낼 때는 however를 씁니다. In other words는 같은 말을 쉽게 바꿔 말할 때입니다." },
           { text: "a new example", why: "예시는 for example입니다." },
         ],
         answer: 0,
@@ -551,8 +551,8 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:bias"], prompt: "A newspaper always supports one political party and ignores the other side. The paper is ___.",
         options: [
           { text: "biased", why: "정답." },
-          { text: "viral", why: "뜻이 다릅니다." },
-          { text: "correspondent", why: "특파원(사람)입니다." },
+          { text: "viral", why: "viral은 '빠르게 퍼지는'입니다. 한쪽으로 치우친 것은 biased입니다." },
+          { text: "correspondent", why: "correspondent는 '특파원'이라는 사람입니다. 신문의 치우친 성향은 biased로 말합니다." },
         ],
         answer: 0,
         feedback: fb("biased = 편향된.", "The paper is biased.", "bias (명사).", "The coverage was biased.", "그 보도는 편향되었다."),
@@ -571,8 +571,8 @@ export const b2Unit10: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: FAKE, question: "What three questions does the writer recommend asking before sharing a story?",
         options: [
           { text: "Who is behind it? What is the evidence? What do other sources say?", why: "정답." },
-          { text: "Is it funny? Is it short? Is it new?", why: "본문에 없습니다." },
-          { text: "How many likes does it have? Who shared it? When was it posted?", why: "본문에 없습니다." },
+          { text: "Is it funny? Is it short? Is it new?", why: "재미나 길이는 정보의 신뢰도와 관계없습니다. 마지막의 세 질문은 출처, 증거, 다른 자료입니다." },
+          { text: "How many likes does it have? Who shared it? When was it posted?", why: "좋아요 수는 믿을 만한지 알려 주지 않습니다. 마지막의 세 질문은 출처, 증거, 다른 자료입니다." },
         ],
         answer: 0,
         feedback: fb("마지막 문단의 세 질문.", "Who is behind this information? What is the evidence? What do other sources say?", "it is worth -ing.", "It's worth asking.", "물어볼 만하다."),

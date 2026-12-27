@@ -33,7 +33,7 @@ export const a1Unit4: Lesson[] = [
         options: [
           { text: "carrot", why: "당근은 채소(vegetable)입니다." },
           { text: "pear", why: "정답. 배는 과일입니다." },
-          { text: "onion", why: "양파는 채소입니다." },
+          { text: "onion", why: "onion은 양파로 과일이 아니라 채소(vegetable)입니다." },
         ],
         answer: 1,
         feedback: fb("pear(배), apple(사과), grape(포도)는 fruit, carrot·onion·cabbage는 vegetable입니다.", "fruit vs vegetable", "pear와 pair(한 쌍)는 발음이 같습니다.", "I had a pear and some grapes.", "배 하나와 포도를 좀 먹었다."),
@@ -344,7 +344,7 @@ export const a1Unit4: Lesson[] = [
         options: [
           { text: "Yes, lunch is all day.", why: "메뉴판에 점심시간이 11:30–3:00으로 적혀 있습니다." },
           { text: "No, lunch finishes at 3:00.", why: "정답. 점심 메뉴는 3시까지입니다." },
-          { text: "Only the drinks are for lunch.", why: "본문에 없는 내용입니다." },
+          { text: "Only the drinks are for lunch.", why: "음료만 점심 메뉴라는 말은 없습니다. 메뉴 제목의 시간(11:30–3:00)을 보세요." },
         ],
         answer: 1,
         feedback: fb("메뉴판 맨 위의 (11:30–3:00)가 점심 메뉴 제공 시간입니다.", "11:30–3:00 = from 11:30 to 3:00", "시간 범위는 from … to … 또는 until로 말합니다.", "We're open from nine to six.", "9시부터 6시까지 영업합니다."),
@@ -443,7 +443,7 @@ export const a1Unit4: Lesson[] = [
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:some-any"], prompt: "\"Is there ___ coffee left?\" — \"Yes, there's ___ in the pot.\"",
         options: [
           { text: "any / some", why: "정답. 질문은 any, 긍정 대답은 some." },
-          { text: "some / any", why: "순서가 반대입니다." },
+          { text: "some / any", why: "의문문에 any, 긍정 대답에 some이 와야 하는데 순서가 반대입니다." },
           { text: "any / any", why: "긍정 대답에는 some을 씁니다." },
         ],
         answer: 0,

@@ -53,7 +53,7 @@ function endsInConsonant(phrase: string): boolean {
 const PARTICLES: Record<string, [string, string]> = { 은: ["은", "는"], 는: ["은", "는"], 이: ["이", "가"], 가: ["이", "가"], 을: ["을", "를"], 를: ["을", "를"], 과: ["과", "와"], 와: ["과", "와"], 로: ["으로", "로"], 으로: ["으로", "로"] };
 
 export function particles(s: string): string {
-  return s.replace(/‘([^’]+)’(으로|은|는|이|가|을|를|과|와|로)(?=[\s,.:]|$)/g, (_, w: string, p: string) => {
+  return s.replace(/‘([^’]+)’(으로|은|는|이|가|을|를|과|와|로)(?=[\s,.:]|는 |도 |$)/g, (_, w: string, p: string) => {
     const closed = endsInConsonant(w);
     const l = p.endsWith("로") && /le?$/.test(w);
     return `‘${w}’${PARTICLES[p][closed && !l ? 0 : 1]}`;
@@ -185,7 +185,7 @@ export function diagnose(ex: Exercise, r: Response, result: GradeResult): Diagno
       if (r.kind !== "choice") return diagnoseText(text, ex.answers, { listening: true });
       const picked = ex.options?.[r.index] ?? "";
       const note = listenNotes[ex.id]?.[picked];
-      if (note) return { mistakes: [{ title: picked, why: note, fix: "" }] };
+      if (note) return { mistakes: [{ title: picked, why: note, fix: "그 부분만 느린 재생으로 한 번 더 들어 보세요." }] };
       if (hangul.test(picked) || !matchesAny(ex.audio, ex.answers)) return null;
       return diagnoseText(picked, ex.answers, { listening: true });
     }
@@ -201,7 +201,15 @@ export function diagnose(ex: Exercise, r: Response, result: GradeResult): Diagno
       }
       return d;
     }
-    case "correct":
+    case "correct": {
+      // The exercise explains its own mistake better than a general "another word goes here".
+      const own = diagnoseText(ex.sentence, ex.answers, { favourFirst: 1 }).mistakes.filter((m) => VAGUE.has(m.title));
+      const withReason = (d: Diagnosis): Diagnosis => {
+        const i = d.mistakes.findIndex((m) => own.some((o) => o.title === m.title && o.why === m.why));
+        if (i < 0) return d;
+        const rest = d.mistakes.filter((m, k) => k === i || !own.some((o) => o.title === m.title && o.why === m.why));
+        return { ...d, mistakes: rest.map((m) => (m === d.mistakes[i] ? { ...m, why: ex.feedback.explain } : m)) };
+      };
       if (matchesAny(text, ex.answers)) {
         const [g, a] = [text.trim().split(/\s+/), ex.answers[0].split(/\s+/)];
         const mark = (own: string[], other: string[]) => own.reduce<Piece[]>((out, w) => {
@@ -214,10 +222,11 @@ export function diagnose(ex: Exercise, r: Response, result: GradeResult): Diagno
         return { compare: { given: mark(g, a), right: mark(a, g) }, mistakes: [{ title: "문장 부호와 띄어쓰기", why: `단어는 맞지만 쉼표, 마침표, 하이픈이나 줄임말이 정답과 다릅니다. ${ex.feedback.explain}`, fix: ex.feedback.tip }] };
       }
       if (normalizeEn(text) === normalizeEn(ex.sentence)) {
-        const d = diagnoseText(ex.sentence, ex.answers, { favourFirst: 1 });
+        const d = withReason(diagnoseText(ex.sentence, ex.answers, { favourFirst: 1 }));
         return { ...d, mistakes: [{ ...UNCHANGED, fix: "이 문장에는 틀린 곳이 하나 이상 있습니다. 아래에서 어디가 왜 틀렸는지 확인하세요." }, ...d.mistakes].slice(0, MAX) };
       }
-      return diagnoseText(text, ex.answers, { open: true, favourFirst: 0.4 });
+      return withReason(diagnoseText(text, ex.answers, { open: true, favourFirst: 0.4 }));
+    }
     case "transform":
       if (normalizeEn(text) === normalizeEn(ex.source)) return { ...diagnoseText(text, ex.answers), mistakes: [{ ...UNCHANGED, fix: `지시를 다시 읽어 보세요: ${ex.instruction}` }, ...diagnoseText(text, ex.answers).mistakes].slice(0, MAX) };
       return diagnoseText(text, ex.answers, { open: true });

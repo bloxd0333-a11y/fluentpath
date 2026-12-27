@@ -18,8 +18,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:tenuous"], prompt: "'The link between the two events is tenuous.' The link is…",
           options: [
             { text: "very weak and unconvincing", why: "정답." },
-            { text: "very strong", why: "반대입니다." },
-            { text: "secret", why: "의미가 다릅니다." },
+            { text: "very strong", why: "tenuous는 실처럼 '가느다란'에서 온 말이라 강하다는 뜻과 반대입니다." },
+            { text: "secret", why: "비밀이라는 뜻이 아닙니다. 실처럼 가늘어서 설득력이 약한 연결을 말합니다." },
           ],
           answer: 0,
           feedback: fb("tenuous = 빈약한.", "a tenuous link / connection", "argument, evidence와도 결합.", "tenuous", "빈약한"),
@@ -33,8 +33,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:cogent"], prompt: "A 'cogent argument' is one that is…",
           options: [
             { text: "clear, logical and convincing", why: "정답." },
-            { text: "long and complicated", why: "길이와 무관합니다." },
-            { text: "emotional", why: "논리성을 강조합니다." },
+            { text: "long and complicated", why: "길이나 복잡함과 관계없습니다. cogent는 논리가 분명해 설득력이 있다는 말입니다." },
+            { text: "emotional", why: "감정이 아니라 논리로 설득하는 주장입니다. cogent는 '논리가 탄탄한'입니다." },
           ],
           answer: 0,
           feedback: fb("cogent = 설득력 있는.", "She made a cogent case for reform.", "격식 어휘.", "cogent", "설득력 있는"),
@@ -72,7 +72,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "Never have I seen such a cogent argument.", why: "정답. 부정어 도치." },
             { text: "I have never seen such a cogent argument.", why: "맞지만 평범한 어순입니다." },
-            { text: "Never I have seen such a cogent argument.", why: "도치가 빠졌습니다." },
+            { text: "Never I have seen such a cogent argument.", why: "Never가 앞에 오면 have가 주어 앞으로 나와야 합니다: Never have I seen." },
           ],
           answer: 0,
           feedback: fb("부정어 + 조동사 + 주어.", "Never have I seen …", "격식·강조.", "never have I", "결코 ~한 적이 없다"),
@@ -124,8 +124,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:c2-natural-delivery"], prompt: "In 'What really matters is consistency', where does the strongest stress fall?",
           options: [
             { text: "conSIStency", why: "정답. 분열문의 초점은 끝에." },
-            { text: "what", why: "의문사는 약합니다." },
-            { text: "is", why: "기능어입니다." },
+            { text: "what", why: "여기의 what은 '~하는 것'이라는 이음말이라 약합니다. 새 정보인 consistency가 가장 강합니다." },
+            { text: "is", why: "is는 문법만 담당하는 말이라 약합니다. 새 정보인 consistency가 가장 강합니다." },
           ],
           answer: 0,
           feedback: fb("끝 초점.", "what REALly MATters ‖ is conSIStency ↘", "초점 앞에서 짧게 멈춤.", "end focus", "끝 초점"),
@@ -223,7 +223,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "has mixed feelings, both positive and negative", why: "정답." },
             { text: "doesn't care at all", why: "그것은 indifferent입니다." },
-            { text: "is very excited", why: "의미가 다릅니다." },
+            { text: "is very excited", why: "ambi-는 '양쪽'입니다. 신나기만 한 것이 아니라 좋은 마음과 싫은 마음이 함께 있습니다." },
           ],
           answer: 0,
           feedback: fb("ambivalent ≠ indifferent.", "I'm ambivalent about moving abroad.", "양가감정.", "ambivalent", "상반된 감정을 가진"),
@@ -237,8 +237,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:pragmatic"], prompt: "A 'pragmatic' solution is one that is…",
           options: [
             { text: "practical and realistic rather than ideal", why: "정답." },
-            { text: "based on theory alone", why: "반대입니다." },
-            { text: "very expensive", why: "의미가 다릅니다." },
+            { text: "based on theory alone", why: "이론만 따르는 것과 반대입니다. pragmatic은 실제로 통하는 방법을 고른다는 뜻입니다." },
+            { text: "very expensive", why: "가격과 관계없습니다. pragmatic은 '실용적인, 현실적인'입니다." },
           ],
           answer: 0,
           feedback: fb("pragmatic ↔ idealistic.", "a pragmatic solution", "실용적인.", "pragmatic", "실용적인"),
@@ -301,7 +301,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "The decision was based on careful analysis.", why: "정답. based on." },
             { text: "The decision was based in careful analysis.", why: "based in은 장소(본사 위치)에 씁니다." },
-            { text: "The decision was based at careful analysis.", why: "틀린 전치사입니다." },
+            { text: "The decision was based at careful analysis.", why: "'~에 근거하다'는 base를 on과 함께 씁니다: based on." },
           ],
           answer: 0,
           feedback: fb("전치사 연어.", "based on evidence / analysis", "based in London (장소).", "based on", "~에 근거한"),
@@ -327,8 +327,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: HANGUL, question: "According to the text, what makes Hangul 'a rare exception'?",
           options: [
             { text: "It was deliberately designed rather than evolving gradually", why: "정답." },
-            { text: "It is the oldest alphabet in the world", why: "본문에 없습니다." },
-            { text: "It uses Chinese characters", why: "반대입니다." },
+            { text: "It is the oldest alphabet in the world", why: "가장 오래되었다는 말은 없습니다. 콜론 뒤의 it was deliberately designed가 답입니다." },
+            { text: "It uses Chinese characters", why: "한자는 한글이 생기기 전에 쓰던 글자입니다. 콜론 뒤의 it was deliberately designed가 답입니다." },
           ],
           answer: 0,
           feedback: fb("대조 구조 파악.", "Most writing systems evolved gradually … Hangul … was deliberately designed.", "rare exception = 드문 예외.", "deliberately", "의도적으로"),
@@ -338,7 +338,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "So that ordinary people could learn to write easily", why: "정답." },
             { text: "To replace the Korean language", why: "언어가 아니라 문자입니다." },
-            { text: "To impress foreign scholars", why: "본문에 없습니다." },
+            { text: "To impress foreign scholars", why: "외국 학자는 나오지 않습니다. so that everyone could learn them easily가 목적입니다." },
           ],
           answer: 0,
           feedback: fb("목적 파악.", "so that everyone could learn them easily", "so that = ~하도록.", "so that", "~하도록"),
@@ -347,7 +347,7 @@ export const c2u16: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: HANGUL, question: "What were the basic consonant shapes modelled on?",
           options: [
             { text: "The speech organs used to produce the sounds", why: "정답. 발음 기관 상형." },
-            { text: "Chinese characters", why: "본문과 다릅니다." },
+            { text: "Chinese characters", why: "한자를 본뜬 것이 아닙니다. modelled on 뒤의 the speech organs가 답입니다." },
             { text: "Heaven, earth and humanity", why: "그것은 모음의 원리입니다." },
           ],
           answer: 0,
@@ -357,8 +357,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:salient"], passage: HANGUL, question: "Why did some scholars object to the new script?",
           options: [
             { text: "They feared it would cut Korea off from classical learning", why: "정답." },
-            { text: "They thought it was too difficult", why: "본문과 다릅니다." },
-            { text: "They wanted a different king", why: "본문에 없습니다." },
+            { text: "They thought it was too difficult", why: "오히려 배우기 쉬운 글자였습니다. arguing that 뒤의 cut Korea off from classical learning이 이유입니다." },
+            { text: "They wanted a different king", why: "왕을 바꾸려 했다는 말은 없습니다. arguing that 뒤가 이유입니다." },
           ],
           answer: 0,
           feedback: fb("반대 이유.", "abandoning Chinese characters would cut Korea off from classical learning", "cut off from = 단절시키다.", "cut off", "단절하다"),
@@ -367,8 +367,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:grammar-for-effect"], passage: HANGUL, question: "'It was not until the late nineteenth and twentieth centuries that Hangul became the primary script…' What does this structure emphasise?",
           options: [
             { text: "How late Hangul became the main script", why: "정답. not until 분열문 = 늦음을 강조." },
-            { text: "That Hangul was immediately popular", why: "반대입니다." },
-            { text: "That Hangul was abandoned", why: "본문과 다릅니다." },
+            { text: "That Hangul was immediately popular", why: "바로 널리 쓰였다는 말과 반대입니다. not until은 '그때가 되어서야'라며 늦었음을 강조합니다." },
+            { text: "That Hangul was abandoned", why: "버려진 것이 아니라 주요 문자가 되었습니다. not until은 그 시기가 늦었음을 강조합니다." },
           ],
           answer: 0,
           feedback: fb("It was not until X that … = X가 되어서야.", "It was not until … that Hangul became …", "효과를 위한 문법.", "not until", "~이 되어서야"),
@@ -377,8 +377,8 @@ export const c2u16: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: HANGUL, question: "How would you describe the writer's final judgement?",
           options: [
             { text: "Admiring, but carefully hedged ('arguably')", why: "정답." },
-            { text: "Strongly critical", why: "본문과 다릅니다." },
-            { text: "Completely neutral, with no opinion", why: "평가가 드러납니다." },
+            { text: "Strongly critical", why: "비판이 아니라 Few inventions … have done more라고 높이 칭찬합니다. arguably로 단정만 피했습니다." },
+            { text: "Completely neutral, with no opinion", why: "Few inventions … have done more라는 칭찬이 있으니 의견이 드러납니다." },
           ],
           answer: 0,
           feedback: fb("헤지된 찬사.", "Few inventions, arguably, have done more …", "Few + 복수 = 거의 없다.", "arguably", "아마도 틀림없이"),
@@ -439,7 +439,7 @@ export const c2u16: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing"], prompt: "Which thesis statement is strongest for a C2 essay on 'Can apps replace language teachers?'",
           options: [
             { text: "While apps are invaluable for practice, they cannot yet replace the feedback and motivation a skilled teacher provides.", why: "정답. 양보 + 명확한 입장 + 근거 예고." },
-            { text: "Apps are good and teachers are good.", why: "입장이 없습니다." },
+            { text: "Apps are good and teachers are good.", why: "둘 다 좋다고만 해서 질문에 답하지 않았습니다. While …, they cannot처럼 입장을 정하세요." },
             { text: "This essay will talk about apps.", why: "주제 소개일 뿐입니다." },
           ],
           answer: 0,
@@ -553,7 +553,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "Were it not for her help, I would have failed.", why: "정답. 도치 가정 (If it were not for)." },
             { text: "Was it not for her help, I would have failed.", why: "가정법 도치는 Were." },
-            { text: "Were not it for her help, I would have failed.", why: "어순이 틀렸습니다." },
+            { text: "Were not it for her help, I would have failed.", why: "if를 생략하면 Were가 주어 it 앞에 오고 not은 주어 뒤에 남습니다: Were it not for." },
           ],
           answer: 0,
           feedback: fb("Were it not for = ~이 없다면.", "Were it not for her help, …", "Had it not been for도 가능.", "were it not for", "~이 없다면"),
@@ -574,7 +574,7 @@ export const c2u16: UnitContent = {
           options: [
             { text: "1446", why: "정답." },
             { text: "1443", why: "창제 완료 연도입니다." },
-            { text: "1997", why: "본문에 나오지 않는 연도입니다." },
+            { text: "1997", why: "1997은 본문에 없습니다. completed는 1443년, promulgated는 1446년입니다." },
           ],
           answer: 0,
           feedback: fb("연도 구별.", "in 1446 he promulgated it", "promulgate = 반포하다.", "promulgate", "반포하다"),

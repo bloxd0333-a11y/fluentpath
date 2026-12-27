@@ -245,9 +245,9 @@ export const b1Unit3: Lesson[] = [
       {
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:design"], prompt: "Which letter in 'design' is silent?",
         options: [
-          { text: "d", why: "d는 소리가 납니다." },
+          { text: "d", why: "design은 /dɪˈzaɪn/으로 첫소리 d가 그대로 들립니다. 묵음은 n 앞의 g입니다." },
           { text: "g", why: "정답. de-SIGN [디자인]." },
-          { text: "n", why: "n은 소리가 납니다." },
+          { text: "n", why: "design의 끝소리 n은 분명히 들립니다. 소리가 없는 글자는 그 앞의 g입니다." },
         ],
         answer: 1,
         feedback: fb("design /dɪˈzaɪn/: g는 묵음.", "design, sign, foreign", "-gn에서 g가 묵음인 단어가 많습니다.", "She designs clothes.", "그녀는 옷을 디자인한다."),
@@ -294,7 +294,7 @@ export const b1Unit3: Lesson[] = [
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:where-whose"], prompt: "Which sentence is correct?",
         options: [
           { text: "Who's bag is this?", why: "소유를 물을 때는 Whose." },
-          { text: "She's the girl who's brother plays soccer.", why: "소유는 whose." },
+          { text: "She's the girl who's brother plays soccer.", why: "who's는 who is의 줄임말입니다. 뒤에 명사 brother가 있으니 소유를 나타내는 whose를 씁니다." },
           { text: "She's the girl whose brother plays soccer.", why: "정답." },
         ],
         answer: 2,
@@ -326,8 +326,8 @@ export const b1Unit3: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:defining-relative-clauses"], passage: INVENTIONS, question: "Before the 1920s, what did city families have to do?",
         options: [
           { text: "Buy fresh food almost every day", why: "정답: 'families who lived in cities had to buy fresh food almost every day.'" },
-          { text: "Grow their own vegetables", why: "본문에 없습니다." },
-          { text: "Wash clothes in the river", why: "본문에 없습니다." },
+          { text: "Grow their own vegetables", why: "직접 길렀다는 말은 없습니다. had to buy fresh food, 거의 매일 사야 했습니다." },
+          { text: "Wash clothes in the river", why: "강에서 빨래했다는 말은 없습니다. 1920년대 이전 도시 가족에 대한 문장은 식품 구입 이야기입니다." },
         ],
         answer: 0,
         feedback: fb("families who lived in cities: 관계절이 '어떤 가족'인지 정해 줍니다.", "families who lived in cities", "had to = ~해야 했다.", "People who live alone often eat out.", "혼자 사는 사람들은 자주 외식한다."),
@@ -335,9 +335,9 @@ export const b1Unit3: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: INVENTIONS, question: "How did the refrigerator change women's work?",
         options: [
-          { text: "They had to shop more often.", why: "반대입니다." },
+          { text: "They had to shop more often.", why: "no longer had to는 '더는 ~할 필요가 없었다'입니다. 장보기가 오히려 줄었습니다." },
           { text: "They no longer had to shop and prepare food every day.", why: "정답." },
-          { text: "They started working in factories.", why: "본문에 없습니다." },
+          { text: "They started working in factories.", why: "공장에서 일했다는 말은 없습니다. 매일 장보고 음식 준비하는 시간이 줄었다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("no longer = 더 이상 ~않다.", "no longer had to …", "not … anymore와 같은 뜻.", "I no longer live there.", "나는 더 이상 거기 살지 않아."),
@@ -345,9 +345,9 @@ export const b1Unit3: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: INVENTIONS, question: "Why do some historians think the washing machine was so important?",
         options: [
-          { text: "It was the first electric machine.", why: "본문에 없습니다." },
+          { text: "It was the first electric machine.", why: "최초의 전기 기계라는 말은 없습니다. did the most for women's freedom이 이유입니다." },
           { text: "It did the most for women's freedom.", why: "정답: 'the invention that did the most for women's freedom.'" },
-          { text: "It was very cheap.", why: "본문에 없습니다." },
+          { text: "It was very cheap.", why: "가격 이야기는 없습니다. 여성에게 시간을 돌려준 점이 중요하다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("the invention that did the most for …", "the invention that …", "관계절이 '어떤 발명품'인지 설명합니다.", "It's the app that saves me the most time.", "내 시간을 가장 많이 아껴 주는 앱이야."),
@@ -355,9 +355,9 @@ export const b1Unit3: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:where-whose"], passage: INVENTIONS, question: "What surprised everyone about the first iPhone?",
         options: [
-          { text: "Its price", why: "본문에 없습니다." },
+          { text: "Its price", why: "가격은 나오지 않습니다. whose touchscreen surprised everyone에서 놀라게 한 것은 터치스크린입니다." },
           { text: "Its touchscreen", why: "정답: 'The first iPhone, whose touchscreen surprised everyone …'" },
-          { text: "Its camera", why: "본문에 없습니다." },
+          { text: "Its camera", why: "카메라는 스마트폰의 기능 중 하나로만 나옵니다. 놀라게 한 것은 touchscreen입니다." },
         ],
         answer: 1,
         feedback: fb("whose touchscreen = 그 아이폰의 터치스크린.", "the first iPhone, whose touchscreen …", "whose + 명사 = 소유.", "the car whose engine broke", "엔진이 고장 난 차"),
@@ -365,9 +365,9 @@ export const b1Unit3: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:although-however"], passage: INVENTIONS, question: "What worry do some experts have about smartphones?",
         options: [
-          { text: "They are too expensive.", why: "본문에 없습니다." },
+          { text: "They are too expensive.", why: "비싸다는 말은 없습니다. some experts worry that 뒤의 makes us lonelier를 보세요." },
           { text: "They might make us lonelier.", why: "정답: 'the invention which connects us to everyone also makes us lonelier.'" },
-          { text: "They will stop working.", why: "본문에 없습니다." },
+          { text: "They will stop working.", why: "작동을 멈춘다는 말은 없습니다. 연결해 주는 발명품이 외롭게도 한다는 것이 걱정입니다." },
         ],
         answer: 1,
         feedback: fb("However 뒤에 반대 관점이 나옵니다.", "However, some experts worry that …", "connect ↔ lonely의 역설.", "It connects us but also isolates us.", "그것은 우리를 연결하지만 고립시키기도 한다."),
@@ -432,7 +432,7 @@ export const b1Unit3: Lesson[] = [
         options: [
           { text: "A drone is cool.", why: "의견일 뿐 정의가 아닙니다." },
           { text: "A drone is a small flying machine that people control from the ground.", why: "정답. 종류(machine) + 관계절(특징)." },
-          { text: "Drones, I like them a lot.", why: "정의가 아닙니다." },
+          { text: "Drones, I like them a lot.", why: "좋아한다는 의견일 뿐 드론이 무엇인지 말하지 않습니다. 정의는 A is a + 종류 + that절로 씁니다." },
         ],
         answer: 1,
         feedback: fb("정의 = A is a [종류] that/who/where [특징].", "A … is a … that …", "종류를 먼저, 특징을 관계절로.", "A podcast is a radio show that you can download.", "팟캐스트는 다운로드할 수 있는 라디오 프로그램이다."),

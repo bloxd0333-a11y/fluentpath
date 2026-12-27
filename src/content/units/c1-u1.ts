@@ -18,8 +18,8 @@ export const c1u1: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:seldom"], prompt: "'Seldom' means ___.",
           options: [
             { text: "rarely; not often", why: "정답." },
-            { text: "always", why: "반대입니다." },
-            { text: "suddenly", why: "뜻이 다릅니다." },
+            { text: "always", why: "seldom은 '좀처럼 ~ 않다'로 always와 반대입니다." },
+            { text: "suddenly", why: "suddenly는 '갑자기'입니다. 모양이 비슷하지만 seldom은 빈도를 나타냅니다." },
           ],
           answer: 0,
           feedback: fb("seldom = rarely (격식).", "We seldom go out on weekdays.", "문장 앞에 오면 도치.", "Seldom have I seen such talent.", "그런 재능은 좀처럼 본 적이 없다."),
@@ -33,8 +33,8 @@ export const c1u1: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:scarcely"], prompt: "'I had scarcely sat down when the phone rang.' This means ___.",
           options: [
             { text: "the phone rang almost immediately after I sat down", why: "정답. scarcely … when = ~하자마자." },
-            { text: "I never sat down", why: "앉긴 앉았습니다." },
-            { text: "I sat down for a long time", why: "반대입니다." },
+            { text: "I never sat down", why: "scarcely는 '~하자마자' 전화가 왔다는 뜻입니다. 앉기는 했습니다." },
+            { text: "I sat down for a long time", why: "오래 앉아 있었다는 말과 반대로, 앉자마자 전화가 울렸다는 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("scarcely … when = hardly … when.", "I had scarcely sat down when the phone rang.", "than이 아니라 when.", "Hardly had I arrived when…", "도착하자마자…"),
@@ -125,7 +125,7 @@ export const c1u1: UnitContent = {
           options: [
             { text: "NEVer and CROWD (with SEEN also stressed)", why: "정답. 부정어와 핵심 내용어." },
             { text: "have and I", why: "도치된 조동사와 대명사는 약하게." },
-            { text: "such and a", why: "a는 약형입니다." },
+            { text: "such and a", why: "a는 /ə/로 약하게 읽습니다. 앞으로 나온 NEVer와 문장 끝의 CROWD가 가장 강합니다." },
           ],
           answer: 0,
           feedback: fb("부정어 = 가장 강한 시작.", "NEVer have i SEEN such a CROWD", "have /əv/ 약형.", "RAREly do we MEET.", "우리는 좀처럼 만나지 않는다."),
@@ -145,7 +145,7 @@ export const c1u1: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:inversion-rhythm"], prompt: "Why do speakers often pause briefly after the opening adverbial in a speech?",
           options: [
             { text: "To build suspense before the main clause", why: "정답." },
-            { text: "Because they forgot the words", why: "의도적인 쉼입니다." },
+            { text: "Because they forgot the words", why: "말을 잊은 것이 아니라 일부러 쉬는 것입니다. 뒤에 올 내용을 기대하게 만듭니다." },
             { text: "Because inversion is a question", why: "도치문은 질문이 아닙니다." },
           ],
           answer: 0,
@@ -219,8 +219,8 @@ export const c1u1: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:unprecedented"], prompt: "Something that is 'unprecedented' ___.",
           options: [
             { text: "has never happened before", why: "정답." },
-            { text: "happens every year", why: "반대입니다." },
-            { text: "is not important", why: "뜻이 다릅니다." },
+            { text: "happens every year", why: "precedent는 '전례'이고 un-은 '없는'입니다. 해마다 있는 일과 반대입니다." },
+            { text: "is not important", why: "중요하지 않다는 뜻이 아닙니다. un(없는) + precedent(전례)로 나누어 보세요." },
           ],
           answer: 0,
           feedback: fb("un + precedent(선례) + ed.", "The pandemic caused unprecedented disruption.", "강세 un-PRE-ce-dent-ed.", "an unprecedented decision", "전례 없는 결정"),
@@ -297,8 +297,8 @@ export const c1u1: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:not-only-inversion"], prompt: "Which sentence does NOT need inversion?",
           options: [
             { text: "She not only wrote the song but also sang it.", why: "정답. not only가 문두가 아니면 도치 없음." },
-            { text: "Not only did she write the song…", why: "문두이므로 도치." },
-            { text: "Not only has he lied…", why: "문두이므로 도치." },
+            { text: "Not only did she write the song…", why: "Not only가 문장 맨 앞에 있어 did she로 도치가 필요합니다. 도치가 필요 없는 것을 골라야 합니다." },
+            { text: "Not only has he lied…", why: "Not only가 문장 맨 앞에 있어 has he로 도치가 필요합니다. 도치가 필요 없는 것을 골라야 합니다." },
           ],
           answer: 0,
           feedback: fb("문두일 때만 도치.", "She not only wrote the song but also sang it.", "중간 위치는 일반 어순.", "He not only sings but also dances.", "그는 노래뿐 아니라 춤도 춘다."),
@@ -325,7 +325,7 @@ export const c1u1: UnitContent = {
           options: [
             { text: "The RAF pilots who defended Britain in 1940", why: "정답." },
             { text: "Members of the House of Commons", why: "연설을 들은 사람들입니다." },
-            { text: "The Nobel committee", why: "본문과 관계없습니다." },
+            { text: "The Nobel committee", why: "Nobel 위원회는 마지막 단락에서 처칠의 상을 말할 때 나옵니다. the Few는 RAF 조종사들입니다." },
           ],
           answer: 0,
           feedback: fb("지시 대상 찾기.", "the RAF pilots of the battle have been remembered as 'the Few'", "From that day on = 그날 이후로.", "They became known as…", "그들은 ~로 알려지게 됐다."),
@@ -334,7 +334,7 @@ export const c1u1: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:negative-inversion"], passage: SPEECH, question: "According to the writer, what effect does starting with 'Never' have?",
           options: [
             { text: "It makes listeners wait for the main verb and creates a solemn rhythm.", why: "정답." },
-            { text: "It makes the sentence a question.", why: "질문이 아닙니다." },
+            { text: "It makes the sentence a question.", why: "was so much owed는 도치일 뿐 질문이 아닙니다. 부정어 Never가 앞에 와서 순서가 바뀌었습니다." },
             { text: "It makes the sentence informal.", why: "오히려 격식을 높입니다." },
           ],
           answer: 0,
@@ -344,8 +344,8 @@ export const c1u1: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: SPEECH, question: "Why was Britain in danger in the summer of 1940?",
           options: [
             { text: "France had fallen and Germany was preparing a possible invasion.", why: "정답." },
-            { text: "Churchill had resigned.", why: "본문에 없습니다." },
-            { text: "The RAF had refused to fight.", why: "반대입니다." },
+            { text: "Churchill had resigned.", why: "처칠은 사임하지 않고 총리로서 연설했습니다. 두 번째 문장의 France had fallen이 이유입니다." },
+            { text: "The RAF had refused to fight.", why: "RAF 조종사들은 나라를 지키고 있었습니다. 싸우기를 거부했다는 말과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("배경 정보.", "France had fallen in June, and the Luftwaffe was attacking … in preparation for a possible invasion", "과거완료 had fallen.", "The city had fallen.", "그 도시는 함락되었다."),
@@ -354,7 +354,7 @@ export const c1u1: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: SPEECH, question: "In 'Defending the country were the pilots…', why is the subject placed at the end?",
           options: [
             { text: "To put the focus on 'the pilots' as new, important information", why: "정답. 앞으로 보낸 분사구 뒤 도치." },
-            { text: "Because it is a question", why: "질문이 아닙니다." },
+            { text: "Because it is a question", why: "물음표가 없는 평서문입니다. 새로운 정보인 the pilots를 뒤로 보내 강조한 도치입니다." },
             { text: "It is a grammar mistake.", why: "의도적인 문체적 도치입니다." },
           ],
           answer: 0,
@@ -364,7 +364,7 @@ export const c1u1: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:not-only-inversion"], passage: SPEECH, question: "What does the final paragraph tell us about Churchill?",
           options: [
             { text: "He was also a writer and won the Nobel Prize in Literature.", why: "정답." },
-            { text: "He was a pilot himself.", why: "본문에 없습니다." },
+            { text: "He was a pilot himself.", why: "조종사는 그가 칭송한 사람들입니다. 마지막 단락은 a prolific writer였다고 말합니다." },
             { text: "He won the Nobel Peace Prize.", why: "평화상이 아니라 문학상입니다." },
           ],
           answer: 0,
@@ -436,7 +436,7 @@ export const c1u1: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:negative-inversion"], prompt: "Which sentence is most appropriate for a formal statement about safety?",
           options: [
             { text: "At no time were passengers in danger.", why: "정답. 격식 도치로 단호하게." },
-            { text: "Passengers were totally fine, honestly.", why: "비격식적입니다." },
+            { text: "Passengers were totally fine, honestly.", why: "totally와 honestly는 친구와 말할 때 쓰는 표현입니다. 공식 발표에는 At no time were …가 어울립니다." },
             { text: "No danger for passengers, OK?", why: "공식 성명에 부적절합니다." },
           ],
           answer: 0,
@@ -474,7 +474,7 @@ export const c1u1: UnitContent = {
           options: [
             { text: "did I realise", why: "정답. Only when 절 뒤의 주절을 도치." },
             { text: "I realised", why: "Only when … 뒤에는 도치." },
-            { text: "I did realise", why: "어순이 도치가 아닙니다." },
+            { text: "I did realise", why: "Only when절이 앞에 오면 조동사가 주어 앞으로 나와야 합니다: did I realise." },
           ],
           answer: 0,
           feedback: fb("Only when + 절, 도치 주절.", "Only when I got home did I realise that my wallet was missing.", "when절 자체는 도치 ✗.", "Only then did I understand.", "그제야 이해했다."),
@@ -494,7 +494,7 @@ export const c1u1: UnitContent = {
           options: [
             { text: "was", why: "정답. Such + be + 주어 + that." },
             { text: "a", why: "Such a 다음에는 명사가 와야 합니다." },
-            { text: "did", why: "be동사 구문입니다." },
+            { text: "did", why: "원래 문장은 The demand was such that입니다. 일반동사가 없으니 did가 아니라 was입니다." },
           ],
           answer: 0,
           feedback: fb("Such was + 명사 주어 + that.", "Such was the demand that the tickets sold out in minutes.", "= The demand was so great that …", "Such was his anger that…", "그의 분노가 너무 커서…"),
@@ -525,8 +525,8 @@ export const c1u1: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:negative-inversion"], prompt: "Under no circumstances ___ the building during the alarm.",
           options: [
             { text: "should you re-enter", why: "정답." },
-            { text: "you should re-enter", why: "도치 필요." },
-            { text: "you re-enter", why: "도치 필요." },
+            { text: "you should re-enter", why: "Under no circumstances가 앞에 왔으니 should가 주어 앞으로 나와야 합니다: should you re-enter." },
+            { text: "you re-enter", why: "조동사도 도치도 없습니다. 부정 표현이 앞에 오면 should you re-enter로 씁니다." },
           ],
           answer: 0,
           feedback: fb("Under no circumstances + should + 주어.", "Under no circumstances should you re-enter the building.", "안전 수칙.", "On no account should you…", "절대 ~하지 마십시오."),

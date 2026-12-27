@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { X } from "lucide-react";
 import { placementUnits, type PlacementItem } from "@/content/placement";
 import { correctAnswerText, grade, type Response } from "@/lib/grading";
+import { diagnose, type Mistake } from "@/lib/diagnose";
 import { MAX_QUESTIONS, MIN_QUESTIONS, nextQuestion, startUnit, type PlacementAnswer } from "@/lib/placement";
 import { pick, tr } from "@/lib/i18n";
 import { DoodleArt } from "./art";
@@ -12,6 +13,7 @@ import { Button, Modal, Progress } from "./ui";
 
 interface Answer extends PlacementAnswer {
   given?: string;
+  mistakes?: Mistake[];
 }
 
 interface Props {
@@ -72,7 +74,7 @@ function Question({ item, onAnswer, paused }: { item: PlacementItem; onAnswer: (
   const submit = () => {
     if (!canSubmit(response)) return;
     const r = grade(item.ex, response!);
-    onAnswer({ item, correct: r.correct, unsure: false, given: r.given });
+    onAnswer({ item, correct: r.correct, unsure: false, given: r.given, mistakes: diagnose(item.ex, response!, r)?.mistakes });
   };
 
   // Enter confirms a chosen option; text fields and buttons handle the key themselves.
@@ -125,12 +127,15 @@ function PlacementResult({ answers, onStart, decline }: { answers: Answer[]; onS
         <details className="mt-8 border-y border-[var(--text)] py-4">
           <summary className="cursor-pointer font-bold">{tr("틀린 문제 {n}개 다시 보기", { n: missed.length })}</summary>
           <ol className="mt-3">
-            {missed.map(({ item: { ex }, given }) => (
+            {missed.map(({ item: { ex }, given, mistakes }) => (
               <li key={ex.id} className="border-t border-[var(--border)] py-4">
                 <p className="font-study text-lg">{ex.type === "mcq" ? ex.prompt : ex.sentence}</p>
                 {given && <p className="mt-1 font-study text-coral line-through">{given}</p>}
                 <p className="mt-1 font-bold">{tr("정답")}: <span className="font-study text-mint">{correctAnswerText(ex)}</span></p>
-                <p className="keep-all mt-1 text-sm text-[var(--muted)]">{ex.feedback.explain}</p>
+                {mistakes?.map((m, i) => (
+                  <p key={i} className="keep-all mt-2 text-sm">{ex.type === "mcq" ? m.why : <><b>{m.title}</b> · {m.why} {m.fix}</>}</p>
+                ))}
+                <p className="keep-all mt-2 text-sm text-[var(--muted)]">{ex.feedback.explain}</p>
               </li>
             ))}
           </ol>

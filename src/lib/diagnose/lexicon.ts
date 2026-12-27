@@ -69,7 +69,11 @@ for (const b of VERBS) {
     FORMS.set(w, list);
   };
   add(b, "base");
-  if (b === "be") continue;
+  if (b === "be") {
+    add("been", "pp");
+    add("being", "ing");
+    continue;
+  }
   add(thirdPerson(b), "s");
   add(ingForm(b), "ing");
   pastForms(b).forEach((w) => add(w, "past"));

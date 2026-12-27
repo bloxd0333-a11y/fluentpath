@@ -274,7 +274,7 @@ export const b2u12: UnitContent = {
           options: [
             { text: "Built", why: "정답. 다리는 지어진 것(수동)." },
             { text: "Building", why: "다리가 짓는 것이 아닙니다." },
-            { text: "Having building", why: "형태가 틀렸습니다." },
+            { text: "Having building", why: "Having 뒤에는 과거분사가 와야 하고, 다리는 지어지는 대상이므로 수동의 Built가 맞습니다." },
           ],
           answer: 0,
           feedback: fb("수동 → 과거분사.", "Built in 1890, the bridge is still in use.", "= The bridge, which was built in 1890, …", "Written in 1960, the book …", "1960년에 쓰인 그 책은 …"),
@@ -325,8 +325,8 @@ export const b2u12: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: JEJU, question: "How was Jeju created?",
           options: [
             { text: "By volcanic eruptions", why: "정답." },
-            { text: "By glaciers", why: "본문에 없습니다." },
-            { text: "By people building land in the sea", why: "본문에 없습니다." },
+            { text: "By glaciers", why: "빙하는 나오지 않습니다. created by 뒤의 volcanic eruptions가 답입니다." },
+            { text: "By people building land in the sea", why: "사람이 만든 땅이라는 말은 없습니다. created by 뒤의 volcanic eruptions가 답입니다." },
           ],
           answer: 0,
           feedback: fb("첫 문장의 주요 정보.", "Jeju is an island created by volcanic eruptions.", "created by = ~에 의해 만들어진.", "a lake created by a dam", "댐으로 만들어진 호수"),
@@ -355,8 +355,8 @@ export const b2u12: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: JEJU, question: "Who are the haenyeo?",
           options: [
             { text: "Women who dive without oxygen tanks to collect seafood", why: "정답." },
-            { text: "Guides who lead tourists up Hallasan", why: "본문에 없습니다." },
-            { text: "Fishermen who use large boats", why: "본문에 없습니다." },
+            { text: "Guides who lead tourists up Hallasan", why: "한라산 안내원이 아닙니다. 쉼표 뒤의 women who dive into the cold sea가 해녀의 설명입니다." },
+            { text: "Fishermen who use large boats", why: "배를 타고 고기를 잡지 않습니다. 산소통 없이 잠수해 조개와 해초를 캡니다." },
           ],
           answer: 0,
           feedback: fb("관계대명사절로 정의.", "women who dive into the cold sea without oxygen tanks", "without + 명사.", "She dives without equipment.", "그녀는 장비 없이 잠수한다."),
@@ -366,7 +366,7 @@ export const b2u12: UnitContent = {
           options: [
             { text: "Most are over sixty and fewer young women are joining.", why: "정답." },
             { text: "UNESCO stopped recognising them.", why: "2016년에 인정받았습니다." },
-            { text: "The sea is too warm for diving.", why: "본문에 없습니다." },
+            { text: "The sea is too warm for diving.", why: "바다는 오히려 차갑다(cold sea)고 했습니다. Today, however 뒤에 나이와 후계자 문제가 나옵니다." },
           ],
           answer: 0,
           feedback: fb("however 뒤의 정보.", "most haenyeo are over sixty, and fewer young women are choosing this difficult job", "fewer + 복수 명사.", "Fewer people smoke now.", "요즘 흡연자가 줄었다."),
@@ -432,8 +432,8 @@ export const b2u12: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:present-participle-clauses"], prompt: "Which sentence is the most vivid?",
           options: [
             { text: "Waves crashed against the rocks, throwing white spray into the air.", why: "정답. 구체적 동사 + 분사구문." },
-            { text: "The sea was nice.", why: "너무 일반적입니다." },
-            { text: "There was a sea and there were rocks.", why: "나열일 뿐입니다." },
+            { text: "The sea was nice.", why: "nice로는 모습이 그려지지 않습니다. 생생하려면 crashed 같은 구체적인 동사가 필요합니다." },
+            { text: "There was a sea and there were rocks.", why: "있다는 사실만 나열했습니다. 움직임을 보여 주는 동사와 분사구를 쓰면 생생해집니다." },
           ],
           answer: 0,
           feedback: fb("구체적 동사 + 결과 분사구문.", "Waves crashed against the rocks, throwing white spray into the air.", "nice, good 대신 구체적으로.", "Leaves fell, covering the path.", "낙엽이 떨어져 길을 덮었다."),
@@ -484,7 +484,7 @@ export const b2u12: UnitContent = {
           id: `${U}-l10-e3`, type: "mcq", tags: ["grammar:dangling-participles"], prompt: "'Driving to work, a deer ran across the road.' What's the problem?",
           options: [
             { text: "It says the deer was driving.", why: "정답. 현수 분사." },
-            { text: "The tense is wrong.", why: "시제는 문제없습니다." },
+            { text: "The tense is wrong.", why: "시제는 과거로 맞습니다. 문제는 Driving의 주어가 a deer로 읽힌다는 점입니다." },
             { text: "'Driving' should be 'Drove'.", why: "분사구문 형태는 맞습니다." },
           ],
           answer: 0,
@@ -521,8 +521,8 @@ export const b2u12: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:present-participle-clauses"], prompt: "___ the door, she heard a strange noise.",
           options: [
             { text: "Opening", why: "정답. 그녀가 여는 능동." },
-            { text: "Opened", why: "수동이 아닙니다." },
-            { text: "To have opened", why: "형태가 맞지 않습니다." },
+            { text: "Opened", why: "Opened로 시작하면 그녀가 '열린' 것이 됩니다. 여는 쪽이므로 -ing를 씁니다." },
+            { text: "To have opened", why: "To have opened는 이 자리에서 '~하면서'라는 뜻을 만들지 못합니다. Opening을 씁니다." },
           ],
           answer: 0,
           feedback: fb("능동 동시 동작 → -ing.", "Opening the door, she heard a strange noise.", "주어 일치.", "Turning round, he saw her.", "돌아서자 그는 그녀를 보았다."),
@@ -547,7 +547,7 @@ export const b2u12: UnitContent = {
           options: [
             { text: "bustling / tranquil", why: "정답. 대조." },
             { text: "tranquil / bustling", why: "but의 대조가 반대가 됩니다." },
-            { text: "vivid / rugged", why: "뜻이 맞지 않습니다." },
+            { text: "vivid / rugged", why: "vivid는 '생생한', rugged는 '바위투성이의'입니다. 붐빔과 고요함의 대조는 bustling과 tranquil입니다." },
           ],
           answer: 0,
           feedback: fb("but = 대조.", "The city centre was bustling, but the park was tranquil.", "반의 관계.", "busy ↔ quiet", "분주한 ↔ 조용한"),
@@ -568,7 +568,7 @@ export const b2u12: UnitContent = {
           options: [
             { text: "Hallasan, Seongsan Ilchulbong and lava tubes were added to UNESCO's World Heritage List.", why: "정답." },
             { text: "The haenyeo tradition was recognised by UNESCO.", why: "그것은 2016년입니다." },
-            { text: "The Olle trails were closed.", why: "본문에 없습니다." },
+            { text: "The Olle trails were closed.", why: "올레길이 닫혔다는 말은 없습니다. In 2007로 시작하는 문장에 UNESCO 등재가 나옵니다." },
           ],
           answer: 0,
           feedback: fb("연도와 사건을 정확히 연결.", "In 2007, the peak, Hallasan and a system of lava tubes were added to UNESCO's World Heritage List.", "be added to = ~에 추가되다.", "It was added to the list.", "그것은 목록에 추가되었다."),

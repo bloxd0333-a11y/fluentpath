@@ -18,7 +18,7 @@ export const c1u6: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:compelling"], prompt: "'There is compelling evidence that smoking causes cancer.' 'Compelling' means ___.",
           options: [
             { text: "so strong that it is very convincing", why: "정답." },
-            { text: "weak and uncertain", why: "반대 의미입니다." },
+            { text: "weak and uncertain", why: "compel은 '억지로 하게 하다'입니다. 믿지 않을 수 없을 만큼 강하다는 뜻이라 약하다는 말과 반대입니다." },
             { text: "forced by law", why: "compel(강요하다)에서 왔지만 compelling evidence는 '설득력 있는 증거'입니다." },
           ],
           answer: 0,
@@ -33,7 +33,7 @@ export const c1u6: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:vital"], prompt: "Clean water is ___ for good health.",
           options: [
             { text: "vital", why: "정답. vital for/to = 꼭 필요한." },
-            { text: "vitality", why: "명사 '활력'입니다." },
+            { text: "vitality", why: "vitality는 '활력'이라는 명사입니다. is ___ for 자리에는 형용사 vital(꼭 필요한)이 옵니다." },
             { text: "vitally", why: "부사입니다. be 뒤에는 형용사가 필요합니다." },
           ],
           answer: 0,
@@ -71,8 +71,8 @@ export const c1u6: UnitContent = {
           id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:rhetorical-devices"], prompt: "'Ask not what your country can do for you – ask what you can do for your country.' (John F. Kennedy, 1961) This is an example of ___.",
           options: [
             { text: "antithesis: two opposite ideas in parallel structure", why: "정답. 같은 구조 안에서 you와 your country의 위치를 뒤바꿔 대조합니다." },
-            { text: "a rhetorical question", why: "의문문이 아닙니다." },
-            { text: "a passive structure", why: "수동태가 아닙니다." },
+            { text: "a rhetorical question", why: "물음표가 없고 Ask로 시작하는 명령문입니다. 순서를 뒤집은 두 생각을 나란히 놓은 대조법입니다." },
+            { text: "a passive structure", why: "be + 과거분사가 없으니 수동태가 아닙니다. 두 생각을 나란히 대비한 대조법(antithesis)입니다." },
           ],
           answer: 0,
           feedback: fb("antithesis = 대조되는 두 생각을 병렬 구조로.", "Ask not what your country can do for you – ask what you can do for your country.", "단어 순서를 뒤집는 형태는 chiasmus라고도 합니다.", "not because it is easy, but because it is hard", "쉬워서가 아니라 어려워서"),
@@ -96,7 +96,7 @@ export const c1u6: UnitContent = {
           id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:rhetorical-devices"], prompt: "Which sentence uses anaphora (repeating words at the start of clauses)?",
           options: [
             { text: "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields.", why: "정답. 처칠의 1940년 연설로, We shall fight를 반복합니다." },
-            { text: "We fought bravely and won the battle.", why: "반복이 없습니다." },
+            { text: "We fought bravely and won the battle.", why: "앞부분이 되풀이되지 않습니다. 첫머리 반복은 we shall fight … we shall fight …처럼 씁니다." },
             { text: "The battle, which was long, was won.", why: "관계절일 뿐 반복이 아닙니다." },
           ],
           answer: 0,
@@ -233,8 +233,8 @@ export const c1u6: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:target-audience"], prompt: "A toy advert shown during children's cartoons has children and parents as its ___.",
           options: [
             { text: "target audience", why: "정답." },
-            { text: "target practice", why: "사격 연습입니다." },
-            { text: "audience target", why: "어순이 틀렸습니다." },
+            { text: "target practice", why: "target practice는 '사격 연습'입니다. 광고가 노리는 사람들은 target audience입니다." },
+            { text: "audience target", why: "꾸미는 말 target이 앞에 와야 합니다: target audience." },
           ],
           answer: 0,
           feedback: fb("target audience = 대상 고객층.", "Its target audience is children and parents.", "target market도 비슷.", "reach a wider audience", "더 넓은 층에 다가가다"),
@@ -272,7 +272,7 @@ export const c1u6: UnitContent = {
           options: [
             { text: "Our product is faster, cheaper and more reliable.", why: "정답. 세 개의 비교급으로 형태가 같습니다." },
             { text: "Our product is faster, cheaper and it is reliability.", why: "형태가 섞여 병렬 구조가 깨졌습니다." },
-            { text: "Our product is faster and cheaper.", why: "두 항목뿐입니다." },
+            { text: "Our product is faster and cheaper.", why: "두 가지만 나열했습니다. 셋의 법칙은 faster, cheaper and more reliable처럼 세 가지를 묶습니다." },
           ],
           answer: 0,
           feedback: fb("세 항목 + 같은 형태.", "faster, cheaper and more reliable", "비교급 + 비교급 + 비교급.", "safer, cleaner and greener", "더 안전하고, 깨끗하고, 푸른"),
@@ -333,8 +333,8 @@ export const c1u6: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: ARTICLE, question: "What inspired the slogan, according to Dan Wieden?",
           options: [
             { text: "The last words of a man executed in 1977", why: "정답. Gary Gilmore의 'Let's do it.'" },
-            { text: "A famous athlete's motto", why: "본문에 없습니다." },
-            { text: "A line from a film", why: "본문에 없습니다." },
+            { text: "A famous athlete's motto", why: "유명 선수는 첫 광고에 나오지 않았다는 말에서만 나옵니다. inspired by 뒤의 the last words가 답입니다." },
+            { text: "A line from a film", why: "영화는 나오지 않습니다. inspired by 뒤의 the last words of Gary Gilmore가 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "inspired by the last words of Gary Gilmore … who reportedly said 'Let's do it.'", "reportedly = 전해지는 바에 따르면.", "be inspired by", "~에서 영감을 받다"),
@@ -343,7 +343,7 @@ export const c1u6: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:target-audience"], passage: ARTICLE, question: "Why did the first TV advert show an 80-year-old runner?",
           options: [
             { text: "To show that sport was for everyone, not only professionals", why: "정답. 대상 고객층을 넓히는 메시지." },
-            { text: "Because no famous athletes were available", why: "본문에 없는 추측입니다." },
+            { text: "Because no famous athletes were available", why: "선수를 못 구했다는 말은 없습니다. The message was clear 뒤에 이유가 나옵니다." },
             { text: "To advertise products for elderly people only", why: "고객층을 좁히는 것이 아니었습니다." },
           ],
           answer: 0,
@@ -498,8 +498,8 @@ export const c1u6: UnitContent = {
           id: `${U}-l10-e5`, type: "mcq", tags: ["grammar:ethos-pathos-logos"], prompt: "Which sentence is the clearest example of pathos?",
           options: [
             { text: "Every night, thousands of families go to bed cold and afraid.", why: "정답. 감정을 불러일으키는 구체적 장면." },
-            { text: "Heating costs rose by 12% last year.", why: "수치 = logos." },
-            { text: "I have worked in housing policy for fifteen years.", why: "경력 = ethos." },
+            { text: "Heating costs rose by 12% last year.", why: "12%라는 수치로 논리에 호소하는 logos입니다. pathos는 추위와 두려움처럼 감정을 건드립니다." },
+            { text: "I have worked in housing policy for fifteen years.", why: "15년 경력으로 신뢰를 얻는 ethos입니다. pathos는 추위와 두려움처럼 감정을 건드립니다." },
           ],
           answer: 0,
           feedback: fb("pathos = 감정적 형용사 + 생생한 장면.", "Every night, thousands of families go to bed cold and afraid.", "cold and afraid = 감정어.", "heartbreaking", "가슴 아픈"),
@@ -545,7 +545,7 @@ export const c1u6: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["grammar:rhetorical-devices"], prompt: "'It is not the critic who counts …' (Theodore Roosevelt, 1910) The structure 'It is not X who …, but Y' creates ___.",
           options: [
             { text: "a contrast that highlights Y", why: "정답. 대조로 Y를 강조합니다." },
-            { text: "a polite question", why: "의문문이 아닙니다." },
+            { text: "a polite question", why: "물음표도 의문문 어순도 없습니다. not X but Y는 X를 밀어내고 Y를 돋보이게 합니다." },
             { text: "a reported statement", why: "간접 화법이 아닙니다." },
           ],
           answer: 0,
@@ -560,8 +560,8 @@ export const c1u6: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading", "vocab:slogan"], passage: ARTICLE, question: "Which feature of the slogan does the writer NOT mention?",
           options: [
             { text: "It rhymes.", why: "정답. 운율(rhyme)은 언급하지 않았습니다." },
-            { text: "It is short and rhythmic.", why: "언급했습니다." },
-            { text: "It is an imperative.", why: "언급했습니다." },
+            { text: "It is short and rhythmic.", why: "First 뒤에 short, rhythmic이라고 나옵니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
+            { text: "It is an imperative.", why: "Second 뒤에 it is an imperative라고 나옵니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
           ],
           answer: 0,
           feedback: fb("NOT 문제: 본문과 대조.", "it is short, rhythmic and easy to remember … it is an imperative … it says nothing about shoes", "rhythmic ≠ rhyming.", "a catchy rhyme", "귀에 쏙 들어오는 운율"),

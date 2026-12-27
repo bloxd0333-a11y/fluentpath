@@ -240,7 +240,7 @@ export const b1Unit10: Lesson[] = [
         options: [
           { text: "[데브트]", why: "b는 소리 나지 않습니다." },
           { text: "[데트] /det/", why: "정답. b는 묵음." },
-          { text: "[디브트]", why: "모음도 /e/입니다." },
+          { text: "[디브트]", why: "b는 소리 나지 않고 모음도 /e/ 하나입니다. '디브'가 아니라 /det/으로 읽습니다." },
         ],
         answer: 1,
         feedback: fb("debt /det/, b 묵음.", "in DET", "doubt도 b 묵음.", "He's in debt.", "그는 빚이 있다."),
@@ -271,7 +271,7 @@ export const b1Unit10: Lesson[] = [
       {
         id: `${U}-l6-e2`, type: "mcq", tags: ["grammar:if-i-were-you"], prompt: "Your friend wants to lend money to someone who never pays back. You say:",
         options: [
-          { text: "If I were you, I'll lend it.", why: "결과절은 would." },
+          { text: "If I were you, I'll lend it.", why: "If I were you 뒤에는 will이 아니라 would를 씁니다. 게다가 빌려주라는 조언이라 상황에도 맞지 않습니다." },
           { text: "If I were you, I wouldn't lend it.", why: "정답. 부드러운 부정 조언." },
           { text: "If I am you, I don't lend it.", why: "2차 조건문 형태가 아닙니다." },
         ],
@@ -323,8 +323,8 @@ export const b1Unit10: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: LOTTERY, question: "Which is NOT mentioned as a problem for some winners?",
         options: [
-          { text: "Losing old friends", why: "본문에 언급됩니다." },
-          { text: "Arguing with family about money", why: "본문에 언급됩니다." },
+          { text: "Losing old friends", why: "They lose old friends로 본문에 나온 문제입니다. NOT mentioned는 나오지 않은 것을 고르라는 뜻입니다." },
+          { text: "Arguing with family about money", why: "argue with family members about money로 본문에 나온 문제입니다. 나오지 않은 것을 골라야 합니다." },
           { text: "Getting sick", why: "정답. 본문에 없습니다." },
         ],
         answer: 2,
@@ -333,7 +333,7 @@ export const b1Unit10: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:luxury"], passage: LOTTERY, question: "What did the British man spend his money on?",
         options: [
-          { text: "A hospital", why: "본문에 없습니다." },
+          { text: "A hospital", why: "병원은 캐나다 간호사 이야기에 나옵니다. 영국 남자는 고급 차와 파티에 돈을 썼습니다." },
           { text: "Luxury cars and expensive parties", why: "정답." },
           { text: "Investments", why: "그는 투자했어야 했다고 후회합니다." },
         ],
@@ -355,7 +355,7 @@ export const b1Unit10: Lesson[] = [
         options: [
           { text: "She quit her job and travelled.", why: "그녀는 계속 일했습니다." },
           { text: "She kept working and donated half the money.", why: "정답." },
-          { text: "She bought a hospital.", why: "본문에 없습니다." },
+          { text: "She bought a hospital.", why: "병원을 산 것이 아니라 병원에서 계속 일했고, 상금의 절반을 기부했습니다." },
         ],
         answer: 1,
         feedback: fb("donate + 돈 + to charity.", "donated half of her prize to charity", "keep -ing = 계속 ~하다.", "He kept working after he retired.", "그는 은퇴 후에도 계속 일했다."),
@@ -533,7 +533,7 @@ export const b1Unit10: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:budget"], prompt: "'We're travelling on a budget' means …",
         options: [
-          { text: "We're spending a lot of money.", why: "반대입니다." },
+          { text: "We're spending a lot of money.", why: "on a budget은 '정해진 적은 돈으로'입니다. 돈을 많이 쓴다는 말과 반대입니다." },
           { text: "We're trying to spend little money.", why: "정답." },
           { text: "We're travelling for work.", why: "출장이라는 뜻이 아닙니다." },
         ],
@@ -555,7 +555,7 @@ export const b1Unit10: Lesson[] = [
         options: [
           { text: "Winning makes everyone happy.", why: "기사 내용과 다릅니다." },
           { text: "If you were happy before, you'd probably be happy after.", why: "정답." },
-          { text: "You should never play the lottery.", why: "본문에 없습니다." },
+          { text: "You should never play the lottery.", why: "복권을 사지 말라는 말은 없습니다. Experts say 뒤에 전에 행복했다면 그 뒤에도 그럴 것이라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("2차 조건문으로 결론.", "if you were happy before, you would probably be happy after", "probably = 아마.", "If you were kind, people would like you.", "네가 친절하다면 사람들이 좋아할 거야."),

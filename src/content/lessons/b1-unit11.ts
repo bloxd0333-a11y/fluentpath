@@ -42,8 +42,8 @@ export const b1Unit11: Lesson[] = [
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:task"], prompt: "Which word is closest in meaning to 'task'?",
         options: [
           { text: "job", why: "정답. 해야 할 일." },
-          { text: "rest", why: "반대 의미에 가깝습니다." },
-          { text: "gift", why: "관계없습니다." },
+          { text: "rest", why: "rest는 '휴식'입니다. task는 해야 할 일이므로 job과 가깝습니다." },
+          { text: "gift", why: "gift는 '선물'로 관계가 없습니다. task는 해야 할 일입니다." },
         ],
         answer: 0,
         feedback: fb("task = job, piece of work.", "a difficult task", "daily tasks = 일과.", "I've completed all my tasks.", "할 일을 다 끝냈다."),
@@ -119,7 +119,7 @@ export const b1Unit11: Lesson[] = [
         options: [
           { text: "[아이 해브 비인]", why: "축약과 약형을 쓰지 않은 발음입니다." },
           { text: "[아이빈]", why: "정답. 've와 been이 약하게 붙습니다." },
-          { text: "[아이 빈즈]", why: "s 소리는 없습니다." },
+          { text: "[아이 빈즈]", why: "been 끝에는 s 소리가 없습니다. I've의 v가 약해지고 been이 짧아져 이어집니다." },
         ],
         answer: 1,
         feedback: fb("I've been → /aɪv bɪn/ → [아이빈].", "i've-bin WAITing", "have는 거의 들리지 않습니다.", "I've been busy.", "바빴어."),
@@ -127,9 +127,9 @@ export const b1Unit11: Lesson[] = [
       {
         id: `${U}-l3-e2`, type: "mcq", tags: ["pron:been-weak"], prompt: "Which word has a LONG vowel /iː/?",
         options: [
-          { text: "been (weak form)", why: "약형은 짧은 /ɪ/." },
+          { text: "been (weak form)", why: "약하게 읽는 been은 짧은 /bɪn/입니다. 긴 /iː/는 bean입니다." },
           { text: "bean (콩)", why: "정답. /biːn/." },
-          { text: "bin (쓰레기통)", why: "짧은 /ɪ/." },
+          { text: "bin (쓰레기통)", why: "bin은 짧은 /ɪ/입니다. ea로 쓴 bean이 긴 /iː/입니다." },
         ],
         answer: 1,
         feedback: fb("bean /iː/ vs been(약형) /ɪ/.", "BEAN vs bin", "모음 길이 구별.", "I've been eating beans.", "콩을 먹고 있었어."),
@@ -215,7 +215,7 @@ export const b1Unit11: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:exhausted"], prompt: "After the 10 km run, I was completely ___.",
         options: [
           { text: "exhausted", why: "정답. 기진맥진한." },
-          { text: "energetic", why: "반대 의미입니다." },
+          { text: "energetic", why: "energetic은 '기운 넘치는'입니다. 10km를 달린 뒤에는 exhausted(지친)가 맞습니다." },
           { text: "exhausting", why: "exhausting은 '지치게 하는'(일, 상황)." },
         ],
         answer: 0,
@@ -239,9 +239,9 @@ export const b1Unit11: Lesson[] = [
       {
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:worn-out"], prompt: "'These trainers are worn out.' What does it mean?",
         options: [
-          { text: "They're new.", why: "반대입니다." },
+          { text: "They're new.", why: "worn out은 오래 써서 닳은 상태입니다. 새것이라는 말과 반대입니다." },
           { text: "They're old and damaged from use.", why: "정답." },
-          { text: "They're too small.", why: "크기와 관계없습니다." },
+          { text: "They're too small.", why: "크기를 말하는 표현이 아닙니다. wear(신다)에서 온 말로 '신어서 다 닳은'이라는 뜻입니다." },
         ],
         answer: 1,
         feedback: fb("물건에 쓰면 '닳은'.", "worn-out trainers", "사람에게 쓰면 '지친'.", "I'm worn out.", "난 지쳤어."),
@@ -345,7 +345,7 @@ export const b1Unit11: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:pp-continuous"], passage: BLOG, question: "What problem has the writer had since last week?",
         options: [
           { text: "Her back has been hurting.", why: "정답: 'My back has been hurting since last week.'" },
-          { text: "She has lost her phone.", why: "본문에 없습니다." },
+          { text: "She has lost her phone.", why: "휴대폰을 잃어버렸다는 말은 없습니다. since last week가 붙은 문장의 주어는 My back입니다." },
           { text: "She can't sleep.", why: "오히려 9시에 잠든다고 했습니다." },
         ],
         answer: 0,
@@ -366,7 +366,7 @@ export const b1Unit11: Lesson[] = [
         options: [
           { text: "Going home early", why: "엄마가 언제 오냐고 묻지만 본인은 다릅니다." },
           { text: "Staying for another three months", why: "정답: 'I've been thinking about staying for another three months.'" },
-          { text: "Moving to Bangkok", why: "본문에 없습니다." },
+          { text: "Moving to Bangkok", why: "방콕은 나오지 않습니다. thinking about 뒤의 staying for another three months가 답입니다." },
         ],
         answer: 1,
         feedback: fb("think about + -ing.", "I've been thinking about staying", "계속 고민 중.", "I've been thinking about quitting.", "그만둘까 계속 생각 중이야."),
@@ -431,7 +431,7 @@ export const b1Unit11: Lesson[] = [
         options: [
           { text: "Dear Sir, I am writing to inform you …", why: "친구에게는 너무 격식 있습니다." },
           { text: "Hi Jisu! Sorry I haven't been in touch for so long.", why: "정답. 친근한 인사 + 연락 못 한 사과." },
-          { text: "Jisu. Answer me.", why: "무례하게 들립니다." },
+          { text: "Jisu. Answer me.", why: "이름만 부르고 명령하는 말이라 무례하게 들립니다. 오랜만이면 인사와 사과로 시작하세요." },
         ],
         answer: 1,
         feedback: fb("근황 이메일 = 인사 + 연락 못 한 사과.", "Sorry I haven't been in touch for so long.", "be in touch = 연락하다.", "It's been ages since we talked!", "얘기한 지 정말 오래됐다!"),
@@ -467,7 +467,7 @@ export const b1Unit11: Lesson[] = [
       {
         id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:how-long-questions"], prompt: "You still live in Daegu. Your friend asks: '___ in Daegu?'",
         options: [
-          { text: "How long did you live", why: "끝난 일이 아닙니다." },
+          { text: "How long did you live", why: "did you live는 이제 그곳에 살지 않는다는 뜻이 됩니다. 지금도 살고 있으면 현재완료진행을 씁니다." },
           { text: "How long have you been living", why: "정답. 지금도 계속." },
           { text: "How long are you living", why: "현재진행형으로 기간을 묻지 않습니다." },
         ],
@@ -561,7 +561,7 @@ export const b1Unit11: Lesson[] = [
         options: [
           { text: "About 30 kilos", why: "30은 태국어 단어 수입니다." },
           { text: "About 150 kilos", why: "정답." },
-          { text: "About 8 kilos", why: "8은 나라 수입니다." },
+          { text: "About 8 kilos", why: "8은 친구들의 나라 수(eight different countries)입니다. 먹는 양은 about 150 kilos입니다." },
         ],
         answer: 1,
         feedback: fb("숫자 정보를 정확히 연결.", "each elephant eats about 150 kilos a day", "a day = 하루에.", "I drink two litres of water a day.", "하루에 물 2리터를 마신다."),

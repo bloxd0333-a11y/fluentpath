@@ -134,8 +134,8 @@ export const b2u13: UnitContent = {
           id: `${U}-l3-e2`, type: "mcq", tags: ["pron:reporting-verb-stress"], prompt: "Which word has stress on the FIRST syllable?",
           options: [
             { text: "promise", why: "정답. PROmise." },
-            { text: "persuade", why: "perSUADE." },
-            { text: "suggest", why: "sugGEST." },
+            { text: "persuade", why: "persuade는 둘째 음절을 강하게 읽습니다(perSUADE). 첫 음절 강세는 PROmise입니다." },
+            { text: "suggest", why: "suggest는 둘째 음절을 강하게 읽습니다(sugGEST). 첫 음절 강세는 PROmise입니다." },
           ],
           answer: 0,
           feedback: fb("PROmise /ˈprɒmɪs/.", "PROmise, but perSUADE, sugGEST", "예외를 따로 외우기.", "I PROmise.", "약속할게."),
@@ -293,7 +293,7 @@ export const b2u13: UnitContent = {
           options: [
             { text: "offered to carry", why: "정답. offer to do." },
             { text: "offered carrying", why: "offer 뒤에는 to부정사." },
-            { text: "offered me carrying", why: "형태가 틀렸습니다." },
+            { text: "offered me carrying", why: "offer 뒤에는 사람 + -ing가 아니라 to부정사가 옵니다: offered to carry." },
           ],
           answer: 0,
           feedback: fb("offer to do (사람 목적어 없이).", "He offered to carry my bags.", "agree / refuse / promise도 to.", "She refused to answer.", "그녀는 대답을 거부했다."),
@@ -330,7 +330,7 @@ export const b2u13: UnitContent = {
           options: [
             { text: "Coffee spilled into her lap while she was in a parked car.", why: "정답." },
             { text: "She was driving and crashed her car.", why: "차는 주차되어 있었고 그녀는 조수석에 있었습니다." },
-            { text: "A McDonald's worker threw coffee at her.", why: "본문에 없습니다." },
+            { text: "A McDonald's worker threw coffee at her.", why: "직원이 던진 것이 아닙니다. 무릎 사이에 둔 컵을 열다가 쏟았습니다." },
           ],
           answer: 0,
           feedback: fb("첫 문단의 사실.", "Sitting in the passenger seat of a parked car, … the coffee spilled into her lap.", "분사구문 = 배경.", "Sitting at my desk, I …", "책상에 앉아 나는 …"),
@@ -340,7 +340,7 @@ export const b2u13: UnitContent = {
           options: [
             { text: "$800", why: "정답." },
             { text: "$160,000", why: "배심원 판결 금액입니다." },
-            { text: "Free coffee", why: "본문에 없습니다." },
+            { text: "Free coffee", why: "공짜 커피는 나오지 않습니다. the company offered only $800이라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("숫자와 사건 연결.", "the company offered only $800", "only = 겨우.", "They offered only $10.", "그들은 겨우 10달러를 제안했다."),
@@ -349,8 +349,8 @@ export const b2u13: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:reporting-verb-gerund-that"], passage: COFFEE, question: "'A McDonald's manager admitted that the company knew about the risk.' What does 'admitted' show?",
           options: [
             { text: "He accepted that something negative was true.", why: "정답. admit = 불리한 사실을 인정." },
-            { text: "He strongly denied it.", why: "deny의 뜻입니다." },
-            { text: "He was guessing.", why: "추측이 아닙니다." },
+            { text: "He strongly denied it.", why: "강하게 부인하는 것은 denied입니다. admitted는 불리한 사실을 인정하는 말입니다." },
+            { text: "He was guessing.", why: "추측이라면 guessed나 supposed를 씁니다. admitted는 알고 있던 사실을 인정하는 말입니다." },
           ],
           answer: 0,
           feedback: fb("admit = 인정하다.", "A manager admitted that the company knew about the risk.", "deny ↔ admit.", "He admitted his mistake.", "그는 실수를 인정했다."),
@@ -549,8 +549,8 @@ export const b2u13: UnitContent = {
           id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:settlement", "vocab:lawsuit"], prompt: "Instead of going to court, the company paid her and she dropped the ___. They reached a ___.",
           options: [
             { text: "lawsuit / settlement", why: "정답." },
-            { text: "settlement / lawsuit", why: "순서가 바뀌었습니다." },
-            { text: "mediator / breach", why: "뜻이 맞지 않습니다." },
+            { text: "settlement / lawsuit", why: "취하하는(drop) 것은 lawsuit(소송), 도달하는(reach) 것은 settlement(합의)입니다. 순서가 바뀌었습니다." },
+            { text: "mediator / breach", why: "mediator는 '중재자', breach는 '위반'입니다. drop과 reach의 짝이 되지 않습니다." },
           ],
           answer: 0,
           feedback: fb("lawsuit = 소송, settlement = 합의.", "She dropped the lawsuit. They reached a settlement.", "drop a lawsuit = 소송을 취하하다.", "They settled.", "그들은 합의했다."),
@@ -569,8 +569,8 @@ export const b2u13: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: COFFEE, question: "What did Liebeck's lawyers reveal during the trial?",
           options: [
             { text: "McDonald's had received over 700 complaints about burns.", why: "정답." },
-            { text: "Liebeck had been driving too fast.", why: "본문에 없습니다." },
-            { text: "The coffee was colder than coffee made at home.", why: "반대로 훨씬 뜨거웠습니다." },
+            { text: "Liebeck had been driving too fast.", why: "차는 주차되어 있었고 조수석에 앉아 있었습니다. They also revealed 뒤의 700건의 불만이 답입니다." },
+            { text: "The coffee was colder than coffee made at home.", why: "집에서 만든 커피보다 훨씬 뜨거웠다(much hotter)고 했으므로 반대입니다." },
           ],
           answer: 0,
           feedback: fb("revealed that + 사실.", "They also revealed that the company had received more than 700 complaints", "had received = 과거완료.", "It revealed that …", "그것은 …을 드러냈다."),

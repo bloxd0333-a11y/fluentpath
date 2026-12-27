@@ -19,7 +19,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "premise", why: "정답. 논증의 전제." },
             { text: "premises", why: "premises는 주로 '건물, 구내'를 뜻합니다." },
-            { text: "promise", why: "약속입니다." },
+            { text: "promise", why: "promise는 '약속'입니다. 주장이 바탕으로 삼는 '전제'는 철자가 비슷한 premise입니다." },
           ],
           answer: 0,
           feedback: fb("premise = 전제.", "The argument rests on the premise that …", "rest on / be based on the premise.", "a false premise", "잘못된 전제"),
@@ -34,7 +34,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "doesn't provide evidence to support them", why: "정답." },
             { text: "doesn't make any claims", why: "주장은 했지만 근거가 없습니다." },
-            { text: "changes her claims", why: "뜻이 다릅니다." },
+            { text: "changes her claims", why: "주장을 바꾼다는 뜻이 아닙니다. substantiate는 '실체(substance)를 주다', 곧 근거로 뒷받침한다는 말입니다." },
           ],
           answer: 0,
           feedback: fb("substantiate = 입증하다.", "The writer fails to substantiate her claims.", "unsubstantiated claims = 근거 없는 주장.", "unsubstantiated rumours", "근거 없는 소문"),
@@ -71,7 +71,7 @@ export const c1u10: UnitContent = {
           id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:evaluative-language"], prompt: "'The so-called experts were wrong again.' What does 'so-called' show?",
           options: [
             { text: "The writer doubts that they really are experts.", why: "정답. 거리 두기·비꼼." },
-            { text: "The writer respects the experts.", why: "반대 태도입니다." },
+            { text: "The writer respects the experts.", why: "so-called는 '이른바'라며 의심하는 말입니다. 뒤의 wrong again도 존중과 반대입니다." },
             { text: "The experts are called 'so'.", why: "글자 그대로의 해석입니다." },
           ],
           answer: 0,
@@ -145,7 +145,7 @@ export const c1u10: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:sarcasm-tone"], prompt: "Why should learners be careful when using sarcasm in English?",
           options: [
             { text: "Without the right tone and shared context, it can sound rude or be taken literally.", why: "정답." },
-            { text: "Sarcasm is grammatically incorrect.", why: "문법과 무관합니다." },
+            { text: "Sarcasm is grammatically incorrect.", why: "반어는 문법과 관계가 없습니다. 말투와 상황이 전달되지 않으면 진심이나 무례로 들리는 것이 문제입니다." },
             { text: "English speakers never use sarcasm.", why: "특히 영국 영어에서 흔합니다." },
           ],
           answer: 0,
@@ -218,8 +218,8 @@ export const c1u10: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:ad-hominem"], prompt: "'We shouldn't listen to his views on climate change: he can't even keep his garden tidy.' This is ___.",
           options: [
             { text: "an ad hominem attack", why: "정답. 주장 대신 사람을 공격." },
-            { text: "a strong argument", why: "주장과 무관합니다." },
-            { text: "a statistic", why: "통계가 아닙니다." },
+            { text: "a strong argument", why: "정원 관리는 기후 변화 의견과 관계가 없습니다. 주장 대신 사람을 공격하면 ad hominem입니다." },
+            { text: "a statistic", why: "수치가 전혀 없습니다. 주장 대신 사람을 공격하면 ad hominem입니다." },
           ],
           answer: 0,
           feedback: fb("ad hominem = 인신공격 오류.", "attacking the person instead of the argument", "라틴어 '사람에게'.", "a personal attack", "인신공격"),
@@ -234,7 +234,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "a straw man", why: "정답. 상대 주장을 왜곡해 공격." },
             { text: "a fair summary", why: "slightly를 completely로 왜곡했습니다." },
-            { text: "anecdotal evidence", why: "일화가 아닙니다." },
+            { text: "anecdotal evidence", why: "자기 경험담을 근거로 든 것이 아닙니다. '조금 줄이자'를 '모두 없애자'로 과장해 공격하는 straw man입니다." },
           ],
           answer: 0,
           feedback: fb("straw man = 허수아비 공격.", "misrepresenting someone's argument to make it easier to attack", "과장된 버전을 반박.", "That's not what I said.", "제가 한 말은 그게 아닙니다."),
@@ -271,7 +271,7 @@ export const c1u10: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:inference-language"], prompt: "Choose the correct verbs: The writer ___ that the policy failed, and readers ___ that she disapproves of it.",
           options: [
             { text: "implies / infer", why: "정답. 필자는 imply(암시), 독자는 infer(추론)." },
-            { text: "infers / imply", why: "주체가 반대입니다." },
+            { text: "infers / imply", why: "둘이 바뀌었습니다. 글쓴이는 넌지시 말하고(imply), 독자는 읽고 추론합니다(infer)." },
             { text: "infers / infer", why: "필자는 imply합니다." },
           ],
           answer: 0,
@@ -296,8 +296,8 @@ export const c1u10: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:inference-language"], prompt: "'Not everyone was thrilled with the new manager.' What can you infer?",
           options: [
             { text: "Some people were unhappy with the new manager.", why: "정답. 완곡한 부정 표현." },
-            { text: "Everyone loved the new manager.", why: "반대입니다." },
-            { text: "Nobody met the new manager.", why: "추론할 수 없습니다." },
+            { text: "Everyone loved the new manager.", why: "Not everyone은 '모두가 ~한 것은 아니다'라서 일부는 좋아하지 않았다는 뜻입니다." },
+            { text: "Nobody met the new manager.", why: "만났는지는 이 문장으로 알 수 없습니다. not everyone was thrilled에서 불만인 사람이 있었음을 짐작합니다." },
           ],
           answer: 0,
           feedback: fb("understatement 해석.", "Not everyone was thrilled … = 일부는 불만.", "영어의 완곡 어법.", "not exactly happy", "그다지 기쁘지 않은"),
@@ -324,7 +324,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "Falling sugar content in UK drinks and lower sales in Mexico", why: "정답." },
             { text: "Personal stories from parents", why: "일화는 쓰지 않았습니다." },
-            { text: "Opinions of celebrities", why: "본문에 없습니다." },
+            { text: "Opinions of celebrities", why: "유명인은 나오지 않습니다. A의 근거는 fell by almost 30 per cent와 멕시코의 lower sales입니다." },
           ],
           answer: 0,
           feedback: fb("근거 파악.", "the average sugar content … fell by almost 30 per cent … Mexico … has also reported lower sales", "two sources of evidence.", "cite evidence", "근거를 인용하다"),
@@ -334,7 +334,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "Less sugar in drinks does not prove people are healthier.", why: "정답. 결과 지표와 목표의 차이." },
             { text: "The figures are invented.", why: "수치 자체를 부정하지 않습니다." },
-            { text: "Mexico has no sugar tax.", why: "본문과 다릅니다." },
+            { text: "Mexico has no sugar tax.", why: "멕시코는 2014년에 세금을 도입했습니다. B의 비판은 does not prove that people are healthier입니다." },
           ],
           answer: 0,
           feedback: fb("증거 평가: 측정한 것 vs 주장하는 것.", "a reduction in sugar in one category of products does not prove that people are healthier", "does not prove = 입증하지 못한다.", "a proxy measure", "대리 지표"),
@@ -343,8 +343,8 @@ export const c1u10: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:sweeping-generalisation"], passage: OPEDS, question: "Which statement in Article A is the biggest generalisation?",
           options: [
             { text: "'when unhealthy products cost more, people buy less of them'", why: "정답. 음료 사례를 모든 제품으로 일반화." },
-            { text: "'the UK introduced its Soft Drinks Industry Levy in April 2018'", why: "사실 진술입니다." },
-            { text: "'Mexico … has also reported lower sales'", why: "구체적 사례입니다." },
+            { text: "'the UK introduced its Soft Drinks Industry Levy in April 2018'", why: "날짜로 확인할 수 있는 사실입니다. 일반화는 모든 제품과 모든 사람에게 넓혀 말하는 문장입니다." },
+            { text: "'Mexico … has also reported lower sales'", why: "한 나라의 구체적인 사례입니다. 일반화는 모든 제품과 모든 사람에게 넓혀 말하는 문장입니다." },
           ],
           answer: 0,
           feedback: fb("일반화 식별.", "The evidence is clear: when unhealthy products cost more, people buy less of them.", "The evidence is clear는 과신의 신호.", "overstate", "과장하다"),
@@ -353,8 +353,8 @@ export const c1u10: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:straw-man"], passage: OPEDS, question: "In Article B, what does the writer reject with 'not, as some claim, \"defending the sugar industry\"'?",
           options: [
             { text: "A straw-man description of opponents of the tax", why: "정답. 상대의 왜곡된 묘사를 반박." },
-            { text: "The sugar industry's profits", why: "핵심이 아닙니다." },
-            { text: "Education programmes", why: "오히려 지지합니다." },
+            { text: "The sugar industry's profits", why: "이익 이야기가 아닙니다. as some claim은 반대파를 '설탕 업계 편'으로 왜곡한 말을 물리칩니다." },
+            { text: "Education programmes", why: "교육은 B가 더 낫다고 지지하는 방법입니다. 물리치는 것은 반대파를 왜곡한 설명입니다." },
           ],
           answer: 0,
           feedback: fb("as some claim + 인용 부호 = 거리 두기.", "Those who oppose further taxes are not, as some claim, 'defending the sugar industry'", "상대의 프레임 거부.", "as some claim", "일부가 주장하듯"),
@@ -363,7 +363,7 @@ export const c1u10: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:slippery-slope"], passage: OPEDS, question: "Which fallacy appears in Article B?",
           options: [
             { text: "A slippery slope: 'If we tax biscuits today, what will be next: bread? Cheese?'", why: "정답." },
-            { text: "An ad hominem attack on Mexican officials", why: "본문에 없습니다." },
+            { text: "An ad hominem attack on Mexican officials", why: "멕시코 공무원을 공격한 부분은 없습니다. 비스킷 다음은 빵, 치즈라며 끝없이 번진다는 논리를 찾으세요." },
             { text: "No fallacy at all", why: "slippery slope가 있습니다." },
           ],
           answer: 0,
@@ -373,8 +373,8 @@ export const c1u10: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "grammar:inference-language"], passage: OPEDS, question: "What can be inferred about B's view of poorer families?",
           options: [
             { text: "B believes food taxes are unfair to them.", why: "정답." },
-            { text: "B thinks they should pay more tax.", why: "반대입니다." },
-            { text: "B does not mention them.", why: "직접 언급합니다." },
+            { text: "B thinks they should pay more tax.", why: "세금이 가난한 가정에 가장 무겁다(fall hardest on)고 비판했으므로 반대입니다." },
+            { text: "B does not mention them.", why: "poorer families를 직접 말합니다. Food taxes also fall hardest on 뒤를 보세요." },
           ],
           answer: 0,
           feedback: fb("추론: fall hardest on = 가장 큰 타격.", "Food taxes also fall hardest on poorer families", "regressive tax = 역진세.", "a regressive tax", "역진세"),
@@ -475,7 +475,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "The evidence is inconclusive because the sample was very small.", why: "정답." },
             { text: "The evidence is robust because only five people took part.", why: "5명은 강력한 근거가 아닙니다." },
-            { text: "The evidence is conclusive, although nobody has tested it.", why: "모순입니다." },
+            { text: "The evidence is conclusive, although nobody has tested it.", why: "conclusive는 '결정적인'입니다. 검증하지 않은 증거가 결정적일 수는 없으니 inconclusive가 맞습니다." },
           ],
           answer: 0,
           feedback: fb("inconclusive = 결정적이지 않은.", "The evidence is inconclusive because the sample was very small.", "robust = 견고한.", "robust evidence", "강력한 증거"),
@@ -526,8 +526,8 @@ export const c1u10: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:undermine"], prompt: "The scandal seriously ___ public trust in the government.",
           options: [
             { text: "undermined", why: "정답. 약화시켰다." },
-            { text: "underlined", why: "강조했다입니다." },
-            { text: "underwent", why: "겪었다입니다." },
+            { text: "underlined", why: "underlined는 '밑줄을 치다, 강조하다'입니다. 신뢰를 서서히 무너뜨리는 것은 undermined입니다." },
+            { text: "underwent", why: "underwent는 '겪다'입니다. 신뢰를 서서히 무너뜨리는 것은 undermined입니다." },
           ],
           answer: 0,
           feedback: fb("undermine trust.", "The scandal seriously undermined public trust.", "under- 동사 구별.", "undermine confidence", "신뢰를 무너뜨리다"),
@@ -562,7 +562,7 @@ export const c1u10: UnitContent = {
           options: [
             { text: "'The evidence is clear'", why: "정답. 강한 확신 표현." },
             { text: "'critics predicted disaster'", why: "비판자의 예측을 보고합니다." },
-            { text: "'has also reported lower sales'", why: "중립적 보고입니다." },
+            { text: "'has also reported lower sales'", why: "has reported는 사실을 전할 뿐입니다. 확신은 The evidence is clear에서 드러납니다." },
           ],
           answer: 0,
           feedback: fb("확신 표현 식별.", "The evidence is clear: …", "비판적 독자는 과신을 경계.", "It is beyond doubt that …", "~은 의심의 여지가 없다."),
@@ -582,8 +582,8 @@ export const c1u10: UnitContent = {
           id: `${U}-ex-e9`, type: "mcq", tags: ["grammar:evaluating-evidence"], prompt: "Which sentence avoids confusing correlation with causation?",
           options: [
             { text: "Countries with more doctors tend to have longer life expectancy, although other factors may explain this.", why: "정답." },
-            { text: "More doctors cause longer life, so we should hire more.", why: "상관을 인과로 단정." },
-            { text: "Longer life causes more doctors.", why: "인과를 반대로 단정." },
+            { text: "More doctors cause longer life, so we should hire more.", why: "함께 나타난다고 원인으로 단정했습니다. tend to와 other factors may explain으로 가능성을 남기세요." },
+            { text: "Longer life causes more doctors.", why: "방향만 뒤집었을 뿐 여전히 원인으로 단정합니다. 다른 요인의 가능성을 남겨야 합니다." },
           ],
           answer: 0,
           feedback: fb("tend to + 다른 요인 언급.", "… although other factors may explain this.", "신중한 해석.", "tend to", "~하는 경향이 있다"),

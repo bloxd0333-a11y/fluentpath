@@ -319,7 +319,7 @@ export const a2Unit8: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: NIGHT, question: "What was the weather like that night?",
         options: [
-          { text: "It was snowing.", why: "본문에 없습니다." },
+          { text: "It was snowing.", why: "눈(snow)이 아니라 비입니다. It was raining heavily가 단서입니다." },
           { text: "It was raining heavily.", why: "정답: 'It was raining heavily.'" },
           { text: "It was hot and sunny.", why: "밤 11시였고 비가 오고 있었습니다." },
         ],
@@ -341,7 +341,7 @@ export const a2Unit8: Lesson[] = [
         options: [
           { text: "While they were walking down the stairs", why: "정답: 'While I was walking down the stairs, I heard a strange noise.'" },
           { text: "While they were sleeping", why: "작가는 사무실에서 일하고 있었습니다." },
-          { text: "When they arrived at the office", why: "본문에 없습니다." },
+          { text: "When they arrived at the office", why: "사무실에서는 이미 일하고 있었습니다. While I was walking down the stairs가 소리를 들은 때입니다." },
         ],
         answer: 0,
         feedback: fb("while 뒤가 배경, 콤마 뒤가 그 도중에 일어난 사건입니다.", "While I was …ing, I heard …", "hear(들리다) 같은 순간 동작은 과거형입니다.", "While I was walking, I heard music.", "걷다가 음악 소리를 들었다."),
@@ -361,7 +361,7 @@ export const a2Unit8: Lesson[] = [
         options: [
           { text: "The writer called the police.", why: "경찰은 나오지 않습니다." },
           { text: "The lights came back on and they had coffee together.", why: "정답: 'the lights came back on, and we drank hot coffee together in the lobby.'" },
-          { text: "The writer stayed in the office all night.", why: "본문에 없습니다." },
+          { text: "The writer stayed in the office all night.", why: "밤새 있었다는 말은 없습니다. 10분 뒤 불이 들어오고 로비에서 커피를 마셨습니다." },
         ],
         answer: 1,
         feedback: fb("이야기의 마지막 사건들은 과거형으로 이어집니다.", "came back on / drank", "come back on = (전기가) 다시 들어오다.", "The power came back on after an hour.", "한 시간 뒤에 전기가 다시 들어왔다."),
@@ -507,7 +507,7 @@ export const a2Unit8: Lesson[] = [
         options: [
           { text: "A police officer", why: "경찰은 나오지 않습니다." },
           { text: "The security guard", why: "정답: 'It was the security guard!'" },
-          { text: "The writer's friend", why: "본문에 없습니다." },
+          { text: "The writer's friend", why: "친구는 나오지 않습니다. 문을 열자 It was the security guard!라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("It was …! 문장이 수수께끼의 답을 알려 줍니다.", "It was the security guard!", "이야기의 반전은 짧은 문장으로 강조하는 경우가 많습니다.", "It was my mom on the phone.", "전화한 사람은 엄마였다."),

@@ -323,9 +323,9 @@ export const a2Unit1: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: POSTCARD, question: "How did the family travel around Jeju?",
         options: [
-          { text: "By bus", why: "본문에 버스 이야기는 없습니다." },
+          { text: "By bus", why: "버스는 나오지 않습니다. we rented a car and drove가 단서입니다." },
           { text: "By rented car", why: "정답: 'we rented a car and drove along the coast.'" },
-          { text: "By bike", why: "본문에 자전거는 나오지 않습니다." },
+          { text: "By bike", why: "자전거는 나오지 않습니다. rented a car를 확인하세요." },
         ],
         answer: 1,
         feedback: fb("rented a car와 drove가 함께 나와 차를 빌려 다녔다는 것을 알 수 있습니다.", "rent → rented / drive → drove", "교통수단은 동사(drove, flew, rode)에서도 단서를 찾을 수 있습니다.", "We rode the bus to the market.", "우리는 시장까지 버스를 탔다."),

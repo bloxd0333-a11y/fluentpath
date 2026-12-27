@@ -38,7 +38,7 @@ export const a2Unit4: Lesson[] = [
         options: [
           { text: "huge – tiny", why: "정답. 엄청 큰 ↔ 아주 작은." },
           { text: "ancient – old", why: "둘 다 '오래된'이라는 비슷한 뜻입니다." },
-          { text: "famous – popular", why: "뜻이 비슷한 말입니다." },
+          { text: "famous – popular", why: "famous와 popular는 '유명한, 인기 있는'으로 비슷한 뜻입니다. 반대말은 huge와 tiny입니다." },
         ],
         answer: 0,
         feedback: fb("huge(엄청 큰)와 tiny(아주 작은)는 크기의 양 끝을 나타내는 반대말입니다.", "huge ↔ tiny", "이런 강한 형용사에는 very를 붙이지 않습니다: very huge ✗.", "Their house is huge, but the garden is tiny.", "그들의 집은 엄청 크지만 정원은 아주 작다."),
@@ -492,7 +492,7 @@ export const a2Unit4: Lesson[] = [
         options: [
           { text: "a desert", why: "정답. 사막은 비가 거의 오지 않는 곳입니다." },
           { text: "a dessert", why: "dessert는 식후 디저트입니다." },
-          { text: "an ocean", why: "대양은 바다입니다." },
+          { text: "an ocean", why: "ocean은 넓은 바다(대양)입니다. 비가 거의 오지 않는 곳은 desert(사막)입니다." },
         ],
         answer: 0,
         feedback: fb("desert(사막)와 dessert(디저트)는 철자 s 하나 차이로 뜻이 전혀 다릅니다.", "desert ≠ dessert", "강세도 다릅니다: DEsert / desSERT.", "The Gobi Desert is in Mongolia and China.", "고비 사막은 몽골과 중국에 있다."),
@@ -511,9 +511,9 @@ export const a2Unit4: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: RECORDS, question: "Which is the largest and deepest ocean?",
         options: [
-          { text: "The Atlantic", why: "본문에 나오지 않습니다." },
+          { text: "The Atlantic", why: "대서양은 나오지 않습니다. The Pacific is the largest and deepest ocean이라고 했습니다." },
           { text: "The Pacific", why: "정답: 'The Pacific is the largest and deepest ocean.'" },
-          { text: "The Indian Ocean", why: "본문에 나오지 않습니다." },
+          { text: "The Indian Ocean", why: "인도양은 나오지 않습니다. 최상급 largest and deepest가 붙은 이름을 찾으세요." },
         ],
         answer: 1,
         feedback: fb("최상급 두 개(the largest and deepest)를 and로 연결해 the를 한 번만 썼습니다.", "the largest and deepest", "최상급을 and로 이을 때 두 번째 the는 생략할 수 있습니다.", "It's the cheapest and fastest way.", "가장 싸고 빠른 방법이다."),

@@ -36,7 +36,7 @@ export const a1Unit15: Lesson[] = [
       {
         id: `${U}-l1-e4`, type: "mcq", tags: ["vocab:museum"], prompt: "Where is the stress in 'museum'?",
         options: [
-          { text: "MU-se-um", why: "첫 음절이 아닙니다." },
+          { text: "MU-se-um", why: "첫 음절 MU를 강하게 읽은 형태입니다. museum은 둘째 음절 SE에 강세가 있습니다." },
           { text: "mu-SE-um", why: "정답." },
           { text: "mu-se-UM", why: "마지막 음절이 아닙니다." },
         ],
@@ -127,9 +127,9 @@ export const a1Unit15: Lesson[] = [
       {
         id: `${U}-l3-e2`, type: "mcq", tags: ["pron:ed-endings"], prompt: "Which word ends in /ɪd/?",
         options: [
-          { text: "played", why: "/d/입니다." },
+          { text: "played", why: "played는 유성음 뒤라 /d/로 끝납니다. /ɪd/는 t나 d로 끝나는 동사 뒤에서만 납니다." },
           { text: "wanted", why: "정답. t 뒤 → /ɪd/." },
-          { text: "watched", why: "/t/입니다." },
+          { text: "watched", why: "watched는 무성음 /tʃ/ 뒤라 /t/로 끝납니다. /ɪd/는 t나 d로 끝나는 동사 뒤에서만 납니다." },
         ],
         answer: 1,
         feedback: fb("t나 d로 끝나는 동사만 /ɪd/로 한 음절이 늘어납니다.", "want → WANT-ed", "visited, needed, decided도 /ɪd/.", "I needed help.", "도움이 필요했다."),
@@ -347,7 +347,7 @@ export const a1Unit15: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:did"], passage: BLOG, question: "Why didn't they stay late at the river?",
         options: [
           { text: "It started to rain.", why: "정답." },
-          { text: "They were bored.", why: "언급되지 않았습니다." },
+          { text: "They were bored.", why: "지루했다는 말은 없습니다. because 뒤의 it started to rain이 이유입니다." },
           { text: "The museum closed.", why: "박물관은 일요일 이야기입니다." },
         ],
         answer: 0,
@@ -358,7 +358,7 @@ export const a1Unit15: Lesson[] = [
         options: [
           { text: "The space room", why: "그는 우주관을 정말 좋아했습니다(loved)." },
           { text: "The long queue", why: "정답: he hated the long queue." },
-          { text: "The noodles", why: "언급되지 않았습니다." },
+          { text: "The noodles", why: "국수는 점심으로 먹었을 뿐 싫어했다는 말은 없습니다. hated 뒤의 the long queue가 답입니다." },
         ],
         answer: 1,
         feedback: fb("loved ↔ hated. queue = 줄.", "hated the long queue", "미국에서는 line.", "I hate waiting in queues.", "줄 서서 기다리는 거 싫어."),
@@ -488,7 +488,7 @@ export const a1Unit15: Lesson[] = [
         options: [
           { text: "At eleven", why: "11시는 토요일에 일어난 시각입니다." },
           { text: "At five", why: "정답: got home at five." },
-          { text: "At noon", why: "언급되지 않았습니다." },
+          { text: "At noon", why: "noon은 나오지 않습니다. got home at five에서 시간을 찾으세요." },
         ],
         answer: 1,
         feedback: fb("got home at five = 5시에 집에 도착했다.", "got home at …", "get → got.", "We got home at nine.", "9시에 집에 왔어."),

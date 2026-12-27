@@ -493,7 +493,7 @@ export const a1Unit6: Lesson[] = [
         options: [
           { text: "A message from Sora", why: "지호는 소라에게 메시지를 쓰고 있습니다." },
           { text: "A mystery novel", why: "정답: 'Right now I'm reading a mystery novel.'" },
-          { text: "A wedding card", why: "본문에 없는 내용입니다." },
+          { text: "A wedding card", why: "결혼식(wedding)은 부산에 가는 이유일 뿐입니다. 읽고 있는 것은 reading a mystery novel입니다." },
         ],
         answer: 1,
         feedback: fb("Right now가 바로 지금 하는 일을 알려 줍니다.", "Right now I'm reading …", "right now는 진행형과 가장 잘 어울리는 신호어입니다.", "Right now I'm studying.", "지금은 공부하고 있어."),

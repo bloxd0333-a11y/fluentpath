@@ -18,7 +18,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "compromise", why: "정답. 서로 양보해서 찾은 중간 지점." },
           { text: "preference", why: "preference는 개인의 선호입니다." },
-          { text: "complaint", why: "불만 제기입니다." },
+          { text: "complaint", why: "complaint는 '불만'입니다. 양쪽이 조금씩 양보한 합의는 compromise이고 reach와 함께 씁니다." },
         ],
         answer: 0,
         feedback: fb("reach a compromise = 타협점을 찾다.", "We reached a compromise.", "앞 강세 [캄프러마이즈].", "Let's find a compromise.", "타협점을 찾아보자."),
@@ -41,7 +41,7 @@ export const b1Unit14: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:option"], prompt: "'We had no option but to wait.' What does it mean?",
         options: [
-          { text: "We decided not to wait.", why: "반대입니다." },
+          { text: "We decided not to wait.", why: "no option but to는 '~할 수밖에 없다'입니다. 기다리지 않았다는 말과 반대입니다." },
           { text: "We had to wait. There was no other choice.", why: "정답." },
           { text: "We waited because we wanted to.", why: "원해서가 아니라 어쩔 수 없이 기다렸습니다." },
         ],
@@ -212,7 +212,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "tenant", why: "tenant는 세입자, 즉 나 자신입니다." },
           { text: "landlord", why: "정답. 집주인." },
-          { text: "client", why: "고객입니다." },
+          { text: "client", why: "client는 서비스를 받는 고객입니다. 집의 난방 수리는 집주인(landlord)에게 말합니다." },
         ],
         answer: 1,
         feedback: fb("landlord = 집주인, tenant = 세입자.", "call the landlord", "landlord ↔ tenant.", "Our landlord is very kind.", "우리 집주인은 아주 친절하다."),
@@ -265,7 +265,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "So do I.", why: "be동사 문장에는 am으로 대답합니다." },
           { text: "So am I.", why: "정답." },
-          { text: "Neither am I.", why: "긍정문에는 So." },
+          { text: "Neither am I.", why: "Neither는 부정문에 맞장구칠 때 씁니다. I'm tired는 긍정문이므로 So am I입니다." },
         ],
         answer: 1,
         feedback: fb("be동사 → So am I.", "I'm tired. – So am I.", "상대의 동사를 확인.", "I'm hungry. – So am I.", "배고파. – 나도."),
@@ -290,7 +290,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "Really? I don't.", why: "정답. 반대 의견 = 주어 + 조동사." },
           { text: "Neither do I.", why: "Neither는 부정문에 동의할 때." },
-          { text: "So do I.", why: "동의하는 표현입니다." },
+          { text: "So do I.", why: "So do I는 '나도 그래'라는 동의입니다. 반대할 때는 Really? I don't처럼 말합니다." },
         ],
         answer: 0,
         feedback: fb("반대 = 주어 + 조동사 (강세).", "Really? I DON'T.", "이유를 덧붙이면 더 자연스럽습니다.", "I can't stand it. – Oh, I can.", "난 못 참겠어. – 난 괜찮아."),
@@ -327,7 +327,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "It pays more than the bank.", why: "15% 정도 적습니다." },
           { text: "It is close to his flat, and he could work from home sometimes.", why: "정답." },
-          { text: "It is in central Seoul.", why: "수원에 있습니다." },
+          { text: "It is in central Seoul.", why: "서울 중심부는 은행 일자리입니다. 스타트업은 수원에 있고 집에서 10분 거리입니다." },
         ],
         answer: 1,
         feedback: fb("ten minutes from my flat + work from home two days a week.", "ten minutes from my flat … I could work from home two days a week", "could = 가능성.", "I could work from home on Fridays.", "금요일에는 재택근무를 할 수 있을 거야."),
@@ -345,7 +345,7 @@ export const b1Unit14: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:prefer-would-rather"], passage: OFFERS, question: "What does Jihoon prefer?",
         options: [
-          { text: "Working with numbers", why: "그 반대입니다." },
+          { text: "Working with numbers", why: "prefer A to B에서 좋아하는 쪽은 A입니다. 숫자 일은 to 뒤에 있어 덜 좋아하는 쪽입니다." },
           { text: "Creative work", why: "정답: 'I prefer creative work to working with numbers.'" },
           { text: "A safe job at a bank", why: "그것은 부모님의 선호입니다." },
         ],
@@ -422,7 +422,7 @@ export const b1Unit14: Lesson[] = [
         options: [
           { text: "However,", why: "정답. 앞 내용과 대조되는 내용을 이끕니다." },
           { text: "Also,", why: "같은 방향의 내용을 추가합니다." },
-          { text: "For example,", why: "예시를 듭니다." },
+          { text: "For example,", why: "For example은 앞말의 예를 들 때 씁니다. 장점 뒤에 단점을 꺼낼 때는 However입니다." },
         ],
         answer: 0,
         feedback: fb("However = 대조 (단점으로 전환).", "The rent is low. However, it's far from the city.", "However 뒤에 쉼표.", "On the other hand, …", "반면에, …"),
@@ -531,8 +531,8 @@ export const b1Unit14: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:furnished"], prompt: "'Unfurnished' means the flat has ___.",
         options: [
           { text: "no furniture", why: "정답." },
-          { text: "old furniture", why: "un- = 없음." },
-          { text: "a lot of furniture", why: "반대입니다." },
+          { text: "old furniture", why: "un-은 '없는'이라는 뜻입니다. 낡은 가구가 있는 것이 아니라 가구가 아예 없습니다." },
+          { text: "a lot of furniture", why: "furnished라면 가구가 있는 집입니다. un-이 붙어 반대로 가구가 없습니다." },
         ],
         answer: 0,
         feedback: fb("unfurnished = 가구 없는.", "an unfurnished flat", "fully furnished ↔ unfurnished.", "It comes unfurnished.", "가구 없이 나온 집이다."),
@@ -550,9 +550,9 @@ export const b1Unit14: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: OFFERS, question: "What does Mina suggest Jihoon ask the start-up?",
         options: [
-          { text: "If he can work from home every day", why: "본문에 없습니다." },
+          { text: "If he can work from home every day", why: "재택근무는 이미 주 2일 가능합니다. ask the start-up if 뒤의 a bonus or a pay rise가 답입니다." },
           { text: "If they can offer a bonus or a pay rise after a year", why: "정답." },
-          { text: "If his parents can visit the office", why: "본문에 없습니다." },
+          { text: "If his parents can visit the office", why: "부모님의 방문은 나오지 않습니다. 돈이 걱정이면 보너스나 급여 인상을 물어보라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("ask + 사람 + if … = ~인지 물어보다.", "ask the start-up if they can offer a bonus or a pay rise", "pay rise = 급여 인상.", "Ask them if they can help.", "도와줄 수 있는지 물어봐."),

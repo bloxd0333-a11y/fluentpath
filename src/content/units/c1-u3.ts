@@ -125,7 +125,7 @@ export const c1u3: UnitContent = {
           options: [
             { text: "to highlight uncertainty: it is possible, not certain", why: "정답." },
             { text: "to sound more certain", why: "강조된 may는 불확실성을 부각합니다." },
-            { text: "to ask a question", why: "평서문입니다." },
+            { text: "to ask a question", why: "평서문이므로 질문이 아닙니다. MAY를 강하게 읽으면 확실하지 않다는 점이 드러납니다." },
           ],
           answer: 0,
           feedback: fb("강조된 may = '확실하진 않다'.", "this MAY be the reason (but we're not sure)", "보통 may는 약하게 /meɪ/.", "It MIGHT work.", "될 수도 있어(장담은 못 해)."),
@@ -146,7 +146,7 @@ export const c1u3: UnitContent = {
           options: [
             { text: "Steady pace, clear key words, a falling tone at the end", why: "정답. 내용은 신중하게, 전달은 분명하게." },
             { text: "Very quiet voice with long 'um' pauses", why: "자신감이 없어 보입니다." },
-            { text: "Rising tone on every sentence", why: "질문처럼 들립니다." },
+            { text: "Rising tone on every sentence", why: "문장마다 끝을 올리면 자신 없는 질문처럼 들립니다. 끝을 내려야 확신이 느껴집니다." },
           ],
           answer: 0,
           feedback: fb("완곡한 말 ≠ 약한 목소리.", "This may suggest a link ↘.", "끝은 내림.", "We believe this is likely ↘.", "이럴 가능성이 높다고 봅니다."),
@@ -218,8 +218,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:correlation"], prompt: "Ice cream sales and drowning both rise in summer. This is a ___, not proof that ice cream causes drowning.",
           options: [
             { text: "correlation", why: "정답. 함께 변하는 관계." },
-            { text: "conclusion", why: "결론입니다." },
-            { text: "collection", why: "수집입니다." },
+            { text: "conclusion", why: "conclusion은 '결론'입니다. 두 수치가 함께 움직이는 관계는 correlation입니다." },
+            { text: "collection", why: "collection은 '수집'입니다. 두 수치가 함께 움직이는 관계는 correlation입니다." },
           ],
           answer: 0,
           feedback: fb("correlation ≠ causation.", "This is a correlation, not proof of cause.", "제3 변수(더운 날씨).", "a strong correlation", "강한 상관관계"),
@@ -233,7 +233,7 @@ export const c1u3: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:sample"], prompt: "A study of 20 people from one office is criticised because the ___ is too small.",
           options: [
             { text: "sample", why: "정답. 표본." },
-            { text: "example", why: "예시입니다." },
+            { text: "example", why: "example은 '예시'입니다. 연구에 참여한 표본은 sample입니다." },
             { text: "simple", why: "형용사 '간단한'입니다." },
           ],
           answer: 0,
@@ -271,8 +271,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:approximators-boosters"], prompt: "Which word is an approximator?",
           options: [
             { text: "approximately", why: "정답. 약, 대략." },
-            { text: "clearly", why: "부스터입니다." },
-            { text: "undoubtedly", why: "부스터입니다." },
+            { text: "clearly", why: "clearly는 주장을 강하게 하는 말입니다. 대략의 값을 나타내는 것은 approximately입니다." },
+            { text: "undoubtedly", why: "undoubtedly는 확신을 강조합니다. 대략의 값을 나타내는 것은 approximately입니다." },
           ],
           answer: 0,
           feedback: fb("approximately = 대략.", "approximately 40% of respondents", "숫자 앞.", "around 300", "약 300"),
@@ -323,8 +323,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: ABSTRACT, question: "What choice were children given in the original studies?",
           options: [
             { text: "Eat one treat now, or wait and get two", why: "정답." },
-            { text: "Choose between a toy and a treat", why: "본문에 없습니다." },
-            { text: "Take a test or go home", why: "본문에 없습니다." },
+            { text: "Choose between a toy and a treat", why: "장난감은 나오지 않습니다. 콜론 뒤의 '지금 하나, 기다리면 둘'이 선택지입니다." },
+            { text: "Take a test or go home", why: "시험(test)은 실험의 이름과 나중의 입학시험에서 나옵니다. 콜론 뒤의 두 가지가 선택지입니다." },
           ],
           answer: 0,
           feedback: fb("실험 설계 파악.", "they could eat one treat immediately, or wait alone for several minutes and receive two", "delay gratification = 만족을 미루다.", "Wait and get more.", "기다리면 더 받는다."),
@@ -333,8 +333,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:modal-hedges"], passage: ABSTRACT, question: "Which phrase shows the original findings were reported cautiously?",
           options: [
             { text: "appeared to show", why: "정답. 거리 두기 표현." },
-            { text: "became famous", why: "사실 서술입니다." },
-            { text: "offered young children", why: "설계 서술입니다." },
+            { text: "became famous", why: "became famous는 유명해졌다는 사실입니다. 조심스러움은 appeared to처럼 단정을 피하는 말에서 드러납니다." },
+            { text: "offered young children", why: "offered는 실험에서 한 일을 말할 뿐입니다. 결과를 조심스럽게 전한 말은 appeared to show입니다." },
           ],
           answer: 0,
           feedback: fb("appear to = ~인 것처럼 보이다.", "Follow-up studies … appeared to show that …", "완곡한 보고 동사.", "The data appear to show…", "데이터는 ~을 보여 주는 듯하다."),
@@ -343,8 +343,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:sample"], passage: ABSTRACT, question: "What was a weakness of the original samples?",
           options: [
             { text: "They were small and mostly from one nursery school.", why: "정답." },
-            { text: "They included too many countries.", why: "반대입니다." },
-            { text: "They were too old.", why: "본문에 없습니다." },
+            { text: "They included too many countries.", why: "여러 나라가 아니라 거의 한 유치원의 아이들이었습니다. 다양성이 부족한 것이 약점입니다." },
+            { text: "They were too old.", why: "나이가 많다는 말은 없습니다. however 뒤의 relatively small이 약점입니다." },
           ],
           answer: 0,
           feedback: fb("however 뒤의 한계.", "The original samples, however, were relatively small and were drawn mainly from children at a nursery school", "be drawn from = ~에서 뽑다.", "drawn from one city", "한 도시에서 뽑은"),
@@ -353,8 +353,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:approximators-boosters"], passage: ABSTRACT, question: "What happened to the association after controlling for family background and other factors?",
           options: [
             { text: "It was reduced by around two thirds.", why: "정답." },
-            { text: "It became twice as strong.", why: "반대입니다." },
-            { text: "It stayed exactly the same.", why: "본문과 다릅니다." },
+            { text: "It became twice as strong.", why: "reduced는 '줄었다'입니다. 두 배가 되었다는 말과 반대입니다." },
+            { text: "It stayed exactly the same.", why: "그대로가 아니라 약 3분의 2가 줄었습니다(reduced by around two thirds)." },
           ],
           answer: 0,
           feedback: fb("근사어 around.", "it was reduced by around two thirds", "control for = ~을 통제하다.", "after controlling for age", "나이를 통제한 후"),
@@ -364,7 +364,7 @@ export const c1u3: UnitContent = {
           options: [
             { text: "Delaying gratification may matter less in itself than previously thought.", why: "정답. may로 신중하게." },
             { text: "Self-control does not matter at all.", why: "필자는 이렇게 결론 내리는 것이 잘못이라고 말합니다." },
-            { text: "The original studies were fake.", why: "본문에 없습니다." },
+            { text: "The original studies were fake.", why: "가짜라고 하지 않았습니다. 생각보다 덜 중요할 수 있다(may be less important)는 조심스러운 결론입니다." },
           ],
           answer: 0,
           feedback: fb("결론의 강도 파악.", "the ability to delay gratification may be less important in itself than was previously thought", "previously thought = 이전에 생각된.", "than expected", "예상보다"),
@@ -436,8 +436,8 @@ export const c1u3: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:distancing-language"], prompt: "Which sentence is best for an academic essay?",
           options: [
             { text: "It has been suggested that homework may have limited benefits for young children.", why: "정답. 비인칭 + 완곡." },
-            { text: "Homework is totally useless.", why: "근거 없는 단정." },
-            { text: "I think homework is bad, obviously.", why: "주관적이고 비격식." },
+            { text: "Homework is totally useless.", why: "totally useless는 근거 없이 단정하는 말입니다. 학술 글에서는 may와 limited로 범위를 좁힙니다." },
+            { text: "I think homework is bad, obviously.", why: "I think와 obviously는 개인적인 말투입니다. 학술 글에서는 It has been suggested that을 씁니다." },
           ],
           answer: 0,
           feedback: fb("It has been suggested that + may.", "It has been suggested that homework may have limited benefits.", "출처 거리 두기.", "It is widely believed that…", "~라고 널리 여겨진다."),
@@ -474,7 +474,7 @@ export const c1u3: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:distancing-language"], prompt: "Which sentence creates the most distance between the writer and the claim?",
           options: [
             { text: "It appears that the policy has had little effect.", why: "정답. 비인칭 + appear." },
-            { text: "The policy has had little effect.", why: "단정적입니다." },
+            { text: "The policy has had little effect.", why: "완충 표현 없이 사실로 단정했습니다. It appears that을 붙이면 주장과 거리가 생깁니다." },
             { text: "I know the policy failed.", why: "주관적이고 단정적입니다." },
           ],
           answer: 0,
@@ -526,8 +526,8 @@ export const c1u3: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:modal-hedges"], prompt: "Choose the most suitable sentence for a research report.",
           options: [
             { text: "These findings could have important implications for teachers.", why: "정답." },
-            { text: "These findings will change teaching forever.", why: "과장된 단정." },
-            { text: "These findings are 100% correct.", why: "학술적이지 않습니다." },
+            { text: "These findings will change teaching forever.", why: "will과 forever가 근거보다 큰 약속을 합니다. 연구 보고서에는 could have implications가 알맞습니다." },
+            { text: "These findings are 100% correct.", why: "어떤 연구도 100% 옳다고 말하지 않습니다. could로 가능성을 열어 두세요." },
           ],
           answer: 0,
           feedback: fb("could + implications.", "These findings could have important implications.", "학술 연어.", "implications for policy", "정책에 대한 시사점"),
@@ -547,7 +547,7 @@ export const c1u3: UnitContent = {
           options: [
             { text: "hypothesis / correlation", why: "정답." },
             { text: "methodology / sample", why: "문맥에 맞지 않습니다." },
-            { text: "correlation / hypothesis", why: "순서가 바뀌었습니다." },
+            { text: "correlation / hypothesis", why: "자료가 뒷받침하는 것은 hypothesis(가설), 두 변수 사이에 있는 것은 correlation(상관관계)입니다. 순서가 바뀌었습니다." },
           ],
           answer: 0,
           feedback: fb("support a hypothesis / correlation between.", "The data did not support the hypothesis; there was no correlation.", "연구 어휘 연어.", "reject the hypothesis", "가설을 기각하다"),
@@ -572,7 +572,7 @@ export const c1u3: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: ABSTRACT, question: "How many children were included in the 2018 study's data?",
           options: [
             { text: "More than 900", why: "정답." },
-            { text: "About 90", why: "본문과 다릅니다." },
+            { text: "About 90", why: "90이 아니라 900입니다. data on more than 900 children을 확인하세요." },
             { text: "Exactly 2,018", why: "2018은 발표 연도입니다." },
           ],
           answer: 0,

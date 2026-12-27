@@ -97,7 +97,7 @@ export const c2u3: UnitContent = {
           options: [
             { text: "'The White House' stands for the US President and government", why: "정답. 장소로 기관을 가리킴." },
             { text: "The building itself made an announcement", why: "건물이 말한다는 의인화 해석은 맞지 않습니다." },
-            { text: "It compares the White House to something else", why: "비교가 없습니다." },
+            { text: "It compares the White House to something else", why: "다른 것에 빗댄 비교가 아닙니다. 관련된 장소로 그곳의 사람과 정부를 대신 부른 환유입니다." },
           ],
           answer: 0,
           feedback: fb("metonymy = 환유.", "Downing Street, Hollywood, the press도 환유.", "연관된 것으로 대신 가리킴.", "Downing Street", "영국 총리실"),
@@ -145,7 +145,7 @@ export const c2u3: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:poetry-reading"], prompt: "A line of poetry has no punctuation at the end, and the sentence continues on the next line. How should you read it?",
           options: [
             { text: "Carry on into the next line with little or no pause", why: "정답. 행간 걸침(enjambment)." },
-            { text: "Stop for a long pause at the end of every line", why: "의미가 끊겨 부자연스럽습니다." },
+            { text: "Stop for a long pause at the end of every line", why: "줄이 끝나도 문장은 끝나지 않았습니다. 길게 쉬면 뜻이 끊기니 다음 줄로 이어 읽으세요." },
             { text: "Read the next line faster", why: "속도가 아니라 연결이 핵심입니다." },
           ],
           answer: 0,
@@ -325,8 +325,8 @@ export const c2u3: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: HOUR, question: "Why was great care taken to tell Mrs Mallard the news?",
           options: [
             { text: "She had a heart condition", why: "정답." },
-            { text: "She did not speak English", why: "본문에 없는 내용입니다." },
-            { text: "She was asleep", why: "본문에 없는 내용입니다." },
+            { text: "She did not speak English", why: "영어를 못한다는 말은 없습니다. afflicted with a heart trouble, 심장이 약해서입니다." },
+            { text: "She was asleep", why: "자고 있었다는 말은 없습니다. afflicted with a heart trouble, 심장이 약해서입니다." },
           ],
           answer: 0,
           feedback: fb("afflicted with a heart trouble.", "Knowing that Mrs. Mallard was afflicted with a heart trouble, …", "be afflicted with = ~을 앓다.", "afflicted with", "~으로 고통받는"),
@@ -335,7 +335,7 @@ export const c2u3: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:imagery"], passage: HOUR, question: "What is the purpose of the spring imagery outside the window?",
           options: [
             { text: "To prepare the reader for her unexpected feeling of renewal and freedom", why: "정답." },
-            { text: "To show that it was a cold day", why: "본문과 다릅니다." },
+            { text: "To show that it was a cold day", why: "추운 날이 아니라 new spring입니다. imagery of renewal to prepare the reader가 목적을 알려 줍니다." },
             { text: "To describe the accident", why: "사고와 관련 없습니다." },
           ],
           answer: 0,
@@ -346,7 +346,7 @@ export const c2u3: UnitContent = {
           options: [
             { text: "Indirectly, through her private thoughts", why: "정답." },
             { text: "The narrator states directly that it was unhappy", why: "We are never told directly라고 합니다." },
-            { text: "Her husband explains it", why: "본문에 없는 내용입니다." },
+            { text: "Her husband explains it", why: "남편은 마지막에 문으로 들어올 뿐 설명하지 않습니다. 부인의 생각을 통해 짐작하게 합니다." },
           ],
           answer: 0,
           feedback: fb("간접 제시.", "We are never told directly …; instead, we share her private recognition …", "화자와 인물 시점의 이동.", "indirectly", "간접적으로"),
@@ -356,7 +356,7 @@ export const c2u3: UnitContent = {
           options: [
             { text: "The doctors think she died of joy, but she died of losing her freedom", why: "정답." },
             { text: "Her husband really died in the accident", why: "남편은 살아 있었습니다." },
-            { text: "She lived a long and happy life", why: "그녀는 죽습니다." },
+            { text: "She lived a long and happy life", why: "부인은 쓰러져 죽습니다. 의사는 '기쁨' 때문이라 하지만 독자는 자유를 잃은 탓임을 알아서 아이러니입니다." },
           ],
           answer: 0,
           feedback: fb("극적 아이러니: 독자만 진실을 앎.", "of the joy that kills … it was not joy that killed her", "인물과 독자의 이해 차이.", "dramatic irony", "극적 아이러니"),
@@ -366,7 +366,7 @@ export const c2u3: UnitContent = {
           options: [
             { text: "The participle 'Knowing' has no clear subject in the main clause (a 'dangling' participle)", why: "정답. 주절 주어 great care가 아는 주체가 아님." },
             { text: "It contains a spelling mistake", why: "철자 오류가 아니라 구조의 문제입니다." },
-            { text: "It is written in the future tense", why: "과거 시제입니다." },
+            { text: "It is written in the future tense", why: "was taken은 과거 시제입니다. 눈에 띄는 점은 Knowing의 주인이 주절에 없다는 것입니다." },
           ],
           answer: 0,
           feedback: fb("dangling participle = 현수 분사.", "Knowing …, great care was taken (who knew?)", "19세기 문어에서는 흔했음.", "dangling participle", "현수 분사"),
@@ -375,7 +375,7 @@ export const c2u3: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: HOUR, question: "According to the passage, what did Mrs Mallard really lose at the end?",
           options: [
             { text: "The freedom she had glimpsed for just one hour", why: "정답." },
-            { text: "Her house", why: "본문에 없는 내용입니다." },
+            { text: "Her house", why: "집을 잃었다는 말은 없습니다. the sudden loss of 뒤의 the freedom이 답입니다." },
             { text: "Her husband", why: "남편은 살아 돌아옵니다." },
           ],
           answer: 0,
@@ -550,8 +550,8 @@ export const c2u3: UnitContent = {
           id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:allegory"], prompt: "A story in which characters and events represent political ideas is an ___.",
           options: [
             { text: "allegory", why: "정답." },
-            { text: "allergy", why: "알레르기입니다." },
-            { text: "anecdote", why: "일화입니다." },
+            { text: "allergy", why: "allergy는 '알레르기'입니다. 인물과 사건이 다른 뜻을 나타내는 '우화적 이야기'는 allegory입니다." },
+            { text: "anecdote", why: "anecdote는 짧은 '일화'입니다. 인물과 사건이 다른 뜻을 나타내는 이야기는 allegory입니다." },
           ],
           answer: 0,
           feedback: fb("allegory = 우화.", "Animal Farm is a political allegory.", "상징적 이야기.", "allegorical", "우화적인"),
@@ -561,7 +561,7 @@ export const c2u3: UnitContent = {
           options: [
             { text: "Nowhere near it", why: "정답." },
             { text: "On the train", why: "그는 사고와 무관했습니다." },
-            { text: "At home with his wife", why: "본문에 없는 내용입니다." },
+            { text: "At home with his wife", why: "아내는 혼자 집에 있었습니다. 남편은 nowhere near the accident라고만 나옵니다." },
           ],
           answer: 0,
           feedback: fb("nowhere near = 근처에도 없던.", "he had been nowhere near the accident", "강한 부정.", "nowhere near", "전혀 ~하지 않은"),

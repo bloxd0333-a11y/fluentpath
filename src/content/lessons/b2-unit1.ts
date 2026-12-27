@@ -42,7 +42,7 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:unexpectedly"], prompt: "'My old friend called me unexpectedly.' Which phrase means the same?",
         options: [
           { text: "out of the blue", why: "정답. 아무 예고 없이." },
-          { text: "on purpose", why: "일부러라는 뜻입니다." },
+          { text: "on purpose", why: "on purpose는 '일부러'입니다. unexpectedly(뜻밖에)와 같은 말은 out of the blue입니다." },
           { text: "as usual", why: "평소처럼이라는 뜻입니다." },
         ],
         answer: 0,
@@ -237,7 +237,7 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:collapse"], prompt: "'After running 40 km, he collapsed.' What happened?",
         options: [
           { text: "He fell down because he was exhausted.", why: "정답." },
-          { text: "He started running faster.", why: "반대입니다." },
+          { text: "He started running faster.", why: "collapse는 쓰러지다입니다. 더 빨리 달렸다는 말과 반대되는 상황입니다." },
           { text: "He shouted loudly.", why: "그것은 scream / shout." },
         ],
         answer: 0,
@@ -316,7 +316,7 @@ export const b2Unit1: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:past-perfect-continuous"], passage: STORY, question: "How long had Hana been waiting when the story begins?",
         options: [
-          { text: "About ten minutes", why: "본문과 다릅니다." },
+          { text: "About ten minutes", why: "10분은 나오지 않습니다. She had been waiting for forty minutes가 기다린 시간입니다." },
           { text: "Forty minutes", why: "정답: 'She had been waiting for forty minutes.'" },
           { text: "Fifty years", why: "50년은 노인이 기차를 탄 기간입니다." },
         ],
@@ -326,9 +326,9 @@ export const b2Unit1: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:past-perfect"], passage: STORY, question: "What had Hana promised her grandmother?",
         options: [
-          { text: "To call her from the station", why: "본문에 없습니다." },
+          { text: "To call her from the station", why: "전화하겠다고 하지 않았습니다. had promised … that 뒤의 home by eleven이 약속입니다." },
           { text: "To be home by eleven", why: "정답: 'she had promised her grandmother that she would be home by eleven.'" },
-          { text: "To stay in Seoul", why: "반대입니다." },
+          { text: "To stay in Seoul", why: "집에 가겠다고 약속했으니 서울에 남는 것은 반대입니다. 서울은 뒤늦은 고민에서 나옵니다." },
         ],
         answer: 1,
         feedback: fb("Earlier that evening + 과거완료 = 플래시백.", "Earlier that evening she had promised …", "would = 과거 시점에서의 미래.", "I had promised to help.", "돕겠다고 약속했었다."),
@@ -337,8 +337,8 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:glance", "vocab:stare"], passage: STORY, question: "Which pair of verbs describes how Hana looked at things?",
         options: [
           { text: "She stared at the board and glanced at her phone.", why: "정답." },
-          { text: "She glanced at the board and stared at the old man.", why: "본문과 다릅니다." },
-          { text: "She screamed and rushed away.", why: "본문에 없습니다." },
+          { text: "She glanced at the board and stared at the old man.", why: "동사가 서로 바뀌었습니다. 안내판은 staring(오래 바라봄), 휴대폰은 glanced(힐끗 봄)입니다." },
+          { text: "She screamed and rushed away.", why: "소리치거나 뛰어가지 않았습니다. 본문의 동사 staring at과 glanced at을 찾으세요." },
         ],
         answer: 0,
         feedback: fb("stare (오래) / glance (짧게).", "staring at the departure board … She glanced at her phone.", "동사가 분위기를 만듭니다.", "He glanced around nervously.", "그는 불안하게 주위를 흘끗 둘러보았다."),
@@ -348,7 +348,7 @@ export const b2Unit1: Lesson[] = [
         options: [
           { text: "The man had got on the train before her.", why: "기차는 아직 도착 중이었습니다." },
           { text: "The man had disappeared and left a photograph.", why: "정답: 'The old man had disappeared, and the only thing left behind was an old … photograph.'" },
-          { text: "The man was her grandfather's friend.", why: "본문에 직접 나오지 않습니다." },
+          { text: "The man was her grandfather's friend.", why: "할아버지의 친구라는 말은 어디에도 없습니다. 확실히 나온 사실은 사라진 노인과 남겨진 사진입니다." },
         ],
         answer: 1,
         feedback: fb("돌아보기 전에 이미 사라짐 = had disappeared.", "The old man had disappeared.", "순서를 분명히 하는 과거완료.", "When I looked again, it had gone.", "다시 봤을 때 그것은 사라지고 없었다."),
@@ -356,7 +356,7 @@ export const b2Unit1: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:twist"], passage: STORY, question: "What is the twist at the end of the extract?",
         options: [
-          { text: "The train was cancelled.", why: "기차는 도착했습니다." },
+          { text: "The train was cancelled.", why: "기차의 불빛이 나타났으므로 취소되지 않았습니다. 반전은 마지막 문장의 grandmother입니다." },
           { text: "The young woman in the photo was Hana's grandmother.", why: "정답." },
           { text: "Hana's phone died.", why: "배터리가 거의 없었을 뿐입니다." },
         ],
@@ -518,8 +518,8 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:past-perfect-continuous"], prompt: "Her hands were covered in paint. She ___ the fence.",
         options: [
           { text: "had been painting", why: "정답. 결과(페인트)의 원인이 된 계속된 활동." },
-          { text: "has painted", why: "과거 이야기입니다." },
-          { text: "was painted", why: "수동태가 아닙니다." },
+          { text: "has painted", why: "기준 시점이 과거(were covered)이므로 has가 아니라 had를 써야 합니다." },
+          { text: "was painted", why: "was painted는 그녀가 페인트칠을 '당했다'는 수동태가 됩니다. 칠한 사람이므로 능동이어야 합니다." },
         ],
         answer: 0,
         feedback: fb("과거의 흔적 + had been -ing.", "She had been painting the fence.", "증거 → 원인.", "He was sweating. He had been running.", "그는 땀을 흘리고 있었다. 달리고 있었던 것이다."),
@@ -538,7 +538,7 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:anecdote"], prompt: "Which is an ANECDOTE?",
         options: [
           { text: "A short, interesting story about something that really happened", why: "정답." },
-          { text: "A long novel with many characters", why: "소설입니다." },
+          { text: "A long novel with many characters", why: "긴 소설이 아니라 실제로 있었던 짧은 이야기가 anecdote(일화)입니다." },
           { text: "A medicine for poison", why: "그것은 antidote." },
         ],
         answer: 0,
@@ -558,7 +558,7 @@ export const b2Unit1: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: STORY, question: "What does the old man say about the train?",
         options: [
           { text: "He has been taking it for fifty years.", why: "정답: 'I've been taking this train for fifty years.'" },
-          { text: "He has never taken it before.", why: "반대입니다." },
+          { text: "He has never taken it before.", why: "I've been taking this train for fifty years라고 했으니 처음 탄다는 말과 반대입니다." },
           { text: "It is always on time.", why: "'It always is (late)'라고 했습니다." },
         ],
         answer: 0,

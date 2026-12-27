@@ -497,7 +497,7 @@ export const a2Unit2: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:definitely", "vocab:perhaps"], prompt: "Order from MOST sure to LEAST sure.",
         options: [
-          { text: "perhaps → probably → definitely", why: "순서가 거꾸로입니다." },
+          { text: "perhaps → probably → definitely", why: "perhaps가 가장 약한 추측입니다. 확실한 것부터 약한 것 순서인데 거꾸로 놓았습니다." },
           { text: "definitely → probably → perhaps", why: "정답. 100% → 약 80% → 약 50%." },
           { text: "probably → definitely → perhaps", why: "definitely가 가장 확실합니다." },
         ],

@@ -97,7 +97,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "a plan to reduce how long patients wait", why: "정답. 동사를 살려 쉽게 풀어 씀." },
             { text: "a patient waiting time reduction plan", why: "명사 4개가 쌓여 읽기 어렵습니다." },
-            { text: "a reduction plan time waiting patient", why: "어순이 틀렸습니다." },
+            { text: "a reduction plan time waiting patient", why: "명사를 늘어놓기만 해서 뜻이 통하지 않습니다. a plan to reduce처럼 동사로 풀어 쓰세요." },
           ],
           answer: 0,
           feedback: fb("명사 쌓기 대신 동사 사용.", "a plan to reduce how long patients wait", "일반 독자용 글의 원칙.", "waiting time", "대기 시간"),
@@ -125,7 +125,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "HEART rate", why: "정답. 명사 복합어는 보통 첫 요소에 강세." },
             { text: "heart RATE", why: "형용사+명사라면 뒤에 오지만, 명사 복합어는 앞입니다." },
-            { text: "Both words equally", why: "주강세는 하나입니다." },
+            { text: "Both words equally", why: "복합 명사는 두 단어를 똑같이 읽지 않습니다. 앞 단어를 강하게 HEART rate로 읽습니다." },
           ],
           answer: 0,
           feedback: fb("명사+명사 → 앞 강세.", "HEART rate, BLOOD pressure, RISK assessment", "a green HOUSE vs a GREENhouse.", "compound stress", "복합어 강세"),
@@ -146,7 +146,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "anaesthetic (an-aes-THET-ic)", why: "정답. -ic 바로 앞 음절." },
             { text: "chronic (CHRON-ic)", why: "2음절, 첫 음절 강세입니다." },
-            { text: "symptom (SYMP-tom)", why: "첫 음절 강세입니다." },
+            { text: "symptom (SYMP-tom)", why: "symptom은 두 음절뿐이라 셋째 음절이 없습니다. 첫 음절을 강하게 읽습니다." },
           ],
           answer: 0,
           feedback: fb("-ic 접미사 규칙.", "anaesTHETic, diagNOStic, therapeutic", "-ic 바로 앞에 강세.", "anaesthetic", "마취제"),
@@ -326,7 +326,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "To recommend ways to reduce missed appointments", why: "정답." },
             { text: "To blame patients for wasting resources", why: "본문은 환자 탓이 아니라고 말합니다." },
-            { text: "To advertise a new hospital", why: "광고가 아닙니다." },
+            { text: "To advertise a new hospital", why: "병원을 광고하는 글이 아닙니다. recommends three low-cost interventions, 예약 부도를 줄일 방법을 권합니다." },
           ],
           answer: 0,
           feedback: fb("백서 = 문제 분석 + 권고.", "This paper … recommends three low-cost interventions.", "executive summary에서 목적 확인.", "white paper", "백서"),
@@ -336,7 +336,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "Did not attend", why: "정답. 맥락에 따라 약어의 뜻이 달라짐." },
             { text: "Deoxyribonucleic acid", why: "생물학의 DNA와 다른 뜻입니다." },
-            { text: "Doctor not available", why: "본문에 없는 뜻입니다." },
+            { text: "Doctor not available", why: "글자를 맞춰 지어낸 말입니다. 첫 문장의 often called 'did not attend'가 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("약어는 맥락으로 판단.", "'did not attend' (DNA) appointments", "첫 등장 시 풀어 씀.", "did not attend", "불참"),
@@ -345,7 +345,7 @@ export const c2u6: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:chronic"], passage: WHITE_PAPER, question: "Which group is most likely to face transport or time problems?",
           options: [
             { text: "People with chronic conditions or caring responsibilities", why: "정답." },
-            { text: "Hospital managers", why: "본문에 없습니다." },
+            { text: "Hospital managers", why: "병원 관리자는 나오지 않습니다. A smaller group, often those with 뒤가 답입니다." },
             { text: "Patients who simply forget", why: "그들은 다른 이유입니다." },
           ],
           answer: 0,
@@ -355,8 +355,8 @@ export const c2u6: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: WHITE_PAPER, question: "Which is NOT one of the three recommendations?",
           options: [
             { text: "Fining patients who miss appointments", why: "정답. 벌금은 제안되지 않았습니다." },
-            { text: "Text-message reminders", why: "첫 번째 권고입니다." },
-            { text: "Video or telephone consultations", why: "세 번째 권고입니다." },
+            { text: "Text-message reminders", why: "First 뒤에 나온 첫 번째 권고입니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
+            { text: "Video or telephone consultations", why: "Third 뒤에 나온 세 번째 권고입니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
           ],
           answer: 0,
           feedback: fb("NOT 문제: 하나씩 대조.", "reminders / plain-English letters / remote consultations", "First, Second, Third 표지.", "recommendation", "권고"),
@@ -376,7 +376,7 @@ export const c2u6: UnitContent = {
           options: [
             { text: "communication and access", why: "정답." },
             { text: "patient laziness", why: "본문은 이를 부정합니다." },
-            { text: "a lack of doctors", why: "본문에 없습니다." },
+            { text: "a lack of doctors", why: "의사가 부족하다는 말은 없습니다. 결론의 not … but 뒤에 communication and access가 나옵니다." },
           ],
           answer: 0,
           feedback: fb("not primarily A but B.", "not primarily a problem of patient behaviour but of communication and access", "결론의 핵심 대조.", "not A but B", "A가 아니라 B"),
@@ -572,8 +572,8 @@ export const c2u6: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: WHITE_PAPER, question: "How should appointment letters change, according to the paper?",
           options: [
             { text: "Key details at the top, in plain English", why: "정답." },
-            { text: "They should be longer and more technical", why: "반대입니다." },
-            { text: "They should be replaced by phone calls only", why: "본문에 없습니다." },
+            { text: "They should be longer and more technical", why: "in plain English, 쉬운 말로 쓰고 전문 용어는 피하라고 했으므로 반대입니다." },
+            { text: "They should be replaced by phone calls only", why: "편지를 없애자는 말은 없습니다. should be rewritten in plain English, 고쳐 쓰자고 했습니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "the date, time and location should appear at the top", "plain English 원칙.", "at the top", "맨 위에"),

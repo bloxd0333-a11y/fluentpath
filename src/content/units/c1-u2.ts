@@ -97,7 +97,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "It was in Busan that they first met.", why: "정답. 장소에 초점." },
             { text: "It was they who first met in Busan.", why: "사람에 초점이며 어색합니다." },
-            { text: "They first met in Busan, it was.", why: "분열문이 아닙니다." },
+            { text: "They first met in Busan, it was.", why: "it was를 뒤에 붙인다고 강조 구문이 되지 않습니다. It was + 강조할 말 + that 순서로 씁니다." },
           ],
           answer: 0,
           feedback: fb("It was + 장소 + that.", "It was in Busan that they first met.", "전치사구 통째로 초점.", "It was at school that I learned it.", "그걸 배운 건 학교에서였다."),
@@ -125,7 +125,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "On SAM, the focused word", why: "정답. 초점 = 핵강세." },
             { text: "On broke", why: "who절은 이미 아는 정보라 낮고 약하게." },
-            { text: "On It", why: "It은 약합니다." },
+            { text: "On It", why: "It은 자리만 채우는 말이라 약하게 읽습니다. 강조 구문에서는 was 뒤의 SAM이 가장 강합니다." },
           ],
           answer: 0,
           feedback: fb("초점어에 가장 강한 강세.", "it was SAM who broke it", "who절은 낮게.", "It was ME who paid.", "돈 낸 사람은 나야."),
@@ -145,7 +145,7 @@ export const c1u2: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:cleft-nuclear-stress"], prompt: "Which is said with a slight rise and pause? 'What really annoys me | is the noise.'",
           options: [
             { text: "'What really annoys me', before the pause", why: "정답. 앞부분은 올리며 기대감을 만듦." },
-            { text: "'the noise', at the end", why: "끝은 내립니다." },
+            { text: "'the noise', at the end", why: "끝의 새 정보는 내려 읽습니다. 살짝 올리고 쉬는 곳은 아직 말이 남은 앞부분입니다." },
             { text: "Neither part", why: "Wh-cleft는 두 부분으로 나뉩니다." },
           ],
           answer: 0,
@@ -297,7 +297,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "A long holiday is what I need.", why: "정답. 초점을 앞에 두는 역분열문." },
             { text: "A long holiday is that I need.", why: "what을 써야 합니다." },
-            { text: "A long holiday what I need is.", why: "어순이 틀렸습니다." },
+            { text: "A long holiday what I need is.", why: "is가 what I need 앞에 와야 합니다: A long holiday is what I need." },
           ],
           answer: 0,
           feedback: fb("X is what … (역순).", "A long holiday is what I need.", "That's what I mean도 같은 구조.", "That's what I said.", "내 말이 그거야."),
@@ -323,7 +323,7 @@ export const c1u2: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: EDITORIAL, question: "What were employees asked to do during the trial?",
           options: [
             { text: "Work 80% of their hours for full pay while keeping productivity the same", why: "정답." },
-            { text: "Work four longer days of ten hours each", why: "본문에 없습니다." },
+            { text: "Work four longer days of ten hours each", why: "열 시간씩 나흘이 아니라 80% of their usual hours, 총 시간을 줄이고 급여는 그대로입니다." },
             { text: "Accept 80% of their pay", why: "급여는 100%였습니다." },
           ],
           answer: 0,
@@ -334,7 +334,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "56 of the 61", why: "정답." },
             { text: "18 of the 61", why: "18곳은 영구 도입한 회사 수입니다." },
-            { text: "All 61", why: "본문과 다릅니다." },
+            { text: "All 61", why: "61은 참가한 회사 전체의 수입니다. 계속하겠다고 한 곳은 그중 56곳입니다." },
           ],
           answer: 0,
           feedback: fb("비슷한 숫자 구별.", "56 of the 61 companies said they would continue … and 18 said the change was permanent", "continue vs permanent.", "a permanent change", "영구적인 변화"),
@@ -344,7 +344,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "Redesigning how work was organised", why: "정답. It was this redesign … that …" },
             { text: "The extra day off itself", why: "필자는 이것이 아니라고 말합니다." },
-            { text: "Higher salaries", why: "본문에 없습니다." },
+            { text: "Higher salaries", why: "급여는 100% 그대로였습니다. It was this redesign이 차이를 만든 원인을 강조합니다." },
           ],
           answer: 0,
           feedback: fb("It-cleft가 핵심 주장을 강조.", "It was this redesign, not the extra day off, that seems to have made the difference.", "not X로 대조.", "It was teamwork that won.", "승리를 이끈 건 팀워크였다."),
@@ -353,8 +353,8 @@ export const c1u2: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: EDITORIAL, question: "What limitation of the trial does the writer mention?",
           options: [
             { text: "The companies chose to take part, so the results may not apply to reluctant employers.", why: "정답." },
-            { text: "The trial lasted ten years.", why: "6개월입니다." },
-            { text: "Productivity fell sharply.", why: "본문에 없습니다." },
+            { text: "The trial lasted ten years.", why: "10년이 아니라 여섯 달(six-month pilot)이었습니다. 한계는 스스로 참가한 회사만 있었다는 점입니다." },
+            { text: "Productivity fell sharply.", why: "생산성이 떨어졌다는 말은 없습니다. 한계는 companies chose to take part에 있습니다." },
           ],
           answer: 0,
           feedback: fb("한계 인정 = 균형 잡힌 논증.", "a trial in which companies chose to take part may not tell us how reluctant employers would cope", "This is not to say … = 그렇다고 ~는 아니다.", "This is not to say it's easy.", "그렇다고 쉽다는 말은 아니다."),
@@ -374,7 +374,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "Which hours actually matter?", why: "정답." },
             { text: "How many hours?", why: "필자는 이 질문이 아니라고 말합니다." },
-            { text: "Should we close on Fridays?", why: "본문에 없습니다." },
+            { text: "Should we close on Fridays?", why: "금요일 휴무는 일부 기관에 어렵다는 말에서 나옵니다. not A but B에서 B가 권하는 질문입니다." },
           ],
           answer: 0,
           feedback: fb("not X but Y → Y가 핵심.", "What employers should be asking is not 'How many hours?' but 'Which hours actually matter?'", "Wh-cleft로 결론 강조.", "What matters is quality.", "중요한 건 질이다."),
@@ -436,7 +436,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "What I meant to say was that the deadline is flexible.", why: "정답. 자신의 표현을 탓해 정중하게." },
             { text: "You misunderstood me completely.", why: "상대를 탓해 공격적입니다." },
-            { text: "Read my email again.", why: "명령조입니다." },
+            { text: "Read my email again.", why: "명령문이라 상대가 잘못 읽었다고 탓하는 말로 들립니다. What I meant to say was로 내 쪽에서 바로잡으세요." },
           ],
           answer: 0,
           feedback: fb("What I meant to say was …", "What I meant to say was that the deadline is flexible.", "자기 책임으로 표현.", "I may not have been clear.", "제가 명확하지 않았던 것 같습니다."),
@@ -526,7 +526,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "that", why: "정답. 집단에도 that/who 가능." },
             { text: "what", why: "It-cleft는 what을 쓰지 않습니다." },
-            { text: "where", why: "장소가 아닙니다." },
+            { text: "where", why: "강조하는 말이 장소가 아니라 the design team입니다. 분열문에는 that이나 who를 씁니다." },
           ],
           answer: 0,
           feedback: fb("It was X that …", "It was the design team that came up with the idea.", "come up with = 생각해 내다.", "Who came up with this?", "누가 이걸 생각해 냈어?"),
@@ -572,7 +572,7 @@ export const c1u2: UnitContent = {
           options: [
             { text: "February 2023", why: "정답." },
             { text: "2022", why: "시범 사업이 진행된 해입니다." },
-            { text: "After ten years", why: "본문과 다릅니다." },
+            { text: "After ten years", why: "10년은 나오지 않습니다. When the results were published in February 2023을 보세요." },
           ],
           answer: 0,
           feedback: fb("날짜 정보 찾기.", "When the results were published in February 2023, …", "publish = 발표하다.", "The report was published.", "보고서가 발표되었다."),

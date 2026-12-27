@@ -41,7 +41,7 @@ export const b1Unit7: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:determined"], prompt: "'I'm determined to finish the marathon' means …",
         options: [
-          { text: "I'm not sure if I'll run.", why: "반대 의미입니다." },
+          { text: "I'm not sure if I'll run.", why: "determined는 굳게 결심한 상태입니다. 확신이 없다는 말과 반대입니다." },
           { text: "I have decided firmly and won't stop.", why: "정답. 강한 의지." },
           { text: "I've already finished.", why: "아직 앞으로 할 일입니다." },
         ],
@@ -214,7 +214,7 @@ export const b1Unit7: Lesson[] = [
         options: [
           { text: "fluent", why: "정답. be fluent in + 언어." },
           { text: "fluently", why: "be동사 뒤에는 형용사." },
-          { text: "fluency", why: "명사입니다." },
+          { text: "fluency", why: "fluency는 명사 '유창함'입니다. she's 뒤에서 상태를 말하려면 형용사 fluent가 필요합니다." },
         ],
         answer: 0,
         feedback: fb("be fluent in + 언어.", "she's fluent in Japanese", "speak fluently = 유창하게 말하다.", "He speaks English fluently.", "그는 영어를 유창하게 한다."),
@@ -314,7 +314,7 @@ export const b1Unit7: Lesson[] = [
         options: [
           { text: "They are good at copying sounds.", why: "그것은 아이들의 장점입니다." },
           { text: "They know how to learn.", why: "정답: 'adults have one big advantage: they know how to learn.'" },
-          { text: "They have more free time.", why: "본문에 없습니다." },
+          { text: "They have more free time.", why: "시간이 많다는 말은 없습니다. 콜론(:) 뒤의 they know how to learn이 장점입니다." },
         ],
         answer: 1,
         feedback: fb("good at + -ing (copying), know how to + 동사원형.", "they know how to learn", "how to = ~하는 방법.", "Do you know how to swim?", "수영할 줄 알아?"),
@@ -334,7 +334,7 @@ export const b1Unit7: Lesson[] = [
         options: [
           { text: "He paused so he could worry.", why: "그것은 stopped to worry입니다." },
           { text: "He didn't worry about mistakes any more.", why: "정답. stop + -ing = 그만두다." },
-          { text: "He made more mistakes.", why: "본문에 없습니다." },
+          { text: "He made more mistakes.", why: "실수가 늘었다는 뜻이 아닙니다. stop + -ing는 하던 것을 그만두었다는 말입니다." },
         ],
         answer: 1,
         feedback: fb("stop + -ing = 하던 것을 그만두다.", "I stopped worrying", "stop to + 동사 = ~하려고 멈추다.", "Stop worrying!", "걱정 그만해!"),
@@ -354,7 +354,7 @@ export const b1Unit7: Lesson[] = [
         options: [
           { text: "Become perfect at Spanish", why: "'I'm not perfect'라고 했습니다." },
           { text: "Make friends in Madrid", why: "정답: 'I've managed to make friends in Madrid.'" },
-          { text: "Get a job in Spain", why: "본문에 없습니다." },
+          { text: "Get a job in Spain", why: "취업은 어른들의 목표를 설명하는 예입니다. managed to 뒤의 make friends in Madrid가 해낸 일입니다." },
         ],
         answer: 1,
         feedback: fb("manage to = 해내다.", "I've managed to make friends", "어렵게 이룬 일에 씁니다.", "I managed to order in Spanish!", "스페인어로 주문하는 데 성공했어!"),
@@ -552,8 +552,8 @@ export const b1Unit7: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: ADULT, question: "According to experts, what is more important than age?",
         options: [
           { text: "Motivation", why: "정답: 'motivation is more important than age.'" },
-          { text: "Grammar books", why: "본문에 없습니다." },
-          { text: "Living abroad", why: "본문에 없습니다." },
+          { text: "Grammar books", why: "문법책은 나오지 않습니다. motivation is more important than age라고 했습니다." },
+          { text: "Living abroad", why: "해외 생활은 비교 대상이 아닙니다. more important than age의 주어 motivation이 답입니다." },
         ],
         answer: 0,
         feedback: fb("motivation = 동기.", "motivation is more important than age", "비교급 more … than.", "Practice is more important than talent.", "재능보다 연습이 중요하다."),

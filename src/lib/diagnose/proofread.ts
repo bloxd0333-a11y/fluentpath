@@ -19,7 +19,7 @@ interface Rule {
 const RULES: Rule[] = [
   { re: /\bI(?:'m| am) (go|live|like|want|think|have|work|study|play|know|need|believe|eat|get|watch) /i, title: "동사 겹침", why: "be동사와 일반동사를 나란히 쓰면 동사가 두 개가 됩니다.", fix: (m) => `‘I ${m[1].toLowerCase()}’ 또는 진행 중인 일이면 -ing형으로 쓰세요.` },
   { re: /\bvery (like|love|want|enjoy|hate)\b/i, title: "동사 강조", why: "very는 동사를 꾸밀 수 없습니다.", fix: (m) => `‘really ${m[1]}’로 쓰세요.` },
-  { re: /\b(explain|suggest|recommend|introduce|describe) (me|him|us|them)\b(?! (as|to))/i, title: "듣는 사람의 자리", why: "이 동사는 사람을 바로 받지 않습니다.", fix: (m) => `‘${m[1]} + 내용 + to ${m[2]}’ 순서로 쓰세요.` },
+  { re: /\b(explain|suggest|recommend|introduce|describe) (me|him|us|them) (?=(a|an|the|my|your|his|her|our|their|that|this|how|what|why|some)\b)/i, title: "듣는 사람의 자리", why: "이 동사는 사람을 바로 받지 않습니다.", fix: (m) => `‘${m[1]} + 내용 + to ${m[2]}’ 순서로 쓰세요.` },
   { re: /\bdespite of\b/i, title: "despite", why: "despite에는 of가 붙지 않습니다.", fix: () => "despite + 명사 또는 in spite of + 명사로 쓰세요." },
   { re: /\b(yesterday|last (?:week|night|month|year)),? (I|we|they|he|she) (go|eat|see|meet|buy|make|take|have|do|come|get|visit|watch|play)\b/i, title: "과거시제", why: "끝난 과거의 때를 나타내는 말이 있으면 동사도 과거형으로 씁니다.", fix: (m) => `‘${m[2]} ${pastForms(m[3].toLowerCase())[0]}’로 쓰세요.` },
   { re: /\b(am|are|is|was|were) interesting in\b/i, title: "-ed와 -ing 형용사", why: "내가 느끼는 흥미는 interested, 흥미를 주는 대상은 interesting입니다.", fix: () => "be interested in으로 쓰세요." },

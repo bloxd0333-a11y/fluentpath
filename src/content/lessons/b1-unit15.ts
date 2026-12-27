@@ -43,7 +43,7 @@ export const b1Unit15: Lesson[] = [
         options: [
           { text: "Put things back in the right place.", why: "정답." },
           { text: "Leave the room.", why: "방을 나가라는 뜻이 아닙니다." },
-          { text: "Paint the walls.", why: "본문과 무관합니다." },
+          { text: "Paint the walls.", why: "벽을 칠하라는 말이 아닙니다. tidy up은 어질러진 물건을 제자리에 정리하는 것입니다." },
         ],
         answer: 0,
         feedback: fb("tidy up = 정돈하다.", "Tidy up your room!", "tidy ↔ untidy / messy.", "I tidied up the kitchen.", "부엌을 정리했다."),
@@ -71,7 +71,7 @@ export const b1Unit15: Lesson[] = [
         options: [
           { text: "turn down it", why: "대명사는 가운데에 둡니다." },
           { text: "turn it down", why: "정답." },
-          { text: "it turn down", why: "어순이 틀렸습니다." },
+          { text: "it turn down", why: "동사가 먼저 와야 합니다. 대명사 it은 turn과 down 사이에 넣어 turn it down으로 씁니다." },
         ],
         answer: 1,
         feedback: fb("분리형 + 대명사 = 가운데.", "Can you turn it down?", "turn down = 소리를 줄이다.", "Turn it up!", "소리 키워!"),
@@ -134,7 +134,7 @@ export const b1Unit15: Lesson[] = [
         options: [
           { text: "I do a WORKout every morning.", why: "정답. 명사 workout은 앞 강세." },
           { text: "I work OUT every morning.", why: "동사형은 out에 강세." },
-          { text: "Let's work it OUT.", why: "동사형입니다." },
+          { text: "Let's work it OUT.", why: "OUT을 강하게 읽는 work out은 동사입니다. 명사 workout은 앞의 WORK를 강하게 읽습니다." },
         ],
         answer: 0,
         feedback: fb("명사형 = 앞 강세, 동사형 = 뒤 강세.", "a WORKout / work OUT", "a BREAKdown / break DOWN.", "The car had a breakdown.", "차가 고장 났다."),
@@ -216,7 +216,7 @@ export const b1Unit15: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:fall-out", "vocab:make-up"], prompt: "Jisu and Hana ___ last week, but they ___ yesterday.",
         options: [
           { text: "fell out / made up", why: "정답. 싸웠다가 화해했다." },
-          { text: "made up / fell out", why: "순서가 반대입니다." },
+          { text: "made up / fell out", why: "fall out은 싸우다, make up은 화해하다입니다. 먼저 싸우고 나중에 화해해야 하니 순서가 반대입니다." },
           { text: "got on / looked after", why: "but과 맞지 않습니다." },
         ],
         answer: 0,
@@ -316,8 +316,8 @@ export const b1Unit15: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:grow-up"], passage: MOVING, question: "Why was the writer nervous about moving?",
         options: [
           { text: "He had always lived in Seoul.", why: "정답: 'I grew up in Seoul, and I had never lived anywhere else.'" },
-          { text: "He didn't like his new job.", why: "본문에 없습니다." },
-          { text: "Daejeon is very expensive.", why: "본문에 없습니다." },
+          { text: "He didn't like his new job.", why: "새 일이 싫다는 말은 없습니다. so I was nervous의 so 앞에 서울에서만 살았다는 이유가 나옵니다." },
+          { text: "Daejeon is very expensive.", why: "대전 물가는 나오지 않습니다. I had never lived anywhere else가 이유입니다." },
         ],
         answer: 0,
         feedback: fb("grew up = 자랐다.", "I grew up in Seoul, and I had never lived anywhere else", "had never = 그 전까지 한 번도.", "I grew up by the sea.", "나는 바닷가에서 자랐다."),
@@ -325,7 +325,7 @@ export const b1Unit15: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:run-out-of"], passage: MOVING, question: "What does 'I ran out of things to do every weekend' mean?",
         options: [
-          { text: "He was very busy at weekends.", why: "반대입니다." },
+          { text: "He was very busy at weekends.", why: "run out of는 '다 떨어지다'입니다. 할 일이 다 떨어졌으니 바빴다는 말과 반대입니다." },
           { text: "He had nothing to do at weekends.", why: "정답." },
           { text: "He ran every weekend.", why: "run out of는 달리기와 무관합니다." },
         ],
@@ -347,7 +347,7 @@ export const b1Unit15: Lesson[] = [
         options: [
           { text: "The heating was broken for a long time.", why: "정답: 'Our landlord took weeks to sort out the broken heating, and we had to put up with a cold flat.'" },
           { text: "They had no electricity.", why: "전기 요금 때문에 다퉜을 뿐입니다." },
-          { text: "The landlord asked them to leave.", why: "본문에 없습니다." },
+          { text: "The landlord asked them to leave.", why: "집주인은 수리를 늦게 해 주었을 뿐 나가라고 하지 않았습니다. 문제는 고장 난 난방입니다." },
         ],
         answer: 0,
         feedback: fb("sort out + put up with.", "took weeks to sort out the broken heating … put up with a cold flat", "took weeks = 몇 주가 걸렸다.", "We had to put up with the cold.", "추위를 참아야 했다."),
@@ -355,9 +355,9 @@ export const b1Unit15: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:give-up"], passage: MOVING, question: "What is the writer's advice?",
         options: [
-          { text: "Stay at home until you feel better.", why: "반대입니다." },
+          { text: "Stay at home until you feel better.", why: "집에 있으라는 말과 반대로 say yes to every invitation, 모든 초대에 응하라고 했습니다." },
           { text: "Accept every invitation and don't give up too early.", why: "정답." },
-          { text: "Live alone.", why: "본문에 없습니다." },
+          { text: "Live alone.", why: "혼자 살라는 말은 없습니다. 오히려 함께 산 친구들 덕분에 좋아졌다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("say yes to every invitation, don't give up.", "say yes to every invitation, and don't give up in the first month", "give up = 포기하다.", "Don't give up!", "포기하지 마!"),
@@ -510,9 +510,9 @@ export const b1Unit15: Lesson[] = [
       {
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:phrasal-verb-word-order"], prompt: "Your jacket is on the floor. ___!",
         options: [
-          { text: "Pick up it", why: "대명사는 가운데." },
+          { text: "Pick up it", why: "목적어가 대명사 it이면 pick과 up 사이에 넣어야 합니다: Pick it up." },
           { text: "Pick it up", why: "정답." },
-          { text: "It pick up", why: "어순이 틀렸습니다." },
+          { text: "It pick up", why: "명령문은 동사로 시작합니다. it은 pick 뒤, up 앞에 둡니다." },
         ],
         answer: 1,
         feedback: fb("분리형 + 대명사 = 가운데.", "Pick it up!", "[피키럽].", "Put it away.", "치워."),
@@ -531,7 +531,7 @@ export const b1Unit15: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:put-up-with"], prompt: "'I can't put up with this heat.' The speaker ___.",
         options: [
           { text: "can't tolerate the heat", why: "정답." },
-          { text: "wants more heat", why: "반대입니다." },
+          { text: "wants more heat", why: "put up with는 '참다'입니다. can't가 붙어 더위를 견딜 수 없다는 뜻이므로 반대입니다." },
           { text: "is building something", why: "put up(세우다)과 혼동." },
         ],
         answer: 0,
@@ -550,9 +550,9 @@ export const b1Unit15: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: MOVING, question: "What does the writer do now in his free time?",
         options: [
-          { text: "He stays at home every weekend.", why: "처음에만 그랬습니다." },
+          { text: "He stays at home every weekend.", why: "할 일이 없던 것은 처음 몇 주의 일입니다. Now로 시작하는 문장이 지금의 생활입니다." },
           { text: "He goes to a running club and helps at a cooking class.", why: "정답." },
-          { text: "He goes back to Seoul every weekend.", why: "본문에 없습니다." },
+          { text: "He goes back to Seoul every weekend.", why: "주말마다 서울에 간다는 말은 없습니다. 러닝 클럽과 요리 수업에 간다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("Now I've joined …", "Now I've joined a running club and a Korean cooking class", "join = 가입하다.", "I joined a book club.", "독서 모임에 가입했다."),

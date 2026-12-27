@@ -342,8 +342,8 @@ export const a2Unit13: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:twice"], passage: BUCKET, question: "How many times has Hana been scuba diving?",
         options: [
-          { text: "Once", why: "본문과 다릅니다." },
-          { text: "Twice", why: "본문과 다릅니다." },
+          { text: "Once", why: "한 번 한 것은 번지점프입니다. scuba diving 뒤에는 three times라고 했습니다." },
+          { text: "Twice", why: "두 번은 나오지 않습니다. three times가 횟수입니다." },
           { text: "Three times", why: "정답: 'I've been scuba diving three times.'" },
         ],
         answer: 2,
@@ -364,7 +364,7 @@ export const a2Unit13: Lesson[] = [
         options: [
           { text: "Taking him to Jeju by plane and going on a boat trip", why: "정답: 'Next spring, my family is taking me to Jeju by plane, and we're going on a boat trip.'" },
           { text: "Teaching him to swim", why: "수영은 작년에 배웠습니다." },
-          { text: "Moving to Seoul", why: "본문에 없습니다." },
+          { text: "Moving to Seoul", why: "서울로 이사한다는 말은 없습니다. Next spring 뒤의 taking me to Jeju by plane을 보세요." },
         ],
         answer: 0,
         feedback: fb("정해진 미래 계획이 현재진행형으로 쓰였습니다.", "Next spring, my family is taking me …", "11단원의 '약속의 현재진행형'입니다.", "We're going to Jeju next month.", "다음 달에 제주 가."),
@@ -563,7 +563,7 @@ export const a2Unit13: Lesson[] = [
         options: [
           { text: "To drive", why: "운전은 Daniel의 목표입니다." },
           { text: "To swim", why: "정답: 'Last year, I finally learned to swim.'" },
-          { text: "To fly", why: "본문에 없습니다." },
+          { text: "To fly", why: "비행기는 타 본 적이 없다고 했을 뿐입니다. learned to 뒤의 swim이 배운 것입니다." },
         ],
         answer: 1,
         feedback: fb("Last year(특정 과거)라서 과거시제 learned입니다.", "Last year, I finally learned to …", "finally = 드디어.", "Last month, I learned to cook pasta.", "지난달에 파스타 만드는 법을 배웠어."),

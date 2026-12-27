@@ -34,7 +34,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "deal-breaker", why: "정답. 그것이 없으면 거래 불가인 조건." },
             { text: "win-win", why: "양쪽 모두 이득인 상황입니다." },
-            { text: "counteroffer", why: "역제안입니다." },
+            { text: "counteroffer", why: "counteroffer는 상대 제안에 내놓는 역제안입니다. 안 되면 거래를 포기할 조건은 deal-breaker입니다." },
           ],
           answer: 0,
           feedback: fb("deal-breaker = 거래를 깨는 조건.", "That's a deal-breaker for me.", "비격식 표현.", "Price isn't a deal-breaker.", "가격은 결정적 문제가 아니다."),
@@ -124,7 +124,7 @@ export const b2u16: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:tentative-intonation"], prompt: "Which intonation makes 'We could look at the price' sound like an open suggestion?",
           options: [
             { text: "A fall-rise at the end (↘↗)", why: "정답. 하강-상승은 '어떠세요?'라는 열린 느낌." },
-            { text: "A sharp fall at the end (↘)", why: "단정적으로 들립니다." },
+            { text: "A sharp fall at the end (↘)", why: "끝을 뚝 떨어뜨리면 이미 결정한 말처럼 들립니다. 열린 제안은 끝을 내렸다가 살짝 올립니다." },
             { text: "Flat with no change", why: "관심 없는 것처럼 들립니다." },
           ],
           answer: 0,
@@ -220,7 +220,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "clause", why: "정답. 계약서의 조항." },
             { text: "claws", why: "발톱이라는 뜻의 동음어입니다." },
-            { text: "cause", why: "원인입니다." },
+            { text: "cause", why: "cause는 '원인'입니다. 계약서의 조항은 l이 들어간 clause입니다." },
           ],
           answer: 0,
           feedback: fb("clause = 조항.", "There's a clause in the contract.", "a cancellation clause.", "Read clause 4.", "4조를 읽어 보세요."),
@@ -235,7 +235,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "binding", why: "정답. 법적 구속력이 있는." },
             { text: "bound", why: "be bound to(~해야 한다)와 혼동하기 쉬운 형태로, 여기서는 binding이 맞습니다." },
-            { text: "bonding", why: "유대라는 뜻입니다." },
+            { text: "bonding", why: "bonding은 '유대감 형성'입니다. 법적으로 구속력이 있다는 말은 binding입니다." },
           ],
           answer: 0,
           feedback: fb("legally binding.", "The agreement is legally binding.", "non-binding = 구속력 없는.", "a binding contract", "구속력 있는 계약"),
@@ -297,8 +297,8 @@ export const b2u16: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:tentative-would-could"], prompt: "Which word softens this sentence most? 'The price is ___ high for our budget.'",
           options: [
             { text: "a little", why: "정답. 문제를 작게 표현해 완곡하게." },
-            { text: "extremely", why: "오히려 강조합니다." },
-            { text: "absolutely", why: "강조어입니다." },
+            { text: "extremely", why: "extremely는 '극도로'라서 오히려 더 세게 들립니다. 부드럽게 하려면 a little을 넣으세요." },
+            { text: "absolutely", why: "absolutely는 뜻을 강하게 만드는 말입니다. 부드럽게 하려면 a little을 넣으세요." },
           ],
           answer: 0,
           feedback: fb("완곡어: a little, slightly, a bit.", "The price is a little high for our budget.", "문제를 축소해 말하기.", "It's slightly over budget.", "예산을 약간 넘어요."),
@@ -335,7 +335,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "Both sisters could have got everything they needed if they had talked about their interests.", why: "정답. 3조건문." },
             { text: "Cutting things in half is always the fairest solution.", why: "이야기는 그 반대를 보여 줍니다." },
-            { text: "One sister was more stubborn than the other.", why: "본문에 없습니다." },
+            { text: "One sister was more stubborn than the other.", why: "고집 이야기는 네 번째 원칙에 나옵니다. 오렌지 이야기는 서로 '왜' 원하는지 말하지 않은 것이 핵심입니다." },
           ],
           answer: 0,
           feedback: fb("3조건문으로 교훈 전달.", "If they had discussed their interests …, each could have had everything she needed.", "If + had p.p., could have p.p.", "We could have saved money.", "돈을 아낄 수도 있었는데."),
@@ -344,8 +344,8 @@ export const b2u16: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: CASE, question: "Which of these is NOT one of the four principles?",
           options: [
             { text: "Always make the first offer.", why: "정답. 네 원칙에 없습니다." },
-            { text: "Separate the people from the problem.", why: "첫 번째 원칙입니다." },
-            { text: "Insist on using objective criteria.", why: "네 번째 원칙입니다." },
+            { text: "Separate the people from the problem.", why: "First 뒤에 나온 첫 번째 원칙입니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
+            { text: "Insist on using objective criteria.", why: "Finally 뒤에 나온 네 번째 원칙입니다. NOT이 있으니 본문에 없는 것을 골라야 합니다." },
           ],
           answer: 0,
           feedback: fb("First / Second / Third / Finally로 목록 찾기.", "First, separate the people from the problem …", "열거 신호어.", "First, … Finally, …", "첫째, … 마지막으로, …"),
@@ -354,8 +354,8 @@ export const b2u16: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: CASE, question: "What does BATNA stand for?",
           options: [
             { text: "Best alternative to a negotiated agreement", why: "정답." },
-            { text: "Best agreement through negotiation and action", why: "본문과 다릅니다." },
-            { text: "Basic aim of the negotiation", why: "본문과 다릅니다." },
+            { text: "Best agreement through negotiation and action", why: "글자를 맞춰 지어낸 말입니다. 따옴표 안의 best alternative to a negotiated agreement가 뜻입니다." },
+            { text: "Basic aim of the negotiation", why: "목표가 아니라 협상이 깨졌을 때의 대안입니다. 핵심 단어는 alternative입니다." },
           ],
           answer: 0,
           feedback: fb("약어 정의.", "BATNA, the 'best alternative to a negotiated agreement'", "stand for = ~의 약자이다.", "What does UN stand for?", "UN은 무엇의 약자인가요?"),
@@ -364,8 +364,8 @@ export const b2u16: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:conditionals-without-if"], passage: CASE, question: "What warning does the text give about using your BATNA?",
           options: [
             { text: "Don't use it as a threat too early.", why: "정답. provided that 조건." },
-            { text: "Never tell anyone about it.", why: "본문에 없습니다." },
-            { text: "Always accept the first offer.", why: "본문과 반대입니다." },
+            { text: "Never tell anyone about it.", why: "비밀로 하라는 말은 없습니다. provided that 뒤의 not use it as a threat too early가 주의점입니다." },
+            { text: "Always accept the first offer.", why: "나쁜 조건이면 받지 말고 물러나는 편이 현명하다고 했으므로 반대입니다." },
           ],
           answer: 0,
           feedback: fb("provided that = ~라는 조건으로.", "provided that you do not use it as a threat too early", "조건 접속사.", "provided that you're careful", "조심한다면"),
@@ -375,7 +375,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "when to walk away from a bad deal", why: "정답." },
             { text: "how to cut an orange", why: "이야기와 혼동하지 마세요." },
-            { text: "which book to read", why: "본문과 관계없습니다." },
+            { text: "which book to read", why: "책을 고르는 일과 관계없습니다. tells you when 뒤의 walk away가 답입니다." },
           ],
           answer: 0,
           feedback: fb("마지막 문장.", "it would be wiser to walk away than to accept a bad deal", "walk away = 협상에서 물러나다.", "Be ready to walk away.", "물러날 준비를 하라."),
@@ -574,7 +574,7 @@ export const b2u16: UnitContent = {
           options: [
             { text: "Roger Fisher and William Ury", why: "정답." },
             { text: "Two sisters", why: "이야기 속 인물입니다." },
-            { text: "The Harvard Business Review", why: "본문과 다릅니다." },
+            { text: "The Harvard Business Review", why: "Harvard Negotiation Project에 속한 두 사람이 썼습니다. 잡지 Harvard Business Review는 나오지 않습니다." },
           ],
           answer: 0,
           feedback: fb("첫 문장 정보.", "Roger Fisher and William Ury of the Harvard Negotiation Project published Getting to Yes", "publish = 출판하다.", "It was published in 1981.", "1981년에 출판되었다."),

@@ -44,9 +44,9 @@ export const b2Unit5: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:foresee"], prompt: "'I don't foresee any problems.' The speaker ___.",
         options: [
-          { text: "has seen problems before", why: "fore- = 미리." },
+          { text: "has seen problems before", why: "fore-는 '미리'라는 뜻이라 앞으로의 일을 말합니다. 전에 겪었다는 뜻이 아닙니다." },
           { text: "doesn't expect problems in the future", why: "정답." },
-          { text: "is looking for problems", why: "뜻이 다릅니다." },
+          { text: "is looking for problems", why: "문제를 찾는다는 뜻이 아닙니다. foresee는 앞일을 내다보는 것입니다." },
         ],
         answer: 1,
         feedback: fb("foresee = 예견하다.", "I don't foresee any problems.", "in the foreseeable future.", "Nobody foresaw the crisis.", "아무도 그 위기를 예견하지 못했다."),
@@ -73,7 +73,7 @@ export const b2Unit5: Lesson[] = [
         id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:future-continuous-predictions"], prompt: "In twenty years, most people ___ electric cars.",
         options: [
           { text: "will be driving", why: "정답. 그 시점의 일상화된 모습." },
-          { text: "will driving", why: "be가 빠졌습니다." },
+          { text: "will driving", why: "will 뒤에는 동사원형이 와야 하므로 be가 빠지면 안 됩니다: will be driving." },
           { text: "are driving", why: "20년 후의 예측에는 will이 필요합니다." },
         ],
         answer: 0,
@@ -94,7 +94,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "It's a sudden decision.", why: "즉석 결정은 will + 원형." },
           { text: "It will happen naturally as part of normal routine.", why: "정답." },
-          { text: "It already happened.", why: "미래입니다." },
+          { text: "It already happened.", why: "tomorrow가 있으니 아직 일어나지 않은 일입니다. 평소 일정상 자연히 그렇게 된다는 뜻입니다." },
         ],
         answer: 1,
         feedback: fb("자연스러운 흐름 = will be -ing.", "I'll be seeing Jina at work tomorrow anyway.", "부탁을 들어줄 때 유용.", "I'll be passing the shop, so I'll get some milk.", "가게 앞을 지나갈 거니까 우유를 사 올게."),
@@ -137,7 +137,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "have", why: "have는 약형입니다." },
           { text: "won't", why: "정답. 부정어 won't에 강세가 옵니다 (finished와 함께)." },
-          { text: "I", why: "대명사는 약하게." },
+          { text: "I", why: "대명사 I는 보통 약하게 읽습니다. 부정의 뜻을 담은 won't가 강해집니다." },
         ],
         answer: 1,
         feedback: fb("부정 won't + 과거분사에 강세.", "by FRIday, I WON'T have FINished", "won't have [워운터브].", "They won't have heard.", "그들은 못 들었을 거야."),
@@ -219,8 +219,8 @@ export const b2Unit5: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:automation"], prompt: "Robots now do many jobs that people used to do in factories. This is called ___.",
         options: [
           { text: "automation", why: "정답." },
-          { text: "surveillance", why: "감시입니다." },
-          { text: "privacy", why: "사생활입니다." },
+          { text: "surveillance", why: "surveillance는 '감시'입니다. 기계가 사람 일을 대신하는 것은 automation입니다." },
+          { text: "privacy", why: "privacy는 '사생활'입니다. 기계가 사람 일을 대신하는 것은 automation입니다." },
         ],
         answer: 0,
         feedback: fb("automation = 자동화.", "Automation has replaced many factory jobs.", "automate / automatic.", "The process is fully automated.", "그 과정은 완전히 자동화되어 있다."),
@@ -244,8 +244,8 @@ export const b2Unit5: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:digital-divide"], prompt: "'The digital divide' refers to ___.",
         options: [
           { text: "the gap between people who have access to technology and people who don't", why: "정답." },
-          { text: "a broken computer screen", why: "뜻이 다릅니다." },
-          { text: "the division of a file into parts", why: "뜻이 다릅니다." },
+          { text: "a broken computer screen", why: "화면이 깨진 것과 관계없습니다. divide는 여기서 사람들 사이의 '격차'입니다." },
+          { text: "the division of a file into parts", why: "파일을 나누는 것이 아닙니다. 기술을 쓸 수 있는 사람과 없는 사람의 격차를 말합니다." },
         ],
         answer: 0,
         feedback: fb("digital divide = 정보 격차.", "We need to close the digital divide.", "bridge / close the divide.", "The divide between rich and poor is growing.", "빈부 격차가 커지고 있다."),
@@ -325,7 +325,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "About 55%", why: "55%는 2018년 당시의 수치입니다." },
           { text: "Around 68%", why: "정답." },
-          { text: "Almost 100%", why: "본문에 없습니다." },
+          { text: "Almost 100%", why: "100%는 나오지 않습니다. by 2050 뒤의 around 68%가 답이고, 55%는 2018년 수치입니다." },
         ],
         answer: 1,
         feedback: fb("is expected to rise to = ~로 증가할 것으로 예상된다.", "by 2050 this figure is expected to rise to around 68%", "figure = 수치.", "The figure rose to 10%.", "그 수치는 10%로 올랐다."),
@@ -345,7 +345,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "Mostly in private petrol cars", why: "자가용은 줄어들 것으로 예측합니다." },
           { text: "By electric buses, trains, bicycles and maybe self-driving taxis", why: "정답." },
-          { text: "Only on foot", why: "본문에 없습니다." },
+          { text: "Only on foot", why: "걷기만 한다는 말은 없습니다. will be travelling by 뒤에 교통수단이 나열됩니다." },
         ],
         answer: 1,
         feedback: fb("will be travelling = 그 시점의 일상.", "people will be travelling by electric buses, trains and bicycles", "may even be using = ~하고 있을지도.", "We'll be travelling by train.", "우리는 기차로 이동하고 있을 것이다."),
@@ -353,9 +353,9 @@ export const b2Unit5: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:surveillance", "vocab:privacy"], passage: CITIES, question: "What are critics worried about?",
         options: [
-          { text: "That cities will become too quiet", why: "본문에 없습니다." },
+          { text: "That cities will become too quiet", why: "조용해진다는 걱정은 없습니다. Critics warn that 뒤의 감시와 사생활을 보세요." },
           { text: "More surveillance and less privacy, and pressure on housing, water and transport", why: "정답." },
-          { text: "That there will be too many trees", why: "본문에 없습니다." },
+          { text: "That there will be too many trees", why: "나무가 많아진다는 걱정은 없습니다. 비판자들은 감시, 사생활, 주택과 물을 걱정합니다." },
         ],
         answer: 1,
         feedback: fb("However, not everyone is optimistic. → 반대 관점.", "more sensors and cameras could mean more surveillance and less privacy", "put pressure on = ~에 부담을 주다.", "It puts pressure on the system.", "그것은 체계에 부담을 준다."),
@@ -365,7 +365,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "are planned / scheduled to", why: "정답. 일정상 예정." },
           { text: "are caused by", why: "due to + 명사(원인)와 다른 용법입니다." },
-          { text: "have already", why: "아직 시행 전입니다." },
+          { text: "have already", why: "be due to는 예정을 나타냅니다. over the next few years도 아직 시행 전임을 보여 줍니다." },
         ],
         answer: 0,
         feedback: fb("be due to + 원형 = ~할 예정.", "are due to come into force", "come into force = (법이) 시행되다.", "The law is due to change in May.", "그 법은 5월에 바뀔 예정이다."),
@@ -488,9 +488,9 @@ export const b2Unit5: Lesson[] = [
       {
         id: `${U}-l10-e4`, type: "mcq", tags: ["grammar:be-about-to-due-to"], prompt: "Headline: 'PRESIDENT TO VISIT KOREA'. What does it mean?",
         options: [
-          { text: "The president visited Korea.", why: "과거가 아닙니다." },
+          { text: "The president visited Korea.", why: "신문 제목의 to + 동사는 앞으로의 일입니다. 이미 방문했다면 현재형 VISITS를 씁니다." },
           { text: "The president is officially planning to visit Korea.", why: "정답. be to = 공식 계획." },
-          { text: "The president wants to visit Korea but can't.", why: "그런 뜻은 없습니다." },
+          { text: "The president wants to visit Korea but can't.", why: "제목의 to는 want to가 아니라 is to(~할 예정이다)를 줄인 것입니다." },
         ],
         answer: 1,
         feedback: fb("헤드라인 to = is to (공식 계획).", "The president is to visit Korea.", "뉴스·공지문.", "Two hundred jobs are to be cut.", "200개의 일자리가 감축될 예정이다."),
@@ -547,7 +547,7 @@ export const b2Unit5: Lesson[] = [
         options: [
           { text: "By the time you will read this, I'll have left.", why: "by the time 절에는 현재시제." },
           { text: "By the time you read this, I'll have left.", why: "정답." },
-          { text: "By the time you read this, I left.", why: "주절은 미래완료." },
+          { text: "By the time you read this, I left.", why: "미래의 한 시점까지 끝나 있을 일이므로 주절은 과거형이 아니라 will have + p.p.입니다." },
         ],
         answer: 1,
         feedback: fb("by the time + 현재, 주절 will have + p.p.", "By the time you read this, I'll have left.", "편지·메모의 단골 표현.", "By the time you wake up, I'll have gone.", "네가 일어날 때쯤이면 나는 가고 없을 거야."),
@@ -566,8 +566,8 @@ export const b2Unit5: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: CITIES, question: "What do architects predict about rooftops?",
         options: [
           { text: "Many will have been turned into gardens or covered with solar panels.", why: "정답." },
-          { text: "They will all be used as car parks.", why: "본문에 없습니다." },
-          { text: "They will be removed from buildings.", why: "본문에 없습니다." },
+          { text: "They will all be used as car parks.", why: "주차장은 나오지 않습니다. many rooftops 뒤의 gardens와 solar panels를 보세요." },
+          { text: "They will be removed from buildings.", why: "옥상을 없앤다는 말은 없습니다. turned into gardens는 정원으로 바뀐다는 뜻입니다." },
         ],
         answer: 0,
         feedback: fb("will have been turned into = ~로 바뀌어 있을 것 (완료 수동).", "many rooftops will have been turned into gardens", "turn A into B.", "The factory has been turned into a museum.", "그 공장은 박물관으로 바뀌었다."),

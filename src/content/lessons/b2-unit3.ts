@@ -71,7 +71,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "is said to be", why: "정답." },
           { text: "is said that it is", why: "It is said that the castle is …로 써야 합니다." },
-          { text: "says to be", why: "수동태가 필요합니다." },
+          { text: "says to be", why: "성이 말하는 것이 아니라 '~라고 말해지는' 것이므로 수동태 is said to be를 씁니다." },
         ],
         answer: 0,
         feedback: fb("주어 + is said to + 원형.", "The castle is said to be over 800 years old.", "= It is said that the castle is …", "He is said to be very rich.", "그는 매우 부자라고 한다."),
@@ -91,7 +91,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "considered it in the past", why: "to be -ing = 지금 진행 중." },
           { text: "is probably considering it now", why: "정답." },
-          { text: "will consider it next year", why: "미래가 아닙니다." },
+          { text: "will consider it next year", why: "to be considering은 지금 진행 중인 일을 나타냅니다. 내년의 계획이라는 뜻은 없습니다." },
         ],
         answer: 1,
         feedback: fb("to be + -ing = 지금 진행 중인 일.", "is thought to be considering", "to + 원형 / to be -ing / to have p.p.", "She is believed to be living abroad.", "그녀는 해외에 살고 있는 것으로 여겨진다."),
@@ -217,7 +217,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "plumber", why: "정답. 배관공." },
           { text: "mechanic", why: "정비사는 자동차를 고칩니다." },
-          { text: "spokesperson", why: "대변인입니다." },
+          { text: "spokesperson", why: "spokesperson은 '대변인'입니다. 배관 문제는 plumber를 부릅니다." },
         ],
         answer: 0,
         feedback: fb("plumber = 배관공 (b 묵음).", "call a plumber", "[플러머r].", "The plumber fixed the leak.", "배관공이 누수를 고쳤다."),
@@ -242,7 +242,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "It can't be fixed.", why: "정답." },
           { text: "It's being repaired now.", why: "beyond = ~의 범위를 넘어선." },
-          { text: "It was repaired quickly.", why: "반대입니다." },
+          { text: "It was repaired quickly.", why: "beyond repair는 '고칠 수 있는 범위를 넘은'입니다. 빨리 고쳤다는 말과 반대입니다." },
         ],
         answer: 0,
         feedback: fb("beyond repair = 고칠 수 없는.", "My phone is beyond repair.", "beyond belief = 믿을 수 없을 만큼.", "The car was damaged beyond repair.", "차는 수리가 불가능할 정도로 망가졌다."),
@@ -270,7 +270,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "cut your hair", why: "직접 잘랐냐는 이상한 질문이 됩니다." },
           { text: "have your hair cut", why: "정답. 미용실에서 자름." },
-          { text: "have cut your hair", why: "어순이 틀렸습니다." },
+          { text: "have cut your hair", why: "have cut your hair는 직접 잘랐다는 뜻이 됩니다. 남에게 맡기면 have + your hair + cut 순서입니다." },
         ],
         answer: 1,
         feedback: fb("have + 목적어 + p.p.", "Where did you have your hair cut?", "did + 원형 have.", "I get my hair cut every month.", "매달 머리를 자른다."),
@@ -322,7 +322,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "In its head", why: "3분의 1 정도만 머리에 있습니다." },
           { text: "In its arms", why: "정답: 'about two-thirds of them are found in its arms.'" },
-          { text: "In its eyes", why: "본문에 없습니다." },
+          { text: "In its eyes", why: "눈은 나오지 않습니다. two-thirds of them are found in its arms가 답입니다." },
         ],
         answer: 1,
         feedback: fb("are found in = ~에 있다 (수동).", "two-thirds of them are found in its arms", "rather than = ~가 아니라.", "Most of it is found in the sea.", "그 대부분은 바다에서 발견된다."),
@@ -332,7 +332,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "It's an exact, counted number.", why: "estimated = 추정." },
           { text: "It's an approximate figure from scientists.", why: "정답." },
-          { text: "It's a rumour with no evidence.", why: "과학적 추정치입니다." },
+          { text: "It's a rumour with no evidence.", why: "is estimated to는 과학자들이 추정했다는 표현입니다. 근거 없는 소문이 아닙니다." },
         ],
         answer: 1,
         feedback: fb("is estimated to = 추정된다.", "is estimated to have around 500 million neurons", "around = 약.", "The cost is estimated at $5 million.", "비용은 약 500만 달러로 추정된다."),
@@ -360,7 +360,7 @@ export const b2Unit3: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:passive-infinitives-gerunds"], passage: OCTOPUS, question: "Why do some researchers think octopuses should be protected by law?",
         options: [
-          { text: "Because they are very rare", why: "본문에 없습니다." },
+          { text: "Because they are very rare", why: "희귀하다는 말은 없습니다. because 뒤의 appear to feel pain이 이유입니다." },
           { text: "Because they seem to feel pain and dislike being handled roughly", why: "정답." },
           { text: "Because they escape from aquariums", why: "법적 보호의 이유가 아닙니다." },
         ],
@@ -464,7 +464,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "interrupting", why: "내가 남의 말을 끊는다는 뜻이 됩니다." },
           { text: "being interrupted", why: "정답. 내 말이 끊기는 것." },
-          { text: "to interrupt", why: "능동 의미가 됩니다." },
+          { text: "to interrupt", why: "to interrupt는 내가 남의 말을 끊는다는 뜻입니다. 끊기는 쪽이므로 수동형 being interrupted입니다." },
         ],
         answer: 1,
         feedback: fb("주어가 동작을 받음 = being + p.p.", "I hate being interrupted.", "hate + -ing.", "Nobody likes being ignored.", "무시당하는 걸 좋아하는 사람은 없다."),
@@ -516,7 +516,7 @@ export const b2Unit3: Lesson[] = [
         options: [
           { text: "have it fixed", why: "정답. 전문가에게 맡김." },
           { text: "have fixed it", why: "현재완료(직접 고쳤다)가 됩니다." },
-          { text: "fix it have", why: "어순이 틀렸습니다." },
+          { text: "fix it have", why: "have 뒤에는 사물이 먼저, 과거분사가 나중입니다: have it fixed." },
         ],
         answer: 0,
         feedback: fb("have + 목적어 + p.p.", "I'm going to have it fixed.", "목적어 → 과거분사.", "Get it checked.", "점검받아 봐."),
@@ -535,8 +535,8 @@ export const b2Unit3: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:mechanic"], prompt: "Who would you call to service your car?",
         options: [
           { text: "A mechanic", why: "정답." },
-          { text: "A plumber", why: "배관공입니다." },
-          { text: "A spokesperson", why: "대변인입니다." },
+          { text: "A plumber", why: "plumber는 배관공입니다. 차를 점검하는 사람은 mechanic입니다." },
+          { text: "A spokesperson", why: "spokesperson은 대변인입니다. 차를 점검하는 사람은 mechanic입니다." },
         ],
         answer: 0,
         feedback: fb("mechanic = 정비사.", "Take it to a mechanic.", "ch = [k].", "The mechanic checked the engine.", "정비사가 엔진을 점검했다."),
@@ -555,7 +555,7 @@ export const b2Unit3: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: OCTOPUS, question: "Why was the 2009 discovery in Indonesia important?",
         options: [
           { text: "It was believed to be one of the first records of tool use by an invertebrate.", why: "정답." },
-          { text: "It proved octopuses can live on land.", why: "본문에 없습니다." },
+          { text: "It proved octopuses can live on land.", why: "육지에서 산다는 말은 없습니다. one of the first times that tool use was recorded가 중요한 이유입니다." },
           { text: "It showed octopuses eat coconuts.", why: "껍데기를 은신처로 썼을 뿐입니다." },
         ],
         answer: 0,

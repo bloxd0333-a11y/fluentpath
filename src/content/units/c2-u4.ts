@@ -34,7 +34,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "induction", why: "정답. 개별 관찰에서 일반 결론으로 (귀납)." },
             { text: "deduction", why: "연역은 일반 원리에서 개별 결론을 끌어냅니다." },
-            { text: "tautology", why: "동어반복이 아닙니다." },
+            { text: "tautology", why: "같은 말을 되풀이한 동어반복이 아닙니다. 본 사례들에서 '모든 백조'로 넓힌 귀납입니다." },
           ],
           answer: 0,
           feedback: fb("induction = 귀납 (결론이 틀릴 수 있음).", "Black swans were later found in Australia.", "귀납의 한계를 보여 주는 고전적 예.", "inductive reasoning", "귀납적 추론"),
@@ -71,7 +71,7 @@ export const c2u4: UnitContent = {
           id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:precise-qualification"], prompt: "Which claim is the most precisely qualified?",
           options: [
             { text: "By and large, the policy has reduced unemployment, at least in urban areas.", why: "정답. 범위(by and large)와 조건(at least in urban areas) 한정." },
-            { text: "The policy has completely solved unemployment everywhere.", why: "과도한 일반화입니다." },
+            { text: "The policy has completely solved unemployment everywhere.", why: "completely와 everywhere가 주장을 끝까지 넓힙니다. By and large와 at least로 범위를 좁히세요." },
             { text: "The policy maybe did something, perhaps.", why: "지나치게 모호해 주장이 없습니다." },
           ],
           answer: 0,
@@ -97,7 +97,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "It limits the claim to cases where other factors don't change", why: "정답. 다른 조건이 같다면." },
             { text: "It means the claim is always true", why: "오히려 조건을 붙여 한정합니다." },
-            { text: "It means all classes are equal", why: "문자적 오해입니다." },
+            { text: "It means all classes are equal", why: "학급이 모두 같다는 뜻이 아닙니다. '다른 조건이 모두 같다면'이라며 주장의 범위를 제한합니다." },
           ],
           answer: 0,
           feedback: fb("all else being equal = ceteris paribus.", "All else being equal, smaller classes lead to better results.", "변수 통제 전제.", "all things being equal", "다른 조건이 같다면"),
@@ -236,7 +236,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "subjective", why: "정답. 주관적인." },
             { text: "objective", why: "objective는 객관적인으로 반대입니다." },
-            { text: "subject", why: "형용사가 필요합니다." },
+            { text: "subject", why: "subject는 '주제'나 '~의 영향을 받는'입니다. 사람마다 다른 '주관적인'은 subjective입니다." },
           ],
           answer: 0,
           feedback: fb("subjective ↔ objective.", "Beauty is largely subjective.", "개인의 판단에 따른.", "a subjective judgement", "주관적 판단"),
@@ -298,8 +298,8 @@ export const c2u4: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:refutation-structures"], prompt: "Which phrase concedes a point before rejecting the conclusion?",
           options: [
             { text: "Granted, the scheme is popular; however, popularity is not evidence of effectiveness.", why: "정답. 양보 + 반박." },
-            { text: "The scheme is popular and effective.", why: "반박이 없습니다." },
-            { text: "Popularity, effectiveness, whatever.", why: "논증이 아닙니다." },
+            { text: "The scheme is popular and effective.", why: "인정만 하고 반박이 없습니다. Granted로 인정한 뒤 however로 결론을 뒤집어야 합니다." },
+            { text: "Popularity, effectiveness, whatever.", why: "whatever는 논의를 포기하는 말입니다. Granted로 인정한 뒤 however로 결론을 뒤집어야 합니다." },
           ],
           answer: 0,
           feedback: fb("Granted, …; however, …", "Granted, the scheme is popular; however, popularity is not evidence of effectiveness.", "공정한 반박.", "granted", "인정하건대"),
@@ -326,7 +326,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "Philippa Foot, in 1967", why: "정답." },
             { text: "Judith Jarvis Thomson, in 1967", why: "톰슨은 이름을 붙이고 변형을 만들었습니다." },
-            { text: "An anonymous tram driver", why: "본문에 없는 내용입니다." },
+            { text: "An anonymous tram driver", why: "전차 기관사는 나오지 않습니다. first described by 뒤의 Philippa Foot이 답입니다." },
           ],
           answer: 0,
           feedback: fb("first described by.", "first described by the British philosopher Philippa Foot in 1967", "이름은 톰슨이 붙임.", "thought experiment", "사고 실험"),
@@ -336,7 +336,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "The right action produces the best overall consequences", why: "정답." },
             { text: "One should never harm anyone, whatever the result", why: "그것은 의무론적 입장에 가깝습니다." },
-            { text: "Moral decisions should be left to chance", why: "본문에 없는 내용입니다." },
+            { text: "Moral decisions should be left to chance", why: "운에 맡긴다는 말은 없습니다. according to which 뒤의 best overall consequences가 설명입니다." },
           ],
           answer: 0,
           feedback: fb("according to which = 그에 따르면.", "the right action is the one that produces the best overall consequences", "결과주의.", "overall consequences", "전체적 결과"),
@@ -355,8 +355,8 @@ export const c2u4: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:intrinsic"], passage: TROLLEY, question: "According to one explanation, why might pushing the man be wrong?",
           options: [
             { text: "He would be used merely as a means, violating his intrinsic dignity", why: "정답." },
-            { text: "He might survive the fall", why: "본문에 없는 내용입니다." },
-            { text: "The tram would not stop", why: "본문과 다릅니다." },
+            { text: "He might survive the fall", why: "떨어진 뒤 살아남는다는 말은 없습니다. used merely as a tool, 사람을 도구로만 쓰는 것이 문제입니다." },
+            { text: "The tram would not stop", why: "전차는 멈춥니다. 결과가 같은데도 사람을 도구로만 쓰는 것이 문제라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("수단으로만 사용 = 존엄 침해 (칸트적 사고).", "used merely as a tool, which violates his intrinsic dignity", "means vs side effect.", "a means to an end", "목적을 위한 수단"),
@@ -437,7 +437,7 @@ export const c2u4: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:refutation-structures"], prompt: "Which opening is the fairest way to begin a refutation?",
           options: [
             { text: "Supporters of this view point out, with some justification, that technology has made life easier in many ways.", why: "정답. 상대 주장을 공정하게 요약." },
-            { text: "Only fools believe that technology makes us happier.", why: "인신공격입니다." },
+            { text: "Only fools believe that technology makes us happier.", why: "상대를 바보라고 부르는 인신공격입니다. 공정한 반박은 with some justification처럼 일리를 먼저 인정합니다." },
             { text: "Technology is bad.", why: "근거 없는 단정입니다." },
           ],
           answer: 0,
@@ -474,7 +474,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "Being over 18 is necessary, but other conditions may also apply", why: "정답. only if = 필요조건." },
             { text: "Everyone over 18 can definitely vote", why: "그것은 충분조건(if)의 해석입니다." },
-            { text: "People under 18 can vote", why: "정반대입니다." },
+            { text: "People under 18 can vote", why: "only if는 꼭 필요한 조건입니다. 18세를 넘지 않으면 투표할 수 없으니 반대입니다." },
           ],
           answer: 0,
           feedback: fb("only if = 필요조건 (등록 등 다른 조건도 필요할 수 있음).", "You can vote only if you are over 18.", "if = 충분조건.", "only if", "~인 경우에만"),
@@ -526,7 +526,7 @@ export const c2u4: UnitContent = {
           options: [
             { text: "If you don't revise, you won't pass", why: "정답. 필요조건." },
             { text: "If you revise, you will certainly pass", why: "only if는 충분조건을 보장하지 않습니다." },
-            { text: "Revising has nothing to do with passing", why: "본문과 반대입니다." },
+            { text: "Revising has nothing to do with passing", why: "only if you revise는 복습이 꼭 필요하다는 뜻입니다. 관계없다는 말과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("only if = 필요조건.", "If you don't revise, you won't pass.", "대우 관계.", "only if", "~해야만"),
@@ -560,7 +560,7 @@ export const c2u4: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: TROLLEY, question: "What do most people say they would do in the original lever version?",
           options: [
             { text: "Pull the lever", why: "정답." },
-            { text: "Do nothing", why: "본문과 다릅니다." },
+            { text: "Do nothing", why: "Most people … say that they would pull the lever라고 했습니다. 망설이는 것은 다리에서 미는 경우입니다." },
             { text: "Push a man off the bridge", why: "그것은 변형된 다리 버전입니다." },
           ],
           answer: 0,

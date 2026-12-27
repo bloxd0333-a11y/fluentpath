@@ -351,7 +351,7 @@ export const a2Unit16: Lesson[] = [
         options: [
           { text: "Water, soil and flowers", why: "꽃은 필요한 것이 아니라 결과입니다." },
           { text: "Water, sunlight and air", why: "정답: 'Plants need three things to grow: water, sunlight and air.'" },
-          { text: "Sunlight, fruit and seeds", why: "본문과 다릅니다." },
+          { text: "Sunlight, fruit and seeds", why: "열매와 씨는 식물이 만들어 내는 것입니다. 필요한 것은 물, 햇빛, 공기입니다." },
         ],
         answer: 1,
         feedback: fb("콜론(:) 뒤에 목록이 나옵니다.", "need three things: water, sunlight and air", "목록은 A, B and C 형식.", "You need three things: flour, eggs and milk.", "세 가지가 필요해: 밀가루, 달걀, 우유."),
@@ -360,7 +360,7 @@ export const a2Unit16: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:unless"], passage: PLANTS, question: "Why do farmers plant tomato seeds in spring?",
         options: [
           { text: "Because tomato seeds need warm soil", why: "정답: 'tomato seeds need warm soil, so farmers usually plant them in spring.'" },
-          { text: "Because it rains a lot in spring", why: "본문에 없습니다." },
+          { text: "Because it rains a lot in spring", why: "봄비 이야기는 없습니다. tomato seeds need warm soil, so에서 so 앞이 이유입니다." },
           { text: "Because tomatoes need cold weather", why: "따뜻한 흙이 필요하다고 했습니다." },
         ],
         answer: 0,
@@ -369,7 +369,7 @@ export const a2Unit16: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:heat"], passage: PLANTS, question: "What does the last paragraph describe?",
         options: [
-          { text: "How to cook tomatoes", why: "본문에 없습니다." },
+          { text: "How to cook tomatoes", why: "토마토는 씨를 심는 예로만 나옵니다. 마지막 문단은 꽃, 열매, 씨로 과정이 다시 시작됨을 설명합니다." },
           { text: "How the life cycle of a plant starts again", why: "정답. 꽃 → 열매 → 새 씨앗 → 다시 시작." },
           { text: "Why leaves are green", why: "그것은 둘째 문단입니다." },
         ],
@@ -476,9 +476,9 @@ export const a2Unit16: Lesson[] = [
       {
         id: `${U}-l10-e2`, type: "mcq", tags: ["grammar:unless"], prompt: "Which means the same as 'Unless you hurry, you'll be late'?",
         options: [
-          { text: "If you hurry, you'll be late.", why: "뜻이 반대입니다." },
+          { text: "If you hurry, you'll be late.", why: "unless는 '~하지 않으면'이므로 If you don't hurry로 바꿔야 합니다. not이 빠져 뜻이 반대입니다." },
           { text: "If you don't hurry, you'll be late.", why: "정답. unless = if … not." },
-          { text: "When you hurry, you'll be late.", why: "뜻이 반대입니다." },
+          { text: "When you hurry, you'll be late.", why: "when으로 바꾸면 '서두를 때 늦는다'가 됩니다. unless는 if … not입니다." },
         ],
         answer: 1,
         feedback: fb("unless + 긍정 = if + 부정.", "unless you hurry = if you don't hurry", "not을 빼고 바꿉니다.", "Unless it rains = If it doesn't rain", "비가 오지 않으면"),
@@ -569,7 +569,7 @@ export const a2Unit16: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: PLANTS, question: "What can happen if a plant gets too much water?",
         options: [
           { text: "Its roots can die.", why: "정답: 'If it gets too much water, its roots can die.'" },
-          { text: "It grows faster.", why: "본문에 없습니다." },
+          { text: "It grows faster.", why: "더 빨리 자란다는 말은 없습니다. If it gets too much water 뒤에 its roots can die가 나옵니다." },
           { text: "Its flowers turn into fruit.", why: "그것은 다 자란 식물의 과정입니다." },
         ],
         answer: 0,

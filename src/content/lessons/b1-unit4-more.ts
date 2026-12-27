@@ -95,7 +95,7 @@ export const b1Unit4More: Lesson[] = [
       {
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:turning-point"], prompt: "'Getting that scholarship was a turning point.' What does it mean?",
         options: [
-          { text: "It was a small, unimportant event.", why: "반대입니다." },
+          { text: "It was a small, unimportant event.", why: "turning point는 방향이 바뀌는 중요한 순간입니다. 사소한 일이라는 뜻과 반대입니다." },
           { text: "It changed the direction of the speaker's life.", why: "정답." },
           { text: "The speaker turned around and went home.", why: "문자 그대로의 뜻이 아닙니다." },
         ],
@@ -177,7 +177,7 @@ export const b1Unit4More: Lesson[] = [
         options: [
           { text: "One year", why: "처음 계획이 1년이었습니다." },
           { text: "Ten years", why: "정답: 'I've lived here for ten years now.'" },
-          { text: "Since last year", why: "작년에 결혼했습니다." },
+          { text: "Since last year", why: "Last year는 결혼한 때입니다. 베를린 생활은 for ten years라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("현재완료 + for = 지금까지의 기간.", "I've lived here for ten years.", "planned to stay for one year와 구별.", "I've been here for a decade.", "여기 온 지 10년 됐다."),
@@ -187,7 +187,7 @@ export const b1Unit4More: Lesson[] = [
         options: [
           { text: "Her life was difficult and she missed home.", why: "정답. 작은 방, 카페 일, 엄마와의 통화가 힘든 첫해를 보여 줍니다." },
           { text: "She hated her job.", why: "그렇게 말하지 않았습니다." },
-          { text: "She lost her phone.", why: "본문에 없습니다." },
+          { text: "She lost her phone.", why: "cried on the phone은 전화하며 울었다는 뜻입니다. 휴대폰을 잃어버린 것이 아닙니다." },
         ],
         answer: 0,
         feedback: fb("구체적인 묘사에서 감정을 추론합니다.", "The first year was difficult.", "추론 문제는 근거 문장을 찾으세요.", "I missed my family a lot.", "가족이 많이 보고 싶었다."),
@@ -197,7 +197,7 @@ export const b1Unit4More: Lesson[] = [
         options: [
           { text: "Getting married", why: "결혼은 나중의 일입니다." },
           { text: "Joining a hiking club", why: "정답: 'Things changed when she joined a hiking club. That was the turning point.'" },
-          { text: "Opening her studio", why: "더 나중의 일입니다." },
+          { text: "Opening her studio", why: "스튜디오는 나중에 열었습니다. That was the turning point는 하이킹 클럽에 든 일을 가리킵니다." },
         ],
         answer: 1,
         feedback: fb("That was the turning point = 그때가 전환점이었다.", "Things changed when …", "turning point 앞 문장이 답입니다.", "Everything changed when I met her.", "그녀를 만났을 때 모든 것이 바뀌었다."),
@@ -207,7 +207,7 @@ export const b1Unit4More: Lesson[] = [
         options: [
           { text: "She has opened her own studio.", why: "정답: '… has opened her own small studio.'" },
           { text: "She has never worked for a company.", why: "두 회사에서 일했습니다." },
-          { text: "She got married ten years ago.", why: "작년에 결혼했습니다." },
+          { text: "She got married ten years ago.", why: "10년은 베를린에 산 기간입니다. 결혼은 Last year, 작년입니다." },
         ],
         answer: 0,
         feedback: fb("Since then + 현재완료로 지금까지의 성취를 나열합니다.", "Since then, she has got a degree, has worked …, has opened …", "Last year + 과거시제(got married).", "Since then, I've changed jobs twice.", "그 이후로 나는 이직을 두 번 했다."),
@@ -215,7 +215,7 @@ export const b1Unit4More: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:for-since-already-yet"], passage: ABROAD, question: "What has Jiwoo already decided?",
         options: [
-          { text: "To move back to Korea", why: "반대입니다." },
+          { text: "To move back to Korea", why: "Berlin is home now라고 했습니다. 아이들도 베를린에서(here) 키우기로 했습니다." },
           { text: "To raise her children in Berlin", why: "정답: 'I've already decided to raise my children here.'" },
           { text: "To stop eating kimchi", why: "아직도 매일 먹습니다." },
         ],

@@ -18,8 +18,8 @@ export const c1u16: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:track-record"], prompt: "She has a proven ___ of delivering projects on time.",
           options: [
             { text: "track record", why: "정답. 실적, 이력." },
-            { text: "record track", why: "어순이 틀렸습니다." },
-            { text: "race record", why: "경주 기록입니다." },
+            { text: "record track", why: "순서가 바뀌었습니다. '실적'은 track record로 굳어져 있습니다." },
+            { text: "race record", why: "race record는 '경주 기록'입니다. 지금까지의 '실적'은 track record입니다." },
           ],
           answer: 0,
           feedback: fb("a proven track record of + -ing.", "She has a proven track record of delivering projects on time.", "면접·이력서 필수 표현.", "a proven track record", "검증된 실적"),
@@ -34,7 +34,7 @@ export const c1u16: UnitContent = {
           options: [
             { text: "spearheaded", why: "정답. 앞장서서 이끌었다." },
             { text: "headed up to", why: "head up to는 '~로 향하다'에 가깝습니다. 이끌다는 head up (to 없이)." },
-            { text: "speared", why: "창으로 찌르다입니다." },
+            { text: "speared", why: "speared는 '창으로 찌르다'입니다. 창끝(spearhead)처럼 '앞장서 이끌다'는 spearheaded입니다." },
           ],
           answer: 0,
           feedback: fb("spearhead = 선봉에서 주도하다.", "I spearheaded a campaign that doubled our following.", "lead보다 강한 인상.", "spearhead an initiative", "계획을 주도하다"),
@@ -220,7 +220,7 @@ export const c1u16: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:delegate"], prompt: "A good manager doesn't do everything alone; she knows how to ___ tasks.",
           options: [
             { text: "delegate", why: "정답. 위임하다." },
-            { text: "delete", why: "삭제하다입니다." },
+            { text: "delete", why: "delete는 '삭제하다'입니다. 다른 사람에게 일을 '맡기다'는 delegate입니다." },
             { text: "dedicate", why: "dedicate는 바치다·헌신하다입니다." },
           ],
           answer: 0,
@@ -236,7 +236,7 @@ export const c1u16: UnitContent = {
           options: [
             { text: "resilient", why: "정답. 회복력이 있는." },
             { text: "resistant", why: "resistant는 저항하는입니다 (resistant to change)." },
-            { text: "resident", why: "거주하는입니다." },
+            { text: "resident", why: "resident는 '거주자, 거주하는'입니다. 어려움에서 다시 일어서는 성질은 resilient입니다." },
           ],
           answer: 0,
           feedback: fb("resilient = 역경을 이겨 내는.", "She proved remarkably resilient.", "명사 resilience.", "build resilience", "회복력을 기르다"),
@@ -326,7 +326,7 @@ export const c1u16: UnitContent = {
           options: [
             { text: "To cross Antarctica on foot", why: "정답." },
             { text: "To reach the South Pole first", why: "본문의 목표는 횡단이었습니다." },
-            { text: "To map the Weddell Sea", why: "본문에 없는 내용입니다." },
+            { text: "To map the Weddell Sea", why: "웨들해는 배가 얼음에 갇힌 곳입니다. set out to 뒤의 남극 횡단이 목표입니다." },
           ],
           answer: 0,
           feedback: fb("set out to = ~하려고 나서다.", "to make the first crossing of Antarctica on foot", "목표 파악.", "set out to", "~하기 시작하다"),
@@ -336,7 +336,7 @@ export const c1u16: UnitContent = {
           options: [
             { text: "He changed the goal to bringing everyone home alive", why: "정답." },
             { text: "He continued trying to cross the continent", why: "본문은 목표가 불가능해졌다고 합니다." },
-            { text: "He waited for a rescue ship to find them", why: "본문과 다릅니다." },
+            { text: "He waited for a rescue ship to find them", why: "아무도 찾지 않을 곳이라 기다리지 않고 직접 배를 몰아 도움을 구하러 갔습니다." },
           ],
           answer: 0,
           feedback: fb("he changed the goal.", "the only aim was to bring every man home alive", "적응력.", "change the goal", "목표를 바꾸다"),
@@ -345,8 +345,8 @@ export const c1u16: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:delegate"], passage: SHACKLETON, question: "Why did Shackleton keep possible troublemakers close to him?",
           options: [
             { text: "So that he could manage them", why: "정답. where he could manage them." },
-            { text: "Because they were his best friends", why: "본문에 없는 내용입니다." },
-            { text: "To punish them", why: "본문과 다릅니다." },
+            { text: "Because they were his best friends", why: "친해서가 아닙니다. where he could manage them, 관리할 수 있게 가까이 두었습니다." },
+            { text: "To punish them", why: "벌을 준다는 말은 없습니다. where he could manage them이 이유입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "made sure that men who might cause trouble stayed close to him, where he could manage them", "갈등 관리.", "cause trouble", "말썽을 일으키다"),
@@ -355,8 +355,8 @@ export const c1u16: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: SHACKLETON, question: "Why was Elephant Island a dangerous place to wait?",
           options: [
             { text: "It was remote and no one would look for them there", why: "정답." },
-            { text: "It was full of dangerous animals", why: "본문에 없는 내용입니다." },
-            { text: "It was an active volcano", why: "본문에 없는 내용입니다." },
+            { text: "It was full of dangerous animals", why: "동물은 나오지 않습니다. remote and uninhabited place where no one would ever look이 이유입니다." },
+            { text: "It was an active volcano", why: "화산은 나오지 않습니다. remote and uninhabited place where no one would ever look이 이유입니다." },
           ],
           answer: 0,
           feedback: fb("remote and uninhabited.", "a remote and uninhabited place where no one would ever look for them", "uninhabited = 사람이 살지 않는.", "uninhabited", "무인의"),
@@ -365,8 +365,8 @@ export const c1u16: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:achievement-structures"], passage: SHACKLETON, question: "In 'Having landed on the wrong side of the island, three of them then crossed …', what does 'Having landed' show?",
           options: [
             { text: "The landing happened before the crossing", why: "정답. Having + p.p. = 먼저 일어난 일." },
-            { text: "They landed after crossing the mountains", why: "순서가 반대입니다." },
-            { text: "They never landed", why: "본문과 다릅니다." },
+            { text: "They landed after crossing the mountains", why: "순서가 반대입니다. Having + 과거분사는 뒤의 crossed보다 먼저 일어난 일입니다." },
+            { text: "They never landed", why: "Having landed는 '상륙하고 나서'이므로 상륙했습니다. 섬의 반대편에 내렸을 뿐입니다." },
           ],
           answer: 0,
           feedback: fb("Having + p.p. = 선행 동작.", "Having landed on the wrong side, three of them then crossed …", "분사구문.", "having done", "~한 후에"),
@@ -583,7 +583,7 @@ export const c1u16: UnitContent = {
           id: `${U}-ex-e9`, type: "mcq", tags: ["grammar:clarification-requests"], prompt: "Your manager says 'We need to be more agile.' How do you ask politely what she means?",
           options: [
             { text: "When you say 'more agile', what exactly do you have in mind?", why: "정답." },
-            { text: "Agile? That makes no sense.", why: "공격적으로 들립니다." },
+            { text: "Agile? That makes no sense.", why: "상사의 말이 말도 안 된다고 공격하는 표현입니다. what exactly do you have in mind?로 뜻을 물으세요." },
             { text: "What you mean agile?", why: "조동사 do가 빠지고 by도 빠졌습니다." },
           ],
           answer: 0,

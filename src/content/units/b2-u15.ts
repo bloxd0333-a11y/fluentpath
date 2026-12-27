@@ -97,7 +97,7 @@ export const b2u15: UnitContent = {
           options: [
             { text: "Do come in and sit down.", why: "정답. 명령문 앞 do = 꼭 ~하세요." },
             { text: "Did come in and sit down.", why: "명령문에는 did를 쓰지 않습니다." },
-            { text: "Come do in and sit down.", why: "어순이 틀렸습니다." },
+            { text: "Come do in and sit down.", why: "강조의 do는 동사 바로 앞에 둡니다: Do come in." },
           ],
           answer: 0,
           feedback: fb("Do + 명령문 = 따뜻한 권유.", "Do come in.", "격식 있고 친절한 말투.", "Do help yourself.", "마음껏 드세요."),
@@ -323,8 +323,8 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: REVIEW, question: "Why does Chihiro have to work in the bathhouse?",
           options: [
             { text: "To save her parents, who have been turned into pigs", why: "정답." },
-            { text: "Because she wants to become a witch", why: "본문에 없습니다." },
-            { text: "To earn money for her new house", why: "본문에 없습니다." },
+            { text: "Because she wants to become a witch", why: "마녀는 목욕탕 주인 Yubaba입니다. in order to save them의 them은 부모입니다." },
+            { text: "To earn money for her new house", why: "이사는 가는 길이었을 뿐 돈 이야기는 없습니다. in order to 뒤가 목적입니다." },
           ],
           answer: 0,
           feedback: fb("in order to save them = 부모를 구하기 위해.", "Chihiro has to work in a bathhouse … in order to save them.", "in order to = 목적.", "She works hard in order to succeed.", "그녀는 성공하기 위해 열심히 일한다."),
@@ -333,7 +333,7 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:so-such"], passage: REVIEW, question: "What does the reviewer say about the animation?",
           options: [
             { text: "It is so detailed that any frame could be a picture on your wall.", why: "정답. so … that 구문." },
-            { text: "It is old-fashioned.", why: "반대 의견입니다." },
+            { text: "It is old-fashioned.", why: "구식이라는 평가와 반대로 absolutely stunning이라고 극찬했습니다." },
             { text: "It is too dark for children.", why: "어두움에 대한 언급은 일부 장면이 무섭다는 것뿐입니다." },
           ],
           answer: 0,
@@ -343,7 +343,7 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:emphatic-do"], passage: REVIEW, question: "In 'she does grow braver', what does 'does' show?",
           options: [
             { text: "The reviewer is emphasising that Chihiro really changes.", why: "정답. 강조 do." },
-            { text: "It is a question.", why: "의문문이 아닙니다." },
+            { text: "It is a question.", why: "의문문이라면 Does she grow …?처럼 주어 앞에 옵니다. 주어 뒤의 does는 동사를 강조합니다." },
             { text: "It is a mistake.", why: "문법적으로 옳은 강조 표현입니다." },
           ],
           answer: 0,
@@ -353,8 +353,8 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: REVIEW, question: "Which of these is a fact, not the reviewer's opinion?",
           options: [
             { text: "The film won the Academy Award for Best Animated Feature in 2003.", why: "정답. 확인 가능한 사실." },
-            { text: "The animation is absolutely stunning.", why: "리뷰어의 의견입니다." },
-            { text: "No-Face is both frightening and deeply sad.", why: "리뷰어의 해석입니다." },
+            { text: "The animation is absolutely stunning.", why: "stunning은 평가하는 말이라 의견입니다. 사실은 수상 기록처럼 확인할 수 있는 내용입니다." },
+            { text: "No-Face is both frightening and deeply sad.", why: "frightening과 sad는 느낌이라 의견입니다. 사실은 수상 기록처럼 확인할 수 있는 내용입니다." },
           ],
           answer: 0,
           feedback: fb("사실 vs 의견.", "Spirited Away won … the Academy Award for Best Animated Feature in 2003.", "평가 형용사(stunning)는 의견의 신호.", "In my opinion, it's stunning.", "내 생각에는 정말 멋지다."),
@@ -363,8 +363,8 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: REVIEW, question: "What criticism does the reviewer mention?",
           options: [
             { text: "Some people think the second half is slow.", why: "정답." },
-            { text: "The characters are boring.", why: "반대 의견입니다." },
-            { text: "The film is too short.", why: "본문에 없습니다." },
+            { text: "The characters are boring.", why: "인물은 memorable(기억에 남는)이라고 칭찬했습니다. 비판은 Some viewers find 뒤에 있습니다." },
+            { text: "The film is too short.", why: "짧다는 말은 없습니다. Some viewers find the second half slow가 비판입니다." },
           ],
           answer: 0,
           feedback: fb("균형 잡힌 리뷰의 단점.", "Some viewers find the second half slow.", "Even so = 그렇다 하더라도.", "Even so, I loved it.", "그래도 정말 좋았다."),
@@ -373,8 +373,8 @@ export const b2u15: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:highly"], passage: REVIEW, question: "Who does the reviewer recommend the film to?",
           options: [
             { text: "Anyone, of any age", why: "정답. highly recommend it to anyone." },
-            { text: "Only children", why: "본문과 다릅니다." },
-            { text: "Only fans of Japanese films", why: "본문에 없습니다." },
+            { text: "Only children", why: "어린아이는 몇 장면을 무서워할 수 있다고 했습니다. 추천 대상은 anyone, of any age입니다." },
+            { text: "Only fans of Japanese films", why: "일본 영화 팬으로 한정하지 않았습니다. to anyone 뒤를 읽으세요." },
           ],
           answer: 0,
           feedback: fb("결론 문단 확인.", "I would highly recommend it to anyone, of any age.", "recommend sth to sb.", "I'd recommend it to everyone.", "모두에게 추천해요."),
@@ -435,7 +435,7 @@ export const b2u15: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "vocab:highly"], prompt: "Which is the most natural way to end a recommendation?",
           options: [
             { text: "I would highly recommend it to anyone who loves history.", why: "정답. highly recommend + to + 대상." },
-            { text: "I recommend you to it.", why: "어순이 틀렸습니다." },
+            { text: "I recommend you to it.", why: "recommend 뒤에는 추천하는 것이 오고 사람은 to 뒤에 옵니다: recommend it to you." },
             { text: "It is very recommended.", why: "very recommended는 쓰지 않습니다." },
           ],
           answer: 0,
@@ -473,7 +473,7 @@ export const b2u15: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:fronting"], prompt: "'I can forgive the lateness. ___ I can't forgive.' Choose the best fronted sentence.",
           options: [
             { text: "The lying", why: "정답. 목적어를 앞으로 보내 대조." },
-            { text: "Can't the lying", why: "어순이 틀렸습니다." },
+            { text: "Can't the lying", why: "목적어만 앞으로 옮기고 can't는 뒤에 그대로 둡니다: The lying I can't forgive." },
             { text: "The lying it", why: "목적어를 반복하지 않습니다." },
           ],
           answer: 0,
@@ -494,7 +494,7 @@ export const b2u15: UnitContent = {
           options: [
             { text: "Here she comes.", why: "정답. 대명사 주어는 도치하지 않습니다." },
             { text: "Here comes she.", why: "대명사는 동사 앞에 둡니다." },
-            { text: "Comes she here.", why: "틀린 어순입니다." },
+            { text: "Comes she here.", why: "Here를 앞에 두고, 주어가 대명사이면 도치하지 않습니다: Here she comes." },
           ],
           answer: 0,
           feedback: fb("명사: Here comes Tom. 대명사: Here he comes.", "Here she comes.", "규칙 구별.", "Off they went.", "그들은 떠나갔다."),
@@ -545,7 +545,7 @@ export const b2u15: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["vocab:bitterly", "vocab:highly"], prompt: "Choose the natural collocations: 'It's ___ unlikely' and 'It was ___ cold'.",
           options: [
             { text: "highly / bitterly", why: "정답." },
-            { text: "bitterly / highly", why: "짝이 바뀌었습니다." },
+            { text: "bitterly / highly", why: "unlikely는 highly, cold는 bitterly와 함께 씁니다. 짝이 서로 바뀌었습니다." },
             { text: "deeply / highly", why: "deeply unlikely, highly cold는 쓰지 않습니다." },
           ],
           answer: 0,
@@ -572,7 +572,7 @@ export const b2u15: UnitContent = {
           options: [
             { text: "Until 2020", why: "정답." },
             { text: "Until 2003", why: "2003은 아카데미상 수상 연도입니다." },
-            { text: "It still is.", why: "본문과 다릅니다." },
+            { text: "It still is.", why: "until 2020은 2020년에 기록이 깨졌다는 뜻입니다. 지금도 1위라는 말이 아닙니다." },
           ],
           answer: 0,
           feedback: fb("숫자 정보 찾기.", "it remained the highest-grossing film in Japanese history until 2020", "remain = 계속 ~이다.", "It remained a secret.", "그것은 비밀로 남았다."),

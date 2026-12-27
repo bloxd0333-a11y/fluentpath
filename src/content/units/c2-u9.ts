@@ -19,7 +19,7 @@ export const c2u9: UnitContent = {
           options: [
             { text: "allusion", why: "정답. 간접적인 언급, 인유." },
             { text: "illusion", why: "illusion은 착각, 환상입니다." },
-            { text: "allergy", why: "무관한 단어입니다." },
+            { text: "allergy", why: "allergy는 '알레르기'입니다. 작품을 넌지시 끌어온 '인유'는 allusion입니다." },
           ],
           answer: 0,
           feedback: fb("allusion = 간접 언급.", "It's an allusion to Catch-22.", "allusion / illusion 혼동 주의.", "an allusion to", "~에 대한 인유"),
@@ -71,7 +71,7 @@ export const c2u9: UnitContent = {
           id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:eponyms-allusion"], prompt: "'My boss is a real Scrooge.' What does this mean?",
           options: [
             { text: "My boss is very mean with money", why: "정답. 디킨스 『크리스마스 캐럴』의 구두쇠." },
-            { text: "My boss is very generous", why: "반대입니다." },
+            { text: "My boss is very generous", why: "스크루지는 디킨스 소설의 구두쇠입니다. 후하다는 말과 반대입니다." },
             { text: "My boss's name is Scrooge", why: "고유명사가 일반 명사처럼 쓰였습니다." },
           ],
           answer: 0,
@@ -97,7 +97,7 @@ export const c2u9: UnitContent = {
           options: [
             { text: "a Herculean effort", why: "정답. 고유명사 기원 형용사는 보통 대문자 (소문자 herculean도 허용)." },
             { text: "a hercules effort", why: "형용사형은 Herculean입니다." },
-            { text: "an Hercules's effort", why: "형태가 틀렸습니다." },
+            { text: "an Hercules's effort", why: "Hercules는 h를 발음하므로 an이 아니라 a를 쓰고, 형용사 Herculean으로 바꿉니다." },
           ],
           answer: 0,
           feedback: fb("Hercules → Herculean.", "a Herculean effort", "엄청난 노력.", "Herculean", "초인적인"),
@@ -202,7 +202,7 @@ export const c2u9: UnitContent = {
           id: `${U}-l4-e5`, type: "mcq", tags: ["speaking"], prompt: "Which explanation of 'nunchi' is best for a foreign listener?",
           options: [
             { text: "It's the ability to sense what others are feeling and what a situation needs, a bit like reading the room.", why: "정답. 정의 + 친숙한 영어 표현." },
-            { text: "It's nunchi. Everyone knows it.", why: "설명이 없습니다." },
+            { text: "It's nunchi. Everyone knows it.", why: "모르는 사람에게 '다 안다'고 하면 설명이 되지 않습니다. 뜻을 풀고 reading the room 같은 비슷한 말을 붙이세요." },
             { text: "It's a Korean thing you can't understand.", why: "배타적이고 정보가 없습니다." },
           ],
           answer: 0,
@@ -220,7 +220,7 @@ export const c2u9: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:pyrrhic-victory"], prompt: "The company won the court case but lost so much money in legal fees that it went bankrupt. It was a ___.",
           options: [
             { text: "Pyrrhic victory", why: "정답. 너무 큰 대가를 치른 승리." },
-            { text: "landslide victory", why: "압도적 승리입니다." },
+            { text: "landslide victory", why: "landslide victory는 큰 차이로 이긴 압승입니다. 이겼지만 잃은 것이 더 많으면 Pyrrhic victory입니다." },
             { text: "moral victory", why: "실제로는 졌지만 도덕적으로 이긴 것입니다." },
           ],
           answer: 0,
@@ -236,7 +236,7 @@ export const c2u9: UnitContent = {
           options: [
             { text: "suffered a final, decisive defeat", why: "정답. 1815년 나폴레옹의 패배에서." },
             { text: "visited a station in London", why: "역 이름과 무관한 관용구입니다." },
-            { text: "won his greatest victory", why: "반대입니다." },
+            { text: "won his greatest victory", why: "워털루는 나폴레옹이 결정적으로 진 전투입니다. 승리와 반대입니다." },
           ],
           answer: 0,
           feedback: fb("meet one's Waterloo = 결정적 패배.", "He finally met his Waterloo.", "1815년 워털루 전투.", "meet one's Waterloo", "결정적으로 패하다"),
@@ -273,8 +273,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:shakespearean-phrases"], prompt: "'The green-eyed monster' (from Othello) refers to…",
           options: [
             { text: "jealousy", why: "정답." },
-            { text: "greed for money", why: "질투를 뜻합니다." },
-            { text: "a sea creature", why: "비유적 표현입니다." },
+            { text: "greed for money", why: "green이 돈처럼 보이지만, 오셀로에서 초록 눈의 괴물은 질투입니다." },
+            { text: "a sea creature", why: "진짜 바다 괴물이 아니라 비유입니다. 오셀로에서 질투를 가리킵니다." },
           ],
           answer: 0,
           feedback: fb("『오셀로』에서 이아고의 대사.", "the green-eyed monster = jealousy", "green with envy와 연결.", "the green-eyed monster", "질투"),
@@ -299,7 +299,7 @@ export const c2u9: UnitContent = {
           options: [
             { text: "Money isn't the most important thing", why: "정답. 『맥베스』에서 유래." },
             { text: "Money is the beginning and end of business", why: "문자 그대로가 아닙니다." },
-            { text: "Money will run out soon", why: "무관합니다." },
+            { text: "Money will run out soon", why: "돈이 떨어진다는 뜻이 아닙니다. the be-all and end-all은 '가장 중요한 전부'입니다." },
           ],
           answer: 0,
           feedback: fb("the be-all and end-all = 가장 중요한 것.", "Money isn't the be-all and end-all.", "주로 부정문.", "the be-all and end-all", "가장 중요한 것"),
@@ -325,8 +325,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: NUNCHI, question: "What happened in 2021, according to the essay?",
           options: [
             { text: "The Oxford English Dictionary added more than twenty Korean words", why: "정답." },
-            { text: "English stopped borrowing words", why: "반대입니다." },
-            { text: "Korean became an official language in the UK", why: "본문에 없습니다." },
+            { text: "English stopped borrowing words", why: "영어는 계속 낱말을 빌려 온다고 했습니다. In 2021 뒤의 added more than twenty words가 답입니다." },
+            { text: "Korean became an official language in the UK", why: "공용어 이야기는 없습니다. In 2021 뒤의 added more than twenty words가 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "the Oxford English Dictionary added more than twenty words of Korean origin", "OED 2021년 업데이트.", "of Korean origin", "한국어에서 온"),
@@ -345,8 +345,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: NUNCHI, question: "Why do some writers translate 'nunchi' as 'eye-measure'?",
           options: [
             { text: "Because of the meanings of its two parts", why: "정답. nun(눈) + chi(헤아림)." },
-            { text: "Because it is a medical term", why: "본문에 없습니다." },
-            { text: "Because it is measured in centimetres", why: "비유적 의미입니다." },
+            { text: "Because it is a medical term", why: "의학 용어가 아닙니다. nun(eye)과 chi(measure)를 하나씩 옮긴 말입니다." },
+            { text: "Because it is measured in centimetres", why: "길이를 재는 것이 아닙니다. nun(eye)과 chi(measure)를 하나씩 옮긴 말입니다." },
           ],
           answer: 0,
           feedback: fb("어원 설명.", "made from 'nun' (eye) and 'chi' (measure)", "which is why = 그래서.", "which is why", "그래서 ~이다"),
@@ -365,8 +365,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: NUNCHI, question: "According to the writer, borrowed words are 'a sign of contact'. What does this mean?",
           options: [
             { text: "People borrow words when they start sharing another culture's experiences", why: "정답." },
-            { text: "Words are borrowed only by accident", why: "본문과 다릅니다." },
-            { text: "Borrowing words damages a language", why: "본문에 없습니다." },
+            { text: "Words are borrowed only by accident", why: "우연이 아니라, 다른 문화의 경험을 나누기 시작할 때(when they start to share) 빌려 온다고 했습니다." },
+            { text: "Borrowing words damages a language", why: "언어를 해친다는 말은 없습니다. 오히려 빈자리를 채운다(fill gaps)고 했습니다." },
           ],
           answer: 0,
           feedback: fb("주장 해석.", "people adopt another culture's vocabulary when they start to share its experiences", "More importantly = 더 중요한 근거.", "a sign of", "~의 징후"),
@@ -375,8 +375,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: NUNCHI, question: "Why is explaining such words a valuable skill for learners?",
           options: [
             { text: "It makes you describe how something feels from the inside, not just what it is", why: "정답." },
-            { text: "It helps you pass spelling tests", why: "본문에 없습니다." },
-            { text: "It means you don't need to learn English words", why: "반대입니다." },
+            { text: "It helps you pass spelling tests", why: "철자 시험은 나오지 않습니다. because it forces us to describe 뒤가 이유입니다." },
+            { text: "It means you don't need to learn English words", why: "영어로 설명하는 연습이므로 영어 낱말이 더 필요합니다. because it forces us to describe 뒤가 이유입니다." },
           ],
           answer: 0,
           feedback: fb("not only … but …", "not only what something is, but how it feels from the inside", "결론의 핵심.", "from the inside", "안에서 본"),
@@ -437,8 +437,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing"], prompt: "Which sentence avoids an unfair generalisation?",
           options: [
             { text: "Many Koreans tend to pour drinks for others rather than for themselves.", why: "정답. many + tend to로 완화." },
-            { text: "All Koreans always pour drinks for others.", why: "지나친 일반화입니다." },
-            { text: "Koreans never pour their own drinks.", why: "절대적 표현입니다." },
+            { text: "All Koreans always pour drinks for others.", why: "All과 always는 예외를 두지 않는 일반화입니다. Many와 tend to로 범위를 좁히세요." },
+            { text: "Koreans never pour their own drinks.", why: "never는 예외를 두지 않는 말입니다. Many와 tend to로 범위를 좁히세요." },
           ],
           answer: 0,
           feedback: fb("완화: many, tend to, often.", "Many Koreans tend to pour drinks for others.", "문화 글의 핵심 예의.", "tend to", "~하는 경향이 있다"),
@@ -473,8 +473,8 @@ export const c2u9: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:myth-bible-expressions"], prompt: "'Maths is my Achilles' heel.' What does this mean?",
           options: [
             { text: "Maths is my main weakness", why: "정답. 아킬레우스의 유일한 약점." },
-            { text: "Maths hurts my feet", why: "비유적 표현입니다." },
-            { text: "I'm excellent at maths", why: "반대입니다." },
+            { text: "Maths hurts my feet", why: "진짜 발뒤꿈치가 아닙니다. 아킬레스의 유일한 급소에서 온 '약점'이라는 비유입니다." },
+            { text: "I'm excellent at maths", why: "아킬레스건은 '약점'이므로 잘한다는 말과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("Achilles' heel = 치명적 약점.", "Maths is my Achilles' heel.", "s로 끝나는 고대 이름: Achilles'.", "Achilles' heel", "아킬레스건, 약점"),
@@ -526,7 +526,7 @@ export const c2u9: UnitContent = {
           options: [
             { text: "a situation where you can't win because of contradictory rules", why: "정답." },
             { text: "a fishing technique", why: "문자 그대로가 아닙니다." },
-            { text: "a lucky number", why: "무관합니다." },
+            { text: "a lucky number", why: "22는 소설 제목의 번호일 뿐입니다. 규칙이 서로 모순되어 빠져나갈 수 없는 상황을 말합니다." },
           ],
           answer: 0,
           feedback: fb("Catch-22.", "It's a Catch-22.", "헬러 1961.", "Catch-22", "진퇴양난"),
@@ -545,8 +545,8 @@ export const c2u9: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["grammar:shakespearean-phrases"], prompt: "'Searching for my lost ring on the beach was a wild-goose chase.' The search was…",
           options: [
             { text: "pointless and unsuccessful", why: "정답." },
-            { text: "fast and exciting", why: "헛수고를 뜻합니다." },
-            { text: "about birds", why: "비유적 표현입니다." },
+            { text: "fast and exciting", why: "chase(추격)가 있어도 신나는 일이 아닙니다. 잡히지 않는 기러기를 쫓는 '헛수고'입니다." },
+            { text: "about birds", why: "새를 찾은 것이 아닙니다. 잡히지 않는 기러기를 쫓는 '헛수고'라는 비유입니다." },
           ],
           answer: 0,
           feedback: fb("wild-goose chase = 헛수고.", "It was a wild-goose chase.", "셰익스피어.", "wild-goose chase", "헛수고"),
@@ -571,8 +571,8 @@ export const c2u9: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: NUNCHI, question: "Which English words does the writer say do not quite capture 'nunchi'?",
           options: [
             { text: "Tact and empathy", why: "정답." },
-            { text: "Shampoo and ketchup", why: "차용어 예시입니다." },
-            { text: "Hallyu and K-drama", why: "한국어 차용어입니다." },
+            { text: "Shampoo and ketchup", why: "힌디어와 중국 말에서 빌려 온 예입니다. neither quite captures nunchi 앞의 두 단어가 답입니다." },
+            { text: "Hallyu and K-drama", why: "한국어에서 온 단어들입니다. neither quite captures nunchi 앞의 두 단어가 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "English has 'tact' and 'empathy', but neither quite captures nunchi.", "neither = 둘 다 아닌.", "neither", "둘 다 ~않다"),

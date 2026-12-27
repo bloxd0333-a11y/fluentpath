@@ -33,8 +33,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:rhetoric"], prompt: "'His promises are just empty rhetoric.' Here 'rhetoric' means…",
           options: [
             { text: "impressive-sounding words without real action or meaning", why: "정답. 부정적 용법." },
-            { text: "the study of poetry", why: "무관합니다." },
-            { text: "an honest promise", why: "반대 뉘앙스입니다." },
+            { text: "the study of poetry", why: "시를 연구한다는 뜻이 아닙니다. empty와 함께 쓰면 말만 그럴듯한 빈말입니다." },
+            { text: "an honest promise", why: "just empty가 붙어 있으니 정직한 약속과 반대로, 말뿐이라는 비판입니다." },
           ],
           answer: 0,
           feedback: fb("rhetoric: 수사학 / 빈말.", "empty rhetoric", "문맥에 따라 중립·부정.", "empty rhetoric", "공허한 말"),
@@ -72,7 +72,7 @@ export const c2u10: UnitContent = {
           options: [
             { text: "Anaphora: repeating 'we can not' at the start of each part", why: "정답." },
             { text: "Understatement", why: "절제 표현이 아닙니다." },
-            { text: "A pun", why: "말장난이 아닙니다." },
+            { text: "A pun", why: "소리나 두 가지 뜻으로 장난친 것이 아닙니다. we can not이 세 번 첫머리에 되풀이됩니다." },
           ],
           answer: 0,
           feedback: fb("anaphora = 첫머리 반복.", "we can not … we can not … we can not …", "링컨 게티즈버그 연설.", "anaphora", "두어 반복"),
@@ -97,7 +97,7 @@ export const c2u10: UnitContent = {
           options: [
             { text: "The world will little note what we say here, but it can never forget what they did here.", why: "정답. say vs did, we vs they의 대조." },
             { text: "We met, we talked, we agreed.", why: "짧은 병렬 나열입니다." },
-            { text: "Thank you all for coming tonight.", why: "인사말입니다." },
+            { text: "Thank you all for coming tonight.", why: "대비되는 두 생각이 없는 인사말입니다. 대조법은 what we say와 what they did처럼 맞세웁니다." },
           ],
           answer: 0,
           feedback: fb("antithesis = 대조되는 균형.", "what we say here … what they did here", "링컨.", "antithesis", "대조법"),
@@ -124,7 +124,7 @@ export const c2u10: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:speech-climax-delivery"], prompt: "How should a speaker usually deliver three repeated phrases that build to a climax?",
           options: [
             { text: "Gradually louder or more intense, with the strongest on the last", why: "정답. 점층적 고조." },
-            { text: "All exactly the same, very quietly", why: "효과가 사라집니다." },
+            { text: "All exactly the same, very quietly", why: "똑같이 작게 읽으면 고조되는 느낌이 사라집니다. 점점 힘을 더해 마지막을 가장 강하게 읽으세요." },
             { text: "As fast as possible without pauses", why: "청중이 따라오지 못합니다." },
           ],
           answer: 0,
@@ -202,7 +202,7 @@ export const c2u10: UnitContent = {
           id: `${U}-l4-e5`, type: "mcq", tags: ["speaking"], prompt: "Which is the strongest way to open a speech?",
           options: [
             { text: "Last year, three children were hit by cars outside our school.", why: "정답. 구체적이고 충격적인 사실." },
-            { text: "Um, so, today I'm going to talk about some stuff.", why: "주저하고 모호합니다." },
+            { text: "Um, so, today I'm going to talk about some stuff.", why: "Um, so와 some stuff는 준비가 안 된 느낌을 줍니다. 구체적인 사실이나 장면으로 시작하세요." },
             { text: "I'm not a very good speaker, sorry.", why: "신뢰도를 떨어뜨립니다." },
           ],
           answer: 0,
@@ -273,7 +273,7 @@ export const c2u10: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:chiasmus-balance"], prompt: "'Ask not what your country can do for you — ask what you can do for your country.' What structure is this?",
           options: [
             { text: "Chiasmus: A–B, then B–A", why: "정답. country/you의 순서가 뒤집힘." },
-            { text: "A simple list", why: "나열이 아닙니다." },
+            { text: "A simple list", why: "여러 가지를 늘어놓은 것이 아닙니다. country–you를 you–country로 뒤집은 교차 대구입니다." },
             { text: "A rhetorical question", why: "질문이 아니라 명령형입니다." },
           ],
           answer: 0,
@@ -298,8 +298,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:chiasmus-balance"], prompt: "Which sentence shows isocolon (balanced clauses of similar length and structure)?",
           options: [
             { text: "Easy to promise, hard to deliver.", why: "정답. 형용사 + to + 동사 × 2." },
-            { text: "It is easy to promise many things but it turns out that delivering them can be quite difficult.", why: "균형이 없습니다." },
-            { text: "Promises.", why: "한 단어입니다." },
+            { text: "It is easy to promise many things but it turns out that delivering them can be quite difficult.", why: "앞은 짧고 뒤는 길어 균형이 없습니다. isocolon은 두 부분의 길이와 구조가 같아야 합니다." },
+            { text: "Promises.", why: "한 단어로는 균형을 만들 수 없습니다. 길이와 구조가 같은 두 부분이 필요합니다." },
           ],
           answer: 0,
           feedback: fb("isocolon = 같은 길이·구조.", "Easy to promise, hard to deliver.", "슬로건에 효과적.", "isocolon", "등장(等長) 구문"),
@@ -326,7 +326,7 @@ export const c2u10: UnitContent = {
           options: [
             { text: "About two minutes, compared with about two hours", why: "정답." },
             { text: "Both spoke for two hours", why: "링컨은 약 2분입니다." },
-            { text: "Lincoln spoke for longer", why: "반대입니다." },
+            { text: "Lincoln spoke for longer", why: "긴 쪽은 두 시간 말한 에버렛입니다. 링컨은 about two minutes였습니다." },
           ],
           answer: 0,
           feedback: fb("세부 대조.", "spoke for about two hours … It took about two minutes.", "짧음의 힘.", "compared with", "~와 비교하여"),
@@ -345,8 +345,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:anaphora-antithesis"], passage: GETTYSBURG, question: "Which device does 'we can not dedicate — we can not consecrate — we can not hallow' show?",
           options: [
             { text: "Repetition with a rising pattern of three", why: "정답. anaphora + 점층." },
-            { text: "Understatement", why: "절제가 아닙니다." },
-            { text: "A euphemism", why: "완곡어가 아닙니다." },
+            { text: "Understatement", why: "줄여 말하는 표현이 아니라 we can not을 세 번 되풀이하며 고조시킵니다." },
+            { text: "A euphemism", why: "불편한 말을 부드럽게 바꾼 것이 아닙니다. we can not을 세 번 되풀이하며 고조시킵니다." },
           ],
           answer: 0,
           feedback: fb("anaphora + tricolon.", "we can not … we can not … we can not …", "의미도 점점 강해짐.", "rising pattern of three", "점층적 3요소"),
@@ -356,7 +356,7 @@ export const c2u10: UnitContent = {
           options: [
             { text: "The soldiers who fought and died at Gettysburg", why: "정답. 산 자 vs 죽은 자." },
             { text: "The newspaper reporters", why: "본문은 living vs dead를 대조합니다." },
-            { text: "Everett and his family", why: "본문에 없습니다." },
+            { text: "Everett and his family", why: "에버렛의 가족은 나오지 않습니다. sets the living against the dead, they는 전사한 군인들입니다." },
           ],
           answer: 0,
           feedback: fb("sets the living against the dead.", "what we say here … what they did here", "say vs did 대조.", "set A against B", "A와 B를 대비시키다"),
@@ -365,8 +365,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: GETTYSBURG, question: "Why does the writer call Lincoln's prediction ironic?",
           options: [
             { text: "He said the world would not remember his words, but they became famous", why: "정답." },
-            { text: "He forgot his speech", why: "본문에 없습니다." },
-            { text: "He spoke for too long", why: "오히려 짧았습니다." },
+            { text: "He forgot his speech", why: "연설을 잊었다는 말은 없습니다. '기억하지 않을 것'이라던 예측이 완전히 빗나가서 아이러니입니다." },
+            { text: "He spoke for too long", why: "2분뿐이었으니 길지 않았습니다. '기억하지 않을 것'이라던 예측이 완전히 빗나가서 아이러니입니다." },
           ],
           answer: 0,
           feedback: fb("상황적 아이러니.", "Lincoln's prediction that the world would 'little note' his words proved completely wrong.", "prove wrong = 틀린 것으로 드러나다.", "prove wrong", "틀렸음이 드러나다"),
@@ -375,8 +375,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: GETTYSBURG, question: "What did Everett reportedly say to Lincoln?",
           options: [
             { text: "Lincoln had captured the central idea in two minutes better than he had in two hours", why: "정답." },
-            { text: "Lincoln's speech was too short to be useful", why: "반대입니다." },
-            { text: "He would never speak in public again", why: "본문에 없습니다." },
+            { text: "Lincoln's speech was too short to be useful", why: "짧아서 쓸모없다는 말이 아니라, 2분 만에 핵심에 닿았다며 부러워했습니다." },
+            { text: "He would never speak in public again", why: "연설을 그만두겠다는 말은 없습니다. wished he had come as close가 답입니다." },
           ],
           answer: 0,
           feedback: fb("reportedly = 전해지는 바로는.", "he wished he had come as close … in two hours as Lincoln had in two minutes", "출처 신중 표현.", "reportedly", "전해지는 바에 따르면"),
@@ -437,8 +437,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing"], prompt: "Which closing line is most memorable?",
           options: [
             { text: "Go out there, be bold, and make the world a little kinder.", why: "정답. 명령형 + 3요소 + 구체적 이미지." },
-            { text: "That is all I wanted to say. Thank you.", why: "밋밋합니다." },
-            { text: "In conclusion, there are many things to think about.", why: "모호합니다." },
+            { text: "That is all I wanted to say. Thank you.", why: "끝났다고 알리기만 하면 남는 것이 없습니다. 청중이 할 일을 짧고 강하게 말하며 끝내세요." },
+            { text: "In conclusion, there are many things to think about.", why: "many things는 무엇인지 알 수 없습니다. 청중이 할 일을 짧고 강하게 말하며 끝내세요." },
           ],
           answer: 0,
           feedback: fb("명령형 3요소 마무리.", "Go out there, be bold, and make the world a little kinder.", "기억에 남는 결론.", "make the world kinder", "세상을 더 친절하게"),
@@ -499,8 +499,8 @@ export const c2u10: UnitContent = {
           id: `${U}-l10-e5`, type: "mcq", tags: ["grammar:hypophora-tricolon"], prompt: "Which tricolon builds most effectively?",
           options: [
             { text: "We will meet the challenge, we will overcome it, and we will emerge stronger.", why: "정답. 의미가 점점 강해짐." },
-            { text: "We will emerge stronger, we will overcome it, and we will meet the challenge.", why: "순서가 거꾸로라 힘이 약해집니다." },
-            { text: "We will meet it, and maybe something else.", why: "3요소가 아닙니다." },
+            { text: "We will emerge stronger, we will overcome it, and we will meet the challenge.", why: "가장 강한 emerge stronger가 맨 앞에 와서 뒤로 갈수록 약해집니다. 약한 것부터 쌓으세요." },
+            { text: "We will meet it, and maybe something else.", why: "두 가지뿐이고 maybe가 힘을 뺍니다. 삼단 구성은 같은 형태를 세 번 쌓아야 합니다." },
           ],
           answer: 0,
           feedback: fb("ascending = 약→강.", "meet → overcome → emerge stronger", "가장 강한 것을 마지막에.", "emerge stronger", "더 강해지다"),
@@ -526,8 +526,8 @@ export const c2u10: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:euphemism"], prompt: "'Passed away' is a ___ for 'died'.",
           options: [
             { text: "euphemism", why: "정답." },
-            { text: "soundbite", why: "짧은 인용구입니다." },
-            { text: "chiasmus", why: "교차 대구법입니다." },
+            { text: "soundbite", why: "soundbite는 방송에서 인용하기 좋은 짧은 말입니다. 부드럽게 돌려 말한 것은 euphemism입니다." },
+            { text: "chiasmus", why: "chiasmus는 A–B, B–A로 뒤집는 구조입니다. 부드럽게 돌려 말한 것은 euphemism입니다." },
           ],
           answer: 0,
           feedback: fb("euphemism.", "'Passed away' is a euphemism for 'died'.", "완곡어.", "euphemism", "완곡어"),
@@ -572,8 +572,8 @@ export const c2u10: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: GETTYSBURG, question: "What does the final sentence of the speech say must not perish?",
           options: [
             { text: "Government of the people, by the people, for the people", why: "정답." },
-            { text: "The cemetery", why: "본문과 다릅니다." },
-            { text: "Everett's speech", why: "무관합니다." },
+            { text: "The cemetery", why: "묘지는 연설이 있었던 장소입니다. shall not perish의 주어는 government of the people입니다." },
+            { text: "Everett's speech", why: "에버렛의 연설 이야기가 아닙니다. shall not perish의 주어는 government of the people입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "government of the people, by the people, for the people, shall not perish from the earth", "of / by / for 3요소.", "perish", "사라지다"),

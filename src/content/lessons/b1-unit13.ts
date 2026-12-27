@@ -71,7 +71,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "meet", why: "개인 약속은 현재단순형보다 현재진행형을 씁니다." },
           { text: "am meeting", why: "정답. 이미 정해진 개인 약속." },
-          { text: "met", why: "과거형입니다." },
+          { text: "met", why: "met은 이미 만났다는 뜻입니다. 예약까지 해 둔 내일의 약속은 am meeting으로 말합니다." },
         ],
         answer: 1,
         feedback: fb("정해진 약속 = be + -ing.", "I'm meeting Minji for dinner tomorrow.", "예약·약속이 이미 있으면 진행형.", "We're flying to Jeju on Friday.", "우리는 금요일에 제주로 간다."),
@@ -129,7 +129,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "fourteen May", why: "날짜는 서수로 읽습니다." },
           { text: "the fourteenth of May", why: "정답. 영국식 일반적 표현." },
-          { text: "May the fourteen", why: "서수가 필요합니다." },
+          { text: "May the fourteen", why: "날짜는 순서를 나타내는 서수로 읽습니다. fourteen이 아니라 fourteenth입니다." },
         ],
         answer: 1,
         feedback: fb("날짜 = 서수 (the fourteenth).", "the fourTEENTH of MAY", "미국식: May fourteenth.", "My birthday is on the third of June.", "내 생일은 6월 3일이다."),
@@ -215,7 +215,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "itinerary", why: "정답. 여행 일정표." },
           { text: "agenda", why: "agenda는 회의 안건입니다." },
-          { text: "receipt", why: "영수증입니다." },
+          { text: "receipt", why: "receipt는 영수증입니다. 항공편, 호텔, 일정이 적힌 여행 일정표는 itinerary입니다." },
         ],
         answer: 0,
         feedback: fb("itinerary = 여행 일정표.", "my itinerary", "[아이티너러리].", "Have you checked the itinerary?", "일정표 확인했어요?"),
@@ -339,8 +339,8 @@ export const b1Unit13: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:postpone"], passage: CONF, question: "Why has the panel discussion moved to Thursday?",
         options: [
           { text: "A speaker is arriving late.", why: "정답: 'because one of the speakers is arriving late.'" },
-          { text: "The room is too small.", why: "본문에 없습니다." },
-          { text: "Nobody registered for it.", why: "본문에 없습니다." },
+          { text: "The room is too small.", why: "방 크기는 나오지 않습니다. because 뒤의 one of the speakers is arriving late가 이유입니다." },
+          { text: "Nobody registered for it.", why: "신청자가 없다는 말은 없습니다. 발표자 한 명이 늦게 도착해서 미뤘습니다." },
         ],
         answer: 0,
         feedback: fb("has been postponed + because …", "has been postponed to Thursday because one of the speakers is arriving late", "is arriving = 정해진 일정.", "The talk has been moved to Friday.", "강연이 금요일로 옮겨졌다."),
@@ -360,7 +360,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "Book their own flights by 1 September", why: "1일은 취소 통보 마감입니다." },
           { text: "Tell them by 1 September if they cancel, and check their email for the itinerary", why: "정답." },
-          { text: "Arrive on Monday", why: "본문에 없습니다." },
+          { text: "Arrive on Monday", why: "행사는 화요일에 시작하고 월요일 도착은 나오지 않습니다. please 뒤의 부탁 두 가지를 찾으세요." },
         ],
         answer: 1,
         feedback: fb("let us know by … = ~까지 알려주세요.", "please let us know by 1 September … please check your email", "by = ~까지(마감).", "Please reply by Friday.", "금요일까지 답장 주세요."),
@@ -516,7 +516,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "go to", why: "정해진 개인 일정은 현재진행형." },
           { text: "am going to", why: "정답. 이미 정해진 약속(be going to the wedding)." },
-          { text: "went to", why: "과거형입니다." },
+          { text: "went to", why: "went to는 이미 다녀왔다는 뜻입니다. 정해진 토요일 계획이므로 am going to입니다." },
         ],
         answer: 1,
         feedback: fb("I'm going to + 장소/행사 = 정해진 일정.", "I'm going to my cousin's wedding.", "여기서 going to는 '가다'의 진행형.", "I'm going to a concert tonight.", "오늘 밤 콘서트에 가."),
@@ -536,7 +536,7 @@ export const b1Unit13: Lesson[] = [
         options: [
           { text: "cancelled", why: "취소되면 다음 달에도 열리지 않습니다." },
           { text: "postponed", why: "정답. 나중으로 미뤄진 것." },
-          { text: "confirmed", why: "확정과는 다릅니다." },
+          { text: "confirmed", why: "confirmed는 '확정된'입니다. 날짜를 뒤로 미뤘으므로 postponed입니다." },
         ],
         answer: 1,
         feedback: fb("postpone ↔ cancel.", "It has been postponed until next month.", "put off = postpone.", "The game was put off.", "경기가 연기됐다."),

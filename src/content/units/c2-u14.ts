@@ -71,7 +71,7 @@ export const c2u14: UnitContent = {
           id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:topic-subject-markers"], prompt: "'옛날에 한 왕이 살았어요. 그 왕은 딸이 셋 있었어요.' How does English mark the shift from new to known information?",
           options: [
             { text: "A king … The king …", why: "정답. 새 정보는 a, 이미 나온 정보는 the." },
-            { text: "The king … A king …", why: "순서가 반대입니다." },
+            { text: "The king … A king …", why: "관사의 순서가 반대입니다. 처음 나올 때는 a king, 다시 말할 때는 the king입니다." },
             { text: "King … king …", why: "가산명사 단수에는 관사가 필요합니다." },
           ],
           answer: 0,
@@ -145,7 +145,7 @@ export const c2u14: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:loanword-pronunciation"], prompt: "Why might an English speaker not understand '맥도날드' pronounced the Korean way?",
           options: [
             { text: "The stress is on 'DON' in English (mc-DON-alds), and Korean adds extra vowels", why: "정답. 강세와 모음 삽입." },
-            { text: "English speakers don't know the restaurant", why: "발음 문제입니다." },
+            { text: "English speakers don't know the restaurant", why: "식당을 몰라서가 아닙니다. 강세가 없고 모음이 늘어나 다른 말처럼 들립니다." },
             { text: "The word has no stress in English", why: "모든 영어 단어에 강세가 있습니다." },
           ],
           answer: 0,
@@ -204,7 +204,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "Thank you, everyone. Great work today.", why: "정답. 상황에 맞는 기능적 등가." },
             { text: "You have suffered.", why: "직역이라 어색하고 오해를 부릅니다." },
-            { text: "Goodbye forever.", why: "의미가 다릅니다." },
+            { text: "Goodbye forever.", why: "Goodbye forever는 다시 안 본다는 말로 들립니다. 수고했다는 뜻은 감사와 칭찬으로 옮기세요." },
           ],
           answer: 0,
           feedback: fb("인사 표현 = 기능으로 옮기기.", "Thanks, everyone. Great work today.", "상황마다 등가 표현이 다름.", "great work", "수고했어요"),
@@ -237,7 +237,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "A planned discussion, often at work", why: "정답. 한국어 '미팅'(단체 소개팅)과 다름." },
             { text: "A group blind date", why: "그것은 한국어 의미입니다." },
-            { text: "A party", why: "의미가 다릅니다." },
+            { text: "A party", why: "party는 놀기 위한 모임입니다. 한국어 '미팅'과 달리 meeting은 보통 업무 회의입니다." },
           ],
           answer: 0,
           feedback: fb("미팅/소개팅 → (group) blind date.", "My friend set me up on a blind date.", "set someone up = 소개해 주다.", "blind date", "소개팅"),
@@ -300,7 +300,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "He wears glasses.", why: "정답. 습관·외모 → 현재형 (지금 착용 중이면 He's wearing glasses)." },
             { text: "He is putting on glasses.", why: "쓰는 동작 중이라는 뜻입니다." },
-            { text: "He wore glasses.", why: "과거입니다." },
+            { text: "He wore glasses.", why: "wore는 과거라 지금은 안 쓴다는 말이 됩니다. 평소의 모습은 현재형 wears로 말합니다." },
           ],
           answer: 0,
           feedback: fb("-고 있다 = 진행 또는 착용 상태.", "He wears glasses. / He's wearing glasses today.", "put on = 동작, wear = 상태.", "wear", "착용하고 있다"),
@@ -327,7 +327,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "It is shared equally between the author and the translator", why: "정답." },
             { text: "It is given only to translators", why: "저자와 공동 수상입니다." },
-            { text: "It is only for Korean books", why: "본문과 다릅니다." },
+            { text: "It is only for Korean books", why: "한국 책만 받는 상이 아닙니다. shared equally between the author and the translator가 중요한 점입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "an award that is shared equally between the author and the translator", "관계절로 부연.", "shared equally", "균등하게 나눈"),
@@ -336,7 +336,7 @@ export const c2u14: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: TRANSLATED, question: "What criticism was made of the English translation of The Vegetarian?",
           options: [
             { text: "It contained errors and was sometimes more ornate than the original", why: "정답." },
-            { text: "It was too short", why: "본문에 없습니다." },
+            { text: "It was too short", why: "짧다는 비판은 없습니다. pointed out 뒤의 errors와 more ornate than the original이 답입니다." },
             { text: "It was never published", why: "출판되어 수상했습니다." },
           ],
           answer: 0,
@@ -346,8 +346,8 @@ export const c2u14: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:topic-subject-markers"], passage: TRANSLATED, question: "According to the text, which feature of Korean makes translation especially difficult?",
           options: [
             { text: "Subjects are often omitted", why: "정답. 본문에 명시." },
-            { text: "Korean has too many words", why: "본문에 없습니다." },
-            { text: "Korean sentences are always short", why: "본문에 없습니다." },
+            { text: "Korean has too many words", why: "단어 수 이야기는 없습니다. especially difficult 뒤의 Subjects are often omitted가 답입니다." },
+            { text: "Korean sentences are always short", why: "문장 길이 이야기는 없습니다. especially difficult 뒤의 Subjects are often omitted가 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "Subjects are often omitted", "주어 생략 → 영어에서 채워야 함.", "omit", "생략하다"),
@@ -366,8 +366,8 @@ export const c2u14: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: TRANSLATED, question: "What is the 'question every translator faces'?",
           options: [
             { text: "Whether to stay close to the original words or recreate their effect", why: "정답." },
-            { text: "Whether to translate at all", why: "본문과 다릅니다." },
-            { text: "How to win a prize", why: "본문과 다릅니다." },
+            { text: "Whether to translate at all", why: "번역을 할지 말지가 아닙니다. 콜론 뒤의 stay close … or recreate its effect가 질문입니다." },
+            { text: "How to win a prize", why: "상 이야기는 앞 단락에 나옵니다. 콜론 뒤의 stay close … or recreate its effect가 질문입니다." },
           ],
           answer: 0,
           feedback: fb("핵심 쟁점.", "stay close to the words … or recreate its effect", "직역 vs 의역.", "recreate", "재창조하다"),
@@ -377,7 +377,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "Balanced, but appreciative of translators", why: "정답. 마지막 문장." },
             { text: "Strongly against the translation", why: "양측을 모두 소개합니다." },
-            { text: "Uninterested in translation", why: "본문과 다릅니다." },
+            { text: "Uninterested in translation", why: "without translators, the world would never have read these books라며 번역가를 높이 평가합니다." },
           ],
           answer: 0,
           feedback: fb("태도 파악.", "without translators, the world would never have read these books", "가정법 과거완료로 결론.", "appreciative", "고마워하는"),
@@ -500,7 +500,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "Use the person's name, or explain the relationship once (e.g. 'my senior at university')", why: "정답. 관계를 문맥으로 전달." },
             { text: "Always translate it as 'Mr Senior'", why: "영어에서 존재하지 않는 호칭입니다." },
-            { text: "Delete the character", why: "무리한 해결책입니다." },
+            { text: "Delete the character", why: "인물을 없애면 이야기가 바뀝니다. 이름을 쓰거나 관계를 한 번 설명하면 됩니다." },
           ],
           answer: 0,
           feedback: fb("호칭 → 이름 + 관계 설명.", "Jiho, who was two years above me at university…", "sunbae를 그대로 두고 설명하는 번역가도 있음.", "senior", "선배"),
@@ -526,8 +526,8 @@ export const c2u14: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:window-shopping"], prompt: "Natural English for '아이쇼핑 했어요':",
           options: [
             { text: "I went window-shopping.", why: "정답." },
-            { text: "I went eye-shopping.", why: "콩글리시입니다." },
-            { text: "I shopped my eyes.", why: "의미가 통하지 않습니다." },
+            { text: "I went eye-shopping.", why: "eye-shopping은 콩글리시입니다. 영어는 진열창(window)을 보며 다닌다고 해서 window-shopping입니다." },
+            { text: "I shopped my eyes.", why: "눈을 산다는 이상한 말이 됩니다. 사지 않고 구경만 하는 것은 window-shopping입니다." },
           ],
           answer: 0,
           feedback: fb("아이쇼핑 = window-shopping.", "I went window-shopping.", "go + -ing.", "window-shopping", "아이쇼핑"),
@@ -551,7 +551,7 @@ export const c2u14: UnitContent = {
           id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:honorifics-into-english"], prompt: "Which is the most polite English request?",
           options: [
             { text: "I was wondering if you could check this for me.", why: "정답. 가장 간접적." },
-            { text: "Check this.", why: "명령문입니다." },
+            { text: "Check this.", why: "명령문이라 지시로 들립니다. I was wondering if you could로 거리를 두면 공손해집니다." },
             { text: "Can you check this?", why: "공손하지만 덜 간접적입니다." },
           ],
           answer: 0,
@@ -573,7 +573,7 @@ export const c2u14: UnitContent = {
           options: [
             { text: "Chi-Young Kim", why: "정답." },
             { text: "Deborah Smith", why: "The Vegetarian의 번역가입니다." },
-            { text: "Han Kang", why: "작가입니다." },
+            { text: "Han Kang", why: "한강은 The Vegetarian을 쓴 작가입니다. translated by Chi-Young Kim을 확인하세요." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "translated by Chi-Young Kim", "translated by + 번역가.", "translated by", "~가 번역한"),

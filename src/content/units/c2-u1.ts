@@ -34,7 +34,7 @@ export const c2u1: UnitContent = {
           options: [
             { text: "deemed", why: "정답. ~로 간주되다 (격식)." },
             { text: "doomed", why: "doomed는 '운이 다한'으로, 판단 결과를 말하지 않습니다." },
-            { text: "dimmed", why: "어두워졌다입니다." },
+            { text: "dimmed", why: "dimmed는 빛을 '어둡게 했다'입니다. '~하다고 여겨지다'는 deemed입니다." },
           ],
           answer: 0,
           feedback: fb("be deemed + 형용사 = ~로 판단되다.", "The building was deemed unsafe.", "consider보다 격식.", "as you deem appropriate", "적절하다고 판단하시는 대로"),
@@ -203,7 +203,7 @@ export const c2u1: UnitContent = {
           options: [
             { text: "We apologise for any inconvenience this may cause.", why: "정답. 고객 대상 정형 사과." },
             { text: "Soz about that, guys.", why: "soz는 매우 비격식적인 속어입니다." },
-            { text: "It's not our fault, so deal with it.", why: "무례합니다." },
+            { text: "It's not our fault, so deal with it.", why: "deal with it은 '알아서 해'라는 무례한 말입니다. 고객 공지는 We apologise for로 사과합니다." },
           ],
           answer: 0,
           feedback: fb("공식 사과 정형문.", "We apologise for any inconvenience this may cause.", "may cause = 완곡.", "apologise for", "~에 대해 사과하다"),
@@ -220,8 +220,8 @@ export const c2u1: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:let-go"], prompt: "'We had to let 200 staff go' means that 200 staff ___.",
           options: [
             { text: "lost their jobs", why: "정답. let go = 해고하다 (완곡)." },
-            { text: "went on holiday", why: "휴가와 관계없습니다." },
-            { text: "were promoted", why: "승진이 아닙니다." },
+            { text: "went on holiday", why: "휴가를 보낸 것이 아닙니다. let someone go는 '해고하다'를 부드럽게 돌려 말한 표현입니다." },
+            { text: "were promoted", why: "승진과 반대입니다. let someone go는 '해고하다'를 부드럽게 돌려 말한 표현입니다." },
           ],
           answer: 0,
           feedback: fb("let sb go = fire의 완곡어.", "We had to let 200 staff go.", "회사 발표에서 흔함.", "let someone go", "내보내다"),
@@ -325,7 +325,7 @@ export const c2u1: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:register-consistency"], passage: TWO_PAPERS, question: "Which phrase from Version A is the most informal?",
           options: [
             { text: "pulled the rug out from under us", why: "정답. 구어 관용 표현." },
-            { text: "a council meeting", why: "중립적 표현입니다." },
+            { text: "a council meeting", why: "a council meeting은 B에도 나오는 중립적인 말입니다. 비격식인 것은 관용어 pulled the rug out입니다." },
             { text: "last night", why: "중립적 시간 표현입니다." },
           ],
           answer: 0,
@@ -356,7 +356,7 @@ export const c2u1: UnitContent = {
           options: [
             { text: "By her age and number of children; B calls her 'a local parent'", why: "정답." },
             { text: "By her job title in both versions", why: "직업은 언급되지 않습니다." },
-            { text: "Version A doesn't mention her", why: "A에도 등장합니다." },
+            { text: "Version A doesn't mention her", why: "A에도 mum-of-three Karen Hill, 42로 나옵니다. 나이와 자녀 수로 소개한 점이 B와 다릅니다." },
           ],
           answer: 0,
           feedback: fb("대중지 관습: 나이, 'mum-of-three'.", "fumed mum-of-three Karen Hill, 42", "정론지는 중립적 신원.", "a local parent", "지역 학부모"),
@@ -375,8 +375,8 @@ export const c2u1: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "grammar:register-consistency"], passage: TWO_PAPERS, question: "What does Version B's final sentence suggest that Version A does not?",
           options: [
             { text: "The decision is not yet final and alternatives will be considered", why: "정답." },
-            { text: "The library has already closed", why: "본문과 다릅니다." },
-            { text: "Residents have stopped protesting", why: "본문에 없는 내용입니다." },
+            { text: "The library has already closed", why: "아직 닫지 않았습니다. before a final decision is taken in March라고 했으니 결정 전입니다." },
+            { text: "Residents have stopped protesting", why: "주민이 항의를 멈췄다는 말은 없습니다. 의회가 대안을 검토한 뒤 결정한다는 것이 새 정보입니다." },
           ],
           answer: 0,
           feedback: fb("정론지 = 절차와 후속 정보.", "before a final decision is taken in March", "대중지는 갈등을 강조.", "take a decision", "결정을 내리다"),
@@ -475,7 +475,7 @@ export const c2u1: UnitContent = {
           options: [
             { text: "I just wanted to follow up on my email from last Monday. Would you be able to send the figures by Friday?", why: "정답. 완화어 + 구체적 요청." },
             { text: "As per my last email, which you obviously ignored, I need the figures.", why: "비난이 담겨 공격적으로 읽힙니다." },
-            { text: "Figures. Now.", why: "명령조로 무례합니다." },
+            { text: "Figures. Now.", why: "동사도 인사도 없어 명령으로 들립니다. follow up on으로 이유를 밝히고 기한을 물으세요." },
           ],
           answer: 0,
           feedback: fb("just wanted to follow up = 부드러운 독촉.", "I just wanted to follow up on my email from last Monday.", "구체적 마감 포함.", "follow up on", "후속 확인하다"),
@@ -526,8 +526,8 @@ export const c2u1: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:deem"], prompt: "Take whatever action you ___ necessary.",
           options: [
             { text: "deem", why: "정답. 판단하다 (격식)." },
-            { text: "dream", why: "꿈꾸다입니다." },
-            { text: "doom", why: "운명 짓다입니다." },
+            { text: "dream", why: "dream은 '꿈꾸다'입니다. '필요하다고 여기다'는 deem necessary입니다." },
+            { text: "doom", why: "doom은 '나쁜 운명을 지우다'입니다. '필요하다고 여기다'는 deem necessary입니다." },
           ],
           answer: 0,
           feedback: fb("deem + 목적어 + 형용사.", "Take whatever action you deem necessary.", "consider의 격식어.", "deem necessary", "필요하다고 판단하다"),
@@ -561,8 +561,8 @@ export const c2u1: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: TWO_PAPERS, question: "What did residents criticise, according to Version B?",
           options: [
             { text: "The council's spending priorities, such as refurbishing its headquarters", why: "정답." },
-            { text: "The library's opening hours", why: "본문에 없는 내용입니다." },
-            { text: "Karen Hill's comments", why: "본문과 다릅니다." },
+            { text: "The library's opening hours", why: "도서관 운영 시간은 나오지 않습니다. questioned 뒤의 spending priorities가 답입니다." },
+            { text: "Karen Hill's comments", why: "캐런 힐은 비판받은 사람이 아니라 폐관을 비판한 주민입니다. questioned 뒤를 보세요." },
           ],
           answer: 0,
           feedback: fb("questioned the council's spending priorities.", "citing the recent refurbishment of its headquarters", "cite = 예로 들다.", "spending priorities", "지출 우선순위"),
@@ -583,7 +583,7 @@ export const c2u1: UnitContent = {
           options: [
             { text: "jargon", why: "정답. 의미가 모호한 업계 전문어." },
             { text: "slang", why: "slang은 비격식 속어로, 이 문장은 오히려 과도한 업무 전문어입니다." },
-            { text: "poetry", why: "시가 아닙니다." },
+            { text: "poetry", why: "운율이나 비유가 있는 시가 아닙니다. leverage, synergies처럼 업계에서만 쓰는 공허한 말은 jargon입니다." },
           ],
           answer: 0,
           feedback: fb("business jargon.", "Let's work together to get practical results.", "쉬운 말로 바꾸기.", "corporate jargon", "기업 전문어"),

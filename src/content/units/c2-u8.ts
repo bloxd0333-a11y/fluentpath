@@ -33,8 +33,8 @@ export const c2u8: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:cliche"], prompt: "Which phrase is a cliché?",
           options: [
             { text: "at the end of the day", why: "정답. 너무 많이 써서 진부한 표현." },
-            { text: "at 6 p.m. on Friday", why: "구체적 시간입니다." },
-            { text: "after the final meeting", why: "구체적 표현입니다." },
+            { text: "at 6 p.m. on Friday", why: "구체적인 시간이라 정보가 있습니다. 진부한 표현은 뜻 없이 자주 쓰는 at the end of the day입니다." },
+            { text: "after the final meeting", why: "언제인지 분명한 구체적인 표현입니다. 진부한 표현은 뜻 없이 자주 쓰는 at the end of the day입니다." },
           ],
           answer: 0,
           feedback: fb("cliché = 진부한 상투어.", "at the end of the day, think outside the box", "오웰의 첫 번째 규칙.", "a tired cliché", "진부한 상투어"),
@@ -146,7 +146,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "A clear pause before an added or surprising point", why: "정답." },
             { text: "No pause at all", why: "대시는 뚜렷한 멈춤입니다." },
-            { text: "A rising question intonation", why: "물음표와 다릅니다." },
+            { text: "A rising question intonation", why: "끝을 올리는 것은 물음표입니다. 줄표는 덧붙이거나 놀라운 말을 하기 전의 뚜렷한 쉼입니다." },
           ],
           answer: 0,
           feedback: fb("dash = 극적 멈춤.", "He had one goal — to win.", "쉼표보다 강한 멈춤.", "dash", "대시"),
@@ -221,7 +221,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "free", why: "정답. gift는 원래 무료." },
             { text: "gift", why: "gift가 핵심 명사입니다." },
-            { text: "a", why: "관사는 필요합니다." },
+            { text: "a", why: "a는 셀 수 있는 명사 gift 앞에 꼭 필요합니다. 선물은 원래 공짜이므로 free가 군더더기입니다." },
           ],
           answer: 0,
           feedback: fb("redundant = 불필요한, 중복된.", "a free gift → a gift", "past history, end result도 같음.", "redundant", "불필요한"),
@@ -235,8 +235,8 @@ export const c2u8: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:padding"], prompt: "'In this essay I am going to write about the topic of…' Many editors would call this…",
           options: [
             { text: "padding", why: "정답. 내용 없이 길이만 늘리는 말." },
-            { text: "eloquence", why: "유창함과 반대입니다." },
-            { text: "a thesis statement", why: "주장이 없습니다." },
+            { text: "eloquence", why: "eloquence는 '훌륭한 말솜씨'입니다. 내용 없이 분량만 늘리는 말은 padding입니다." },
+            { text: "a thesis statement", why: "주제문이라면 의견이 있어야 합니다. 쓰겠다는 예고뿐이라 분량만 늘리는 padding입니다." },
           ],
           answer: 0,
           feedback: fb("padding = 군더더기.", "In this essay I am going to write about… → (삭제)", "바로 주장으로.", "padding", "군더더기"),
@@ -298,8 +298,8 @@ export const c2u8: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:faulty-parallelism"], prompt: "Which is the most powerful parallel version?",
           options: [
             { text: "We came to listen, to learn and to act.", why: "정답. to 반복 + 3요소 리듬." },
-            { text: "We came to listen, learning and for action.", why: "형태가 모두 다릅니다." },
-            { text: "We came listening, to learn and acted.", why: "병렬이 깨졌습니다." },
+            { text: "We came to listen, learning and for action.", why: "to listen, learning, for action으로 형태가 모두 다릅니다. to부정사 셋으로 맞추세요." },
+            { text: "We came listening, to learn and acted.", why: "listening, to learn, acted로 형태가 모두 다릅니다. to부정사 셋으로 맞추세요." },
           ],
           answer: 0,
           feedback: fb("병렬 = 리듬 + 힘.", "to listen, to learn and to act", "연설에서 특히 효과적.", "to listen, to learn", "듣고 배우기 위해"),
@@ -325,8 +325,8 @@ export const c2u8: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: ORWELL, question: "According to Orwell, what was the danger of vague language?",
           options: [
             { text: "It made clear thinking harder and could hide unpleasant truths", why: "정답." },
-            { text: "It made books too expensive", why: "본문에 없습니다." },
-            { text: "It was too difficult for children", why: "본문에 없습니다." },
+            { text: "It made books too expensive", why: "책값은 나오지 않습니다. made clear thinking harder와 hide unpleasant truths가 답입니다." },
+            { text: "It was too difficult for children", why: "어린이는 나오지 않습니다. made clear thinking harder와 hide unpleasant truths가 답입니다." },
           ],
           answer: 0,
           feedback: fb("not merely … ; also … / Worse, …", "vague language could be used to hide unpleasant truths", "주장의 핵심.", "hide the truth", "진실을 숨기다"),
@@ -366,7 +366,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "Orwell broke several of his own rules", why: "정답." },
             { text: "Orwell never wrote any novels", why: "Animal Farm 등을 썼습니다." },
-            { text: "The rules were written in 1984", why: "1946년입니다." },
+            { text: "The rules were written in 1984", why: "1984는 소설 제목 Nineteen Eighty-Four에서 나옵니다. 규칙은 1946년에 썼습니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "Orwell himself broke several of his rules, even in this essay.", "Nevertheless로 반전.", "nevertheless", "그럼에도 불구하고"),
@@ -375,8 +375,8 @@ export const c2u8: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:clarity"], passage: ORWELL, question: "What is the common message of modern style guides, according to the last paragraph?",
           options: [
             { text: "Write clearly, cut what is unnecessary and think about what you mean", why: "정답." },
-            { text: "Use as many technical words as possible", why: "반대입니다." },
-            { text: "Always write long sentences", why: "본문에 없습니다." },
+            { text: "Use as many technical words as possible", why: "다섯째 규칙은 전문 용어를 쉬운 말로 바꾸라고 합니다. 반대입니다." },
+            { text: "Always write long sentences", why: "cut what is unnecessary, 필요 없는 말을 빼라고 했으니 길게 쓰라는 것과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("병렬 구조로 정리된 메시지.", "write clearly, cut what is unnecessary, and think about what you actually mean", "동사 3개 병렬.", "echo", "반향하다, 되풀이하다"),
@@ -438,7 +438,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "We are reviewing the policy.", why: "정답. 중복(at this point in time, currently, in the process of) 제거." },
             { text: "At this time, we are currently reviewing the policy.", why: "여전히 중복이 있습니다." },
-            { text: "The policy is in the process of being reviewed at this point.", why: "여전히 장황합니다." },
+            { text: "The policy is in the process of being reviewed at this point.", why: "in the process of와 at this point가 그대로 남아 여전히 깁니다. We are reviewing이면 충분합니다." },
           ],
           answer: 0,
           feedback: fb("중복 3개 제거.", "We are reviewing the policy.", "현재진행형만으로 충분.", "at this point in time", "현재 (장황)"),
@@ -474,7 +474,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "A colon (:)", why: "정답. 앞 내용을 설명·예고." },
             { text: "A comma (,)", why: "쉼표는 약한 연결입니다." },
-            { text: "A question mark (?)", why: "의문을 나타냅니다." },
+            { text: "A question mark (?)", why: "물음표는 질문의 끝에 씁니다. 설명이나 극적인 내용을 이끄는 것은 콜론(:)입니다." },
           ],
           answer: 0,
           feedback: fb("colon = '즉, 다음과 같다'.", "There was only one problem: money.", "앞 절은 완전한 문장.", "colon", "콜론"),
@@ -499,7 +499,7 @@ export const c2u8: UnitContent = {
           options: [
             { text: "They add a side comment, here slightly ironic", why: "정답. 부차 정보·논평." },
             { text: "They mark the most important point", why: "괄호는 오히려 덜 중요한 정보입니다." },
-            { text: "They show a quotation", why: "인용은 따옴표입니다." },
+            { text: "They show a quotation", why: "남의 말을 옮길 때는 따옴표를 씁니다. 괄호는 곁들이는 말을 넣습니다." },
           ],
           answer: 0,
           feedback: fb("brackets = 부차 정보, 속삭임.", "(all 300 pages of it)", "대시는 강조, 괄호는 약화.", "brackets", "괄호"),
@@ -525,8 +525,8 @@ export const c2u8: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:succinct"], prompt: "A succinct summary is…",
           options: [
             { text: "brief and clear", why: "정답." },
-            { text: "long and detailed", why: "반대입니다." },
-            { text: "full of clichés", why: "무관합니다." },
+            { text: "long and detailed", why: "succinct는 '간결한'이라 길고 자세하다는 말과 반대입니다." },
+            { text: "full of clichés", why: "cliché는 '진부한 표현'입니다. succinct는 짧고 분명하다는 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("succinct = 간결한.", "a succinct summary", "concise와 유사.", "succinct", "간결한"),

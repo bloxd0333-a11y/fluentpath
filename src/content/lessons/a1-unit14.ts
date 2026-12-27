@@ -126,7 +126,7 @@ export const a1Unit14: Lesson[] = [
       {
         id: `${U}-l3-e2`, type: "mcq", tags: ["pron:weak-was-were"], prompt: "Where is 'was' strong?",
         options: [
-          { text: "It was cold.", why: "문장 중간 → 약형." },
+          { text: "It was cold.", why: "문장 중간의 was는 /wəz/로 약하게 발음합니다. 짧은 대답의 끝에 올 때만 강해집니다." },
           { text: "Yes, it was.", why: "정답. 짧은 대답 끝 → 강형." },
           { text: "Was it fun?", why: "의문문 처음 → 보통 약형." },
         ],
@@ -304,7 +304,7 @@ export const a1Unit14: Lesson[] = [
         id: `${U}-l6-e6`, type: "mcq", tags: ["grammar:was-were"], prompt: "Which question is correct?",
         options: [
           { text: "Where did you were?", why: "did와 were를 함께 쓰지 않습니다." },
-          { text: "Where was you?", why: "you → were." },
+          { text: "Where was you?", why: "주어가 you이면 한 사람이어도 was가 아니라 were를 씁니다." },
           { text: "Where were you?", why: "정답." },
         ],
         answer: 2,
@@ -326,7 +326,7 @@ export const a1Unit14: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:was-were"], passage: DIARY, question: "Why was the writer late?",
         options: [
           { text: "The buses were late.", why: "정답." },
-          { text: "The writer was sick.", why: "언급되지 않았습니다." },
+          { text: "The writer was sick.", why: "아팠다는 말은 없습니다. the buses were very late, so의 so 앞이 이유입니다." },
           { text: "The teacher was late.", why: "선생님은 늦지 않았습니다." },
         ],
         answer: 0,
@@ -347,7 +347,7 @@ export const a1Unit14: Lesson[] = [
         options: [
           { text: "Very difficult", why: "it wasn't difficult at all이라고 했습니다." },
           { text: "Easy", why: "정답: not difficult at all." },
-          { text: "Long and boring", why: "언급되지 않았습니다." },
+          { text: "Long and boring", why: "길거나 지루했다는 말은 없습니다. it wasn't difficult at all은 '전혀 어렵지 않았다'입니다." },
         ],
         answer: 1,
         feedback: fb("not … at all = 전혀 ~않다 → 쉬웠다.", "It wasn't difficult at all.", "부정 + at all은 강조.", "It wasn't expensive at all.", "전혀 비싸지 않았어."),
@@ -357,7 +357,7 @@ export const a1Unit14: Lesson[] = [
         options: [
           { text: "Five", why: "숫자를 다시 확인하세요." },
           { text: "Nine", why: "정답: There were nine people at the table." },
-          { text: "Ninety", why: "nine입니다." },
+          { text: "Ninety", why: "nine(9)과 ninety(90)를 혼동했습니다. 본문은 nine people입니다." },
         ],
         answer: 1,
         feedback: fb("There were + 숫자 + people.", "There were nine people.", "There was/were로 수를 말합니다.", "There were thirty students in the class.", "반에 학생이 서른 명 있었다."),

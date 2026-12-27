@@ -220,8 +220,8 @@ export const c2u2: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:odds"], prompt: "The ___ of winning the lottery are extremely low.",
           options: [
             { text: "odds", why: "정답. 확률, 승산 (복수 취급)." },
-            { text: "ends", why: "끝입니다." },
-            { text: "oddities", why: "이상한 것들입니다." },
+            { text: "ends", why: "ends는 '끝'입니다. 어떤 일이 일어날 '확률'은 odds입니다." },
+            { text: "oddities", why: "oddities는 '이상한 것들'입니다. 어떤 일이 일어날 '확률'은 odds입니다." },
           ],
           answer: 0,
           feedback: fb("the odds of + -ing / 명사 (복수 동사).", "The odds of winning the lottery are extremely low.", "against all odds = 모든 역경을 딛고.", "against all odds", "온갖 역경에도"),
@@ -235,8 +235,8 @@ export const c2u2: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:contingency"], prompt: "If the main speaker cancels, we have a ___ plan: her deputy will give the talk.",
           options: [
             { text: "contingency", why: "정답. 비상 대비." },
-            { text: "contiguity", why: "인접이라는 뜻입니다." },
-            { text: "continuity", why: "연속성입니다." },
+            { text: "contiguity", why: "contiguity는 '맞닿아 있음'입니다. 만약을 위한 '비상 계획'은 contingency plan입니다." },
+            { text: "continuity", why: "continuity는 '연속성'입니다. 만약을 위한 '비상 계획'은 contingency plan입니다." },
           ],
           answer: 0,
           feedback: fb("contingency plan = 비상 계획.", "We have a contingency plan.", "Plan B.", "contingency fund", "비상 자금"),
@@ -325,7 +325,7 @@ export const c2u2: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:in-all-likelihood"], passage: RISK, question: "What is the overall expectation for the festival?",
           options: [
             { text: "It will very probably pass without serious incident", why: "정답. in all likelihood." },
-            { text: "Serious incidents are certain", why: "본문과 반대입니다." },
+            { text: "Serious incidents are certain", why: "in all likelihood … without serious incident, 큰 사고 없이 끝날 가능성이 크다고 했습니다." },
             { text: "It will probably be cancelled", why: "취소 가능성은 remote라고 합니다." },
           ],
           answer: 0,
@@ -335,7 +335,7 @@ export const c2u2: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:odds"], passage: RISK, question: "What are the odds of heavy rain, according to forecasters?",
           options: [
             { text: "About one in five", why: "정답." },
-            { text: "About four in five", why: "숫자를 뒤집었습니다." },
+            { text: "About four in five", why: "숫자를 뒤집었습니다. one in five는 다섯 번 중 한 번 비가 온다는 뜻입니다." },
             { text: "Certain", why: "not a foregone conclusion이라고 합니다." },
           ],
           answer: 0,
@@ -356,7 +356,7 @@ export const c2u2: UnitContent = {
           options: [
             { text: "It is almost certain to become crowded at lunchtime", why: "정답. bound to." },
             { text: "It might possibly flood", why: "범람은 강가 지역에 관한 내용입니다." },
-            { text: "It will be closed at lunchtime", why: "본문과 다릅니다." },
+            { text: "It will be closed at lunchtime", why: "닫지 않습니다. bound to become congested, 붐빌 것이 거의 확실해서 안내원을 늘린다고 했습니다." },
           ],
           answer: 0,
           feedback: fb("bound to = 거의 확실.", "the area around the food stalls is bound to become congested between 12 and 2 p.m.", "congested = 혼잡한.", "congested", "혼잡한"),
@@ -365,8 +365,8 @@ export const c2u2: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:bound-liable-apt"], passage: RISK, question: "Why are free water points being provided?",
           options: [
             { text: "Visitors tend to underestimate how much water they need in hot weather", why: "정답. apt to underestimate." },
-            { text: "The river water is unsafe", why: "본문에 없는 내용입니다." },
-            { text: "It is required by law", why: "본문에 없는 내용입니다." },
+            { text: "The river water is unsafe", why: "강물은 비가 온 뒤 넘칠 위험으로만 나옵니다. apt to underestimate 뒤가 이유입니다." },
+            { text: "It is required by law", why: "법 때문이라는 말은 없습니다. 더위에 물이 얼마나 필요한지 얕보기 쉬워서입니다." },
           ],
           answer: 0,
           feedback: fb("apt to = 경향.", "visitors are apt to underestimate how much water they need", "열사병 예방.", "underestimate", "과소평가하다"),
@@ -375,7 +375,7 @@ export const c2u2: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:far-fetched"], passage: RISK, question: "How do the organisers view the social media claim that the festival is 'certain to be washed out'?",
           options: [
             { text: "As unrealistic", why: "정답. appears far-fetched." },
-            { text: "As accurate", why: "본문과 반대입니다." },
+            { text: "As accurate", why: "far-fetched는 '터무니없는'입니다. 맞는 말로 본 것이 아닙니다." },
             { text: "As a foregone conclusion", why: "본문은 취소 가능성을 remote로 봅니다." },
           ],
           answer: 0,
@@ -551,8 +551,8 @@ export const c2u2: UnitContent = {
           id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:contingency"], prompt: "Every serious project needs a ___ budget for unexpected costs.",
           options: [
             { text: "contingency", why: "정답." },
-            { text: "consistency", why: "일관성입니다." },
-            { text: "constituency", why: "선거구입니다." },
+            { text: "consistency", why: "consistency는 '일관성'입니다. 예상 못한 비용을 위한 '예비비'는 contingency budget입니다." },
+            { text: "constituency", why: "constituency는 '선거구'입니다. 예상 못한 비용을 위한 '예비비'는 contingency budget입니다." },
           ],
           answer: 0,
           feedback: fb("contingency budget = 예비비.", "Every project needs a contingency budget.", "비상 대비.", "contingency", "비상 대비"),
@@ -561,8 +561,8 @@ export const c2u2: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: RISK, question: "When will organisers make a final decision about going ahead?",
           options: [
             { text: "48 hours before the gates open", why: "정답." },
-            { text: "On the morning of the festival", why: "본문과 다릅니다." },
-            { text: "A week before", why: "본문과 다릅니다." },
+            { text: "On the morning of the festival", why: "당일 아침이 아니라 48 hours before the gates open, 이틀 전입니다. 매일 확인하는 것은 날씨 예보입니다." },
+            { text: "A week before", why: "일주일 전이 아니라 48 hours before the gates open, 이틀 전입니다." },
           ],
           answer: 0,
           feedback: fb("should be in a position to = ~할 수 있을 것이다.", "should be in a position to make a final decision 48 hours before the gates open", "should = 예상.", "be in a position to", "~할 수 있는 상황이다"),
@@ -583,7 +583,7 @@ export const c2u2: UnitContent = {
           options: [
             { text: "bought a ticket, which turned out to be unnecessary", why: "정답." },
             { text: "did not buy a ticket", why: "그것은 첫 문장의 일반적 해석입니다." },
-            { text: "forgot to buy a ticket", why: "본문과 다릅니다." },
+            { text: "forgot to buy a ticket", why: "잊은 것이 아니라 이미 샀습니다. needn't have + p.p.는 했지만 필요 없었던 일입니다." },
           ],
           answer: 0,
           feedback: fb("needn't have = 했지만 불필요.", "I needn't have bought a ticket (but I did).", "미묘한 차이.", "turn out", "~로 판명되다"),

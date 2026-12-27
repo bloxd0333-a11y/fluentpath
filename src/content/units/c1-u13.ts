@@ -18,8 +18,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:infrastructure"], prompt: "Roads, bridges, power lines and water pipes are all part of a country's ___.",
           options: [
             { text: "infrastructure", why: "정답. 사회 기반 시설." },
-            { text: "architecture", why: "건축 양식입니다." },
-            { text: "furniture", why: "가구입니다." },
+            { text: "architecture", why: "architecture는 '건축, 건축 양식'입니다. 도로와 전기, 수도 같은 기반 시설은 infrastructure입니다." },
+            { text: "furniture", why: "furniture는 '가구'입니다. 도로와 전기, 수도 같은 기반 시설은 infrastructure입니다." },
           ],
           answer: 0,
           feedback: fb("infrastructure = 기반 시설 (불가산).", "Roads and bridges are part of a country's infrastructure.", "invest in infrastructure.", "digital infrastructure", "디지털 인프라"),
@@ -33,8 +33,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:component"], prompt: "The factory makes electronic ___ for smartphones.",
           options: [
             { text: "components", why: "정답. 부품." },
-            { text: "compliments", why: "칭찬입니다." },
-            { text: "competitions", why: "대회입니다." },
+            { text: "compliments", why: "compliments는 '칭찬'입니다. 스마트폰을 이루는 '부품'은 components입니다." },
+            { text: "competitions", why: "competitions는 '대회, 경쟁'입니다. 스마트폰을 이루는 '부품'은 components입니다." },
           ],
           answer: 0,
           feedback: fb("component = 구성 요소, 부품.", "The factory makes electronic components.", "a key component.", "a key component", "핵심 요소"),
@@ -96,7 +96,7 @@ export const c1u13: UnitContent = {
           id: `${U}-l2-e5`, type: "mcq", tags: ["grammar:preposition-relative"], prompt: "There were 200 applicants, ___ were invited to an interview.",
           options: [
             { text: "only ten of whom", why: "정답. 수량 + of whom." },
-            { text: "only ten of them who", why: "형태가 틀렸습니다." },
+            { text: "only ten of them who", why: "them과 who를 겹쳐 쓸 수 없습니다. 앞 문장을 잇는 관계대명사는 of 뒤에서 whom이 됩니다." },
             { text: "only ten of who", why: "전치사 뒤에는 whom." },
           ],
           answer: 0,
@@ -146,7 +146,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "all the students had studied hard, and all passed", why: "정답. 비제한." },
             { text: "only the students who studied hard passed", why: "멈춤이 없을 때(제한)의 의미입니다." },
-            { text: "none of the students passed", why: "뜻이 반대입니다." },
+            { text: "none of the students passed", why: "passed라고 했으니 모두 합격했습니다. 쉼을 두면 '학생 전체'에 대한 덧붙임이 됩니다." },
           ],
           answer: 0,
           feedback: fb("멈춤 유무로 의미가 바뀜.", "the STUdents | who had STUDied HARD | PASSED", "비제한 = 전체에 대한 추가 정보.", "all of them", "그들 모두"),
@@ -218,8 +218,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:referendum"], prompt: "A vote in which all citizens decide on a single political question is a ___.",
           options: [
             { text: "referendum", why: "정답. 국민투표." },
-            { text: "reference", why: "참고입니다." },
-            { text: "constituency", why: "선거구입니다." },
+            { text: "reference", why: "reference는 '참고, 언급'입니다. 국민이 한 문제를 직접 투표로 정하는 것은 referendum입니다." },
+            { text: "constituency", why: "constituency는 의원을 뽑는 '선거구'입니다. 국민투표는 referendum입니다." },
           ],
           answer: 0,
           feedback: fb("referendum = 국민투표.", "The UK held a referendum on EU membership in 2016.", "복수 referendums / referenda.", "hold a referendum", "국민투표를 실시하다"),
@@ -234,7 +234,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "new laws", why: "정답. 법률 (불가산)." },
             { text: "new legs", why: "글자 그대로의 오해입니다." },
-            { text: "new elections", why: "선거가 아닙니다." },
+            { text: "new elections", why: "선거는 election입니다. legislation은 '법률, 법을 만드는 일'입니다." },
           ],
           answer: 0,
           feedback: fb("legislation = 법률, 입법 (불가산).", "The government introduced new legislation.", "a piece of legislation.", "a piece of legislation", "법률 하나"),
@@ -323,7 +323,7 @@ export const c1u13: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:preposition-relative"], passage: ELECTIONS, question: "How many MPs does each constituency elect?",
           options: [
             { text: "One", why: "정답. each of which elects one MP." },
-            { text: "Two", why: "본문과 다릅니다." },
+            { text: "Two", why: "each of which elects one Member라고 했습니다. 선거구마다 한 명입니다." },
             { text: "650", why: "650은 선거구 수입니다." },
           ],
           answer: 0,
@@ -334,7 +334,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "The candidate with the most votes, even without a majority", why: "정답." },
             { text: "Only a candidate with over 50% of the votes", why: "과반이 필요 없다고 했습니다." },
-            { text: "The candidate chosen by the party leader", why: "본문에 없습니다." },
+            { text: "The candidate chosen by the party leader", why: "당 대표가 정하지 않습니다. under which 뒤의 receives the most votes가 답입니다." },
           ],
           answer: 0,
           feedback: fb("under which = 그 제도 아래에서.", "under which the candidate who receives the most votes … wins the seat, even if he or she does not have a majority", "plurality vs majority.", "a simple majority", "단순 과반"),
@@ -343,8 +343,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: ELECTIONS, question: "How many seats does a party normally need to govern alone?",
           options: [
             { text: "At least 326", why: "정답. 650의 과반." },
-            { text: "At least 650", why: "전체 의석 수입니다." },
-            { text: "At least 200", why: "본문과 다릅니다." },
+            { text: "At least 650", why: "650은 전체 의석 수입니다. 혼자 정부를 꾸리려면 절반이 넘는 326석이면 됩니다." },
+            { text: "At least 200", why: "200석은 절반이 안 됩니다. more than half, that is, at least 326이라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("that is = 즉.", "more than half of the seats, that is, at least 326", "that is로 구체화.", "that is to say", "즉"),
@@ -353,7 +353,7 @@ export const c1u13: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:coalition"], passage: ELECTIONS, question: "What happened in 2010?",
           options: [
             { text: "Two parties formed the UK's first coalition government since the Second World War.", why: "정답." },
-            { text: "One party won every seat.", why: "본문에 없습니다." },
+            { text: "One party won every seat.", why: "한 당이 다 이긴 것이 아니라 과반이 없어서 두 당이 연립 정부를 꾸렸습니다." },
             { text: "The voting system was changed.", why: "2011년 국민투표에서 부결되었습니다." },
           ],
           answer: 0,
@@ -363,8 +363,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:non-defining-clauses"], passage: ELECTIONS, question: "In 'which is why some campaigners have called for a more proportional system', what does 'which' refer to?",
           options: [
             { text: "The fact that seat shares can differ greatly from vote shares", why: "정답. 앞 절 전체." },
-            { text: "The Prime Minister", why: "사람이 아닙니다." },
-            { text: "The polling station", why: "앞 절과 무관합니다." },
+            { text: "The Prime Minister", why: "which is why의 which는 사람을 가리키지 않고 바로 앞 절의 내용 전체를 받습니다." },
+            { text: "The polling station", why: "투표소는 다른 단락에 나옵니다. which는 바로 앞의 '의석 비율과 득표 비율이 다르다'는 내용을 받습니다." },
           ],
           answer: 0,
           feedback: fb("which is why = 그래서 ~이다.", "… can differ greatly from the share of votes it receives, which is why …", "sentential which.", "which is why", "그래서"),
@@ -373,7 +373,7 @@ export const c1u13: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "grammar:whereby-wherein"], passage: ELECTIONS, question: "What is the 'alternative vote', according to the text?",
           options: [
             { text: "A system whereby voters rank candidates in order of preference", why: "정답." },
-            { text: "A system in which each voter has two MPs", why: "본문에 없습니다." },
+            { text: "A system in which each voter has two MPs", why: "의원이 두 명이라는 말은 없습니다. whereby 뒤의 rank candidates in order of preference가 설명입니다." },
             { text: "The current UK system", why: "현행 제도는 first past the post입니다." },
           ],
           answer: 0,
@@ -436,7 +436,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "Every law in the UK begins as a bill, which must pass through several stages before it comes into force.", why: "정답. 주제 + 비제한 관계절로 개요." },
             { text: "Laws are boring but here goes.", why: "비격식이고 정보가 없습니다." },
-            { text: "I will now write my article.", why: "불필요한 문장입니다." },
+            { text: "I will now write my article.", why: "글을 쓰겠다는 예고는 정보를 주지 않습니다. 설명문은 주제에 대한 핵심 사실로 바로 시작합니다." },
           ],
           answer: 0,
           feedback: fb("주제 + 전체 과정 예고.", "Every law begins as a bill, which must pass through several stages.", "come into force = 시행되다.", "pass through stages", "단계를 거치다"),
@@ -473,7 +473,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "whereby", why: "정답. = by which (그 제도에 의해)." },
             { text: "whereupon", why: "whereupon은 '그러자 곧'으로 시간 순서입니다." },
-            { text: "wherever", why: "어디든지입니다." },
+            { text: "wherever", why: "wherever는 '어디든지'입니다. 제도나 방식을 받아 '그에 따라'라고 할 때는 whereby입니다." },
           ],
           answer: 0,
           feedback: fb("whereby = by which / through which.", "a scheme whereby employees can buy shares", "제도·협정·방법 설명.", "an agreement whereby", "~하는 협정"),
@@ -497,8 +497,8 @@ export const c1u13: UnitContent = {
           id: `${U}-l10-e5`, type: "mcq", tags: ["grammar:whereby-wherein"], prompt: "Which word is the most old-fashioned and mainly found in legal or literary texts?",
           options: [
             { text: "wherein", why: "정답. 현대 일상 영어에서는 드뭅니다." },
-            { text: "which", why: "일상적입니다." },
-            { text: "where", why: "일상적입니다." },
+            { text: "which", why: "which는 누구나 매일 쓰는 말입니다. 법률 문서나 옛 문학에 남은 말은 wherein(그 안에서)입니다." },
+            { text: "where", why: "where는 누구나 매일 쓰는 말입니다. 법률 문서나 옛 문학에 남은 말은 wherein(그 안에서)입니다." },
           ],
           answer: 0,
           feedback: fb("wherein > whereupon > whereby (드문 순).", "wherein = in which", "whereby는 비교적 흔함.", "herein / therein", "여기에 / 그 안에"),
@@ -525,7 +525,7 @@ export const c1u13: UnitContent = {
           options: [
             { text: "many of whom", why: "정답." },
             { text: "many of them", why: "쉼표만으로 두 절을 잇지 못합니다." },
-            { text: "many of who", why: "전치사 뒤 whom." },
+            { text: "many of who", why: "전치사 of 뒤에는 목적격이 와야 합니다: many of whom." },
           ],
           answer: 0,
           feedback: fb("수량 + of whom.", "500 employees, many of whom work part-time", "관계절 연결.", "some of which", "그중 일부"),
@@ -580,7 +580,7 @@ export const c1u13: UnitContent = {
           id: `${U}-ex-e9`, type: "mcq", tags: ["vocab:accountability"], prompt: "Which sentence uses 'accountable' correctly?",
           options: [
             { text: "Ministers should be accountable to Parliament.", why: "정답. accountable to + 대상." },
-            { text: "Ministers should be accountable from Parliament.", why: "전치사가 틀렸습니다." },
+            { text: "Ministers should be accountable from Parliament.", why: "누구'에게' 책임지는지는 from이 아니라 to로 말합니다: accountable to Parliament." },
             { text: "Ministers should accountable Parliament.", why: "be 동사와 전치사가 빠졌습니다." },
           ],
           answer: 0,

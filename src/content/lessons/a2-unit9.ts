@@ -139,7 +139,7 @@ export const a2Unit9: Lesson[] = [
         options: [
           { text: "electrician", why: "정답. elecTRIcian: -cian 바로 앞 음절에 강세." },
           { text: "accountant", why: "acCOUNTant입니다." },
-          { text: "dentist", why: "DENtist입니다." },
+          { text: "dentist", why: "dentist는 첫 음절 DEN에 강세가 있고 TRI 음절도 없습니다. elecTRIcian을 찾아야 합니다." },
         ],
         answer: 0,
         feedback: fb("-ian, -cian, -tion으로 끝나는 단어는 바로 앞 음절에 강세가 옵니다.", "elecTRIcian, muSIcian, poliTIcian", "끝말을 보고 강세를 예측할 수 있습니다.", "Call an elecTRIcian.", "전기 기사를 부르세요."),
@@ -330,7 +330,7 @@ export const a2Unit9: Lesson[] = [
         options: [
           { text: "At 9 a.m.", why: "a.m.이 아니라 p.m.입니다." },
           { text: "At 9 p.m.", why: "정답: 'I get to the hospital at 9 p.m.'" },
-          { text: "At midnight", why: "본문에 없습니다." },
+          { text: "At midnight", why: "자정은 나오지 않습니다. 평소 일정을 말하는 I get to the hospital at 9 p.m.이 답입니다." },
         ],
         answer: 1,
         feedback: fb("평소 일과는 현재시제로 쓰여 있습니다: I usually work nights … I get to the hospital at 9 p.m.", "usually + 현재시제", "a.m. = 오전, p.m. = 오후·밤.", "I start work at 8 a.m.", "나는 오전 8시에 일을 시작한다."),
@@ -350,7 +350,7 @@ export const a2Unit9: Lesson[] = [
         options: [
           { text: "Working nights as usual", why: "'This month is different'라고 했습니다." },
           { text: "Working day shifts and training new nurses", why: "정답: 'I'm working day shifts and I'm training three new nurses.'" },
-          { text: "Taking a holiday", why: "본문에 없습니다." },
+          { text: "Taking a holiday", why: "휴가 이야기는 없습니다. This month 뒤의 working day shifts와 training을 보세요." },
         ],
         answer: 1,
         feedback: fb("이번 달만의 일시적인 일은 현재진행형으로 쓰여 있습니다.", "This month … I'm working … I'm training …", "This month is different가 변화의 신호입니다.", "This week I'm working from home.", "이번 주는 재택근무 중이야."),
@@ -359,7 +359,7 @@ export const a2Unit9: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: DAY, question: "Why is the hospital busy this month?",
         options: [
           { text: "It is opening a new children's ward.", why: "정답: 'Our hospital is opening a new children's ward.'" },
-          { text: "Many nurses are sick.", why: "본문에 없습니다." },
+          { text: "Many nurses are sick.", why: "간호사들이 아프다는 말은 없습니다. 새 어린이 병동을 여는 것이 이유입니다." },
           { text: "It is closing.", why: "새 병동을 여는 중입니다." },
         ],
         answer: 0,
@@ -517,7 +517,7 @@ export const a2Unit9: Lesson[] = [
         options: [
           { text: "Extra money", why: "정답: 'I get extra money for working at night.'" },
           { text: "Free meals", why: "오히려 식사할 시간이 없다고 했습니다." },
-          { text: "More days off", why: "본문에 없습니다." },
+          { text: "More days off", why: "쉬는 날에는 피곤하다고만 했습니다. 밤에 일해서 받는 것은 extra money입니다." },
         ],
         answer: 0,
         feedback: fb("get + 명사 + for …ing = ~한 대가로 …을 받다.", "I get extra money for working at night.", "for 뒤에는 -ing가 옵니다.", "You get a bonus for working weekends.", "주말 근무를 하면 보너스를 받는다."),

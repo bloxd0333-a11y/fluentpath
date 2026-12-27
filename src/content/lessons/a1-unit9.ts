@@ -96,7 +96,7 @@ export const a1Unit9: Lesson[] = [
         options: [
           { text: "I can't sing at all.", why: "정답. not … at all = 전혀 ~않다." },
           { text: "I can sing a little.", why: "조금은 할 수 있다는 뜻입니다." },
-          { text: "I can sing well.", why: "잘한다는 뜻입니다." },
+          { text: "I can sing well.", why: "sing well은 '잘 부른다'입니다. '전혀 못 한다'는 can't … at all로 말합니다." },
         ],
         answer: 0,
         feedback: fb("정도: well(잘) > a little(조금) > not … at all(전혀).", "can't … at all", "정도 표현은 문장 끝에 둡니다.", "I can swim a little.", "수영 조금 할 줄 알아."),

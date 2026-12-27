@@ -16,7 +16,7 @@ export const b1Unit2: Lesson[] = [
       {
         id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:plastic"], prompt: "How do you say '비닐봉지' in English?",
         options: [
-          { text: "vinyl bag", why: "콩글리시입니다." },
+          { text: "vinyl bag", why: "한국어 '비닐'에서 온 콩글리시입니다. 영어의 vinyl은 음반이나 바닥재 소재를 떠올리게 합니다." },
           { text: "plastic bag", why: "정답." },
           { text: "plastic back", why: "bag의 철자가 틀렸습니다." },
         ],
@@ -91,7 +91,7 @@ export const b1Unit2: Lesson[] = [
         options: [
           { text: "Making a promise", why: "좋은 결과가 아니라 위험을 말합니다." },
           { text: "Giving a warning", why: "정답." },
-          { text: "Describing a past event", why: "미래 상황입니다." },
+          { text: "Describing a past event", why: "If you …, you'll은 앞으로 생길 결과를 말합니다. 과거의 일을 묘사하는 문장이 아닙니다." },
         ],
         answer: 1,
         feedback: fb("1차 조건문은 경고에 자주 씁니다.", "If you …, you'll get hurt.", "약속: If you help, I'll pay.", "If you're late again, you'll lose your job.", "또 늦으면 해고될 거야."),
@@ -133,7 +133,7 @@ export const b1Unit2: Lesson[] = [
         id: `${U}-l3-e2`, type: "mcq", tags: ["pron:will-contractions"], prompt: "How is 'won't' different from 'want'?",
         options: [
           { text: "won't has a round /oʊ/ sound; want has an open /ɑː/ sound.", why: "정답." },
-          { text: "They sound exactly the same.", why: "모음이 다릅니다." },
+          { text: "They sound exactly the same.", why: "won't는 입술이 둥글게 모이는 /oʊ/, want는 입이 열리는 모음이라 소리가 다릅니다." },
           { text: "won't has no /t/.", why: "won't도 /t/로 끝납니다." },
         ],
         answer: 0,
@@ -299,7 +299,7 @@ export const b1Unit2: Lesson[] = [
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:future-time-clauses"], prompt: "'I won't go to bed ___ I finish this report.' (= I'll keep working until it's done.)",
         options: [
           { text: "until", why: "정답. ~할 때까지 ~하지 않다." },
-          { text: "as soon as", why: "의미가 맞지 않습니다." },
+          { text: "as soon as", why: "as soon as는 '~하자마자'입니다. 끝낼 때까지 계속 안 잔다는 뜻이므로 until이 필요합니다." },
           { text: "if", why: "보고서는 반드시 끝낼 예정입니다." },
         ],
         answer: 0,
@@ -330,9 +330,9 @@ export const b1Unit2: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:first-conditional"], passage: ENERGY, question: "What will happen if every home turns off devices at the wall?",
         options: [
-          { text: "Electricity prices will double.", why: "본문에 없습니다." },
+          { text: "Electricity prices will double.", why: "전기 요금이 두 배가 된다는 말은 없습니다. 작은 발전소만큼의 에너지를 아낀다고 했습니다." },
           { text: "Korea will save as much energy as a small power station produces.", why: "정답." },
-          { text: "TVs will break more often.", why: "본문에 없습니다." },
+          { text: "TVs will break more often.", why: "TV는 대기 전력의 예로만 나옵니다. 고장 난다는 말은 없습니다." },
         ],
         answer: 1,
         feedback: fb("1차 조건문으로 예측을 전달합니다.", "if every home turns off …, the country will save …", "as much … as = ~만큼 많은.", "If we all help, we'll finish early.", "다 같이 도우면 일찍 끝날 거야."),
@@ -342,7 +342,7 @@ export const b1Unit2: Lesson[] = [
         options: [
           { text: "Lights and TVs", why: "작은 비용으로 소개됩니다." },
           { text: "Heating and cooling", why: "정답: 'Heating and cooling are the biggest costs.'" },
-          { text: "Phone chargers", why: "작은 예시입니다." },
+          { text: "Phone chargers", why: "충전기는 낭비의 작은 예입니다. the biggest costs의 주어는 Heating and cooling입니다." },
         ],
         answer: 1,
         feedback: fb("문단의 첫 문장이 주제문입니다.", "Heating and cooling are the biggest costs.", "주제문을 먼저 찾으세요.", "Rent is my biggest cost.", "월세가 내 가장 큰 지출이야."),
@@ -362,7 +362,7 @@ export const b1Unit2: Lesson[] = [
         options: [
           { text: "Replace them with LEDs as soon as they break.", why: "정답: 'As soon as an old bulb breaks, replace it with an LED.'" },
           { text: "Throw them all away today.", why: "깨지면 바꾸라고 했습니다." },
-          { text: "Keep using them forever.", why: "본문과 다릅니다." },
+          { text: "Keep using them forever.", why: "계속 쓰라는 것이 아니라 고장 나는 즉시(As soon as) LED로 바꾸라고 했습니다." },
         ],
         answer: 0,
         feedback: fb("As soon as + 현재, 명령문.", "As soon as an old bulb breaks, replace it.", "시간절 = 현재시제.", "As soon as you finish, let me know.", "끝나자마자 알려 줘."),
@@ -372,7 +372,7 @@ export const b1Unit2: Lesson[] = [
         options: [
           { text: "Completely certain", why: "'might'를 썼습니다." },
           { text: "Hopeful but not completely certain", why: "정답: 'together they might make a big difference.'" },
-          { text: "Sure that they won't help", why: "반대입니다." },
+          { text: "Sure that they won't help", why: "might make a big difference는 '큰 차이를 만들지도 모른다'는 조심스러운 기대입니다." },
         ],
         answer: 1,
         feedback: fb("might = 가능성 (확실하지 않음).", "they might make a big difference", "will과 might의 확신 정도를 구별하세요.", "It might help a lot.", "많은 도움이 될지도 몰라."),
@@ -493,8 +493,8 @@ export const b1Unit2: Lesson[] = [
         id: `${U}-l10-e4`, type: "mcq", tags: ["grammar:may-might"], prompt: "Put these in order from MOST certain to LEAST certain.",
         options: [
           { text: "will → probably will → might → won't", why: "정답. 확신이 높은 순서입니다." },
-          { text: "might → will → won't → probably will", why: "순서가 맞지 않습니다." },
-          { text: "won't → might → will → probably will", why: "순서가 맞지 않습니다." },
+          { text: "might → will → won't → probably will", why: "might(약한 추측)를 맨 앞에 두었습니다. will이 가장 확실하고 won't가 '하지 않을 것'으로 끝입니다." },
+          { text: "won't → might → will → probably will", why: "won't는 '하지 않을 것이다'이므로 일어날 가능성이 가장 낮아 맨 뒤에 와야 합니다." },
         ],
         answer: 0,
         feedback: fb("will(확실) > probably will > might(반반 이하) > won't(확실히 아님).", "It will / will probably / might / won't …", "증거에 따라 선택하세요.", "I'll probably be late.", "아마 늦을 거야."),
@@ -549,8 +549,8 @@ export const b1Unit2: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:may-might"], prompt: "Which sentence shows the LEAST certainty?",
         options: [
-          { text: "It will rain.", why: "확신합니다." },
-          { text: "It'll probably rain.", why: "꽤 확신합니다." },
+          { text: "It will rain.", why: "will은 확신을 나타냅니다. 가장 자신 없는 추측은 might입니다." },
+          { text: "It'll probably rain.", why: "probably가 붙으면 '아마 그럴 것'으로 꽤 확신하는 말입니다. might가 더 약합니다." },
           { text: "It might rain.", why: "정답. 가장 불확실합니다." },
         ],
         answer: 2,

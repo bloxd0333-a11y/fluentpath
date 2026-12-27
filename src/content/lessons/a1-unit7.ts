@@ -472,7 +472,7 @@ export const a1Unit7: Lesson[] = [
         options: [
           { text: "I like the steak.", why: "평소에 스테이크를 좋아한다는 취향 표현입니다." },
           { text: "I'd like the steak, please.", why: "정답. 주문은 I'd like." },
-          { text: "I like to the steak.", why: "문법적으로 틀립니다." },
+          { text: "I like to the steak.", why: "like to 뒤에는 동사가 와야 합니다. 주문할 때는 I'd like + 음식입니다." },
         ],
         answer: 1,
         feedback: fb("주문할 때는 I'd like, 취향은 I like.", "I'd like … (주문)", "'d를 빼먹으면 주문이 안 됩니다.", "I'd like a table for two.", "두 명 자리 부탁해요."),

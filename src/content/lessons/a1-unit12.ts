@@ -16,7 +16,7 @@ export const a1Unit12: Lesson[] = [
       {
         id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:sunny"], prompt: "Which sentence is correct?",
         options: [
-          { text: "It's sun today.", why: "sun은 명사입니다." },
+          { text: "It's sun today.", why: "sun은 명사 '해'입니다. 날씨를 말하는 It's 뒤에는 형용사 sunny가 필요합니다." },
           { text: "It's sunny today.", why: "정답." },
           { text: "It's sunning today.", why: "sun은 날씨 동사로 쓰지 않습니다." },
         ],
@@ -91,7 +91,7 @@ export const a1Unit12: Lesson[] = [
         options: [
           { text: "How is the weather like?", why: "like는 What과 함께 씁니다." },
           { text: "What's the weather like?", why: "정답." },
-          { text: "What weather is it?", why: "어색한 표현입니다." },
+          { text: "What weather is it?", why: "한국어 '무슨 날씨'를 그대로 옮긴 말입니다. 날씨는 What's the weather like?로 묻습니다." },
         ],
         answer: 1,
         feedback: fb("날씨 묻기: What's the weather like? = How's the weather?", "What's the weather like?", "How …like? ✗", "What's the weather like in Seoul?", "서울 날씨 어때?"),
@@ -249,7 +249,7 @@ export const a1Unit12: Lesson[] = [
         options: [
           { text: "freezing → cold → cool → warm → hot", why: "정답." },
           { text: "cold → freezing → warm → cool → hot", why: "freezing이 가장 춥고, cool은 warm보다 낮습니다." },
-          { text: "cool → cold → freezing → hot → warm", why: "순서가 뒤섞였습니다." },
+          { text: "cool → cold → freezing → hot → warm", why: "freezing(몹시 추운)이 가장 앞, hot이 가장 뒤여야 합니다. cool은 cold보다 덜 춥습니다." },
         ],
         answer: 0,
         feedback: fb("freezing(꽁꽁 추운) < cold < cool(선선한) < warm < hot.", "freezing < cold < cool < warm < hot", "cool은 기분 좋은 서늘함입니다.", "It's cool in the evening.", "저녁엔 선선해."),
@@ -494,7 +494,7 @@ export const a1Unit12: Lesson[] = [
         options: [
           { text: "The west", why: "정답: A light wind from the west." },
           { text: "The sea", why: "바닷가 강풍은 일요일입니다." },
-          { text: "The north", why: "언급되지 않았습니다." },
+          { text: "The north", why: "north는 나오지 않습니다. A light wind from the west에서 from 뒤가 바람이 오는 방향입니다." },
         ],
         answer: 0,
         feedback: fb("a light wind from the west = 약한 서풍.", "from the west", "방향: north, south, east, west.", "A cold wind from the north.", "차가운 북풍."),

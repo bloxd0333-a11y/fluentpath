@@ -34,7 +34,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "or something similar; it doesn't have to be pizza", why: "정답. 막연한 대안." },
             { text: "the speaker wants exactly pizza", why: "다른 것도 괜찮다는 뜻입니다." },
-            { text: "the speaker refuses to eat", why: "뜻이 다릅니다." },
+            { text: "the speaker refuses to eat", why: "거절이 아니라 먹자는 제안입니다. or something은 꼭 피자가 아니어도 된다는 여지를 줍니다." },
           ],
           answer: 0,
           feedback: fb("or something = ~ 같은 거.", "Let's get a pizza or something.", "모호하게 끝내는 구어.", "or whatever", "아니면 뭐든"),
@@ -125,7 +125,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "I dunno /aɪ dəˈnəʊ/", why: "정답." },
             { text: "I do-n't-know, every sound clear", why: "빠른 구어에서는 거의 그렇게 들리지 않습니다." },
-            { text: "I know", why: "뜻이 반대입니다." },
+            { text: "I know", why: "don't가 약해져도 부정은 남습니다. dunno의 /də/가 don't이므로 '안다'와 반대입니다." },
           ],
           answer: 0,
           feedback: fb("don't know → dunno.", "I dunno /aɪ dəˈnəʊ/", "글에서는 문자·만화 외에 쓰지 않음.", "dunno", "몰라"),
@@ -219,7 +219,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "I completely agree; I know exactly what you mean.", why: "정답. 강한 공감." },
             { text: "Please explain the traffic to me.", why: "글자 그대로의 해석입니다." },
-            { text: "I don't believe you.", why: "뜻이 다릅니다." },
+            { text: "I don't believe you.", why: "못 믿겠다는 말이 아닙니다. Tell me about it!은 '내 말이 그 말이야'라는 강한 공감입니다." },
           ],
           answer: 0,
           feedback: fb("Tell me about it! = 내 말이! (공감).", "Tell me about it!", "억양: TELL me aBOUT it ↘.", "You're telling me!", "누가 아니래!"),
@@ -234,7 +234,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "very surprised", why: "정답. 믿을 수 없다는 놀람." },
             { text: "refusing to help", why: "이 상황에서는 놀람입니다." },
-            { text: "asking for directions", why: "뜻이 다릅니다." },
+            { text: "asking for directions", why: "way가 있지만 길을 묻는 말이 아닙니다. No way!는 '말도 안 돼!'라는 놀람입니다." },
           ],
           answer: 0,
           feedback: fb("No way! = 말도 안 돼! (놀람) / 절대 안 돼 (거절).", "No way! Really?", "문맥으로 구별.", "No way am I doing that.", "절대 그거 안 해."),
@@ -296,7 +296,7 @@ export const c1u12: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:ellipsis-auxiliaries"], prompt: "Choose the natural comparison: 'He runs faster than ___.'",
           options: [
             { text: "I do", why: "정답. 비교 뒤 조동사 do." },
-            { text: "I run fast", why: "반복적입니다." },
+            { text: "I run fast", why: "run fast를 되풀이할 필요가 없습니다. than 뒤에서는 조동사 do로 줄입니다: than I do." },
             { text: "I am", why: "runs와 맞지 않습니다." },
           ],
           answer: 0,
@@ -334,7 +334,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "Either you have seen it or you haven't seen it: give me a clear answer.", why: "정답. seen it 생략." },
             { text: "Either you have a key or you don't.", why: "질문은 열쇠를 봤는지입니다." },
-            { text: "She is asking him to leave.", why: "뜻이 다릅니다." },
+            { text: "She is asking him to leave.", why: "나가라는 말이 아닙니다. 댄이 might have로 얼버무리자 봤는지 안 봤는지 분명히 하라는 말입니다." },
           ],
           answer: 0,
           feedback: fb("조동사 뒤 생략 + 짜증.", "Either you have (seen it) or you haven't (seen it).", "might have의 모호함에 대한 반발.", "Make up your mind.", "결정해."),
@@ -354,7 +354,7 @@ export const c1u12: UnitContent = {
           options: [
             { text: "key", why: "정답. 명사 반복 대신 one." },
             { text: "ribbon", why: "ribbon은 그대로 있습니다." },
-            { text: "drawer", why: "열쇠를 가리킵니다." },
+            { text: "drawer", why: "서랍은 니나가 뒤지던 곳입니다. 바로 앞의 The spare key를 one이 받습니다." },
           ],
           answer: 0,
           feedback: fb("one = 앞의 가산 명사.", "The one (= the key) with the red ribbon?", "the one + 전치사구.", "the one on the left", "왼쪽에 있는 거"),
@@ -363,7 +363,7 @@ export const c1u12: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: SCRIPT, question: "What is revealed at the end?",
           options: [
             { text: "Dan is staying at Joe's, which is why Joe needed a key.", why: "정답. 반전." },
-            { text: "Joe has lost the key.", why: "본문에 없습니다." },
+            { text: "Joe has lost the key.", why: "조가 열쇠를 잃어버렸다는 말은 없습니다. I'm staying at Joe's 뒤에 이유가 나옵니다." },
             { text: "Their mother has a key already.", why: "열쇠가 필요하다고 했습니다." },
           ],
           answer: 0,
@@ -373,8 +373,8 @@ export const c1u12: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:same-here"], passage: SCRIPT, question: "What does Dan's final line 'So I've been told' suggest?",
           options: [
             { text: "People often call him unbelievable, and he doesn't seem to mind.", why: "정답. 생략(I've been told that I'm unbelievable) + 뻔뻔함." },
-            { text: "He is apologising sincerely.", why: "사과가 아닙니다." },
-            { text: "He didn't hear what Nina said.", why: "정확히 들었습니다." },
+            { text: "He is apologising sincerely.", why: "미안하다는 말이 아닙니다. '그런 말 많이 들었어'라며 태연하게 넘깁니다." },
+            { text: "He didn't hear what Nina said.", why: "못 들었다면 되물었을 것입니다. So가 You're unbelievable이라는 말을 받아 대답합니다." },
           ],
           answer: 0,
           feedback: fb("so = 앞 내용 대용.", "So I've been told. (= I've been told that I'm unbelievable.)", "유머러스한 맺음.", "So they say.", "그렇다더라."),
@@ -435,8 +435,8 @@ export const c1u12: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:ellipsis-writing"], prompt: "Which version is the most concise and still clear?",
           options: [
             { text: "Some students chose history; others, geography.", why: "정답. 동사 생략 (others chose geography)." },
-            { text: "Some students chose history and some other students chose geography.", why: "반복이 많습니다." },
-            { text: "Some students chose history, geography.", why: "의미가 불분명합니다." },
+            { text: "Some students chose history and some other students chose geography.", why: "students chose를 두 번 썼습니다. 반복되는 동사는 빼고 others, geography로 줄입니다." },
+            { text: "Some students chose history, geography.", why: "others가 빠져 같은 학생이 두 과목을 고른 것처럼 읽힙니다. others, geography라고 해야 합니다." },
           ],
           answer: 0,
           feedback: fb("쉼표로 동사 생략 (격식 문어).", "Some students chose history; others, geography.", "gapping.", "Tom ordered fish; Jane, steak.", "톰은 생선을, 제인은 스테이크를 주문했다."),
@@ -559,8 +559,8 @@ export const c1u12: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: SCRIPT, question: "How does Nina feel at the end of the scene?",
           options: [
             { text: "Exasperated with Dan", why: "정답. You're unbelievable." },
-            { text: "Grateful to Dan", why: "감사하지 않습니다." },
-            { text: "Worried about Joe", why: "본문에 없습니다." },
+            { text: "Grateful to Dan", why: "Typical과 You're unbelievable은 고마움이 아니라 어이없음을 나타냅니다." },
+            { text: "Worried about Joe", why: "조를 걱정하는 말은 없습니다. 니나의 감정은 댄에게 한 You're unbelievable에 있습니다." },
           ],
           answer: 0,
           feedback: fb("감정 추론.", "(Pause.) You're unbelievable.", "Pause = 말문이 막힘.", "exasperated", "몹시 짜증 난"),

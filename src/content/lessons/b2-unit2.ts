@@ -217,7 +217,7 @@ export const b2Unit2: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:coincidence"], prompt: "You meet your neighbour on holiday in Rome. You say: 'What a ___!'",
         options: [
           { text: "coincidence", why: "정답. 우연의 일치." },
-          { text: "consequence", why: "결과라는 뜻입니다." },
+          { text: "consequence", why: "consequence는 '결과'입니다. 우연한 만남에 놀랄 때는 What a coincidence!라고 합니다." },
           { text: "fortune", why: "What a fortune은 쓰지 않습니다." },
         ],
         answer: 0,
@@ -243,7 +243,7 @@ export const b2Unit2: Lesson[] = [
         options: [
           { text: "it was planned by a person", why: "fate는 사람이 계획한 것이 아닙니다." },
           { text: "it was meant to happen", why: "정답. 운명이었다." },
-          { text: "it was a mistake", why: "그런 뜻이 아닙니다." },
+          { text: "it was a mistake", why: "fate는 '운명'입니다. 실수였다는 뜻은 들어 있지 않습니다." },
         ],
         answer: 1,
         feedback: fb("fate = 운명.", "It must have been fate.", "a twist of fate = 운명의 장난.", "Don't tempt fate.", "괜히 화를 부르지 마."),
@@ -270,7 +270,7 @@ export const b2Unit2: Lesson[] = [
         id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:should-could-have"], prompt: "We got lost. We ___ a map.",
         options: [
           { text: "should have brought", why: "정답. 가져왔어야 했는데." },
-          { text: "should bring", why: "과거의 일입니다." },
+          { text: "should bring", why: "should bring은 앞으로 하라는 조언입니다. 이미 지난 일의 후회는 should have brought입니다." },
           { text: "must have brought", why: "must have는 추측(가져왔음에 틀림없다)." },
         ],
         answer: 0,
@@ -336,7 +336,7 @@ export const b2Unit2: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: HISTORY, question: "Why did Petrov think the alarm was false?",
         options: [
-          { text: "The computer told him it was a test.", why: "본문에 없습니다." },
+          { text: "The computer told him it was a test.", why: "컴퓨터는 공격이라고 보고했습니다. 미사일이 다섯 발뿐인 점을 수상하게 여겼습니다." },
           { text: "A real attack would probably have involved many more missiles.", why: "정답: 'a real attack would probably have involved hundreds of missiles, not just five.'" },
           { text: "His commanders told him to ignore it.", why: "그는 상관에게 보고하지 않았습니다." },
         ],
@@ -348,7 +348,7 @@ export const b2Unit2: Lesson[] = [
         options: [
           { text: "He reported the attack to his commanders.", why: "그것은 규칙이었지만 그는 하지 않았습니다." },
           { text: "He reported it as a false alarm.", why: "정답." },
-          { text: "He left the centre.", why: "본문에 없습니다." },
+          { text: "He left the centre.", why: "자리를 떠나지 않았습니다. He decided to 뒤의 report it as a false alarm이 결정입니다." },
         ],
         answer: 1,
         feedback: fb("decide to + 동사원형.", "He decided to report it as a false alarm.", "false alarm = 잘못된 경보.", "It was just a false alarm.", "그냥 오경보였다."),
@@ -356,7 +356,7 @@ export const b2Unit2: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:consequence"], passage: HISTORY, question: "What do many historians believe?",
         options: [
-          { text: "Petrov should have followed the rules.", why: "반대입니다." },
+          { text: "Petrov should have followed the rules.", why: "규칙대로 했다면 재앙이 될 수 있었다고 했습니다. 따랐어야 한다는 말과 반대입니다." },
           { text: "If he had followed the rules, the results could have been terrible.", why: "정답: 'the consequences could have been catastrophic.'" },
           { text: "The computer system never made mistakes.", why: "시스템이 실수했습니다." },
         ],
@@ -537,7 +537,7 @@ export const b2Unit2: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:narrowly"], prompt: "'Our team narrowly lost.' What happened?",
         options: [
           { text: "We lost by a very small margin.", why: "정답. 아깝게 졌다." },
-          { text: "We lost very badly.", why: "반대입니다." },
+          { text: "We lost very badly.", why: "narrowly는 '아슬아슬하게'입니다. 크게 졌다는 말과 반대입니다." },
           { text: "We almost lost but won.", why: "lost이므로 졌습니다." },
         ],
         answer: 0,
@@ -556,9 +556,9 @@ export const b2Unit2: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: HISTORY, question: "What happened to penicillin after Fleming's discovery?",
         options: [
-          { text: "It was forgotten.", why: "본문과 반대입니다." },
+          { text: "It was forgotten.", why: "잊힌 것이 아니라 다른 과학자들이 약으로 개발해 수백만 명을 살렸습니다." },
           { text: "Other scientists developed it into a medicine that has saved millions.", why: "정답." },
-          { text: "Fleming sold it to the Soviet Union.", why: "본문에 없습니다." },
+          { text: "Fleming sold it to the Soviet Union.", why: "소련은 다음 이야기(Petrov)에 나옵니다. Fleming이 팔았다는 말은 없습니다." },
         ],
         answer: 1,
         feedback: fb("develop A into B = A를 B로 발전시키다.", "other scientists developed penicillin into a medicine", "has since saved = 그 이후로 구해 왔다.", "It has saved many lives.", "그것은 많은 생명을 구했다."),

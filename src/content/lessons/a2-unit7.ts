@@ -285,8 +285,8 @@ export const a2Unit7: Lesson[] = [
       {
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:sequencing-directions"], prompt: "Which word starts the LAST step?",
         options: [
-          { text: "First,", why: "첫 단계입니다." },
-          { text: "Then", why: "중간 단계입니다." },
+          { text: "First,", why: "First는 첫 단계를 시작하는 말입니다. 마지막 단계는 Finally로 엽니다." },
+          { text: "Then", why: "Then은 중간 단계를 잇는 말입니다. 마지막 단계는 Finally로 엽니다." },
           { text: "Finally,", why: "정답. 마지막 단계를 알립니다." },
         ],
         answer: 2,
@@ -317,7 +317,7 @@ export const a2Unit7: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: TOUR, question: "Which exit should you take at the start?",
         options: [
-          { text: "Exit 3", why: "본문에 없는 숫자입니다." },
+          { text: "Exit 3", why: "3번 출구는 나오지 않습니다. First, take exit 5가 첫 안내입니다." },
           { text: "Exit 5", why: "정답: 'First, take exit 5.'" },
           { text: "Exit 10", why: "10은 근위병 교대식 시간(10 a.m.)입니다." },
         ],
@@ -338,8 +338,8 @@ export const a2Unit7: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: TOUR, question: "Why don't you need a ticket for the National Folk Museum?",
         options: [
           { text: "Because it's free.", why: "정답: 'It's free, so you don't need a ticket.'" },
-          { text: "Because it's closed.", why: "본문에 없습니다." },
-          { text: "Because the palace ticket includes it.", why: "본문에 없습니다." },
+          { text: "Because it's closed.", why: "닫혔다는 말은 없습니다. It's free, so에서 so 앞이 이유입니다." },
+          { text: "Because the palace ticket includes it.", why: "궁 입장권에 포함된다는 말은 없습니다. 박물관 자체가 무료(free)입니다." },
         ],
         answer: 0,
         feedback: fb("so 앞이 이유, 뒤가 결과입니다.", "It's free, so you don't need …", "don't need = don't have to.", "It's close, so we don't need a taxi.", "가까워서 택시는 필요 없어."),
@@ -347,9 +347,9 @@ export const a2Unit7: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:imperatives"], passage: TOUR, question: "What does the guide ask you to do in Bukchon Hanok Village?",
         options: [
-          { text: "Take lots of photos", why: "본문에 없습니다." },
+          { text: "Take lots of photos", why: "사진을 찍으라는 말은 없습니다. Please 뒤의 be quiet here가 부탁입니다." },
           { text: "Be quiet", why: "정답: 'Please be quiet here, because people live in these traditional houses.'" },
-          { text: "Buy a ticket", why: "본문에 없습니다." },
+          { text: "Buy a ticket", why: "표를 사라는 말은 없습니다. 사람이 사는 집이라 조용히 해 달라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("Please + be + 형용사는 공손한 요청입니다. because 뒤가 이유입니다.", "Please be quiet.", "주민이 사는 곳이라는 이유가 함께 나옵니다.", "Please be patient.", "조금만 기다려 주세요."),
@@ -357,7 +357,7 @@ export const a2Unit7: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: TOUR, question: "Where is Anguk Station?",
         options: [
-          { text: "At the top of the hill, on your right", why: "아래쪽, 왼쪽입니다." },
+          { text: "At the top of the hill, on your right", why: "위치가 정반대입니다. on your left at the bottom of the hill이므로 언덕 아래 왼쪽입니다." },
           { text: "At the bottom of the hill, on your left", why: "정답: 'the station is on your left at the bottom of the hill.'" },
           { text: "Next to the palace", why: "마을에서 10분 거리입니다." },
         ],
@@ -425,7 +425,7 @@ export const a2Unit7: Lesson[] = [
         options: [
           { text: "Walk for a while.", why: "얼마나 걸어야 할지 알 수 없습니다." },
           { text: "Turn left when you see a big Starbucks on the corner.", why: "정답. 눈에 띄는 기준 건물과 위치를 함께 줍니다." },
-          { text: "Go somewhere near there.", why: "정보가 없습니다." },
+          { text: "Go somewhere near there.", why: "somewhere near there만으로는 어디인지 알 수 없습니다. 눈에 띄는 건물 이름이 있어야 합니다." },
         ],
         answer: 1,
         feedback: fb("좋은 길 안내는 눈에 띄는 기준 건물(landmark)을 줍니다.", "Turn … when you see …", "색깔·크기·간판을 덧붙이면 더 찾기 쉽습니다.", "Turn right at the red church.", "빨간 교회에서 오른쪽으로 도세요."),
@@ -506,8 +506,8 @@ export const a2Unit7: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: TOUR, question: "Where do you go just after crossing the road at the traffic lights?",
         options: [
           { text: "Into Samcheong-dong", why: "정답: 'cross the road at the traffic lights and go into Samcheong-dong.'" },
-          { text: "To Anguk Station", why: "역은 마지막입니다." },
-          { text: "Back to the palace", why: "본문에 없습니다." },
+          { text: "To Anguk Station", why: "안국역은 Finally로 시작하는 마지막 장소입니다. 신호등을 건넌 직후는 삼청동입니다." },
+          { text: "Back to the palace", why: "궁으로 돌아가라는 말은 없습니다. cross the road 바로 뒤의 go into Samcheong-dong을 보세요." },
         ],
         answer: 0,
         feedback: fb("cross … and go into …로 두 행동이 이어집니다.", "cross … and go into …", "순서 질문은 Then, After that을 기준으로 찾으세요.", "Cross the bridge and go into the park.", "다리를 건너 공원으로 들어가세요."),

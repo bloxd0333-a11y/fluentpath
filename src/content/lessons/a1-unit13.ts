@@ -329,7 +329,7 @@ export const a1Unit13: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:wh-questions"], passage: INTERVIEW, question: "Where does the chef work?",
         options: [
-          { text: "At a hotel in Seoul", why: "언급되지 않았습니다." },
+          { text: "At a hotel in Seoul", why: "호텔이나 서울은 나오지 않습니다. At my own small restaurant in Jeonju라고 답했습니다." },
           { text: "At her own restaurant in Jeonju", why: "정답." },
           { text: "At her grandmother's house", why: "할머니에게 요리를 배웠습니다." },
         ],
@@ -351,7 +351,7 @@ export const a1Unit13: Lesson[] = [
         options: [
           { text: "Her husband", why: "남편은 집에서 요리합니다." },
           { text: "Her grandmother", why: "정답." },
-          { text: "A famous chef", why: "언급되지 않았습니다." },
+          { text: "A famous chef", why: "유명한 요리사가 가르쳤다는 말은 없습니다. Who taught you?의 답은 My grandmother입니다." },
         ],
         answer: 1,
         feedback: fb("Who taught …? = 누가 가르쳤나(주어 질문).", "Who taught you? — My grandmother.", "teach – taught – taught.", "Who taught you English?", "누가 영어 가르쳐 줬어?"),
@@ -457,7 +457,7 @@ export const a1Unit13: Lesson[] = [
         options: [
           { text: "Who did tell you the news?", why: "주어 질문에는 did를 쓰지 않습니다." },
           { text: "Who told you the news?", why: "정답." },
-          { text: "Who you told the news?", why: "어순이 틀립니다." },
+          { text: "Who you told the news?", why: "who가 주어인 질문은 who 바로 뒤에 동사가 옵니다. 중간에 you를 넣지 않고 Who told you …?로 씁니다." },
         ],
         answer: 1,
         feedback: fb("소식을 말해 준 사람(주어) → Who told …?", "Who told you?", "tell – told.", "Who sent this letter?", "이 편지 누가 보냈어?"),

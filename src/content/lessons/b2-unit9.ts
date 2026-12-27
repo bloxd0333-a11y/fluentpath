@@ -21,7 +21,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "took the plunge", why: "정답. 과감히 결정함." },
           { text: "played it safe", why: "안전하게 가는 것은 반대입니다." },
-          { text: "made a sacrifice", why: "의미가 맞지 않습니다." },
+          { text: "made a sacrifice", why: "make a sacrifice는 '희생하다'입니다. 오래 망설이다 과감히 뛰어드는 것은 take the plunge입니다." },
         ],
         answer: 0,
         feedback: fb("take the plunge = 과감히 결정하다.", "She finally took the plunge and opened her own café.", "오래 망설이다가.", "We're taking the plunge and getting married.", "우리는 과감히 결혼하기로 했다."),
@@ -46,7 +46,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "do what you really want, not what seems sensible", why: "정답." },
           { text: "go to the doctor", why: "문자 그대로의 뜻이 아닙니다." },
-          { text: "always play it safe", why: "반대에 가깝습니다." },
+          { text: "always play it safe", why: "play it safe는 안전한 쪽을 고르는 것이라 마음이 끌리는 대로 하라는 말과 반대입니다." },
         ],
         answer: 0,
         feedback: fb("follow your heart ↔ follow your head.", "Follow your heart and study art.", "감정 vs 이성.", "I followed my heart.", "나는 마음이 시키는 대로 했다."),
@@ -126,7 +126,7 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l3-e1`, type: "mcq", tags: ["pron:long-conditional-rhythm"], prompt: "'If I'd known, I'd have helped.' What do the two 'd mean?",
         options: [
           { text: "had … would", why: "정답. known(과거분사) 앞은 had, have 앞은 would." },
-          { text: "would … had", why: "순서가 반대입니다." },
+          { text: "would … had", why: "if절의 'd는 뒤에 known(p.p.)이 와서 had, 주절의 'd는 뒤에 have가 와서 would입니다. 순서가 반대입니다." },
           { text: "did … did", why: "'d는 did의 축약이 아닙니다." },
         ],
         answer: 0,
@@ -221,8 +221,8 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:freelance"], prompt: "She isn't employed by one company. She works for different clients as a ___ designer.",
         options: [
           { text: "freelance", why: "정답." },
-          { text: "vocation", why: "천직은 명사입니다." },
-          { text: "qualification", why: "자격입니다." },
+          { text: "vocation", why: "vocation은 '천직'이라는 명사라 designer를 꾸밀 수 없습니다. 여러 고객과 일하는 것은 freelance입니다." },
+          { text: "qualification", why: "qualification은 '자격'이라는 명사입니다. 회사에 속하지 않고 일하는 방식은 freelance입니다." },
         ],
         answer: 0,
         feedback: fb("freelance = 프리랜서의.", "She works as a freelance designer.", "go freelance.", "I went freelance last year.", "나는 작년에 프리랜서가 되었다."),
@@ -246,8 +246,8 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:entrepreneur"], prompt: "Which person is an 'entrepreneur'?",
         options: [
           { text: "Someone who starts their own business", why: "정답." },
-          { text: "Someone who works in a factory", why: "직원입니다." },
-          { text: "Someone who is still at school", why: "뜻이 다릅니다." },
+          { text: "Someone who works in a factory", why: "공장에서 일하는 사람은 직원(employee)입니다. entrepreneur는 자기 사업을 시작한 사람입니다." },
+          { text: "Someone who is still at school", why: "학생(student)을 설명한 말입니다. entrepreneur는 자기 사업을 시작한 사람입니다." },
         ],
         answer: 0,
         feedback: fb("entrepreneur = 창업가.", "She is a successful entrepreneur.", "강세 NEUR.", "He's a young entrepreneur.", "그는 젊은 창업가다."),
@@ -274,7 +274,7 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:conditionals-without-if"], prompt: "You can borrow my car ___ you bring it back by six.",
         options: [
           { text: "as long as", why: "정답. 그 조건만 충족되면." },
-          { text: "unless", why: "뜻이 반대가 됩니다." },
+          { text: "unless", why: "unless는 '~하지 않으면'이라 '돌려주지 않으면 빌려 간다'는 반대의 뜻이 됩니다." },
           { text: "in case", why: "대비의 뜻이라 맞지 않습니다." },
         ],
         answer: 0,
@@ -294,8 +294,8 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:conditionals-without-if"], prompt: "'Even if I won the lottery, I would keep working.' This means ___.",
         options: [
           { text: "winning the lottery wouldn't change my decision to work", why: "정답." },
-          { text: "I have won the lottery", why: "가정입니다." },
-          { text: "I will stop working if I win", why: "반대입니다." },
+          { text: "I have won the lottery", why: "if + 과거형(won)은 실제가 아닌 가정입니다. 당첨되었다는 말이 아닙니다." },
+          { text: "I will stop working if I win", why: "even if는 '설령 ~하더라도'입니다. 당첨되어도 계속 일한다는 뜻이므로 반대입니다." },
         ],
         answer: 0,
         feedback: fb("even if = 설령 ~하더라도 (결과 불변).", "Even if I won the lottery, I would keep working.", "even though = 사실.", "Even if it rains, we'll go.", "비가 오더라도 우리는 갈 거야."),
@@ -326,8 +326,8 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: DOORS, question: "Where does the phrase 'a sliding doors moment' come from?",
         options: [
           { text: "A 1998 film about a woman whose life splits into two stories", why: "정답." },
-          { text: "A famous psychology book", why: "본문에 없습니다." },
-          { text: "A train company's advertisement", why: "본문에 없습니다." },
+          { text: "A famous psychology book", why: "심리학은 뒤의 counterfactual thinking에서 나옵니다. 표현의 출처는 1998년 영화입니다." },
+          { text: "A train company's advertisement", why: "열차는 영화 속 장면입니다. comes from 뒤의 the 1998 film이 출처입니다." },
         ],
         answer: 0,
         feedback: fb("comes from = ~에서 유래하다.", "The phrase comes from the 1998 film Sliding Doors.", "depending on whether = ~인지에 따라.", "The word comes from Latin.", "그 단어는 라틴어에서 왔다."),
@@ -337,7 +337,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "The parents moved, and the writer has a job that came from that.", why: "정답. 가정법 = 사실의 반대." },
           { text: "The parents never moved.", why: "hadn't moved = 실제로는 이사했다." },
-          { text: "The writer is unemployed.", why: "본문에 없습니다." },
+          { text: "The writer is unemployed.", why: "직업이 없다는 말이 아닙니다. '지금과 다른 일을 하고 있을지도'라는 말은 지금 일이 있다는 뜻입니다." },
         ],
         answer: 0,
         feedback: fb("과거 조건 → 현재 결과 (혼합).", "If my parents hadn't moved …, I might be doing … now.", "might = 가능성.", "If I hadn't moved, I might be single now.", "이사하지 않았다면 지금 혼자일지도 몰라."),
@@ -346,7 +346,7 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:inverted-conditionals"], passage: DOORS, question: "'Had I chosen a different university, would I be the same person today?' 'Had I chosen' means ___.",
         options: [
           { text: "If I had chosen", why: "정답. 도치 가정법." },
-          { text: "I have chosen", why: "현재완료가 아닙니다." },
+          { text: "I have chosen", why: "Had가 주어 앞에 나온 것은 if를 생략한 도치입니다. 현재완료 have chosen과 다릅니다." },
           { text: "Did I choose", why: "질문이 아니라 조건입니다." },
         ],
         answer: 0,
@@ -357,7 +357,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "When we spend too much time regretting choices we cannot change", why: "정답." },
           { text: "When it helps us learn from mistakes", why: "그것은 유익한 경우입니다." },
-          { text: "When we watch films", why: "본문에 없습니다." },
+          { text: "When we watch films", why: "영화는 표현의 출처로만 나옵니다. especially if 뒤의 바꿀 수 없는 선택을 계속 후회할 때가 해롭습니다." },
         ],
         answer: 0,
         feedback: fb("However = 반대 측면.", "it can also make us unhappy, especially if we spend too much time regretting …", "counterfactual thinking = 반사실적 사고.", "Don't dwell on the past.", "과거에 얽매이지 마."),
@@ -367,7 +367,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "only if / provided that", why: "정답. 조건." },
           { text: "for a long time", why: "시간의 길이가 아닙니다." },
-          { text: "even though", why: "양보가 아닙니다." },
+          { text: "even though", why: "even though는 '비록 ~지만'이라는 양보입니다. as long as는 '~하는 한'이라는 조건입니다." },
         ],
         answer: 0,
         feedback: fb("as long as = ~하기만 하면 (조건).", "as long as it helps us make better decisions", "provided that과 같음.", "As long as you're happy, I'm happy.", "네가 행복하다면 나도 행복해."),
@@ -435,7 +435,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "If I had missed that train, I would never have met my wife.", why: "3형식(과거 → 과거)입니다." },
           { text: "If I had missed that train, I wouldn't be married now.", why: "정답. 과거 조건 → 현재 결과." },
-          { text: "If I miss that train, I won't be married.", why: "1형식(미래)입니다." },
+          { text: "If I miss that train, I won't be married.", why: "If I miss …, I won't는 앞으로의 일입니다. 과거의 일과 지금의 결과를 이으려면 had missed와 wouldn't be를 씁니다." },
         ],
         answer: 1,
         feedback: fb("혼합 = had p.p. + would + 원형 + now.", "If I had missed that train, I wouldn't be married now.", "시간 표현 확인.", "If I'd left, I wouldn't be here now.", "떠났다면 지금 여기 없을 거야."),
@@ -492,7 +492,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "In a formal speech or novel", why: "정답. 격식·문어체." },
           { text: "In a quick text to a close friend", why: "친구에게는 If I'd known이 자연스럽습니다." },
-          { text: "In a shopping list", why: "맞지 않습니다." },
+          { text: "In a shopping list", why: "쇼핑 목록에는 완전한 문장도 잘 쓰지 않습니다. if를 생략한 도치는 연설이나 소설의 격식체입니다." },
         ],
         answer: 0,
         feedback: fb("도치 = 격식.", "Had I known, I would have come. (연설·소설)", "대화: If I'd known, …", "If I'd known, I'd have come!", "알았으면 왔지!"),
@@ -528,8 +528,8 @@ export const b2Unit9: Lesson[] = [
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:conditionals-without-if"], prompt: "I'll lend you the money ___ you pay me back next month.",
         options: [
           { text: "provided that", why: "정답." },
-          { text: "unless", why: "뜻이 반대가 됩니다." },
-          { text: "even though", why: "양보입니다." },
+          { text: "unless", why: "unless는 '~하지 않으면'이라 '갚지 않으면 빌려주겠다'는 이상한 말이 됩니다." },
+          { text: "even though", why: "even though는 이미 사실인 일을 인정하는 양보입니다. 조건을 걸 때는 provided that입니다." },
         ],
         answer: 0,
         feedback: fb("provided that = ~라는 조건으로.", "I'll lend you the money provided that you pay me back.", "+ 현재시제.", "As long as you're careful, it's fine.", "조심하기만 하면 괜찮아."),
@@ -547,9 +547,9 @@ export const b2Unit9: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:inverted-conditionals"], prompt: "Which is the correct negative inversion?",
         options: [
-          { text: "Hadn't I seen it, …", why: "축약 ✗." },
+          { text: "Hadn't I seen it, …", why: "도치 가정문에서는 Hadn't로 줄이지 않습니다. Had + 주어 + not 순서로 풀어 씁니다." },
           { text: "Had I not seen it, …", why: "정답." },
-          { text: "Had not I seen it, …", why: "not은 주어 뒤." },
+          { text: "Had not I seen it, …", why: "not은 Had 바로 뒤가 아니라 주어 뒤에 옵니다: Had I not seen it." },
         ],
         answer: 1,
         feedback: fb("Had + 주어 + not + p.p.", "Had I not seen it, I wouldn't have believed it.", "축약하지 않음.", "Were it not for you, …", "네가 없다면 …"),
@@ -569,7 +569,7 @@ export const b2Unit9: Lesson[] = [
         options: [
           { text: "'What now?'", why: "정답." },
           { text: "'What if?'", why: "그보다 더 유용한 질문이 있다고 말합니다." },
-          { text: "'Who is to blame?'", why: "본문에 없습니다." },
+          { text: "'Who is to blame?'", why: "누구 탓인지는 묻지 않았습니다. 마지막 문장의 not … but … 구조에서 but 뒤가 답입니다." },
         ],
         answer: 0,
         feedback: fb("not A but B.", "Perhaps the most useful question is not 'What if?' but 'What now?'", "결론.", "Not why, but how.", "왜가 아니라 어떻게."),

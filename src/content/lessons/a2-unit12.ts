@@ -69,7 +69,7 @@ export const a2Unit12: Lesson[] = [
       {
         id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:story-sequencers"], prompt: "Which phrase is best to START a story?",
         options: [
-          { text: "In the end,", why: "결말 표현입니다." },
+          { text: "In the end,", why: "In the end는 '결국'으로 이야기를 마무리하는 말입니다. 시작은 One day입니다." },
           { text: "One day,", why: "정답. 이야기의 시작입니다." },
           { text: "After that,", why: "중간 사건을 잇는 표현입니다." },
         ],
@@ -323,7 +323,7 @@ export const a2Unit12: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:proud"], passage: FABLE, question: "What did the rabbit say every morning?",
         options: [
           { text: "That he was the fastest and smartest animal", why: "정답: 'I'm the fastest and the smartest animal in the forest!'" },
-          { text: "That he wanted to learn to swim", why: "본문에 없습니다." },
+          { text: "That he wanted to learn to swim", why: "수영을 배우고 싶다는 말은 없습니다. 매일 아침 가장 빠르고 똑똑하다고 자랑했습니다." },
           { text: "That the turtle was his best friend", why: "그것은 이야기의 끝에 일어난 일입니다." },
         ],
         answer: 0,
@@ -334,7 +334,7 @@ export const a2Unit12: Lesson[] = [
         options: [
           { text: "Because a turtle attacked him", why: "거북이는 토끼를 도왔습니다." },
           { text: "Because the log was sinking and he couldn't swim", why: "정답: 'the log … started to sink. The rabbit was scared because he couldn't swim.'" },
-          { text: "Because it was dark", why: "본문에 없습니다." },
+          { text: "Because it was dark", why: "어둡다는 말은 없습니다. 통나무가 가라앉고 수영을 못 하는 것이 이유입니다." },
         ],
         answer: 1,
         feedback: fb("because 뒤가 감정의 이유입니다.", "He was scared because …", "sink = 가라앉다.", "I was nervous because it was my first day.", "첫날이라 긴장했다."),
@@ -343,7 +343,7 @@ export const a2Unit12: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:time-clauses-past"], passage: FABLE, question: "What did the turtle do before the rabbit fell into the water?",
         options: [
           { text: "Swam under the log and pushed it to the other side", why: "정답: 'Before the rabbit fell into the water, the turtle swam under the log and pushed it …'" },
-          { text: "Called the other animals", why: "본문에 없습니다." },
+          { text: "Called the other animals", why: "다른 동물을 부르지 않았습니다. 거북이가 직접 통나무 밑으로 헤엄쳐 밀어 주었습니다." },
           { text: "Laughed at the rabbit", why: "거북이는 웃지 않았습니다." },
         ],
         answer: 0,
@@ -354,7 +354,7 @@ export const a2Unit12: Lesson[] = [
         options: [
           { text: "Because he often laughed at the turtle for being slow", why: "정답: 'He felt embarrassed, too, because he often laughed at the turtle for being slow.'" },
           { text: "Because he fell into the water", why: "물에 빠지기 전에 거북이가 도왔습니다." },
-          { text: "Because the other animals saw him", why: "본문에 없습니다." },
+          { text: "Because the other animals saw him", why: "다른 동물들이 보았다는 말은 없습니다. 느리다고 거북이를 비웃었던 일이 부끄러웠던 것입니다." },
         ],
         answer: 0,
         feedback: fb("두 가지 감정(relieved, embarrassed)이 함께 나옵니다. too가 신호입니다.", "He was relieved. He felt embarrassed, too.", "laugh at = 비웃다.", "I felt bad because I laughed at him.", "그를 비웃어서 미안했다."),
@@ -362,9 +362,9 @@ export const a2Unit12: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:story-sequencers"], passage: FABLE, question: "How does the story end?",
         options: [
-          { text: "The rabbit leaves the forest.", why: "본문에 없습니다." },
+          { text: "The rabbit leaves the forest.", why: "숲을 떠났다는 말은 없습니다. In the end 뒤를 보면 둘은 친구가 됩니다." },
           { text: "The rabbit and the turtle become good friends.", why: "정답: 'In the end, the rabbit and the turtle became good friends.'" },
-          { text: "The turtle becomes proud.", why: "본문에 없습니다." },
+          { text: "The turtle becomes proud.", why: "거만했던 쪽은 거북이가 아니라 처음의 토끼입니다. 결말에서 둘은 친구가 됩니다." },
         ],
         answer: 1,
         feedback: fb("In the end가 결말을 알려 줍니다.", "In the end, …", "이야기 질문의 답은 결말 표현 뒤에 있는 경우가 많습니다.", "In the end, they became friends.", "결국 그들은 친구가 됐다."),
@@ -428,7 +428,7 @@ export const a2Unit12: Lesson[] = [
         id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:story-sequencers"], prompt: "Put the story in the best order: (a) In the end, we laughed about it. (b) One day, I went camping with my friends. (c) Then a big storm came.",
         options: [
           { text: "b → c → a", why: "정답. 시작(One day) → 사건(Then) → 결말(In the end)." },
-          { text: "a → b → c", why: "결말로 시작했습니다." },
+          { text: "a → b → c", why: "(a)의 In the end는 결말을 여는 말이라 맨 앞에 올 수 없습니다. One day로 시작하세요." },
           { text: "c → a → b", why: "순서 표현의 역할과 맞지 않습니다." },
         ],
         answer: 0,
@@ -511,7 +511,7 @@ export const a2Unit12: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: FABLE, question: "What did the rabbit jump onto to cross the river?",
         options: [
           { text: "He jumped onto an old log.", why: "정답: 'He jumped onto a log, but the log was old …'" },
-          { text: "He used a boat.", why: "본문에 없습니다." },
+          { text: "He used a boat.", why: "배는 나오지 않습니다. jumped onto a log에서 log는 통나무입니다." },
           { text: "He swam across.", why: "토끼는 수영을 못 했습니다." },
         ],
         answer: 0,

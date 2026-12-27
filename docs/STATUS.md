@@ -1,6 +1,6 @@
 # FluentPath — progress record
 
-Last updated: 2026-12-27 (level test and unit skipping)
+Last updated: 2026-12-27 (explanations for every mistake)
 
 ## Decisions taken
 - **Audience:** Korean-speaking learners (all explanations in Korean).
@@ -21,6 +21,8 @@ Last updated: 2026-12-27 (level test and unit skipping)
 | Vocabulary | 392 entries with IPA, examples, collocations, synonyms/antonyms, usage, register, mistakes; notebook + flashcards | browser run |
 | Exercise types | multiple choice, fill-in, word order, translation (both ways), error correction, transformation, listening (TTS), pronunciation (speech recognition), reading, writing, speaking | browser run of 3 lessons |
 | Feedback | correct answer, why my answer is wrong, explanation, rule, per-option notes, tip, extra example; missed items retried at the end; repeated-mistake detection with a recommended lesson | browser run |
+| Explaining mistakes | `src/lib/diagnose/` compares a typed, ordered, dictated or spoken answer with the nearest accepted answer, word by word, and names each mistake (title, why, how to fix; about 100 kinds) with the wrong words struck out. Writing and speaking answers get the missing requirement with a model sentence, plus a proofreader that reports only certain errors. Wrong choices show their own note; 1,320 weak notes were rewritten and `src/content/listen-notes.ts` adds 1,020 for listening. The level test's missed questions show the same explanations | `diagnose.test.ts` runs it over every exercise: no silent wrong answer, no false alarm on the lessons' own English; samples read by eye; browser run |
+| Punctuation corrections | Correct-the-sentence items whose only mistake is punctuation or a hyphen no longer accept the sentence unchanged | unit test |
 | Gamification | XP table from the spec, progressive levels, streak + milestones + freezes, hearts, Fish Coins, 12 achievements, 3 daily quests + daily-goal bonus, shop with 21 cosmetic items | unit tests + browser run |
 | Spaced repetition | new words and missed questions scheduled now → 1 → 3 → 7 → 14 → 30 days; review session | unit test + browser run |
 | Profile & stats | level, XP, streak, lessons, words, accuracy, study time, 7-day XP chart, weekly report vs last week, accuracy per skill, achievements, settings (theme, level, goal, challenge mode, private ranking, reminders) | browser run |

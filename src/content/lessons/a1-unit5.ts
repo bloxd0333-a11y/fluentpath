@@ -343,7 +343,7 @@ export const a1Unit5: Lesson[] = [
         options: [
           { text: "Yes, there are two.", why: "두 은행은 역 근처에 있습니다." },
           { text: "No, there isn't.", why: "정답: 'There isn't a bank on Maple Street.'" },
-          { text: "Yes, next to the café.", why: "본문에 없는 내용입니다." },
+          { text: "Yes, next to the café.", why: "café 옆에 은행이 있다는 말은 없습니다. There isn't a bank가 직접적인 답입니다." },
         ],
         answer: 1,
         feedback: fb("There isn't a bank on Maple Street, but there are two banks near the station. but 앞뒤의 장소가 다릅니다.", "There isn't … but there are …", "질문의 장소(on Maple Street)를 정확히 확인하세요.", "There isn't a gym here, but there's one downtown.", "여기엔 헬스장이 없지만 시내에는 있다."),
@@ -353,7 +353,7 @@ export const a1Unit5: Lesson[] = [
         options: [
           { text: "Between the bookshop and the flower shop", why: "정답." },
           { text: "On the corner", why: "모퉁이에 있는 것은 마트입니다." },
-          { text: "Next to the bank", why: "본문에 없는 내용입니다." },
+          { text: "Next to the bank", why: "은행은 역 근처에 있습니다. The best one is 다음의 between … and …를 읽으세요." },
         ],
         answer: 0,
         feedback: fb("between A and B = A와 B 사이에.", "between the bookshop and the flower shop", "The best one에서 one은 café를 대신합니다.", "The red one is mine.", "빨간 거 내 거야."),

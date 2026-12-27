@@ -341,7 +341,7 @@ export const a1Unit3: Lesson[] = [
         options: [
           { text: "Because they are quiet.", why: "quiet는 남동생 Minjun의 성격입니다." },
           { text: "Because they live in Canada.", why: "정답: 'My aunt and uncle live in Canada, so I don't see my cousins often.'" },
-          { text: "Because they are busy at school.", why: "본문에 없는 내용입니다." },
+          { text: "Because they are busy at school.", why: "바쁘다는 말은 없습니다. so 앞의 live in Canada가 자주 못 보는 이유입니다." },
         ],
         answer: 1,
         feedback: fb("so 앞이 원인, 뒤가 결과입니다: 이모·삼촌이 캐나다에 산다 → 사촌을 자주 못 본다.", "원인, so 결과", "Why 질문에는 because뿐 아니라 so 앞부분도 답이 될 수 있습니다.", "It was late, so we took a taxi.", "늦어서 택시를 탔다."),

@@ -92,7 +92,7 @@ export const b2u14: UnitContent = {
           options: [
             { text: "You told him, and I wish you hadn't.", why: "정답. 과거완료 = 과거에 대한 아쉬움." },
             { text: "Please don't tell him.", why: "그건 I'd rather you didn't tell him." },
-            { text: "I told him.", why: "주어가 다릅니다." },
+            { text: "I told him.", why: "말한 사람은 you입니다. I'd rather you hadn't는 네가 이미 한 일을 아쉬워하는 말입니다." },
           ],
           answer: 0,
           feedback: fb("would rather + 사람 + had p.p. = 과거 아쉬움.", "I'd rather you hadn't told him.", "이미 일어난 일.", "I'd rather she had asked me.", "그녀가 나한테 물어봤으면 좋았을 텐데."),
@@ -216,7 +216,7 @@ export const b2u14: UnitContent = {
           id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:splurge"], prompt: "I usually save money, but for my birthday I ___ on a really expensive dinner.",
           options: [
             { text: "splurged", why: "정답. splurge on = ~에 큰돈을 쓰다." },
-            { text: "saved", why: "문맥과 반대입니다." },
+            { text: "saved", why: "but이 있으니 평소의 저축과 반대되는 행동이 와야 합니다. 큰맘 먹고 돈을 쓰는 것은 splurge입니다." },
             { text: "bargained", why: "bargain은 흥정하다입니다." },
           ],
           answer: 0,
@@ -289,8 +289,8 @@ export const b2u14: UnitContent = {
           id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:its-time-past"], prompt: "Which sentence sounds most critical?",
           options: [
             { text: "It's high time you got a job.", why: "정답. high time = 늦었다는 비판." },
-            { text: "It's time to get a job.", why: "중립적입니다." },
-            { text: "Maybe you could get a job.", why: "부드러운 제안입니다." },
+            { text: "It's time to get a job.", why: "그냥 '할 때가 되었다'는 중립적인 말입니다. high와 과거형 got이 붙으면 '벌써 했어야지'라는 비난이 됩니다." },
+            { text: "Maybe you could get a job.", why: "Maybe you could는 부드러운 제안입니다. 비판적으로 들리는 것은 It's high time you got입니다." },
           ],
           answer: 0,
           feedback: fb("high / about time = 비판·짜증.", "It's high time you got a job.", "about time도 비슷.", "It's about time!", "진작 그랬어야지!"),
@@ -321,7 +321,7 @@ export const b2u14: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: MINIMAL, question: "According to Marie Kondo, when should you keep an item?",
           options: [
             { text: "When it sparks joy", why: "정답." },
-            { text: "When it was expensive", why: "본문에 없습니다." },
+            { text: "When it was expensive", why: "가격은 기준이 아닙니다. keep it only if it 'sparks joy', 설렘을 줄 때만 남깁니다." },
             { text: "When you might need it one day", why: "그것은 비평가들이 말하는 'just in case'입니다." },
           ],
           answer: 0,
@@ -331,8 +331,8 @@ export const b2u14: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: MINIMAL, question: "What benefits do minimalists claim?",
           options: [
             { text: "Saving money, less stress and more time for people and experiences", why: "정답." },
-            { text: "Bigger homes and more cars", why: "반대입니다." },
-            { text: "Higher salaries", why: "본문에 없습니다." },
+            { text: "Bigger homes and more cars", why: "오히려 더 작은 집으로 옮기고 차를 판다고 했으므로 반대입니다." },
+            { text: "Higher salaries", why: "월급이 오른다는 말은 없습니다. argue that 뒤의 돈 절약, 스트레스 감소, 시간이 답입니다." },
           ],
           answer: 0,
           feedback: fb("argue that + 주장 목록.", "owning fewer things saves money, reduces stress and leaves more time …", "fewer + 복수 명사.", "Fewer things, less stress.", "물건이 적을수록 스트레스도 적다."),
@@ -351,8 +351,8 @@ export const b2u14: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: MINIMAL, question: "Why do critics say minimalism can be 'a luxury'?",
           options: [
             { text: "Throwing things away is easier if you can afford to buy them again.", why: "정답." },
-            { text: "Minimalist furniture is very expensive.", why: "본문에 없습니다." },
-            { text: "Marie Kondo's books are expensive.", why: "본문에 없습니다." },
+            { text: "Minimalist furniture is very expensive.", why: "가구값은 나오지 않습니다. 버려도 다시 살 여유가 있는 사람에게나 쉽다는 뜻의 luxury입니다." },
+            { text: "Marie Kondo's books are expensive.", why: "책값은 나오지 않습니다. luxury는 여기서 '여유 있는 사람만 누리는 것'이라는 뜻입니다." },
           ],
           answer: 0,
           feedback: fb("세미콜론 뒤의 이유.", "It is easy to throw things away if you can afford to buy them again later", "afford to do.", "I can't afford to travel.", "여행할 여유가 없다."),
@@ -429,7 +429,7 @@ export const b2u14: UnitContent = {
           options: [
             { text: "I'd rather we didn't print emails unless it's really necessary.", why: "정답. we + 과거 = 공손한 요청." },
             { text: "Don't print emails.", why: "명령문은 무례하게 들립니다." },
-            { text: "You'd better not print emails or else.", why: "위협처럼 들립니다." },
+            { text: "You'd better not print emails or else.", why: "had better … or else는 '안 그러면 알아서 해'라는 위협으로 들립니다. 동료에게는 I'd rather we didn't가 부드럽습니다." },
           ],
           answer: 0,
           feedback: fb("I'd rather we didn't … = 공손.", "I'd rather we didn't print emails unless it's really necessary.", "we로 함께하는 느낌.", "I'd rather we kept it short.", "짧게 했으면 해요."),
@@ -467,7 +467,7 @@ export const b2u14: UnitContent = {
           options: [
             { text: "'d better", why: "정답. 안 하면 문제(기차를 놓침)." },
             { text: "'d better to", why: "had better 뒤에는 원형." },
-            { text: "better had", why: "어순이 틀렸습니다." },
+            { text: "better had", why: "had가 better 앞에 옵니다. 줄이면 We'd better hurry입니다." },
           ],
           answer: 0,
           feedback: fb("had better + 원형 = 안 하면 곤란.", "We'd better hurry.", "지금 특정 상황.", "You'd better go.", "가는 게 좋겠어."),
@@ -487,7 +487,7 @@ export const b2u14: UnitContent = {
           options: [
             { text: "People should eat more vegetables.", why: "정답. 일반 조언은 should." },
             { text: "You'd better eat now; the kitchen closes soon.", why: "특정 상황의 강한 조언입니다." },
-            { text: "We'd better leave before it rains.", why: "특정 상황입니다." },
+            { text: "We'd better leave before it rains.", why: "had better는 지금 이 상황에 대한 말입니다. 누구에게나 해당하는 일반 조언은 should입니다." },
           ],
           answer: 0,
           feedback: fb("일반 조언 → should.", "People should eat more vegetables.", "had better는 지금 이 상황.", "You should exercise.", "운동을 해야 해."),
@@ -539,7 +539,7 @@ export const b2u14: UnitContent = {
           options: [
             { text: "I'd rather walk than take the bus.", why: "정답." },
             { text: "I'd rather walking than taking the bus.", why: "would rather + 원형." },
-            { text: "I'd rather to walk than to take the bus.", why: "to ✗." },
+            { text: "I'd rather to walk than to take the bus.", why: "would rather 뒤와 than 뒤에는 모두 to 없이 동사원형을 씁니다." },
           ],
           answer: 0,
           feedback: fb("would rather A than B (원형).", "I'd rather walk than take the bus.", "prefer A to B와 구별.", "I prefer walking to driving.", "운전보다 걷는 게 좋아."),
@@ -553,8 +553,8 @@ export const b2u14: UnitContent = {
           id: `${U}-ex-e6`, type: "mcq", tags: ["vocab:frugal", "vocab:splurge"], prompt: "He's usually very ___, but once a year he ___ on a nice holiday.",
           options: [
             { text: "frugal / splurges", why: "정답." },
-            { text: "materialistic / declutters", why: "뜻이 맞지 않습니다." },
-            { text: "sustainable / bargains", why: "뜻이 맞지 않습니다." },
+            { text: "materialistic / declutters", why: "materialistic은 '물질을 중시하는', declutter는 '물건을 정리하다'입니다. 절약과 큰 지출의 대조가 필요합니다." },
+            { text: "sustainable / bargains", why: "sustainable은 '지속 가능한', bargain은 '흥정하다'입니다. 절약과 큰 지출의 대조가 필요합니다." },
           ],
           answer: 0,
           feedback: fb("frugal ↔ splurge.", "He's usually frugal, but he splurges on a holiday.", "대조 but.", "She rarely splurges.", "그녀는 거의 사치하지 않는다."),
@@ -568,8 +568,8 @@ export const b2u14: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: MINIMAL, question: "What happened to Diderot after he received the new dressing gown?",
           options: [
             { text: "He replaced his other things and got into debt.", why: "정답." },
-            { text: "He gave all his things away.", why: "본문에 없습니다." },
-            { text: "He became a minimalist.", why: "반대입니다." },
+            { text: "He gave all his things away.", why: "물건을 버린 것이 아니라 새것으로 바꾸다가 빚까지 졌습니다(in debt)." },
+            { text: "He became a minimalist.", why: "미니멀리스트와 반대로 새 옷에 맞추느라 물건을 계속 샀습니다." },
           ],
           answer: 0,
           feedback: fb("이야기의 결과.", "he started replacing it, piece by piece, until he was in debt", "piece by piece = 하나씩.", "We fixed it piece by piece.", "하나씩 고쳤다."),

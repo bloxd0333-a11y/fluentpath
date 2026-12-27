@@ -19,8 +19,8 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:carry-out"], prompt: "The marketing team ___ a survey of 1,000 customers last month.",
         options: [
           { text: "carried out", why: "정답. 조사를 실시하다." },
-          { text: "stepped down", why: "사임하다입니다." },
-          { text: "took on", why: "맡다·고용하다입니다." },
+          { text: "stepped down", why: "step down은 '물러나다'입니다. 조사를 실시하다는 carry out a survey입니다." },
+          { text: "took on", why: "take on은 일을 맡거나 사람을 고용하는 것입니다. 조사와는 carry out이 짝입니다." },
         ],
         answer: 0,
         feedback: fb("carry out a survey = 조사를 실시하다.", "The team carried out a survey.", "carry out research / tests.", "The tests were carried out in May.", "실험은 5월에 실시되었다."),
@@ -45,7 +45,7 @@ export const b2Unit8: Lesson[] = [
         options: [
           { text: "She suggested it.", why: "정답." },
           { text: "She delayed it.", why: "연기는 put off입니다." },
-          { text: "She rejected it.", why: "반대입니다." },
+          { text: "She rejected it.", why: "put forward는 아이디어를 '내놓다'입니다. 거절했다면 turned down입니다." },
         ],
         answer: 0,
         feedback: fb("put forward = 제안하다.", "She put forward an interesting idea.", "bring forward는 일정을 앞당기다.", "Several plans were put forward.", "여러 계획이 제안되었다."),
@@ -126,7 +126,7 @@ export const b2Unit8: Lesson[] = [
         options: [
           { text: "BREAKdown", why: "정답. 명사는 첫 부분." },
           { text: "breakDOWN", why: "동사 break DOWN의 강세입니다." },
-          { text: "No stress", why: "강세가 있습니다." },
+          { text: "No stress", why: "강세가 없는 단어는 아닙니다. 명사 breakdown은 앞의 BREAK를 강하게 읽습니다." },
         ],
         answer: 0,
         feedback: fb("명사 = 앞 강세.", "We had a BREAKdown.", "동사: The car broke DOWN.", "It was a big SETback.", "큰 차질이었다."),
@@ -136,7 +136,7 @@ export const b2Unit8: Lesson[] = [
         options: [
           { text: "I'll send a follow-up email.", why: "형용사처럼 쓰인 명사형입니다." },
           { text: "I'll follow up next week.", why: "정답. 동사 → follow UP." },
-          { text: "Thanks for the follow-up.", why: "명사입니다." },
+          { text: "Thanks for the follow-up.", why: "the 뒤에 있으므로 명사이고 앞의 FOLlow를 강하게 읽습니다. 동사는 뒤의 UP이 강합니다." },
         ],
         answer: 1,
         feedback: fb("동사 = 불변화사 강세.", "I'll follow UP next week.", "명사: a FOLLow-up.", "Let's set UP a meeting.", "회의를 잡읍시다."),
@@ -218,7 +218,7 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:behind-schedule"], prompt: "The work should have finished last week, but it hasn't. The project is ___.",
         options: [
           { text: "behind schedule", why: "정답." },
-          { text: "ahead of schedule", why: "반대입니다." },
+          { text: "ahead of schedule", why: "ahead of schedule은 예정보다 빠른 것입니다. 지난주에 끝났어야 하니 behind입니다." },
           { text: "on track", why: "계획대로 진행 중이라는 뜻입니다." },
         ],
         answer: 0,
@@ -244,7 +244,7 @@ export const b2Unit8: Lesson[] = [
         options: [
           { text: "a key stage in a project", why: "정답." },
           { text: "a heavy stone", why: "원래 뜻(거리 표지석)이지만 여기서는 비유입니다." },
-          { text: "a problem", why: "뜻이 다릅니다." },
+          { text: "a problem", why: "문제가 아니라 중요한 단계를 마쳤다는 표시입니다. 문제는 setback이라고 합니다." },
         ],
         answer: 0,
         feedback: fb("milestone = 중요한 단계.", "It was an important milestone.", "reach a milestone.", "We reached a major milestone.", "우리는 중요한 단계에 도달했다."),
@@ -290,9 +290,9 @@ export const b2Unit8: Lesson[] = [
       {
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:formal-verb-replacements"], prompt: "Which is the most formal version of 'We'll look into why sales went down'?",
         options: [
-          { text: "We'll check out why sales dropped.", why: "여전히 구어적입니다." },
+          { text: "We'll check out why sales dropped.", why: "check out과 dropped는 여전히 대화체입니다. 가장 격식 있는 것은 명사형과 수동태를 쓴 문장입니다." },
           { text: "The reasons for the decline in sales will be investigated.", why: "정답. 격식 동사 + 수동태 + 명사화." },
-          { text: "Sales went down and we'll see.", why: "구어적입니다." },
+          { text: "Sales went down and we'll see.", why: "and we'll see는 대화체이고 조사한다는 뜻도 흐릿합니다. investigate를 쓴 문장이 격식체입니다." },
         ],
         answer: 1,
         feedback: fb("look into → investigate + 명사화.", "The reasons for the decline in sales will be investigated.", "go down → decline.", "The causes will be examined.", "원인이 검토될 것이다."),
@@ -334,7 +334,7 @@ export const b2Unit8: Lesson[] = [
         options: [
           { text: "The designer left, so design work is about a week behind schedule.", why: "정답." },
           { text: "The tests failed completely.", why: "사소한 문제만 발견되었습니다." },
-          { text: "The client cancelled the project.", why: "본문에 없습니다." },
+          { text: "The client cancelled the project.", why: "고객이 취소했다는 말은 없습니다. we have had one setback 바로 다음 문장이 그 내용입니다." },
         ],
         answer: 0,
         feedback: fb("setback = 차질.", "we have had one setback … behind schedule", "set back(동사) → setback(명사).", "It was a minor setback.", "사소한 차질이었다."),
@@ -343,8 +343,8 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:take-on", "vocab:draw-up"], passage: UPDATE, question: "What has Daniel done to deal with the problem?",
         options: [
           { text: "Taken on a freelance designer and asked Mina to draw up a new timeline", why: "정답." },
-          { text: "Called off the project", why: "본문에 없습니다." },
-          { text: "Stepped down as team leader", why: "본문에 없습니다." },
+          { text: "Called off the project", why: "프로젝트를 취소하지 않았습니다. To deal with this 뒤의 taken on a freelance designer를 보세요." },
+          { text: "Stepped down as team leader", why: "팀장에서 물러난 것이 아닙니다. take on(고용하다)과 step down(물러나다)을 구별하세요." },
         ],
         answer: 0,
         feedback: fb("take on = 고용하다 / draw up = 작성하다.", "we have taken on a freelance designer … asked Mina to draw up a new timeline", "해결책.", "We've taken on extra help.", "추가 인력을 채용했다."),
@@ -353,8 +353,8 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:on-track"], passage: UPDATE, question: "Is the September launch still possible?",
         options: [
           { text: "Yes – they are still on track, although the beta test may move by a week.", why: "정답." },
-          { text: "No – it has been called off.", why: "본문에 없습니다." },
-          { text: "No – it has been moved to December.", why: "본문에 없습니다." },
+          { text: "No – it has been called off.", why: "취소되지 않았습니다. we are still on track to launch the app in September라고 했습니다." },
+          { text: "No – it has been moved to December.", why: "12월은 나오지 않습니다. 미뤄질 수 있는 것은 출시가 아니라 베타 테스트입니다." },
         ],
         answer: 0,
         feedback: fb("on track to + 원형.", "we are still on track to launch the app in September", "although = 단서.", "We're on track to hit our target.", "목표를 달성할 수 있도록 순조롭게 가고 있다."),
@@ -430,7 +430,7 @@ export const b2Unit8: Lesson[] = [
       {
         id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:formal-verb-replacements"], prompt: "Which sentence is best for a meeting summary sent to senior managers?",
         options: [
-          { text: "We kind of messed up the timeline, sorry!", why: "너무 구어적입니다." },
+          { text: "We kind of messed up the timeline, sorry!", why: "messed up과 sorry!는 동료와 말할 때 쓰는 표현입니다. 임원에게는 사실을 수동태로 간결하게 쓰세요." },
           { text: "The timeline was reviewed and a revised version will be drawn up by Friday.", why: "정답. 격식 + 업무 구동사." },
           { text: "Timeline bad. Fixing.", why: "완전한 문장이 아닙니다." },
         ],
@@ -468,8 +468,8 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:phrasal-nouns"], prompt: "Could you send me a ___ of the costs? (= a detailed list)",
         options: [
           { text: "breakdown", why: "정답. 세부 내역." },
-          { text: "setback", why: "차질입니다." },
-          { text: "turnout", why: "참석자 수입니다." },
+          { text: "setback", why: "setback은 '차질'입니다. 비용을 항목별로 나눈 내역은 breakdown입니다." },
+          { text: "turnout", why: "turnout은 '참석자 수'입니다. 비용을 항목별로 나눈 내역은 breakdown입니다." },
         ],
         answer: 0,
         feedback: fb("a breakdown of + 명사 = 세부 내역.", "Could you send me a breakdown of the costs?", "다른 뜻: 고장, 결렬.", "There was a breakdown in talks.", "협상이 결렬되었다."),
@@ -544,9 +544,9 @@ export const b2Unit8: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:phrasal-nouns"], prompt: "Which word is spelled correctly as a NOUN?",
         options: [
-          { text: "a break down", why: "명사는 붙여 씁니다." },
+          { text: "a break down", why: "띄어 쓰면 동사 break down이 됩니다. 명사는 붙여서 breakdown으로 씁니다." },
           { text: "a breakdown", why: "정답." },
-          { text: "a break-down-of", why: "틀린 철자입니다." },
+          { text: "a break-down-of", why: "of까지 하이픈으로 묶지 않습니다. 명사는 breakdown 한 단어입니다." },
         ],
         answer: 1,
         feedback: fb("명사 = breakdown.", "a breakdown of the costs", "동사 = break down.", "The car broke down.", "차가 고장 났다."),
@@ -565,8 +565,8 @@ export const b2Unit8: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: UPDATE, question: "What does Daniel ask the team to do this week?",
         options: [
           { text: "Prioritise tasks the design team needs from them", why: "정답." },
-          { text: "Take a week off", why: "본문에 없습니다." },
-          { text: "Cancel the beta test", why: "본문에 없습니다." },
+          { text: "Take a week off", why: "휴가를 쓰라는 말은 없습니다. Please prioritise 뒤의 design team에 필요한 일이 부탁입니다." },
+          { text: "Cancel the beta test", why: "베타 테스트는 취소가 아니라 일주일 미뤄질 수 있다고만 했습니다." },
         ],
         answer: 0,
         feedback: fb("prioritise = 우선적으로 처리하다.", "Please prioritise any tasks that the design team needs from you this week.", "요청 사항.", "Please prioritise this request.", "이 요청을 우선 처리해 주세요."),

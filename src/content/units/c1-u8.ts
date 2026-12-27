@@ -18,7 +18,7 @@ export const c1u8: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:enclose"], prompt: "Choose the formal phrase for attaching a document to a letter.",
           options: [
             { text: "Please find enclosed a copy of my CV.", why: "정답. 편지에 동봉할 때의 격식 표현." },
-            { text: "Here's my CV, have a look.", why: "비격식입니다." },
+            { text: "Here's my CV, have a look.", why: "Here's와 have a look은 친구에게 쓰는 말입니다. 격식 편지에서는 Please find enclosed를 씁니다." },
             { text: "I put my CV with this.", why: "부자연스럽고 비격식입니다." },
           ],
           answer: 0,
@@ -72,7 +72,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "I would be grateful if you could confirm the date.", why: "정답. 조건문 + could 요청." },
             { text: "Can you confirm the date?", why: "직접 의문문으로 덜 격식." },
-            { text: "Let me know the date, OK?", why: "비격식입니다." },
+            { text: "Let me know the date, OK?", why: "Let me know와 OK?는 편한 말입니다. 격식 있게는 I would be grateful if you could로 부탁합니다." },
           ],
           answer: 0,
           feedback: fb("I would be grateful if you could … = 격식 요청.", "I would be grateful if you could confirm the date.", "직접 의문문보다 간접적.", "Could you kindly …?", "~해 주시겠습니까?"),
@@ -97,7 +97,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "Your letter has been received.", why: "정답. 수동태 + 격식 동사." },
             { text: "We've got your letter.", why: "축약 + got은 비격식." },
-            { text: "Your letter, we got it.", why: "구어체 어순입니다." },
+            { text: "Your letter, we got it.", why: "목적어를 앞에 던지고 it으로 다시 받는 것은 말할 때의 순서입니다. 격식체는 수동태 has been received입니다." },
           ],
           answer: 0,
           feedback: fb("got → received, 수동태로 객관적 어조.", "Your letter has been received.", "We acknowledge receipt of … 도 가능.", "We acknowledge receipt of your letter.", "귀하의 서신을 잘 받았습니다."),
@@ -219,7 +219,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "describes the main points briefly", why: "정답." },
             { text: "draws a line around the findings", why: "글자 그대로의 해석입니다." },
-            { text: "removes the findings", why: "뜻이 다릅니다." },
+            { text: "removes the findings", why: "outline은 '윤곽을 그리다'에서 온 말로 요점을 간단히 설명한다는 뜻입니다. 없앤다는 뜻이 아닙니다." },
           ],
           answer: 0,
           feedback: fb("outline = 개요를 설명하다.", "This report outlines the main findings.", "보고서 서론의 정형 동사.", "an outline of the plan", "계획의 개요"),
@@ -233,8 +233,8 @@ export const c1u8: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:feasible"], prompt: "Building a new office this year is not ___: we simply don't have the budget.",
           options: [
             { text: "feasible", why: "정답. 실현 가능한." },
-            { text: "visible", why: "보이는입니다." },
-            { text: "flexible", why: "유연한입니다." },
+            { text: "visible", why: "visible은 '눈에 보이는'입니다. 예산이 없어 '실행할 수 없는' 것이므로 feasible입니다." },
+            { text: "flexible", why: "flexible은 '유연한'입니다. 예산이 없어 '실행할 수 없는' 것이므로 feasible입니다." },
           ],
           answer: 0,
           feedback: fb("feasible = 실행 가능한.", "It is not feasible this year.", "명사 feasibility (a feasibility study).", "a feasibility study", "타당성 조사"),
@@ -271,8 +271,8 @@ export const c1u8: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:passive-nominal-style"], prompt: "Which sentence suits an official notice best?",
           options: [
             { text: "Passengers are requested to remain seated.", why: "정답. 수동 + 격식 동사." },
-            { text: "We want you to stay in your seats.", why: "구어적입니다." },
-            { text: "Stay sitting, please.", why: "비격식 명령입니다." },
+            { text: "We want you to stay in your seats.", why: "We want you to는 직접 말하는 투입니다. 공지문은 Passengers are requested to처럼 수동태로 씁니다." },
+            { text: "Stay sitting, please.", why: "please를 붙여도 명령문입니다. 공지문은 Passengers are requested to처럼 수동태로 씁니다." },
           ],
           answer: 0,
           feedback: fb("be requested to = ~하도록 요청받다.", "Passengers are requested to remain seated.", "공지·안내문의 정형.", "Visitors are reminded that …", "방문객께서는 ~을 유념해 주십시오."),
@@ -297,7 +297,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "The passive hides who was responsible.", why: "정답. 행위자를 숨겨 책임을 회피하는 인상." },
             { text: "It is grammatically wrong.", why: "문법적으로는 맞습니다." },
-            { text: "It is too informal.", why: "오히려 격식체입니다." },
+            { text: "It is too informal.", why: "수동태는 오히려 격식 있게 들립니다. 문제는 누가 실수했는지(by …)가 빠진 것입니다." },
           ],
           answer: 0,
           feedback: fb("수동태의 양면: 객관성 vs 책임 회피.", "Mistakes were made. → We made mistakes.", "사과할 때는 능동이 진정성 있음.", "We take full responsibility.", "전적으로 책임지겠습니다."),
@@ -334,7 +334,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "More than five hours", why: "정답." },
             { text: "Exactly three hours", why: "3시간은 보상 기준입니다." },
-            { text: "Fourteen days", why: "답변 기한입니다." },
+            { text: "Fourteen days", why: "14일은 답장을 바라는 기한(a reply within fourteen days)입니다. 도착 지연은 첫 단락에 있습니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "we arrived in Berlin more than five hours late", "09:15 → 14:40.", "be delayed by five hours", "5시간 지연되다"),
@@ -344,7 +344,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "When the delay was caused by extraordinary circumstances", why: "정답. 실제 EU 261/2004 규정의 예외 조항." },
             { text: "When the flight is shorter than 3,500 km", why: "거리는 보상 금액을 결정합니다." },
-            { text: "When the passenger missed a meeting", why: "본문과 무관합니다." },
+            { text: "When the passenger missed a meeting", why: "회의를 놓친 것은 글쓴이의 피해입니다. 예외는 unless 뒤의 extraordinary circumstances입니다." },
           ],
           answer: 0,
           feedback: fb("unless = ~하지 않는 한.", "entitled to compensation unless the delay was caused by extraordinary circumstances", "be entitled to = ~을 받을 권리가 있다.", "extraordinary circumstances", "불가항력적 상황"),
@@ -353,8 +353,8 @@ export const c1u8: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:enclose"], passage: LETTER, question: "What has the writer included with the letter?",
           options: [
             { text: "A boarding pass and booking confirmation", why: "정답." },
-            { text: "The €8 voucher", why: "본문에 없습니다." },
-            { text: "A medical certificate", why: "본문에 없습니다." },
+            { text: "The €8 voucher", why: "8유로 쿠폰은 공항에서 받은 지원입니다. 함께 보낸 것은 I enclose 뒤에 나옵니다." },
+            { text: "A medical certificate", why: "진단서는 나오지 않습니다. 함께 보낸 것은 I enclose 뒤에 나옵니다." },
           ],
           answer: 0,
           feedback: fb("I enclose … = 동봉합니다.", "I enclose a copy of my boarding pass and my booking confirmation.", "증빙 서류 첨부.", "supporting documents", "증빙 서류"),
@@ -364,7 +364,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "If I do not receive a satisfactory response", why: "정답. 격식 도치 조건문." },
             { text: "I should not receive a response", why: "should의 의무 의미가 아닙니다." },
-            { text: "I hope you do not respond", why: "뜻이 반대입니다." },
+            { text: "I hope you do not respond", why: "답장이 오지 않기를 바라는 것이 아닙니다. Should I …는 If I should를 도치한 조건입니다." },
           ],
           answer: 0,
           feedback: fb("Should + 주어 + 동사 = If 조건 (격식).", "Should I not receive a satisfactory response, …", "도치 조건문.", "Should you require further information, …", "추가 정보가 필요하시면, …"),
@@ -373,8 +373,8 @@ export const c1u8: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: LETTER, question: "Why does the letter end with 'Yours faithfully'?",
           options: [
             { text: "Because it begins 'Dear Sir or Madam' (name unknown)", why: "정답. 영국식 관례." },
-            { text: "Because the writer is angry", why: "감정과 무관합니다." },
-            { text: "Because it is an informal letter", why: "격식 편지입니다." },
+            { text: "Because the writer is angry", why: "맺음말은 감정이 아니라 첫인사로 정해집니다. 이름을 모르는 Dear Sir or Madam에는 Yours faithfully입니다." },
+            { text: "Because it is an informal letter", why: "격식을 갖춘 항의 편지입니다. 이름을 모르는 Dear Sir or Madam에는 Yours faithfully로 맺습니다." },
           ],
           answer: 0,
           feedback: fb("Dear Sir or Madam → Yours faithfully, Dear Mr Lee → Yours sincerely (영국식).", "Yours faithfully", "미국식은 Sincerely를 주로 씀.", "Yours sincerely", "(이름을 알 때) 맺음말"),
@@ -436,7 +436,7 @@ export const c1u8: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "vocab:objective"], prompt: "Which is the best opening for a formal report?",
           options: [
             { text: "The aim of this report is to assess the use of the staff canteen and make recommendations for improvement.", why: "정답. 목적 + 범위." },
-            { text: "So, I've been looking at the canteen.", why: "비격식입니다." },
+            { text: "So, I've been looking at the canteen.", why: "So와 줄임말은 말하듯 시작하는 투입니다. 보고서는 The aim of this report is to로 목적을 밝힙니다." },
             { text: "The canteen is bad.", why: "근거 없는 평가로 시작합니다." },
           ],
           answer: 0,
@@ -473,8 +473,8 @@ export const c1u8: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:politeness-strategies"], prompt: "Which request is the most tentative and polite?",
           options: [
             { text: "I was wondering if you could possibly extend the deadline.", why: "정답. 과거 진행 + possibly." },
-            { text: "Extend the deadline.", why: "명령문입니다." },
-            { text: "I want a longer deadline.", why: "직설적입니다." },
+            { text: "Extend the deadline.", why: "명령문이라 지시로 들립니다. 부탁은 I was wondering if you could로 거리를 두면 공손해집니다." },
+            { text: "I want a longer deadline.", why: "I want는 요구로 들립니다. 부탁은 I was wondering if you could로 거리를 두면 공손해집니다." },
           ],
           answer: 0,
           feedback: fb("과거 진행 + could + possibly = 거리 두기.", "I was wondering if you could possibly extend the deadline.", "과거형이지만 현재의 부탁.", "I was hoping you might …", "~해 주실 수 있을까 했습니다."),
@@ -499,7 +499,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "I'm not sure that's entirely the case.", why: "정답. 완곡하고 부분적 부정." },
             { text: "That's completely wrong.", why: "직설적이고 공격적입니다." },
-            { text: "No.", why: "무례하게 들립니다." },
+            { text: "No.", why: "No 한마디는 무례하게 들립니다. I'm not sure that's …처럼 확신을 낮추어 반대하세요." },
           ],
           answer: 0,
           feedback: fb("I'm not sure + entirely = 완화.", "I'm not sure that's entirely the case.", "부정을 부드럽게.", "I see your point, but …", "말씀은 이해하지만, …"),
@@ -525,8 +525,8 @@ export const c1u8: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:inconvenience"], prompt: "Choose the most suitable sentence for a formal apology.",
           options: [
             { text: "Please accept our apologies for any inconvenience this may have caused.", why: "정답." },
-            { text: "Sorry about the mess!", why: "비격식입니다." },
-            { text: "Our bad.", why: "속어입니다." },
+            { text: "Sorry about the mess!", why: "Sorry about과 mess는 친한 사이의 말입니다. 공식 사과는 Please accept our apologies로 합니다." },
+            { text: "Our bad.", why: "Our bad는 '우리 실수야'라는 속어입니다. 공식 사과는 Please accept our apologies로 합니다." },
           ],
           answer: 0,
           feedback: fb("격식 사과 정형.", "Please accept our apologies for any inconvenience this may have caused.", "may have caused로 완곡.", "We sincerely apologise.", "진심으로 사과드립니다."),
@@ -545,8 +545,8 @@ export const c1u8: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["grammar:passive-nominal-style"], prompt: "Choose the best sentence for an official notice.",
           options: [
             { text: "Smoking is not permitted anywhere on the premises.", why: "정답. 수동 + 격식 어휘." },
-            { text: "Don't smoke here, guys.", why: "비격식입니다." },
-            { text: "We don't let you smoke.", why: "구어적입니다." },
+            { text: "Don't smoke here, guys.", why: "guys는 친구를 부르는 말입니다. 공지문은 is not permitted처럼 수동태로 씁니다." },
+            { text: "We don't let you smoke.", why: "We don't let you는 말하는 투입니다. 공지문은 is not permitted처럼 수동태로 씁니다." },
           ],
           answer: 0,
           feedback: fb("be not permitted / premises.", "Smoking is not permitted anywhere on the premises.", "premises = 구내.", "is strictly prohibited", "엄격히 금지된다"),
@@ -561,7 +561,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "The cause of the delay", why: "정답." },
             { text: "Why the voucher was €8", why: "불충분하다고만 했습니다." },
-            { text: "How to book another flight", why: "본문에 없습니다." },
+            { text: "How to book another flight", why: "다른 항공편 예약은 묻지 않았습니다. if you could explain 뒤의 the cause of the delay가 답입니다." },
           ],
           answer: 0,
           feedback: fb("요청 사항 파악.", "I would also be grateful if you could explain the cause of the delay.", "I would be grateful if you could ….", "the cause of", "~의 원인"),
@@ -582,7 +582,7 @@ export const c1u8: UnitContent = {
           options: [
             { text: "M for Mike", why: "정답. 단어를 덧붙여 확인." },
             { text: "Say it louder only", why: "크게만 말해도 M/N 구분이 어렵습니다." },
-            { text: "Skip the letter", why: "정보가 빠집니다." },
+            { text: "Skip the letter", why: "글자를 건너뛰면 철자가 빠져 틀리게 받아 적습니다. M for Mike처럼 아는 단어를 붙이세요." },
           ],
           answer: 0,
           feedback: fb("철자 확인용 단어 (NATO 알파벳: Mike, November).", "M for Mike, N for November", "B/P, M/N, F/S가 특히 혼동됨.", "S for Sierra", "S는 시에라의 S"),

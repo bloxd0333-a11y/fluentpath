@@ -43,7 +43,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "Thinking about the past now", why: "정답. 돌이켜 보면." },
           { text: "Turning around", why: "물리적으로 뒤를 보는 뜻이 아닙니다." },
-          { text: "Planning the future", why: "반대 방향입니다." },
+          { text: "Planning the future", why: "look back은 지난 일을 돌아보는 것입니다. 미래를 계획하는 것과 방향이 반대입니다." },
         ],
         answer: 0,
         feedback: fb("Looking back, … = 돌이켜 보면.", "Looking back, I'm glad I moved.", "look back on + 명사.", "I look back on those days fondly.", "그 시절을 즐겁게 회상한다."),
@@ -91,7 +91,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "wish", why: "가능한 일에는 hope." },
           { text: "hope", why: "정답. 실제로 일어날 수 있는 일." },
-          { text: "regret", why: "후회가 아닙니다." },
+          { text: "regret", why: "regret은 이미 한 일을 후회할 때 씁니다. 앞으로의 합격을 바라면 hope입니다." },
         ],
         answer: 1,
         feedback: fb("가능한 일 = hope + 현재형.", "I hope you pass!", "wish는 현실과 반대.", "I hope it's sunny tomorrow.", "내일 맑았으면 좋겠다."),
@@ -124,7 +124,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "Fast and flat", why: "감정이 없거나 비꼬는 것처럼 들릴 수 있습니다." },
           { text: "Slowly, with a long fall at the end ↘", why: "정답. 후회는 천천히 길게 내림." },
-          { text: "With a rise at the end ↗", why: "질문처럼 들립니다." },
+          { text: "With a rise at the end ↗", why: "끝을 올리면 질문처럼 들립니다. 아쉬움은 천천히 말하며 끝을 길게 내립니다." },
         ],
         answer: 1,
         feedback: fb("후회 = 느리게, 긴 하강.", "i WISH i'd KNOWN ↘", "강세 단어의 모음을 길게.", "I'm so sorry ↘.", "정말 미안해."),
@@ -217,7 +217,7 @@ export const b1Unit16: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:emigrate"], prompt: "My aunt left Korea and went to live in New Zealand. She ___.",
         options: [
           { text: "emigrated", why: "정답. 다른 나라로 이민 갔다." },
-          { text: "immigrated from New Zealand", why: "방향이 틀렸습니다." },
+          { text: "immigrated from New Zealand", why: "뉴질랜드에서 떠나온 것이 아니라 그곳으로 갔습니다. 자기 나라를 떠나는 것은 emigrate입니다." },
           { text: "retired", why: "은퇴는 일을 그만두는 것입니다." },
         ],
         answer: 0,
@@ -241,9 +241,9 @@ export const b1Unit16: Lesson[] = [
       {
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:independent"], prompt: "'She's been financially independent since she was 20.' What does it mean?",
         options: [
-          { text: "Her parents pay for everything.", why: "반대입니다." },
+          { text: "Her parents pay for everything.", why: "independent는 남에게 기대지 않는다는 뜻입니다. 부모가 다 내준다는 말과 반대입니다." },
           { text: "She pays for her own life.", why: "정답. 경제적으로 독립했다." },
-          { text: "She has no job.", why: "본문과 맞지 않습니다." },
+          { text: "She has no job.", why: "직업이 없다는 뜻이 아닙니다. financially independent는 자기 생활비를 스스로 낸다는 말입니다." },
         ],
         answer: 1,
         feedback: fb("financially independent = 경제적으로 독립한.", "She's been financially independent since 20.", "dependent ↔ independent.", "Living alone made me independent.", "혼자 살면서 독립적이 됐다."),
@@ -289,9 +289,9 @@ export const b1Unit16: Lesson[] = [
       {
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:if-only"], prompt: "Which sentence is a CONDITION, not a wish?",
         options: [
-          { text: "If only I were rich!", why: "바람입니다." },
+          { text: "If only I were rich!", why: "If only I were rich!는 '부자라면 좋을 텐데'라는 바람입니다. 조건은 only if(~할 때만)입니다." },
           { text: "You can come only if you finish your homework.", why: "정답. only if = ~한 경우에만." },
-          { text: "If only you were here!", why: "바람입니다." },
+          { text: "If only you were here!", why: "If only you were here!는 '네가 여기 있다면'이라는 바람입니다. 조건은 only if(~할 때만)입니다." },
         ],
         answer: 1,
         feedback: fb("If only(바람) vs only if(조건).", "You can come only if you finish your homework.", "단어 순서가 뜻을 바꿉니다.", "I'll go only if you come too.", "너도 가는 경우에만 갈게."),
@@ -321,7 +321,7 @@ export const b1Unit16: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:wish-past-perfect"], passage: COLUMN, question: "What does Seojun regret?",
         options: [
-          { text: "Buying a flat in Incheon", why: "본문에 없습니다." },
+          { text: "Buying a flat in Incheon", why: "대출(mortgage)은 있지만 집을 산 것을 후회한다는 말은 없습니다. I wish I had followed my dream이 후회입니다." },
           { text: "Not following his dream of becoming a chef", why: "정답: 'Now I wish I had followed my dream.'" },
           { text: "Studying cooking at university", why: "요리가 아니라 회계를 선택했습니다." },
         ],
@@ -333,7 +333,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "He loves accounting.", why: "행복하지 않다고 했습니다." },
           { text: "He is worried about money and doesn't feel brave enough.", why: "정답: 'I wish I were brave enough to quit, but I'm worried about money.'" },
-          { text: "His boss won't let him.", why: "본문에 없습니다." },
+          { text: "His boss won't let him.", why: "상사가 막는다는 말은 없습니다. I'm worried about money와 brave enough가 이유입니다." },
         ],
         answer: 1,
         feedback: fb("I wish I were … = 지금 그렇지 않다.", "I wish I were brave enough to quit, but I'm worried about money.", "brave enough to = ~할 만큼 용감한.", "I'm not brave enough to try.", "시도할 만큼 용감하지 않아."),
@@ -343,7 +343,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "Don't blame yourself or your parents.", why: "정답." },
           { text: "Quit your job tomorrow.", why: "그렇게 할 필요는 없다고 했습니다." },
-          { text: "Talk to your parents.", why: "본문에 없습니다." },
+          { text: "Talk to your parents.", why: "부모와 이야기하라는 말은 없습니다. First of all 뒤의 don't blame yourself or your parents가 첫 조언입니다." },
         ],
         answer: 0,
         feedback: fb("First of all = 우선.", "First of all, don't blame yourself or your parents.", "조언의 순서: First, Secondly, Finally.", "Don't blame yourself.", "자책하지 마."),
@@ -352,8 +352,8 @@ export const b1Unit16: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:retrain", "vocab:career-change"], passage: COLUMN, question: "What practical steps does Dr Kim suggest?",
         options: [
           { text: "Take an evening course and try working in a restaurant at weekends", why: "정답." },
-          { text: "Move abroad to study cooking", why: "본문에 없습니다." },
-          { text: "Wait until he is 60", why: "반대입니다." },
+          { text: "Move abroad to study cooking", why: "해외 유학은 나오지 않습니다. 저녁 요리 수업과 주말 식당 일이 구체적인 제안입니다." },
+          { text: "Wait until he is 60", why: "60세는 무엇을 더 후회할지 상상해 보라고 든 나이입니다. 그때까지 기다리라는 말과 반대입니다." },
         ],
         answer: 0,
         feedback: fb("Why not + 동사원형? = ~해 보는 건 어때?", "Why not take an evening cooking course?", "제안 표현.", "Why not try it?", "한번 해 보는 건 어때?"),
@@ -363,7 +363,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "Their mistakes", why: "실수가 아니라고 했습니다." },
           { text: "The opportunities they missed", why: "정답: 'their biggest regrets are the opportunities they missed out on, not the mistakes they made.'" },
-          { text: "Their jobs", why: "본문에 없습니다." },
+          { text: "Their jobs", why: "직업 자체를 가장 후회한다는 말은 없습니다. their biggest regrets are 뒤의 놓친 기회가 답입니다." },
         ],
         answer: 1,
         feedback: fb("missed out on + opportunities.", "the opportunities they missed out on, not the mistakes they made", "A, not B = B가 아니라 A.", "I don't want to miss out.", "놓치고 싶지 않아."),
@@ -472,7 +472,7 @@ export const b1Unit16: Lesson[] = [
         options: [
           { text: "I wish I knew the answer.", why: "정답. 과거형 = 현재 아쉬움 (지금 모른다)." },
           { text: "I wish I had known the answer.", why: "과거완료 = 과거 후회 (그때 몰랐다)." },
-          { text: "I wish I hadn't asked.", why: "과거의 일입니다." },
+          { text: "I wish I hadn't asked.", why: "wish + had + p.p.는 이미 지난 일을 아쉬워하는 말입니다. 현재의 바람은 wish + 과거형입니다." },
         ],
         answer: 0,
         feedback: fb("과거형 = 현재, 과거완료 = 과거.", "I wish I knew. / I wish I had known.", "한 단계 뒤로.", "I wish I'd known earlier.", "더 일찍 알았더라면."),
@@ -538,7 +538,7 @@ export const b1Unit16: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:miss-out"], prompt: "'I don't want to miss out on this chance.' The speaker ___.",
         options: [
           { text: "wants to take the chance", why: "정답." },
-          { text: "doesn't care about the chance", why: "반대입니다." },
+          { text: "doesn't care about the chance", why: "miss out on은 '놓치다'입니다. 놓치고 싶지 않다고 했으니 관심이 많다는 뜻입니다." },
           { text: "missed the chance yesterday", why: "아직 놓치지 않았습니다." },
         ],
         answer: 0,
@@ -557,9 +557,9 @@ export const b1Unit16: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: COLUMN, question: "What does Dr Kim say about Seojun's age?",
         options: [
-          { text: "He is too old to change careers.", why: "반대입니다." },
+          { text: "He is too old to change careers.", why: "it is not too late라고 했습니다. 너무 늦었다는 말과 반대입니다." },
           { text: "It is not too late; many people change careers in their thirties or forties.", why: "정답." },
-          { text: "He should wait until he is forty.", why: "본문에 없습니다." },
+          { text: "He should wait until he is forty.", why: "40세까지 기다리라는 말은 없습니다. 30대나 40대에 직업을 바꾸는 사람이 많다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("it is not too late.", "It is not too late. Many people make a career change in their thirties or forties.", "in their thirties = 30대에.", "It's never too late to learn.", "배우기에 너무 늦은 때는 없다."),

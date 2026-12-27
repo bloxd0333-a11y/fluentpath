@@ -248,7 +248,7 @@ export const a1Unit16: Lesson[] = [
         options: [
           { text: "the Tube / the Underground", why: "정답." },
           { text: "the subway", why: "영국에서 subway는 '지하도'입니다." },
-          { text: "the train road", why: "그런 표현은 없습니다." },
+          { text: "the train road", why: "train road라는 말은 쓰지 않습니다. 런던 지하철은 the Tube 또는 the Underground입니다." },
         ],
         answer: 0,
         feedback: fb("미국 subway, 영국 underground(런던은 the Tube), 많은 도시는 metro.", "subway / underground / metro", "여행할 도시의 표현을 확인하세요.", "Let's take the Tube.", "지하철 타자(런던)."),
@@ -299,7 +299,7 @@ export const a1Unit16: Lesson[] = [
       {
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:suggestions"], prompt: "Choose the correct suggestion.",
         options: [
-          { text: "Why don't we to meet at six?", why: "to 없이 원형." },
+          { text: "Why don't we to meet at six?", why: "Why don't we 뒤에는 to 없이 동사원형 meet가 바로 옵니다." },
           { text: "Shall we meeting at six?", why: "Shall we 뒤에는 원형." },
           { text: "Shall we meet at six?", why: "정답." },
         ],
@@ -357,8 +357,8 @@ export const a1Unit16: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:ticket"], passage: POSTER, question: "Why should you book tickets online?",
         options: [
           { text: "Concert seats are limited.", why: "정답." },
-          { text: "Entry is expensive.", why: "입장은 무료입니다." },
-          { text: "The food trucks need tickets.", why: "언급되지 않았습니다." },
+          { text: "Entry is expensive.", why: "Entry is free이므로 입장은 무료입니다. 좌석이 제한되어 예매하라고 했습니다." },
+          { text: "The food trucks need tickets.", why: "푸드 트럭에 표가 필요하다는 말은 없습니다. but 뒤의 concert seats are limited가 이유입니다." },
         ],
         answer: 0,
         feedback: fb("seats are limited = 좌석이 한정되어 있다 → 미리 예매.", "limited → book online", "but 뒤가 주의사항입니다.", "Places are limited, so book early.", "자리가 한정되어 있으니 일찍 예약하세요."),
@@ -484,7 +484,7 @@ export const a1Unit16: Lesson[] = [
         options: [
           { text: "Because it's sunny.", why: "제안에 이유로 답하지 않습니다." },
           { text: "Good idea! Let's go early.", why: "정답." },
-          { text: "I don't go hiking tomorrow.", why: "어색한 문장입니다." },
+          { text: "I don't go hiking tomorrow.", why: "제안에 동의하는 말이 아니라 '나는 안 간다'는 말이고, 미래의 일이라 시제도 어색합니다." },
         ],
         answer: 1,
         feedback: fb("동의: Good idea! / Sounds great! / Sure, why not?", "Good idea!", "Let's로 세부 계획을 이어 가세요.", "Sounds great! Let's take the bus.", "좋아! 버스 타자."),

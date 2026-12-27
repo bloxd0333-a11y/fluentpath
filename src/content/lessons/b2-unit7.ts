@@ -83,7 +83,7 @@ export const b2Unit7: Lesson[] = [
         options: [
           { text: "It is too broad to prove in one paragraph.", why: "정답." },
           { text: "It is too short.", why: "길이가 문제가 아닙니다." },
-          { text: "It has a grammar mistake.", why: "문법은 맞습니다." },
+          { text: "It has a grammar mistake.", why: "문법은 맞습니다. 문제는 technology와 the world가 너무 넓어 한 문단에서 증명할 수 없다는 점입니다." },
         ],
         answer: 0,
         feedback: fb("너무 넓은 주제문 ✗.", "Smartphones have made it easier for small businesses to reach customers.", "범위를 좁히기.", "Online banking has made it easier to pay bills.", "온라인 뱅킹 덕분에 공과금 납부가 쉬워졌다."),
@@ -136,7 +136,7 @@ export const b2Unit7: Lesson[] = [
         options: [
           { text: "twenty fifteen", why: "정답. (two thousand and fifteen도 가능)" },
           { text: "two zero one five", why: "연도는 숫자를 하나씩 읽지 않습니다." },
-          { text: "two thousand fifteen hundred", why: "틀린 읽기입니다." },
+          { text: "two thousand fifteen hundred", why: "thousand와 hundred를 겹쳐 읽지 않습니다. 두 자리씩 끊어 twenty fifteen으로 읽습니다." },
         ],
         answer: 0,
         feedback: fb("2015 = twenty fifteen.", "1999 = nineteen ninety-nine", "2008 = two thousand and eight.", "It happened in twenty twenty.", "그것은 2020년에 일어났다."),
@@ -243,7 +243,7 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:findings"], prompt: "'The findings suggest that the drug is safe.' 'Findings' means ___.",
         options: [
           { text: "the results of a study", why: "정답." },
-          { text: "lost property", why: "뜻이 다릅니다." },
+          { text: "lost property", why: "분실물은 lost property입니다. findings는 연구에서 알아낸 결과입니다." },
           { text: "the people who did the study", why: "연구자는 researchers." },
         ],
         answer: 0,
@@ -271,7 +271,7 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:paragraph-cohesion"], prompt: "House prices rose by 15% last year. ___ has made it harder for young people to buy a home.",
         options: [
           { text: "This increase", why: "정답. 앞 문장을 요약 명사로 묶음." },
-          { text: "These increase", why: "these + 복수." },
+          { text: "These increase", why: "These 뒤에는 복수명사가 와야 합니다. increase가 단수이므로 This increase입니다." },
           { text: "It increase", why: "문법적으로 틀렸습니다." },
         ],
         answer: 0,
@@ -291,8 +291,8 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l6-e4`, type: "mcq", tags: ["grammar:paragraph-cohesion"], prompt: "'Electric cars are getting cheaper. As a result, these ___ are becoming popular.' Which word avoids repetition best?",
         options: [
           { text: "vehicles", why: "정답. 상위어로 반복 피하기." },
-          { text: "electric cars electric", why: "반복입니다." },
-          { text: "things", why: "너무 모호합니다." },
+          { text: "electric cars electric", why: "electric cars를 그대로 다시 써서 반복을 피하지 못했고 어순도 맞지 않습니다." },
+          { text: "things", why: "things는 너무 막연해 무엇인지 알기 어렵습니다. 상위어 vehicles가 정확합니다." },
         ],
         answer: 0,
         feedback: fb("동의어·상위어: cars → vehicles.", "these vehicles are becoming popular", "의미가 같을 때만.", "The study → the research.", "연구 → 연구."),
@@ -324,7 +324,7 @@ export const b2Unit7: Lesson[] = [
         options: [
           { text: "Imagine walking through a city centre where the loudest sound is conversation.", why: "이것은 hook입니다." },
           { text: "This essay will argue that, despite some disadvantages, removing cars from city centres would greatly improve urban life.", why: "정답. 서론의 마지막 문장." },
-          { text: "Fewer cars would therefore mean healthier residents.", why: "본론의 문장입니다." },
+          { text: "Fewer cars would therefore mean healthier residents.", why: "본론 한 문단의 요점입니다. 글 전체의 주장은 This essay will argue that으로 시작합니다." },
         ],
         answer: 1,
         feedback: fb("논지문 = 서론 마지막 문장.", "This essay will argue that …", "에세이의 지도.", "This essay will examine both sides.", "이 에세이는 양측을 검토할 것이다."),
@@ -343,8 +343,8 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:paragraph-cohesion"], passage: ESSAY, question: "In paragraph 4, what does 'These difficulties' refer to?",
         options: [
           { text: "Problems for delivery drivers, disabled people and those far from public transport", why: "정답. 앞 문장을 요약." },
-          { text: "Air pollution", why: "2단락의 내용입니다." },
-          { text: "Problems for local cafés", why: "본문에 없습니다." },
+          { text: "Air pollution", why: "대기 오염은 2단락의 내용입니다. These는 바로 앞 문장의 배달 기사와 장애인 등의 어려움을 가리킵니다." },
+          { text: "Problems for local cafés", why: "카페는 3단락에서 이득을 보는 쪽입니다. These difficulties는 바로 앞 문장에서 찾으세요." },
         ],
         answer: 0,
         feedback: fb("These + 요약 명사 = 응집 장치.", "These difficulties, however, can be reduced …", "앞 내용을 한 단어로.", "These problems can be solved.", "이 문제들은 해결될 수 있다."),
@@ -353,8 +353,8 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:illustrate"], passage: ESSAY, question: "Why does the writer mention Pontevedra?",
         options: [
           { text: "To illustrate how a car-free centre can be full of life", why: "정답. 실제 사례로 주장을 뒷받침." },
-          { text: "To describe a holiday", why: "여행기가 아닙니다." },
-          { text: "To argue against car-free zones", why: "찬성 근거입니다." },
+          { text: "To describe a holiday", why: "여행 이야기가 아닙니다. for example이 있으니 앞 주장을 뒷받침하는 사례입니다." },
+          { text: "To argue against car-free zones", why: "full of life라는 긍정적인 결과를 보여 줍니다. 차 없는 거리를 찬성하는 근거입니다." },
         ],
         answer: 0,
         feedback: fb("for example + 실제 사례.", "The Spanish city of Pontevedra, for example, began removing cars … in 1999", "구체적 사례 = 설득력.", "To illustrate this, consider Seoul.", "이를 설명하기 위해 서울을 생각해 보자."),
@@ -467,7 +467,7 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:intros-conclusions"], prompt: "Where does the thesis statement usually go?",
         options: [
           { text: "At the end of the introduction", why: "정답." },
-          { text: "In the middle of the second body paragraph", why: "본론이 아닙니다." },
+          { text: "In the middle of the second body paragraph", why: "본론은 근거를 펼치는 곳입니다. 주장을 밝히는 thesis는 서론의 마지막에 둡니다." },
           { text: "Only in the conclusion", why: "결론에서는 재진술합니다." },
         ],
         answer: 0,
@@ -491,9 +491,9 @@ export const b2Unit7: Lesson[] = [
       {
         id: `${U}-l10-e4`, type: "mcq", tags: ["grammar:intros-conclusions"], prompt: "Which sentence should NOT appear in a conclusion?",
         options: [
-          { text: "In conclusion, the benefits clearly outweigh the costs.", why: "재진술입니다." },
+          { text: "In conclusion, the benefits clearly outweigh the costs.", why: "주장을 다시 요약하는 문장이라 결론에 알맞습니다. 결론에 넣지 말아야 할 것은 새 근거입니다." },
           { text: "Another reason is that it creates new jobs, as a 2019 report showed.", why: "정답. 새로운 근거입니다." },
-          { text: "If more people act now, the future will be brighter.", why: "마지막 생각입니다." },
+          { text: "If more people act now, the future will be brighter.", why: "앞날을 내다보는 마무리 문장이라 결론에 알맞습니다. 결론에 넣지 말아야 할 것은 새 근거입니다." },
         ],
         answer: 1,
         feedback: fb("결론에 새 근거 ✗.", "Another reason … → 본론으로.", "결론 = 정리.", "To sum up, …", "요약하면 …"),
@@ -528,9 +528,9 @@ export const b2Unit7: Lesson[] = [
       {
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:topic-sentences"], prompt: "Which sentence is a good topic sentence?",
         options: [
-          { text: "Seoul has many subway stations.", why: "단순한 사실입니다." },
+          { text: "Seoul has many subway stations.", why: "사실만 말해 더 설명할 것이 없습니다. topic sentence에는 증명할 의견이 있어야 합니다." },
           { text: "Seoul's subway system makes it easy to live without a car.", why: "정답. 주제 + 핵심 생각." },
-          { text: "Subways.", why: "문장이 아닙니다." },
+          { text: "Subways.", why: "주어와 동사가 없어 문장이 아닙니다. topic sentence는 주장이 담긴 완전한 문장입니다." },
         ],
         answer: 1,
         feedback: fb("주제 + 핵심 생각.", "Seoul's subway system makes it easy to live without a car.", "증명 가능한 주장.", "Buses are the cheapest option.", "버스가 가장 싼 선택이다."),
@@ -549,7 +549,7 @@ export const b2Unit7: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:intros-conclusions"], prompt: "What are the three parts of a good introduction, in order?",
         options: [
           { text: "Hook → background → thesis statement", why: "정답." },
-          { text: "Thesis statement → conclusion → hook", why: "순서가 틀렸습니다." },
+          { text: "Thesis statement → conclusion → hook", why: "결론은 서론에 들어가지 않고 hook은 맨 앞에 옵니다. 관심 끌기 → 배경 → 주장 순서입니다." },
           { text: "Examples → statistics → thank you", why: "서론 구조가 아닙니다." },
         ],
         answer: 0,

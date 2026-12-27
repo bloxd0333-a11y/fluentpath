@@ -18,7 +18,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "unpatient", why: "patient의 반대말은 im-을 붙입니다." },
           { text: "impatient", why: "정답." },
-          { text: "dispatient", why: "그런 단어는 없습니다." },
+          { text: "dispatient", why: "dispatient라는 단어는 없습니다. p로 시작하는 patient에는 im-을 붙여 impatient로 씁니다." },
         ],
         answer: 1,
         feedback: fb("patient ↔ impatient. p 앞에서는 un-이 아니라 im-을 씁니다.", "patient ↔ impatient / polite ↔ impolite", "possible ↔ impossible도 같은 규칙.", "Don't be so impatient!", "그렇게 조급해하지 마!"),
@@ -81,7 +81,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "easyly", why: "자음 + y는 y를 i로 바꿉니다." },
           { text: "easily", why: "정답." },
-          { text: "easly", why: "i가 빠졌습니다." },
+          { text: "easly", why: "y를 i로 바꾸고 -ly를 붙여야 하는데 i가 빠졌습니다: easy → easily." },
         ],
         answer: 1,
         feedback: fb("자음 + y로 끝나는 형용사는 y → i + ly.", "easy → easily, happy → happily", "angry → angrily, lucky → luckily.", "She won easily.", "그녀가 쉽게 이겼다."),
@@ -249,7 +249,7 @@ export const a2Unit14: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:hard-working"], prompt: "Which sentence is correct?",
         options: [
           { text: "She's a hard-working nurse.", why: "정답. 명사 앞 형용사는 하이픈." },
-          { text: "She's a working hard nurse.", why: "어순이 틀렸습니다." },
+          { text: "She's a working hard nurse.", why: "명사를 꾸미는 합성 형용사는 hard-working 순서로 굳어 있습니다." },
           { text: "She hard-works every day.", why: "동사로는 work hard입니다." },
         ],
         answer: 0,
@@ -328,9 +328,9 @@ export const a2Unit14: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:shy"], passage: TEACHER, question: "What was the writer like at fourteen?",
         options: [
-          { text: "Very confident", why: "반대입니다." },
+          { text: "Very confident", why: "자신감은 나중에 생겼습니다. 열네 살 때는 I was very shy라고 했습니다." },
           { text: "Very shy", why: "정답: 'When I was fourteen, I was very shy.'" },
-          { text: "Lazy and rude", why: "본문에 없습니다." },
+          { text: "Lazy and rude", why: "게으르거나 무례했다는 말은 없습니다. 수줍어서 말을 거의 안 했을 뿐입니다." },
         ],
         answer: 1,
         feedback: fb("글의 시작에서 글쓴이의 성격이 소개됩니다.", "I was very shy. I hardly spoke in class.", "hardly = 거의 ~않다.", "I was shy as a child.", "나는 어릴 때 수줍었다."),
@@ -338,9 +338,9 @@ export const a2Unit14: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:adverbs-of-manner"], passage: TEACHER, question: "How did Ms. Han speak?",
         options: [
-          { text: "Loudly", why: "반대입니다." },
+          { text: "Loudly", why: "quietly는 '조용히'로 loudly와 반대입니다. 조용히 말해도 모두 귀 기울였다고 했습니다." },
           { text: "Quietly", why: "정답: 'Ms. Han was small and spoke quietly.'" },
-          { text: "Angrily", why: "본문에 없습니다." },
+          { text: "Angrily", why: "화를 냈다는 말은 없습니다. 매우 참을성 있는(patient) 선생님이었습니다." },
         ],
         answer: 1,
         feedback: fb("동사 spoke 뒤의 부사가 말하는 방식을 알려 줍니다.", "spoke quietly", "그런데도 모두 carefully(주의 깊게) 들었습니다.", "She spoke softly.", "그녀는 부드럽게 말했다."),
@@ -350,7 +350,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "She laughed.", why: "'she never laughed'라고 했습니다." },
           { text: "She smiled kindly and encouraged the writer to try again.", why: "정답: 'She smiled kindly and said, \"Good try. Let's do it again together.\"'" },
-          { text: "She asked another student.", why: "본문에 없습니다." },
+          { text: "She asked another student.", why: "다른 학생에게 넘기지 않았습니다. 웃으며 Let's do it again together라고 했습니다." },
         ],
         answer: 1,
         feedback: fb("incredibly patient한 성격이 구체적인 행동으로 드러납니다.", "She was patient. She smiled kindly …", "성격(형용사) → 행동(부사)의 연결을 보세요.", "He explained it patiently.", "그는 참을성 있게 설명했다."),
@@ -360,7 +360,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "That the writer read it so well", why: "정답: '\"That was beautiful. You read it so well.\"'" },
           { text: "That the writer read too slowly", why: "천천히 읽었지만 선생님은 칭찬했습니다." },
-          { text: "That the writer should practice more", why: "본문에 없습니다." },
+          { text: "That the writer should practice more", why: "더 연습하라는 말은 없습니다. You read it so well이라고 칭찬했습니다." },
         ],
         answer: 0,
         feedback: fb("read(동사)를 꾸미는 부사 well이 쓰였습니다.", "You read it so well.", "good이 아니라 well.", "You did it so well!", "정말 잘했어!"),
@@ -370,7 +370,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "The writer hardly studied English.", why: "hardly는 '거의 안 했다'로 반대 뜻입니다." },
           { text: "The writer worked hard and improved quickly.", why: "정답: 'I worked hard in her class, and my English improved quickly.'" },
-          { text: "The writer changed schools.", why: "본문에 없습니다." },
+          { text: "The writer changed schools.", why: "전학은 나오지 않습니다. After that 뒤에 열심히 공부해 영어가 늘었다고 나옵니다." },
         ],
         answer: 1,
         feedback: fb("worked hard(열심히)와 hardly(거의 안)를 구별하세요.", "worked hard / improved quickly", "hard에 -ly를 붙이면 뜻이 바뀝니다.", "She studied hard and passed.", "그녀는 열심히 공부해서 합격했다."),
@@ -477,7 +477,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "I studied very hard.", why: "hardly는 '거의 ~않다'입니다." },
           { text: "I almost didn't study.", why: "정답." },
-          { text: "I studied for a long time.", why: "반대 뜻입니다." },
+          { text: "I studied for a long time.", why: "hardly는 '거의 ~ 않다'입니다. hard(열심히)와 혼동하면 뜻이 반대가 됩니다." },
         ],
         answer: 1,
         feedback: fb("hardly = 거의 ~않다 (부정).", "I hardly studied. = 거의 공부 안 했다", "열심히는 hard.", "I hardly know him.", "그를 거의 몰라."),
@@ -529,7 +529,7 @@ export const a2Unit14: Lesson[] = [
         options: [
           { text: "That sounds greatly!", why: "sound 뒤에는 형용사입니다." },
           { text: "That sounds great!", why: "정답." },
-          { text: "That sounds very greatly!", why: "형용사 자리입니다." },
+          { text: "That sounds very greatly!", why: "sound 뒤에서는 주어의 상태를 말하므로 부사 greatly가 아니라 형용사 great를 씁니다." },
         ],
         answer: 1,
         feedback: fb("sound, look, feel, smell, taste 뒤에는 형용사입니다.", "That sounds great!", "제안에 대한 대답으로 자주 씁니다.", "That looks delicious!", "맛있어 보여!"),
@@ -567,9 +567,9 @@ export const a2Unit14: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: TEACHER, question: "What is the writer's job today?",
         options: [
-          { text: "A poet", why: "본문에 없습니다." },
+          { text: "A poet", why: "시(poem)는 수업에서 읽은 것입니다. 지금 직업은 I'm an English teacher myself에 있습니다." },
           { text: "An English teacher", why: "정답: 'Today, I'm an English teacher myself.'" },
-          { text: "A doctor", why: "본문에 없습니다." },
+          { text: "A doctor", why: "의사는 나오지 않습니다. Today로 시작하는 문장에서 직업을 찾으세요." },
         ],
         answer: 1,
         feedback: fb("글의 마지막이 현재의 모습을 알려 줍니다.", "Today, I'm … myself.", "myself = 나 자신도 (강조).", "Now I'm a teacher myself.", "이제 나도 선생님이야."),

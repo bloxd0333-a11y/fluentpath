@@ -343,7 +343,7 @@ export const a1Unit11: Lesson[] = [
         options: [
           { text: "A bed, a desk and a big window", why: "정답." },
           { text: "A fridge and a washing machine", why: "이것들은 부엌에 있습니다." },
-          { text: "A sofa and a TV", why: "언급되지 않았습니다." },
+          { text: "A sofa and a TV", why: "소파와 TV는 광고에 나오지 않습니다. The room has 뒤에 나열된 물건만 방에 있습니다." },
         ],
         answer: 0,
         feedback: fb("The room has a bed, a desk and a big window.", "has + a/an + 명사", "처음 소개하는 물건은 a/an.", "The room has a small balcony.", "그 방에는 작은 발코니가 있다."),
@@ -353,7 +353,7 @@ export const a1Unit11: Lesson[] = [
         options: [
           { text: "A balcony", why: "There's a balcony라고 했습니다." },
           { text: "A dishwasher", why: "정답: there isn't a dishwasher." },
-          { text: "A washing machine", why: "부엌에 있습니다." },
+          { text: "A washing machine", why: "세탁기는 The kitchen has … a washing machine에 나옵니다. there isn't가 붙은 물건을 찾으세요." },
         ],
         answer: 1,
         feedback: fb("there isn't a … = ~이 없다.", "There's a balcony, but there isn't a dishwasher.", "but 뒤의 부정에 주목하세요.", "There isn't a lift.", "엘리베이터가 없다."),
@@ -361,7 +361,7 @@ export const a1Unit11: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: ROOM_AD, question: "Who do you share the kitchen with?",
         options: [
-          { text: "The owner's family", why: "언급되지 않았습니다." },
+          { text: "The owner's family", why: "집주인 가족은 나오지 않습니다. share … with 뒤에 함께 쓰는 사람이 나옵니다." },
           { text: "Two students", why: "정답." },
           { text: "Nobody", why: "share(같이 쓰다)라고 했습니다." },
         ],
@@ -371,7 +371,7 @@ export const a1Unit11: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:tidy"], passage: ROOM_AD, question: "What do the housemates do every Sunday?",
         options: [
-          { text: "They have a party.", why: "언급되지 않았습니다." },
+          { text: "They have a party.", why: "파티 이야기는 없습니다. every Sunday가 있는 문장의 동사는 clean입니다." },
           { text: "They clean the apartment together.", why: "정답." },
           { text: "They pay the rent.", why: "월세는 a month(매달)입니다." },
         ],

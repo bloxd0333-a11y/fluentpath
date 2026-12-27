@@ -222,7 +222,7 @@ export const a1Unit8: Lesson[] = [
         options: [
           { text: "What colour is it?", why: "정답." },
           { text: "How colour is it?", why: "How 뒤에 colour를 바로 쓰지 않습니다." },
-          { text: "What is it colour?", why: "어순이 틀렸습니다." },
+          { text: "What is it colour?", why: "what과 colour는 붙어 다닙니다. What colour를 먼저 쓰고 is it을 뒤에 둡니다." },
         ],
         answer: 0,
         feedback: fb("색을 물을 때는 What colour + be동사 + 주어?", "What colour is …?", "복수: What colour are your shoes?", "What colour is your bag?", "네 가방은 무슨 색이야?"),
@@ -305,7 +305,7 @@ export const a1Unit8: Lesson[] = [
         options: [
           { text: "It's twelve dollars.", why: "정답." },
           { text: "It has twelve dollars.", why: "가격은 be동사로 말합니다." },
-          { text: "Twelve dollars is it.", why: "어순이 어색합니다." },
+          { text: "Twelve dollars is it.", why: "값을 말할 때는 It's를 먼저 쓰고 금액을 뒤에 둡니다." },
         ],
         answer: 0,
         feedback: fb("가격 대답은 It's + 가격 또는 They're + 가격.", "It's … / They're …", "It costs twelve dollars.도 같은 뜻입니다.", "They're five dollars each.", "하나에 5달러예요."),

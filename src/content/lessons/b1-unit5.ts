@@ -245,7 +245,7 @@ export const b1Unit5: Lesson[] = [
         options: [
           { text: "noun (a person)", why: "정답. 첫 음절 강세 = 명사(용의자)." },
           { text: "verb", why: "동사는 susPECT로 둘째 음절 강세." },
-          { text: "adjective", why: "형용사가 아닙니다." },
+          { text: "adjective", why: "관사 a 뒤에서 문장의 목적어가 되므로 명사입니다. 형용사라면 뒤에 꾸밀 명사가 있어야 합니다." },
         ],
         answer: 0,
         feedback: fb("명사 SUSpect / 동사 susPECT.", "a SUSpect / I susPECT …", "강세로 품사가 바뀌는 단어.", "I suspect something is wrong.", "뭔가 잘못된 것 같아."),
@@ -324,8 +324,8 @@ export const b1Unit5: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:present-past-passive"], passage: KIMCHI, question: "Why were vegetables salted and stored in early times?",
         options: [
           { text: "So they could be eaten during the winter", why: "정답: 'so that they could be eaten during the long winter.'" },
-          { text: "To sell them abroad", why: "본문에 없습니다." },
-          { text: "Because salt was cheap", why: "본문에 없습니다." },
+          { text: "To sell them abroad", why: "수출은 오늘날의 이야기입니다. so that 뒤의 eaten during the long winter가 목적입니다." },
+          { text: "Because salt was cheap", why: "소금값은 나오지 않습니다. so that(~하기 위해) 뒤에서 목적을 찾으세요." },
         ],
         answer: 0,
         feedback: fb("so that + can/could be + p.p. = ~될 수 있도록.", "so that they could be eaten", "목적을 나타내는 구조.", "Food was dried so that it could be kept longer.", "음식을 오래 보관하려고 말렸다."),
@@ -345,7 +345,7 @@ export const b1Unit5: Lesson[] = [
         options: [
           { text: "They were brought by traders.", why: "정답: 'Chili peppers were brought to Korea … probably by traders.'" },
           { text: "They were grown in Korea first.", why: "아메리카 대륙에서 왔습니다." },
-          { text: "They were sent by UNESCO.", why: "본문에 없습니다." },
+          { text: "They were sent by UNESCO.", why: "UNESCO는 2013년 김장을 유산에 올린 기관입니다. 고추는 상인(traders)이 들여왔습니다." },
         ],
         answer: 0,
         feedback: fb("by + 행위자가 새로운 정보입니다.", "were brought … by traders", "probably = 아마.", "It was probably built by monks.", "그건 아마 승려들이 지었을 것이다."),
@@ -353,9 +353,9 @@ export const b1Unit5: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: KIMCHI, question: "What is 'gimjang'?",
         options: [
-          { text: "A kind of red pepper", why: "본문과 다릅니다." },
+          { text: "A kind of red pepper", why: "고추가 아니라 가족이 함께 김치를 담그는 행사(event)입니다. called 앞뒤를 보세요." },
           { text: "A traditional event where families make kimchi together", why: "정답." },
-          { text: "A kimchi factory", why: "본문과 다릅니다." },
+          { text: "A kimchi factory", why: "공장은 오늘날의 생산을 말할 때 나옵니다. gimjang은 This event가 가리키는 가족 행사입니다." },
         ],
         answer: 1,
         feedback: fb("This event, called gimjang: 바로 앞 문장이 설명합니다.", "This event, called gimjang, …", "called = ~라고 불리는.", "a dish called bibimbap", "비빔밥이라는 요리"),
@@ -364,7 +364,7 @@ export const b1Unit5: Lesson[] = [
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:modal-passive"], passage: KIMCHI, question: "What do many people believe about homemade kimchi?",
         options: [
           { text: "It can never be replaced.", why: "정답: 'homemade kimchi can never be replaced.'" },
-          { text: "It should be exported.", why: "본문에 없습니다." },
+          { text: "It should be exported.", why: "수출은 공장 김치 이야기입니다. 집김치는 can never be replaced, 대신할 수 없다고 했습니다." },
           { text: "It is made in factories.", why: "공장 김치와 대조됩니다." },
         ],
         answer: 0,
@@ -470,7 +470,7 @@ export const b1Unit5: Lesson[] = [
       {
         id: `${U}-l10-e2`, type: "mcq", tags: ["grammar:modal-passive"], prompt: "Choose the correct sign.",
         options: [
-          { text: "Phones must turned off.", why: "be가 빠졌습니다." },
+          { text: "Phones must turned off.", why: "휴대폰은 '꺼지는' 대상이므로 수동태입니다. must 뒤에 be가 있어야 합니다: must be turned off." },
           { text: "Phones must be turned off.", why: "정답." },
           { text: "Phones must are turned off.", why: "조동사 뒤에는 원형 be." },
         ],
@@ -492,7 +492,7 @@ export const b1Unit5: Lesson[] = [
         options: [
           { text: "might be cancelled", why: "정답. 가능성 + 수동." },
           { text: "might cancel", why: "경기가 스스로 취소하지 않습니다. 수동태가 필요합니다." },
-          { text: "might cancelled", why: "be가 빠졌습니다." },
+          { text: "might cancelled", why: "경기는 '취소되는' 대상이므로 might 뒤에 be가 있어야 합니다: might be cancelled." },
         ],
         answer: 0,
         feedback: fb("might be + p.p. = ~될지도 모른다.", "might be cancelled", "확신의 정도 + 수동.", "The flight might be delayed.", "비행기가 지연될지도 몰라."),
@@ -542,7 +542,7 @@ export const b1Unit5: Lesson[] = [
       {
         id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:by-agent"], prompt: "Which sentence uses 'by' correctly?",
         options: [
-          { text: "The letter was written by a pen.", why: "도구는 with." },
+          { text: "The letter was written by a pen.", why: "by 뒤에는 행위자(사람)가 옵니다. 펜은 도구이므로 with a pen이라고 씁니다." },
           { text: "Harry Potter was written by J.K. Rowling.", why: "정답. 작가 = 중요한 행위자." },
           { text: "Rice is grown by people in Korea.", why: "by people은 불필요합니다." },
         ],

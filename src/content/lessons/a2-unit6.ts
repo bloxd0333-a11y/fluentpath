@@ -327,7 +327,7 @@ export const a2Unit6: Lesson[] = [
         options: [
           { text: "Play loud music", why: "정답: 밤 11시~오전 7시는 조용한 시간이라 큰 음악은 금지입니다." },
           { text: "Use the kitchen", why: "부엌은 자정에 닫으므로 11시 30분에는 쓸 수 있습니다." },
-          { text: "Go to their room", why: "그런 규칙은 없습니다." },
+          { text: "Go to their room", why: "방에 가는 것은 금지가 아닙니다. mustn't가 붙은 play loud music을 찾으세요." },
         ],
         answer: 0,
         feedback: fb("시간 조건(from 11 p.m. to 7 a.m.)과 금지(mustn't)를 연결해야 합니다.", "mustn't = 금지", "숫자·시간 조건이 있는 문제는 범위를 꼭 확인하세요.", "You mustn't make noise after ten.", "10시 이후에는 시끄럽게 하면 안 됩니다."),
@@ -335,7 +335,7 @@ export const a2Unit6: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: DORM, question: "What do visitors have to do?",
         options: [
-          { text: "Pay a fee", why: "본문에 없습니다." },
+          { text: "Pay a fee", why: "돈을 낸다는 규칙은 없습니다. have to 뒤의 sign in at the front desk가 답입니다." },
           { text: "Sign in at the front desk", why: "정답: 'They have to sign in at the front desk.'" },
           { text: "Stay overnight", why: "오히려 밤새 머물면 안 됩니다." },
         ],
@@ -366,7 +366,7 @@ export const a2Unit6: Lesson[] = [
         id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: DORM, question: "When do residents have to tell the office?",
         options: [
           { text: "When they are away for more than three nights", why: "정답. 규칙 6번입니다." },
-          { text: "Every time they go out", why: "그런 규칙은 없습니다." },
+          { text: "Every time they go out", why: "외출할 때마다 알릴 필요는 없습니다. more than three nights 비울 때만 알립니다." },
           { text: "When they cook", why: "요리 후에는 설거지를 해야 합니다." },
         ],
         answer: 0,

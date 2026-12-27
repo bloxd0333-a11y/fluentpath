@@ -34,7 +34,7 @@ export const c1u14: UnitContent = {
           options: [
             { text: "captivated", why: "정답. 마음을 사로잡았다." },
             { text: "captured", why: "capture는 붙잡다·포착하다이고, 청중의 마음을 사로잡다는 captivate가 자연스럽습니다." },
-            { text: "captained", why: "주장을 맡다입니다." },
+            { text: "captained", why: "captained는 '주장을 맡다'입니다. 청중의 마음을 사로잡은 것은 captivated입니다." },
           ],
           answer: 0,
           feedback: fb("captivate = 매료하다.", "Her opening story captivated the audience.", "형용사 captivating.", "a captivating speaker", "매력적인 연사"),
@@ -221,7 +221,7 @@ export const c1u14: UnitContent = {
           options: [
             { text: "respondents", why: "정답. 응답자." },
             { text: "responders", why: "responder는 주로 긴급 출동 요원(first responder)을 말합니다." },
-            { text: "responsibilities", why: "책임입니다." },
+            { text: "responsibilities", why: "responsibilities는 '책임'입니다. 설문에 응답한(respond) 사람은 respondents입니다." },
           ],
           answer: 0,
           feedback: fb("respondent = 설문 응답자.", "60% of respondents said they work from home.", "survey respondents.", "survey respondents", "설문 응답자"),
@@ -235,7 +235,7 @@ export const c1u14: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:outnumber"], prompt: "In the survey, women ___ men by two to one.",
           options: [
             { text: "outnumbered", why: "정답. 수적으로 앞서다." },
-            { text: "overnumbered", why: "없는 단어입니다." },
+            { text: "overnumbered", why: "overnumber라는 단어는 없습니다. '수가 더 많다'는 out-을 붙인 outnumber입니다." },
             { text: "numbered over", why: "어순과 의미가 맞지 않습니다." },
           ],
           answer: 0,
@@ -326,7 +326,7 @@ export const c1u14: UnitContent = {
           options: [
             { text: "To support the speaker, not replace them", why: "정답." },
             { text: "To contain everything the speaker says", why: "본문이 비판하는 방식입니다." },
-            { text: "To entertain the audience with animations", why: "본문에 없는 내용입니다." },
+            { text: "To entertain the audience with animations", why: "애니메이션 이야기는 없습니다. Good slides support the speaker; they do not replace them이 답입니다." },
           ],
           answer: 0,
           feedback: fb("Good slides support the speaker.", "Good slides support the speaker; they do not replace them.", "주제문 파악.", "support, not replace", "대체가 아니라 보조"),
@@ -336,7 +336,7 @@ export const c1u14: UnitContent = {
           options: [
             { text: "Ten slides, twenty minutes, a font of at least thirty points", why: "정답." },
             { text: "Ten minutes, twenty slides, thirty words per slide", why: "숫자의 대상이 틀렸습니다." },
-            { text: "Ten points per slide, twenty slides, thirty minutes", why: "본문과 다릅니다." },
+            { text: "Ten points per slide, twenty slides, thirty minutes", why: "숫자의 짝이 뒤바뀌었습니다. 10은 슬라이드 수, 20은 분, 30은 글자 크기입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보 정확히 읽기.", "no more than ten slides, … no longer than twenty minutes … no font smaller than thirty points", "no more than = 최대.", "no more than", "~이하"),
@@ -345,8 +345,8 @@ export const c1u14: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading"], passage: SLIDES, question: "What does the writer say about the numbers in the rule?",
           options: [
             { text: "They are not magic, but the idea behind them is sensible", why: "정답. The numbers are not magic, but the principle … is sound." },
-            { text: "They are scientifically proven to be perfect", why: "본문과 반대입니다." },
-            { text: "They only apply to marketing presentations", why: "본문에 없는 주장입니다." },
+            { text: "They are scientifically proven to be perfect", why: "The numbers are not magic이라고 했습니다. 숫자가 아니라 그 뒤의 원칙이 옳다(sound)는 말입니다." },
+            { text: "They only apply to marketing presentations", why: "마케팅은 규칙을 만든 사람의 직업일 뿐입니다. 글쓴이는 원칙이 두루 옳다고 했습니다." },
           ],
           answer: 0,
           feedback: fb("sound = 타당한.", "The numbers are not magic, but the principle behind them is sound.", "필자의 평가.", "a sound principle", "타당한 원칙"),
@@ -355,8 +355,8 @@ export const c1u14: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: SLIDES, question: "What is the 'redundancy principle'?",
           options: [
             { text: "People learn less well when the same words are both spoken and shown on screen", why: "정답." },
-            { text: "Speakers should repeat each point twice", why: "본문과 다릅니다." },
-            { text: "Slides should contain as much text as possible", why: "본문과 반대입니다." },
+            { text: "Speakers should repeat each point twice", why: "두 번 말하라는 조언이 아닙니다. 같은 말을 듣고 동시에 읽으면 집중이 나뉜다는 원리입니다." },
+            { text: "Slides should contain as much text as possible", why: "글을 줄이라는 근거로 나온 원리이므로 글을 가득 채우라는 말과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("읽기와 듣기가 경쟁.", "the two compete for attention", "redundant = 불필요한, 중복된.", "redundant information", "중복 정보"),
@@ -366,7 +366,7 @@ export const c1u14: UnitContent = {
           options: [
             { text: "A full sentence that states the main point", why: "정답." },
             { text: "A single word such as 'Sales'", why: "본문이 바꾸라고 하는 예입니다." },
-            { text: "No title at all", why: "본문에 없는 내용입니다." },
+            { text: "No title at all", why: "제목을 없애라는 말은 없습니다. full-sentence headline으로 바꾸라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("헤드라인 = 결론 문장.", "a full-sentence headline that states the main point", "예: Online sales overtook in-store sales in March.", "overtake", "추월하다"),
@@ -375,7 +375,7 @@ export const c1u14: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:handout"], passage: SLIDES, question: "Where should detailed numbers go?",
           options: [
             { text: "In a handout", why: "정답." },
-            { text: "On the title slide", why: "본문과 다릅니다." },
+            { text: "On the title slide", why: "제목 슬라이드가 아닙니다. put them in a handout, 나눠 주는 자료에 넣으라고 했습니다." },
             { text: "In the speaker's notes only", why: "본문은 handout을 권합니다." },
           ],
           answer: 0,
@@ -500,7 +500,7 @@ export const c1u14: UnitContent = {
           id: `${U}-l10-e5`, type: "mcq", tags: ["grammar:handling-questions"], prompt: "A question is outside the topic of your talk. What do you say?",
           options: [
             { text: "That's slightly beyond the scope of today's talk, but I'd be happy to discuss it afterwards.", why: "정답. 정중히 범위 밖임을 알림." },
-            { text: "That's a stupid question.", why: "무례합니다." },
+            { text: "That's a stupid question.", why: "질문한 사람을 모욕하는 말입니다. beyond the scope of today's talk라고 하고 나중에 이야기하자고 하세요." },
             { text: "I don't care about that.", why: "무례하고 비전문적입니다." },
           ],
           answer: 0,
@@ -562,8 +562,8 @@ export const c1u14: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: SLIDES, question: "What test does the writer suggest while rehearsing?",
           options: [
             { text: "Giving the talk with the projector switched off", why: "정답." },
-            { text: "Reading every slide aloud twice", why: "본문과 다릅니다." },
-            { text: "Adding more bullet points", why: "본문과 반대입니다." },
+            { text: "Reading every slide aloud twice", why: "슬라이드를 읽으라는 말은 없습니다. try giving the talk with the projector switched off가 답입니다." },
+            { text: "Adding more bullet points", why: "글을 줄이라는 글이므로 글머리표를 늘리는 것은 반대입니다." },
           ],
           answer: 0,
           feedback: fb("If it still makes sense, your slides are doing their job.", "try giving the talk with the projector switched off", "슬라이드 없이도 통하는지.", "switch off", "끄다"),

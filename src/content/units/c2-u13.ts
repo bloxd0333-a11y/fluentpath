@@ -33,8 +33,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:rome-wasnt-built"], prompt: "'Rome wasn't built in a day' is usually said to someone who…",
           options: [
             { text: "is impatient because progress is slow", why: "정답. 큰일은 시간이 걸린다." },
-            { text: "is planning a trip to Italy", why: "비유적 표현입니다." },
-            { text: "has finished a task very quickly", why: "반대 상황입니다." },
+            { text: "is planning a trip to Italy", why: "로마 여행 이야기가 아닙니다. 큰일은 하루아침에 되지 않는다며 조급한 사람을 달래는 말입니다." },
+            { text: "has finished a task very quickly", why: "빨리 끝낸 사람이 아니라 더디다고 조급해하는 사람에게 하는 말입니다." },
           ],
           answer: 0,
           feedback: fb("인내를 권하는 속담.", "Be patient; Rome wasn't built in a day.", "천 리 길도 한 걸음부터와 비슷.", "Rome wasn't built in a day", "로마는 하루아침에 이루어지지 않았다"),
@@ -72,7 +72,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "all of a sudden", why: "정답. 고정 형태." },
             { text: "all of the sudden", why: "관사가 틀렸습니다 (미국 구어에서 들리지만 표준은 a)." },
-            { text: "all of sudden", why: "a가 빠졌습니다." },
+            { text: "all of sudden", why: "sudden이 여기서는 명사처럼 쓰여 a가 꼭 필요합니다: all of a sudden." },
           ],
           answer: 0,
           feedback: fb("고정 표현은 관사까지 고정.", "All of a sudden, the lights went out.", "suddenly와 같은 뜻.", "all of a sudden", "갑자기"),
@@ -124,7 +124,7 @@ export const c2u13: UnitContent = {
           id: `${U}-l3-e1`, type: "mcq", tags: ["pron:proverb-rhythm"], prompt: "Why are many proverbs easy to remember?",
           options: [
             { text: "They often use rhythm, rhyme or alliteration", why: "정답. 소리의 패턴." },
-            { text: "They are always very long", why: "대부분 짧습니다." },
+            { text: "They are always very long", why: "속담은 대부분 짧습니다. 리듬과 운, 두운이 있어서 기억에 남습니다." },
             { text: "They use rare words", why: "주로 쉬운 단어입니다." },
           ],
           answer: 0,
@@ -146,7 +146,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "Practice makes perfect.", why: "정답. p-p 두운." },
             { text: "Better late than never.", why: "두운이 두드러지지 않습니다." },
-            { text: "Actions speak louder than words.", why: "두운이 없습니다." },
+            { text: "Actions speak louder than words.", why: "Actions, speak, louder의 첫소리가 모두 다릅니다. 두운은 Practice, perfect처럼 첫소리가 같습니다." },
           ],
           answer: 0,
           feedback: fb("PRACtice makes PERfect.", "p 소리 반복.", "두운은 강세 음절에서 두드러짐.", "practice makes perfect", "연습이 완벽을 만든다"),
@@ -202,7 +202,7 @@ export const c2u13: UnitContent = {
           id: `${U}-l4-e5`, type: "mcq", tags: ["speaking"], prompt: "When is using a proverb LEAST appropriate?",
           options: [
             { text: "Responding to a friend's serious bereavement with 'Every cloud has a silver lining'", why: "정답. 무신경하게 들림." },
-            { text: "Encouraging a friend who is learning a language", why: "적절합니다." },
+            { text: "Encouraging a friend who is learning a language", why: "공부하는 친구를 응원할 때는 어울립니다. 큰 슬픔 앞에서는 속담이 가볍게 들립니다." },
             { text: "Joking about a messy group project", why: "가벼운 상황에 적절합니다." },
           ],
           answer: 0,
@@ -221,7 +221,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "very confusing", why: "정답. 반어적 직유." },
             { text: "very clear", why: "진흙은 맑지 않으므로 반어입니다." },
-            { text: "dirty", why: "비유적 표현입니다." },
+            { text: "dirty", why: "종이가 더러운 것이 아닙니다. 진흙처럼 '맑다'는 말은 전혀 알 수 없다는 반어입니다." },
           ],
           answer: 0,
           feedback: fb("반어적 직유.", "as clear as mud = 전혀 명확하지 않은", "유머러스한 표현.", "as clear as mud", "도통 알 수 없는"),
@@ -235,8 +235,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:like-a-fish-out-of-water"], prompt: "'At the formal dinner, I felt like a fish out of water.' The speaker felt…",
           options: [
             { text: "uncomfortable in an unfamiliar situation", why: "정답." },
-            { text: "very hungry", why: "음식과 무관합니다." },
-            { text: "happy and relaxed", why: "반대입니다." },
+            { text: "very hungry", why: "fish가 있어도 음식 이야기가 아닙니다. 물 밖의 물고기처럼 낯설고 불편하다는 말입니다." },
+            { text: "happy and relaxed", why: "물 밖의 물고기는 편할 수 없습니다. 낯설고 불편하다는 뜻이라 반대입니다." },
           ],
           answer: 0,
           feedback: fb("like + 명사 직유.", "I felt like a fish out of water.", "낯선 환경의 불편함.", "a fish out of water", "물 밖의 물고기"),
@@ -273,8 +273,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:proverb-twisting"], prompt: "Someone says 'Well, when in Rome…' and stops. What do they mean?",
           options: [
             { text: "Follow local customs (do as the Romans do)", why: "정답. 뒷부분 생략." },
-            { text: "They are going to Italy", why: "비유적 의미입니다." },
-            { text: "They forgot the rest", why: "의도적인 생략입니다." },
+            { text: "They are going to Italy", why: "이탈리아에 간다는 말이 아닙니다. When in Rome, do as the Romans do의 앞부분입니다." },
+            { text: "They forgot the rest", why: "잊은 것이 아니라 누구나 아는 속담이라 뒷부분을 일부러 생략했습니다." },
           ],
           answer: 0,
           feedback: fb("속담 축약: 듣는 사람이 완성.", "When in Rome (do as the Romans do).", "공유 지식 전제.", "when in Rome", "로마에서는 로마법을"),
@@ -299,7 +299,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "It plays on a familiar proverb, so readers notice the twist", why: "정답." },
             { text: "It invents a completely new proverb", why: "기존 속담을 활용합니다." },
-            { text: "It is grammatically incorrect", why: "의도된 변형입니다." },
+            { text: "It is grammatically incorrect", why: "틀린 문장이 아니라 일부러 비튼 것입니다. 익숙한 속담에 gym을 끼워 넣어 눈길을 끕니다." },
           ],
           answer: 0,
           feedback: fb("익숙함 + 변형 = 주의 끌기.", "No pain, no gain → No gym, no gain", "광고·헤드라인 기법.", "play on", "~을 이용한 말장난"),
@@ -325,8 +325,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: PROVERBS, question: "What is 'paremiology'?",
           options: [
             { text: "The study of proverbs", why: "정답." },
-            { text: "A type of proverb", why: "학문의 이름입니다." },
-            { text: "A Korean cooking style", why: "무관합니다." },
+            { text: "A type of proverb", why: "속담의 한 종류가 아닙니다. The study of proverbs even has its own name, 연구하는 학문의 이름입니다." },
+            { text: "A Korean cooking style", why: "요리 이야기가 아닙니다. The study of proverbs even has its own name이 답입니다." },
           ],
           answer: 0,
           feedback: fb("정의 찾기.", "The study of proverbs even has its own name, paremiology.", "동격 구조.", "paremiology", "속담학"),
@@ -335,7 +335,7 @@ export const c2u13: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:too-many-cooks"], passage: PROVERBS, question: "What is the main point of comparing 'too many cooks' with the Korean boatmen proverb?",
           options: [
             { text: "The message is the same, but the image is different", why: "정답." },
-            { text: "Koreans and English speakers disagree about cooking", why: "본문과 다릅니다." },
+            { text: "Koreans and English speakers disagree about cooking", why: "요리에 대한 의견 차이가 아닙니다. The message is the same; only the picture changes가 요점입니다." },
             { text: "The Korean proverb is about mountains", why: "이미지일 뿐 메시지는 같습니다." },
           ],
           answer: 0,
@@ -346,7 +346,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "A tiger", why: "정답. 호랑이도 제 말 하면 온다." },
             { text: "A monkey", why: "다른 속담에 나옵니다." },
-            { text: "A cat", why: "본문에 없습니다." },
+            { text: "A cat", why: "고양이는 나오지 않습니다. replaces the devil with a tiger라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "replaces the devil with a tiger", "replace A with B.", "replace A with B", "A를 B로 대체하다"),
@@ -356,7 +356,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "Even experts make mistakes", why: "정답. 원숭이도 나무에서 떨어진다." },
             { text: "Everyone agrees with Homer", why: "nod = 졸다(실수하다)의 의미." },
-            { text: "Homer was always tired", why: "비유적 표현입니다." },
+            { text: "Homer was always tired", why: "nods는 '깜빡 졸다'지만 호메로스가 늘 피곤했다는 말이 아닙니다. 대가도 실수한다는 비유입니다." },
           ],
           answer: 0,
           feedback: fb("문맥 추론.", "to remind us that experts make mistakes too", "기능적 등가.", "even experts make mistakes", "전문가도 실수한다"),
@@ -365,8 +365,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading"], passage: PROVERBS, question: "Why do some proverbs 'not travel well'?",
           options: [
             { text: "Their images depend on local farming, weather, food or religion", why: "정답." },
-            { text: "They are too short", why: "본문에 없습니다." },
-            { text: "They are always rude", why: "본문에 없습니다." },
+            { text: "They are too short", why: "짧은 것이 문제라는 말은 없습니다. Their images depend on 뒤가 이유입니다." },
+            { text: "They are always rude", why: "무례하다는 말은 없습니다. Their images depend on 뒤가 이유입니다." },
           ],
           answer: 0,
           feedback: fb("원인 찾기.", "Their images depend on local farming, weather, food or religion", "travel well = 다른 곳에서도 통하다.", "travel well", "다른 문화에서도 통하다"),
@@ -375,8 +375,8 @@ export const c2u13: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: PROVERBS, question: "What is a 'functional equivalent'?",
           options: [
             { text: "A proverb that does the same job in another language, even with different words", why: "정답." },
-            { text: "A word-for-word translation", why: "반대 개념입니다." },
-            { text: "A proverb with the same number of words", why: "본문에 없습니다." },
+            { text: "A word-for-word translation", why: "단어를 그대로 옮기는 것은 반대 방법입니다. even if the words are different라고 했습니다." },
+            { text: "A proverb with the same number of words", why: "단어 수는 기준이 아닙니다. does the same job, 같은 역할을 하는 속담입니다." },
           ],
           answer: 0,
           feedback: fb("정의 파악.", "a proverb that does the same job in the other language", "콜론 뒤 정의.", "functional equivalent", "기능적 등가어"),
@@ -438,7 +438,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "Anyone can make a promise; far fewer people keep one.", why: "정답. 속담의 핵심을 대조로 제시." },
             { text: "This essay is about a proverb.", why: "밋밋하고 정보가 없습니다." },
-            { text: "Actions are things people do.", why: "뻔한 정의입니다." },
+            { text: "Actions are things people do.", why: "누구나 아는 뜻풀이라 흥미를 끌지 못합니다. 말과 행동을 맞세우는 문장으로 시작하세요." },
           ],
           answer: 0,
           feedback: fb("대조형 도입.", "Anyone can make a promise; far fewer people keep one.", "세미콜론 대조.", "keep a promise", "약속을 지키다"),
@@ -499,7 +499,7 @@ export const c2u13: UnitContent = {
           options: [
             { text: "Nobody's perfect. / Even the best make mistakes.", why: "정답. 같은 기능의 영어 표현." },
             { text: "Monkeys fall from trees.", why: "직역은 영어 화자에게 속담으로 인식되지 않습니다." },
-            { text: "The early bird catches the worm.", why: "다른 의미입니다." },
+            { text: "The early bird catches the worm.", why: "부지런하면 기회를 얻는다는 다른 속담입니다. '전문가도 실수한다'와 같은 뜻을 고르세요." },
           ],
           answer: 0,
           feedback: fb("기능적 등가.", "Even the best make mistakes.", "직역보다 등가 표현.", "nobody's perfect", "완벽한 사람은 없다"),
@@ -525,8 +525,8 @@ export const c2u13: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:early-bird"], prompt: "'I'm an early bird.' This means…",
           options: [
             { text: "I like getting up early", why: "정답." },
-            { text: "I keep birds as pets", why: "비유적 표현입니다." },
-            { text: "I'm always late", why: "반대입니다." },
+            { text: "I keep birds as pets", why: "새를 기른다는 말이 아닙니다. 일찍 일어나는 사람을 early bird라고 합니다." },
+            { text: "I'm always late", why: "early가 있으니 늦는 사람과 반대입니다. 일찍 일어나는 사람을 말합니다." },
           ],
           answer: 0,
           feedback: fb("early bird = 아침형 인간.", "I'm an early bird.", "night owl(올빼미형)과 대조.", "early bird", "아침형 인간"),
@@ -545,8 +545,8 @@ export const c2u13: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["grammar:proverb-twisting"], prompt: "'Speak of the devil…' is usually said when…",
           options: [
             { text: "the person you were talking about suddenly appears", why: "정답." },
-            { text: "someone tells a scary story", why: "비유적 표현입니다." },
-            { text: "you want to change the subject", why: "무관합니다." },
+            { text: "someone tells a scary story", why: "무서운 이야기와 관계없습니다. '호랑이도 제 말 하면 온다'처럼 말하던 사람이 나타났을 때 씁니다." },
+            { text: "you want to change the subject", why: "화제를 바꾸는 말이 아닙니다. '호랑이도 제 말 하면 온다'처럼 말하던 사람이 나타났을 때 씁니다." },
           ],
           answer: 0,
           feedback: fb("호랑이도 제 말 하면 온다.", "Speak of the devil!", "뒷부분 생략 형태.", "speak of the devil", "호랑이도 제 말 하면 온다"),
@@ -571,8 +571,8 @@ export const c2u13: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: PROVERBS, question: "What do experienced translators do when no equivalent proverb exists?",
           options: [
             { text: "They explain the meaning instead", why: "정답." },
-            { text: "They invent a new proverb", why: "본문에 없습니다." },
-            { text: "They leave it out completely", why: "본문과 다릅니다." },
+            { text: "They invent a new proverb", why: "새 속담을 지어낸다는 말은 없습니다. When no equivalent exists 뒤의 explain the meaning이 답입니다." },
+            { text: "They leave it out completely", why: "빼 버리지 않습니다. When no equivalent exists 뒤의 explain the meaning이 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "When no equivalent exists, they explain the meaning instead.", "instead = 대신.", "explain the meaning", "뜻을 설명하다"),

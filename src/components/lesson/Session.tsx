@@ -2,16 +2,15 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { BookOpen, Heart, Lightbulb, Flag, X, Bot } from "lucide-react";
+import { BookOpen, Heart, Flag, X, Bot } from "lucide-react";
 import type { Exercise } from "@/content/types";
-import { correctAnswerText, grade, type GradeResult, type Response } from "@/lib/grading";
+import { grade, type GradeResult, type Response } from "@/lib/grading";
 import { recordAnswer, type AnswerMode, type LessonSummary } from "@/lib/progress";
 import { currentHearts } from "@/lib/gamification";
 import { useStore } from "@/lib/store";
 import { Button, cn } from "@/components/ui";
+import { FeedbackPanel } from "./FeedbackPanel";
 import { ExerciseView, canSubmit, exerciseTitle } from "./Exercises";
-import { SpeakButton } from "./Teaching";
-import { PenRing, PenSlash } from "@/components/pen";
 import { tr } from "@/lib/i18n";
 
 export interface SessionItem {
@@ -28,67 +27,6 @@ interface Props {
   onExit: () => void;
   onFinish: (tally: { correct: number; total: number; missedTags: string[] }) => LessonSummary | null;
   renderSummary: (s: LessonSummary | null, tally: { correct: number; total: number; missedTags: string[] }) => React.ReactNode;
-}
-
-function FeedbackPanel({ ex, result, onContinue }: { ex: Exercise; result: GradeResult; onContinue: () => void }) {
-  const ok = result.correct;
-  const answer = correctAnswerText(ex);
-  const btn = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    btn.current?.focus();
-  }, []);
-  return (
-    <div className={cn("animate-rise fixed inset-x-0 bottom-0 z-40 max-h-[70dvh] overflow-y-auto border-t pb-[env(safe-area-inset-bottom)]", ok ? "border-mint bg-[var(--right-bg)]" : "border-coral bg-[var(--wrong-bg)]")} role="status" aria-live="polite">
-      <div className="mx-auto max-w-2xl px-4 py-4">
-        <div className={cn("flex items-center gap-3 font-display text-2xl font-bold", ok ? "text-mint" : "text-coral")}>
-          {ok ? <PenRing className="size-8" /> : <PenSlash className="size-8" />}
-          {ok ? (result.skipped ? tr("건너뜀") : tr("정답이에요!")) : result.skipped ? tr("건너뛰었어요") : tr("아쉬워요")}
-        </div>
-
-        {!ok && answer && ex.type !== "write" && ex.type !== "speak" && (
-          <p className="mt-2 font-bold">{tr("정답")}: <span className="font-study text-lg text-mint">{answer}</span></p>
-        )}
-        {!ok && ex.type === "speak" && ex.mode === "repeat" && result.speech && (
-          <p className="mt-2 text-sm font-bold">
-            {tr("일치율")} {Math.round(result.speech.score * 100)}%{result.speech.missed.length > 0 && <> · {tr("다시 연습할 단어")}: <span className="text-coral">{result.speech.missed.join(", ")}</span></>}
-          </p>
-        )}
-        {ok && ex.type === "speak" && ex.mode === "repeat" && result.speech && <p className="mt-1 text-sm font-bold">{tr("일치율")} {Math.round(result.speech.score * 100)}%</p>}
-        {result.note && <p className="keep-all mt-2 rounded-xl bg-[var(--surface)] p-3 text-sm "><b>{tr("내 답이 틀린 이유")}:</b> {result.note}</p>}
-        {result.requirements && (
-          <ul className="mt-2 grid gap-0.5 text-sm">
-            {result.requirements.map((r) => <li key={r.label} className={cn("font-bold", r.met ? "text-mint" : "text-coral")}>{r.met ? "○" : "╱"} {r.label}</li>)}
-          </ul>
-        )}
-
-        <div className="mt-3 grid gap-2 text-sm">
-          <p className="keep-all"><b>{tr("해설")}</b> · {ex.feedback.explain}</p>
-          <p className="keep-all"><b>{tr("규칙")}</b> · <span className="font-study">{ex.feedback.rule}</span></p>
-          {(ex.type === "mcq" || ex.type === "read") && (
-            <details className="rounded-xl bg-[var(--surface)] p-2 ">
-              <summary className="cursor-pointer font-bold">{tr("선택지별 설명")}</summary>
-              <ul className="mt-1 grid gap-1">
-                {ex.options.map((o, i) => <li key={i} className="keep-all"><b className={i === ex.answer ? "text-mint" : ""}>{o.text}</b> — {o.why}</li>)}
-              </ul>
-            </details>
-          )}
-          <p className="keep-all flex gap-1.5"><Lightbulb size={16} className="mt-0.5 shrink-0 text-gold" /><span><b>{tr("다음엔 이렇게")}</b> · {ex.feedback.tip}</span></p>
-          <div className="flex items-start gap-2 rounded-xl bg-[var(--surface)] p-3 ">
-            <div className="flex-1"><p className="font-study text-base">{ex.feedback.extra.en}</p><p className="text-[var(--muted)]">{ex.feedback.extra.ko}</p></div>
-            <SpeakButton text={ex.feedback.extra.en} />
-          </div>
-          {ex.type === "write" && (
-            <div className="rounded-xl bg-[var(--surface)] p-3 ">
-              <p className="font-bold">{tr("모범 답안")}</p>
-              <p className="mt-1 leading-7">{ex.sample}</p>
-              <p className="keep-all mt-2 text-xs text-[var(--muted)]">{tr("자동 점검은 핵심 조건만 확인합니다. 문법·자연스러움까지 자세한 첨삭은 AI 쓰기 첨삭을 이용하세요.")} <Link href="/tutor?mode=writing" className="font-bold text-[var(--accent-ink)] underline">{tr("AI 쓰기 첨삭")} →</Link></p>
-            </div>
-          )}
-        </div>
-        <Button ref={btn} variant={ok ? "success" : "danger"} className="mt-4 w-full" onClick={onContinue}>{tr("계속")}</Button>
-      </div>
-    </div>
-  );
 }
 
 export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, renderSummary }: Props) {
@@ -202,7 +140,7 @@ export function Session({ items, mode, lessonId, useHearts, onExit, onFinish, re
           </div>
         </div>
       )}
-      {result && <FeedbackPanel ex={item.ex} result={result} onContinue={next} />}
+      {result && <FeedbackPanel ex={item.ex} result={result} response={response} onContinue={next} />}
 
       {outOfHearts && result && (
         <div className="fixed inset-x-0 top-16 z-50 mx-auto max-w-md px-4">

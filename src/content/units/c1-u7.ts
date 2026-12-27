@@ -19,7 +19,7 @@ export const c1u7: UnitContent = {
           options: [
             { text: "drawing board", why: "정답. 처음부터 다시 시작하다." },
             { text: "notice board", why: "게시판입니다. 관용어가 아닙니다." },
-            { text: "drawing room", why: "응접실입니다." },
+            { text: "drawing room", why: "drawing room은 옛 저택의 '응접실'입니다. 처음부터 다시 한다는 말은 제도판, drawing board입니다." },
           ],
           answer: 0,
           feedback: fb("back to the drawing board = 원점으로 돌아가 다시 계획하다.", "It's back to the drawing board.", "계획이 실패했을 때.", "go back to square one", "원점으로 돌아가다"),
@@ -97,7 +97,7 @@ export const c1u7: UnitContent = {
           options: [
             { text: "Who let the cat out of the bag?", why: "정답. 의문문으로 바꾸는 것은 자연스럽습니다." },
             { text: "Who let the cats out of the bags?", why: "복수로 바꾸면 관용어가 깨집니다." },
-            { text: "Who let a cat out of a bag?", why: "관사도 고정입니다." },
+            { text: "Who let a cat out of a bag?", why: "관용어 안의 the는 a로 바꿀 수 없습니다. 바꿀 수 있는 것은 주어와 시제 정도입니다." },
           ],
           answer: 0,
           feedback: fb("문장 형식 변화 O, 명사·관사 변화 X.", "Who let the cat out of the bag?", "= 비밀을 누설하다.", "The cat's out of the bag.", "비밀이 새어 나갔다."),
@@ -145,7 +145,7 @@ export const c1u7: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:idiom-rhythm"], prompt: "Why should you NOT pause in the middle of an idiom?",
           options: [
             { text: "Listeners process an idiom as one unit of meaning.", why: "정답. 끊으면 글자 그대로의 뜻으로 들릴 수 있습니다." },
-            { text: "Idioms are always very short.", why: "길이와 무관합니다." },
+            { text: "Idioms are always very short.", why: "긴 관용어도 많습니다. 길이가 아니라 듣는 사람이 한 덩어리의 뜻으로 받아들이기 때문입니다." },
             { text: "Pausing is never allowed in English.", why: "멈춤은 의미 단위 사이에서는 자연스럽습니다." },
           ],
           answer: 0,
@@ -219,7 +219,7 @@ export const c1u7: UnitContent = {
           options: [
             { text: "on edge", why: "정답. 초조한, 신경이 곤두선." },
             { text: "on the edge", why: "on the edge of는 '~의 가장자리/직전'으로 다릅니다." },
-            { text: "in edge", why: "전치사가 틀렸습니다." },
+            { text: "in edge", why: "모서리 '위에' 선 듯 초조하다는 그림이라 on을 씁니다: on edge." },
           ],
           answer: 0,
           feedback: fb("on edge = 초조한, 날카로운.", "Everyone was on edge.", "관사 없이.", "set my teeth on edge", "신경을 거슬리게 하다"),
@@ -233,8 +233,8 @@ export const c1u7: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:let-off-steam"], prompt: "After exams, the students went to the park to ___.",
           options: [
             { text: "let off steam", why: "정답. 쌓인 에너지·감정을 발산하다." },
-            { text: "let off water", why: "관용어가 아닙니다." },
-            { text: "let steam", why: "off가 필요합니다." },
+            { text: "let off water", why: "물이 아니라 압력솥의 김(steam)을 빼는 그림입니다. 스트레스를 푼다는 말은 let off steam입니다." },
+            { text: "let steam", why: "off가 있어야 '빼내다'라는 뜻이 됩니다: let off steam." },
           ],
           answer: 0,
           feedback: fb("let off steam = 울분·에너지를 발산하다.", "The students went to the park to let off steam.", "증기 기관에서 유래.", "blow off steam (미국)", "울분을 풀다"),
@@ -271,8 +271,8 @@ export const c1u7: UnitContent = {
           id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:idioms-register"], prompt: "Which sentence is most appropriate in a formal report?",
           options: [
             { text: "The project was completed successfully and within budget.", why: "정답. 중립·격식 표현." },
-            { text: "The project was a piece of cake.", why: "비격식 관용어." },
-            { text: "We nailed the project, no sweat.", why: "매우 비격식입니다." },
+            { text: "The project was a piece of cake.", why: "a piece of cake는 친구에게 쓰는 관용어입니다. 보고서에는 completed successfully처럼 사실로 씁니다." },
+            { text: "We nailed the project, no sweat.", why: "nailed와 no sweat는 매우 편한 말입니다. 보고서에는 completed successfully처럼 사실로 씁니다." },
           ],
           answer: 0,
           feedback: fb("보고서에서는 관용어 대신 구체적 표현.", "The project was completed successfully and within budget.", "piece of cake → straightforward.", "straightforward", "간단한"),
@@ -334,7 +334,7 @@ export const c1u7: UnitContent = {
           options: [
             { text: "The writer talks a great deal.", why: "정답. 말을 쉬지 않고 많이 하다." },
             { text: "The writer is cruel to animals.", why: "글자 그대로의 해석입니다." },
-            { text: "The writer refuses to speak.", why: "반대입니다." },
+            { text: "The writer refuses to speak.", why: "바로 앞에서 so desperate for conversation이라고 했습니다. 입을 닫은 것이 아니라 쉴 새 없이 말합니다." },
           ],
           answer: 0,
           feedback: fb("문맥: 대화에 굶주려 있다.", "I'm so desperate for conversation that I talk the hind legs off a donkey", "so … that 구조.", "a chatterbox", "수다쟁이"),
@@ -353,8 +353,8 @@ export const c1u7: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:keep-in-the-loop"], passage: COLUMN, question: "Why does the writer mention the boss's request?",
           options: [
             { text: "To show, humorously, that the writer works too late", why: "정답. 자정에 알릴 필요는 없었다는 농담." },
-            { text: "To complain that the boss never replies", why: "본문에 없습니다." },
-            { text: "To explain a promotion", why: "본문에 없습니다." },
+            { text: "To complain that the boss never replies", why: "상사가 답이 없다는 말은 없습니다. '한밤중까지는 아니었다'며 늦게까지 일하는 자신을 농담으로 말합니다." },
+            { text: "To explain a promotion", why: "승진은 나오지 않습니다. keep her in the loop는 상황을 알려 달라는 말입니다." },
           ],
           answer: 0,
           feedback: fb("유머 이해.", "My boss says I should keep her in the loop, but she didn't mean at midnight.", "비격식 칼럼의 자기 비하 유머.", "tongue-in-cheek", "농담조의"),
@@ -435,7 +435,7 @@ export const c1u7: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:idioms-register"], prompt: "Which opening fits an informal story for a blog?",
           options: [
             { text: "You'll never guess what happened to me last weekend.", why: "정답. 독자에게 말을 거는 비격식 도입." },
-            { text: "This document describes an incident that occurred last weekend.", why: "보고서 문체입니다." },
+            { text: "This document describes an incident that occurred last weekend.", why: "document와 incident는 보고서에 쓰는 말입니다. 블로그 이야기는 You'll never guess처럼 말을 걸며 시작합니다." },
             { text: "Regarding last weekend, please find details below.", why: "업무 메일 문체입니다." },
           ],
           answer: 0,
@@ -525,7 +525,7 @@ export const c1u7: UnitContent = {
           options: [
             { text: "does something cheaply or quickly, ignoring quality or rules", why: "정답." },
             { text: "moves to a smaller office", why: "글자 그대로의 해석입니다." },
-            { text: "reduces its number of departments", why: "뜻이 다릅니다." },
+            { text: "reduces its number of departments", why: "부서를 줄인다는 뜻이 아닙니다. 모퉁이를 질러가듯 비용이나 절차를 아껴 대충 한다는 말입니다." },
           ],
           answer: 0,
           feedback: fb("cut corners = 품질·규칙을 무시하고 대충 하다.", "The company cut corners on safety.", "on + 분야.", "cut costs", "비용을 줄이다 (중립)"),
@@ -544,8 +544,8 @@ export const c1u7: UnitContent = {
           id: `${U}-ex-e4`, type: "mcq", tags: ["grammar:idioms-register"], prompt: "Which is the best replacement for 'went pear-shaped' in a formal report?",
           options: [
             { text: "did not proceed as planned", why: "정답. 격식·중립 표현." },
-            { text: "went totally belly-up", why: "비격식 관용어입니다." },
-            { text: "was a right mess", why: "비격식입니다." },
+            { text: "went totally belly-up", why: "go belly-up도 '망하다'라는 비격식 관용어입니다. 보고서에는 did not proceed as planned처럼 씁니다." },
+            { text: "was a right mess", why: "a right mess는 '엉망진창'이라는 편한 말입니다. 보고서에는 did not proceed as planned처럼 씁니다." },
           ],
           answer: 0,
           feedback: fb("격식 대체 표현.", "The launch did not proceed as planned.", "완곡하고 중립적.", "encounter difficulties", "어려움을 겪다"),
@@ -559,8 +559,8 @@ export const c1u7: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: COLUMN, question: "What has the writer decided to do?",
           options: [
             { text: "Set clear limits on working hours and go to the office some days", why: "정답." },
-            { text: "Quit the job", why: "본문에 없습니다." },
-            { text: "Work from home seven days a week", why: "반대입니다." },
+            { text: "Quit the job", why: "그만둔다는 말은 없습니다. I'm setting some ground rules 뒤에 6시 종료와 주 2일 출근이 나옵니다." },
+            { text: "Work from home seven days a week", why: "at least two days a week in the office라고 했으니 매일 집에서 일하는 것과 반대입니다." },
           ],
           answer: 0,
           feedback: fb("결론 파악.", "Laptop off at six, sharp. … at least two days a week in the office", "sharp = 정각.", "at six sharp", "6시 정각에"),

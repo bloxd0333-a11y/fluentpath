@@ -320,9 +320,9 @@ export const a2Unit10: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: RECIPE, question: "How many people is this recipe for?",
         options: [
-          { text: "One", why: "본문에 없습니다." },
+          { text: "One", why: "1은 재료의 양(1 cup)에 나온 숫자입니다. 제목의 serves 2가 2인분이라는 뜻입니다." },
           { text: "Two", why: "정답: 'serves 2'" },
-          { text: "Four", why: "본문에 없습니다." },
+          { text: "Four", why: "4인분이라는 말은 없습니다. serves 뒤의 숫자가 몇 인분인지 알려 줍니다." },
         ],
         answer: 1,
         feedback: fb("요리법의 serves 2는 '2인분'이라는 뜻입니다.", "serves 2 = 2인분", "제목 옆 작은 정보도 확인하세요.", "This recipe serves four.", "이 요리법은 4인분입니다."),
@@ -342,7 +342,7 @@ export const a2Unit10: Lesson[] = [
         options: [
           { text: "The pancakes will be soft.", why: "정답: 'Don't add too much water, or the pancakes will be soft.'" },
           { text: "The pancakes will be salty.", why: "짠맛은 소금·김치와 관련됩니다." },
-          { text: "The pan will break.", why: "본문에 없습니다." },
+          { text: "The pan will break.", why: "팬이 깨진다는 말은 없습니다. or the pancakes will be soft에서 or 뒤가 생기는 결과입니다." },
         ],
         answer: 0,
         feedback: fb("명령문 + or는 '그렇지 않으면'이라는 경고입니다.", "Don't add too much …, or …", "too much = 너무 많은(문제).", "Don't cook it too long, or it will be hard.", "너무 오래 익히면 딱딱해져."),
@@ -350,9 +350,9 @@ export const a2Unit10: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: RECIPE, question: "How long do you fry each side?",
         options: [
-          { text: "About one minute", why: "본문에 없습니다." },
+          { text: "About one minute", why: "1분은 나오지 않습니다. for about three minutes on each side를 확인하세요." },
           { text: "About three minutes", why: "정답: 'fry it for about three minutes on each side.'" },
-          { text: "About ten minutes", why: "본문에 없습니다." },
+          { text: "About ten minutes", why: "10분은 나오지 않습니다. for about three minutes on each side를 확인하세요." },
         ],
         answer: 1,
         feedback: fb("for + 시간 = ~ 동안, on each side = 각 면마다.", "fry for about three minutes on each side", "each side 뒤는 단수.", "Grill the fish for five minutes on each side.", "생선을 각 면 5분씩 구우세요."),
@@ -360,7 +360,7 @@ export const a2Unit10: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:much-many"], passage: RECIPE, question: "Why don't you need much salt?",
         options: [
-          { text: "Because salt is bad for you.", why: "본문에 없습니다." },
+          { text: "Because salt is bad for you.", why: "건강 이야기는 없습니다. because kimchi is already salty가 이유입니다." },
           { text: "Because kimchi is already salty.", why: "정답: 'because kimchi is already salty.'" },
           { text: "Because you add soy sauce first.", why: "간장은 먹을 때 곁들입니다." },
         ],

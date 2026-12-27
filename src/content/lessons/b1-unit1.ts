@@ -351,7 +351,7 @@ export const b1Unit1: Lesson[] = [
         options: [
           { text: "He agrees completely with Mina.", why: "완전히 동의하지는 않습니다." },
           { text: "He accepts that people want cleaner air, then disagrees with a ban.", why: "정답: 'I understand why … However, a complete ban is not the solution.'" },
-          { text: "He attacks Mina personally.", why: "정중하게 반대합니다." },
+          { text: "He attacks Mina personally.", why: "Tom은 I understand로 상대의 마음을 인정한 다음 However로 반대합니다. 개인을 공격하지 않습니다." },
         ],
         answer: 1,
         feedback: fb("인정 → However → 반대: 양보 구조입니다.", "I understand … However, …", "공정하게 들리는 반대 방법입니다.", "I understand your worry. However, …", "걱정은 이해해요. 하지만 …"),
@@ -360,8 +360,8 @@ export const b1Unit1: Lesson[] = [
         id: `${U}-l7-e4`, type: "read", tags: ["reading", "grammar:giving-reasons"], passage: LETTERS, question: "According to Tom, why would prices go up?",
         options: [
           { text: "Because deliveries would become more expensive", why: "정답: 'deliveries … would become much more expensive, so prices would go up.'" },
-          { text: "Because shops would close", why: "본문에 없습니다." },
-          { text: "Because of new taxes on food", why: "본문에 없습니다." },
+          { text: "Because shops would close", why: "가게가 닫는다는 말은 없습니다. 배송비가 비싸져서 so prices would go up이라고 했습니다." },
+          { text: "Because of new taxes on food", why: "식품세는 나오지 않습니다. 가격이 오르는 원인은 so 앞의 deliveries … more expensive입니다." },
         ],
         answer: 0,
         feedback: fb("원인 → , so + 결과.", "…more expensive, so prices would go up.", "so 뒤가 결과입니다.", "Costs went up, so prices went up.", "비용이 올라서 가격이 올랐다."),
@@ -371,7 +371,7 @@ export const b1Unit1: Lesson[] = [
         options: [
           { text: "A complete ban starting tomorrow", why: "점진적인 시도를 제안합니다." },
           { text: "Trying a car-free Sunday first", why: "정답: 'Why not try a car-free Sunday first …?'" },
-          { text: "Free taxis for students", why: "본문에 없습니다." },
+          { text: "Free taxis for students", why: "무료 택시는 나오지 않습니다. Why not try 뒤의 a car-free Sunday가 제안입니다." },
         ],
         answer: 1,
         feedback: fb("Why not + 동사원형? = ~해 보는 게 어때?", "Why not try …?", "부드러운 제안 표현입니다.", "Why not ask your teacher?", "선생님께 여쭤보는 게 어때?"),
@@ -569,7 +569,7 @@ export const b1Unit1: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: LETTERS, question: "What does Tom suggest instead of a ban?",
         options: [
           { text: "Cheaper public transport and a small fee for cars", why: "정답: 'make public transport cheaper and charge cars a small fee …'" },
-          { text: "More parking in the center", why: "본문에 없습니다." },
+          { text: "More parking in the center", why: "주차장을 늘리자는 말은 없습니다. the city should 뒤에 싼 대중교통과 소액 요금이 나옵니다." },
           { text: "A car-free Sunday", why: "그것은 Grace의 제안입니다." },
         ],
         answer: 0,

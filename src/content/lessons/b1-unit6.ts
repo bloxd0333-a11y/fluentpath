@@ -218,7 +218,7 @@ export const b1Unit6: Lesson[] = [
         id: `${U}-l5-e1`, type: "mcq", tags: ["vocab:nowadays"], prompt: "People used to send letters. ___, they send messages.",
         options: [
           { text: "Nowadays", why: "정답. 과거와 대비되는 현재." },
-          { text: "In those days", why: "그때 = 과거입니다." },
+          { text: "In those days", why: "In those days는 '그 시절에는'으로 과거를 가리킵니다. 뒤 문장은 현재시제이므로 Nowadays입니다." },
           { text: "Once", why: "'한때'라는 과거 의미입니다." },
         ],
         answer: 0,
@@ -242,7 +242,7 @@ export const b1Unit6: Lesson[] = [
       {
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:traditional"], prompt: "Which word is the OPPOSITE of 'traditional'?",
         options: [
-          { text: "old-fashioned", why: "비슷한 뜻입니다." },
+          { text: "old-fashioned", why: "old-fashioned(구식의)는 traditional과 비슷한 쪽입니다. 반대말은 modern입니다." },
           { text: "modern", why: "정답." },
           { text: "historic", why: "역사적인 = 비슷한 방향입니다." },
         ],
@@ -343,7 +343,7 @@ export const b1Unit6: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:used-to"], passage: SEOUL80, question: "What could you buy at the corner shops for 100 won?",
         options: [
           { text: "Snacks", why: "정답: 'where you could buy snacks for 100 won.'" },
-          { text: "Bus tickets", why: "본문에 없습니다." },
+          { text: "Bus tickets", why: "버스는 붐볐다는 이야기로만 나옵니다. 100원으로 산 것은 snacks입니다." },
           { text: "Books", why: "서점은 종로의 약속 장소로 나옵니다." },
         ],
         answer: 0,
@@ -352,7 +352,7 @@ export const b1Unit6: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: SEOUL80, question: "How did people meet friends without phones?",
         options: [
-          { text: "They sent letters every day.", why: "본문에 없습니다." },
+          { text: "They sent letters every day.", why: "편지는 나오지 않습니다. 시간과 장소를 정하고 그냥 기다렸다고 했습니다." },
           { text: "They agreed on a time and place and waited.", why: "정답: 'you would agree on a time and place and simply wait.'" },
           { text: "They called from the bookshop.", why: "서점 앞에서 기다렸다는 내용입니다." },
         ],
@@ -362,9 +362,9 @@ export const b1Unit6: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:be-used-to"], passage: SEOUL80, question: "What do older Seoulites say about the changes?",
         options: [
-          { text: "They never liked the Olympics.", why: "본문에 없습니다." },
+          { text: "They never liked the Olympics.", why: "올림픽을 싫어했다는 말은 없습니다. had to get used to a completely new city가 답입니다." },
           { text: "They had to get used to a new city very quickly.", why: "정답: 'they had to get used to a completely new city in just ten years.'" },
-          { text: "They used to live in Gangnam.", why: "본문에 없습니다." },
+          { text: "They used to live in Gangnam.", why: "used to live(살았었다)와 get used to(익숙해지다)를 혼동하지 마세요. 새 도시에 적응해야 했다는 말입니다." },
         ],
         answer: 1,
         feedback: fb("get used to + 명사 = ~에 익숙해지다.", "had to get used to a completely new city", "used to(예전엔)와 구별.", "It took me a year to get used to London.", "런던에 익숙해지는 데 1년 걸렸다."),
@@ -544,7 +544,7 @@ export const b1Unit6: Lesson[] = [
         options: [
           { text: "The shop is open for a long time.", why: "no longer = 더 이상 ~아니다." },
           { text: "The shop used to be open, but it isn't now.", why: "정답." },
-          { text: "The shop will open soon.", why: "미래가 아닙니다." },
+          { text: "The shop will open soon.", why: "no longer는 '더 이상 ~ 않다'입니다. 곧 연다는 미래의 뜻은 들어 있지 않습니다." },
         ],
         answer: 1,
         feedback: fb("no longer = not … any more.", "The shop is no longer open.", "be동사 뒤 위치.", "I no longer drink coffee.", "나는 더 이상 커피를 마시지 않는다."),

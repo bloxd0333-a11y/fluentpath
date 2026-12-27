@@ -37,7 +37,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I'd appreciate it if you could reply by Friday.", "금요일까지 답해 주시면 감사하겠습니다."],
         ["No rush, but…", "급한 건 아니지만 …"],
       ]), [
-        mc("A colleague has not answered for four days. Which message is best?", [["Hi Sam, I'm just following up on the report. Could you send it by Thursday?", "탓하지 않고 기한을 분명히 했습니다."], ["Sam, why are you ignoring me?", "공격적으로 들립니다."], ["Send it ASAP!!!", "명령이고 기한도 모호합니다."]],
+        mc("A colleague has not answered for four days. Which message is best?", [["Hi Sam, I'm just following up on the report. Could you send it by Thursday?", "탓하지 않고 기한을 분명히 했습니다."], ["Sam, why are you ignoring me?", "무시한다고 단정해 공격적으로 들립니다. just following up으로 이유를 밝히고 날짜를 부탁하세요."], ["Send it ASAP!!!", "명령이고 기한도 모호합니다."]],
           f("following up은 정중한 독촉의 핵심 표현입니다.", "I'm just following up on + 명사", "just가 말을 부드럽게 합니다.", "I'm following up on our call.", "통화하신 내용 관련해 연락드립니다.")),
         tf("I'd appreciate it if you could로 시작해 공손하게 바꾸세요.", "Reply by Friday.", ["I'd appreciate it if you could reply by Friday", "I would appreciate it if you could reply by Friday"], f("appreciate 뒤의 it을 빠뜨리지 마세요.", "I'd appreciate it if you could + 동사", "it이 빠지면 틀린 문장이 됩니다.", "I'd appreciate it if you could help.", "도와주시면 감사하겠습니다.")),
         fill("Could you send me the slides ___ noon tomorrow? (~까지)", ["by", "before"], f("완료 기한에는 by를 씁니다.", "by + 기한", "until은 '계속'의 뜻이라 맞지 않습니다.", "Please finish it by five.", "5시까지 끝내 주세요."), { until: "보내기는 한 번에 끝나는 일이라 by입니다." }),
@@ -61,7 +61,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
       ]), [
         fix("I'm sorry for reply late.", ["I'm sorry for the late reply", "I'm sorry for replying late", "Sorry for the late reply", "I am sorry for the late reply"], f("for 뒤에는 명사나 -ing가 옵니다.", "sorry for + 명사/-ing", "the late reply가 가장 자주 쓰입니다.", "Sorry for the confusion.", "혼란을 드려 죄송합니다.")),
         fill("We apologize ___ the inconvenience. (전치사)", ["for"], f("apologize for + 일, apologize to + 사람입니다.", "apologize for", "sorry about, sorry for와 달리 apologize는 for만 씁니다.", "I apologize for the mistake.", "실수에 대해 사과드립니다."), { about: "apologize에는 for를 씁니다.", to: "to 뒤에는 사람이 옵니다." }),
-        mc("Which apology is best for a client?", [["I'm sorry, the report has an error on page 3. I've attached the corrected version.", "문제와 해결책이 모두 있습니다."], ["Sorry, but it was my coworker's fault.", "책임을 떠넘깁니다."], ["I'm so, so, so sorry. I feel terrible. Please forgive me.", "감정만 있고 해결책이 없습니다."]],
+        mc("Which apology is best for a client?", [["I'm sorry, the report has an error on page 3. I've attached the corrected version.", "문제와 해결책이 모두 있습니다."], ["Sorry, but it was my coworker's fault.", "동료 탓을 하면 고객은 회사 전체를 믿지 못합니다. 오류를 인정하고 고친 파일을 바로 보내세요."], ["I'm so, so, so sorry. I feel terrible. Please forgive me.", "감정만 있고 해결책이 없습니다."]],
           f("고객은 사과보다 해결을 원합니다.", "사과 + 사실 + 해결", "한 번 사과했으면 바로 해결로 넘어가세요.", "I've attached the corrected file.", "수정한 파일을 첨부했습니다.")),
         ord("다시는 이런 일이 없도록 하겠습니다.", "I'll make sure / it doesn't / happen again", f("make sure 뒤에는 현재시제를 씁니다.", "make sure (that) + 현재시제", "it won't happen again도 가능합니다.", "I'll make sure everyone knows.", "모두가 알도록 하겠습니다.")),
         wr("You promised to send a report to Ms. Bell today, but it will be one day late. Write an e-mail.", "사과, 이유, 새로운 기한을 쓰세요.", 30, [
@@ -82,9 +82,9 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
       ]), [
         rd("Hi Minho,\n\nThanks for the draft. It's a great start! I have a few small concerns. The introduction is quite long, and it might be worth double-checking the figures on page 4. Could you take another look and get it back to me by EOD?\n\nThanks,\nRachel", "What does Rachel really want?", [["Minho should shorten the introduction and check the figures today.", "부드럽게 썼지만 오늘까지 고치라는 요청입니다."], ["Minho's draft is finished.", "a great start는 아직 끝이 아니라는 뜻입니다."], ["Minho can check the figures if he has time next week.", "by EOD는 오늘까지입니다."]],
           f("might be worth는 권유처럼 보이지만 요청입니다.", "It might be worth -ing ≈ Please do it", "칭찬 뒤의 내용이 진짜 메시지입니다.", "It's a great start.", "시작이 아주 좋네요. (아직 더 필요)")),
-        mc("What does 'FYI' mean in an e-mail?", [["For your information", "참고로 알아 두라는 뜻입니다."], ["For your invoice", "그런 약자가 아닙니다."], ["Finish your item", "그런 약자가 아닙니다."]],
+        mc("What does 'FYI' mean in an e-mail?", [["For your information", "참고로 알아 두라는 뜻입니다."], ["For your invoice", "I는 invoice가 아니라 information입니다. '참고로 알려 드립니다'라는 뜻입니다."], ["Finish your item", "지시가 아니라 정보를 나눌 때 쓰는 말입니다. For your information의 첫 글자입니다."]],
           f("FYI는 대개 답장이 필요 없는 정보에 붙습니다.", "FYI = 참고로", "윗사람에게는 For your reference가 더 정중합니다.", "FYI, I'll be out tomorrow.", "참고로 저 내일 없어요.")),
-        mc("Your boss says in a meeting, 'Let's take this offline.' What does it mean?", [["Let's talk about it later, not in this meeting.", "회의 밖에서 따로 이야기하자는 뜻입니다."], ["Turn off the internet.", "인터넷과 관계없습니다."], ["Delete the file.", "그런 뜻이 아닙니다."]],
+        mc("Your boss says in a meeting, 'Let's take this offline.' What does it mean?", [["Let's talk about it later, not in this meeting.", "회의 밖에서 따로 이야기하자는 뜻입니다."], ["Turn off the internet.", "인터넷과 관계없습니다."], ["Delete the file.", "파일과 관계없습니다. take this offline은 회의가 끝난 뒤 따로 이야기하자는 말입니다."]],
           f("모두와 관계없는 이야기를 멈출 때 씁니다.", "take it offline = 따로 이야기하다", "화상 회의에서도 자주 들립니다.", "Can we take this offline?", "이건 따로 얘기할까요?")),
         rd("Automatic reply: Out of office\n\nThank you for your message. I'm out of the office from August 3 to August 10 with limited access to e-mail. For urgent matters, please contact Theo Grant (ext. 88). Otherwise, I'll reply when I return on August 11.", "You have a question that is not urgent. What should you do?", [["Wait until August 11 or later", "급하지 않으면 돌아온 뒤 답한다고 했습니다."], ["Call Theo Grant now", "급한 일일 때만 연락합니다."], ["Send the message again every day", "그럴 필요가 없습니다."]],
           f("Otherwise는 '급하지 않다면'입니다.", "Otherwise = 그렇지 않으면", "limited access는 '거의 못 본다'는 뜻입니다.", "I have limited access to e-mail.", "이메일을 자주 확인하지 못합니다.")),
@@ -103,7 +103,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I couldn't agree more.", "전적으로 동의해요."],
         ["What if we tried a smaller test first?", "먼저 작게 시험해 보면 어떨까요?"],
       ]), [
-        mc("A colleague says, 'I couldn't agree more.' What does it mean?", [["She agrees completely.", "더 이상 동의할 수 없을 만큼 동의한다는 뜻입니다."], ["She does not agree.", "couldn't 때문에 헷갈리지만 반대입니다."], ["She partly agrees.", "100% 동의입니다."]],
+        mc("A colleague says, 'I couldn't agree more.' What does it mean?", [["She agrees completely.", "더 이상 동의할 수 없을 만큼 동의한다는 뜻입니다."], ["She does not agree.", "couldn't 때문에 헷갈리지만 반대입니다."], ["She partly agrees.", "couldn't agree more는 '이보다 더 동의할 수 없다', 곧 완전히 동의한다는 말입니다."]],
           f("couldn't + 비교급은 '최고로 ~하다'입니다.", "I couldn't agree more = 완전 동의", "Couldn't be better(최고예요)도 같은 구조입니다.", "I couldn't be happier.", "더할 나위 없이 행복해요.")),
         tf("I see your point, but으로 시작해 부드럽게 바꾸세요.", "No. It's too expensive.", ["I see your point, but it's too expensive", "I see your point, but it is too expensive", "I see your point, but I think it's too expensive", "I see your point, but it might be too expensive", "I see your point, but it may be too expensive"], f("상대의 생각을 인정한 뒤 이유를 말합니다.", "I see your point, but…", "might를 넣으면 더 부드럽습니다.", "I see your point, but we don't have time.", "이해는 하지만 시간이 없어요.")),
         fill("What ___ we tried a smaller test first? (~하면 어떨까)", ["if"], f("What if + 과거는 조심스러운 제안입니다.", "What if we + 과거동사…?", "How about보다 가설적으로 들립니다.", "What if we moved the deadline?", "마감을 옮기면 어떨까요?"), { about: "What about 뒤에는 -ing나 명사가 옵니다." }),
@@ -123,7 +123,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["So, if I understand correctly, …", "그러니까 제가 이해한 게 맞다면 …"],
         ["Could you elaborate on that?", "조금 더 자세히 말씀해 주시겠어요?"],
       ]), [
-        mc("You want to add a comment while someone is talking. What is the most natural way?", [["Sorry, can I jump in here?", "짧고 예의 있게 끼어드는 말입니다."], ["Stop talking, please.", "무례합니다."], ["It's my turn now.", "아이들 놀이처럼 들립니다."]],
+        mc("You want to add a comment while someone is talking. What is the most natural way?", [["Sorry, can I jump in here?", "짧고 예의 있게 끼어드는 말입니다."], ["Stop talking, please.", "말을 그치라는 명령이라 무례합니다. Sorry, can I jump in here?로 끼어드세요."], ["It's my turn now.", "아이들 놀이처럼 들립니다."]],
           f("jump in은 '대화에 끼어들다'입니다.", "jump in", "숨 쉬는 틈에 말하고 손을 살짝 들면 더 좋습니다.", "Feel free to jump in.", "언제든 끼어드셔도 돼요.")),
         fill("Could you walk me ___ the new process? (차근차근 설명하다)", ["through"], f("walk 사람 through는 단계별로 설명해 준다는 뜻입니다.", "walk me through + 명사", "explain me라고 하지 않도록 주의하세요.", "Let me walk you through it.", "제가 차근차근 설명해 드릴게요."), { to: "walk me to는 '~까지 데려다주다'입니다." }),
         fix("Could you explain me the second point?", ["Could you explain the second point to me", "Could you explain the second point"], f("explain은 사람을 바로 목적어로 쓰지 못합니다.", "explain + 내용 + to + 사람", "say, suggest도 같은 유형입니다.", "She explained the rules to us.", "그녀가 우리에게 규칙을 설명했어요.")),
@@ -206,7 +206,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["That's roughly three times higher.", "대략 세 배 높은 수치입니다."],
         ["I'd like to draw your attention to this part.", "이 부분을 주목해 주세요."],
       ]), [
-        mc("How do you say 100,000?", [["a hundred thousand", "10만입니다."], ["ten ten-thousands", "한국어 단위를 그대로 옮긴 말입니다."], ["a million", "100만입니다."]],
+        mc("How do you say 100,000?", [["a hundred thousand", "10만입니다."], ["ten ten-thousands", "한국어 단위를 그대로 옮긴 말입니다."], ["a million", "a million은 1,000,000(백만)입니다. 100,000은 천이 백 개라서 a hundred thousand입니다."]],
           f("영어는 천(thousand) 단위로 끊습니다.", "10만 = 100 × 1,000", "쉼표 앞의 숫자를 읽고 thousand를 붙이세요.", "a hundred and fifty thousand", "15만")),
         mc("How do you say 2.75?", [["two point seven five", "소수점 아래는 한 자리씩 읽습니다."], ["two point seventy-five", "소수점 아래는 한 자리씩 읽습니다."], ["two dot seventy-five", "소수점은 point입니다."]],
           f("소수점 뒤는 숫자를 하나씩 읽습니다.", "point + 한 자리씩", "인터넷 주소의 점만 dot입니다.", "three point one four", "3.14")),
@@ -226,7 +226,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I'll get back to you on that.", "그 건은 나중에 답변드리겠습니다."],
         ["Does that answer your question?", "답이 되었나요?"],
       ]), [
-        mc("Someone asks for a number you don't know. What is the best answer?", [["I don't have that figure with me, but I'll e-mail it to you this afternoon.", "정직하고 기한이 있습니다."], ["Maybe about 50? I'm just guessing.", "추측은 위험합니다."], ["Next question, please.", "질문을 무시한 것이 됩니다."]],
+        mc("Someone asks for a number you don't know. What is the best answer?", [["I don't have that figure with me, but I'll e-mail it to you this afternoon.", "정직하고 기한이 있습니다."], ["Maybe about 50? I'm just guessing.", "추측한 숫자는 나중에 틀릴 수 있습니다. 지금은 없다고 말하고 언제 보내 줄지 약속하세요."], ["Next question, please.", "질문을 무시한 것이 됩니다."]],
           f("모른다는 말 뒤에 약속을 붙입니다.", "I don't have…, but I'll…", "질문한 사람의 이름을 적어 두세요.", "I'll find out and let you know.", "알아보고 알려 드릴게요.")),
         ord("그 건은 나중에 답변드리겠습니다.", "I'll / get back to you / on that", f("on that은 '그 건에 관해'입니다.", "get back to 사람 on 주제", "언제까지인지 덧붙이면 더 좋습니다.", "Can I get back to you on that tomorrow?", "그건 내일 말씀드려도 될까요?")),
         fix("Does that answer to your question?", ["Does that answer your question"], f("answer는 타동사라 to가 필요 없습니다.", "answer a question", "명사일 때는 the answer to the question입니다.", "Let me answer that question.", "그 질문에 답할게요.")),
@@ -239,7 +239,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         [["Let me move on to my next point.", "다음 요점으로 넘어가겠습니다."], ["To sum up, …", "요약하면 …"], ["Thank you for your attention.", "경청해 주셔서 감사합니다."]]), [
         sp("Start a presentation about how to improve customer service.", "질문이나 숫자로 시작하고 순서를 알려 주세요.", [["(\\?|\\b(percent|have you|did you know|imagine|one in|how many)\\b)", "관심 끌기"], ["\\b(first|then|finally|parts|today)\\b", "순서"]],
           f("질문으로 시작해 바로 주제로 들어갔습니다.", "Have you ever…? Today I'll…", "첫 문장은 외우고 나머지는 말하듯이 하세요.", "Have you ever waited thirty minutes on the phone for help? Our customers do. Today I'll first show you why, and then I'll share three ideas to fix it.", "도움을 받으려고 전화로 30분을 기다려 보셨나요? 우리 고객이 그렇습니다. 오늘은 먼저 이유를, 그다음 해결책 세 가지를 말씀드리겠습니다.")),
-        mc("Which phrase moves the audience to a new topic?", [["That brings me to my next point.", "자연스러운 전환 표현입니다."], ["That's all, folks.", "끝내는 말입니다."], ["As I said, as I said.", "반복일 뿐입니다."]],
+        mc("Which phrase moves the audience to a new topic?", [["That brings me to my next point.", "자연스러운 전환 표현입니다."], ["That's all, folks.", "That's all은 발표를 끝내는 말입니다. 다음으로 넘어갈 때는 That brings me to my next point입니다."], ["As I said, as I said.", "As I said는 앞에서 한 말을 되풀이할 때 씁니다. 다음으로 넘어갈 때는 That brings me to입니다."]],
           f("전환 표현은 청중에게 표지판이 됩니다.", "That brings me to…", "슬라이드를 넘기며 말하세요.", "This leads me to the next question.", "이는 다음 질문으로 이어집니다.")),
         fix("In summary, we need hire more people.", ["In summary, we need to hire more people"], f("need 뒤에는 to + 동사원형입니다.", "need to + 동사", "마지막 문장의 실수는 특히 기억에 남습니다.", "We need to act now.", "지금 행동해야 합니다.")),
         ke("경청해 주셔서 감사합니다. 질문 있으신가요?", ["Thank you for listening. Do you have any questions", "Thank you for your attention. Do you have any questions", "Thank you for listening. Are there any questions", "Thank you for your attention. Are there any questions", "Thanks for listening. Any questions", "Thank you for listening. Any questions", "Thanks for listening. Do you have any questions"], f("Thank you for + -ing/명사입니다.", "Thank you for listening", "Q&A로 자연스럽게 이어지는 마무리입니다.", "I'd be happy to take questions.", "질문을 기꺼이 받겠습니다.")),
@@ -259,7 +259,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I'm a little behind schedule.", "일정보다 조금 늦고 있어요."],
         ["I'm waiting to hear back from legal.", "법무팀 답을 기다리고 있어요."],
       ]), [
-        mc("'The project is on hold.' What does it mean?", [["It has stopped for now.", "잠시 멈춘 상태입니다."], ["It is going well.", "on track의 뜻입니다."], ["It is finished.", "done의 뜻입니다."]],
+        mc("'The project is on hold.' What does it mean?", [["It has stopped for now.", "잠시 멈춘 상태입니다."], ["It is going well.", "on track의 뜻입니다."], ["It is finished.", "끝난 일은 done이나 complete입니다. on hold는 전화 대기처럼 잠시 멈춘 상태입니다."]],
           f("on hold는 '보류 중'입니다.", "on hold / on track / behind schedule", "전화에서 on hold는 '대기 중'입니다.", "The order is on hold.", "주문이 보류됐어요.")),
         fill("We're a little ___ schedule, but we can catch up. (늦은)", ["behind"], f("behind schedule은 일정보다 늦은 것입니다.", "behind ↔ ahead of schedule", "catch up은 '따라잡다'입니다.", "We're ahead of schedule.", "일정보다 빨라요."), { late: "late schedule이 아니라 behind schedule입니다." }),
         fix("I didn't finish it yet, but I almost done.", ["I haven't finished it yet, but I'm almost done", "I haven't finished it yet, but it's almost done", "I didn't finish it yet, but I'm almost done"], f("done은 형용사라 be동사가 필요합니다.", "I'm almost done", "yet은 haven't finished와 쓰는 것이 가장 좋습니다.", "I'm done with the report.", "보고서를 끝냈어요.")),
@@ -280,7 +280,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I could use a hand with this.", "이거 도움이 좀 필요해요."],
         ["Leave it to me.", "저한테 맡기세요."],
       ]), [
-        mc("'I could use a hand.' What does the speaker want?", [["Some help", "도움이 있으면 좋겠다는 말입니다."], ["A tool", "도구가 아닙니다."], ["A handshake", "악수가 아닙니다."]],
+        mc("'I could use a hand.' What does the speaker want?", [["Some help", "도움이 있으면 좋겠다는 말입니다."], ["A tool", "도구가 아니라 도와줄 사람의 손입니다. could use는 '~이 있으면 좋겠다'입니다."], ["A handshake", "악수가 아니라 도움입니다. give me a hand처럼 hand가 '도움'을 뜻합니다."]],
           f("could use는 '~이 있으면 좋겠다'입니다.", "could use + 명사", "I could use a coffee처럼 농담 섞어 쓰기도 합니다.", "I could use a break.", "좀 쉬었으면 좋겠어요.")),
         ord("이것 좀 봐 주시겠어요?", "Could you / take a look / at this", f("take a look at은 '한번 보다'입니다.", "take a look at + 명사", "check보다 부드럽습니다.", "I'll take a look at it later.", "나중에 볼게요.")),
         ke("잠깐 시간 있으세요?", ["Do you have a minute", "Do you have a second", "Do you have a moment", "Have you got a minute", "Got a minute"], f("Do you have time?도 되지만 a minute이 더 가볍습니다.", "Do you have a minute?", "Do you have the time?은 '몇 시예요?'라는 뜻입니다.", "Do you have a second?", "잠깐 괜찮으세요?")),
@@ -299,7 +299,7 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["Thanks, that's really helpful.", "감사해요, 정말 도움이 돼요."],
         ["Could you give me an example?", "예를 들어 주시겠어요?"],
       ]), [
-        mc("Which feedback is the most useful?", [["The text is small, so it's hard to read on a phone. How about making it bigger?", "사실, 영향, 제안이 다 있습니다."], ["This is bad.", "무엇을 고쳐야 할지 모릅니다."], ["You are not a good designer.", "사람을 공격합니다."]],
+        mc("Which feedback is the most useful?", [["The text is small, so it's hard to read on a phone. How about making it bigger?", "사실, 영향, 제안이 다 있습니다."], ["This is bad.", "무엇을 고쳐야 할지 모릅니다."], ["You are not a good designer.", "사람을 평가하면 고칠 방법을 알 수 없습니다. 무엇이 왜 문제인지, 어떻게 바꿀지 말하세요."]],
           f("결과물에 대해 구체적으로 말하는 것이 핵심입니다.", "사실 + 영향 + 제안", "You로 시작하는 문장을 피하세요.", "The title is long, so it's hard to remember.", "제목이 길어서 기억하기 어려워요.")),
         fix("One thing I'd suggest is add a summary.", ["One thing I'd suggest is adding a summary", "One thing I'd suggest is to add a summary"], f("is 뒤에는 -ing나 to부정사가 옵니다.", "suggest is + -ing", "I suggest adding…도 좋습니다.", "I'd suggest starting earlier.", "더 일찍 시작하는 걸 제안해요.")),
         tf("It might be better if we로 시작해 부드럽게 바꾸세요.", "Change the title.", ["It might be better if we changed the title", "It might be better if we change the title"], f("명령을 제안으로 바꾸는 틀입니다.", "It might be better if we + 과거", "you 대신 we를 쓰면 함께 고치는 느낌이 됩니다.", "It might be better if we waited.", "기다리는 게 나을 것 같아요.")),
@@ -318,9 +318,9 @@ export const work = course("work", "life", "Work English", "업무 영어", "이
         ["I'm working from home today.", "오늘 재택근무예요."],
         ["No worries, take your time.", "괜찮아요, 천천히 하세요."],
       ]), [
-        mc("Which chat message will get the fastest answer?", [["Hi Tom, quick question: can I share the price list with the client?", "용건이 한 번에 보여 바로 답할 수 있습니다."], ["Hi", "상대가 다시 물어야 합니다."], ["Are you there??? Hello???", "재촉하는 느낌입니다."]],
+        mc("Which chat message will get the fastest answer?", [["Hi Tom, quick question: can I share the price list with the client?", "용건이 한 번에 보여 바로 답할 수 있습니다."], ["Hi", "상대가 다시 물어야 합니다."], ["Are you there??? Hello???", "물음표를 여러 개 쓰면 재촉하는 느낌이고 무엇이 궁금한지 알 수 없습니다. 첫 메시지에 질문을 바로 쓰세요."]],
           f("인사와 질문을 한 메시지에 담습니다.", "Hi + 이름, quick question: …", "여러 개로 끊어 보내지 마세요.", "Hi Mia, do you have the link?", "안녕 미아, 링크 있어요?")),
-        mc("'LGTM' on your document means", [["Looks good to me.", "승인한다는 뜻입니다."], ["Let's go to the meeting.", "그런 약자가 아닙니다."], ["Leave the message.", "그런 약자가 아닙니다."]],
+        mc("'LGTM' on your document means", [["Looks good to me.", "승인한다는 뜻입니다."], ["Let's go to the meeting.", "회의에 가자는 말이 아닙니다. Looks Good To Me의 첫 글자로 '좋습니다'라는 승인입니다."], ["Leave the message.", "메시지를 남기라는 말이 아닙니다. Looks Good To Me의 첫 글자로 '좋습니다'라는 승인입니다."]],
           f("검토를 마치고 좋다고 할 때 씁니다.", "LGTM = Looks good to me", "개발팀에서 특히 많이 씁니다.", "Looks good to me!", "좋아 보여요!")),
         fill("Just a ___-up: the server will be down at noon. (미리 알림)", ["heads"], f("a heads-up은 미리 알려 주는 말입니다.", "a heads-up", "Heads up!만 외치면 '조심해!'가 됩니다.", "Thanks for the heads-up.", "미리 알려 줘서 고마워요."), { head: "s를 붙여 heads-up입니다." }),
         rd("Nina: Hey Leo, are you free at 4? Need a quick chat about the ad.\nLeo: In a client call till 4:30, sorry. After that?\nNina: 4:45 works. I'll send you the draft now so you can take a look first.\nLeo: Perfect. Talk soon.", "What will Leo probably do before 4:45?", [["Read the draft", "Nina가 먼저 보라고 초안을 보냅니다."], ["Write the ad", "초안은 이미 있습니다."], ["Cancel the client call", "통화는 4시 30분까지 합니다."]],

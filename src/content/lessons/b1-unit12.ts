@@ -119,7 +119,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "[쿠드 유]", why: "또박또박 끊으면 딱딱하게 들립니다." },
           { text: "[쿠쥬]", why: "정답. d + y = /dʒ/." },
-          { text: "[쿨 유]", why: "l은 묵음입니다." },
+          { text: "[쿨 유]", why: "could의 l은 소리 나지 않습니다. d와 you의 y가 만나 [쥬]처럼 이어집니다." },
         ],
         answer: 1,
         feedback: fb("Could you → /kʊdʒə/.", "could-ju HELP me?", "Would you → [우쥬], Did you → [디쥬].", "Would you like some tea?", "차 드실래요?"),
@@ -215,7 +215,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "reception", why: "reception은 안내 데스크입니다." },
           { text: "reservation", why: "정답. 예약." },
-          { text: "receipt", why: "영수증입니다." },
+          { text: "receipt", why: "receipt는 돈을 낸 뒤 받는 영수증입니다. under the name과 함께 쓰는 것은 예약(reservation)입니다." },
         ],
         answer: 1,
         feedback: fb("have a reservation = 예약이 있다.", "I have a reservation under the name Park.", "under the name = ~이름으로.", "I made a reservation for two.", "두 명으로 예약했어요."),
@@ -267,7 +267,7 @@ export const b1Unit12: Lesson[] = [
         id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:polite-requests"], prompt: "You're at a café. Which is the most polite?",
         options: [
           { text: "Give me a latte.", why: "명령문은 무례하게 들립니다." },
-          { text: "I want a latte.", why: "직접적입니다." },
+          { text: "I want a latte.", why: "I want는 요구처럼 직접적으로 들립니다. 주문할 때는 Could I have …, please?가 공손합니다." },
           { text: "Could I have a latte, please?", why: "정답." },
         ],
         answer: 2,
@@ -315,7 +315,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "The location and facilities", why: "정답: 'The location is excellent … the facilities … are modern and clean.'" },
           { text: "The free breakfast", why: "나중에 받은 보상입니다." },
-          { text: "The car park view", why: "그것은 문제였습니다." },
+          { text: "The car park view", why: "주차장 전망은 불만이었던 점입니다. The location is excellent와 the facilities가 칭찬입니다." },
         ],
         answer: 0,
         feedback: fb("후기의 장점 → 단점 구조.", "The location is excellent … the facilities are modern", "including = ~을 포함해.", "The facilities, including the gym, are great.", "헬스장을 포함한 시설이 훌륭하다."),
@@ -323,7 +323,7 @@ export const b1Unit12: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:reservation"], passage: REVIEW, question: "What was the first problem?",
         options: [
-          { text: "The room was dirty.", why: "본문에 없습니다." },
+          { text: "The room was dirty.", why: "시설은 clean하다고 했습니다. 바다 전망을 예약했는데 다른 방을 받은 것이 첫 문제입니다." },
           { text: "They got a different room from the one they reserved.", why: "정답: 'Although I had made a reservation for a sea-view room, we were given a small room facing the car park.'" },
           { text: "The hotel was far from the beach.", why: "해변에서 5분 거리입니다." },
         ],
@@ -334,8 +334,8 @@ export const b1Unit12: Lesson[] = [
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:indirect-questions"], passage: REVIEW, question: "What did the writer ask the receptionist?",
         options: [
           { text: "If she could check their booking", why: "정답: 'I asked the receptionist if she could check our booking.'" },
-          { text: "Where the beach was", why: "본문에 없습니다." },
-          { text: "How much the suite cost", why: "본문에 없습니다." },
+          { text: "Where the beach was", why: "해변 위치는 묻지 않았습니다. asked the receptionist if 뒤의 check our booking이 답입니다." },
+          { text: "How much the suite cost", why: "스위트룸은 다음 날 무료로 받은 것입니다. 그날 밤에는 예약 확인을 부탁했습니다." },
         ],
         answer: 0,
         feedback: fb("asked if she could … = 정중한 요청의 전달.", "I asked the receptionist if she could check our booking", "간접 의문문 어순.", "I asked if they could help.", "도와줄 수 있는지 물었다."),
@@ -345,7 +345,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "He gave them a refund.", why: "환불 이야기는 없습니다." },
           { text: "He moved them to a suite and gave them free breakfast.", why: "정답." },
-          { text: "He asked them to leave.", why: "본문에 없습니다." },
+          { text: "He asked them to leave.", why: "나가 달라고 하지 않았습니다. upgraded us to a suite와 free breakfast가 해결책입니다." },
         ],
         answer: 1,
         feedback: fb("would mind moving = 옮겨 주실 수 있는지.", "He asked whether we would mind moving … and he upgraded us to a suite", "at no extra cost = 추가 비용 없이.", "They upgraded us at no extra cost.", "추가 비용 없이 업그레이드해 줬다."),
@@ -354,7 +354,7 @@ export const b1Unit12: Lesson[] = [
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:faulty", "vocab:replace"], passage: REVIEW, question: "What happened with the hairdryer?",
         options: [
           { text: "It was faulty, and it was replaced quickly.", why: "정답: 'Housekeeping replaced it within ten minutes.'" },
-          { text: "It was stolen.", why: "본문에 없습니다." },
+          { text: "It was stolen.", why: "도둑맞은 것이 아니라 faulty(고장 난) 상태였고, 10분 안에 교체되었습니다." },
           { text: "They had to buy a new one.", why: "호텔이 교체해 주었습니다." },
         ],
         answer: 0,
@@ -420,7 +420,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "Tell me if you have a room.", why: "명령문이라 무례합니다." },
           { text: "I was wondering if you had a double room available on 12 May.", why: "정답. 정중하고 구체적입니다." },
-          { text: "Got any rooms?", why: "매우 구어적입니다." },
+          { text: "Got any rooms?", why: "주어와 동사를 생략한 친구 사이의 말입니다. 격식 메일에는 I was wondering if …가 어울립니다." },
         ],
         answer: 1,
         feedback: fb("격식 이메일 = I was wondering if / Could you please …", "I was wondering if you had a double room available …", "날짜를 구체적으로.", "Could you please confirm my booking?", "제 예약을 확인해 주시겠습니까?"),
@@ -464,7 +464,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "Yes, I would.", why: "'네, 싫어요'라는 거절로 들립니다." },
           { text: "No, not at all.", why: "정답. 전혀 안 꺼려요 = 해 드릴게요." },
-          { text: "Yes, I mind.", why: "거절입니다." },
+          { text: "Yes, I mind.", why: "mind는 '꺼리다'이므로 Yes는 '싫다'는 거절이 됩니다. 도와줄 때는 No, not at all입니다." },
         ],
         answer: 1,
         feedback: fb("mind 질문 → No = 수락.", "No, not at all.", "Sure, no problem도 안전.", "No, of course not.", "물론 괜찮죠."),
@@ -511,7 +511,7 @@ export const b1Unit12: Lesson[] = [
         options: [
           { text: "does she live", why: "does를 쓰지 않습니다." },
           { text: "she lives", why: "정답. 평서문 어순." },
-          { text: "lives she", why: "주어가 먼저입니다." },
+          { text: "lives she", why: "간접의문문도 주어가 동사보다 먼저 옵니다: where she lives." },
         ],
         answer: 1,
         feedback: fb("간접 의문문 = 주어 + 동사.", "Do you know where she lives?", "-s 주의.", "Do you know what he does?", "그가 무슨 일 하는지 알아?"),
@@ -549,9 +549,9 @@ export const b1Unit12: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: REVIEW, question: "What does the writer suggest to future guests?",
         options: [
-          { text: "Don't stay at this hotel.", why: "추천한다고 했습니다." },
+          { text: "Don't stay at this hotel.", why: "I would recommend this hotel이라고 했습니다. 다만 방 종류를 확인하라고 덧붙였습니다." },
           { text: "Check your room type when you check in.", why: "정답." },
-          { text: "Ask for free breakfast.", why: "본문에 없습니다." },
+          { text: "Ask for free breakfast.", why: "무료 아침은 이 손님이 보상으로 받은 것입니다. suggest that guests 뒤가 제안입니다." },
         ],
         answer: 1,
         feedback: fb("suggest that + 주어 + 동사.", "I would also suggest that guests check their room type", "suggest + that절.", "I suggest that you book early.", "일찍 예약하시길 권합니다."),

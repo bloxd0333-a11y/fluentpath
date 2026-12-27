@@ -273,7 +273,7 @@ export const b2u11: UnitContent = {
           options: [
             { text: "needn't have taken", why: "정답. 했지만 필요 없었다." },
             { text: "didn't need to take", why: "이 표현은 보통 '가져가지 않았다'는 뜻으로 들립니다." },
-            { text: "mustn't have taken", why: "그런 형태로 쓰지 않습니다." },
+            { text: "mustn't have taken", why: "must not have taken은 '안 가져간 것이 틀림없다'는 추측에 가깝습니다. 필요 없는 일을 했다는 뜻은 needn't have taken입니다." },
           ],
           answer: 0,
           feedback: fb("needn't have + p.p. = 괜히 했다.", "I needn't have taken an umbrella.", "실제로 했음.", "You needn't have bought me a gift.", "선물 안 사 와도 됐는데."),
@@ -324,8 +324,8 @@ export const b2u11: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: CELESTE, question: "What did the crew of the Dei Gratia find on the Mary Celeste?",
           options: [
             { text: "Nobody", why: "정답. 아무도 없었습니다." },
-            { text: "The captain's body", why: "본문에 없습니다." },
-            { text: "Pirates", why: "본문에 없습니다." },
+            { text: "The captain's body", why: "선장도 함께 사라졌습니다(had all disappeared). they found nobody there가 답입니다." },
+            { text: "Pirates", why: "해적은 가능성이 낮은 설명으로만 나옵니다. 배에는 아무도 없었습니다." },
           ],
           answer: 0,
           feedback: fb("첫 문단의 사실.", "When the British sailors went on board, they found nobody there.", "go on board = 배에 오르다.", "We went on board.", "우리는 배에 올랐다."),
@@ -354,8 +354,8 @@ export const b2u11: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: CELESTE, question: "What was discovered when the cargo was unloaded in Genoa?",
           options: [
             { text: "Nine barrels were empty.", why: "정답." },
-            { text: "All the barrels were full of water.", why: "본문에 없습니다." },
-            { text: "The crew were hiding inside.", why: "본문에 없습니다." },
+            { text: "All the barrels were full of water.", why: "물이 아니라 알코올 통이었고, 그중 아홉 개가 비어 있었습니다." },
+            { text: "The crew were hiding inside.", why: "선원들은 끝내 발견되지 않았습니다. unloaded in Genoa 뒤의 nine … empty가 답입니다." },
           ],
           answer: 0,
           feedback: fb("세부 사실.", "nine of the barrels were found to be empty", "be found to be = ~인 것으로 밝혀지다.", "It was found to be false.", "그것은 거짓으로 밝혀졌다."),
@@ -556,8 +556,8 @@ export const b2u11: UnitContent = {
           id: `${U}-ex-e6`, type: "mcq", tags: ["vocab:alibi", "vocab:motive"], prompt: "The suspect had a reason to want the money, but he was in hospital that night. He had a ___ but also an ___.",
           options: [
             { text: "motive / alibi", why: "정답." },
-            { text: "alibi / motive", why: "순서가 바뀌었습니다." },
-            { text: "culprit / assumption", why: "뜻이 맞지 않습니다." },
+            { text: "alibi / motive", why: "돈을 원할 이유가 motive(동기), 병원에 있었다는 증명이 alibi입니다. 둘의 순서가 바뀌었습니다." },
+            { text: "culprit / assumption", why: "culprit은 '범인', assumption은 '추정'입니다. 사람이 '가질' 이유와 알리바이가 필요합니다." },
           ],
           answer: 0,
           feedback: fb("motive = 동기, alibi = 알리바이.", "He had a motive but also an alibi.", "an + 모음 alibi.", "What's her alibi?", "그녀의 알리바이는?"),

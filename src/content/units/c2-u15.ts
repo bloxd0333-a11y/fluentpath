@@ -18,7 +18,7 @@ export const c2u15: UnitContent = {
           id: `${U}-l1-e1`, type: "mcq", tags: ["vocab:corroborate"], prompt: "'Source B corroborates the findings of Source A.' This means Source B…",
           options: [
             { text: "provides further evidence that supports them", why: "정답. 뒷받침하다." },
-            { text: "contradicts them", why: "반대 의미입니다." },
+            { text: "contradicts them", why: "contradict는 '반박하다'로 반대입니다. corroborate는 다른 증거로 뒷받침한다는 뜻입니다." },
             { text: "copies them", why: "복제가 아니라 독립적 확인입니다." },
           ],
           answer: 0,
@@ -145,7 +145,7 @@ export const c2u15: UnitContent = {
           id: `${U}-l3-e4`, type: "mcq", tags: ["pron:presenting-research-stress"], prompt: "Which word pair shows a stress shift?",
           options: [
             { text: "methodology / methodological", why: "정답. methoDOLogy → methodoLOGical." },
-            { text: "data / data", why: "같은 단어입니다." },
+            { text: "data / data", why: "같은 단어라 바뀔 것이 없습니다. -ical이 붙으면 강세가 옮겨 갑니다: methoDOLogy, methodoLOGical." },
             { text: "result / results", why: "강세가 바뀌지 않습니다." },
           ],
           answer: 0,
@@ -203,8 +203,8 @@ export const c2u15: UnitContent = {
           id: `${U}-l4-e5`, type: "mcq", tags: ["speaking"], prompt: "Which closing line is most appropriate for a research presentation?",
           options: [
             { text: "In short, the evidence is promising but not yet conclusive.", why: "정답. 균형 잡힌 결론." },
-            { text: "So it's proven: the four-day week is perfect.", why: "과장된 결론입니다." },
-            { text: "That's all. Bye.", why: "요약이 없습니다." },
+            { text: "So it's proven: the four-day week is perfect.", why: "proven과 perfect는 증거보다 큰 말입니다. promising but not yet conclusive처럼 한계를 밝히세요." },
+            { text: "That's all. Bye.", why: "핵심을 정리하지 않고 끝냈습니다. In short로 결론을 한 문장으로 말하세요." },
           ],
           answer: 0,
           feedback: fb("promising but not conclusive.", "The evidence is promising but not yet conclusive.", "학술적 신중함.", "conclusive", "결정적인"),
@@ -336,8 +336,8 @@ export const c2u15: UnitContent = {
           id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:self-reported"], passage: SOURCES, question: "What is a weakness of Source A?",
           options: [
             { text: "Its productivity data was self-reported and the companies volunteered", why: "정답." },
-            { text: "It lasted five years", why: "그것은 B입니다." },
-            { text: "It only surveyed managers", why: "그것은 C입니다." },
+            { text: "It lasted five years", why: "5년 동안 한 연구는 B입니다. A의 약점은 However 뒤의 self-reported와 volunteered입니다." },
+            { text: "It only surveyed managers", why: "관리자만 조사한 것은 C입니다. A의 약점은 However 뒤의 self-reported와 volunteered입니다." },
           ],
           answer: 0,
           feedback: fb("방법론 약점.", "all of the data on productivity was self-reported", "자기 선택 편향.", "volunteer", "자원하다"),
@@ -347,7 +347,7 @@ export const c2u15: UnitContent = {
           options: [
             { text: "It is longitudinal, large and uses a control group", why: "정답." },
             { text: "It found the biggest improvement", why: "결과의 크기가 아니라 방법이 기준입니다." },
-            { text: "It agrees with the managers", why: "본문과 다릅니다." },
+            { text: "It agrees with the managers", why: "관리자의 의견은 C에 나옵니다. B의 강점은 3,000명, 5년, control group입니다." },
           ],
           answer: 0,
           feedback: fb("증거의 질 평가.", "a long study with a control group", "방법론 기준 평가.", "strong evidence", "강력한 증거"),
@@ -356,8 +356,8 @@ export const c2u15: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: SOURCES, question: "Why does Source C reflect 'expectations rather than evidence'?",
           options: [
             { text: "It measured managers' opinions, not what actually happened", why: "정답." },
-            { text: "It was a longitudinal study", why: "설문 조사입니다." },
-            { text: "It used a control group", why: "본문에 없습니다." },
+            { text: "It was a longitudinal study", why: "장기 연구는 B입니다. C는 관리자의 생각을 물은 설문이라 실제 결과를 재지 않았습니다." },
+            { text: "It used a control group", why: "대조군을 쓴 것은 B입니다. C는 관리자의 생각을 물은 설문이라 실제 결과를 재지 않았습니다." },
           ],
           answer: 0,
           feedback: fb("의견 vs 증거.", "The survey did not … measure what actually happened", "however 삽입.", "rather than", "~라기보다"),
@@ -366,7 +366,7 @@ export const c2u15: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:discrepancy"], passage: SOURCES, question: "Where do the sources diverge?",
           options: [
             { text: "On productivity", why: "정답." },
-            { text: "On well-being", why: "대체로 일치합니다." },
+            { text: "On well-being", why: "well-being은 세 자료가 대체로 일치한다(broadly agree)고 했습니다. diverge 뒤의 on productivity가 답입니다." },
             { text: "On the number of working days", why: "모두 4일 근무를 다룹니다." },
           ],
           answer: 0,
@@ -376,8 +376,8 @@ export const c2u15: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading"], passage: SOURCES, question: "According to Source B, why might the benefits vary?",
           options: [
             { text: "They may depend on the type of work", why: "정답." },
-            { text: "Managers do not like the idea", why: "그것은 C입니다." },
-            { text: "The data was self-reported", why: "그것은 A입니다." },
+            { text: "Managers do not like the idea", why: "관리자의 의심은 C의 내용입니다. B의 저자는 may depend on the type of work라고 했습니다." },
+            { text: "The data was self-reported", why: "스스로 보고한 자료는 A의 약점입니다. B의 저자는 may depend on the type of work라고 했습니다." },
           ],
           answer: 0,
           feedback: fb("세부 정보.", "the benefits may depend on the type of work", "may = 신중한 추론.", "depend on", "~에 달려 있다"),
@@ -440,7 +440,7 @@ export const c2u15: UnitContent = {
           options: [
             { text: "Organised by theme (well-being, productivity, evidence quality)", why: "정답. 주제별 구성." },
             { text: "One paragraph per source (A, then B, then C)", why: "요약 나열이 되기 쉽습니다." },
-            { text: "One long paragraph", why: "구조가 없습니다." },
+            { text: "One long paragraph", why: "한 단락에 몰아넣으면 자료들의 관계가 보이지 않습니다. 주제별로 단락을 나누세요." },
           ],
           answer: 0,
           feedback: fb("주제별 구성 = 종합.", "Paragraph 1: well-being / Paragraph 2: productivity", "자료별 구성 = 요약.", "theme", "주제"),
@@ -527,7 +527,7 @@ export const c2u15: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["vocab:synthesise"], prompt: "What is the main difference between summarising and synthesising?",
           options: [
             { text: "Synthesising connects sources to show how they relate", why: "정답." },
-            { text: "Synthesising means copying sources", why: "의미가 다릅니다." },
+            { text: "Synthesising means copying sources", why: "베끼는 것은 표절입니다. synthesising은 여러 자료를 연결해 관계를 보여 줍니다." },
             { text: "There is no difference", why: "종합은 관계를 만듭니다." },
           ],
           answer: 0,
@@ -552,7 +552,7 @@ export const c2u15: UnitContent = {
           id: `${U}-ex-e5`, type: "mcq", tags: ["grammar:limitations-future-research"], prompt: "Which is the most appropriate academic sentence?",
           options: [
             { text: "The small sample may have limited the reliability of the results.", why: "정답. 신중한 한계 인정." },
-            { text: "The small sample destroyed the results.", why: "과장되었습니다." },
+            { text: "The small sample destroyed the results.", why: "destroyed는 지나친 말입니다. may have limited the reliability처럼 정도를 조절하세요." },
             { text: "The small sample may has limited the results.", why: "may + have (has ✗)." },
           ],
           answer: 0,

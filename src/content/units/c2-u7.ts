@@ -19,7 +19,7 @@ export const c2u7: UnitContent = {
           options: [
             { text: "Let me see…", why: "정답. 생각할 시간을 버는 표현." },
             { text: "Let me go.", why: "'놓아 줘'라는 뜻입니다." },
-            { text: "See you.", why: "작별 인사입니다." },
+            { text: "See you.", why: "See you는 헤어질 때의 인사입니다. 생각할 시간을 벌 때는 Let me see…라고 합니다." },
           ],
           answer: 0,
           feedback: fb("let me see / let me think.", "Let me see… I think it was in 2015.", "침묵 대신 쓰는 시간 벌기 표현.", "let me see", "글쎄, 어디 보자"),
@@ -33,7 +33,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l1-e3`, type: "mcq", tags: ["vocab:come-to-think-of-it"], prompt: "'Come to think of it, I haven't seen Tom for weeks.' This phrase shows that the speaker…",
           options: [
             { text: "has just realised something", why: "정답. 말하다가 새로 떠오른 생각." },
-            { text: "is giving an order", why: "명령이 아닙니다." },
+            { text: "is giving an order", why: "Come으로 시작하지만 명령이 아닙니다. Come to think of it은 '생각해 보니'라는 뜻입니다." },
             { text: "planned to say this from the start", why: "즉흥적으로 떠오른 생각입니다." },
           ],
           answer: 0,
@@ -202,7 +202,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l4-e5`, type: "mcq", tags: ["speaking"], prompt: "You make a small mistake while speaking. What is the most fluent way to fix it?",
           options: [
             { text: "Correct it quickly with 'I mean…' and keep going", why: "정답. 짧은 자기 수정." },
-            { text: "Stop completely and apologise several times", why: "흐름이 끊깁니다." },
+            { text: "Stop completely and apologise several times", why: "여러 번 사과하면 말의 흐름이 끊깁니다. I mean… 하고 고친 말을 붙인 뒤 계속하세요." },
             { text: "Start the whole talk again from the beginning", why: "유창성을 크게 해칩니다." },
           ],
           answer: 0,
@@ -221,7 +221,7 @@ export const c2u7: UnitContent = {
           options: [
             { text: "At about seven o'clock", why: "정답. -ish = 대략." },
             { text: "At exactly seven o'clock", why: "-ish는 정확하지 않음을 나타냅니다." },
-            { text: "Seven times", why: "시간을 말합니다." },
+            { text: "Seven times", why: "횟수(seven times)가 아니라 시각입니다. -ish는 '~쯤'이라는 뜻을 더합니다." },
           ],
           answer: 0,
           feedback: fb("-ish = ~쯤, 약간 ~한.", "sevenish, fiftyish, greenish", "단독으로 'Ish.'라고도 답함.", "-ish", "~쯤"),
@@ -235,7 +235,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:thingy"], prompt: "'Can you pass me that thingy?' The speaker…",
           options: [
             { text: "can't remember or doesn't know the name of the object", why: "정답." },
-            { text: "is talking about something very small", why: "크기와 무관합니다." },
+            { text: "is talking about something very small", why: "작다는 뜻이 아닙니다. thingy는 이름이 생각나지 않을 때 쓰는 '그거'입니다." },
             { text: "is being very formal", why: "매우 비격식 표현입니다." },
           ],
           answer: 0,
@@ -298,7 +298,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l6-e5`, type: "mcq", tags: ["grammar:response-tags-follow-ups"], prompt: "'I'll book it tonight, shall I?' This tag is used to…",
           options: [
             { text: "offer to do something", why: "정답. I'll …, shall I? = 제안." },
-            { text: "complain", why: "불평이 아닙니다." },
+            { text: "complain", why: "불평이 아닙니다. I'll … shall I?는 '내가 할까?'라고 나서는 말입니다." },
             { text: "ask for permission formally", why: "격식 허락 요청은 May I …?" },
           ],
           answer: 0,
@@ -325,8 +325,8 @@ export const c2u7: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:heads-tails"], passage: TRANSCRIPT, question: "Which line contains a tail?",
           options: [
             { text: "It's lovely, that place.", why: "정답. that place가 it을 뒤에서 밝힘." },
-            { text: "How much are we talking?", why: "일반 의문문입니다." },
-            { text: "Go on, then.", why: "꼬리말이 없습니다." },
+            { text: "How much are we talking?", why: "평범한 의문문입니다. 꼬리말은 문장 뒤에 that place처럼 무엇인지 덧붙인 말입니다." },
+            { text: "Go on, then.", why: "then은 '그럼'이라는 말일 뿐입니다. 꼬리말은 that place처럼 앞의 대명사가 무엇인지 덧붙인 말입니다." },
           ],
           answer: 0,
           feedback: fb("tail 찾기.", "It's lovely, that place.", "대명사 + 명사구.", "tail", "꼬리말"),
@@ -345,8 +345,8 @@ export const c2u7: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:thingy"], passage: TRANSCRIPT, question: "Why can't Jo come?",
           options: [
             { text: "She has an event on Saturday, probably a wedding", why: "정답. 'a thingy … A wedding, I think.'" },
-            { text: "She doesn't like the lake", why: "본문에 없습니다." },
-            { text: "She can't afford it", why: "본문에 없습니다." },
+            { text: "She doesn't like the lake", why: "호수가 싫다는 말은 없습니다. she'd love to라고 했고, but 뒤의 Saturday 일정이 이유입니다." },
+            { text: "She can't afford it", why: "돈 문제라는 말은 없습니다. but 뒤의 a thingy on Saturday, A wedding이 이유입니다." },
           ],
           answer: 0,
           feedback: fb("thingy → 나중에 구체화.", "she's got a thingy on Saturday. A wedding, I think.", "모호 → 구체.", "I think", "아마"),
@@ -355,7 +355,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l7-e4`, type: "read", tags: ["reading", "vocab:umpteen"], passage: TRANSCRIPT, question: "What does 'Umpteen times' tell us about Dev?",
           options: [
             { text: "He has talked about the trip many times", why: "정답." },
-            { text: "He has visited the cottage before", why: "본문에 없습니다." },
+            { text: "He has visited the cottage before", why: "가 본 횟수가 아닙니다. He's been on about it, 여행 이야기를 수없이 했다는 말입니다." },
             { text: "He doesn't want to go", why: "Dev's in, definitely." },
           ],
           answer: 0,
@@ -366,7 +366,7 @@ export const c2u7: UnitContent = {
           options: [
             { text: "That she could drive because her car has just been serviced", why: "정답." },
             { text: "That the cottage is too expensive", why: "앞에서 이미 말했습니다." },
-            { text: "That Jo is coming after all", why: "본문에 없습니다." },
+            { text: "That Jo is coming after all", why: "조는 토요일 일정 때문에 못 옵니다. come to think of it 뒤의 my car's just been serviced가 답입니다." },
           ],
           answer: 0,
           feedback: fb("말하다 떠오른 생각.", "come to think of it, my car's just been serviced, so I could.", "즉흥적 제안.", "be serviced", "정비받다"),
@@ -375,8 +375,8 @@ export const c2u7: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "grammar:response-tags-follow-ups"], passage: TRANSCRIPT, question: "What is Priya doing when she says 'I'll book it tonight, shall I?'",
           options: [
             { text: "Offering to make the booking", why: "정답." },
-            { text: "Refusing to book it", why: "반대입니다." },
-            { text: "Asking Sam to pay", why: "본문에 없습니다." },
+            { text: "Refusing to book it", why: "거절이 아닙니다. I'll … shall I?는 '내가 예약할까?'라고 나서는 말입니다." },
+            { text: "Asking Sam to pay", why: "돈을 내라는 말이 아닙니다. I'll book it, 자기가 예약하겠다고 나섭니다." },
           ],
           answer: 0,
           feedback: fb("I'll …, shall I? = 제안.", "I'll book it tonight, shall I? — Go on, then.", "Go on, then = 그래, 그렇게 해.", "go on, then", "그래 그럼"),
@@ -437,8 +437,8 @@ export const c2u7: UnitContent = {
           id: `${U}-l9-e1`, type: "mcq", tags: ["writing"], prompt: "Which opening sounds most like natural speech?",
           options: [
             { text: "So, the trip, right, you're not going to believe this.", why: "정답. 담화 표지 + 머리말." },
-            { text: "I am writing to inform you about the trip.", why: "격식 편지체입니다." },
-            { text: "The trip has been completed successfully.", why: "보고서체입니다." },
+            { text: "I am writing to inform you about the trip.", why: "I am writing to inform you는 격식 편지의 첫 문장입니다. 말할 때는 So, the trip처럼 화제부터 꺼냅니다." },
+            { text: "The trip has been completed successfully.", why: "수동태 보고문입니다. 말할 때는 So, the trip처럼 화제부터 꺼냅니다." },
           ],
           answer: 0,
           feedback: fb("So + head + right.", "So, the trip, right, you're not going to believe this.", "구어 리듬.", "you're not going to believe this", "믿기 힘들 거야"),
@@ -473,8 +473,8 @@ export const c2u7: UnitContent = {
           id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:turn-taking-language"], prompt: "You want to add a point while someone else is speaking. Which is most polite?",
           options: [
             { text: "Sorry to interrupt, but could I just add something?", why: "정답. 사과 + 허락 요청." },
-            { text: "Stop talking. My turn.", why: "무례합니다." },
-            { text: "You're wrong, listen to me.", why: "공격적입니다." },
+            { text: "Stop talking. My turn.", why: "말을 그치라는 명령이라 무례합니다. Sorry to interrupt, but could I …?로 허락을 구하세요." },
+            { text: "You're wrong, listen to me.", why: "상대가 틀렸다고 공격합니다. Sorry to interrupt, but could I …?로 허락을 구하세요." },
           ],
           answer: 0,
           feedback: fb("끼어들기 = 사과 + just.", "Sorry to interrupt, but could I just add something?", "just로 부담 줄이기.", "sorry to interrupt", "끼어들어 죄송하지만"),
@@ -498,7 +498,7 @@ export const c2u7: UnitContent = {
           id: `${U}-l10-e5`, type: "mcq", tags: ["grammar:turn-taking-language"], prompt: "What is 'backchannelling'?",
           options: [
             { text: "Short sounds like 'mm-hm' or 'right' that show you are listening", why: "정답. 맞장구." },
-            { text: "Talking behind someone's back", why: "다른 의미입니다." },
+            { text: "Talking behind someone's back", why: "뒷담화가 아닙니다. 듣고 있다는 신호로 넣는 mm-hm, right 같은 짧은 맞장구입니다." },
             { text: "Interrupting to change the topic", why: "맞장구는 발언권을 가져가지 않습니다." },
           ],
           answer: 0,
@@ -525,8 +525,8 @@ export const c2u7: UnitContent = {
           id: `${U}-ex-e1`, type: "mcq", tags: ["grammar:heads-tails"], prompt: "Which sentence uses a head?",
           options: [
             { text: "Your sister, is she still in Berlin?", why: "정답." },
-            { text: "She's still in Berlin, your sister.", why: "이것은 꼬리말입니다." },
-            { text: "Is your sister still in Berlin?", why: "일반 의문문입니다." },
+            { text: "She's still in Berlin, your sister.", why: "your sister가 문장 뒤에 있으니 꼬리말(tail)입니다. 머리말(head)은 문장 앞에 옵니다." },
+            { text: "Is your sister still in Berlin?", why: "주제를 따로 떼어 놓지 않은 보통 의문문입니다. 머리말은 Your sister, is she …?처럼 앞에 던집니다." },
           ],
           answer: 0,
           feedback: fb("head = 화제 먼저.", "Your sister, is she still in Berlin?", "tail = 뒤에서 밝힘.", "head", "머리말"),
@@ -571,8 +571,8 @@ export const c2u7: UnitContent = {
           id: `${U}-ex-e8`, type: "read", tags: ["reading", "vocab:ish"], passage: TRANSCRIPT, question: "How much will each person pay for the cottage, roughly?",
           options: [
             { text: "Around £50", why: "정답. 'Fifty-ish.'" },
-            { text: "£200", why: "전체 금액입니다." },
-            { text: "Nothing", why: "본문과 다릅니다." },
+            { text: "£200", why: "200파운드는 네 명이 이틀 묵는 전체 값입니다. 한 사람은 fifty each입니다." },
+            { text: "Nothing", why: "공짜가 아닙니다. it's what, fifty each?라고 계산했습니다." },
           ],
           answer: 0,
           feedback: fb("-ish.", "Fifty-ish, yeah.", "숫자 + ish.", "fifty-ish", "50쯤"),

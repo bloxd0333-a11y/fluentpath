@@ -300,7 +300,7 @@ export const a2Unit5: Lesson[] = [
         id: `${U}-l6-e6`, type: "mcq", tags: ["grammar:giving-advice"], prompt: "Which advice is the STRONGEST warning?",
         options: [
           { text: "Maybe you could rest a little.", why: "가장 부드러운 제안입니다." },
-          { text: "Why don't you rest?", why: "친근한 제안입니다." },
+          { text: "Why don't you rest?", why: "Why don't you …?는 부드러운 제안입니다. 안 하면 나빠진다는 경고는 had better입니다." },
           { text: "You'd better rest, or you'll get worse.", why: "정답. You'd better는 결과를 경고하는 강한 조언입니다." },
         ],
         answer: 2,
@@ -322,8 +322,8 @@ export const a2Unit5: Lesson[] = [
         id: `${U}-l7-e1`, type: "read", tags: ["reading"], passage: HABITS, question: "Why should you drink water before you feel thirsty?",
         options: [
           { text: "Because the body already needs water when you feel thirsty.", why: "정답: 'by then the body already needs water.'" },
-          { text: "Because water helps you sleep.", why: "본문에 그런 내용은 없습니다." },
-          { text: "Because doctors drink a lot of water.", why: "본문에 없는 내용입니다." },
+          { text: "Because water helps you sleep.", why: "물이 잠을 돕는다는 말은 없습니다. by then the body already needs water가 이유입니다." },
+          { text: "Because doctors drink a lot of water.", why: "의사들은 조언을 한 사람으로만 나옵니다. 물을 많이 마신다는 말은 없습니다." },
         ],
         answer: 0,
         feedback: fb("by then은 '그때쯤이면(목마를 때쯤이면)'이라는 뜻으로, 이미 늦었다는 이유를 알려 줍니다.", "by then = 그때쯤이면 이미", "but 뒤의 문장이 이유가 되는 경우가 많습니다.", "By the time we arrived, the shop was closed.", "우리가 도착했을 때는 가게가 닫혀 있었다."),
@@ -331,9 +331,9 @@ export const a2Unit5: Lesson[] = [
       {
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "grammar:giving-advice"], passage: HABITS, question: "What does the writer suggest instead of going to a gym?",
         options: [
-          { text: "Running every morning", why: "본문에 달리기 이야기는 없습니다." },
+          { text: "Running every morning", why: "달리기는 나오지 않습니다. why don't you 뒤의 계단 이용과 한 정거장 먼저 내리기가 제안입니다." },
           { text: "Taking the stairs or getting off the bus early", why: "정답: 'why don't you take the stairs or get off the bus one stop early?'" },
-          { text: "Buying a bike", why: "본문에 없습니다." },
+          { text: "Buying a bike", why: "자전거를 사라는 말은 없습니다. 헬스장 대신 제안한 것은 계단과 걷기입니다." },
         ],
         answer: 1,
         feedback: fb("why don't you …?는 질문 형태의 제안입니다.", "Why don't you + 동사원형?", "You don't have to(~할 필요 없다)도 함께 나왔습니다.", "Why don't you walk to work?", "걸어서 출근해 보는 게 어때?"),
@@ -341,7 +341,7 @@ export const a2Unit5: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:should"], passage: HABITS, question: "Why shouldn't you look at your phone in bed?",
         options: [
-          { text: "It uses too much battery.", why: "본문에 없습니다." },
+          { text: "It uses too much battery.", why: "배터리 이야기는 없습니다. because the light keeps your brain awake가 이유입니다." },
           { text: "The light keeps your brain awake.", why: "정답: 'because the light keeps your brain awake.'" },
           { text: "It's bad for your eyes.", why: "본문은 눈이 아니라 뇌가 깨어 있게 된다고 말합니다." },
         ],
@@ -509,9 +509,9 @@ export const a2Unit5: Lesson[] = [
       {
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: HABITS, question: "What happens to people who eat a good breakfast?",
         options: [
-          { text: "They sleep better.", why: "본문에 없습니다." },
+          { text: "They sleep better.", why: "잠은 휴대폰 이야기에서 나옵니다. 아침을 잘 먹는 사람은 junk food를 덜 먹는다고 했습니다." },
           { text: "They usually eat less junk food later.", why: "정답: 'usually eat less junk food later in the day.'" },
-          { text: "They drink more water.", why: "본문에 없습니다." },
+          { text: "They drink more water.", why: "물은 첫 번째 습관에서 나온 말로 아침 식사와 관계없습니다." },
         ],
         answer: 1,
         feedback: fb("less junk food는 '정크푸드를 덜'입니다.", "eat less junk food", "less + 셀 수 없는 명사.", "I'm trying to eat less sugar.", "설탕을 덜 먹으려고 노력 중이야."),

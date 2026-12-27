@@ -22,7 +22,7 @@ export const b2Unit6: Lesson[] = [
         options: [
           { text: "motion", why: "정답. 토론의 안건." },
           { text: "dilemma", why: "딜레마는 어려운 선택입니다." },
-          { text: "consent", why: "동의입니다." },
+          { text: "consent", why: "consent는 '동의'입니다. 토론에서 다루는 안건은 motion입니다." },
         ],
         answer: 0,
         feedback: fb("motion = 토론 안건.", "The motion for today's debate is …", "vote for / against the motion.", "The motion was carried.", "안건이 통과되었다."),
@@ -45,9 +45,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l1-e5`, type: "mcq", tags: ["vocab:rebut"], prompt: "To 'rebut' an argument means to ___.",
         options: [
-          { text: "agree with it completely", why: "반대입니다." },
+          { text: "agree with it completely", why: "rebut은 '반박하다'이므로 완전히 동의하는 것과 반대입니다." },
           { text: "show that it is wrong", why: "정답." },
-          { text: "repeat it", why: "뜻이 다릅니다." },
+          { text: "repeat it", why: "되풀이하는 것이 아니라 근거를 들어 틀렸음을 보이는 것이 rebut입니다." },
         ],
         answer: 1,
         feedback: fb("rebut = 반박하다.", "She rebutted every point.", "명사 rebuttal.", "He rebutted the claims.", "그는 그 주장들을 반박했다."),
@@ -74,7 +74,7 @@ export const b2Unit6: Lesson[] = [
         id: `${U}-l2-e1`, type: "mcq", tags: ["grammar:concession-adverbs"], prompt: "___, the flat is small. However, the location is perfect.",
         options: [
           { text: "Admittedly", why: "정답. 단점을 인정한 뒤 반전." },
-          { text: "Therefore", why: "결과가 아닙니다." },
+          { text: "Therefore", why: "Therefore는 앞말의 결과를 말합니다. 단점을 먼저 인정하고 However로 뒤집을 때는 Admittedly입니다." },
           { text: "Admitted", why: "부사 admittedly가 필요합니다." },
         ],
         answer: 0,
@@ -126,9 +126,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l3-e1`, type: "mcq", tags: ["pron:debate-contrastive-stress"], prompt: "Which words get the strongest stress? 'It's not the cost that worries me, it's the risk.'",
         options: [
-          { text: "it's / me", why: "기능어는 약하게." },
+          { text: "it's / me", why: "it's와 me는 문법을 맞추는 단어라 약하게 읽습니다. 대조되는 cost와 risk가 강해집니다." },
           { text: "cost / risk", why: "정답. 대조되는 두 단어." },
-          { text: "that / the", why: "기능어는 약하게." },
+          { text: "that / the", why: "that과 the는 문법을 맞추는 단어라 약하게 읽습니다. 대조되는 cost와 risk가 강해집니다." },
         ],
         answer: 1,
         feedback: fb("대조 쌍에 강세.", "it's not the COST that worries me, it's the RISK", "나머지는 빠르게.", "Not TODAY – TOMORROW.", "오늘 말고 내일."),
@@ -246,7 +246,7 @@ export const b2Unit6: Lesson[] = [
         id: `${U}-l5-e5`, type: "mcq", tags: ["vocab:moral"], prompt: "'The moral of the story' means ___.",
         options: [
           { text: "the lesson the story teaches", why: "정답." },
-          { text: "the main character", why: "뜻이 다릅니다." },
+          { text: "the main character", why: "주인공은 main character입니다. moral은 이야기가 주는 교훈입니다." },
           { text: "the team's spirit", why: "그것은 morale입니다." },
         ],
         answer: 0,
@@ -273,9 +273,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l6-e1`, type: "mcq", tags: ["grammar:softening-disagreement"], prompt: "Which is the most polite way to disagree with your manager?",
         options: [
-          { text: "You're wrong about this.", why: "너무 직접적입니다." },
+          { text: "You're wrong about this.", why: "You're wrong은 상대를 바로 지적하는 말입니다. I'm afraid와 entirely로 부드럽게 만드세요." },
           { text: "I'm afraid I don't entirely agree.", why: "정답." },
-          { text: "No. That's a bad idea.", why: "공격적으로 들립니다." },
+          { text: "No. That's a bad idea.", why: "짧은 No와 bad idea가 공격적으로 들립니다. 상사에게는 I'm afraid로 시작하세요." },
         ],
         answer: 1,
         feedback: fb("I'm afraid + not entirely.", "I'm afraid I don't entirely agree.", "부분 동의 = 부드러운 반대.", "I'm not sure I agree.", "동의하는지 잘 모르겠어요."),
@@ -295,7 +295,7 @@ export const b2Unit6: Lesson[] = [
         options: [
           { text: "agrees with part of what you said", why: "정답. entirely = 완전히." },
           { text: "completely disagrees", why: "완전한 반대는 I completely disagree." },
-          { text: "completely agrees", why: "부정문입니다." },
+          { text: "completely agrees", why: "not entirely는 '완전히 ~하지는 않다'는 부분 부정입니다. 전부 동의한다는 뜻이 아닙니다." },
         ],
         answer: 0,
         feedback: fb("not entirely / not quite = 부분 동의.", "I don't entirely agree with you.", "반대를 약하게.", "I'm not quite sure about that.", "그건 잘 모르겠어요."),
@@ -325,9 +325,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:controversial"], passage: EXAMS, question: "Why does the writer call exams 'controversial'?",
         options: [
-          { text: "Because everyone agrees they are perfect", why: "반대입니다." },
+          { text: "Because everyone agrees they are perfect", why: "모두 동의한다면 논란이 없습니다. controversial은 의견이 갈린다는 뜻입니다." },
           { text: "Because people strongly disagree about them", why: "정답." },
-          { text: "Because they are very expensive", why: "본문에 없습니다." },
+          { text: "Because they are very expensive", why: "비용은 나오지 않습니다. 없애자는 쪽과 지지하는 쪽이 맞서기 때문에 controversial입니다." },
         ],
         answer: 1,
         feedback: fb("controversial = 의견이 크게 갈리는.", "exams are one of the most controversial topics in education", "글 전체가 찬반 구조.", "It's a controversial subject.", "그것은 논란이 많은 주제다."),
@@ -336,8 +336,8 @@ export const b2Unit6: Lesson[] = [
         id: `${U}-l7-e2`, type: "read", tags: ["reading"], passage: EXAMS, question: "According to critics, what is one problem with exams?",
         options: [
           { text: "They encourage memorising facts rather than creative thinking.", why: "정답." },
-          { text: "They are too easy.", why: "본문에 없습니다." },
-          { text: "They take too long to mark.", why: "본문에 없습니다." },
+          { text: "They are too easy.", why: "쉽다는 비판은 없습니다. Critics also point out that 뒤의 memorise facts를 보세요." },
+          { text: "They take too long to mark.", why: "채점 시간은 나오지 않습니다. 비판의 핵심은 창의적 사고보다 암기를 부추긴다는 점입니다." },
         ],
         answer: 0,
         feedback: fb("rather than = ~보다는.", "exams encourage students to memorise facts rather than to think creatively", "encourage + 목적어 + to.", "It encourages people to think.", "그것은 사람들이 생각하도록 장려한다."),
@@ -357,7 +357,7 @@ export const b2Unit6: Lesson[] = [
         options: [
           { text: "That exams are stressful and don't show everything", why: "정답: 'Granted, exams are stressful …'" },
           { text: "That exams should be abolished", why: "그들은 시험을 지지합니다." },
-          { text: "That coursework is fairer", why: "반대로 주장합니다." },
+          { text: "That coursework is fairer", why: "지지자들은 과제가 베끼기 쉬워 덜 공정하다고 주장합니다. 인정한 내용은 Granted 뒤에 있습니다." },
         ],
         answer: 0,
         feedback: fb("Granted = 인정 → Even so = 반전.", "Granted, exams are stressful … Even so, they argue, exams are fairer …", "양보 + 반전.", "Granted, it's hard. Even so, it's worth it.", "어려운 건 인정하지만 그래도 가치가 있다."),
@@ -365,9 +365,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l7-e5`, type: "read", tags: ["reading", "grammar:purpose-clauses"], passage: EXAMS, question: "What solution does the last paragraph suggest?",
         options: [
-          { text: "Abolishing all exams immediately", why: "본문에 없습니다." },
+          { text: "Abolishing all exams immediately", why: "당장 없애자는 것이 아니라 somewhere in between, 중간 어딘가에 답이 있다고 했습니다." },
           { text: "A mix of exams, projects and continuous assessment", why: "정답." },
-          { text: "More exams every week", why: "본문에 없습니다." },
+          { text: "More exams every week", why: "시험을 늘리자는 말은 없습니다. a mix of exams, projects and continuous assessment가 제안입니다." },
         ],
         answer: 1,
         feedback: fb("so that = ~하도록 (목적).", "a mix of exams, projects and continuous assessment, so that no single bad day can decide …", "중간 입장.", "The answer lies somewhere in between.", "답은 그 중간 어딘가에 있다."),
@@ -433,9 +433,9 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l9-e1`, type: "mcq", tags: ["writing", "grammar:softening-disagreement"], prompt: "Which opening is best for a polite written rebuttal?",
         options: [
-          { text: "The previous writer is completely stupid.", why: "인신공격입니다." },
+          { text: "The previous writer is completely stupid.", why: "주장이 아니라 사람을 공격하는 말입니다. 반박할 때는 상대의 좋은 점을 먼저 인정하세요." },
           { text: "While the previous writer makes some valid points, I believe the argument is flawed.", why: "정답. 인정 + 반박." },
-          { text: "I agree with everything.", why: "반박이 아닙니다." },
+          { text: "I agree with everything.", why: "모두 동의하면 반박문이 될 수 없습니다. While로 일부를 인정한 뒤 문제점을 말하세요." },
         ],
         answer: 1,
         feedback: fb("반박문 = 인정 + 반박 근거.", "While the writer makes some valid points, I believe the argument is flawed.", "flawed = 결함이 있는.", "Her argument is flawed.", "그녀의 주장에는 결함이 있다."),
@@ -470,7 +470,7 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-l10-e1`, type: "mcq", tags: ["grammar:rhetorical-questions"], prompt: "'Who doesn't want to be happy?' What does the speaker mean?",
         options: [
-          { text: "Some people don't want to be happy.", why: "반대입니다." },
+          { text: "Some people don't want to be happy.", why: "답을 바라는 질문이 아니라 수사 의문문입니다. '누가 원하지 않겠는가?'는 모두 원한다는 뜻입니다." },
           { text: "Everyone wants to be happy.", why: "정답." },
           { text: "The speaker wants to know who is unhappy.", why: "답을 기대하는 질문이 아닙니다." },
         ],
@@ -527,8 +527,8 @@ export const b2Unit6: Lesson[] = [
       {
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:softening-disagreement"], prompt: "Which sentence disagrees most POLITELY?",
         options: [
-          { text: "That's rubbish.", why: "무례합니다." },
-          { text: "I completely disagree.", why: "강한 반대입니다." },
+          { text: "That's rubbish.", why: "rubbish는 '헛소리'라는 무례한 말입니다. I'm not sure로 부드럽게 시작하세요." },
+          { text: "I completely disagree.", why: "completely가 들어가 아주 강한 반대가 됩니다. 가장 공손한 것은 I'm not sure I'd agree입니다." },
           { text: "I'm not sure I'd agree with that.", why: "정답." },
         ],
         answer: 2,
@@ -548,8 +548,8 @@ export const b2Unit6: Lesson[] = [
         id: `${U}-ex-e5`, type: "mcq", tags: ["vocab:dilemma"], prompt: "'You find a wallet with a lot of cash. You need money badly, but it isn't yours.' This is a ___.",
         options: [
           { text: "moral dilemma", why: "정답." },
-          { text: "valid motion", why: "맞지 않습니다." },
-          { text: "rebuttal", why: "반박이 아닙니다." },
+          { text: "valid motion", why: "motion은 토론의 안건입니다. 두 가치 사이에서 고민하는 상황은 moral dilemma입니다." },
+          { text: "rebuttal", why: "rebuttal은 상대 주장을 반박하는 말입니다. 양심과 필요 사이의 고민은 dilemma입니다." },
         ],
         answer: 0,
         feedback: fb("moral dilemma = 도덕적 딜레마.", "It's a moral dilemma.", "어려운 선택.", "She faced a real dilemma.", "그녀는 진짜 딜레마에 빠졌다."),
@@ -569,8 +569,8 @@ export const b2Unit6: Lesson[] = [
         id: `${U}-ex-e8`, type: "read", tags: ["reading"], passage: EXAMS, question: "Why do supporters say exams are fairer than coursework?",
         options: [
           { text: "Everyone answers the same questions under the same conditions.", why: "정답." },
-          { text: "Exams are shorter.", why: "본문에 없습니다." },
-          { text: "Teachers like marking exams more.", why: "본문에 없습니다." },
+          { text: "Exams are shorter.", why: "시험 시간이 짧다는 말은 없습니다. whereas 뒤의 the same questions under the same conditions가 근거입니다." },
+          { text: "Teachers like marking exams more.", why: "교사의 취향은 나오지 않습니다. 과제는 베낄 수 있지만 시험은 조건이 같다는 것이 근거입니다." },
         ],
         answer: 0,
         feedback: fb("whereas = 비교 (coursework vs exam).", "Coursework can be copied …, whereas in an exam everyone answers the same questions …", "under the same conditions = 같은 조건에서.", "It's fairer for everyone.", "모두에게 더 공정하다."),

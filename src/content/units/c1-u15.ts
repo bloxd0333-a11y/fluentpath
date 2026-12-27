@@ -19,7 +19,7 @@ export const c1u15: UnitContent = {
           options: [
             { text: "hereby", why: "정답. 이 문서로써 (공식 선언)." },
             { text: "hereafter", why: "hereafter는 '이후로'라는 뜻입니다." },
-            { text: "nearby", why: "근처에라는 뜻입니다." },
+            { text: "nearby", why: "nearby는 '근처에'입니다. '이로써'라고 공식적으로 선언하는 말은 hereby입니다." },
           ],
           answer: 0,
           feedback: fb("hereby = 이로써.", "I hereby resign from my position.", "공식 선언·통지에서.", "I hereby declare", "이로써 선언합니다"),
@@ -146,7 +146,7 @@ export const c1u15: UnitContent = {
           options: [
             { text: "To emphasise sincerity, with stress on 'do'", why: "정답. 강조의 do." },
             { text: "Because 'understand' needs 'do' in formal English", why: "평서문에 do는 필수가 아니며 강조용입니다." },
-            { text: "To ask a question", why: "의문문이 아닙니다." },
+            { text: "To ask a question", why: "do가 주어 뒤에 있으므로 의문문이 아닙니다. 동사 앞의 do는 '정말로'라고 강조합니다." },
           ],
           answer: 0,
           feedback: fb("강조의 do + 강세.", "i DO underSTAND your conCERN", "진심을 강조.", "I do appreciate", "정말 감사드립니다"),
@@ -221,7 +221,7 @@ export const c1u15: UnitContent = {
           options: [
             { text: "stakeholders", why: "정답. 이해관계자." },
             { text: "shareholders", why: "shareholder는 주주로, 범위가 더 좁습니다." },
-            { text: "householders", why: "세대주입니다." },
+            { text: "householders", why: "householders는 '집주인, 세대주'입니다. 직원, 고객, 공급업체처럼 이해가 걸린 사람은 stakeholders입니다." },
           ],
           answer: 0,
           feedback: fb("stakeholder = 이해관계자.", "We must consult all stakeholders.", "shareholder와 구별.", "key stakeholders", "주요 이해관계자"),
@@ -235,8 +235,8 @@ export const c1u15: UnitContent = {
           id: `${U}-l5-e3`, type: "mcq", tags: ["vocab:scrutiny"], prompt: "The new law will be subject to close ___ by Parliament.",
           options: [
             { text: "scrutiny", why: "정답. 면밀한 검토." },
-            { text: "security", why: "보안입니다." },
-            { text: "society", why: "사회입니다." },
+            { text: "security", why: "security는 '보안'입니다. 꼼꼼하게 따져 보는 '정밀 검토'는 scrutiny입니다." },
+            { text: "society", why: "society는 '사회'입니다. 꼼꼼하게 따져 보는 '정밀 검토'는 scrutiny입니다." },
           ],
           answer: 0,
           feedback: fb("scrutiny = 면밀한 조사.", "The law will be subject to close scrutiny.", "동사 scrutinise.", "under scrutiny", "감시를 받는"),
@@ -325,8 +325,8 @@ export const c1u15: UnitContent = {
           id: `${U}-l7-e1`, type: "read", tags: ["reading", "grammar:official-conditions"], passage: TERMS, question: "What can happen if a payment is not received?",
           options: [
             { text: "The membership may be suspended until the debt is paid", why: "정답. 2조." },
-            { text: "The member is fined twice the amount", why: "본문에 없는 내용입니다." },
-            { text: "Nothing happens", why: "본문과 다릅니다." },
+            { text: "The member is fined twice the amount", why: "벌금을 두 배로 물린다는 말은 없습니다. reserve the right to 뒤의 suspend your membership이 답입니다." },
+            { text: "Nothing happens", why: "2항의 In the event that 뒤에 회원 자격을 정지할 수 있다고 나옵니다." },
           ],
           answer: 0,
           feedback: fb("In the event that … we reserve the right to suspend …", "we reserve the right to suspend your membership", "reserve the right = 권리를 보유하다.", "reserve the right to", "~할 권리를 가지다"),
@@ -345,8 +345,8 @@ export const c1u15: UnitContent = {
           id: `${U}-l7-e3`, type: "read", tags: ["reading", "vocab:pursuant-to"], passage: TERMS, question: "Who can cancel within fourteen days without a reason?",
           options: [
             { text: "People who joined online", why: "정답. 4조." },
-            { text: "Every member at any time", why: "본문과 다릅니다." },
-            { text: "Only members who are injured", why: "본문에 없는 조건입니다." },
+            { text: "Every member at any time", why: "14일 취소는 if you join online, 온라인 가입자만 됩니다. 나머지는 12개월 최소 기간을 지킵니다." },
+            { text: "Only members who are injured", why: "부상은 조건이 아닙니다. 이유를 말할 필요도 없고, 온라인으로 가입했으면 됩니다." },
           ],
           answer: 0,
           feedback: fb("if you join online.", "if you join online you may cancel within fourteen days", "Pursuant to = ~에 따라.", "cooling-off period", "청약 철회 기간"),
@@ -365,7 +365,7 @@ export const c1u15: UnitContent = {
           id: `${U}-l7-e5`, type: "read", tags: ["reading", "vocab:liable"], passage: TERMS, question: "When is the gym responsible for lost belongings?",
           options: [
             { text: "Only if the loss is caused by the gym's negligence", why: "정답. 6조." },
-            { text: "Always", why: "본문과 반대입니다." },
+            { text: "Always", why: "shall not be liable, 원칙적으로 책임지지 않습니다. unless 뒤의 negligence일 때만 책임집니다." },
             { text: "Never, under any circumstances", why: "unless … negligence라는 예외가 있습니다." },
           ],
           answer: 0,
@@ -375,8 +375,8 @@ export const c1u15: UnitContent = {
           id: `${U}-l7-e6`, type: "read", tags: ["reading", "vocab:statutory"], passage: TERMS, question: "What does the final sentence mean?",
           options: [
             { text: "The terms cannot remove the rights the law gives you", why: "정답." },
-            { text: "You have no rights as a member", why: "정반대입니다." },
-            { text: "The gym may change the law", why: "본문과 다릅니다." },
+            { text: "You have no rights as a member", why: "Nothing … affects는 '어떤 것도 건드리지 않는다'는 뜻입니다. 법이 준 권리는 그대로 남습니다." },
+            { text: "The gym may change the law", why: "체육관이 바꿀 수 있는 것은 약관(terms)입니다. 법이 준 권리(statutory rights)는 바꿀 수 없습니다." },
           ],
           answer: 0,
           feedback: fb("statutory rights = 법정 권리.", "Nothing in these terms affects your statutory rights.", "약관 정형 문구.", "statutory rights", "법적 권리"),
@@ -561,7 +561,7 @@ export const c1u15: UnitContent = {
           id: `${U}-ex-e6`, type: "read", tags: ["reading"], passage: TERMS, question: "What must the gym do before changing the terms?",
           options: [
             { text: "Give members at least thirty days' notice", why: "정답. 7조." },
-            { text: "Ask every member to sign again", why: "본문과 다릅니다." },
+            { text: "Ask every member to sign again", why: "다시 서명받는다는 말은 없습니다. subject to giving 뒤의 thirty days' notice가 조건입니다." },
             { text: "Nothing; it can change them at any time", why: "subject to giving notice라는 조건이 있습니다." },
           ],
           answer: 0,

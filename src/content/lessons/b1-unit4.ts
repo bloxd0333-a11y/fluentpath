@@ -230,7 +230,7 @@ export const b1Unit4: Lesson[] = [
       {
         id: `${U}-l9-e2`, type: "read", tags: ["reading", "grammar:present-perfect"], passage: BLOG, question: "What does 'we've kept in touch ever since' mean?",
         options: [
-          { text: "They stopped talking after the dinner.", why: "반대 의미입니다." },
+          { text: "They stopped talking after the dinner.", why: "keep in touch는 '계속 연락하다'입니다. 연락을 끊었다면 lost touch라고 합니다." },
           { text: "They have stayed in contact from then until now.", why: "정답. keep in touch = 연락을 유지하다, ever since = 그 이후로 계속." },
           { text: "They will meet again soon.", why: "미래 계획은 언급되지 않았습니다." },
         ],
@@ -265,7 +265,7 @@ export const b1Unit4: Lesson[] = [
       {
         id: `${U}-ex-e2`, type: "mcq", tags: ["grammar:pp-vs-past"], prompt: "\"___ you ever ___ to Australia?\" \"Yes, I ___ there in 2021.\"",
         options: [
-          { text: "Did / go / have been", why: "순서가 반대입니다." },
+          { text: "Did / go / have been", why: "경험을 묻는 질문은 Have you ever been, 2021년이라는 과거의 때가 있는 대답은 went입니다. 둘이 뒤바뀌었습니다." },
           { text: "Have / been / went", why: "정답. 경험 질문은 현재완료, 구체적 시점은 과거시제." },
           { text: "Have / gone / have gone", why: "in 2021과 현재완료는 함께 쓸 수 없습니다." },
         ],

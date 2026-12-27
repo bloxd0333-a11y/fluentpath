@@ -328,7 +328,7 @@ export const a2Unit15: Lesson[] = [
       {
         id: `${U}-l7-e1`, type: "read", tags: ["reading", "vocab:screen"], passage: DETOX, question: "Why did the writer decide to try a digital detox?",
         options: [
-          { text: "The phone was broken.", why: "본문에 없습니다." },
+          { text: "The phone was broken.", why: "고장 났다는 말은 없습니다. 하루 여섯 시간이나 쓴 것에 놀라 So I decided라고 이어집니다." },
           { text: "The writer used the phone for six hours a day.", why: "정답: 'I used my smartphone for six hours a day!'" },
           { text: "The writer's sister asked them to.", why: "언니(누나)는 오히려 이상하다고 생각했습니다." },
         ],
@@ -339,7 +339,7 @@ export const a2Unit15: Lesson[] = [
         id: `${U}-l7-e2`, type: "read", tags: ["reading", "vocab:turn-off"], passage: DETOX, question: "What did the writer do with the phone?",
         options: [
           { text: "Turned it off and put it in a drawer", why: "정답: 'I turned my phone off and put it in a drawer.'" },
-          { text: "Gave it to a roommate", why: "본문에 없습니다." },
+          { text: "Gave it to a roommate", why: "룸메이트는 저녁을 함께 요리한 사람입니다. 휴대폰은 put it in a drawer, 서랍에 넣었습니다." },
           { text: "Sold it", why: "일주일 뒤 다시 켰습니다." },
         ],
         answer: 0,
@@ -348,7 +348,7 @@ export const a2Unit15: Lesson[] = [
       {
         id: `${U}-l7-e3`, type: "read", tags: ["reading", "grammar:object-pronouns"], passage: DETOX, question: "How did the writer contact friends?",
         options: [
-          { text: "By email", why: "본문에 없습니다." },
+          { text: "By email", why: "이메일은 나오지 않습니다. I called them from my old home phone이 답입니다." },
           { text: "By calling them from an old home phone", why: "정답: 'I called them from my old home phone.'" },
           { text: "The writer didn't contact anyone.", why: "집 전화로 친구들에게 전화했습니다." },
         ],
@@ -358,8 +358,8 @@ export const a2Unit15: Lesson[] = [
       {
         id: `${U}-l7-e4`, type: "read", tags: ["reading"], passage: DETOX, question: "Which was NOT a good change during the week?",
         options: [
-          { text: "The writer slept better.", why: "본문에 있는 좋은 변화입니다." },
-          { text: "The writer read two books.", why: "본문에 있는 좋은 변화입니다." },
+          { text: "The writer slept better.", why: "I slept better로 본문에 나온 좋은 변화입니다. 문제는 좋은 변화가 '아닌' 것을 묻습니다." },
+          { text: "The writer read two books.", why: "I read two books로 본문에 나온 좋은 변화입니다. 문제는 좋은 변화가 '아닌' 것을 묻습니다." },
           { text: "The writer got 214 important messages.", why: "정답. 214개 중 중요한 메시지는 5개뿐이었습니다." },
         ],
         answer: 2,
@@ -370,7 +370,7 @@ export const a2Unit15: Lesson[] = [
         options: [
           { text: "Never uses a phone", why: "폰은 여전히 유용하다고 했습니다." },
           { text: "Keeps the phone in the kitchen at night and turned off most notifications", why: "정답: 마지막 문단에 나옵니다." },
-          { text: "Uses the phone for eight hours a day", why: "본문에 없습니다." },
+          { text: "Uses the phone for eight hours a day", why: "여덟 시간은 나오지 않습니다. 여섯 시간도 디지털 디톡스를 하기 전의 일입니다." },
         ],
         answer: 1,
         feedback: fb("마지막 문단이 현재의 새로운 습관을 알려 줍니다.", "Now I keep … / I turned off most notifications.", "notification = 알림.", "I turned off my notifications.", "알림을 껐어."),
@@ -549,7 +549,7 @@ export const a2Unit15: Lesson[] = [
         options: [
           { text: "log off", why: "일부에서 쓰지만 짝으로 가장 흔한 것은 log out입니다." },
           { text: "log out", why: "정답." },
-          { text: "log down", why: "그런 표현은 없습니다." },
+          { text: "log down", why: "log down은 쓰지 않습니다. in의 반대인 out을 써서 log out이라고 합니다." },
         ],
         answer: 1,
         feedback: fb("log in ↔ log out, sign in ↔ sign out.", "log in / log out", "turn on ↔ turn off처럼 짝으로 외우세요.", "Don't forget to log out.", "로그아웃하는 거 잊지 마."),
@@ -569,7 +569,7 @@ export const a2Unit15: Lesson[] = [
         options: [
           { text: "It's useless, so they threw it away.", why: "여전히 유용하다고 했습니다." },
           { text: "It's useful, but it doesn't control their life anymore.", why: "정답: 'My phone is still useful, but it isn't the boss of my life anymore.'" },
-          { text: "They need it more than before.", why: "본문과 반대입니다." },
+          { text: "They need it more than before.", why: "더 필요해진 것이 아니라 it isn't the boss of my life anymore, 더는 휘둘리지 않는다고 했습니다." },
         ],
         answer: 1,
         feedback: fb("글의 마지막 문장이 결론입니다.", "still useful / not the boss anymore", "still ↔ not … anymore.", "I still use it, but not so much.", "아직 쓰지만 그렇게 많이는 아니야."),
